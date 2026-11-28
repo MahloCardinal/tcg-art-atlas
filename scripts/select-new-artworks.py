@@ -17,6 +17,10 @@ def name_key(value):
     value=re.sub(r'\([^)]*\)|\[[^]]*\]','',value)
     return re.sub(r'[^a-z0-9]','',unicodedata.normalize('NFKD',value).encode('ascii','ignore').decode().lower())
 
+def comparison_key(card,ignore_artist):
+    # RGB Mew are three explicitly requested collectible color variants.
+    return (name_key(card['name']),'' if ignore_artist else name_key(card.get('illustrator','')),card['number'] if card['rarity']=='RGB Rare' else '')
+
 def select(batch):
     cache=ROOT/'temp'/('pokemon-'+batch);plan=art.read(cache/'import-plan.json')
     assert not plan.get('artworkOnly'),'Do not overwrite a reviewed artwork-only plan'
@@ -86,12 +90,12 @@ def main(batch,ignore_artist=False):
     c=public_catalog();pools=collections.defaultdict(list);seen=collections.defaultdict(set)
     for card in c['cards']:
         if card['game']!='pokemon':continue
-        key=(name_key(card['name']),'' if ignore_artist else name_key(card.get('illustrator','')));family=card.get('artworkGroup',card['id'])
+        key=comparison_key(card,ignore_artist);family=card.get('artworkGroup',card['id'])
         if family in seen[key]:continue
         seen[key].add(family);pools[key].append({'id':card['id'],'image':card['image'],'existing':True})
     groups=collections.defaultdict(list)
     for row in plan['rows']:
-        card=row['card'];key=(name_key(card['name']),'' if ignore_artist else name_key(card.get('illustrator','')))
+        card=row['card'];key=comparison_key(card,ignore_artist)
         scan=cache/('converted_'+row['versions'][0]['pictureId']+'.webp')
         assert scan.exists(),scan
         groups[key].append({'id':card['id'],'image':'../'+scan.relative_to(ROOT).as_posix(),'existing':False})

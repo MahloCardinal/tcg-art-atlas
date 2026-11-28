@@ -42,7 +42,7 @@ function cardSearchText(card) {
   return normalize([card.name, ...codes, ...numbers, card.illustrator].join(' '));
 }
 function pokemonPrintTypes(card) {
-  const names = {normal:'Non holo',holo:'Holo',reverse:'Reverse holo',firstEdition:'1° edizione',wPromo:'W Promo'};
+  const names = {normal:'Standard',holo:'Holo',reverse:'Reverse holo',firstEdition:'1° edizione',wPromo:'W Promo'};
   const values = [...new Set([...(card.printings || [card]).flatMap(print=>print.finishes || []), ...(card.editions || [])])];
   return values.length > 1 ? values.map(value=>names[value] || value).join(' / ') : 'Standard';
 }
