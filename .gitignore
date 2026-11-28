@@ -7,3 +7,5 @@ Thumbs.db
 
 # Materiali di confronto conservati in locale
 temp/
+__pycache__/
+*.py[cod]

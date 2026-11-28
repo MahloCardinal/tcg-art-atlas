@@ -3,7 +3,7 @@ import path from 'node:path';
 import '../public/review-notes.js';
 const queues=new Map();
 export function saveObservation(root,catalog,payload) {
-  const target=path.join(root,'CARD_REVIEW.json');
+  const target=path.join(root,'CARD_NOTES.json');
   const previous=queues.get(target) || Promise.resolve();
   const task=previous.catch(()=>{}).then(async()=>{
     const entry=globalThis.TCG_REVIEW_NOTES.createObservation(catalog,payload);
@@ -30,6 +30,6 @@ export async function handleObservationRequest(request,response,root,readCatalog
     for await (const chunk of request) {size+=chunk.length;if(size>24000) return respond(413,{error:'Osservazione troppo lunga.'});chunks.push(chunk);}
     const payload=JSON.parse(Buffer.concat(chunks).toString('utf8'));
     const saved=await saveObservation(root,await readCatalog(),payload);
-    respond(201,{id:saved.id,status:'saved',file:'CARD_REVIEW.json',code:saved.code});
+    respond(201,{id:saved.id,status:'saved',file:'CARD_NOTES.json',code:saved.code});
   } catch(error) {respond(error instanceof SyntaxError?400:422,{error:error.message || 'Salvataggio non riuscito.'});}
 }
