@@ -42,9 +42,9 @@ function cardSearchText(card) {
   return normalize([card.name, ...codes, ...numbers, card.illustrator].join(' '));
 }
 function pokemonPrintTypes(card) {
-  const names = {normal:'Standard',holo:'Holo',reverse:'Reverse holo',firstEdition:'1° edizione',wPromo:'W Promo'};
-  const values = [...new Set([...(card.printings || [card]).flatMap(print=>print.finishes || []), ...(card.editions || [])])];
-  return values.length > 1 ? values.map(value=>names[value] || value).join(' / ') : 'Standard';
+  const names = {holo:'Holo',reverse:'Reverse holo',firstEdition:'1° edizione',wPromo:'W Promo'};
+  const values = [...new Set([...(card.printings || [card]).flatMap(print=>print.finishes || []), ...(card.editions || [])])].filter(value=>value && !['normal','standard','non_holo','non holo','non-holo'].includes(normalize(value)));
+  return values.map(value=>names[value] || value).join(' / ');
 }
 
 function orderedRarities(values, game) {
@@ -968,6 +968,7 @@ function openCard(id, mode = 'card', productSetId, preferredLanguage) {
     ['Espansione', `<button class="text-button" data-open-set="${esc(currentCardSetId)}" data-set-game="${card.game}">${esc(setFullLabel(displaySet))}</button>`, true],
     ['Illustratore', card.illustrator ? `<a href="#illustratore/${encodeURIComponent(card.illustrator)}" data-illustrator="${esc(card.illustrator)}">${esc(card.illustrator)}</a>` : 'N.D.', true],
   ];
+  const printTypes = card.game === 'pokemon' ? pokemonPrintTypes(card) : '';
   dialog.innerHTML = `
     <button class="detail-close icon-button" data-close="card-dialog" aria-label="Chiudi carta">${icon('close')}</button>
     <div class="detail-body">
@@ -976,7 +977,7 @@ function openCard(id, mode = 'card', productSetId, preferredLanguage) {
       <header class="detail-heading">${favoriteMarkup(card, true)}<h2 id="detail-title">${esc(card.name)}</h2></header>
       <dl class="detail-facts">${facts.map(([name, value, markup], index) => `<div><dt>${esc(name)}</dt><dd>${markup ? factValue(value) : esc(factValue(value))}</dd></div>${index === 0 ? `<div class="card-identity-row"><dt>${card.game === 'pokemon' ? 'Numero' : 'Codice'} / Rarità</dt><dd class="inline-facts"><span class="card-number">${esc(numbersLabel(card))}</span><span>${esc(factValue(cardRarities(card).join(' / ')))}</span></dd></div>` : ''}`).join('')}
         <div class="language-row"><dt>${versions.length > 1 ? '<label for="image-language">Lingua</label>' : 'Lingua'}</dt><dd>${versions.length > 1 ? `<select id="image-language">${versions.map(version => `<option value="${esc(version.language)}" ${version.language === image.language ? 'selected' : ''}>${esc(languageName(version.language))}</option>`).join('')}</select>` : `<span>${esc(languageName(image.language))}</span>`}</dd></div>
-        ${card.game === 'pokemon' ? `<div class="print-types-row"><dt>Tipologie</dt><dd>${esc(pokemonPrintTypes(card))}</dd></div>` : ''}
+        ${printTypes ? `<div class="print-types-row"><dt>Tipologie</dt><dd>${esc(printTypes)}</dd></div>` : ''}
         <div class="release-date-row"><dt>Uscita</dt><dd class="inline-facts release-date-values">${popupReleaseDateRows(displaySet).map(row => `<span>${row.region ? `<span class="region-code">${esc(row.region)}:</span> ` : ''}${row.date ? `<time datetime="${esc(row.date)}" title="${esc(dateLabel(row.date))}">${shortDateLabel(row.date)}</time>` : 'N.D.'}</span>`).join('')}</dd></div>
       </dl>
       <form class="card-observation-form" data-card-id="${esc(card.id)}" data-product-set="${esc(currentCardSetId)}" data-product-id="${esc(currentCardProductId)}" data-version-key="${esc(card.id+':'+currentCardProductId)}" data-language="${esc(image.language)}"><label for="card-observation">Osservazioni</label><div class="observation-fields"><textarea id="card-observation" name="text" maxlength="5000" rows="2" placeholder="Segnala un problema della carta o di questa variante…" required>${esc(reviewDrafts.get(card.id+':'+currentCardProductId)?.text || '')}</textarea><button type="submit" class="secondary-button">Invia</button></div><p class="observation-status" role="status" aria-live="polite"></p></form>
