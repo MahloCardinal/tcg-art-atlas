@@ -24,6 +24,10 @@ function orderedTraits(values, game) {
 function hasCatalogFilters(filters) {
   return !!(filters.query?.trim() || ['sets','categories','rarities','traits'].some(key=>filters[key]?.length) || (filters.art && filters.art !== 'standard'));
 }
+function catalogSortOptions(game) {
+  return [...(game === 'onepiece' ? [['index','Numero crescente'],['index-desc','Numero decrescente']] : []), ['name','Nome A–Z'],['name-desc','Nome Z–A'],['recent','Uscita più recente'],['oldest','Uscita meno recente']];
+}
+const defaultCatalogSort = (game, sets = []) => game === 'pokemon' ? 'recent' : sets.length === 1 && sets[0] === 'onepiece:P' ? 'index-desc' : 'index';
 function hasExpansionFilters(filters) {
   return !!(filters.expansionQuery?.trim() || filters.expansionLanguage !== 'en' || filters.expansionCategory !== 'expansion');
 }
@@ -329,7 +333,7 @@ function expansionTiles(sets) {
   const packs = sets.filter(set => set.game === 'onepiece' && /^DP\d+$/.test(set.id));
   if (!packs.length) return sets;
   const lead = packs[0];
-  return [...sets.filter(set => !packs.includes(set)), { ...lead, id: 'DOUBLE_PACKS', name: 'Double Pack Set', setIds: packs.map(set => set.id) }];
+  return [...sets.filter(set => !packs.includes(set)), { ...lead, id: 'DOUBLE_PACKS', name: 'Double Pack Set', group: 'Altri prodotti', groupOrder: 6, setIds: packs.map(set => set.id) }];
 }
 function catalogSetSelections(game, setId, sets, aliases = {}) {
   if (game === 'onepiece' && setId === 'DOUBLE_PACKS' && !sets.some(set=>set.game===game && set.id===setId)) return sets.filter(set => set.game === game && /^DP\d+$/.test(set.id)).map(set => `${game}:${set.id}`);
@@ -493,7 +497,7 @@ const shapes = {
 const icon = name => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${shapes[name] || shapes.cards}</svg>`;
 $$('[data-icon]').forEach(el => { el.innerHTML = icon(el.dataset.icon); });
 
-const state = { game: 'pokemon', view: 'expansions', illustrator: '', artistGame: 'all', artistQuery: '', artistFilter: 'pokemon', expansionQuery: '', expansionLanguage: 'en', expansionCategory: 'expansion', query: '', sets: [], categories: [], art: 'standard', rarities: [], traits: [], sort: 'index', page: 1, pageSize: 200, size: 'medium' };
+const state = { game: 'pokemon', view: 'expansions', illustrator: '', artistGame: 'all', artistQuery: '', artistFilter: 'pokemon', expansionQuery: '', expansionLanguage: 'en', expansionCategory: 'expansion', query: '', sets: [], categories: [], art: 'standard', rarities: [], traits: [], sort: 'recent', page: 1, pageSize: 200, size: 'medium' };
 let catalog;
 let collection = emptyLibrary();
 let activeListId = collection.lists[0].id;
@@ -603,6 +607,9 @@ function populateFilters() {
   $('#type-filter .filter-options').setAttribute('aria-label', state.game === 'pokemon' ? 'Tipi Pokémon' : 'Colori One Piece');
   syncFilters();
   $('#art-filter').value = state.art;
+  const sortOptions = catalogSortOptions(state.game);
+  if (!sortOptions.some(([value]) => value === state.sort)) state.sort = defaultCatalogSort(state.game, state.sets);
+  $('#sort').innerHTML = sortOptions.map(([value, label]) => `<option value="${value}">${label}</option>`).join('');
   $('#sort').value = state.sort;
   $('#search').value = state.query;
 }
@@ -773,7 +780,7 @@ function readRoute() {
     const canonicalSet=selectedSets[0].slice(state.game.length+1);
     if (canonicalSet!==setId) window.history.replaceState(null,'',`#catalogo/${state.game}/${encodeURIComponent(canonicalSet)}`);
   }
-  Object.assign(state, { query: '', sets: state.view !== 'illustrator' ? selectedSets : [], categories: [], rarities: [], traits: [], art: ['illustrator', 'favorites'].includes(state.view) || selectedSets.includes('onepiece:DOUBLE_PACKS') ? 'all' : 'standard', sort: selectedSets.length === 1 && selectedSets[0] === 'onepiece:P' ? 'index-desc' : 'index', page: 1 });
+  Object.assign(state, { query: '', sets: state.view !== 'illustrator' ? selectedSets : [], categories: [], rarities: [], traits: [], art: ['illustrator', 'favorites'].includes(state.view) || selectedSets.includes('onepiece:DOUBLE_PACKS') ? 'all' : 'standard', sort: defaultCatalogSort(state.game, selectedSets), page: 1 });
   populateFilters(); render();
   window.scrollTo({ top: 0 });
 }
@@ -806,6 +813,7 @@ function render() {
   $('#expansions-page').hidden = !expansions;
   $('#cards-page').hidden = expansions || directory;
   $('#filters').hidden = expansions || artist || directory || favorites;
+  $('#catalog-search').hidden = state.view !== 'catalog';
   $('.layout').classList.toggle('show-expansions', expansions || artist || directory || favorites);
   $('.app-header').classList.toggle('directory-header', expansions || artist || directory || favorites);
   syncMobileFilters();
@@ -827,7 +835,6 @@ function render() {
   state.page = Math.max(1, Math.min(state.page, pages));
   const start = (state.page - 1) * state.pageSize;
   const page = results.slice(start, start + state.pageSize);
-  $('#results-count').innerHTML = `<strong>${results.length}</strong> ${results.length === 1 ? 'carta' : 'carte'}`;
   $('#gallery').dataset.size = state.size;
   $('#gallery').innerHTML = page.map((card, index) => `${artist && (index === 0 || page[index - 1].game !== card.game) ? `<h3 class="gallery-game-heading">${esc(gameName(card.game))}</h3>` : ''}${tile(card, index)}`).join('');
   $$('[data-page-jump]').forEach(input => { input.value = state.page; input.disabled = pages < 2; input.style.width = `${Math.max(2, String(pages).length) + 1}ch`; });
@@ -850,8 +857,6 @@ function renderFilterChips() {
     }
   }
   if (state.art !== 'standard') items.push(['art', '', state.art === 'all' ? 'Tutti gli artwork' : 'Artwork alternativi']);
-  $('#filter-count').textContent = items.length ? `${items.length} ${items.length === 1 ? 'filtro attivo' : 'filtri attivi'}` : 'Nessun filtro attivo';
-  $('#filter-count').classList.toggle('active', !!items.length);
   $('#reset-filters').disabled = !hasCatalogFilters(state);
   $('#filter-chips').hidden = !items.length;
   $('#filter-chips').innerHTML = items.map(([key, value, label]) => `<button class="filter-chip" data-remove-filter="${key}" data-filter-value="${esc(value)}" aria-label="Rimuovi filtro: ${esc(label)}">${esc(label)}${icon('close')}</button>`).join('');
@@ -876,7 +881,7 @@ document.addEventListener('keydown', event => {
 
 function resetFilters() {
   if (!hasCatalogFilters(state)) return;
-  Object.assign(state, { query: '', sets: [], categories: [], art: 'standard', rarities: [], traits: [], sort: 'index', page: 1 });
+  Object.assign(state, { query: '', sets: [], categories: [], art: 'standard', rarities: [], traits: [], sort: defaultCatalogSort(state.game), page: 1 });
   populateFilters(); render();
 }
 function activeList() {
@@ -1273,7 +1278,7 @@ function initialize() {
     catch { toast('Preferiti non leggibili. Puoi ripristinare un backup.'); }
     readRoute();
   } catch (error) {
-    $('#results-count').textContent = 'Catalogo non disponibile'; $('#empty-state').hidden = false;
+    $('#cards-page').hidden = false; $('#expansions-page').hidden = true; $('#empty-state').hidden = false;
     $('#empty-state').innerHTML = '<p>Impossibile leggere il catalogo. Riapri index.html dalla cartella public di TCG Art Atlas.</p>'; console.error(error);
   }
 }

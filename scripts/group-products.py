@@ -81,6 +81,7 @@ def main():
             group['language']='en' if 'en' in group['languages'] else group['languages'][0]
             group['productCount']=len(members);group.pop('collection',None)
             if game=='onepiece' and gid.startswith('STARTER_DECKS_'):group['group']='Mazzi Starter';group['groupOrder']=3
+            if game=='onepiece' and gid=='DOUBLE_PACKS':group['group']='Altri prodotti';group['groupOrder']=6
         groups.append(group)
         for s in members:
             pid=canonical.get(s['id'],s['id']) if game=='pokemon' else s['id']
