@@ -5,7 +5,7 @@ from __future__ import annotations
 import argparse,collections,concurrent.futures,copy,hashlib,io,json,pathlib,re,shutil,threading,time
 import requests
 from zipfile import ZipFile
-from catalog_sources import read_registry,write_registry,FILE as SOURCE_FILE
+from catalog_sources import read_registry,write_registry,canonical_illustrator,FILE as SOURCE_FILE
 from datetime import date
 TODAY=date.today().isoformat()
 from PIL import Image
@@ -260,6 +260,7 @@ def prepare():
     assert set(correction['values']) <= {'number','printedNumber'}
     record.update(correction['values']);proof['printedIdentityReview']=correction
    record['name']=re.sub(r'\bex\b','EX',record['name'],flags=re.I)
+   record['illustrator']=canonical_illustrator(record['illustrator'],c)
    if PRODUCTS:
     record['setId']=pub['setId'];record['releaseDate']=source.get('released',{}).get('date') or pub.get('releaseDate')
    rows.append({'card':record,'versions':versions,'metadata':proof,'productId':pub['id']});set_rows.append(record['id'])
@@ -404,6 +405,7 @@ def apply():
  by_id={x['id']:x for x in c['cards']};added=[]
  for row in plan['rows']:
   record=copy.deepcopy(row['card']);versions=[];audit_versions=[]
+  record['illustrator']=canonical_illustrator(record['illustrator'],c)
   for v in row['versions']:
    image=path_map.get(v['image'],v['image']);info=conversion.get(v['pictureId'])
    if info:width,height=info['width'],info['height']

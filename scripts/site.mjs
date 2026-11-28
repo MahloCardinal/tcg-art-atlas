@@ -17,7 +17,9 @@ async function check(){
   const products=new Map(catalog.products.map(p=>[p.game+':'+p.id,p]));assert.equal(products.size,catalog.products.length);
   const obsolete=/\bbase[1-9]\d*\b/i;assert.ok(!obsolete.test(JSON.stringify(catalog)),'Identificatore espansione obsoleto nel catalogo');
   for(const product of products.values())assert.ok(sets.has(product.game+':'+product.setId),'Prodotto senza set unificato');
+  const artistAliases=new Map(Object.entries(catalog.illustratorAliases||{}).map(([alias,name])=>[alias.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase(),name]));
   for(const card of catalog.cards){
+    const artistName=String(card.illustrator||'').trim().replace(/\s+/g,' '),artistKey=artistName.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();assert.equal(artistAliases.get(artistKey)||artistName,artistName,'Illustratore non normalizzato: '+card.id);
     assert.ok(card.id&&!ids.has(card.id));ids.add(card.id);assert.ok(sets.has(card.game+':'+card.setId));assert.ok(card.imageWidth>0&&card.imageHeight>0);
     for(const key of ['thumbnail','assetPath','reviewNote','sourceUrl','catalogReference','printSources','imageHasSample'])assert.ok(!(key in card),'Metadato privato nel frontend: '+key);
     if(card.game==='pokemon'&&card.category==='Pokemon')assert.ok(card.types.length,'Pokemon senza tipo: '+card.id);
@@ -49,11 +51,16 @@ async function check(){
   return{catalog,app,sources};
 }
 async function test(){
-  const{catalog,app,sources}=await check();const context=createContext({URL,Intl});new Script(app).runInContext(context);
-  const api=runInContext('({bindMobileFilterToggle,catalogSortOptions,defaultCatalogSort,filterCards,cardArtworkKey,cardVariants,visibleCardResults,cardPopupVersions,selectPopupVersion,cardProductImages,cardDisplaySet,canonicalRarity,orderedTraits,orderedRarities,resolveAlias,legacyIdHash,portableList,importListContent,validateLibrary,emptyLibrary,loadCollection,assignFavoriteLists,saveFavoriteSelection,clearFavoriteList,migrateFavoriteIds,validListName,cardPrintCode,pokemonPrintTypes,catalogSetSelections,expansionTiles,groupExpansionSets,filterExpansionSets,expansionCategoryMap,formatSetName,setFullLabel,popupReleaseDateRows,printedDateLabel,cardRarities,factValue,pageNumber,listExportFilename,STORAGE_KEY})',context);
+  const{catalog,app,sources}=await check();const context=createContext({URL,Intl,TCG_ART_ATLAS_CATALOG:catalog});new Script(app).runInContext(context);
+  const api=runInContext('({canonicalIllustrator,indexIllustrators,filterIllustrators,bindMobileFilterToggle,catalogSortOptions,defaultCatalogSort,filterCards,cardArtworkKey,cardVariants,visibleCardResults,cardPopupVersions,selectPopupVersion,cardProductImages,cardDisplaySet,canonicalRarity,orderedTraits,orderedRarities,resolveAlias,legacyIdHash,portableList,importListContent,validateLibrary,emptyLibrary,loadCollection,assignFavoriteLists,saveFavoriteSelection,clearFavoriteList,migrateFavoriteIds,validListName,cardPrintCode,pokemonPrintTypes,catalogSetSelections,expansionTiles,groupExpansionSets,filterExpansionSets,expansionCategoryMap,formatSetName,setFullLabel,popupReleaseDateRows,printedDateLabel,cardRarities,factValue,pageNumber,listExportFilename,STORAGE_KEY})',context);
   const cards=catalog.cards,by=new Map(cards.map(c=>[c.id,c])),plain=value=>JSON.parse(JSON.stringify(value));
   assert.deepEqual(plain(api.catalogSortOptions('pokemon')).map(([value])=>value),['name','name-desc','recent','oldest']);assert.equal(api.defaultCatalogSort('pokemon'),'recent');assert.equal(api.defaultCatalogSort('onepiece'),'index');assert.equal(api.defaultCatalogSort('onepiece',['onepiece:P']),'index-desc');assert.ok(api.catalogSortOptions('onepiece').some(([value])=>value==='index-desc'));
   const otherProducts=api.groupExpansionSets(catalog.sets.filter(set=>set.game==='onepiece')).find(group=>group.name==='Altri prodotti');assert.ok(otherProducts.sets.some(set=>set.id==='DOUBLE_PACKS'));assert.ok(!api.groupExpansionSets(catalog.sets.filter(set=>set.game==='onepiece')).some(group=>group.name==='Double Pack'));
+
+  for(const [alias,name]of Object.entries(catalog.illustratorAliases)){assert.equal(api.canonicalIllustrator(alias),name);assert.equal(api.canonicalIllustrator(name),name);assert.ok(cards.some(card=>card.illustrator===name));}
+  const artists=api.indexIllustrators(cards);assert.equal(api.filterIllustrators(artists,'Big Mama Tagawa CR CG').length,1);assert.equal(api.filterIllustrators(artists,'SHIE').length,1);assert.equal(api.filterIllustrators(artists,'SHIE')[0].name,'SIE NANAHARA');
+  const bigMama='"Big Mama" Tagawa & CR CG gangs',oldBigMama='"Big Mama" Tagawa, CR CG gangs';assert.equal(api.filterCards(cards,{game:'pokemon',illustrator:oldBigMama}).length,9);assert.equal(api.filterCards(cards,{game:'pokemon',illustrator:bigMama}).length,9);assert.ok(artists.some(artist=>artist.name==='"Big Mama" Tagawa'));assert.ok(artists.some(artist=>artist.name==='CR CG gangs'));
+  const nanahara=artists.find(artist=>artist.name==='SIE NANAHARA');assert.ok(nanahara.games.pokemon>0&&nanahara.games.onepiece>0);
 
   const artworkImports=Object.values(sources.batches).filter(batch=>batch.artworkOnly),newArtworkIds=new Set(artworkImports.flatMap(batch=>batch.addedCardIds));
   const previousArtworks=new Set(cards.filter(card=>!newArtworkIds.has(card.id)).map(api.cardArtworkKey));

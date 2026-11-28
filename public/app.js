@@ -346,11 +346,17 @@ function filterExpansionSets(sets, filters, categories = expansionCategoryMap(se
     (!filters.language || filters.language === 'all' || (set.languages || [set.language]).includes(filters.language)) &&
     (!filters.category || filters.category === 'all' || categories.get(`${set.game}:${set.id}`) === filters.category));
 }
-const illustratorKey = name => normalize(name || '').trim().replace(/\s+/g, ' ');
+const illustratorAliases = globalThis.TCG_ART_ATLAS_CATALOG?.illustratorAliases || {};
+const illustratorAliasIndex = new Map(Object.entries(illustratorAliases).map(([alias, name]) => [normalize(alias), name]));
+function canonicalIllustrator(name) {
+  const clean = String(name || '').trim().replace(/\s+/g, ' ');
+  return illustratorAliasIndex.get(normalize(clean)) || clean;
+}
+const illustratorKey = name => normalize(canonicalIllustrator(name));
 function indexIllustrators(cards) {
   const artists = new Map();
   for (const card of cards) {
-    const name = String(card.illustrator || '').trim().replace(/\s+/g, ' ');
+    const name = canonicalIllustrator(card.illustrator);
     if (!name) continue;
     const key = illustratorKey(name);
     if (!artists.has(key)) artists.set(key, { name, games: new Map() });
@@ -358,12 +364,12 @@ function indexIllustrators(cards) {
     if (!artist.games.has(card.game)) artist.games.set(card.game, new Set());
     artist.games.get(card.game).add(cardArtworkKey(card));
   }
-  return [...artists.values()].map(artist => ({ name: artist.name, games: Object.fromEntries([...artist.games].map(([game, codes]) => [game, codes.size])) }))
+  return [...artists.values()].map(artist => ({ name: artist.name, searchNames: [artist.name, ...Object.keys(illustratorAliases).filter(alias => illustratorKey(alias) === illustratorKey(artist.name))], games: Object.fromEntries([...artist.games].map(([game, codes]) => [game, codes.size])) }))
     .sort((a, b) => a.name.localeCompare(b.name, 'it', { sensitivity: 'base' }));
 }
 function filterIllustrators(artists, query, game = 'all') {
   const words = illustratorKey(query).split(/\s+/).filter(Boolean);
-  return artists.filter(artist => (game === 'all' || artist.games[game] > 0) && words.every(word => illustratorKey(artist.name).includes(word)));
+  return artists.filter(artist => (game === 'all' || artist.games[game] > 0) && words.every(word => normalize((artist.searchNames || [artist.name]).join(' ')).includes(word)));
 }
 function groupExpansionSets(sets) {
   const groups = new Map();
@@ -771,7 +777,7 @@ function readRoute() {
   const [view, game, rawSet] = location.hash.slice(1).split('/');
   state.view = view === 'illustratore' ? 'illustrator' : view === 'illustratori' ? 'illustrators' : view === 'espansioni' ? 'expansions' : view === 'preferiti' ? 'favorites' : view === 'catalogo' ? 'catalog' : 'expansions';
   if (state.view !== 'illustrator' && ['pokemon', 'onepiece'].includes(game)) state.game = game;
-  try { state.illustrator = state.view === 'illustrator' ? decodeURIComponent(game || '') : ''; } catch { state.illustrator = ''; }
+  try { state.illustrator = state.view === 'illustrator' ? canonicalIllustrator(decodeURIComponent(game || '')) : ''; } catch { state.illustrator = ''; }
   state.artistGame = 'all';
   let setId;
   try { setId = decodeURIComponent(rawSet || ''); } catch { setId = ''; }

@@ -1,11 +1,16 @@
 """Small compressed source index for offline catalog maintenance; never shipped to the browser."""
 from pathlib import Path
 from collections import defaultdict
-import gzip,json,re
+import gzip,json,re,unicodedata
 ROOT=Path(__file__).resolve().parent.parent
 FILE=ROOT/'scripts/catalog-sources.json.gz'
 PREFIX='globalThis.TCG_ART_ATLAS_CATALOG='
 def public_catalog():return json.loads((ROOT/'public/catalog.js').read_text('utf8')[len(PREFIX):].rstrip(';\n'))
+
+def canonical_illustrator(value,catalog):
+    clean=' '.join((value or '').split())
+    def key(name):return ''.join(c for c in unicodedata.normalize('NFD',name) if not unicodedata.combining(c)).lower()
+    return next((name for alias,name in catalog.get('illustratorAliases',{}).items() if key(alias)==key(clean)),clean)
 def read_registry():
     data=json.loads(gzip.decompress(FILE.read_bytes()));c=public_catalog();refs=data['sourceSets'];cards={};groups=defaultdict(list)
     for card in c['cards']:
