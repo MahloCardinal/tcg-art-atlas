@@ -24,6 +24,7 @@ async function loadGoogleAuth() {
   const auth = sdk.getAuth(app.getApps()[0] || app.initializeApp(config));
   const provider = new sdk.GoogleAuthProvider();
   provider.setCustomParameters({prompt:'select_account'});
+  let anonymousSignIn;
   return {
     observe: callback => sdk.onAuthStateChanged(auth, callback),
     signIn: () => sdk.signInWithPopup(auth, provider),
@@ -33,7 +34,11 @@ async function loadGoogleAuth() {
       return globalThis.TCG_LIBRARIES.firestoreLibraryAdapter(store,store.getFirestore(auth.app),uid,validate);
     },
     async submitObservation(entry) {
-      if (!auth.currentUser) throw new Error('Accedi con Google per inviare un’osservazione. Il testo resta disponibile.');
+      await auth.authStateReady();
+      if (!auth.currentUser) {
+        anonymousSignIn ||= sdk.signInAnonymously(auth).finally(() => { anonymousSignIn=null; });
+        await anonymousSignIn;
+      }
       const store = await import(`${base}/firebase-firestore.js`);
       return globalThis.TCG_REVIEW_NOTES.saveObservation(store,store.getFirestore(auth.app),auth,entry);
     },
@@ -50,6 +55,8 @@ function bindGoogleAccount({menu, login, logout, name, status, onUser = () => {}
     preparation = load().then(api => {
       client = api;
       client.observe(user => {
+        // Anonymous submissions must preserve the guest favorites and login menu.
+        if (user?.isAnonymous) user=null;
         name.textContent = user?.displayName || user?.email || '';
         name.hidden = !user;
         login.hidden = !!user;

@@ -7,6 +7,7 @@
   <meta name="description" content="TCG Art Atlas — Catalogo personale di artwork Pokémon e One Piece." />
   <meta name="application-name" content="TCG Art Atlas" />
   <title>TCG Art Atlas — Catalogo carte</title>
+  <script>document.documentElement.dataset.appLoading = 'true';</script>
   <link rel="icon" href="./favicon.svg" type="image/svg+xml" sizes="any" />
   <link rel="stylesheet" href="./style.css" />
   <link rel="stylesheet" href="./layout.css" />
@@ -17,6 +18,7 @@
   <script defer src="./auth.js"></script>
 </head>
 <body>
+  <p class="app-loading" role="status">Caricamento del catalogo…</p>
   <a class="skip-link" href="#gallery">Vai alle carte</a>
   <header class="app-header directory-header"><div class="app-header-inner">
     <h1><a id="home-link" href="#catalogo/pokemon" aria-label="TCG Art Atlas — Catalogo Pokémon"><img class="site-logo" src="./logos/tcg_art_atlas_logo.webp" alt="TCG Art Atlas" width="88" height="64" /></a></h1>
@@ -55,7 +57,7 @@
         <div class="list-toolbar"><select id="favorite-list" aria-label="Lista preferiti"></select><div class="list-actions"><button id="rename-list" class="secondary-button">Rinomina</button><button id="clear-list" class="secondary-button filter-reset">Svuota</button><button id="delete-list" class="secondary-button filter-reset">Elimina</button><button class="secondary-button" data-new-list>Nuova</button></div><div class="list-transfer-actions"><label class="import-button secondary-button"><span data-icon="upload"></span>Importa<input id="import-list" type="file" accept="application/json,.json" aria-label="Importa contenuto nella lista"/></label><button id="export-list" class="secondary-button"><span data-icon="download"></span>Esporta</button></div></div>
         <div class="favorite-preference"><label class="auto-save-label"><input id="auto-save-list" type="checkbox"/><span>Inserisci automaticamente in:</span></label><select id="default-favorite-list" aria-label="Lista per il salvataggio automatico"></select></div>
       </section>
-      <header id="illustrator-heading" class="illustrator-heading" hidden><h2 id="illustrator-title"></h2><div id="illustrator-games" class="illustrator-games" role="group" aria-label="Giochi dell’illustratore"></div></header>
+      <header id="illustrator-heading" class="illustrator-heading" hidden><h2 id="illustrator-title"></h2><div class="illustrator-directory-controls"><label class="search-filter illustrator-search" for="artist-card-search"><span class="sr-only">Cerca carte per nome o espansione</span><span class="search-input"><span data-icon="search"></span><input id="artist-card-search" type="search" placeholder="Nome o espansione…" autocomplete="off"/></span></label><div class="illustrator-game-controls"><div id="illustrator-games" class="illustrator-games" role="group" aria-label="Giochi dell’illustratore"></div></div></div></header>
       <div class="catalog-toolbar" tabindex="-1">
         <label id="catalog-search" class="search-filter catalog-search" for="search"><span class="sr-only">Nome, codice o artista</span><span class="search-input"><span data-icon="search"></span><input id="search" type="search" placeholder="Cerca per nome, codice o illustratore…" autocomplete="off" /></span></label>
         <button id="mobile-filter-toggle" class="mobile-filter-toggle" hidden aria-label="Altri filtri" aria-expanded="false" aria-controls="filters"><span class="mobile-filter-label">Altri filtri</span></button>
@@ -89,6 +91,7 @@
     <div class="dialog-heading"><h2 id="clear-list-title">Svuota lista</h2><button class="icon-button" data-close="clear-list-dialog" aria-label="Chiudi svuotamento lista"><span data-icon="close"></span></button></div>
     <p id="clear-list-message"></p><div class="dialog-actions"><button class="secondary-button" data-close="clear-list-dialog">Annulla</button><button id="confirm-clear-list" class="secondary-button filter-reset">Svuota</button></div>
   </dialog>
+  <footer class="site-footer"><nav aria-label="Informazioni legali"><span>TCG Art Atlas</span><span aria-hidden="true">•</span><a href="./privacy.html">Privacy policy</a><span aria-hidden="true">•</span><a href="./termini.html">Termini d’uso</a></nav></footer>
   <div id="toast" class="toast" popover="manual" role="status" aria-live="polite"></div>
   <noscript>Abilita JavaScript per usare il catalogo.</noscript>
 </body>

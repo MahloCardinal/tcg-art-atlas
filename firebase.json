@@ -2,33 +2,57 @@
   "hosting": {
     "site": "tcg-art-atlas",
     "public": "public",
-    "ignore": ["firebase.json", "**/.*", "**/node_modules/**", "__/**"],
-    "predeploy": ["npm run build"],
+    "predeploy": [
+      "node scripts/site.mjs --check"
+    ],
     "headers": [
       {
         "source": "/",
-        "headers": [{"key": "Cache-Control", "value": "public, max-age=0, must-revalidate"}]
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=0, must-revalidate"
+          }
+        ]
       },
       {
         "source": "/@(cards|logos)/**",
-        "headers": [{"key": "Cache-Control", "value": "public, max-age=604800"}]
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=604800"
+          }
+        ]
       },
       {
-        "source": "**/*.@(html|js|css|svg)",
-        "headers": [{"key": "Cache-Control", "value": "public, max-age=0, must-revalidate"}]
+        "source": "**/*.@(html|js|css|svg|json)",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=0, must-revalidate"
+          }
+        ]
       },
       {
         "source": "**",
         "headers": [
-          {"key": "Cross-Origin-Opener-Policy", "value": "same-origin-allow-popups"},
-          {"key": "Referrer-Policy", "value": "strict-origin-when-cross-origin"},
-          {"key": "X-Content-Type-Options", "value": "nosniff"}
+          {
+            "key": "Cross-Origin-Opener-Policy",
+            "value": "same-origin-allow-popups"
+          },
+          {
+            "key": "Referrer-Policy",
+            "value": "strict-origin-when-cross-origin"
+          },
+          {
+            "key": "X-Content-Type-Options",
+            "value": "nosniff"
+          }
         ]
       }
     ]
   },
   "firestore": {
-    "rules": "firestore.rules",
-    "indexes": "firestore.indexes.json"
+    "rules": "firestore.rules"
   }
 }

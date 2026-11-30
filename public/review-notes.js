@@ -16,12 +16,12 @@
     const imagePath=image.image.slice(image.image.indexOf('cards/'));
     const id=payload.id || crypto.randomUUID();
     if (!/^[a-f0-9]{8}-(?:[a-f0-9]{4}-){3}[a-f0-9]{12}$/i.test(id)) throw new Error('Identificatore della segnalazione non valido.');
-    return {schemaVersion:1,id,status:'open',cardId:card.id,versionKey:`${card.id}:${productId}`,game:card.game,code:card.code,name:card.name,setId,productId,variantLabel:source?.name || card.variantLabel || 'Standard',language:image.language,image:imagePath,text:payload.text.trim().replace(/\r\n/g,'\n')};
+    return {schemaVersion:2,id,cardId:card.id,versionKey:`${card.id}:${productId}`,game:card.game,code:card.code,name:card.name,setId,productId,variantLabel:source?.name || card.variantLabel || 'Standard',language:image.language,image:imagePath,text:payload.text.trim().replace(/\r\n/g,'\n')};
   }
 
   async function saveObservation(sdk, database, auth, entry) {
     const uid=auth.currentUser?.uid;
-    if (!uid) throw new Error('Accedi con Google per inviare un’osservazione. Il testo resta disponibile.');
+    if (!uid) throw new Error('Sessione di invio non disponibile. Riprova: il testo resta disponibile.');
     const reference=sdk.doc(database,'cardObservations',entry.id);
     await sdk.runTransaction(database,async transaction=>{
       const existing=await transaction.get(reference);
@@ -39,8 +39,8 @@
 
   function errorMessage(error) {
     const messages={
-      'permission-denied':'Invio non autorizzato. Accedi con Google e riprova. Il testo resta disponibile.',
-      'unauthenticated':'Accedi con Google per inviare un’osservazione. Il testo resta disponibile.',
+      'permission-denied':'Invio non autorizzato. Riprova tra poco: il testo resta disponibile.',
+      'unauthenticated':'Sessione di invio scaduta. Riprova: il testo resta disponibile.',
       'unavailable':'Connessione non disponibile. Riprova: il testo resta disponibile.',
       'deadline-exceeded':'Invio non confermato. Riprova: il testo resta disponibile.',
       'aborted':'Invio non confermato. Riprova: il testo resta disponibile.',
