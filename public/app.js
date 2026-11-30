@@ -662,7 +662,6 @@ let expansionCategories = new Map();
 const collapsedExpansionGroups = new Set();
 let results = [];
 const reviewDrafts = new Map();
-let reviewFileHandle;
 let currentCardId;
 let currentCardSetId;
 let currentCardProductId;
@@ -1382,35 +1381,21 @@ document.addEventListener('submit', async event => {
   reviewDrafts.set(key,draft);
   const payload={id:draft.id,cardId:form.dataset.cardId,setId:form.dataset.productSet,productId:form.dataset.productId,language:form.dataset.language,text};
   const submit=$('button[type="submit"]',form),status=$('.observation-status',form);
-  submit.disabled=true;status.textContent='Salvataggio…';
+  if (submit.disabled) return;
+  submit.disabled=true;status.textContent='Invio…';
   try {
-    let savedLocally = false;
-    if (location.protocol==='http:' && ['localhost','127.0.0.1'].includes(location.hostname)) {
-      const response=await fetch(new URL('api/card-observations',assetBase),{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});
-      if (![404,405].includes(response.status)) {
-        const result=await response.json().catch(()=>({error:'Risposta del server non valida.'}));
-        if (!response.ok) throw new Error(result.error || 'Salvataggio non riuscito.');
-        if (result.status!=='saved' || result.id!==payload.id) throw new Error('Il server non ha confermato la scrittura in CARD_NOTES.json.');
-        savedLocally=true;
-      }
-    }
-    if (!savedLocally) {
-      if (!window.showOpenFilePicker) throw new Error('Per scrivere in CARD_NOTES.json avvia il sito con npm run dev.');
-      if (!reviewFileHandle) [reviewFileHandle]=await window.showOpenFilePicker({multiple:false,types:[{description:'CARD_NOTES.json del progetto',accept:{'application/json':['.json']}}]});
-      const file=await reviewFileHandle.getFile();
-      if (file.name!=='CARD_NOTES.json') {reviewFileHandle=undefined;throw new Error('Seleziona il file CARD_NOTES.json del progetto.');}
-      const registry=JSON.parse(await file.text());
-      const entry=globalThis.TCG_REVIEW_NOTES.createObservation(catalog,payload);
-      globalThis.TCG_REVIEW_NOTES.appendObservation(registry,entry);
-      const writable=await reviewFileHandle.createWritable();
-      await writable.write(JSON.stringify(registry,null,2)+'\n');await writable.close();
-    }
+    const entry=globalThis.TCG_REVIEW_NOTES.createObservation(catalog,payload);
+    if (!globalThis.TCG_ACCOUNT) throw new Error('Accesso non disponibile. Riprova tra poco. Il testo resta disponibile.');
+    await globalThis.TCG_ACCOUNT.submitObservation(entry);
     const unchanged=reviewDrafts.get(key)?.id===draft.id;
     if (unchanged) reviewDrafts.delete(key);
-    if (form.isConnected) { if (unchanged) $('textarea',form).value='';status.textContent='Salvato in CARD_NOTES.json.'; }
+    const currentForm=$('.card-observation-form');
+    if (currentForm?.dataset.versionKey===key && unchanged) {
+      $('textarea',currentForm).value='';
+      $('.observation-status',currentForm).textContent='Osservazione inviata. Grazie!';
+    } else if (form.isConnected) status.textContent='Osservazione inviata. Il testo modificato non è stato inviato.';
   } catch(error) {
-    if (error.name==='AbortError') status.textContent='Salvataggio annullato. Il testo resta disponibile.';
-    else status.textContent=error.message || 'Salvataggio non riuscito. Il testo resta disponibile.';
+    status.textContent=globalThis.TCG_REVIEW_NOTES.errorMessage(error);
   } finally {submit.disabled=false;}
 });
 $('#favorite-list').addEventListener('change', event => {

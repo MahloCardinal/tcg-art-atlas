@@ -32,6 +32,11 @@ async function loadGoogleAuth() {
       const store = await import(`${base}/firebase-firestore.js`);
       return globalThis.TCG_LIBRARIES.firestoreLibraryAdapter(store,store.getFirestore(auth.app),uid,validate);
     },
+    async submitObservation(entry) {
+      if (!auth.currentUser) throw new Error('Accedi con Google per inviare un’osservazione. Il testo resta disponibile.');
+      const store = await import(`${base}/firebase-firestore.js`);
+      return globalThis.TCG_REVIEW_NOTES.saveObservation(store,store.getFirestore(auth.app),auth,entry);
+    },
   };
 }
 
@@ -79,9 +84,16 @@ function bindGoogleAccount({menu, login, logout, name, status, onUser = () => {}
     catch (error) { message(authErrorMessage(error)); }
     finally { logout.disabled = false; }
   });
+  return {
+    async submitObservation(entry) {
+      await prepare();
+      if (!client) throw new Error('Accesso non disponibile. Riprova tra poco. Il testo resta disponibile.');
+      return client.submitObservation(entry);
+    },
+  };
 }
 
 if (typeof document !== 'undefined') {
   const byId = id => document.getElementById(id);
-  bindGoogleAccount({menu:byId('site-menu'),login:byId('google-login'),logout:byId('google-logout'),name:byId('account-name'),status:byId('auth-status'),onUser:(user,connect) => window.dispatchEvent(new CustomEvent('tcg-account-changed',{detail:{uid:user?.uid || null,connect}}))});
+  globalThis.TCG_ACCOUNT=bindGoogleAccount({menu:byId('site-menu'),login:byId('google-login'),logout:byId('google-logout'),name:byId('account-name'),status:byId('auth-status'),onUser:(user,connect) => window.dispatchEvent(new CustomEvent('tcg-account-changed',{detail:{uid:user?.uid || null,connect}}))});
 }

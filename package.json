@@ -11,6 +11,7 @@
     "build": "node site.mjs --check",
     "preview": "node site.mjs",
     "test": "node site.mjs --test",
+    "note:leggi": "node site.mjs --notes",
     "deploy": "firebase deploy --only hosting --project tcg-art-atlas",
     "deploy:check": "firebase deploy --only hosting,firestore --project tcg-art-atlas --dry-run --non-interactive",
     "deploy:firestore": "firebase deploy --only firestore --project tcg-art-atlas"

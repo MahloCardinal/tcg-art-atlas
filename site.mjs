@@ -5,6 +5,8 @@ import {readFile,readdir,stat,open} from 'node:fs/promises';
 import {fileURLToPath} from 'node:url';
 import {Script,createContext,runInContext} from 'node:vm';
 import assert from 'node:assert/strict';
+import {createRequire} from 'node:module';
+import {execFileSync} from 'node:child_process';
 
 const root=path.dirname(fileURLToPath(import.meta.url));
 const site=path.join(root,'public');
@@ -71,7 +73,7 @@ export async function test(data){
   data??=await check();
   const {catalog,scripts}=data;
   const context=createContext({URL,Intl,TextEncoder,TCG_ART_ATLAS_CATALOG:catalog});
-  for(const name of ['library.js','app.js'])new Script(scripts[name],{filename:name}).runInContext(context);
+  for(const name of ['library.js','review-notes.js','app.js'])new Script(scripts[name],{filename:name}).runInContext(context);
   const api=runInContext('({filterCards,portableList,importListContent,validateLibrary,emptyLibrary})',context);
   const libraries=context.TCG_LIBRARIES,plain=value=>JSON.parse(JSON.stringify(value));
   const base=catalog.cards.find(card=>card.id==='pk-BASE_SET-1');assert.ok(base);
@@ -99,7 +101,80 @@ export async function test(data){
   await store.switchAccount('user',async()=>({watch(callback){receive=callback;return()=>{};}}));receive(cloud);
   assert.deepEqual(plain(store.scope.value.lists[0].favorites),['cloud'],'Account separato dagli ospiti');
   await store.switchAccount(null);assert.deepEqual(plain(store.scope.value.lists[0].favorites),[base.id],'Ripristina i preferiti ospite');
-  console.log('Test superati: ricerca, import/export, formato preferiti, merge cloud, chunk Unicode e separazione degli account.');
+  const reviews=context.TCG_REVIEW_NOTES,product=base.productVersions[0];
+  const input={id:'11111111-2222-4333-8444-555555555555',cardId:base.id,setId:product.setId,productId:product.productId,language:product.languages[0],text:'  Verificare il tipo.\r\nGrazie!  '};
+  const entry=reviews.createObservation(catalog,input);
+  assert.equal(entry.text,'Verificare il tipo.\nGrazie!');assert.equal(entry.productId,product.productId);assert.equal(entry.status,'open');
+  for(const invalid of [{text:'  '},{text:'a'.repeat(5001)},{cardId:'missing'},{setId:'missing'},{productId:'missing'},{language:'missing'},{id:'invalid'}])assert.throws(()=>reviews.createObservation(catalog,{...input,...invalid}));
+  const auth={currentUser:{uid:'writer'}},database={},records=new Map();let writes=0;
+  const sdk={
+    doc:(database,...parts)=>parts.join('/'),serverTimestamp:()=>({serverTimestamp:true}),
+    async runTransaction(database,callback){
+      const pending=[];
+      await callback({get:async ref=>({exists:()=>records.has(ref),data:()=>records.get(ref)}),set:(ref,value)=>pending.push([ref,value])});
+      for(const [ref,value]of pending){records.set(ref,value);writes++;}
+    },
+  };
+  await assert.rejects(()=>reviews.saveObservation(sdk,database,{currentUser:null},entry),/Accedi con Google/);
+  await reviews.saveObservation(sdk,database,auth,entry);
+  await reviews.saveObservation(sdk,database,auth,entry);
+  assert.equal(writes,1,'Retry senza invii duplicati');assert.equal(records.values().next().value.authorUid,'writer');
+  assert.deepEqual(plain(records.values().next().value.createdAt),{serverTimestamp:true});
+  await assert.rejects(()=>reviews.saveObservation(sdk,database,auth,{...entry,text:'Testo diverso'}),/altro invio/);
+  await assert.rejects(()=>reviews.saveObservation({...sdk,async runTransaction(db,callback){await callback({get:async()=>{auth.currentUser={uid:'other'};return{exists:()=>false};},set(){throw new Error('Non deve scrivere');}});}},database,auth,entry),/Account cambiato/);
+  assert.match(reviews.errorMessage({code:'unavailable'}),/testo resta disponibile/);
+  let query;
+  const noteResult=await readObservations({async post(route,body){assert.ok(route.endsWith('/documents:runQuery'));query=body;return{body:[{readTime:'now'},{document:{name:'projects/p/databases/(default)/documents/cardObservations/note-2',fields:{createdAt:{timestampValue:'2026-11-30T12:00:00Z'},text:{stringValue:'Seconda'}}}},{document:{name:'projects/p/databases/(default)/documents/cardObservations/note-1',fields:{createdAt:{timestampValue:'2026-11-29T12:00:00Z'},schemaVersion:{integerValue:'1'},text:{stringValue:'Prima'}}}}]};}});
+  assert.equal(query.structuredQuery.where.fieldFilter.value.stringValue,'open');assert.equal(noteResult.count,2);assert.equal(noteResult.notes[0].id,'note-1');assert.equal(noteResult.notes[0].schemaVersion,1);
+  await readObservations({async post(route,body){assert.equal(body.structuredQuery.where,undefined);return{body:[]};}},{all:true});
+  console.log('Test superati: ricerca, preferiti, sincronizzazione, note con stampa e lingua, invio autenticato, retry, cambio account e lettura JSON.');
+}
+export function decodeFirestoreValue(value){
+  for(const key of ['stringValue','timestampValue','booleanValue'])if(key in value)return value[key];
+  if('integerValue' in value)return Number(value.integerValue);
+  if('doubleValue' in value)return value.doubleValue;
+  if('nullValue' in value)return null;
+  if(value.arrayValue)return(value.arrayValue.values||[]).map(decodeFirestoreValue);
+  if(value.mapValue)return Object.fromEntries(Object.entries(value.mapValue.fields||{}).map(([key,item])=>[key,decodeFirestoreValue(item)]));
+  throw new Error('Tipo Firestore non supportato.');
+}
+export async function readObservations(client,{all=false}={}){
+  const query={from:[{collectionId:'cardObservations'}]};
+  if(!all)query.where={fieldFilter:{field:{fieldPath:'status'},op:'EQUAL',value:{stringValue:'open'}}};
+  // Sort locally so the reader does not require a composite Firestore index.
+  const result=await client.post('/projects/tcg-art-atlas/databases/(default)/documents:runQuery',{structuredQuery:query});
+  const notes=result.body.filter(row=>row.document).map(({document})=>({
+    ...Object.fromEntries(Object.entries(document.fields||{}).map(([key,value])=>[key,decodeFirestoreValue(value)])),
+    id:document.name.split('/').at(-1),
+  }));
+  notes.sort((a,b)=>(Date.parse(a.createdAt)||0)-(Date.parse(b.createdAt)||0)||a.id.localeCompare(b.id));
+  return{project:'tcg-art-atlas',fetchedAt:new Date().toISOString(),status:all?'all':'open',count:notes.length,notes};
+}
+async function notesCommand(){
+  const require=createRequire(import.meta.url);
+  let globalModules;
+  try{globalModules=execFileSync(process.platform==='win32'?'npm.cmd':'npm',['root','--global'],{encoding:'utf8',shell:process.platform==='win32',stdio:['ignore','pipe','pipe']}).trim();}
+  catch{throw new Error('Serve Firebase CLI 15.36.0: npm install --global firebase-tools@15.36.0');}
+  const cli=path.join(globalModules,'firebase-tools');
+  let auth,requireAuth,Client;
+  try{
+    auth=require(path.join(cli,'lib/auth.js'));
+    ({requireAuth}=require(path.join(cli,'lib/requireAuth.js')));
+    ({Client}=require(path.join(cli,'lib/apiv2.js')));
+  }catch{throw new Error('Serve Firebase CLI 15.36.0: npm install --global firebase-tools@15.36.0');}
+  // Reuse the existing Firebase CLI session; credentials never enter the repository.
+  const options={project:'tcg-art-atlas',projectRoot:root,nonInteractive:true};
+  const account=auth.getProjectDefaultAccount(root);
+  if(account)auth.setActiveAccount(options,account);
+  try{
+    await requireAuth(options);
+    const client=new Client({urlPrefix:'https://firestore.googleapis.com',apiVersion:'v1',auth:true});
+    const result=await readObservations(client,{all:process.argv.includes('--all')});
+    console.log(JSON.stringify(result,null,2));
+  }catch(error){
+    if(error.status===403)throw new Error('L’account Firebase non può leggere le osservazioni. Usa un account amministrativo autorizzato con firebase login.');
+    throw new Error('Lettura delle osservazioni non riuscita. Verifica firebase login e la connessione. '+(error.message||''));
+  }
 }
 export function createServer(){
   const mime={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.webp':'image/webp','.svg':'image/svg+xml'};
@@ -116,7 +191,10 @@ export function createServer(){
   });
 }
 if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url)){
-  if(process.argv.includes('--check'))await check();
+  if(process.argv.includes('--notes')){
+    try{await notesCommand();}catch(error){console.error(error.message);process.exitCode=1;}
+  }
+  else if(process.argv.includes('--check'))await check();
   else if(process.argv.includes('--test'))await test();
   else{
     const index=process.argv.indexOf('--port'),port=Number(index>=0?process.argv[index+1]:process.env.PORT||5300),server=createServer();
