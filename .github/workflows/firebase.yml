@@ -46,7 +46,13 @@ jobs:
           workload_identity_provider: projects/1042950505907/locations/global/workloadIdentityPools/github-actions/providers/github-main
           service_account: github-firebase-deploy@tcg-art-atlas.iam.gserviceaccount.com
 
+      - name: Rimuovi le versioni precedenti
+        run: npm run hosting:pulisci
+
       - name: Pubblica Hosting e Firestore
         run: >-
           firebase deploy --only hosting,firestore --project tcg-art-atlas
           --non-interactive --message "GitHub $GITHUB_SHA"
+
+      - name: Conserva solo la versione online
+        run: npm run hosting:pulisci

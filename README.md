@@ -51,6 +51,8 @@ Le osservazioni sono dati inviati dagli utenti: usare gli ID di carta/prodotto e
 
 Ogni push su `main` avvia il workflow `.github/workflows/firebase.yml`: esegue i test e pubblica Hosting, regole e indici Firestore sul progetto `tcg-art-atlas`. L'autenticazione usa Workload Identity Federation, limitata a questo repository, al ramo `main` e al workflow di pubblicazione. Non richiede chiavi permanenti o secret Firebase su GitHub. Le esecuzioni sono visibili nella scheda Actions del repository; il sito viene aggiornato quando il workflow termina con successo.
 
+Prima di pubblicare e dopo ogni deploy riuscito, il workflow esegue `npm run hosting:pulisci`: elimina i contenuti delle versioni Hosting precedenti, mantenendo sempre le versioni servite dai canali attivi e ignorando eventuali nuovi caricamenti ancora in corso. Firebase conserva soltanto i file della versione online; la cronologia del codice resta su GitHub. I metadati storici possono restare visibili nella console. Il recupero dello spazio da parte di Firebase può richiedere fino a 24 ore.
+
 Per mantenere le versioni sincronizzate, caricare le modifiche con commit e push su GitHub. I comandi seguenti restano disponibili per verifica e pubblicazione manuale.
 
 La CLI Firebase deve essere installata e autenticata con un account autorizzato sul progetto. Su questo PC è già disponibile. Su un altro PC usare `npm install -g firebase-tools` e `firebase login`.

@@ -127,7 +127,16 @@ export async function test(data){
   const noteResult=await readObservations({async post(route,body){assert.ok(route.endsWith('/documents:runQuery'));query=body;return{body:[{readTime:'now'},{document:{name:'projects/p/databases/(default)/documents/cardObservations/note-2',fields:{createdAt:{timestampValue:'2026-11-30T12:00:00Z'},text:{stringValue:'Seconda'}}}},{document:{name:'projects/p/databases/(default)/documents/cardObservations/note-1',fields:{createdAt:{timestampValue:'2026-11-29T12:00:00Z'},schemaVersion:{integerValue:'1'},text:{stringValue:'Prima'}}}}]};}});
   assert.equal(query.structuredQuery.where.fieldFilter.value.stringValue,'open');assert.equal(noteResult.count,2);assert.equal(noteResult.notes[0].id,'note-1');assert.equal(noteResult.notes[0].schemaVersion,1);
   await readObservations({async post(route,body){assert.equal(body.structuredQuery.where,undefined);return{body:[]};}},{all:true});
-  console.log('Test superati: ricerca, preferiti, sincronizzazione, note con stampa e lingua, invio autenticato, retry, cambio account e lettura JSON.');
+  const hostingBase='projects/tcg-art-atlas/sites/tcg-art-atlas',removed=[];
+  const hostingVersions=[['old','FINALIZED','2026-11-28'],['expired','EXPIRED','2026-11-28'],['preview','FINALIZED','2026-11-28'],['live','FINALIZED','2026-11-29'],['upload','CREATED','2026-11-30']].map(([id,status,date])=>({name:hostingBase+'/versions/'+id,status,createTime:date+'T00:00:00Z'}));
+  const cleanup=await cleanupHostingVersions({
+    async get(route){return{body:route.endsWith('/channels')?{channels:[{name:hostingBase+'/channels/live',retainedReleaseCount:1,release:{version:{name:hostingBase+'/versions/live'}}},{name:hostingBase+'/channels/preview',release:{version:{name:hostingBase+'/versions/preview'}}}]}:{versions:hostingVersions}};},
+    async delete(route){removed.push(route);},
+  });
+  assert.deepEqual(removed,['/'+hostingBase+'/versions/old','/'+hostingBase+'/versions/expired'],'La pulizia protegge live, preview e nuovi caricamenti');
+  assert.equal(cleanup.liveVersion,hostingBase+'/versions/live');
+  await assert.rejects(()=>cleanupHostingVersions({async get(){return{body:{channels:[]}};},async delete(){throw new Error('Non deve eliminare');}}),/pulizia annullata/);
+  console.log('Test superati: ricerca, preferiti, sincronizzazione, note con stampa e lingua, invio autenticato, retry, cambio account, lettura JSON e pulizia sicura Hosting.');
 }
 export function decodeFirestoreValue(value){
   for(const key of ['stringValue','timestampValue','booleanValue'])if(key in value)return value[key];
@@ -150,7 +159,7 @@ export async function readObservations(client,{all=false}={}){
   notes.sort((a,b)=>(Date.parse(a.createdAt)||0)-(Date.parse(b.createdAt)||0)||a.id.localeCompare(b.id));
   return{project:'tcg-art-atlas',fetchedAt:new Date().toISOString(),status:all?'all':'open',count:notes.length,notes};
 }
-async function notesCommand(){
+async function firebaseClient(urlPrefix,apiVersion='v1'){
   const require=createRequire(import.meta.url);
   let globalModules;
   try{globalModules=execFileSync(process.platform==='win32'?'npm.cmd':'npm',['root','--global'],{encoding:'utf8',shell:process.platform==='win32',stdio:['ignore','pipe','pipe']}).trim();}
@@ -166,15 +175,49 @@ async function notesCommand(){
   const options={project:'tcg-art-atlas',projectRoot:root,nonInteractive:true};
   const account=auth.getProjectDefaultAccount(root);
   if(account)auth.setActiveAccount(options,account);
+  await requireAuth(options);
+  return new Client({urlPrefix,apiVersion,auth:true});
+}
+async function notesCommand(){
   try{
-    await requireAuth(options);
-    const client=new Client({urlPrefix:'https://firestore.googleapis.com',apiVersion:'v1',auth:true});
+    const client=await firebaseClient('https://firestore.googleapis.com');
     const result=await readObservations(client,{all:process.argv.includes('--all')});
     console.log(JSON.stringify(result,null,2));
   }catch(error){
     if(error.status===403)throw new Error('L’account Firebase non può leggere le osservazioni. Usa un account amministrativo autorizzato con firebase login.');
     throw new Error('Lettura delle osservazioni non riuscita. Verifica firebase login e la connessione. '+(error.message||''));
   }
+}
+export async function cleanupHostingVersions(client){
+  const base='/projects/tcg-art-atlas/sites/tcg-art-atlas';
+  async function list(resource,key){
+    const entries=[];let pageToken='';
+    do{const result=await client.get(base+'/'+resource,{queryParams:{pageSize:100,pageToken}});entries.push(...(result.body[key]||[]));pageToken=result.body.nextPageToken||'';}while(pageToken);
+    return entries;
+  }
+  const channels=await list('channels','channels');
+  const live=channels.find(channel=>channel.name.endsWith('/channels/live'));
+  if(!live?.release?.version?.name)throw new Error('Nessuna versione live identificabile: pulizia annullata.');
+  const versions=await list('versions','versions');
+  const active=versions.find(version=>version.name===live.release.version.name);
+  const cutoff=Date.parse(active?.createTime);
+  if(!Number.isFinite(cutoff))throw new Error('Data della versione live assente: pulizia annullata.');
+  if(live.retainedReleaseCount!==1)await client.patch(base+'/channels/live',{retainedReleaseCount:1},{queryParams:{updateMask:'retainedReleaseCount'}});
+  const deleted=[];
+  for(const version of versions){
+    if(!['CREATED','FINALIZED','EXPIRED'].includes(version.status)||!Number.isFinite(Date.parse(version.createTime))||Date.parse(version.createTime)>=cutoff)continue;
+    if(!version.name.startsWith(base.slice(1)+'/versions/'))throw new Error('Versione di un sito diverso: pulizia annullata.');
+    // Recheck all channels before each deletion; never remove a serving version.
+    const currentChannels=await list('channels','channels');
+    if(currentChannels.some(channel=>channel.release?.version?.name===version.name))continue;
+    try{await client.delete('/'+version.name);deleted.push(version.name);}
+    catch(error){if(error.status!==404)throw error;}
+  }
+  return{site:'tcg-art-atlas',liveVersion:active.name,deleted};
+}
+async function cleanupHostingCommand(){
+  const client=await firebaseClient('https://firebasehosting.googleapis.com','v1beta1');
+  console.log(JSON.stringify(await cleanupHostingVersions(client),null,2));
 }
 export function createServer(){
   const mime={'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.webp':'image/webp','.svg':'image/svg+xml'};
@@ -193,6 +236,9 @@ export function createServer(){
 if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url)){
   if(process.argv.includes('--notes')){
     try{await notesCommand();}catch(error){console.error(error.message);process.exitCode=1;}
+  }
+  else if(process.argv.includes('--hosting-cleanup')){
+    try{await cleanupHostingCommand();}catch(error){console.error(error.message);process.exitCode=1;}
   }
   else if(process.argv.includes('--check'))await check();
   else if(process.argv.includes('--test'))await test();
