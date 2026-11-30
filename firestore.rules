@@ -1,0 +1,20 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /users/{userId}/favorites/{documentId} {
+      function owner() { return request.auth != null && request.auth.uid == userId; }
+      allow read, delete: if owner();
+      allow create, update: if owner() && (
+        (documentId == 'metadata'
+          && request.resource.data.keys().hasOnly(['schemaVersion', 'count', 'revision'])
+          && request.resource.data.schemaVersion == 1
+          && request.resource.data.count is int && request.resource.data.count >= 1 && request.resource.data.count <= 250
+          && request.resource.data.revision is string && request.resource.data.revision.size() <= 40)
+        || (documentId.matches('chunk_[0-9]+')
+          && request.resource.data.keys().hasOnly(['payload', 'revision'])
+          && request.resource.data.payload is string && request.resource.data.payload.size() <= 262144
+          && request.resource.data.revision is string && request.resource.data.revision.size() <= 40)
+      );
+    }
+  }
+}

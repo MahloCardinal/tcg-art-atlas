@@ -4,34 +4,53 @@ const emptyCollection = () => ({ schemaVersion: 1, favorites: [], notes: {} });
 const emptyLibrary = () => ({ schemaVersion: 2, listOrder: 'newest-first', lists: [{ id: 'preferiti', name: 'Preferiti', favorites: [], notes: {} }], defaultListId: null });
 const normalize = (text) => String(text).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 
-const traitNames = { Grass: 'Erba', Fire: 'Fuoco', Water: 'Acqua', Lightning: 'Elettro', Psychic: 'Psico', Fighting: 'Lotta', Darkness: 'Buio', Metal: 'Acciaio', Dragon: 'Drago', Fairy: 'Folletto', Colorless: 'Incolore', Trainer: 'Addestramento', Stadium: 'Stadio', Energy: 'Energia', Red: 'Rosso', Green: 'Verde', Blue: 'Blu', Purple: 'Viola', Black: 'Nero', Yellow: 'Giallo' };
+const traitNames = { Grass: 'Erba', Fire: 'Fuoco', Water: 'Acqua', Lightning: 'Elettro', Psychic: 'Psico', Fighting: 'Lotta', Darkness: 'Buio', Metal: 'Acciaio', Dragon: 'Drago', Fairy: 'Folletto', Colorless: 'Incolore', Trainer: 'Addestramento', Stadium: 'Stadio', Energy: 'Energia', Extra: 'Extra', Unknown: 'Non indicato', Red: 'Rosso', Green: 'Verde', Blue: 'Blu', Purple: 'Viola', Black: 'Nero', Yellow: 'Giallo' };
 const categoryNames = { LEADER: 'Leader', CHARACTER: 'Personaggio', EVENT: 'Evento', STAGE: 'Stage', 'DON!!': 'DON!!' };
 const onepieceRarityNames = { C: 'Common', UC: 'Uncommon', R: 'Rare', SR: 'Super Rare', SEC: 'Secret Rare', 'SP CARD': 'Special Card', TR: 'Treasure Rare', L: 'Leader' };
 const rarityOrders = {
-  pokemon: ['Common', 'Uncommon', 'Rare', 'Holo Rare', 'Amazing Rare (A)', 'Double Rare', 'Super Rare', 'Ultra Rare', 'Prism Rare', 'LEGEND', 'Shining Rare', 'Gold Star', 'Promo', 'Unknown'],
+  pokemon: ['Common', 'Uncommon', 'Rare', 'Holo Rare', 'Amazing Rare', 'Double Rare', 'Super Rare', 'Ultra Rare', 'Prism Rare', 'LEGEND', 'Shining Rare', 'Gold Star', 'Promo', 'Unknown'],
   onepiece: ['C', 'UC', 'R', 'SR', 'SEC', 'SP CARD', 'TR', 'L', 'Promo (P)', 'DON!!'],
 };
-const pokemonRarityAliases = {'Common (C)':'Common','Uncommon (U)':'Uncommon','Rare (R)':'Rare','Double Rare (RR)':'Double Rare','Super Rare (SR)':'Super Rare','Ultra Rare (UR)':'Ultra Rare','Amazing Rare':'Amazing Rare (A)','Unknow':'Unknown'};
+const pokemonRarityAliases = {'Common (C)':'Common','Uncommon (U)':'Uncommon','Rare (R)':'Rare','Double Rare (RR)':'Double Rare','Super Rare (SR)':'Super Rare','Ultra Rare (UR)':'Ultra Rare','Unknow':'Unknown'};
 const onepieceRarityAliases = {P:'Promo (P)',PR:'Promo (P)',SP:'SP CARD'};
-const canonicalRarity = (value, game) => (game === 'pokemon' ? pokemonRarityAliases[value] : onepieceRarityAliases[value]) || value;
+const canonicalRarity = (value, game) => {
+  const name = (game === 'pokemon' ? pokemonRarityAliases[value] : onepieceRarityAliases[value]) || value;
+  return game === 'pokemon' && typeof name === 'string' ? name.replace(/\s+\([^()]+\)$/, '') : name;
+};
 const cardRarities = card => [...new Set((card.rarities || [card.rarity]).map(value => canonicalRarity(value,card.game)))];
-const traitColors = {Grass:'#8bd58b',Fire:'#ff9878',Water:'#82bfff',Lightning:'#ffe05a',Psychic:'#d9a1ec',Fighting:'#e8a17b',Darkness:'#b7a9d2',Metal:'#b9cbd5',Dragon:'#d8bd74',Fairy:'#f2accf',Colorless:'#e1e3e8',Trainer:'#b9c5de',Stadium:'#9ccdb2',Energy:'#e9d497',Unknown:'#a6adbf',Red:'#ff8585',Green:'#88d59c',Blue:'#82bfff',Purple:'#c6a2f4',Black:'#20232d',Yellow:'#ffe05a'};
+const traitColors = {Grass:'#8bd58b',Fire:'#ff9878',Water:'#82bfff',Lightning:'#ffe05a',Psychic:'#d9a1ec',Fighting:'#e8a17b',Darkness:'#b7a9d2',Metal:'#b9cbd5',Dragon:'#d8bd74',Fairy:'#f2accf',Colorless:'#e1e3e8',Trainer:'#b9c5de',Stadium:'#9ccdb2',Energy:'#e9d497',Extra:'#c7b9e9',Unknown:'#a6adbf',Red:'#ff8585',Green:'#88d59c',Blue:'#82bfff',Purple:'#c6a2f4',Black:'#b7bdc9',Yellow:'#ffe05a'};
 function orderedTraits(values, game) {
-  const last = game === 'pokemon' ? ['Trainer','Stadium','Energy','Unknown'] : ['Unknown'];
+  const last = game === 'pokemon' ? ['Trainer','Stadium','Energy','Extra','Unknown'] : ['Unknown'];
   const rank = value => last.includes(value) ? last.indexOf(value) + 1 : 0;
   return [...new Set(values.filter(value => value && value !== 'DON!!'))].sort((a,b) => rank(a)-rank(b) || (traitNames[a] || a).localeCompare(traitNames[b] || b,'it'));
 }
 function hasCatalogFilters(filters) {
-  return !!(filters.query?.trim() || ['sets','categories','rarities','traits'].some(key=>filters[key]?.length) || (filters.art && filters.art !== 'standard'));
+  return !!(filters.query?.trim() || ['sets','categories','rarities','traits'].some(key=>filters[key]?.length) || (filters.game === 'onepiece' && filters.art && filters.art !== 'standard'));
 }
 function catalogSortOptions(game) {
-  return [...(game === 'onepiece' ? [['index','Numero crescente'],['index-desc','Numero decrescente']] : []), ['name','Nome A–Z'],['name-desc','Nome Z–A'],['recent','Uscita più recente'],['oldest','Uscita meno recente']];
+  return [['recent','Uscita più recente'],['oldest','Uscita meno recente'],...(game === 'onepiece' ? [['index','Numero crescente'],['index-desc','Numero decrescente']] : []),['name','Nome A–Z'],['name-desc','Nome Z–A']];
 }
-const defaultCatalogSort = (game, sets = []) => game === 'pokemon' ? 'recent' : sets.length === 1 && sets[0] === 'onepiece:P' ? 'index-desc' : 'index';
+const defaultCatalogSort = () => 'recent';
+const defaultCatalogFilters = game => ({query:'',sets:[],categories:[],rarities:[],traits:[],art:game === 'onepiece' ? 'standard' : 'all',sort:defaultCatalogSort(game),page:1});
+const defaultExpansionFilters = game => ({expansionQuery:'',expansionLanguage:game === 'onepiece' ? 'all' : 'en',expansionCategory:game === 'onepiece' ? 'all' : 'expansion'});
+function rememberViewFilters(memory, state) {
+  if (state.view === 'illustrator') { memory.set(`illustrator:${illustratorKey(state.illustrator)}`, {artistGame:state.artistGame,page:state.page}); return; }
+  const defaults = state.view === 'catalog' ? defaultCatalogFilters(state.game) : state.view === 'expansions' ? defaultExpansionFilters(state.game) : null;
+  if (defaults) memory.set(`${state.view}:${state.game}`, Object.fromEntries(Object.keys(defaults).map(key => [key, Array.isArray(state[key]) ? [...state[key]] : state[key]])));
+}
+function restoredViewFilters(memory, view, game, selectedSets, illustrator = '') {
+  const defaults = view === 'expansions' ? defaultExpansionFilters(game) : defaultCatalogFilters(game);
+  const restored = {...defaults, ...memory.get(`${view}:${game}`)};
+  if (view === 'catalog' && selectedSets !== undefined && selectedSets.join('|') !== restored.sets.join('|')) Object.assign(restored, {sets:selectedSets, page:1, ...(selectedSets.includes('onepiece:DOUBLE_PACKS') ? {art:'all'} : {}), sort:defaultCatalogSort(game,selectedSets)});
+  if (view === 'illustrator' || view === 'favorites') restored.art = 'all';
+  if (view === 'illustrator') Object.assign(restored,{artistGame:'all'},memory.get(`illustrator:${illustratorKey(illustrator)}`));
+  return restored;
+}
 function hasExpansionFilters(filters) {
-  return !!(filters.expansionQuery?.trim() || filters.expansionLanguage !== 'en' || filters.expansionCategory !== 'expansion');
+  const defaults = defaultExpansionFilters(filters.game);
+  return !!(filters.expansionQuery?.trim() || filters.expansionLanguage !== defaults.expansionLanguage || filters.expansionCategory !== defaults.expansionCategory);
 }
-const validListName = name => typeof name === 'string' && /^[\p{L}\p{N}_.,-]{1,15}$/u.test(name);
+const validListName = name => typeof name === 'string' && !!name.trim() && /^[\p{L}\p{N} _.,-]{1,15}$/u.test(name);
 function cardExportCode(card) {
   return card.game === 'pokemon' ? (Object.hasOwn(card,'printedNumber') ? card.printedNumber || null : card.number || card.code) : card.code;
 }
@@ -74,26 +93,64 @@ function listExportFilename(name) {
   return String(name).trim().replace(/[<>:"/\\|?*\u0000-\u001f]/g, '_') + '_TCGArtAtlas.json';
 }
 
-function bindMobileFilterToggle(button, {isMobile, isOpen, toggle}) {
-  let openedOnPointer = false;
-  button.addEventListener('pointerdown', event => {
-    openedOnPointer = false;
-    if (!isMobile() || !event.isPrimary || event.button !== 0 || event.pointerType === 'mouse' || isOpen()) return;
-    event.preventDefault();
-    event.stopPropagation();
-    // Capture the opening gesture while the button moves; consume its following click.
-    button.setPointerCapture(event.pointerId);
-    openedOnPointer = true;
-    toggle(false);
-  });
-  button.addEventListener('pointercancel', () => { openedOnPointer = false; });
+function bindMobileFilterToggle(button, {toggle}) {
   button.addEventListener('click', event => {
-    event.preventDefault();
-    event.stopPropagation();
-    if (openedOnPointer && event.detail !== 0) { openedOnPointer = false; return; }
-    openedOnPointer = false;
-    // Closing waits for click: the button stays above the cards until the finger lifts.
+    event.preventDefault(); event.stopPropagation();
     toggle(event.detail === 0);
+  });
+}
+function bindOutsideMenuDismiss(menu, root) {
+  let pointer, consumeClick = false;
+  const block = event => { event.preventDefault(); event.stopImmediatePropagation(); };
+  root.addEventListener('pointerdown', event => {
+    consumeClick = false;
+    if (!menu.open || menu.contains(event.target)) return;
+    pointer = event.pointerId;
+    consumeClick = true;
+    block(event);
+  }, true);
+  root.addEventListener('pointerup', event => {
+    if (pointer !== event.pointerId) return;
+    pointer = undefined;
+    block(event);
+    menu.open = false;
+  }, true);
+  root.addEventListener('pointercancel', () => { pointer = undefined; consumeClick = false; }, true);
+  root.addEventListener('click', event => {
+    if (!consumeClick && (!menu.open || menu.contains(event.target))) return;
+    consumeClick = false;
+    block(event);
+    menu.open = false;
+  }, true);
+}
+function bindBackToTop(button, {activate, position, stopMomentum, hold = setTimeout, clearHold = clearTimeout}) {
+  let pointer, startX, offset, timer, dragging = false, suppressClick = false;
+  const finish = () => { clearHold(timer); pointer = undefined; dragging = false; button.classList.remove('dragging'); };
+  button.addEventListener('pointerdown', event => {
+    if (!event.isPrimary || event.button !== 0) return;
+    suppressClick = false; dragging = false; pointer = event.pointerId; startX = event.clientX;
+    offset = event.clientX - (button.getBoundingClientRect().left + button.offsetWidth / 2);
+    if (event.pointerType !== 'mouse') { event.preventDefault(); stopMomentum(); }
+    button.setPointerCapture(event.pointerId);
+    timer = hold(() => { dragging = true; suppressClick = true; button.classList.add('dragging'); }, 260);
+  });
+  button.addEventListener('pointermove', event => {
+    if (pointer !== event.pointerId) return;
+    if (!dragging && Math.abs(event.clientX - startX) > 6) { clearHold(timer); dragging = true; suppressClick = true; button.classList.add('dragging'); }
+    if (dragging) position(event.clientX - offset);
+  });
+  button.addEventListener('pointerup', event => {
+    if (pointer !== event.pointerId) return;
+    const touchTap = event.pointerType !== 'mouse' && !dragging;
+    finish();
+    if (touchTap) { event.preventDefault(); suppressClick = true; activate(); }
+  });
+  button.addEventListener('pointercancel', () => { suppressClick = true; finish(); });
+  button.addEventListener('lostpointercapture', finish);
+  button.addEventListener('click', event => {
+    event.preventDefault(); event.stopPropagation();
+    if (suppressClick && event.detail !== 0) { suppressClick = false; return; }
+    suppressClick = false; activate();
   });
 }
 
@@ -101,24 +158,24 @@ function filterCards(cards, filters, favorites = []) {
   const query = normalize(filters.query || '').trim().split(/\s+/).filter(Boolean);
   const favoriteSet = favorites instanceof Set ? favorites : new Set(favorites);
   const selectedRarities = (filters.rarities ?? filters.rarity)?.map?.(value=>canonicalRarity(value,filters.game)) || canonicalRarity(filters.rarities ?? filters.rarity,filters.game);
-  const standardCodes = new Set(cards.filter(card => !card.isAlternative && matchesAny(selectedRarities,cardRarities(card)) && (card.game !== 'onepiece' || matchesAny(filters.sets ?? filters.set, (card.setIds || [card.setId]).map(set => `${card.game}:${set}`)))).map(card => `${card.game}:${card.code}`));
+  const standardCodes = new Set(cards.filter(card => card.game === 'onepiece' && !card.isAlternative && matchesAny(selectedRarities,cardRarities(card)) && (card.game !== 'onepiece' || matchesAny(filters.sets ?? filters.set, (card.setIds || [card.setId]).map(set => `${card.game}:${set}`)))).map(card => `${card.game}:${card.code}`));
   const result = cards.filter(card =>
     (filters.game === 'all' || card.game === filters.game) &&
     (!filters.illustrator || illustratorKey(card.illustrator) === illustratorKey(filters.illustrator)) &&
     matchesAny(filters.categories, [card.category]) &&
     matchesAny(filters.sets ?? filters.set, (card.setIds || [card.setId]).map(set => `${card.game}:${set}`)) &&
-    (!filters.art || filters.art === 'all' || card.isAlternative === (filters.art === 'alternative') || (filters.art === 'standard' && !standardCodes.has(`${card.game}:${card.code}`))) &&
+    (card.game === 'pokemon' || !filters.art || filters.art === 'all' || card.isAlternative === (filters.art === 'alternative') || (filters.art === 'standard' && !standardCodes.has(`${card.game}:${card.code}`))) &&
     matchesAny(selectedRarities, cardRarities(card)) &&
     matchesAny(filters.traits, cardTraits(card)) &&
     (!filters.onlyFavorites || favoriteSet.has(card.id)) &&
     query.every(word => cardSearchText(card).includes(word))
   );
   if (filters.sort === 'index' && filters.game === 'onepiece' && filters.sets?.length === 1) {
-    result.sort((a, b) => a.code.localeCompare(b.code, 'en', {numeric:true}) || Number(a.isAlternative) - Number(b.isAlternative));
+    result.sort((a, b) => a.code.localeCompare(b.code, 'en', {numeric:true}) || Number(a.game === 'onepiece' && a.isAlternative) - Number(b.game === 'onepiece' && b.isAlternative));
   }
   if (filters.sort === 'index-desc') result.sort((a, b) => {
     const number = card => String(card.game === 'onepiece' ? card.code : card.printedNumber || card.number || card.code);
-    return number(b).localeCompare(number(a), 'en', {numeric:true}) || b.code.localeCompare(a.code, 'en', {numeric:true}) || Number(a.isAlternative) - Number(b.isAlternative);
+    return number(b).localeCompare(number(a), 'en', {numeric:true}) || b.code.localeCompare(a.code, 'en', {numeric:true}) || Number(a.game === 'onepiece' && a.isAlternative) - Number(b.game === 'onepiece' && b.isAlternative);
   });
   if (filters.sort === 'name-desc') result.sort((a, b) => b.name.localeCompare(a.name, 'it') || a.id.localeCompare(b.id));
   if (filters.sort === 'name') result.sort((a, b) => a.name.localeCompare(b.name, 'it') || a.id.localeCompare(b.id));
@@ -138,24 +195,36 @@ function groupCardResults(cards) {
   for (const card of cards) {
     const key = cardArtworkKey(card);
     const previous = groups.get(key);
-    if (!previous || (previous.isAlternative && !card.isAlternative)) groups.set(key, card);
+    if (!previous || (card.game === 'onepiece' && previous.isAlternative && !card.isAlternative)) groups.set(key, card);
   }
   return [...groups.values()];
 }
 function visibleCardResults(cards, art = 'standard') {
   if (art === 'standard') return groupCardResults(cards);
-  const illustrations = new Set();
-  return cards.filter(card => {
-    if (card.game !== 'pokemon' || !card.artworkGroup) return true;
-    const key = cardArtworkKey(card);
-    if (illustrations.has(key)) return false;
-    illustrations.add(key);
-    return true;
-  });
+  const translations = new Map(), translationKeys = new Map();
+  for (const card of cards) {
+    if (card.game !== 'onepiece' || !card.imageVersions || card.imageVersions.length < 2) continue;
+    const signature = JSON.stringify([card.code,(card.productVersions || []).map(product=>product.productId).sort(),card.imageVersions.map(image=>`${image.language}:${image.image}`).sort()]);
+    if (!translations.has(signature)) translations.set(signature,[]);
+    translations.get(signature).push(card);
+  }
+  for (const [signature,prints] of translations) {
+    if (prints.length < 2 || new Set(prints.map(card=>card.imageLanguage)).size !== prints.length) continue;
+    for (const card of prints) translationKeys.set(card.id,`translation:${signature}`);
+  }
+  const illustrations = new Map();
+  for (const card of cards) {
+    // Shared scans and verified translations have one tile; popup editions remain intact.
+    const translation = translationKeys.get(card.id);
+    const key = card.game === 'pokemon' ? cardArtworkKey(card) : translation || `onepiece:${card.code}:${card.image}`;
+    const previous = illustrations.get(key);
+    if (!previous || (translation && previous.imageLanguage !== 'en' && card.imageLanguage === 'en')) illustrations.set(key,card);
+  }
+  return [...illustrations.values()];
 }
 function cardVariants(cards, card) {
   return cards.filter(other => cardArtworkKey(other) === cardArtworkKey(card))
-    .sort((a, b) => Number(a.isAlternative) - Number(b.isAlternative) || (a.releaseDate || '').localeCompare(b.releaseDate || '') || a.id.localeCompare(b.id));
+    .sort((a, b) => Number(a.game === 'onepiece' && a.isAlternative) - Number(b.game === 'onepiece' && b.isAlternative) || (a.releaseDate || '').localeCompare(b.releaseDate || '') || a.id.localeCompare(b.id));
 }
 // A scan can be reused by several products without hiding those product editions.
 function cardProductImages(card, setId) {
@@ -240,8 +309,8 @@ function legacyIdHash(value) {
   for (const char of value) {a=Math.imul(a^char.codePointAt(0),16777619);b=Math.imul(b^char.codePointAt(0),3266489917);}
   return '~'+(a>>>0).toString(16).padStart(8,'0')+(b>>>0).toString(16).padStart(8,'0');
 }
-function indexFavorites(cards, favorites, aliases = {}) {
-  const ids = new Set(favorites.map(id => resolveAlias(id, aliases)));
+function indexFavorites(cards, favorites) {
+  const ids = new Set(favorites);
   return { ids, known: ids.size ? cards.filter(card => ids.has(card.id)) : [] };
 }
 function setDisplayLabels(sets) {
@@ -322,10 +391,11 @@ const expansionCategoryNames = {
   'world-deck': 'Mazzi World Championships', 'trainer-kit': 'Trainer Kit',
   box: 'Collezioni e Box', promo: 'Carte promozionali e premi', collaboration: 'Collaborazioni', energy: 'Energie', other: 'Altro',
 };
+const onepieceExpansionCategoryNames = {expansion:'Espansioni classiche',extra:'Extra Booster',premium:'Premium Booster',deck:'Mazzi Starter',promo:'Promo',other:'Altri prodotti'};
 function expansionCategoryMap(sets) {
   const counts = new Map();
   for (const set of sets) counts.set(set.category || 'other', (counts.get(set.category || 'other') || 0) + 1);
-  return new Map(sets.map(set => [`${set.game}:${set.id}`, (counts.get(set.category || 'other') || 0) > 2 ? set.category || 'other' : 'other']));
+  return new Map(sets.map(set => [`${set.game}:${set.id}`, set.game === 'onepiece' ? ({'Espansioni classiche':'expansion','Extra Booster':'extra','Premium Booster':'premium','Mazzi Starter':'deck','Promo':'promo'}[set.group] || 'other') : (counts.get(set.category || 'other') || 0) > 2 ? set.category || 'other' : 'other']));
 }
 // A directory shortcut selects the real products; inventories remain separate.
 function expansionTiles(sets) {
@@ -348,9 +418,20 @@ function filterExpansionSets(sets, filters, categories = expansionCategoryMap(se
 }
 const illustratorAliases = globalThis.TCG_ART_ATLAS_CATALOG?.illustratorAliases || {};
 const illustratorAliasIndex = new Map(Object.entries(illustratorAliases).map(([alias, name]) => [normalize(alias), name]));
+function formatIllustratorName(name) {
+  const brands = new Set(['ONE PIECE TREASURE CRUISE','TOMATO MARKET']);
+  const acronyms = new Set(['CG','CR','BN','TCG','TV','USA','UK','JP']);
+  return String(name || '').trim().replace(/\s+/g, ' ').split(/(\s*[&,+]\s*)/).map(part => {
+    const credit = part.trim();
+    if (credit === credit.toUpperCase() && /\p{L}/u.test(credit) && /\s/.test(credit) && !brands.has(credit)) {
+      return part.replace(/\p{L}+/gu, word => acronyms.has(word) ? word : word.toLowerCase());
+    }
+    return part;
+  }).join('').replace(/(^|[^\p{L}])\p{Ll}/gu, word => word.toUpperCase());
+}
 function canonicalIllustrator(name) {
   const clean = String(name || '').trim().replace(/\s+/g, ' ');
-  return illustratorAliasIndex.get(normalize(clean)) || clean;
+  return formatIllustratorName(illustratorAliasIndex.get(normalize(clean)) || clean);
 }
 const illustratorKey = name => normalize(canonicalIllustrator(name));
 function indexIllustrators(cards) {
@@ -382,25 +463,25 @@ function groupExpansionSets(sets) {
     .sort((a, b) => Math.min(...a.sets.map(set => set.groupOrder ?? 999)) - Math.min(...b.sets.map(set => set.groupOrder ?? 999)));
 }
 
-function portableList(list, cards, aliases = {}) {
+function portableList(list, cards) {
   const byId = new Map(cards.map(card=>[card.id,card]));
-  const ids = [...new Set(list.favorites.map(id=>resolveAlias(id,aliases)))];
+  const ids = [...new Set(list.favorites)];
   return {name:list.name,cards:ids.map(id=>({code:byId.has(id) ? cardExportCode(byId.get(id)) : null,variant:id}))};
 }
-function portableContent(value, cards, aliases = {}) {
+function portableContent(value, cards) {
   if (!value || typeof value.name !== 'string' || !value.name.trim() || value.name.length>80 || !Array.isArray(value.cards) || value.cards.length>50000) throw new Error('JSON della lista non valido.');
   const byId = new Map(cards.map(card=>[card.id,card]));
   const favorites = value.cards.map(entry=>{
     if (!entry || typeof entry !== 'object' || (entry.code!==null && (typeof entry.code!=='string' || !entry.code || entry.code.length>200))) throw new Error('Codice carta non valido.');
     if (entry.variant !== undefined) {
       if (typeof entry.variant !== 'string' || !entry.variant || entry.variant.length>200) throw new Error('Variante non valida.');
-      const id=resolveAlias(entry.variant,aliases),card=byId.get(id);
-      if (card && entry.code!==null && ![card.code,...(card.codes || []),cardExportCode(card)].includes(entry.code) && byId.get(resolveAlias(entry.code,aliases))?.code!==card.code) throw new Error('Codice e variante non corrispondono.');
+      const id=entry.variant,card=byId.get(id);
+      if (card && entry.code!==null && ![card.code,...(card.codes || []),cardExportCode(card)].includes(entry.code)) throw new Error('Codice e variante non corrispondono.');
       return id;
     }
     const matches=cards.filter(card=>entry.code!==null && [card.code,...(card.codes || []),cardExportCode(card)].includes(entry.code));
     if (!matches.length || new Set(matches.map(card=>`${card.game}:${card.code}`)).size>1) throw new Error('Codice mancante o ambiguo: '+entry.code);
-    return (matches.find(card=>!card.isAlternative) || matches[0]).id;
+    return (matches.find(card=>card.game === 'onepiece' && !card.isAlternative) || matches[0]).id;
   });
   return {schemaVersion:1,favorites:[...new Set(favorites)],notes:{}};
 }
@@ -442,8 +523,8 @@ function validateLibrary(value) {
 function listContent(list) {
   return validateCollection({ schemaVersion: 1, favorites: list.favorites, notes: list.notes });
 }
-function importListContent(library, listId, value, cards = [], aliases = {}) {
-  const incoming = Array.isArray(value?.cards) ? portableContent(value,cards,aliases) : validateCollection(value);
+function importListContent(library, listId, value, cards = []) {
+  const incoming = Array.isArray(value?.cards) ? portableContent(value,cards) : validateCollection(value);
   if (!library.lists.some(list => list.id === listId)) throw new Error('La lista scelta non è più disponibile.');
   return { ...library, lists: library.lists.map(list => {
     if (list.id !== listId) return list;
@@ -451,18 +532,18 @@ function importListContent(library, listId, value, cards = [], aliases = {}) {
     return { ...list, favorites: merged.favorites, notes: merged.notes };
   }) };
 }
-function assignFavoriteLists(library, cardId, listIds, aliases = {}) {
+function assignFavoriteLists(library, cardId, listIds) {
   const selected = new Set(listIds);
-  const id = resolveAlias(cardId, aliases);
+  const id = cardId;
   return { ...library, lists: library.lists.map(list => {
-    const exists = list.favorites.some(value => resolveAlias(value, aliases) === id);
-    const favorites = selected.has(list.id) ? exists ? list.favorites : [...list.favorites, id] : list.favorites.filter(value => resolveAlias(value, aliases) !== id);
+    const exists = list.favorites.includes(id);
+    const favorites = selected.has(list.id) ? exists ? list.favorites : [...list.favorites, id] : list.favorites.filter(value => value !== id);
     return { ...list, favorites };
   }) };
 }
-function saveFavoriteSelection(library, cardId, listIds, aliases = {}) {
+function saveFavoriteSelection(library, cardId, listIds) {
   if (!cardId || !listIds.length || listIds.some(id=>!library.lists.some(list=>list.id===id))) throw new Error('Seleziona almeno una lista.');
-  return assignFavoriteLists(library, cardId, listIds, aliases);
+  return assignFavoriteLists(library, cardId, listIds);
 }
 function clearFavoriteList(library, listId) {
   if (!library.lists.some(list=>list.id===listId)) throw new Error('Lista non disponibile.');
@@ -474,10 +555,72 @@ function loadCollection(storage) {
   const value = current || legacy ? JSON.parse(current || legacy) : null;
   return { collection: value ? validateLibrary(value) : emptyLibrary(), needsMigration: !!value && (!current || value.schemaVersion === 1 || value.listOrder !== 'newest-first') };
 }
-function migrateFavoriteIds(library, aliases) {
-  return {...library,lists:library.lists.map(list=>({...list,favorites:[...new Set(list.favorites.map(id=>resolveAlias(id,aliases)))],notes:Object.fromEntries(Object.entries(list.notes).map(([id,note])=>[resolveAlias(id,aliases),note]))}))};
+
+
+function trackImageLoading(image, complete = () => {}) {
+  image.classList?.remove('image-error');
+  image.classList?.add('image-pending');
+  const stop = () => {
+    image.removeEventListener('load', finish);
+    image.removeEventListener('error', finish);
+  };
+  const finish = event => {
+    stop();
+    image.classList?.remove('image-pending');
+    if (event?.type === 'error') image.classList?.add('image-error');
+    complete();
+  };
+  image.addEventListener('load', finish);
+  image.addEventListener('error', finish);
+  if (image.complete && image.getAttribute?.('src')) finish({type:image.naturalWidth ? 'load' : 'error'});
+  return stop;
 }
 
+function loadVisibleImages(root, {Observer = globalThis.IntersectionObserver, concurrency = 6} = {}) {
+  const images = [...root.querySelectorAll('img[data-src], image[data-src]')];
+  const targetFor = image => image.ownerSVGElement || image;
+  const targets = new Map(images.map(image => [targetFor(image), image]));
+  const load = image => {
+    if (image.ownerSVGElement) image.setAttribute('href', image.dataset.src);
+    else image.src = image.dataset.src;
+    image.removeAttribute('data-src');
+  };
+  if (!Observer) {
+    const stops = images.map(image => { const stop = trackImageLoading(image); load(image); return stop; });
+    return () => stops.forEach(stop => stop());
+  }
+  const waiting = new Set(), active = new Map();
+  let stopped = false;
+  const pump = () => {
+    while (!stopped && active.size < concurrency && waiting.size) {
+      const image = waiting.values().next().value;
+      waiting.delete(image);
+      const stop = trackImageLoading(image, () => {
+        active.delete(image);
+        pump();
+      });
+      active.set(image, stop);
+      observer.unobserve(targetFor(image));
+      load(image);
+    }
+  };
+  const observer = new Observer(entries => {
+    for (const entry of entries) {
+      const image = targets.get(entry.target);
+      if (entry.isIntersecting) waiting.add(image);
+      else waiting.delete(image);
+    }
+    pump();
+  }, {rootMargin:'150px'});
+  images.forEach(image => observer.observe(targetFor(image)));
+  return () => {
+    stopped = true;
+    observer.disconnect();
+    waiting.clear();
+    for (const stop of active.values()) stop();
+    active.clear();
+  };
+}
 
 function startApp(catalogData, assetBase) {
 const $ = (selector, root = document) => root.querySelector(selector);
@@ -503,9 +646,12 @@ const shapes = {
 const icon = name => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${shapes[name] || shapes.cards}</svg>`;
 $$('[data-icon]').forEach(el => { el.innerHTML = icon(el.dataset.icon); });
 
-const state = { game: 'pokemon', view: 'expansions', illustrator: '', artistGame: 'all', artistQuery: '', artistFilter: 'pokemon', expansionQuery: '', expansionLanguage: 'en', expansionCategory: 'expansion', query: '', sets: [], categories: [], art: 'standard', rarities: [], traits: [], sort: 'recent', page: 1, pageSize: 200, size: 'medium' };
+const state = { game: 'pokemon', view: 'catalog', illustrator: '', artistGame: 'all', artistQuery: '', artistFilter: 'pokemon', expansionQuery: '', expansionLanguage: 'en', expansionCategory: 'expansion', query: '', sets: [], categories: [], art: 'all', rarities: [], traits: [], sort: 'recent', page: 1, pageSize: 100, size: 'medium' };
+const viewFilterMemory = new Map();
 let catalog;
+let stopGalleryImages = () => {}, stopVariantImages = () => {}, stopExpansionImages = () => {}, stopFullscreenImage = () => {};
 let collection = emptyLibrary();
+let libraryStore, libraryLoading = false;
 let activeListId = collection.lists[0].id;
 let pendingFavoriteId;
 let pendingListAction;
@@ -527,12 +673,7 @@ let storageAvailable = true;
 const imageLanguages = new Map();
 const backTop = $('#back-to-top');
 let backTopPosition = .5;
-let backTopHold;
-let backTopDragging = false;
-let backTopSuppressClick = false;
-let backTopOffset = 0;
-let backTopPointer;
-let backTopStartX = 0;
+
 function positionBackTop(clientX) {
   const box = $('.catalog').getBoundingClientRect();
   const half = backTop.offsetWidth / 2;
@@ -542,35 +683,10 @@ function positionBackTop(clientX) {
   if (right > left) backTopPosition = (x - left) / (right - left);
   backTop.style.left = `${x}px`;
 }
-backTop.addEventListener('pointerdown', event => {
-  if (!event.isPrimary || event.button !== 0) return;
-  backTopSuppressClick = false;
-  backTopPointer = event.pointerId;
-  backTopStartX = event.clientX;
-  backTopOffset = event.clientX - (backTop.getBoundingClientRect().left + backTop.offsetWidth / 2);
-  backTop.setPointerCapture(event.pointerId);
-  backTopHold = setTimeout(() => {
-    backTopDragging = true;
-    backTopSuppressClick = true;
-    backTop.classList.add('dragging');
-  }, 260);
-});
-backTop.addEventListener('pointermove', event => {
-  if (backTopPointer !== event.pointerId) return;
-  if (!backTopDragging && Math.abs(event.clientX - backTopStartX) > 6) {
-    clearTimeout(backTopHold);
-    backTopDragging = true;
-    backTopSuppressClick = true;
-    backTop.classList.add('dragging');
-  }
-  if (backTopDragging) positionBackTop(event.clientX - backTopOffset);
-});
-for (const type of ['pointerup', 'pointercancel', 'lostpointercapture']) backTop.addEventListener(type, () => {
-  clearTimeout(backTopHold);
-  backTopDragging = false;
-  backTopPointer = undefined;
-  backTop.classList.remove('dragging');
-});
+function returnToTop() {
+  window.scrollTo({top:0,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'});
+}
+bindBackToTop(backTop, {activate:returnToTop, position:positionBackTop, stopMomentum:()=>window.scrollTo({top:window.scrollY,behavior:'instant'})});
 window.addEventListener('resize', () => { if (!backTop.hidden) positionBackTop(); });
 const languageName = code => ({ en: 'Inglese', ja: 'Giapponese', it: 'Italiano', de: 'Tedesco', fr: 'Francese', es: 'Spagnolo', pt: 'Portoghese', ko: 'Coreano', pl: 'Polacco', nl: 'Olandese', 'zh-hant': 'Cinese tradizionale', und: 'N.D.' }[code] || code.toUpperCase());
 const gameName = value => value === 'pokemon' ? 'Pokémon' : 'One Piece';
@@ -590,8 +706,7 @@ function toast(message) {
   toastTimer = setTimeout(() => { $('#toast').classList.remove('visible'); $('#toast').hidePopover?.(); }, 4500);
 }
 function persist() {
-  collection=migrateFavoriteIds(collection,catalog?.aliases || {});
-  try { localStorage.setItem(STORAGE_KEY, JSON.stringify(collection)); storageAvailable = true; }
+  try { if (libraryStore) libraryStore.save(collection); else localStorage.setItem(STORAGE_KEY, JSON.stringify(collection)); storageAvailable = true; }
   catch { storageAvailable = false; toast('Salvataggio non disponibile. Esporta un backup prima di chiudere.'); }
 }
 function populateFilters() {
@@ -612,6 +727,7 @@ function populateFilters() {
   $('#category-filter').hidden = state.game !== 'onepiece';
   $('#type-filter .filter-options').setAttribute('aria-label', state.game === 'pokemon' ? 'Tipi Pokémon' : 'Colori One Piece');
   syncFilters();
+  $('#art-filter').closest('label').hidden = state.game === 'pokemon';
   $('#art-filter').value = state.art;
   const sortOptions = catalogSortOptions(state.game);
   if (!sortOptions.some(([value]) => value === state.sort)) state.sort = defaultCatalogSort(state.game, state.sets);
@@ -631,9 +747,89 @@ function syncFilters() {
   }
 }
 const mobileFilterMedia = window.matchMedia('(max-width: 700px)');
+const headerNavigation = $('.view-tabs'), headerAccount = $('.account-menu');
+function syncHeaderLayout() {
+  const menu = $('#site-menu');
+  $('.page-size-label span').textContent = mobileFilterMedia.matches ? 'Mostra' : 'Carte per pagina';
+  if (mobileFilterMedia.matches) $('.site-menu-panel').append(headerAccount, headerNavigation);
+  else {
+    $('.app-header-inner').insertBefore(headerNavigation, menu);
+    $('.app-header-inner').insertBefore(headerAccount, menu);
+    menu.open = false;
+  }
+}
+syncHeaderLayout();
+mobileFilterMedia.addEventListener('change', syncHeaderLayout);
 let mobileFiltersOpen = false;
+const choiceSelects = new Map();
+function closeChoicePanels(except) {
+  for (const choice of choiceSelects.values()) {
+    if (choice.root === except) continue;
+    choice.root.classList.remove('is-open');
+    choice.trigger.setAttribute('aria-expanded','false');
+    choice.options.hidden = true;
+  }
+}
+function syncChoiceSelects() {
+  for (const [select,choice] of choiceSelects) {
+    const selected = select.selectedOptions[0];
+    choice.trigger.textContent = selected?.textContent || '';
+    choice.trigger.setAttribute('aria-label', `${choice.label}: ${selected?.textContent || ''}`);
+    choice.trigger.disabled = select.disabled;
+    if (select.disabled) { choice.options.hidden = true; choice.root.classList.remove('is-open'); choice.trigger.setAttribute('aria-expanded','false'); }
+    choice.options.innerHTML = [...select.options].map(option => `<button type="button" role="option" aria-selected="${option.selected}" data-choice-value="${esc(option.value)}" ${option.disabled ? 'disabled' : ''}>${esc(option.textContent)}</button>`).join('');
+  }
+}
+function openChoicePanel(choice) {
+  closeFilterPanels();
+  choice.root.classList.add('is-open');
+  choice.trigger.setAttribute('aria-expanded','true');
+  choice.options.hidden = false;
+  const box = choice.trigger.getBoundingClientRect();
+  const below = innerHeight - box.bottom - 12;
+  const above = box.top - Math.max(0,$('.app-header').getBoundingClientRect().bottom) - 12;
+  const upward = below < 170 && above > below;
+  Object.assign(choice.options.style,{top:upward ? 'auto' : 'calc(100% + 5px)',bottom:upward ? 'calc(100% + 5px)' : 'auto',maxHeight:`${Math.max(40,Math.min(260,upward ? above : below))}px`});
+}
+for (const id of ['sort','art-filter','expansion-category','page-size','card-size','favorite-list','default-favorite-list']) {
+  const select = document.getElementById(id);
+  const label = select.getAttribute('aria-label') || select.labels[0]?.querySelector('span')?.textContent || 'Opzioni';
+  const root = document.createElement('div');
+  const always = ['favorite-list','default-favorite-list'].includes(id);
+  root.className = 'choice-select' + (always ? ' choice-always' : ''); root.dataset.select = id;
+  root.innerHTML = `<button type="button" class="choice-trigger" aria-haspopup="listbox" aria-expanded="false" aria-controls="choice-${id}-options"></button><div id="choice-${id}-options" class="choice-options filter-options" role="listbox" aria-label="${esc(label)}" hidden></div>`;
+  select.classList.add(always ? 'choice-native-always' : 'mobile-native-select'); select.after(root);
+  const choice = {root,trigger:$('.choice-trigger',root),options:$('.choice-options',root),label};
+  choiceSelects.set(select,choice);
+  choice.trigger.addEventListener('click', event => {
+    event.preventDefault(); event.stopPropagation();
+    if (root.classList.contains('is-open')) closeChoicePanels(); else openChoicePanel(choice);
+  });
+  root.addEventListener('keydown', event => {
+    if (event.key === 'Escape') { event.preventDefault(); event.stopPropagation(); closeChoicePanels(); choice.trigger.focus({preventScroll:true}); return; }
+    if (!['ArrowDown','ArrowUp','Home','End'].includes(event.key)) return;
+    event.preventDefault();
+    const opened = root.classList.contains('is-open');
+    if (!opened) openChoicePanel(choice);
+    const options = $$('[role="option"]:not(:disabled)',root);
+    const current = options.indexOf(document.activeElement);
+    const selected = options.findIndex(option => option.getAttribute('aria-selected') === 'true');
+    const index = event.key === 'Home' ? 0 : event.key === 'End' ? options.length-1 : !opened ? Math.max(0,selected) : (current + (event.key === 'ArrowDown' ? 1 : -1) + options.length) % options.length;
+    options[index]?.focus({preventScroll:true});
+    options[index]?.scrollIntoView({block:'nearest'});
+  });
+  choice.options.addEventListener('click', event => {
+    const option = event.target.closest('[data-choice-value]');
+    if (!option || option.disabled || select.disabled) return;
+    event.preventDefault(); event.stopPropagation();
+    select.value = option.dataset.choiceValue;
+    select.dispatchEvent(new Event('change',{bubbles:true}));
+    syncChoiceSelects();
+    closeChoicePanels(); choice.trigger.focus({preventScroll:true});
+  });
+}
+syncChoiceSelects();
 function currentFilterPanel() {
-  if (state.view === 'expansions') return state.game === 'pokemon' ? $('#expansion-filters') : null;
   return state.view === 'catalog' ? $('#filters') : null;
 }
 function syncMobileFilters() {
@@ -646,14 +842,15 @@ function syncMobileFilters() {
   const toggle = $('#mobile-filter-toggle');
   toggle.hidden = !available;
   toggle.setAttribute('aria-expanded', String(open));
-  toggle.setAttribute('aria-label', open ? 'Chiudi filtri' : 'Apri filtri');
+  toggle.setAttribute('aria-label', 'Altri filtri');
+  if (open) $('#site-menu').open = false;
   if (panel) toggle.setAttribute('aria-controls', panel.id);
   $('#mobile-filter-backdrop').hidden = !open;
   document.documentElement.classList.toggle('mobile-filters-open', open);
   for (const candidate of [$('#filters'), $('#expansion-filters')]) {
     candidate.classList.toggle('mobile-drawer-open', open && candidate === panel);
-    candidate.inert = mobileFilterMedia.matches && (!open || candidate !== panel);
-    if (mobileFilterMedia.matches && (!open || candidate !== panel)) candidate.setAttribute('aria-hidden', 'true');
+    candidate.inert = mobileFilterMedia.matches && candidate.id === 'filters' && !open;
+    if (candidate.inert) candidate.setAttribute('aria-hidden', 'true');
     else candidate.removeAttribute('aria-hidden');
   }
 }
@@ -667,17 +864,24 @@ function toggleMobileFilters(focusSearch = false) {
   // Stop momentum before locking the page.
   if (!mobileFiltersOpen) window.scrollTo({top:window.scrollY,behavior:'instant'});
   setMobileFiltersOpen(!mobileFiltersOpen);
-  if (mobileFiltersOpen && focusSearch) $('input[type="search"]', currentFilterPanel()).focus({preventScroll:true});
+  if (mobileFiltersOpen && focusSearch) $('summary, button, select', currentFilterPanel())?.focus({preventScroll:true});
 }
 bindMobileFilterToggle($('#mobile-filter-toggle'), {
-  isMobile: () => mobileFilterMedia.matches,
-  isOpen: () => mobileFiltersOpen,
   toggle: toggleMobileFilters,
+});
+$('#mobile-filter-close').addEventListener('click', event => {
+  event.preventDefault(); event.stopPropagation(); setMobileFiltersOpen(false);
+  $('#mobile-filter-toggle').focus({preventScroll:true});
 });
 $('#mobile-filter-backdrop').addEventListener('click', () => setMobileFiltersOpen(false));
 mobileFilterMedia.addEventListener('change', () => setMobileFiltersOpen(false));
+window.addEventListener('pageshow', () => {
+  $('#page-size').value = String(state.pageSize);
+  syncChoiceSelects();
+});
 function closeFilterPanels(except) {
   $$('.multi-filter[open]').forEach(panel => { if (panel !== except) panel.open = false; });
+  closeChoicePanels();
 }
 function positionFilterPanel(filter) {
   const anchor = $('.filter-value', filter).getBoundingClientRect();
@@ -702,8 +906,19 @@ $$('.multi-filter').forEach(filter => filter.addEventListener('toggle', () => {
   positionFilterPanel(filter);
 }));
 document.addEventListener('click', event => {
-  if (!event.target.closest('.multi-filter')) closeFilterPanels();
+  if (!event.target.closest('.multi-filter, .choice-select')) closeFilterPanels();
   if (!event.target.closest('.game-picker')) $('#game-picker').open = false;
+  if (!event.target.closest('.site-menu')) $('#site-menu').open = false;
+});
+$('#site-menu').addEventListener('toggle', () => {
+  const open = $('#site-menu').open;
+  $('#site-menu summary').setAttribute('aria-label', open ? 'Chiudi menu' : 'Apri menu');
+  if (open) { $('#game-picker').open = false; setMobileFiltersOpen(false); }
+});
+bindOutsideMenuDismiss($('#site-menu'), document);
+$('#site-menu-close').addEventListener('click', event => {
+  event.preventDefault(); event.stopPropagation(); $('#site-menu').open = false;
+  $('#site-menu summary').focus({preventScroll:true});
 });
 window.addEventListener('resize', () => { closeFilterPanels(); syncMobileFilters(); });
 window.addEventListener('scroll', event => {
@@ -715,21 +930,10 @@ function syncBackToTop() {
   if (!backTop.hidden) positionBackTop();
 }
 window.addEventListener('scroll', syncBackToTop, { passive: true });
-let productImageObserver;
 function expansionArtwork(set) {
   if (!set.image) return `<span class="expansion-wordmark">${esc(set.name)}</span>`;
   if (set.imageFit) return `<svg class="expansion-product" viewBox="${set.imageFit.viewBox.join(' ')}" role="img" aria-label="${esc(set.name)}" focusable="false"><image data-src="${esc(set.image)}" width="${set.imageFit.width}" height="${set.imageFit.height}"/></svg>`;
-  return `<img src="${esc(set.image)}" alt="${esc(set.name)}" width="720" height="400" loading="lazy"/>`;
-}
-function loadProductImages() {
-  productImageObserver?.disconnect();
-  const products = $$('.expansion-product', $('#expansions-grid'));
-  const load = product => { const image = $('image', product); image.setAttribute('href', image.dataset.src); image.removeAttribute('data-src'); };
-  if (!('IntersectionObserver' in window)) return products.forEach(load);
-  productImageObserver = new IntersectionObserver(entries => {
-    for (const entry of entries) if (entry.isIntersecting) { load(entry.target); productImageObserver.unobserve(entry.target); }
-  }, { rootMargin: '300px' });
-  products.forEach(product => productImageObserver.observe(product));
+  return `<img data-src="${esc(set.image)}" alt="${esc(set.name)}" width="720" height="400" decoding="async"/>`;
 }
 function renderIllustrators() {
   const artists = filterIllustrators(illustratorIndex, state.artistQuery, state.artistFilter);
@@ -743,15 +947,21 @@ function expansionDatesMarkup(set) {
   return releaseDateRows(set).map(row => `<span class="regional-date">${row.region ? `<span class="region-code">${esc(row.region)}:</span>` : ''}${row.date ? `<time datetime="${esc(row.date)}" title="${esc(dateLabel(row.date))}">${shortDateLabel(row.date, '2-digit')}</time>` : '<span>N.D.</span>'}</span>`).join('');
 }
 function renderExpansions() {
+  stopExpansionImages();
   const pokemon = state.game === 'pokemon';
-  const sets = filterExpansionSets(catalog.sets, { game: state.game, query: pokemon ? state.expansionQuery : '', language: pokemon ? state.expansionLanguage : 'all', category: pokemon ? state.expansionCategory : 'all' }, expansionCategories)
+  const sets = filterExpansionSets(catalog.sets, { game: state.game, query: state.expansionQuery, language: pokemon ? state.expansionLanguage : 'all', category: state.expansionCategory }, expansionCategories)
     .sort((a, b) => (a.groupOrder ?? 999) - (b.groupOrder ?? 999) || compareExpansionDates(a, b));
   $('#expansions-page').dataset.game = state.game;
   $('#expansions-title').textContent = `Espansioni ${gameName(state.game)}`;
-  $('#expansion-filters').hidden = !pokemon;
+  $('#expansion-filters').hidden = false;
+  $('#expansion-languages').hidden = !pokemon;
+  const categoryNames = pokemon ? expansionCategoryNames : onepieceExpansionCategoryNames;
+  const categories = new Set(catalog.sets.filter(set => set.game === state.game).map(set => expansionCategories.get(`${set.game}:${set.id}`)));
+  $('#expansion-category').innerHTML = '<option value="all">Tutte le categorie</option>' + Object.entries(categoryNames).filter(([key]) => categories.has(key)).map(([key,name]) => `<option value="${key}">${esc(name)}</option>`).join('');
   if ($('#expansion-search').value !== state.expansionQuery) $('#expansion-search').value = state.expansionQuery;
   $$('[data-expansion-language]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.expansionLanguage === state.expansionLanguage)));
   $('#expansion-category').value = state.expansionCategory;
+  syncChoiceSelects();
   $('#reset-expansion-filters').disabled = !hasExpansionFilters(state);
   $('#expansions-empty').hidden = !!sets.length;
   $('#expansions-grid').innerHTML = groupExpansionSets(expansionTiles(sets)).map((group, index) => {
@@ -759,9 +969,9 @@ function renderExpansions() {
     const collapsed = collapsedExpansionGroups.has(key);
     const gridId = `set-group-grid-${index}`;
     const toggle = `<button class="expansion-group-toggle" data-expansion-group="${esc(key)}" aria-expanded="${!collapsed}" aria-controls="${gridId}" aria-label="${collapsed ? 'Espandi' : 'Comprimi'} ${esc(group.name)}">${icon('up')}</button>`;
-    return `<section class="expansion-group" aria-labelledby="set-group-${index}"><h3 id="set-group-${index}" class="expansion-group-title">${toggle}<span class="expansion-group-name">${esc(group.name)}</span></h3><div id="${gridId}" class="expansions-grid" ${collapsed ? 'hidden' : ''}>${group.sets.map(set => `<a class="expansion-tile" data-set-game="${set.game}" href="#catalogo/${set.game}/${encodeURIComponent(set.id)}" title="${esc(setPreviewTitle(set))}"><div class="expansion-art">${expansionArtwork(set)}</div><div class="expansion-caption"><div class="expansion-name">${set.symbol ? `<img class="set-symbol" src="${esc(set.symbol)}" alt="" width="22" height="22" loading="lazy"/>` : ''}<h4>${esc(setPreviewTitle(set))}</h4></div><div class="expansion-meta">${expansionDatesMarkup(set)}</div></div></a>`).join('')}</div></section>`;
+    return `<section class="expansion-group" aria-labelledby="set-group-${index}"><h3 id="set-group-${index}" class="expansion-group-title">${toggle}<span class="expansion-group-name">${esc(group.name)}</span></h3><div id="${gridId}" class="expansions-grid" ${collapsed ? 'hidden' : ''}>${group.sets.map(set => `<a class="expansion-tile" data-set-game="${set.game}" href="#catalogo/${set.game}/${encodeURIComponent(set.id)}" title="${esc(setPreviewTitle(set))}"><div class="expansion-art">${expansionArtwork(set)}</div><div class="expansion-caption"><div class="expansion-name">${set.symbol ? `<img class="set-symbol" data-src="${esc(set.symbol)}" alt="" width="22" height="22" decoding="async"/>` : ''}<h4>${esc(setPreviewTitle(set))}</h4></div><div class="expansion-meta">${expansionDatesMarkup(set)}</div></div></a>`).join('')}</div></section>`;
   }).join('');
-  loadProductImages();
+  stopExpansionImages = loadVisibleImages($('#expansions-grid'));
   syncBackToTop();
 }
 function navigate(view, game = state.game, setId) {
@@ -769,16 +979,17 @@ function navigate(view, game = state.game, setId) {
   if (location.hash.slice(1) === route) readRoute(); else location.hash = route;
 }
 function readRoute() {
+  rememberViewFilters(viewFilterMemory, state);
   setMobileFiltersOpen(false);
   closeFilterPanels();
   $('#game-picker').open = false;
+  $('#site-menu').open = false;
   if ($('#image-dialog').open) $('#image-dialog').close();
   if ($('#card-dialog').open) $('#card-dialog').close();
   const [view, game, rawSet] = location.hash.slice(1).split('/');
-  state.view = view === 'illustratore' ? 'illustrator' : view === 'illustratori' ? 'illustrators' : view === 'espansioni' ? 'expansions' : view === 'preferiti' ? 'favorites' : view === 'catalogo' ? 'catalog' : 'expansions';
+  state.view = view === 'illustratore' ? 'illustrator' : view === 'illustratori' ? 'illustrators' : view === 'espansioni' ? 'expansions' : view === 'preferiti' ? 'favorites' : 'catalog';
   if (state.view !== 'illustrator' && ['pokemon', 'onepiece'].includes(game)) state.game = game;
   try { state.illustrator = state.view === 'illustrator' ? canonicalIllustrator(decodeURIComponent(game || '')) : ''; } catch { state.illustrator = ''; }
-  state.artistGame = 'all';
   let setId;
   try { setId = decodeURIComponent(rawSet || ''); } catch { setId = ''; }
   const selectedSets = catalogSetSelections(state.game, setId, catalog.sets, catalog.setAliases);
@@ -786,7 +997,7 @@ function readRoute() {
     const canonicalSet=selectedSets[0].slice(state.game.length+1);
     if (canonicalSet!==setId) window.history.replaceState(null,'',`#catalogo/${state.game}/${encodeURIComponent(canonicalSet)}`);
   }
-  Object.assign(state, { query: '', sets: state.view !== 'illustrator' ? selectedSets : [], categories: [], rarities: [], traits: [], art: ['illustrator', 'favorites'].includes(state.view) || selectedSets.includes('onepiece:DOUBLE_PACKS') ? 'all' : 'standard', sort: defaultCatalogSort(state.game, selectedSets), page: 1 });
+  Object.assign(state, restoredViewFilters(viewFilterMemory,state.view,state.game,setId ? selectedSets : undefined,state.illustrator));
   populateFilters(); render();
   window.scrollTo({ top: 0 });
 }
@@ -794,21 +1005,23 @@ function favoriteMarkup(card, detail = false) {
   const on = favoriteIds().has(card.id);
   const remove = state.view === 'favorites' && on;
   const label = remove ? `Rimuovi da ${activeList().name}` : on ? 'Gestisci liste' : 'Aggiungi ai preferiti';
-  return `<button class="${detail ? 'detail-favorite icon-button' : 'favorite-button'} ${on ? 'is-favorite' : ''}" data-favorite="${esc(card.id)}" aria-label="${esc(label)}: ${esc(card.name)} — ${esc(card.code)} — ${esc(card.variantLabel)}" aria-pressed="${on}">${icon('heart')}</button>`;
+  return `<button class="${detail ? 'detail-favorite icon-button' : 'favorite-button'} ${on ? 'is-favorite' : ''}" data-favorite="${esc(card.id)}" ${libraryLoading ? 'disabled' : ''} aria-label="${esc(label)}: ${esc(card.name)} — ${esc(card.code)} — ${esc(card.variantLabel)}" aria-pressed="${on}">${icon('heart')}</button>`;
 }
-function tile(card, index) {
+function tile(card) {
   const images = cardProductImages(card, cardDisplaySet(card, state.sets, catalog.sets).id);
   const image = images.find(image => image.language === card.imageLanguage) || images[0];
-  return `<article class="card-tile" data-card-game="${card.game}"><div class="card-art"><button class="art-open" data-open-card="${esc(card.id)}" aria-label="Apri ${esc(card.name)} — ${esc(card.code)} — ${esc(card.variantLabel)}"><img src="${image.image}" alt="${esc(card.name)} — ${esc(card.variantLabel)}" width="${card.imageWidth}" height="${card.imageHeight}" loading="${index < 12 ? 'eager' : 'lazy'}" decoding="async"/></button>${favoriteMarkup(card)}</div><div class="card-caption"><button class="card-name" data-open-card="${esc(card.id)}">${esc(card.name)}</button></div></article>`;
+  return `<article class="card-tile" data-card-game="${card.game}"><div class="card-art"><button class="art-open" data-open-card="${esc(card.id)}" aria-label="Apri ${esc(card.name)} — ${esc(card.code)} — ${esc(card.variantLabel)}"><img data-src="${image.image}" alt="${esc(card.name)} — ${esc(card.variantLabel)}" width="${card.imageWidth}" height="${card.imageHeight}" decoding="async"/></button>${favoriteMarkup(card)}</div><div class="card-caption"><button class="card-name" data-open-card="${esc(card.id)}">${esc(card.name)}</button></div></article>`;
 }
 function render() {
   if (!catalog) return;
-  const allFavorites = indexFavorites(catalog.cards, collection.lists.flatMap(list => list.favorites), catalog.aliases);
-  favoriteIndex = state.view === 'favorites' ? indexFavorites(catalog.cards, activeList().favorites, catalog.aliases) : allFavorites;
+  stopGalleryImages();
+  stopExpansionImages();
+  const allFavorites = indexFavorites(catalog.cards, collection.lists.flatMap(list => list.favorites));
+  favoriteIndex = state.view === 'favorites' ? indexFavorites(catalog.cards, activeList().favorites) : allFavorites;
   $$('[data-game]').forEach(button => { const active = button.dataset.game === state.game; button.classList.toggle('active', active); button.setAttribute('aria-pressed', active); });
   $$('[data-view]').forEach(button => { const active = button.dataset.view === state.view || (state.view === 'illustrator' && button.dataset.view === 'illustrators'); button.classList.toggle('active', active); if (active) button.setAttribute('aria-current', 'page'); else button.removeAttribute('aria-current'); });
-  $('#home-link').href = `#espansioni/${state.game}`;
-  $('#home-link').setAttribute('aria-label', `TCG Art Atlas — Espansioni ${gameName(state.game)}`);
+  $('#home-link').href = `#catalogo/${state.game}`;
+  $('#home-link').setAttribute('aria-label', `TCG Art Atlas — Catalogo ${gameName(state.game)}`);
   $('#current-game-logo').src = new URL(`logos/${state.game}_logo.webp`, assetBase).href;
   $('#current-game-logo').alt = state.game === 'pokemon' ? 'Pokémon Trading Card Game' : 'One Piece Card Game';
   const expansions = state.view === 'expansions';
@@ -841,8 +1054,12 @@ function render() {
   state.page = Math.max(1, Math.min(state.page, pages));
   const start = (state.page - 1) * state.pageSize;
   const page = results.slice(start, start + state.pageSize);
+  $('#page-size').value = String(state.pageSize);
+  $('#card-size').value = state.size;
+  syncChoiceSelects();
   $('#gallery').dataset.size = state.size;
   $('#gallery').innerHTML = page.map((card, index) => `${artist && (index === 0 || page[index - 1].game !== card.game) ? `<h3 class="gallery-game-heading">${esc(gameName(card.game))}</h3>` : ''}${tile(card, index)}`).join('');
+  stopGalleryImages = loadVisibleImages($('#gallery'));
   $$('[data-page-jump]').forEach(input => { input.value = state.page; input.disabled = pages < 2; input.style.width = `${Math.max(2, String(pages).length) + 1}ch`; });
   $$('[data-page-total]').forEach(total => { total.textContent = pages; });
   $$('[data-page]').forEach(button => { button.disabled = Number(button.dataset.page) < 0 ? state.page <= 1 : state.page >= pages; });
@@ -862,7 +1079,7 @@ function renderFilterChips() {
       items.push([key, value, label]);
     }
   }
-  if (state.art !== 'standard') items.push(['art', '', state.art === 'all' ? 'Tutti gli artwork' : 'Artwork alternativi']);
+  if (state.game === 'onepiece' && state.art !== 'standard') items.push(['art', '', state.art === 'all' ? 'Tutti gli artwork' : 'Artwork alternativi']);
   $('#reset-filters').disabled = !hasCatalogFilters(state);
   $('#filter-chips').hidden = !items.length;
   $('#filter-chips').innerHTML = items.map(([key, value, label]) => `<button class="filter-chip" data-remove-filter="${key}" data-filter-value="${esc(value)}" aria-label="Rimuovi filtro: ${esc(label)}">${esc(label)}${icon('close')}</button>`).join('');
@@ -887,28 +1104,42 @@ document.addEventListener('keydown', event => {
 
 function resetFilters() {
   if (!hasCatalogFilters(state)) return;
-  Object.assign(state, { query: '', sets: [], categories: [], art: 'standard', rarities: [], traits: [], sort: defaultCatalogSort(state.game), page: 1 });
+  Object.assign(state, defaultCatalogFilters(state.game));
   populateFilters(); render();
 }
 function activeList() {
   return collection.lists.find(list => list.id === activeListId) || collection.lists[0];
 }
 function memberLists(id) {
-  return collection.lists.filter(list => list.favorites.some(value => resolveAlias(value, catalog.aliases) === id)).map(list => list.id);
+  return collection.lists.filter(list => list.favorites.some(value => value === id)).map(list => list.id);
 }
 function renderFavoriteLists() {
   activeListId = activeList().id;
-  const options = collection.lists.map(list => `<option value="${esc(list.id)}">${esc(list.name)} (${indexFavorites(catalog.cards, list.favorites, catalog.aliases).ids.size})</option>`).join('');
+  const options = collection.lists.map(list => `<option value="${esc(list.id)}">${esc(list.name)} (${indexFavorites(catalog.cards, list.favorites).ids.size})</option>`).join('');
   $('#favorite-list').innerHTML = $('#default-favorite-list').innerHTML = options;
   $('#favorite-list').value = activeListId;
   $('#default-favorite-list').value = collection.defaultListId || activeListId;
   $('#auto-save-list').checked = !!collection.defaultListId;
-  $('#delete-list').disabled = collection.lists.length === 1;
-  $('#clear-list').disabled = !activeList().favorites.length && !Object.keys(activeList().notes).length;
+  for (const control of $$('#favorites-heading button, #favorites-heading input, #favorites-heading select')) control.disabled = libraryLoading;
+  $('#delete-list').disabled = libraryLoading || collection.lists.length === 1;
+  $('#clear-list').disabled = libraryLoading || !activeList().favorites.length && !Object.keys(activeList().notes).length;
 }
-function refreshFavorites(message) {
-  persist(); render();
-  if ($('#card-dialog').open) $('.detail-favorite').outerHTML = favoriteMarkup(catalog.cards.find(card => card.id === currentCardId), true);
+function refreshFavorites(message, changedIds) {
+  persist();
+  if (!changedIds || state.view === 'favorites') render();
+  else favoriteIndex = indexFavorites(catalog.cards, collection.lists.flatMap(list => list.favorites));
+  const changed = changedIds && new Set(changedIds);
+  const buttons = changed ? $$('[data-favorite]') : $('#card-dialog').open ? [$('.detail-favorite')] : [];
+  for (const button of buttons) {
+    if (changed && !changed.has(button.dataset.favorite)) continue;
+    const card = catalog.cards.find(card => card.id === button.dataset.favorite);
+    if (!card) continue;
+    const on = favoriteIds().has(card.id);
+    const label = state.view === 'favorites' && on ? `Rimuovi da ${activeList().name}` : on ? 'Gestisci liste' : 'Aggiungi ai preferiti';
+    button.classList.toggle('is-favorite', on);
+    button.setAttribute('aria-pressed', String(on));
+    button.setAttribute('aria-label', `${label}: ${card.name} — ${card.code} — ${card.variantLabel}`);
+  }
   if (storageAvailable && message) toast(message);
 }
 function renderFavoriteChoices(selected = memberLists(pendingFavoriteId)) {
@@ -916,12 +1147,13 @@ function renderFavoriteChoices(selected = memberLists(pendingFavoriteId)) {
   $('#favorite-form button[type="submit"]').disabled = !selected.length;
 }
 function toggleFavorite(id) {
+  if (libraryLoading) return;
   const memberships = memberLists(id);
   const target = state.view === 'favorites' && memberships.includes(activeList().id) ? activeList().id : collection.defaultListId;
   if (target) {
     const on = memberships.includes(target);
-    collection = assignFavoriteLists(collection, id, on ? memberships.filter(value => value !== target) : [...memberships, target], catalog.aliases);
-    refreshFavorites(`${on ? 'Rimosso da' : 'Aggiunto a'} ${collection.lists.find(list => list.id === target).name}`);
+    collection = assignFavoriteLists(collection, id, on ? memberships.filter(value => value !== target) : [...memberships, target]);
+    refreshFavorites(`${on ? 'Rimosso da' : 'Aggiunto a'} ${collection.lists.find(list => list.id === target).name}`, [id]);
     return;
   }
   pendingFavoriteId = id;
@@ -933,6 +1165,7 @@ function toggleFavorite(id) {
   $('#favorite-list-choices').scrollTop = 0;
 }
 function openListName(action) {
+  if (libraryLoading) return;
   pendingListAction = action;
   $('#list-name-form button[type="submit"]').textContent = action === 'rename' ? 'Aggiorna nome' : 'Crea lista';
   $('#list-name-title').textContent = action === 'rename' ? 'Rinomina lista' : 'Nuova lista';
@@ -942,9 +1175,9 @@ function openListName(action) {
   $('#list-name').focus();
 }
 function openCard(id, mode = 'card', productSetId, preferredLanguage) {
-  id = resolveAlias(id, catalog.aliases);
   let card = catalog.cards.find(card => card.id === id);
   if (!card) return;
+  stopVariantImages();
   const previous = catalog.cards.find(card => card.id === currentCardId);
   const variantScroll = previous && cardArtworkKey(previous) === cardArtworkKey(card) && $('#card-dialog').open ? $('.variant-list')?.scrollLeft || 0 : 0;
   currentCardId = id;
@@ -983,7 +1216,7 @@ function openCard(id, mode = 'card', productSetId, preferredLanguage) {
   dialog.innerHTML = `
     <button class="detail-close icon-button" data-close="card-dialog" aria-label="Chiudi carta">${icon('close')}</button>
     <div class="detail-body">
-    <div class="detail-art"><div class="detail-image-frame"><button class="detail-image-open" data-enlarge-image aria-label="Schermo intero: ${esc(card.name)}"><img id="detail-image" src="${esc(image.image)}" width="${image.width || card.imageWidth}" height="${image.height || card.imageHeight}" alt="${esc(card.name)} — ${esc(card.code)} — ${esc(languageName(image.language))}"/></button><div class="detail-image-actions"><button class="detail-fullscreen" data-enlarge-image>${icon('expand')}Schermo intero</button><a class="detail-new-tab" data-image-tab href="${esc(image.image)}" target="_blank" rel="noopener">Immagine in una nuova scheda${icon('external')}</a></div></div></div>
+    <div class="detail-art"><div class="detail-image-frame"><button class="detail-image-open" data-enlarge-image aria-label="Schermo intero: ${esc(card.name)}"><img id="detail-image" fetchpriority="high" decoding="async" data-src="${esc(image.image)}" width="${image.width || card.imageWidth}" height="${image.height || card.imageHeight}" alt="${esc(card.name)} — ${esc(card.code)} — ${esc(languageName(image.language))}"/></button><div class="detail-image-actions"><button class="detail-fullscreen" data-enlarge-image>${icon('expand')}Schermo intero</button><a class="detail-new-tab" data-image-tab href="${esc(image.image)}" target="_blank" rel="noopener">Immagine in una nuova scheda${icon('external')}</a></div></div><p class="detail-image-hint">Tocca l’immagine per ingrandirla</p></div>
     <div class="detail-info"><div class="detail-info-content">
       <header class="detail-heading">${favoriteMarkup(card, true)}<h2 id="detail-title">${esc(card.name)}</h2></header>
       <dl class="detail-facts">${facts.map(([name, value, markup], index) => `<div><dt>${esc(name)}</dt><dd>${markup ? factValue(value) : esc(factValue(value))}</dd></div>${index === 0 ? `<div class="card-identity-row"><dt>${card.game === 'pokemon' ? 'Numero' : 'Codice'} / Rarità</dt><dd class="inline-facts"><span class="card-number">${esc(numbersLabel(card))}</span><span>${esc(factValue(cardRarities(card).join(' / ')))}</span></dd></div>` : ''}`).join('')}
@@ -991,8 +1224,8 @@ function openCard(id, mode = 'card', productSetId, preferredLanguage) {
         ${printTypes ? `<div class="print-types-row"><dt>Tipologie</dt><dd>${esc(printTypes)}</dd></div>` : ''}
         <div class="release-date-row"><dt>Uscita</dt><dd class="inline-facts release-date-values">${popupReleaseDateRows(displaySet).map(row => `<span>${row.region ? `<span class="region-code">${esc(row.region)}:</span> ` : ''}${row.date ? `<time datetime="${esc(row.date)}" title="${esc(dateLabel(row.date))}">${shortDateLabel(row.date)}</time>` : 'N.D.'}</span>`).join('')}</dd></div>
       </dl>
-      <form class="card-observation-form" data-card-id="${esc(card.id)}" data-product-set="${esc(currentCardSetId)}" data-product-id="${esc(currentCardProductId)}" data-version-key="${esc(card.id+':'+currentCardProductId)}" data-language="${esc(image.language)}"><label for="card-observation">Osservazioni</label><div class="observation-fields"><textarea id="card-observation" name="text" maxlength="5000" rows="2" placeholder="Segnala un problema della carta o di questa variante…" required>${esc(reviewDrafts.get(card.id+':'+currentCardProductId)?.text || '')}</textarea><button type="submit" class="secondary-button">Invia</button></div><p class="observation-status" role="status" aria-live="polite"></p></form>
-        ${variants.length > 1 ? `<section class="variants" aria-label="Versioni della carta"><h3>Versioni</h3><div class="variant-list" tabindex="0" aria-label="Versioni disponibili">${variants.map(entry => { const other = entry.versionKey === activeVersion.versionKey ? {...activeVersion,image:image.image} : entry; return `<button class="variant-thumb ${other.versionKey === activeVersion.versionKey ? 'selected' : ''}" data-variant="${esc(other.id)}" data-variant-set="${esc(other.productId || other.setId)}" title="${esc(other.variantLabel)}" aria-label="${esc(other.variantLabel)} — ${esc(cardPrintCode(other))}" aria-pressed="${other.versionKey === activeVersion.versionKey}"><img src="${esc(other.image)}" alt="" loading="lazy"/><span>${esc(other.variantLabel)}</span></button>`; }).join('')}</div></section>` : ''}
+      <form class="card-observation-form" data-card-id="${esc(card.id)}" data-product-set="${esc(currentCardSetId)}" data-product-id="${esc(currentCardProductId)}" data-version-key="${esc(card.id+':'+currentCardProductId)}" data-language="${esc(image.language)}"><label for="card-observation">Osservazioni</label><div class="observation-fields"><textarea id="card-observation" name="text" maxlength="5000" rows="1" placeholder="Segnala un problema della carta o di questa variante…" required>${esc(reviewDrafts.get(card.id+':'+currentCardProductId)?.text || '')}</textarea><button type="submit" class="secondary-button">Invia</button></div><p class="observation-status" role="status" aria-live="polite"></p></form>
+        ${variants.length > 1 ? `<section class="variants" aria-label="Versioni della carta"><h3>Versioni</h3><div class="variant-list" tabindex="0" aria-label="Versioni disponibili">${variants.map(entry => { const other = entry.versionKey === activeVersion.versionKey ? {...activeVersion,image:image.image} : entry; return `<button class="variant-thumb ${other.versionKey === activeVersion.versionKey ? 'selected' : ''}" data-variant="${esc(other.id)}" data-variant-set="${esc(other.productId || other.setId)}" title="${esc(other.variantLabel)}" aria-label="${esc(other.variantLabel)} — ${esc(cardPrintCode(other))}" aria-pressed="${other.versionKey === activeVersion.versionKey}"><img data-src="${esc(other.image)}" alt="" decoding="async"/><span>${esc(other.variantLabel)}</span></button>`; }).join('')}</div></section>` : ''}
     </div><nav class="detail-navigation page-controls" aria-label="Navigazione carte filtrate"><button class="icon-button" data-step="-1" aria-label="Carta precedente" ${filteredCardIds.length < 2 ? 'disabled' : ''}>${icon('left')}</button><span aria-live="polite">${filteredCardIndex + 1}/${filteredCardIds.length}</span><button class="icon-button" data-step="1" aria-label="Carta successiva" ${filteredCardIds.length < 2 ? 'disabled' : ''}>${icon('right')}</button></nav></div></div>`;
   if (!dialog.open) dialog.showModal();
   if (!preservePosition) $('.detail-close').focus({preventScroll:true});
@@ -1002,6 +1235,7 @@ function openCard(id, mode = 'card', productSetId, preferredLanguage) {
   $('.detail-info-content').scrollTop = popupScroll.content;
   $('.detail-body').scrollTop = popupScroll.body;
   if ($('.variant-list')) $('.variant-list').scrollLeft = variantScroll;
+  stopVariantImages = loadVisibleImages(dialog);
 }
 function stepCard(delta) {
   if (filteredCardIds.length < 2) return;
@@ -1014,7 +1248,9 @@ document.addEventListener('click', event => {
     event.preventDefault();
     const image = $('#detail-image');
     $('#image-dialog').dataset.cardGame = $('#card-dialog').dataset.cardGame;
-    $('#fullscreen-image').src = image.src;
+    stopFullscreenImage();
+    $('#fullscreen-image').src = image.dataset.src || image.src;
+    stopFullscreenImage = trackImageLoading($('#fullscreen-image'));
     $('#fullscreen-image').alt = image.alt;
     $('#image-dialog').showModal();
     return;
@@ -1031,19 +1267,13 @@ document.addEventListener('click', event => {
   if (!button) return;
   if (button.dataset.close) return document.getElementById(button.dataset.close).close();
   if (!catalog) return;
+  if (libraryLoading && button.matches('[data-favorite],[data-new-list],#rename-list,#clear-list,#delete-list,#confirm-clear-list,#confirm-delete-list')) return;
   if (button.dataset.removeFilter) {
     const key = button.dataset.removeFilter;
     if (key === 'query') state.query = '';
     else if (key === 'art') state.art = 'standard';
     else if (['sets', 'categories', 'rarities', 'traits'].includes(key)) state[key] = state[key].filter(value => value !== button.dataset.filterValue);
     state.page = 1; populateFilters(); render(); return;
-  }
-  if (button.id === 'back-to-top') {
-    if (backTopSuppressClick) { backTopSuppressClick = false; if (event.detail) return; }
-    const target = state.view === 'expansions' ? $('#expansions-page') : $('#filters').hidden ? $('.catalog-toolbar') : $('#search');
-    target.focus({ preventScroll: true });
-    window.scrollTo({ top: 0, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
-    return;
   }
   if (button.dataset.favorite) return toggleFavorite(button.dataset.favorite);
   if (button.dataset.variant) return openCard(button.dataset.variant, 'variant', button.dataset.variantSet);
@@ -1060,7 +1290,7 @@ document.addEventListener('click', event => {
   if (button.id === 'rename-list') return openListName('rename');
   if (button.id === 'clear-list' && (activeList().favorites.length || Object.keys(activeList().notes).length)) {
     pendingListAction = activeList().id;
-    $('#clear-list-message').textContent = `Svuotare “${activeList().name}”? Il nome della lista e le altre liste vengono conservati.`;
+    $('#clear-list-message').textContent = `Vuoi davvero svuotare la lista '${activeList().name}'?`;
     $('#clear-list-dialog').showModal();
     return;
   }
@@ -1087,7 +1317,7 @@ document.addEventListener('click', event => {
     $('#delete-list-dialog').close();
   }
   if (button.id === 'export-list') {
-    const blob = new Blob([JSON.stringify(portableList(activeList(),catalog.cards,catalog.aliases), null, 2)], { type: 'application/json' });
+    const blob = new Blob([JSON.stringify(portableList(activeList(),catalog.cards), null, 2)], { type: 'application/json' });
     const url = URL.createObjectURL(blob); const a = document.createElement('a'); a.href = url; a.download = listExportFilename(activeList().name); a.click(); setTimeout(() => URL.revokeObjectURL(url), 1000); toast('Contenuto della lista esportato');
   }
 });
@@ -1110,9 +1340,9 @@ $('#expansion-languages').addEventListener('click', event => {
   state.expansionLanguage = button.dataset.expansionLanguage; renderExpansions();
 });
 $('#expansion-category').addEventListener('change', event => { state.expansionCategory = event.target.value; renderExpansions(); });
-$('#reset-expansion-filters').addEventListener('click', () => { if (!hasExpansionFilters(state)) return; state.expansionQuery = ''; state.expansionLanguage = 'en'; state.expansionCategory = 'expansion'; renderExpansions(); });
+$('#reset-expansion-filters').addEventListener('click', () => { if (!hasExpansionFilters(state)) return; Object.assign(state,defaultExpansionFilters(state.game)); renderExpansions(); });
 $('#search').addEventListener('input', event => { state.query = event.target.value; state.page = 1; render(); });
-$('#home-link').addEventListener('click', event => { event.preventDefault(); navigate('expansions'); });
+$('#home-link').addEventListener('click', event => { event.preventDefault(); navigate('catalog'); });
 $('#page-size').addEventListener('change', event => {
   const size = Number(event.target.value);
   if ([100, 200, 300].includes(size)) { state.pageSize = size; state.page = 1; render(); }
@@ -1126,7 +1356,6 @@ document.addEventListener('change', event => {
     const key = input.dataset.filter;
     if (!['sets', 'categories', 'rarities', 'traits'].includes(key)) return;
     state[key] = input.value === 'all' ? [] : input.checked ? [...new Set([...state[key], input.value])] : state[key].filter(value => value !== input.value);
-    if (key === 'sets' && state.sets.length === 1 && state.sets[0] === 'onepiece:P' && input.checked) { state.sort = 'index-desc'; $('#sort').value = state.sort; }
     state.page = 1; syncFilters(); render();
   }
   if (input.id === 'image-language') {
@@ -1188,27 +1417,31 @@ $('#favorite-list').addEventListener('change', event => {
   activeListId = event.target.value; state.page = 1; render();
 });
 $('#auto-save-list').addEventListener('change', event => {
+  if (libraryLoading) return;
   collection.defaultListId = event.target.checked ? $('#default-favorite-list').value : null;
   persist();
 });
 $('#default-favorite-list').addEventListener('change', event => {
+  if (libraryLoading) return;
   if ($('#auto-save-list').checked) { collection.defaultListId = event.target.value; persist(); }
 });
 $('#favorite-form').addEventListener('submit', event => {
   event.preventDefault();
+  if (libraryLoading) return;
   const selected = $$('#favorite-list-choices input:checked').map(input => input.value);
   if (!selected.length) return;
-  collection = saveFavoriteSelection(collection, pendingFavoriteId, selected, catalog.aliases);
+  collection = saveFavoriteSelection(collection, pendingFavoriteId, selected);
   $('#favorite-dialog').close();
-  refreshFavorites('Preferiti aggiornati');
+  refreshFavorites('Preferiti aggiornati', [pendingFavoriteId]);
 });
 $('#favorite-list-choices').addEventListener('change', () => {
   $('#favorite-form button[type="submit"]').disabled = !$('#favorite-list-choices input:checked');
 });
 $('#list-name-form').addEventListener('submit', event => {
   event.preventDefault();
+  if (libraryLoading) return;
   const name = $('#list-name').value.trim();
-  if (!validListName(name)) { $('#list-name-error').textContent = 'Usa da 1 a 15 lettere o numeri. Sono ammessi anche - _ . ,'; return; }
+  if (!validListName(name)) { $('#list-name-error').textContent = 'Usa da 1 a 15 lettere o numeri. Sono ammessi anche spazi e - _ . ,'; return; }
   const current = pendingListAction === 'rename' ? activeList() : null;
   if (collection.lists.some(list => list.id !== current?.id && normalize(list.name) === normalize(name))) {
     $('#list-name-error').textContent = 'Esiste già una lista con questo nome.'; return;
@@ -1225,11 +1458,14 @@ $('#list-name-form').addEventListener('submit', event => {
   refreshFavorites(current ? 'Lista rinominata' : 'Lista creata');
 });
 $('#import-list').addEventListener('change', async event => {
-  const file = event.target.files[0]; if (!file || !catalog) return;
+  const file = event.target.files[0]; if (!file || !catalog || libraryLoading) return;
+  const accountScope = libraryStore?.scope;
   const targetId = activeList().id;
   try {
     if (file.size > 2_000_000) throw new Error('Il backup supera i 2 MB.');
-    collection = importListContent(collection, targetId, JSON.parse(await file.text()),catalog.cards,catalog.aliases);
+    const incoming = JSON.parse(await file.text());
+    if (libraryLoading || libraryStore?.scope !== accountScope) throw new Error('Account cambiato: seleziona di nuovo il file.');
+    collection = importListContent(collection, targetId, incoming,catalog.cards);
     refreshFavorites(`Contenuto importato in ${collection.lists.find(list => list.id === targetId).name}`);
   } catch (error) { toast(error instanceof SyntaxError ? 'JSON non valido.' : error.message); }
   event.target.value = '';
@@ -1249,39 +1485,55 @@ document.addEventListener('keydown', event => {
   if (event.key === '/' && state.view === 'catalog' && !editing && !$$('dialog[open]').length) { event.preventDefault(); $('#search').focus(); }
   if ($('#card-dialog').open && !editing && !document.activeElement.closest('.variant-list') && ['ArrowLeft', 'ArrowRight'].includes(event.key)) { event.preventDefault(); stepCard(event.key === 'ArrowRight' ? 1 : -1); }
   if (event.key === 'Escape') {
-    if (mobileFiltersOpen) { setMobileFiltersOpen(false); $('#mobile-filter-toggle').focus(); return; }
+    if (mobileFiltersOpen) { setMobileFiltersOpen(false); $('#mobile-filter-toggle').focus({preventScroll:true}); return; }
     const openFilter = $('.multi-filter[open]');
     if (openFilter) { closeFilterPanels(); $('summary', openFilter).focus(); }
+    else if ($('#site-menu').open) { $('#site-menu').open = false; $('#site-menu summary').focus({preventScroll:true}); }
     else if ($('#game-picker').open) $('#game-picker').open = false;
   }
 });
 window.addEventListener('storage', event => {
-  if (event.key !== STORAGE_KEY || !catalog) return;
+  if (event.key !== STORAGE_KEY || !catalog || libraryStore?.scope?.uid) return;
   try {
     collection = event.newValue ? validateLibrary(JSON.parse(event.newValue)) : emptyLibrary();
+    if (libraryStore?.scope) libraryStore.scope.value = validateLibrary(collection);
     render();
     if ($('#favorite-dialog').open) renderFavoriteChoices();
     if ($('#card-dialog').open) openCard(currentCardId, 'refresh');
   }
   catch { toast('Impossibile leggere la selezione aggiornata.'); }
 });
+window.addEventListener('tcg-account-changed', event => {
+  if (!libraryStore || libraryStore.scope?.uid === event.detail.uid) return;
+  for (const id of ['favorite-dialog','list-name-dialog','clear-list-dialog','delete-list-dialog']) if ($('#'+id).open) $('#'+id).close();
+  libraryStore.switchAccount(event.detail.uid,() => event.detail.connect(event.detail.uid));
+});
+window.addEventListener('online', () => libraryStore?.retry());
 window.addEventListener('hashchange', () => { if (catalog && location.hash !== '#gallery') readRoute(); });
 function initialize() {
   try {
     const displaySets = catalogData.sets.map(set => ({ ...set, name: formatSetName(set.name, set.game) }));
     setLabels = setDisplayLabels(displaySets);
     illustratorIndex = indexIllustrators(catalogData.cards);
-    expansionCategories = expansionCategoryMap(displaySets.filter(set => set.game === 'pokemon'));
-    const categories = new Set(expansionCategories.values());
-    $('#expansion-category').innerHTML = '<option value="all">Tutte le categorie</option>' + Object.entries(expansionCategoryNames).filter(([key]) => categories.has(key)).map(([key, name]) => `<option value="${key}">${esc(name)}</option>`).join('');
+    expansionCategories = new Map(['pokemon','onepiece'].flatMap(game => [...expansionCategoryMap(displaySets.filter(set => set.game === game))]));
     catalog = { ...catalogData, cards: catalogData.cards.map(card => ({
       ...card,
       setName: setLabels.get(`${card.game}:${card.setId}`),
       image: new URL(card.image.replace(/^\//, ''), assetBase).href,
       imageVersions: card.imageVersions?.map(version => ({ ...version, image: new URL(version.image.replace(/^\//, ''), assetBase).href })),
     })), sets: displaySets.map(set => ({ ...set, image: set.image ? new URL(set.image.replace(/^\//, ''), assetBase).href : '', symbol: set.symbol ? new URL(set.symbol, assetBase).href : '' })) };
-    try { const saved = loadCollection(localStorage); collection = migrateFavoriteIds(saved.collection,catalog.aliases); if (saved.needsMigration || JSON.stringify(collection)!==JSON.stringify(saved.collection)) persist(); }
+    try { const saved = loadCollection(localStorage); collection = saved.collection; if (saved.needsMigration) persist(); }
     catch { toast('Preferiti non leggibili. Puoi ripristinare un backup.'); }
+    globalThis.TCG_LIBRARIES.validate = validateLibrary;
+    libraryStore = new globalThis.TCG_LIBRARIES.AccountLibraries({storage:localStorage,guestKey:STORAGE_KEY,empty:emptyLibrary,validate:globalThis.TCG_LIBRARIES.validate,
+      onChange(value,{loading}) {
+        const changed = JSON.stringify(collection) !== JSON.stringify(value) || libraryLoading !== loading;
+        collection = validateLibrary(value); libraryLoading = loading;
+        if (changed) { render(); if ($('#card-dialog').open) openCard(currentCardId,'refresh'); }
+      },
+      onStatus(message) { $('#library-status').textContent = message; $('#library-status').hidden = !message; },
+    });
+    libraryStore.switchAccount(null);
     readRoute();
   } catch (error) {
     $('#cards-page').hidden = false; $('#expansions-page').hidden = true; $('#empty-state').hidden = false;

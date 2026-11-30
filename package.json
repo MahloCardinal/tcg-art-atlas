@@ -6,10 +6,13 @@
   "description": "TCG Art Atlas — Catalogo personale di artwork Pokémon e One Piece",
   "engines": { "node": ">=20" },
   "scripts": {
-    "dev": "node scripts/site.mjs",
-    "start": "node scripts/site.mjs",
-    "build": "node scripts/site.mjs --check",
-    "preview": "node scripts/site.mjs",
-    "test": "node scripts/site.mjs --test"
+    "dev": "node site.mjs",
+    "start": "node site.mjs",
+    "build": "node site.mjs --check",
+    "preview": "node site.mjs",
+    "test": "node site.mjs --test",
+    "deploy": "firebase deploy --only hosting --project tcg-art-atlas",
+    "deploy:check": "firebase deploy --only hosting,firestore --project tcg-art-atlas --dry-run --non-interactive",
+    "deploy:firestore": "firebase deploy --only firestore --project tcg-art-atlas"
   }
 }
