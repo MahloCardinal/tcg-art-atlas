@@ -28,6 +28,10 @@ L'accesso Google e i preferiti online usano il progetto Firebase reale. Attualme
 
 ## Pubblicazione
 
+Ogni push su `main` avvia il workflow `.github/workflows/firebase.yml`: esegue i test e pubblica Hosting, regole e indici Firestore sul progetto `tcg-art-atlas`. L'autenticazione usa Workload Identity Federation, limitata a questo repository, al ramo `main` e al workflow di pubblicazione. Non richiede chiavi permanenti o secret Firebase su GitHub. Le esecuzioni sono visibili nella scheda Actions del repository; il sito viene aggiornato quando il workflow termina con successo.
+
+Per mantenere le versioni sincronizzate, caricare le modifiche con commit e push su GitHub. I comandi seguenti restano disponibili per verifica e pubblicazione manuale.
+
 La CLI Firebase deve essere installata e autenticata con un account autorizzato sul progetto. Su questo PC è già disponibile. Su un altro PC usare `npm install -g firebase-tools` e `firebase login`.
 
 ```sh
