@@ -24,6 +24,10 @@ Il server locale è disponibile su `http://127.0.0.1:5300`. La build verifica si
 
 `site.mjs` nella root contiene il server locale e i controlli di test/build. Deve restare versionato per eseguire gli stessi controlli anche su GitHub prima della pubblicazione; non viene incluso nel sito pubblico.
 
+Nel popup, Mostra varianti è centrato sotto Uscita e compare soltanto quando esistono più varianti. Apre una griglia con scorrimento verticale nello spazio dell'immagine principale; Mostra carta o la scelta di una variante ripristinano l'immagine. Selezionare una stampa aggiorna anche gli identificatori e la lingua dell'osservazione. Il placeholder è «Segnala un problema con questa variante».
+
+Su mobile il menu di navigazione/account non ha una X interna: si chiude dal pulsante del menu, con Escape o toccando fuori. Altri filtri resta nascosto durante l'apertura del menu.
+
 L'accesso Google, i preferiti online e le osservazioni usano il progetto Firebase reale. I domini autorizzati sono `tcg-art-atlas.web.app` e `tcg-art-atlas.firebaseapp.com`: per il login usare il sito pubblicato. Il catalogo e i preferiti locali funzionano anche sul server di sviluppo.
 
 ## Osservazioni sulle carte

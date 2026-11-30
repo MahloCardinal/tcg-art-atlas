@@ -839,7 +839,7 @@ function syncMobileFilters() {
   if (!available) mobileFiltersOpen = false;
   const open = available && mobileFiltersOpen;
   const toggle = $('#mobile-filter-toggle');
-  toggle.hidden = !available;
+  toggle.hidden = !available || $('#site-menu').open;
   toggle.setAttribute('aria-expanded', String(open));
   toggle.setAttribute('aria-label', 'Altri filtri');
   if (open) $('#site-menu').open = false;
@@ -913,12 +913,9 @@ $('#site-menu').addEventListener('toggle', () => {
   const open = $('#site-menu').open;
   $('#site-menu summary').setAttribute('aria-label', open ? 'Chiudi menu' : 'Apri menu');
   if (open) { $('#game-picker').open = false; setMobileFiltersOpen(false); }
+  else syncMobileFilters();
 });
 bindOutsideMenuDismiss($('#site-menu'), document);
-$('#site-menu-close').addEventListener('click', event => {
-  event.preventDefault(); event.stopPropagation(); $('#site-menu').open = false;
-  $('#site-menu summary').focus({preventScroll:true});
-});
 window.addEventListener('resize', () => { closeFilterPanels(); syncMobileFilters(); });
 window.addEventListener('scroll', event => {
   if (!(event.target instanceof Element) || !event.target.closest('.filter-options')) closeFilterPanels();
@@ -1178,7 +1175,9 @@ function openCard(id, mode = 'card', productSetId, preferredLanguage) {
   if (!card) return;
   stopVariantImages();
   const previous = catalog.cards.find(card => card.id === currentCardId);
-  const variantScroll = previous && cardArtworkKey(previous) === cardArtworkKey(card) && $('#card-dialog').open ? $('.variant-list')?.scrollLeft || 0 : 0;
+  const sameArtwork = previous && cardArtworkKey(previous) === cardArtworkKey(card) && $('#card-dialog').open;
+  const variantScroll = sameArtwork ? $('.variant-list')?.scrollTop || 0 : 0;
+  const preservePicker = sameArtwork && ['language','refresh'].includes(mode) && $('#card-dialog').dataset.variantsOpen === 'true';
   currentCardId = id;
   const dialog = $('#card-dialog');
   const preservePosition = dialog.open && ['variant','language','refresh'].includes(mode);
@@ -1192,6 +1191,7 @@ function openCard(id, mode = 'card', productSetId, preferredLanguage) {
   }
   dialog.classList.toggle('instant-version', mode === 'variant' || mode === 'language');
   const variants = cardPopupVersions(catalog.cards, card, catalog.sets, catalog.products);
+  const pickerOpen = preservePicker && variants.length > 1;
   const preferredSetId = productSetId || (mode === 'refresh' ? currentCardProductId : '') || cardDisplaySet(card, state.sets, catalog.sets).id;
   let activeVersion = selectPopupVersion(variants, id, preferredSetId);
   const versions = activeVersion.imageVersions;
@@ -1212,10 +1212,15 @@ function openCard(id, mode = 'card', productSetId, preferredLanguage) {
     ['Illustratore', card.illustrator ? `<a href="#illustratore/${encodeURIComponent(card.illustrator)}" data-illustrator="${esc(card.illustrator)}">${esc(card.illustrator)}</a>` : 'N.D.', true],
   ];
   const printTypes = card.game === 'pokemon' ? pokemonPrintTypes(card) : '';
+  const variantItems = variants.map(entry => {
+    const other = entry.versionKey === activeVersion.versionKey ? {...activeVersion,image:image.image} : entry;
+    return `<button class="variant-thumb ${other.versionKey === activeVersion.versionKey ? 'selected' : ''}" data-variant="${esc(other.id)}" data-variant-set="${esc(other.productId || other.setId)}" title="${esc(other.variantLabel)}" aria-label="${esc(other.variantLabel)} — ${esc(cardPrintCode(other))}" aria-pressed="${other.versionKey === activeVersion.versionKey}"><img data-src="${esc(other.image)}" alt="" decoding="async"/><span>${esc(other.variantLabel)}</span></button>`;
+  }).join('');
+  dialog.dataset.variantsOpen = String(pickerOpen && variants.length > 1);
   dialog.innerHTML = `
     <button class="detail-close icon-button" data-close="card-dialog" aria-label="Chiudi carta">${icon('close')}</button>
     <div class="detail-body">
-    <div class="detail-art"><div class="detail-image-frame"><button class="detail-image-open" data-enlarge-image aria-label="Schermo intero: ${esc(card.name)}"><img id="detail-image" fetchpriority="high" decoding="async" data-src="${esc(image.image)}" width="${image.width || card.imageWidth}" height="${image.height || card.imageHeight}" alt="${esc(card.name)} — ${esc(card.code)} — ${esc(languageName(image.language))}"/></button><div class="detail-image-actions"><button class="detail-fullscreen" data-enlarge-image>${icon('expand')}Schermo intero</button><a class="detail-new-tab" data-image-tab href="${esc(image.image)}" target="_blank" rel="noopener">Immagine in una nuova scheda${icon('external')}</a></div></div><p class="detail-image-hint">Tocca l’immagine per ingrandirla</p></div>
+    <div class="detail-art"><div class="detail-image-frame"><div class="detail-main-image" ${pickerOpen ? 'hidden' : ''}><button class="detail-image-open" data-enlarge-image aria-label="Schermo intero: ${esc(card.name)}"><img id="detail-image" fetchpriority="high" decoding="async" data-src="${esc(image.image)}" width="${image.width || card.imageWidth}" height="${image.height || card.imageHeight}" alt="${esc(card.name)} — ${esc(card.code)} — ${esc(languageName(image.language))}"/></button><div class="detail-image-actions"><button class="detail-fullscreen" data-enlarge-image>${icon('expand')}Schermo intero</button><a class="detail-new-tab" data-image-tab href="${esc(image.image)}" target="_blank" rel="noopener">Immagine in una nuova scheda${icon('external')}</a></div></div>${variants.length > 1 ? `<section id="variant-picker" class="variant-picker" aria-label="Varianti della carta" ${pickerOpen ? '' : 'hidden'}><div class="variant-list" tabindex="0" aria-label="Varianti disponibili">${variantItems}</div></section>` : ''}</div><p class="detail-image-hint">Tocca l’immagine per ingrandirla</p></div>
     <div class="detail-info"><div class="detail-info-content">
       <header class="detail-heading">${favoriteMarkup(card, true)}<h2 id="detail-title">${esc(card.name)}</h2></header>
       <dl class="detail-facts">${facts.map(([name, value, markup], index) => `<div><dt>${esc(name)}</dt><dd>${markup ? factValue(value) : esc(factValue(value))}</dd></div>${index === 0 ? `<div class="card-identity-row"><dt>${card.game === 'pokemon' ? 'Numero' : 'Codice'} / Rarità</dt><dd class="inline-facts"><span class="card-number">${esc(numbersLabel(card))}</span><span>${esc(factValue(cardRarities(card).join(' / ')))}</span></dd></div>` : ''}`).join('')}
@@ -1223,18 +1228,28 @@ function openCard(id, mode = 'card', productSetId, preferredLanguage) {
         ${printTypes ? `<div class="print-types-row"><dt>Tipologie</dt><dd>${esc(printTypes)}</dd></div>` : ''}
         <div class="release-date-row"><dt>Uscita</dt><dd class="inline-facts release-date-values">${popupReleaseDateRows(displaySet).map(row => `<span>${row.region ? `<span class="region-code">${esc(row.region)}:</span> ` : ''}${row.date ? `<time datetime="${esc(row.date)}" title="${esc(dateLabel(row.date))}">${shortDateLabel(row.date)}</time>` : 'N.D.'}</span>`).join('')}</dd></div>
       </dl>
-      <form class="card-observation-form" data-card-id="${esc(card.id)}" data-product-set="${esc(currentCardSetId)}" data-product-id="${esc(currentCardProductId)}" data-version-key="${esc(card.id+':'+currentCardProductId)}" data-language="${esc(image.language)}"><label for="card-observation">Osservazioni</label><div class="observation-fields"><textarea id="card-observation" name="text" maxlength="5000" rows="1" placeholder="Segnala un problema della carta o di questa variante…" required>${esc(reviewDrafts.get(card.id+':'+currentCardProductId)?.text || '')}</textarea><button type="submit" class="secondary-button">Invia</button></div><p class="observation-status" role="status" aria-live="polite"></p></form>
-        ${variants.length > 1 ? `<section class="variants" aria-label="Versioni della carta"><h3>Versioni</h3><div class="variant-list" tabindex="0" aria-label="Versioni disponibili">${variants.map(entry => { const other = entry.versionKey === activeVersion.versionKey ? {...activeVersion,image:image.image} : entry; return `<button class="variant-thumb ${other.versionKey === activeVersion.versionKey ? 'selected' : ''}" data-variant="${esc(other.id)}" data-variant-set="${esc(other.productId || other.setId)}" title="${esc(other.variantLabel)}" aria-label="${esc(other.variantLabel)} — ${esc(cardPrintCode(other))}" aria-pressed="${other.versionKey === activeVersion.versionKey}"><img data-src="${esc(other.image)}" alt="" decoding="async"/><span>${esc(other.variantLabel)}</span></button>`; }).join('')}</div></section>` : ''}
+      ${variants.length > 1 ? `<div class="variant-toggle-row"><button type="button" class="secondary-button" data-toggle-variants aria-controls="variant-picker" aria-expanded="${pickerOpen}">${pickerOpen ? 'Mostra carta' : 'Mostra varianti'}</button></div>` : ''}
+      <form class="card-observation-form" data-card-id="${esc(card.id)}" data-product-set="${esc(currentCardSetId)}" data-product-id="${esc(currentCardProductId)}" data-version-key="${esc(card.id+':'+currentCardProductId)}" data-language="${esc(image.language)}"><label for="card-observation">Osservazioni</label><div class="observation-fields"><textarea id="card-observation" name="text" maxlength="5000" rows="1" placeholder="Segnala un problema con questa variante" required>${esc(reviewDrafts.get(card.id+':'+currentCardProductId)?.text || '')}</textarea><button type="submit" class="secondary-button">Invia</button></div><p class="observation-status" role="status" aria-live="polite"></p></form>
     </div><nav class="detail-navigation page-controls" aria-label="Navigazione carte filtrate"><button class="icon-button" data-step="-1" aria-label="Carta precedente" ${filteredCardIds.length < 2 ? 'disabled' : ''}>${icon('left')}</button><span aria-live="polite">${filteredCardIndex + 1}/${filteredCardIds.length}</span><button class="icon-button" data-step="1" aria-label="Carta successiva" ${filteredCardIds.length < 2 ? 'disabled' : ''}>${icon('right')}</button></nav></div></div>`;
   if (!dialog.open) dialog.showModal();
   if (!preservePosition) $('.detail-close').focus({preventScroll:true});
-  else if (hadVariantFocus) $('.variant-thumb.selected')?.focus({preventScroll:true});
+  else if (hadVariantFocus) (pickerOpen ? $('.variant-thumb.selected') : $('[data-toggle-variants]'))?.focus({preventScroll:true});
   else if (hadLanguageFocus) $('#image-language')?.focus({preventScroll:true});
   dialog.scrollTop = popupScroll.dialog;
   $('.detail-info-content').scrollTop = popupScroll.content;
   $('.detail-body').scrollTop = popupScroll.body;
-  if ($('.variant-list')) $('.variant-list').scrollLeft = variantScroll;
-  stopVariantImages = loadVisibleImages(dialog);
+  if ($('.variant-list')) $('.variant-list').scrollTop = variantScroll;
+  stopVariantImages = loadVisibleImages(pickerOpen ? $('#variant-picker') : $('.detail-main-image'));
+}
+function toggleVariantPicker() {
+  const dialog=$('#card-dialog'),panel=$('#variant-picker');
+  if (!panel) return;
+  const open=dialog.dataset.variantsOpen!=='true',button=$('[data-toggle-variants]');
+  dialog.dataset.variantsOpen=String(open);
+  panel.hidden=!open;$('.detail-main-image').hidden=open;
+  button.setAttribute('aria-expanded',String(open));button.textContent=open?'Mostra carta':'Mostra varianti';
+  stopVariantImages();stopVariantImages=loadVisibleImages(open?panel:$('.detail-main-image'));
+  if (open) $('.variant-thumb.selected')?.focus({preventScroll:true});
 }
 function stepCard(delta) {
   if (filteredCardIds.length < 2) return;
@@ -1275,6 +1290,7 @@ document.addEventListener('click', event => {
     state.page = 1; populateFilters(); render(); return;
   }
   if (button.dataset.favorite) return toggleFavorite(button.dataset.favorite);
+  if (button.hasAttribute('data-toggle-variants')) return toggleVariantPicker();
   if (button.dataset.variant) return openCard(button.dataset.variant, 'variant', button.dataset.variantSet);
   if (button.dataset.openCard) return openCard(button.dataset.openCard);
   if (button.dataset.game) return navigate(state.view === 'illustrator' ? 'catalog' : state.view, button.dataset.game);
