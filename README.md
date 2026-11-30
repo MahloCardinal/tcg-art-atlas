@@ -21,7 +21,7 @@ Il catalogo è statico e funziona interamente nel browser. Firebase Hosting pubb
 | `public/privacy.html`, `public/termini.html` | Informazioni legali |
 | `scripts/site.mjs` | Server locale, test e verifica predeploy |
 | `scripts/firebase.mjs` | Lettura amministrativa delle note e pulizia sicura dello storico Hosting |
-| `.github/workflows/firebase.yml` | Pubblicazione automatica dai push su main |
+| `.github/workflows/firebase.yml` | Workflow predisposto per pubblicare dai push su main |
 | `.firebaserc`, `firebase.json`, `firestore.rules` | Progetto Firebase, Hosting e permessi dati |
 | `package.json`, `.gitattributes`, `.gitignore` | Comandi e trasferimento Git; gitignore volutamente vuoto |
 
@@ -40,7 +40,7 @@ Serve Node >=20; non è necessario installare dipendenze del progetto.
 
 La destinazione è [tcg-art-atlas.web.app](https://tcg-art-atlas.web.app), progetto Firebase `tcg-art-atlas`. Il contenuto statico può essere aperto anche con `public/index.html`; account e osservazioni richiedono un’origine supportata da Firebase e connessione. Il server locale non scrive più note in un documento locale.
 
-Un push su `main` attiva il workflow GitHub: test, autenticazione Google Cloud tramite identità federata, pulizia dello storico, deploy e conservazione della versione online. Mantenere i percorsi dei comandi sincronizzati con `package.json`; non aggiungere chiavi private o credenziali al repository. La manutenzione tramite CLI usa la sessione Firebase/ADC già autorizzata, senza trasferire credenziali tra PC.
+Il workflow GitHub è attualmente disattivato manualmente: i push su `main` non pubblicano il sito. Finché resta disattivato, eseguire separatamente push Git e deploy Firebase. Non riattivarlo senza istruzioni dell’utente. Quando abilitato, esegue test, autenticazione Google Cloud tramite identità federata, pulizia dello storico, deploy e conservazione della versione online. Mantenere i percorsi dei comandi sincronizzati con `package.json`; non aggiungere chiavi private o credenziali al repository. La manutenzione tramite CLI usa la sessione Firebase/ADC già autorizzata, senza trasferire credenziali tra PC.
 
 Prima di intervenire, controllare stato Git e release Firebase, soprattutto se l’utente ha lavorato su un altro PC. La release attiva è il riferimento per un ripristino richiesto dall’utente; Hosting non contiene README, script, configurazioni locali o cronologia Git. Non sovrascrivere modifiche locali senza valutarle. Non committare, effettuare push o pubblicare senza autorizzazione; usare messaggi di commit descrittivi. Non ricreare la configurazione con `firebase init`.
 
