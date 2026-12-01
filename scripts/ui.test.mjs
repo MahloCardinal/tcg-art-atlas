@@ -33,6 +33,57 @@ test('Un solo checkbox mostra la propria etichetta, compresi colore e nome compl
   context.state.traits=['chosen','other'];runInContext('syncFilters()',context);assert.equal(document.querySelector('#type-filter .filter-value').textContent,'2 colori selezionati');
   context.state.traits=[];runInContext('syncFilters()',context);assert.equal(document.querySelector('#type-filter .filter-value').textContent,'Ogni colore');
 });
+
+test('La prima apertura di ogni filtro posiziona solo il menu e conserva tutte le immagini della galleria',()=>{
+  const {document,context}=fixture(),ids=['set-filter','category-filter','rarity-filter','type-filter'];
+  document.body.innerHTML='<header class="app-header"></header>'+ids.map(id=>`<details class="multi-filter" id="${id}"><summary><span class="filter-value">Ogni</span></summary><div class="filter-options"><input></div></details>`).join('')+'<div id="gallery"><article><img src="loaded.webp"></article></div>';
+  const gallery=document.querySelector('#gallery'),tile=gallery.firstElementChild,image=tile.firstElementChild;
+  Object.assign(context,{$:(s,root=document)=>root.querySelector(s),$$:(s,root=document)=>[...root.querySelectorAll(s)],mobileFilterMedia:{matches:false},window:{innerHeight:900},closeChoicePanels(){},render(){throw Error('Non ridisegnare la pagina');},renderCardResults(){throw Error('Non ridisegnare le carte');}});
+  for(const node of document.querySelectorAll('.app-header,.multi-filter,.filter-value'))node.getBoundingClientRect=()=>({left:20,top:100,bottom:132,width:160});
+  for(const filter of document.querySelectorAll('.multi-filter'))Object.defineProperty(filter,'open',{get:()=>filter.hasAttribute('open'),set:open=>open?filter.setAttribute('open',''):filter.removeAttribute('open')});
+  new Script(source.slice(source.indexOf('function closeFilterPanels('),source.indexOf("document.addEventListener('click', event => {\n  if (!event.target.closest('.multi-filter"))).runInContext(context);
+  for(const mobile of [false,true])for(const id of ids){
+    context.mobileFilterMedia.matches=mobile;const filter=document.getElementById(id);filter.open=false;
+    filter.querySelector('summary').dispatchEvent(new document.defaultView.Event('click',{bubbles:true}));
+    assert.equal(filter.open,false);assert.equal(filter.querySelector('.filter-options').style.position,mobile?'absolute':'fixed','Il menu va posizionato prima dell’apertura nativa');
+    filter.open=true;filter.dispatchEvent(new document.defaultView.Event('toggle'));
+    assert.equal(document.querySelector('#gallery'),gallery);assert.equal(gallery.firstElementChild,tile);assert.equal(tile.firstElementChild,image);assert.equal(image.getAttribute('src'),'loaded.webp');assert.equal(image.className,'');
+    assert.equal(document.querySelectorAll('.multi-filter[open]').length,1);
+  }
+});
+
+test('Tutti i mazzi ST e le loro lingue caricano il popup con un solo caricatore per immagine',async()=>{
+  const {document,context}=fixture(),raw=(await readFile(new URL('../public/catalog.js',import.meta.url),'utf8')).trim();
+  const catalog=JSON.parse(raw.slice('globalThis.TCG_ART_ATLAS_CATALOG='.length,-1));
+  document.body.innerHTML='<dialog id="card-dialog"></dialog>';
+  document.defaultView.HTMLElement.prototype.focus=function(){};
+  Object.defineProperty(document,'activeElement',{get:()=>document.body});
+  const dialog=document.querySelector('dialog');dialog.showModal=()=>{dialog.open=true;};
+  const observers=new Set();class Observer{constructor(callback){this.callback=callback;this.targets=new Set();observers.add(this);}observe(image){this.targets.add(image);}unobserve(image){this.targets.delete(image);}disconnect(){this.targets.clear();observers.delete(this);}}
+  Object.assign(context,{catalog,state:{sets:[]},results:[],visibleCount:0,currentCardId:undefined,currentCardSetId:undefined,currentCardProductId:undefined,filteredCardIds:[],filteredCardIndex:0,imageLanguages:new Map(),popupLanguage:undefined,
+    $:(s,root=document)=>root.querySelector(s),IntersectionObserver:Observer,stopDetailImage:()=>{},stopVariantImages:()=>{},renderCardmarketPrice:()=>{},esc:v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),icon:()=>'',numbersLabel:c=>c.code,languageName:l=>l,dateLabel:d=>d,shortDateLabel:d=>d,favoriteMarkup:()=>'',reviewDrafts:new Map()});
+  new Script(source.slice(source.indexOf('function openCard('),source.indexOf('function stepCard('))).runInContext(context);
+  const open=runInContext('openCard',context),products=catalog.products.filter(p=>p.game==='onepiece'&&/^ST\d{2}$/.test(p.id));
+  let tested=0,withoutVariants=0;
+  for(const product of products)for(const card of catalog.cards.filter(c=>c.game==='onepiece'&&c.productVersions.some(v=>v.productId===product.id)))for(const view of runInContext('cardProductImages',context)(card,product.id)){
+    dialog.open=false;dialog.dispatchEvent(new document.defaultView.Event('close'));
+    open(card.id,'card',product.id,view.language);
+    const main=dialog.querySelector('#detail-image');
+    assert.equal(main.dataset.src,view.image,card.id+':'+product.id+':'+view.language);
+    assert.equal([...observers].filter(o=>o.targets.has(main)).length,1,'Un solo caricatore deve gestire la principale: '+card.id);
+    if(!dialog.querySelector('.detail-variants'))withoutVariants++;
+    for(const observer of [...observers])observer.callback([...observer.targets].map(target=>({target,isIntersecting:true})));
+    for(const image of dialog.querySelectorAll('img[src]')){assert.notEqual(image.getAttribute('src'),'undefined');image.dispatchEvent(new document.defaultView.Event('load'));}
+    assert.equal(main.getAttribute('src'),view.image);assert.equal(main.className,'');
+    // A cached image retained by a language/refresh patch must remain visible.
+    Object.defineProperties(main,{complete:{configurable:true,value:true},naturalWidth:{configurable:true,value:600}});
+    open(card.id,'refresh',product.id,view.language);
+    assert.equal(dialog.querySelector('#detail-image'),main);assert.equal(main.className,'');assert.equal(main.getAttribute('src'),view.image);
+    tested++;
+  }
+  assert.ok(products.length>=36);assert.ok(tested>=1300);assert.ok(withoutVariants>0);
+  console.log(`Popup ST verificati: ${products.length} mazzi, ${tested} combinazioni carta/prodotto/lingua; ${withoutVariants} senza pannello varianti.`);
+});
 function popup(image,selected,label='Caption'){
   return `<div><div class="detail-heading">H</div><dl class="detail-facts">F</dl><form class="card-observation-form"></form><nav class="detail-navigation"></nav><button class="detail-image-open" aria-label="Open"><img id="detail-image" data-src="${image}"></button><a data-image-tab href="${image}"></a><div class="variant-list">${['a','b'].map(key=>`<button data-render-key="${key}" class="variant-thumb${selected===key?' selected':''}" data-variant="${key}" data-variant-set="set" title="${key}" aria-label="${key}" aria-pressed="${selected===key}"><img data-src="${key}.webp"><span>${key==='a'?label:'B'}</span></button>`).join('')}</div></div>`;
 }

@@ -153,7 +153,6 @@ select { width: 100%; appearance: none; background-image: url("data:image/svg+xm
 .set-symbol { width: 22px; height: 22px; object-fit: contain; flex-shrink: 0; padding: 2px; border-radius: 3px; background: #e9edf2; }
 .expansion-meta { display: flex; flex-wrap: nowrap; align-items: baseline; font-size: 11px; color: var(--muted); font-variant-numeric: tabular-nums; }
 .expansion-meta .regional-date+.regional-date { margin-left: 5px; padding-left: 5px; border-left: 1px solid #ffffff26; }
-.expansion-meta .region-code { font-size: 9px; }
 .expansion-wordmark { color: var(--text); font-size: 20px; font-weight: 650; text-align: center; }
 .expansion-tile[data-set-game=onepiece] h4 { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; white-space: normal; overflow: hidden; font-size: 13px; min-height: 2.7em; }
 .catalog { min-width: 0; padding: 18px 28px 28px; }
@@ -293,7 +292,6 @@ dialog::backdrop { background: #090b12cf; backdrop-filter: blur(4px); animation:
 .detail-facts .inline-facts { display: flex; align-items: baseline; justify-content: flex-end; min-width: 0; }
 .inline-facts>span+span { border-left: 1px solid #ffffff26; padding-left: 9px; margin-left: 9px; }
 .card-identity-row .card-number, .release-date-values { white-space: nowrap; }
-.detail-facts .release-date-values { font-size: 12px; }
 .release-date-values .region-code { color: var(--muted); font-size: 11px; }
 .detail-facts dt { color: var(--muted); flex-shrink: 0; }
 .detail-facts dd { margin: 0; min-width: 0; text-align: right; overflow-wrap: anywhere; }

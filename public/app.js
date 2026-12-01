@@ -301,7 +301,7 @@ function mergePopupLanguages(versions) {
   return combined.map(version => ({...version, imageVersions:version.imageVersions.filter(image => {
     if (image.language === version.imageLanguage || version.languagePrints.length > 1) return true;
     // An unverified shared translation must not act as another version's image.
-    return !combined.some(other=>other!==version && other.languagePrints.some(print=>print.image===image.image || (print.image!==version.image && print.imageVersions.some(view=>view.language===image.language && view.image===image.image))));
+    return !combined.some(other=>other!==version && other.languagePrints.some(print=>print.id!==version.id && (print.image===image.image || (print.image!==version.image && print.imageVersions.some(view=>view.language===image.language && view.image===image.image)))));
   })}));
 }
 function cardPopupVersions(cards, card, sets, productCatalog = []) {
@@ -1050,11 +1050,17 @@ function positionFilterPanel(filter) {
   if (upward) panel.style.bottom = `${mobile ? filterBox.bottom - anchor.top + 5 : window.innerHeight - anchor.top + 5}px`;
   else panel.style.top = `${mobile ? anchor.bottom - filterBox.top + 5 : anchor.bottom + 5}px`;
 }
-$$('.multi-filter').forEach(filter => filter.addEventListener('toggle', () => {
-  if (!filter.open) return;
-  closeFilterPanels(filter);
-  positionFilterPanel(filter);
-}));
+$$('.multi-filter').forEach(filter => {
+  // Native details opens after click; position its menu before that first paint.
+  filter.addEventListener('click', event => {
+    if (!filter.open && event.target.closest('summary')) positionFilterPanel(filter);
+  });
+  filter.addEventListener('toggle', () => {
+    if (!filter.open) return;
+    closeFilterPanels(filter);
+    positionFilterPanel(filter);
+  });
+});
 document.addEventListener('click', event => {
   if (!event.target.closest('.multi-filter, .choice-select')) closeFilterPanels();
   if (!event.target.closest('.game-picker')) $('#game-picker').open = false;

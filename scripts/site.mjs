@@ -272,7 +272,7 @@ async function test(){
     for(const version of grouped){
       assert.ok(version.imageVersions.length,version.versionKey);assert.equal(new Set(version.imageVersions.map(i=>i.language)).size,version.imageVersions.length);
       if(version.languagePrints.length>1)translationPairs++;
-      for(const image of version.imageVersions)if(image.language!==version.imageLanguage)assert.ok(!grouped.some(other=>other!==version&&other.image===image.image&&other.image!==version.image),'Language must not select a different version thumbnail: '+version.versionKey);
+      for(const image of version.imageVersions)if(image.language!==version.imageLanguage)assert.ok(!grouped.some(other=>other!==version&&other.id!==version.id&&other.image===image.image&&other.image!==version.image),'Language must not select a different artwork thumbnail; product editions of the same record may share translations: '+version.versionKey);
     }
   }
   assert.ok(translationPairs>9000);
