@@ -1,23 +1,990 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "game": "onepiece",
-  "scope": "OP18 Black",
+  "scope": "OP18",
   "currency": "EUR",
   "metric": "trend",
-  "createdAt": "2026-11-29T02:46:55+0100",
+  "createdAt": "2026-12-01T02:41:21+0100",
   "catalogCreatedAt": "2026-11-30T13:10:44+0100",
-  "source": "https://downloads.s3.cardmarket.com/productCatalog/priceGuide/price_guide_18.json",
+  "sources": {
+    "products": "https://downloads.s3.cardmarket.com/productCatalog/productList/products_singles_18.json",
+    "prices": "https://downloads.s3.cardmarket.com/productCatalog/priceGuide/price_guide_18.json"
+  },
   "entries": [
+    {
+      "cardId": "op-OP18-preview-OP18-001",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923665,
+      "idExpansion": 6772,
+      "trend": 0.04,
+      "low": 0.02,
+      "avg": 0.23,
+      "avg1": 0.08,
+      "avg7": 0.08,
+      "avg30": 0.09
+    },
+    {
+      "cardId": "op-OP17-119_p2",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923823,
+      "idExpansion": 6772,
+      "trend": 14.52,
+      "low": 16.99,
+      "avg": 54.95,
+      "avg1": 19.45,
+      "avg7": 19.07,
+      "avg30": 20.53
+    },
+    {
+      "cardId": "op-OP18-001_p1",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923666,
+      "idExpansion": 6772,
+      "trend": 16.28,
+      "low": 22.06,
+      "avg": 70,
+      "avg1": 24.7,
+      "avg7": 24.81,
+      "avg30": 24.81
+    },
+    {
+      "cardId": "op-OP18-002",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923667,
+      "idExpansion": 6772,
+      "trend": 0.03,
+      "low": 0.02,
+      "avg": 0.25,
+      "avg1": 0.07,
+      "avg7": 0.08,
+      "avg30": 0.1
+    },
+    {
+      "cardId": "op-OP18-003",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923669,
+      "idExpansion": 6772,
+      "trend": 0.03,
+      "low": 0.02,
+      "avg": 0.2,
+      "avg1": 0.05,
+      "avg7": 0.06,
+      "avg30": 0.07
+    },
+    {
+      "cardId": "op-OP18-004",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923670,
+      "idExpansion": 6772,
+      "trend": 0.08,
+      "low": 0.02,
+      "avg": 0.71,
+      "avg1": 0.2,
+      "avg7": 0.19,
+      "avg30": 0.22
+    },
+    {
+      "cardId": "op-OP18-004_p1",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923671,
+      "idExpansion": 6772,
+      "trend": 7.43,
+      "low": 4.49,
+      "avg": 9.34,
+      "avg1": 6.71,
+      "avg7": 7.9,
+      "avg30": 7.84
+    },
+    {
+      "cardId": "op-OP18-005",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923672,
+      "idExpansion": 6772,
+      "trend": 0.03,
+      "low": 0.02,
+      "avg": 0.08,
+      "avg1": 0.03,
+      "avg7": 0.03,
+      "avg30": 0.03
+    },
+    {
+      "cardId": "op-OP18-006",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923673,
+      "idExpansion": 6772,
+      "trend": 0.02,
+      "low": 0.02,
+      "avg": 0.1,
+      "avg1": 0.07,
+      "avg7": 0.04,
+      "avg30": 0.06
+    },
+    {
+      "cardId": "op-OP18-007",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923674,
+      "idExpansion": 6772,
+      "trend": 0.02,
+      "low": 0.02,
+      "avg": 0.49,
+      "avg1": 0.03,
+      "avg7": 0.03,
+      "avg30": 0.05
+    },
+    {
+      "cardId": "op-OP18-008",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923675,
+      "idExpansion": 6772,
+      "trend": 0.02,
+      "low": 0.02,
+      "avg": 1,
+      "avg1": 0.14,
+      "avg7": 0.13,
+      "avg30": 0.17
+    },
+    {
+      "cardId": "op-OP18-009",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923676,
+      "idExpansion": 6772,
+      "trend": 0.21,
+      "low": 0.02,
+      "avg": 0.7,
+      "avg1": 0.18,
+      "avg7": 0.33,
+      "avg30": 0.28
+    },
+    {
+      "cardId": "op-OP18-010",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923677,
+      "idExpansion": 6772,
+      "trend": 0.04,
+      "low": 0.02,
+      "avg": 0.3,
+      "avg1": 0.07,
+      "avg7": 0.08,
+      "avg30": 0.1
+    },
+    {
+      "cardId": "op-OP18-011",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923678,
+      "idExpansion": 6772,
+      "trend": 0.03,
+      "low": 0.15,
+      "avg": 6,
+      "avg1": 0.97,
+      "avg7": 0.93,
+      "avg30": 1.14
+    },
+    {
+      "cardId": "op-OP18-011_p1",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923679,
+      "idExpansion": 6772,
+      "trend": 4.81,
+      "low": 5,
+      "avg": 25,
+      "avg1": 8.13,
+      "avg7": 7.39,
+      "avg30": 7.65
+    },
+    {
+      "cardId": "op-OP18-012",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923680,
+      "idExpansion": 6772,
+      "trend": 0.02,
+      "low": 0.02,
+      "avg": 0.25,
+      "avg1": 0.04,
+      "avg7": 0.05,
+      "avg30": 0.08
+    },
+    {
+      "cardId": "op-OP18-013",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923681,
+      "idExpansion": 6772,
+      "trend": 0.02,
+      "low": 0.02,
+      "avg": 1,
+      "avg1": 0.16,
+      "avg7": 0.16,
+      "avg30": 0.2
+    },
+    {
+      "cardId": "op-OP18-014",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923682,
+      "idExpansion": 6772,
+      "trend": 0.02,
+      "low": 0.02,
+      "avg": 0.1,
+      "avg1": 0.03,
+      "avg7": 0.03,
+      "avg30": 0.04
+    },
+    {
+      "cardId": "op-OP18-015",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923683,
+      "idExpansion": 6772,
+      "trend": 0.03,
+      "low": 0.02,
+      "avg": 0.25,
+      "avg1": 0.04,
+      "avg7": 0.09,
+      "avg30": 0.1
+    },
+    {
+      "cardId": "op-OP18-016",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923684,
+      "idExpansion": 6772,
+      "trend": 0.02,
+      "low": 0.02,
+      "avg": 0.35,
+      "avg1": 0.04,
+      "avg7": 0.04,
+      "avg30": 0.05
+    },
+    {
+      "cardId": "op-OP18-017",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923685,
+      "idExpansion": 6772,
+      "trend": 0.02,
+      "low": 0.02,
+      "avg": 0.1,
+      "avg1": 0.03,
+      "avg7": 0.03,
+      "avg30": 0.05
+    },
+    {
+      "cardId": "op-OP18-018",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923686,
+      "idExpansion": 6772,
+      "trend": 0.02,
+      "low": 0.02,
+      "avg": 0.32,
+      "avg1": 0.04,
+      "avg7": 0.06,
+      "avg30": 0.06
+    },
+    {
+      "cardId": "op-OP18-019",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923687,
+      "idExpansion": 6772,
+      "trend": 0.05,
+      "low": 0.02,
+      "avg": 0.67,
+      "avg1": 0.14,
+      "avg7": 0.14,
+      "avg30": 0.19
+    },
+    {
+      "cardId": "op-OP18-020",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923688,
+      "idExpansion": 6772,
+      "trend": 0.02,
+      "low": 0.02,
+      "avg": 0.43,
+      "avg1": 0.07,
+      "avg7": 0.08,
+      "avg30": 0.09
+    },
+    {
+      "cardId": "op-OP18-021",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923689,
+      "idExpansion": 6772,
+      "trend": 0.02,
+      "low": 0.02,
+      "avg": 0.5,
+      "avg1": 0.12,
+      "avg7": 0.08,
+      "avg30": 0.09
+    },
+    {
+      "cardId": "op-OP18-021_p1",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923690,
+      "idExpansion": 6772,
+      "trend": 24.64,
+      "low": 37,
+      "avg": 64.45,
+      "avg1": 36.75,
+      "avg7": 31.65,
+      "avg30": 30.3
+    },
+    {
+      "cardId": "op-OP18-022",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923691,
+      "idExpansion": 6772,
+      "trend": 0.02,
+      "low": 0.02,
+      "avg": 0.99,
+      "avg1": 0.1,
+      "avg7": 0.08,
+      "avg30": 0.11
+    },
+    {
+      "cardId": "op-OP18-022_p1",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923692,
+      "idExpansion": 6772,
+      "trend": 21.78,
+      "low": 28.5,
+      "avg": 72.5,
+      "avg1": 31.3,
+      "avg7": 32.03,
+      "avg30": 34.9
+    },
+    {
+      "cardId": "op-OP18-023",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923693,
+      "idExpansion": 6772,
+      "trend": 0.03,
+      "low": 0.02,
+      "avg": 0.08,
+      "avg1": 0.04,
+      "avg7": 0.04,
+      "avg30": 0.07
+    },
+    {
+      "cardId": "op-OP18-024",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923694,
+      "idExpansion": 6772,
+      "trend": 0.02,
+      "low": 0.02,
+      "avg": 0.27,
+      "avg1": 0.05,
+      "avg7": 0.04,
+      "avg30": 0.05
+    },
+    {
+      "cardId": "op-OP18-025",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923695,
+      "idExpansion": 6772,
+      "trend": 0.06,
+      "low": 0.02,
+      "avg": 0.04,
+      "avg1": 0.05,
+      "avg7": 0.06,
+      "avg30": 0.06
+    },
+    {
+      "cardId": "op-OP18-026",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923696,
+      "idExpansion": 6772,
+      "trend": 0.07,
+      "low": 0.02,
+      "avg": 0.87,
+      "avg1": 0.22,
+      "avg7": 0.19,
+      "avg30": 0.24
+    },
+    {
+      "cardId": "op-OP18-027",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923697,
+      "idExpansion": 6772,
+      "trend": 0.12,
+      "low": 0.02,
+      "avg": 0.86,
+      "avg1": 0.28,
+      "avg7": 0.24,
+      "avg30": 0.26
+    },
+    {
+      "cardId": "op-OP18-028",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923698,
+      "idExpansion": 6772,
+      "trend": 0.05,
+      "low": 0.02,
+      "avg": 0.04,
+      "avg1": 0.05,
+      "avg7": 0.05,
+      "avg30": 0.05
+    },
+    {
+      "cardId": "op-OP18-029",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923699,
+      "idExpansion": 6772,
+      "trend": 0.05,
+      "low": 0.02,
+      "avg": 0.84,
+      "avg1": 0.22,
+      "avg7": 0.17,
+      "avg30": 0.21
+    },
+    {
+      "cardId": "op-OP18-029_p1",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923700,
+      "idExpansion": 6772,
+      "trend": 3.57,
+      "low": 3.5,
+      "avg": 20,
+      "avg1": 5.62,
+      "avg7": 6,
+      "avg30": 6.56
+    },
+    {
+      "cardId": "op-OP18-030",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923701,
+      "idExpansion": 6772,
+      "trend": 0.04,
+      "low": 0.02,
+      "avg": 0.19,
+      "avg1": 0.07,
+      "avg7": 0.07,
+      "avg30": 0.08
+    },
+    {
+      "cardId": "op-OP18-031",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923702,
+      "idExpansion": 6772,
+      "trend": 1.81,
+      "low": 1,
+      "avg": 5.79,
+      "avg1": 2.74,
+      "avg7": 2.37,
+      "avg30": 2.34
+    },
+    {
+      "cardId": "op-OP18-031_p1",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923703,
+      "idExpansion": 6772,
+      "trend": 16.37,
+      "low": 13,
+      "avg": 34.45,
+      "avg1": 17.96,
+      "avg7": 19.3,
+      "avg30": 18.82
+    },
+    {
+      "cardId": "op-OP18-031_p2",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923704,
+      "idExpansion": 6772,
+      "trend": 903.71,
+      "low": 790,
+      "avg": 1000,
+      "avg1": 812.5,
+      "avg7": 844.07,
+      "avg30": 863.02
+    },
+    {
+      "cardId": "op-OP18-032",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923705,
+      "idExpansion": 6772,
+      "trend": 0.02,
+      "low": 0.02,
+      "avg": 0.49,
+      "avg1": 0.06,
+      "avg7": 0.05,
+      "avg30": 0.07
+    },
+    {
+      "cardId": "op-OP18-033",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923706,
+      "idExpansion": 6772,
+      "trend": 0.03,
+      "low": 0.02,
+      "avg": 0.03,
+      "avg1": 0.04,
+      "avg7": 0.03,
+      "avg30": 0.04
+    },
+    {
+      "cardId": "op-OP18-034",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923707,
+      "idExpansion": 6772,
+      "trend": 0.24,
+      "low": 0.25,
+      "avg": 4.96,
+      "avg1": 1.28,
+      "avg7": 1.06,
+      "avg30": 1.14
+    },
+    {
+      "cardId": "op-OP18-034_p1",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923708,
+      "idExpansion": 6772,
+      "trend": 7.75,
+      "low": 8.5,
+      "avg": 20.9,
+      "avg1": 12.76,
+      "avg7": 9.66,
+      "avg30": 8.7
+    },
+    {
+      "cardId": "op-OP18-035",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923709,
+      "idExpansion": 6772,
+      "trend": 0.03,
+      "low": 0.02,
+      "avg": 0.02,
+      "avg1": 0.04,
+      "avg7": 0.02,
+      "avg30": 0.02
+    },
+    {
+      "cardId": "op-OP18-036",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923710,
+      "idExpansion": 6772,
+      "trend": 0.03,
+      "low": 0.02,
+      "avg": 0.4,
+      "avg1": 0.1,
+      "avg7": 0.09,
+      "avg30": 0.11
+    },
+    {
+      "cardId": "op-OP18-037",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923711,
+      "idExpansion": 6772,
+      "trend": 0.02,
+      "low": 0.02,
+      "avg": 0.49,
+      "avg1": 0.06,
+      "avg7": 0.07,
+      "avg30": 0.09
+    },
+    {
+      "cardId": "op-OP18-038",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923712,
+      "idExpansion": 6772,
+      "trend": 0.06,
+      "low": 0.02,
+      "avg": 0.43,
+      "avg1": 0.16,
+      "avg7": 0.13,
+      "avg30": 0.13
+    },
+    {
+      "cardId": "op-OP18-039",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923713,
+      "idExpansion": 6772,
+      "trend": 0.1,
+      "low": 0.02,
+      "avg": 0.75,
+      "avg1": 0.18,
+      "avg7": 0.18,
+      "avg30": 0.2
+    },
+    {
+      "cardId": "op-OP18-040",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923714,
+      "idExpansion": 6772,
+      "trend": 0.02,
+      "low": 0.02,
+      "avg": 0.05,
+      "avg1": 0.04,
+      "avg7": 0.03,
+      "avg30": 0.05
+    },
+    {
+      "cardId": "op-OP18-041",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923715,
+      "idExpansion": 6772,
+      "trend": 0.03,
+      "low": 0.02,
+      "avg": 0.75,
+      "avg1": 0.09,
+      "avg7": 0.06,
+      "avg30": 0.09
+    },
+    {
+      "cardId": "op-OP18-041_p1",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923716,
+      "idExpansion": 6772,
+      "trend": 36.07,
+      "low": 34.45,
+      "avg": 40.04,
+      "avg1": 37.09,
+      "avg7": 36.74,
+      "avg30": 36.92
+    },
+    {
+      "cardId": "op-OP18-042",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923717,
+      "idExpansion": 6772,
+      "trend": 0.03,
+      "low": 0.02,
+      "avg": 0.02,
+      "avg1": 0.02,
+      "avg7": 0.03,
+      "avg30": 0.04
+    },
+    {
+      "cardId": "op-OP18-043",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923718,
+      "idExpansion": 6772,
+      "trend": 0.05,
+      "low": 0.02,
+      "avg": 0.2,
+      "avg1": 0.06,
+      "avg7": 0.06,
+      "avg30": 0.07
+    },
+    {
+      "cardId": "op-OP18-044",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923719,
+      "idExpansion": 6772,
+      "trend": 0.03,
+      "low": 0.02,
+      "avg": 0.15,
+      "avg1": 0.04,
+      "avg7": 0.04,
+      "avg30": 0.06
+    },
+    {
+      "cardId": "op-OP18-045",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923720,
+      "idExpansion": 6772,
+      "trend": 0.05,
+      "low": 0.02,
+      "avg": 0.2,
+      "avg1": 0.06,
+      "avg7": 0.05,
+      "avg30": 0.05
+    },
+    {
+      "cardId": "op-OP18-046",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923721,
+      "idExpansion": 6772,
+      "trend": 1.88,
+      "low": 1,
+      "avg": 5.55,
+      "avg1": 2.93,
+      "avg7": 2.5,
+      "avg30": 2.26
+    },
+    {
+      "cardId": "op-OP18-046_p1",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923722,
+      "idExpansion": 6772,
+      "trend": 18.79,
+      "low": 18,
+      "avg": 24.49,
+      "avg1": 20.51,
+      "avg7": 19.98,
+      "avg30": 20
+    },
+    {
+      "cardId": "op-OP18-047",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923723,
+      "idExpansion": 6772,
+      "trend": 0.11,
+      "low": 0.02,
+      "avg": 0.29,
+      "avg1": 0.13,
+      "avg7": 0.13,
+      "avg30": 0.14
+    },
+    {
+      "cardId": "op-OP18-048",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923724,
+      "idExpansion": 6772,
+      "trend": 0.59,
+      "low": 0.44,
+      "avg": 5.66,
+      "avg1": 1.42,
+      "avg7": 1.52,
+      "avg30": 1.72
+    },
+    {
+      "cardId": "op-OP18-048_p1",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923725,
+      "idExpansion": 6772,
+      "trend": 7.74,
+      "low": 4,
+      "avg": 10,
+      "avg1": 7.69,
+      "avg7": 7.82,
+      "avg30": 8.03
+    },
+    {
+      "cardId": "op-OP18-049",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923726,
+      "idExpansion": 6772,
+      "trend": 0.13,
+      "low": 0.02,
+      "avg": 0.77,
+      "avg1": 0.2,
+      "avg7": 0.2,
+      "avg30": 0.24
+    },
+    {
+      "cardId": "op-OP18-049_p1",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923727,
+      "idExpansion": 6772,
+      "trend": 25.17,
+      "low": 22,
+      "avg": 49.99,
+      "avg1": 26.5,
+      "avg7": 28.13,
+      "avg30": 30.42
+    },
+    {
+      "cardId": "op-OP18-050",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923728,
+      "idExpansion": 6772,
+      "trend": 0.08,
+      "low": 0.02,
+      "avg": 0.88,
+      "avg1": 0.22,
+      "avg7": 0.21,
+      "avg30": 0.24
+    },
+    {
+      "cardId": "op-OP18-051",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923729,
+      "idExpansion": 6772,
+      "trend": 0.09,
+      "low": 0.02,
+      "avg": 0.92,
+      "avg1": 0.22,
+      "avg7": 0.2,
+      "avg30": 0.23
+    },
+    {
+      "cardId": "op-OP18-051_p1",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923730,
+      "idExpansion": 6772,
+      "trend": 6.17,
+      "low": 4,
+      "avg": 15,
+      "avg1": 7.35,
+      "avg7": 7.36,
+      "avg30": 7.3
+    },
+    {
+      "cardId": "op-OP18-052",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923731,
+      "idExpansion": 6772,
+      "trend": 0.1,
+      "low": 0.02,
+      "avg": 0.28,
+      "avg1": 0.12,
+      "avg7": 0.12,
+      "avg30": 0.13
+    },
+    {
+      "cardId": "op-OP18-053",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923732,
+      "idExpansion": 6772,
+      "trend": 0.08,
+      "low": 0.02,
+      "avg": 0.28,
+      "avg1": 0.11,
+      "avg7": 0.1,
+      "avg30": 0.12
+    },
+    {
+      "cardId": "op-OP18-054",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923733,
+      "idExpansion": 6772,
+      "trend": 0.09,
+      "low": 0.02,
+      "avg": 0.27,
+      "avg1": 0.11,
+      "avg7": 0.12,
+      "avg30": 0.12
+    },
+    {
+      "cardId": "op-OP18-055",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923734,
+      "idExpansion": 6772,
+      "trend": 0.04,
+      "low": 0.02,
+      "avg": 0.15,
+      "avg1": 0.06,
+      "avg7": 0.04,
+      "avg30": 0.06
+    },
+    {
+      "cardId": "op-OP18-056",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923735,
+      "idExpansion": 6772,
+      "trend": 0.03,
+      "low": 0.02,
+      "avg": 0.15,
+      "avg1": 0.03,
+      "avg7": 0.05,
+      "avg30": 0.07
+    },
+    {
+      "cardId": "op-OP18-057",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923736,
+      "idExpansion": 6772,
+      "trend": 0.06,
+      "low": 0.02,
+      "avg": 0.19,
+      "avg1": 0.07,
+      "avg7": 0.09,
+      "avg30": 0.11
+    },
+    {
+      "cardId": "op-OP18-058",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923737,
+      "idExpansion": 6772,
+      "trend": 0.05,
+      "low": 0.02,
+      "avg": 0.09,
+      "avg1": 0.02,
+      "avg7": 0.04,
+      "avg30": 0.06
+    },
+    {
+      "cardId": "op-OP18-059",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923738,
+      "idExpansion": 6772,
+      "trend": 0.15,
+      "low": 0.02,
+      "avg": 0.63,
+      "avg1": 0.24,
+      "avg7": 0.22,
+      "avg30": 0.25
+    },
     {
       "cardId": "op-OP18-060",
       "productId": "OP18",
       "language": "en",
       "idProduct": 923739,
       "idExpansion": 6772,
-      "name": "Saint Gunko (OP18-060)",
-      "verifiedImage": "cards/onepiece/OP18/OP18_060.webp",
-      "matchSource": "https://holotrends.com/one-piece/the-dominance-of-god/saint-gunko-op18-060/",
-      "trend": 0.02
+      "trend": 0.02,
+      "low": 0.02,
+      "avg": 0.5,
+      "avg1": 0.11,
+      "avg7": 0.08,
+      "avg30": 0.12
     },
     {
       "cardId": "op-OP18-060_p1",
@@ -25,10 +992,12 @@
       "language": "en",
       "idProduct": 923740,
       "idExpansion": 6772,
-      "name": "Saint Gunko (OP18-060)",
-      "verifiedImage": "cards/onepiece/OP18/OP18_060_A01.webp",
-      "matchSource": "https://holotrends.com/one-piece/the-dominance-of-god/saint-gunko-op18-060-v2/",
-      "trend": 48.88
+      "trend": 48.3,
+      "low": 46,
+      "avg": 65.41,
+      "avg1": 50.87,
+      "avg7": 51.01,
+      "avg30": 52.34
     },
     {
       "cardId": "op-OP18-060_p2",
@@ -36,10 +1005,285 @@
       "language": "en",
       "idProduct": 923741,
       "idExpansion": 6772,
-      "name": "Saint Gunko (OP18-060)",
-      "verifiedImage": "cards/onepiece/OP18/OP18_060_A02.webp",
-      "matchSource": "https://holotrends.com/one-piece/the-dominance-of-god/saint-gunko-op18-060-v3/",
-      "trend": 658.06
+      "trend": 625.2,
+      "low": 600,
+      "avg": 1235,
+      "avg1": 720,
+      "avg7": 734.15,
+      "avg30": 758
+    },
+    {
+      "cardId": "op-OP18-061",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923742,
+      "idExpansion": 6772,
+      "trend": 0.02,
+      "low": 0.05,
+      "avg": 3.99,
+      "avg1": 0.64,
+      "avg7": 0.55,
+      "avg30": 0.58
+    },
+    {
+      "cardId": "op-OP18-061_p1",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923743,
+      "idExpansion": 6772,
+      "trend": 3.71,
+      "low": 2,
+      "avg": 12,
+      "avg1": 5.96,
+      "avg7": 5.01,
+      "avg30": 4.63
+    },
+    {
+      "cardId": "op-OP18-062",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923744,
+      "idExpansion": 6772,
+      "trend": 0.04,
+      "low": 0.02,
+      "avg": 0.05,
+      "avg1": 0.03,
+      "avg7": 0.03,
+      "avg30": 0.03
+    },
+    {
+      "cardId": "op-OP18-063",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923745,
+      "idExpansion": 6772,
+      "trend": 0.03,
+      "low": 0.02,
+      "avg": 0.2,
+      "avg1": 0.08,
+      "avg7": 0.05,
+      "avg30": 0.07
+    },
+    {
+      "cardId": "op-OP18-064",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923746,
+      "idExpansion": 6772,
+      "trend": 0.06,
+      "low": 0.02,
+      "avg": 0.25,
+      "avg1": 0.08,
+      "avg7": 0.11,
+      "avg30": 0.14
+    },
+    {
+      "cardId": "op-OP18-065",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923747,
+      "idExpansion": 6772,
+      "trend": 0.81,
+      "low": 0.09,
+      "avg": 5.99,
+      "avg1": 1.45,
+      "avg7": 1.68,
+      "avg30": 2.2
+    },
+    {
+      "cardId": "op-OP18-065_p1",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923748,
+      "idExpansion": 6772,
+      "trend": 23.8,
+      "low": 20,
+      "avg": 50.93,
+      "avg1": 24.77,
+      "avg7": 26.01,
+      "avg30": 28.69
+    },
+    {
+      "cardId": "op-OP18-065_p2",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923749,
+      "idExpansion": 6772,
+      "trend": 2500,
+      "low": 2200,
+      "avg": 4500,
+      "avg1": 2500,
+      "avg7": 2500,
+      "avg30": 2500
+    },
+    {
+      "cardId": "op-OP18-066",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923750,
+      "idExpansion": 6772,
+      "trend": 0.06,
+      "low": 0.02,
+      "avg": 0.2,
+      "avg1": 0.08,
+      "avg7": 0.08,
+      "avg30": 0.07
+    },
+    {
+      "cardId": "op-OP18-067",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923751,
+      "idExpansion": 6772,
+      "trend": 0.02,
+      "low": 0.02,
+      "avg": 0.49,
+      "avg1": 0.03,
+      "avg7": 0.03,
+      "avg30": 0.05
+    },
+    {
+      "cardId": "op-OP18-068",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923752,
+      "idExpansion": 6772,
+      "trend": 0.02,
+      "low": 0.02,
+      "avg": 0.49,
+      "avg1": 0.05,
+      "avg7": 0.03,
+      "avg30": 0.06
+    },
+    {
+      "cardId": "op-OP18-069",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923753,
+      "idExpansion": 6772,
+      "trend": 0.03,
+      "low": 0.02,
+      "avg": 0.05,
+      "avg1": 0.04,
+      "avg7": 0.03,
+      "avg30": 0.03
+    },
+    {
+      "cardId": "op-OP18-070",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923754,
+      "idExpansion": 6772,
+      "trend": 0.03,
+      "low": 0.02,
+      "avg": 0.75,
+      "avg1": 0.17,
+      "avg7": 0.16,
+      "avg30": 0.17
+    },
+    {
+      "cardId": "op-OP18-071",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923755,
+      "idExpansion": 6772,
+      "trend": 0.02,
+      "low": 0.02,
+      "avg": 0.49,
+      "avg1": 0.04,
+      "avg7": 0.06,
+      "avg30": 0.08
+    },
+    {
+      "cardId": "op-OP18-072",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923756,
+      "idExpansion": 6772,
+      "trend": 0.14,
+      "low": 0.02,
+      "avg": 0.2,
+      "avg1": 0.2,
+      "avg7": 0.18,
+      "avg30": 0.18
+    },
+    {
+      "cardId": "op-OP18-073",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923757,
+      "idExpansion": 6772,
+      "trend": 0.03,
+      "low": 0.02,
+      "avg": 0.02,
+      "avg1": 0.03,
+      "avg7": 0.03,
+      "avg30": 0.03
+    },
+    {
+      "cardId": "op-OP18-074",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923758,
+      "idExpansion": 6772,
+      "trend": 0.06,
+      "low": 0.02,
+      "avg": 0.5,
+      "avg1": 0.12,
+      "avg7": 0.16,
+      "avg30": 0.18
+    },
+    {
+      "cardId": "op-OP18-075",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923759,
+      "idExpansion": 6772,
+      "trend": 0.09,
+      "low": 0.02,
+      "avg": 0.75,
+      "avg1": 0.22,
+      "avg7": 0.21,
+      "avg30": 0.21
+    },
+    {
+      "cardId": "op-OP18-076",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923760,
+      "idExpansion": 6772,
+      "trend": 0.09,
+      "low": 0.02,
+      "avg": 0.42,
+      "avg1": 0.15,
+      "avg7": 0.14,
+      "avg30": 0.14
+    },
+    {
+      "cardId": "op-OP18-077",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923761,
+      "idExpansion": 6772,
+      "trend": 0.08,
+      "low": 0.02,
+      "avg": 0.3,
+      "avg1": 0.13,
+      "avg7": 0.11,
+      "avg30": 0.11
+    },
+    {
+      "cardId": "op-OP18-078",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923762,
+      "idExpansion": 6772,
+      "trend": 0.07,
+      "low": 0.02,
+      "avg": 0.42,
+      "avg1": 0.15,
+      "avg7": 0.12,
+      "avg30": 0.13
     },
     {
       "cardId": "op-OP18-079",
@@ -47,10 +1291,12 @@
       "language": "en",
       "idProduct": 923763,
       "idExpansion": 6772,
-      "name": "Spandam (OP18-079)",
-      "verifiedImage": "cards/onepiece/OP18/OP18_079.webp",
-      "matchSource": "https://holotrends.com/one-piece/the-dominance-of-god/spandam-op18-079/",
-      "trend": 0.02
+      "trend": 0.02,
+      "low": 0.02,
+      "avg": 0.75,
+      "avg1": 0.06,
+      "avg7": 0.07,
+      "avg30": 0.1
     },
     {
       "cardId": "op-OP18-079_p1",
@@ -58,10 +1304,12 @@
       "language": "en",
       "idProduct": 923764,
       "idExpansion": 6772,
-      "name": "Spandam (OP18-079)",
-      "verifiedImage": "cards/onepiece/OP18/OP18_079_A01.webp",
-      "matchSource": "https://holotrends.com/one-piece/the-dominance-of-god/spandam-op18-079-v2/",
-      "trend": 16.09
+      "trend": 16,
+      "low": 19.48,
+      "avg": 45,
+      "avg1": 20.15,
+      "avg7": 20.87,
+      "avg30": 21.93
     },
     {
       "cardId": "op-OP18-080",
@@ -69,10 +1317,12 @@
       "language": "en",
       "idProduct": 923765,
       "idExpansion": 6772,
-      "name": "Van Augur (OP18-080)",
-      "verifiedImage": "cards/onepiece/OP18/OP18_080.webp",
-      "matchSource": "https://holotrends.com/one-piece/the-dominance-of-god/van-augur-op18-080/",
-      "trend": 0.02
+      "trend": 0.02,
+      "low": 0.02,
+      "avg": 0.39,
+      "avg1": 0.04,
+      "avg7": 0.06,
+      "avg30": 0.1
     },
     {
       "cardId": "op-OP18-081",
@@ -80,10 +1330,12 @@
       "language": "en",
       "idProduct": 923766,
       "idExpansion": 6772,
-      "name": "Oars (OP18-081)",
-      "verifiedImage": "cards/onepiece/OP18/OP18_081.webp",
-      "matchSource": "https://holotrends.com/one-piece/the-dominance-of-god/oars-op18-081/",
-      "trend": 0.02
+      "trend": 0.02,
+      "low": 0.02,
+      "avg": 0.49,
+      "avg1": 0.03,
+      "avg7": 0.04,
+      "avg30": 0.05
     },
     {
       "cardId": "op-OP18-082",
@@ -91,10 +1343,12 @@
       "language": "en",
       "idProduct": 923767,
       "idExpansion": 6772,
-      "name": "Catarina Devon (OP18-082)",
-      "verifiedImage": "cards/onepiece/OP18/OP18_082.webp",
-      "matchSource": "https://holotrends.com/one-piece/the-dominance-of-god/catarina-devon-op18-082/",
-      "trend": 0.02
+      "trend": 0.02,
+      "low": 0.02,
+      "avg": 0.49,
+      "avg1": 0.03,
+      "avg7": 0.03,
+      "avg30": 0.06
     },
     {
       "cardId": "op-OP18-083",
@@ -102,10 +1356,12 @@
       "language": "en",
       "idProduct": 923768,
       "idExpansion": 6772,
-      "name": "Saint Killingham (OP18-083)",
-      "verifiedImage": "cards/onepiece/OP18/OP18_083.webp",
-      "matchSource": "https://holotrends.com/one-piece/the-dominance-of-god/saint-killingham-op18-083/",
-      "trend": 0.16
+      "trend": 0.13,
+      "low": 0.02,
+      "avg": 1,
+      "avg1": 0.25,
+      "avg7": 0.25,
+      "avg30": 0.3
     },
     {
       "cardId": "op-OP18-083_p1",
@@ -113,10 +1369,12 @@
       "language": "en",
       "idProduct": 923769,
       "idExpansion": 6772,
-      "name": "Saint Killingham (OP18-083)",
-      "verifiedImage": "cards/onepiece/OP18/OP18_083_A01.webp",
-      "matchSource": "https://holotrends.com/one-piece/the-dominance-of-god/saint-killingham-op18-083-v2/",
-      "trend": 13.91
+      "trend": 14.73,
+      "low": 9.99,
+      "avg": 17.05,
+      "avg1": 15,
+      "avg7": 15.1,
+      "avg30": 14.24
     },
     {
       "cardId": "op-OP18-084",
@@ -124,10 +1382,12 @@
       "language": "en",
       "idProduct": 923770,
       "idExpansion": 6772,
-      "name": "Saint Gunko (OP18-084)",
-      "verifiedImage": "cards/onepiece/OP18/OP18_084.webp",
-      "matchSource": "https://holotrends.com/one-piece/the-dominance-of-god/saint-gunko-op18-084/",
-      "trend": 1.86
+      "trend": 1.67,
+      "low": 1,
+      "avg": 6,
+      "avg1": 2.28,
+      "avg7": 2.42,
+      "avg30": 2.73
     },
     {
       "cardId": "op-OP18-084_p1",
@@ -135,10 +1395,12 @@
       "language": "en",
       "idProduct": 923771,
       "idExpansion": 6772,
-      "name": "Saint Gunko (OP18-084)",
-      "verifiedImage": "cards/onepiece/OP18/OP18_084_A01.webp",
-      "matchSource": "https://holotrends.com/one-piece/the-dominance-of-god/saint-gunko-op18-084-v2/",
-      "trend": 21.24
+      "trend": 20.97,
+      "low": 14.9,
+      "avg": 19.09,
+      "avg1": 19.83,
+      "avg7": 20.53,
+      "avg30": 19.25
     },
     {
       "cardId": "op-OP18-085",
@@ -146,10 +1408,12 @@
       "language": "en",
       "idProduct": 923773,
       "idExpansion": 6772,
-      "name": "Cerberus (OP18-085)",
-      "verifiedImage": "cards/onepiece/OP18/OP18_085.webp",
-      "matchSource": "https://holotrends.com/one-piece/the-dominance-of-god/cerberus-op18-085/",
-      "trend": 0.09
+      "trend": 0.08,
+      "low": 0.02,
+      "avg": 0.25,
+      "avg1": 0.1,
+      "avg7": 0.1,
+      "avg30": 0.13
     },
     {
       "cardId": "op-OP18-086",
@@ -157,10 +1421,12 @@
       "language": "en",
       "idProduct": 923774,
       "idExpansion": 6772,
-      "name": "Goldberg (OP18-086)",
-      "verifiedImage": "cards/onepiece/OP18/OP18_086.webp",
-      "matchSource": "https://holotrends.com/one-piece/the-dominance-of-god/goldberg-op18-086/",
-      "trend": 0.02
+      "trend": 0.02,
+      "low": 0.02,
+      "avg": 0.35,
+      "avg1": 0.03,
+      "avg7": 0.05,
+      "avg30": 0.06
     },
     {
       "cardId": "op-OP18-087",
@@ -168,10 +1434,12 @@
       "language": "en",
       "idProduct": 923775,
       "idExpansion": 6772,
-      "name": "Stansen (OP18-087)",
-      "verifiedImage": "cards/onepiece/OP18/OP18_087.webp",
-      "matchSource": "https://holotrends.com/one-piece/the-dominance-of-god/stansen-op18-087/",
-      "trend": 0.02
+      "trend": 0.02,
+      "low": 0.02,
+      "avg": 0.35,
+      "avg1": 0.03,
+      "avg7": 0.05,
+      "avg30": 0.05
     },
     {
       "cardId": "op-OP18-088",
@@ -179,10 +1447,12 @@
       "language": "en",
       "idProduct": 923776,
       "idExpansion": 6772,
-      "name": "Saint Sommers (OP18-088)",
-      "verifiedImage": "cards/onepiece/OP18/OP18_088.webp",
-      "matchSource": "https://holotrends.com/one-piece/the-dominance-of-god/saint-sommers-op18-088/",
-      "trend": 0.13
+      "trend": 0.13,
+      "low": 0.02,
+      "avg": 1,
+      "avg1": 0.3,
+      "avg7": 0.25,
+      "avg30": 0.3
     },
     {
       "cardId": "op-OP18-088_p1",
@@ -190,10 +1460,12 @@
       "language": "en",
       "idProduct": 923777,
       "idExpansion": 6772,
-      "name": "Saint Sommers (OP18-088)",
-      "verifiedImage": "cards/onepiece/OP18/OP18_088_A01.webp",
-      "matchSource": "https://holotrends.com/one-piece/the-dominance-of-god/saint-sommers-op18-088-v2/",
-      "trend": 11.94
+      "trend": 11.67,
+      "low": 9.5,
+      "avg": 16.86,
+      "avg1": 12.29,
+      "avg7": 12.32,
+      "avg30": 12.8
     },
     {
       "cardId": "op-OP18-089",
@@ -201,10 +1473,12 @@
       "language": "en",
       "idProduct": 923778,
       "idExpansion": 6772,
-      "name": "Dorry (OP18-089)",
-      "verifiedImage": "cards/onepiece/OP18/OP18_089.webp",
-      "matchSource": "https://holotrends.com/one-piece/the-dominance-of-god/dorry-op18-089/",
-      "trend": 0.02
+      "trend": 0.02,
+      "low": 0.02,
+      "avg": 0.35,
+      "avg1": 0.03,
+      "avg7": 0.05,
+      "avg30": 0.06
     },
     {
       "cardId": "op-OP18-090",
@@ -212,10 +1486,12 @@
       "language": "en",
       "idProduct": 923779,
       "idExpansion": 6772,
-      "name": "Brook (OP18-090)",
-      "verifiedImage": "cards/onepiece/OP18/OP18_090.webp",
-      "matchSource": "https://holotrends.com/one-piece/the-dominance-of-god/brook-op18-090/",
-      "trend": 0.02
+      "trend": 0.03,
+      "low": 0.02,
+      "avg": 0.14,
+      "avg1": 0.03,
+      "avg7": 0.03,
+      "avg30": 0.03
     },
     {
       "cardId": "op-OP18-091",
@@ -223,10 +1499,12 @@
       "language": "en",
       "idProduct": 923780,
       "idExpansion": 6772,
-      "name": "Brogy (OP18-091)",
-      "verifiedImage": "cards/onepiece/OP18/OP18_091.webp",
-      "matchSource": "https://holotrends.com/one-piece/the-dominance-of-god/brogy-op18-091/",
-      "trend": 0.02
+      "trend": 0.02,
+      "low": 0.02,
+      "avg": 0.35,
+      "avg1": 0.03,
+      "avg7": 0.05,
+      "avg30": 0.06
     },
     {
       "cardId": "op-OP18-092",
@@ -234,10 +1512,12 @@
       "language": "en",
       "idProduct": 923781,
       "idExpansion": 6772,
-      "name": "Roronoa Zoro (OP18-092)",
-      "verifiedImage": "cards/onepiece/OP18/OP18_092.webp",
-      "matchSource": "https://holotrends.com/one-piece/the-dominance-of-god/roronoa-zoro-op18-092/",
-      "trend": 0.06
+      "trend": 0.06,
+      "low": 0.02,
+      "avg": 0.25,
+      "avg1": 0.06,
+      "avg7": 0.13,
+      "avg30": 0.13
     },
     {
       "cardId": "op-OP18-093",
@@ -245,10 +1525,12 @@
       "language": "en",
       "idProduct": 923782,
       "idExpansion": 6772,
-      "name": "Sleeptids (OP18-093)",
-      "verifiedImage": "cards/onepiece/OP18/OP18_093.webp",
-      "matchSource": "https://holotrends.com/one-piece/the-dominance-of-god/sleeptids-op18-093/",
-      "trend": 0.03
+      "trend": 0.04,
+      "low": 0.02,
+      "avg": 0.83,
+      "avg1": 0.22,
+      "avg7": 0.23,
+      "avg30": 0.29
     },
     {
       "cardId": "op-OP18-093_p1",
@@ -256,10 +1538,12 @@
       "language": "en",
       "idProduct": 923783,
       "idExpansion": 6772,
-      "name": "Sleeptids (OP18-093)",
-      "verifiedImage": "cards/onepiece/OP18/OP18_093_A01.webp",
-      "matchSource": "https://holotrends.com/one-piece/the-dominance-of-god/sleeptids-op18-093-v2/",
-      "trend": 0.05
+      "trend": 0.05,
+      "low": 0.02,
+      "avg": 0.75,
+      "avg1": 0.17,
+      "avg7": 0.24,
+      "avg30": 0.3
     },
     {
       "cardId": "op-OP18-093_p2",
@@ -267,10 +1551,12 @@
       "language": "en",
       "idProduct": 923784,
       "idExpansion": 6772,
-      "name": "Sleeptids (OP18-093)",
-      "verifiedImage": "cards/onepiece/OP18/OP18_093_A02.webp",
-      "matchSource": "https://holotrends.com/one-piece/the-dominance-of-god/sleeptids-op18-093-v3/",
-      "trend": 0.04
+      "trend": 0.05,
+      "low": 0.02,
+      "avg": 0.9,
+      "avg1": 0.22,
+      "avg7": 0.24,
+      "avg30": 0.3
     },
     {
       "cardId": "op-OP18-094",
@@ -278,10 +1564,12 @@
       "language": "en",
       "idProduct": 923785,
       "idExpansion": 6772,
-      "name": "Hee Hee Hee!! I Smell Adventure!! (OP18-094)",
-      "verifiedImage": "cards/onepiece/OP18/OP18_094.webp",
-      "matchSource": "https://holotrends.com/one-piece/the-dominance-of-god/hee-hee-hee-i-smell-adventure-op18-094/",
-      "trend": 0.02
+      "trend": 0.02,
+      "low": 0.02,
+      "avg": 0.3,
+      "avg1": 0.04,
+      "avg7": 0.05,
+      "avg30": 0.06
     },
     {
       "cardId": "op-OP18-095",
@@ -289,10 +1577,12 @@
       "language": "en",
       "idProduct": 923786,
       "idExpansion": 6772,
-      "name": "I'm Late, I'm Very Late!! (OP18-095)",
-      "verifiedImage": "cards/onepiece/OP18/OP18_095.webp",
-      "matchSource": "https://holotrends.com/one-piece/the-dominance-of-god/i-m-late-i-m-very-late-op18-095/",
-      "trend": 0.13
+      "trend": 0.12,
+      "low": 0.02,
+      "avg": 0.25,
+      "avg1": 0.16,
+      "avg7": 0.14,
+      "avg30": 0.16
     },
     {
       "cardId": "op-OP18-096",
@@ -300,10 +1590,12 @@
       "language": "en",
       "idProduct": 923787,
       "idExpansion": 6772,
-      "name": "I'll Make the Call (OP18-096)",
-      "verifiedImage": "cards/onepiece/OP18/OP18_096.webp",
-      "matchSource": "https://holotrends.com/one-piece/the-dominance-of-god/i-ll-make-the-call-op18-096/",
-      "trend": 0.22
+      "trend": 0.2,
+      "low": 0.02,
+      "avg": 0.66,
+      "avg1": 0.27,
+      "avg7": 0.27,
+      "avg30": 0.32
     },
     {
       "cardId": "op-OP18-096_p1",
@@ -311,10 +1603,12 @@
       "language": "en",
       "idProduct": 923788,
       "idExpansion": 6772,
-      "name": "I'll Make the Call (OP18-096)",
-      "verifiedImage": "cards/onepiece/OP18/OP18_096_A01.webp",
-      "matchSource": "https://holotrends.com/one-piece/the-dominance-of-god/i-ll-make-the-call-op18-096-v2/",
-      "trend": 113.45
+      "trend": 112.81,
+      "low": 90,
+      "avg": 120,
+      "avg1": 114.77,
+      "avg7": 114.08,
+      "avg30": 114.57
     },
     {
       "cardId": "op-OP18-097",
@@ -322,10 +1616,337 @@
       "language": "en",
       "idProduct": 923789,
       "idExpansion": 6772,
-      "name": "Abyss Pentagram (OP18-097)",
-      "verifiedImage": "cards/onepiece/OP18/OP18_097.webp",
-      "matchSource": "https://holotrends.com/one-piece/the-dominance-of-god/abyss-pentagram-op18-097/",
-      "trend": 0.07
+      "trend": 0.06,
+      "low": 0.02,
+      "avg": 0.25,
+      "avg1": 0.11,
+      "avg7": 0.1,
+      "avg30": 0.14
+    },
+    {
+      "cardId": "op-OP18-098",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923790,
+      "idExpansion": 6772,
+      "trend": 0.02,
+      "low": 0.02,
+      "avg": 0.18,
+      "avg1": 0.03,
+      "avg7": 0.03,
+      "avg30": 0.04
+    },
+    {
+      "cardId": "op-OP18-099",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923791,
+      "idExpansion": 6772,
+      "trend": 0.1,
+      "low": 0.02,
+      "avg": 0.78,
+      "avg1": 0.22,
+      "avg7": 0.2,
+      "avg30": 0.24
+    },
+    {
+      "cardId": "op-OP18-099_p1",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923792,
+      "idExpansion": 6772,
+      "trend": 3.82,
+      "low": 3.49,
+      "avg": 14.9,
+      "avg1": 4.86,
+      "avg7": 5.9,
+      "avg30": 6.13
+    },
+    {
+      "cardId": "op-OP18-100",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923793,
+      "idExpansion": 6772,
+      "trend": 0.27,
+      "low": 0.09,
+      "avg": 4.45,
+      "avg1": 0.95,
+      "avg7": 0.88,
+      "avg30": 1.13
+    },
+    {
+      "cardId": "op-OP18-100_p1",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923794,
+      "idExpansion": 6772,
+      "trend": 6.36,
+      "low": 5.9,
+      "avg": 15.3,
+      "avg1": 8.23,
+      "avg7": 8.25,
+      "avg30": 8.66
+    },
+    {
+      "cardId": "op-OP18-101",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923795,
+      "idExpansion": 6772,
+      "trend": 0.04,
+      "low": 0.02,
+      "avg": 0.35,
+      "avg1": 0.06,
+      "avg7": 0.07,
+      "avg30": 0.1
+    },
+    {
+      "cardId": "op-OP18-102",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923796,
+      "idExpansion": 6772,
+      "trend": 0.02,
+      "low": 0.02,
+      "avg": 0.05,
+      "avg1": 0.03,
+      "avg7": 0.02,
+      "avg30": 0.03
+    },
+    {
+      "cardId": "op-OP18-103",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923797,
+      "idExpansion": 6772,
+      "trend": 0.06,
+      "low": 0.02,
+      "avg": 0.8,
+      "avg1": 0.23,
+      "avg7": 0.2,
+      "avg30": 0.23
+    },
+    {
+      "cardId": "op-OP18-104",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923798,
+      "idExpansion": 6772,
+      "trend": 0.02,
+      "low": 0.02,
+      "avg": 0.18,
+      "avg1": 0.03,
+      "avg7": 0.03,
+      "avg30": 0.04
+    },
+    {
+      "cardId": "op-OP18-105",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923799,
+      "idExpansion": 6772,
+      "trend": 0.07,
+      "low": 0.02,
+      "avg": 0.84,
+      "avg1": 0.22,
+      "avg7": 0.2,
+      "avg30": 0.22
+    },
+    {
+      "cardId": "op-OP18-106",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923800,
+      "idExpansion": 6772,
+      "trend": 0.03,
+      "low": 0.02,
+      "avg": 0.18,
+      "avg1": 0.03,
+      "avg7": 0.04,
+      "avg30": 0.04
+    },
+    {
+      "cardId": "op-OP18-107",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923801,
+      "idExpansion": 6772,
+      "trend": 0.02,
+      "low": 0.02,
+      "avg": 0.25,
+      "avg1": 0.07,
+      "avg7": 0.05,
+      "avg30": 0.06
+    },
+    {
+      "cardId": "op-OP18-108",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923802,
+      "idExpansion": 6772,
+      "trend": 0.05,
+      "low": 0.02,
+      "avg": 0.41,
+      "avg1": 0.1,
+      "avg7": 0.08,
+      "avg30": 0.11
+    },
+    {
+      "cardId": "op-OP18-109",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923803,
+      "idExpansion": 6772,
+      "trend": 0.05,
+      "low": 0.02,
+      "avg": 0.39,
+      "avg1": 0.09,
+      "avg7": 0.08,
+      "avg30": 0.1
+    },
+    {
+      "cardId": "op-OP18-110",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923804,
+      "idExpansion": 6772,
+      "trend": 0.07,
+      "low": 0.02,
+      "avg": 0.75,
+      "avg1": 0.19,
+      "avg7": 0.19,
+      "avg30": 0.22
+    },
+    {
+      "cardId": "op-OP18-111",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923805,
+      "idExpansion": 6772,
+      "trend": 0.03,
+      "low": 0.02,
+      "avg": 0.18,
+      "avg1": 0.04,
+      "avg7": 0.04,
+      "avg30": 0.05
+    },
+    {
+      "cardId": "op-OP18-112",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923806,
+      "idExpansion": 6772,
+      "trend": 0.03,
+      "low": 0.02,
+      "avg": 0.18,
+      "avg1": 0.03,
+      "avg7": 0.04,
+      "avg30": 0.05
+    },
+    {
+      "cardId": "op-OP18-113",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923807,
+      "idExpansion": 6772,
+      "trend": 0.5,
+      "low": 0.19,
+      "avg": 4.18,
+      "avg1": 1.15,
+      "avg7": 1.07,
+      "avg30": 1.24
+    },
+    {
+      "cardId": "op-OP18-113_p1",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923808,
+      "idExpansion": 6772,
+      "trend": 8.39,
+      "low": 7.8,
+      "avg": 18.5,
+      "avg1": 9.55,
+      "avg7": 10.23,
+      "avg30": 10.37
+    },
+    {
+      "cardId": "op-OP18-114",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923809,
+      "idExpansion": 6772,
+      "trend": 0.04,
+      "low": 0.02,
+      "avg": 0.1,
+      "avg1": 0.05,
+      "avg7": 0.04,
+      "avg30": 0.05
+    },
+    {
+      "cardId": "op-OP18-115",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923810,
+      "idExpansion": 6772,
+      "trend": 0.02,
+      "low": 0.02,
+      "avg": 0.39,
+      "avg1": 0.05,
+      "avg7": 0.07,
+      "avg30": 0.1
+    },
+    {
+      "cardId": "op-OP18-116",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923811,
+      "idExpansion": 6772,
+      "trend": 0.02,
+      "low": 0.02,
+      "avg": 0.32,
+      "avg1": 0.07,
+      "avg7": 0.05,
+      "avg30": 0.07
+    },
+    {
+      "cardId": "op-OP18-117",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923812,
+      "idExpansion": 6772,
+      "trend": 0.05,
+      "low": 0.02,
+      "avg": 0.81,
+      "avg1": 0.18,
+      "avg7": 0.15,
+      "avg30": 0.2
+    },
+    {
+      "cardId": "op-OP18-118",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923813,
+      "idExpansion": 6772,
+      "trend": 12.63,
+      "low": 11,
+      "avg": 14,
+      "avg1": 14.35,
+      "avg7": 12.63,
+      "avg30": 11.1
+    },
+    {
+      "cardId": "op-OP18-118_p1",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923814,
+      "idExpansion": 6772,
+      "trend": 20.21,
+      "low": 20,
+      "avg": 29.95,
+      "avg1": 22.62,
+      "avg7": 21.73,
+      "avg30": 22.03
     },
     {
       "cardId": "op-OP18-119",
@@ -333,10 +1954,12 @@
       "language": "en",
       "idProduct": 923815,
       "idExpansion": 6772,
-      "name": "Saint Shamrock (OP18-119)",
-      "verifiedImage": "cards/onepiece/OP18/OP18_119.webp",
-      "matchSource": "https://holotrends.com/one-piece/the-dominance-of-god/saint-shamrock-op18-119/",
-      "trend": 26.58
+      "trend": 26.5,
+      "low": 22.9,
+      "avg": 23.69,
+      "avg1": 25.47,
+      "avg7": 26.12,
+      "avg30": 25.04
     },
     {
       "cardId": "op-OP18-119_p1",
@@ -344,10 +1967,51 @@
       "language": "en",
       "idProduct": 923816,
       "idExpansion": 6772,
-      "name": "Saint Shamrock (OP18-119)",
-      "verifiedImage": "cards/onepiece/OP18/OP18_119_A01.webp",
-      "matchSource": "https://holotrends.com/one-piece/the-dominance-of-god/saint-shamrock-op18-119-v2/",
-      "trend": 40.4
+      "trend": 39.59,
+      "low": 37.4,
+      "avg": 59.5,
+      "avg1": 41.32,
+      "avg7": 41.66,
+      "avg30": 43.64
+    },
+    {
+      "cardId": "op-OP13-012_p1",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923818,
+      "idExpansion": 6772,
+      "trend": 81.41,
+      "low": 74,
+      "avg": 90,
+      "avg1": 83,
+      "avg7": 81.61,
+      "avg30": 81.5
+    },
+    {
+      "cardId": "op-OP13-113_p2",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923822,
+      "idExpansion": 6772,
+      "trend": 47.36,
+      "low": 44.5,
+      "avg": 64.99,
+      "avg1": 49.95,
+      "avg7": 49.74,
+      "avg30": 54.07
+    },
+    {
+      "cardId": "op-OP17-040_p2",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923820,
+      "idExpansion": 6772,
+      "trend": 58.54,
+      "low": 60,
+      "avg": 134,
+      "avg1": 66.14,
+      "avg7": 70.49,
+      "avg30": 75.1
     },
     {
       "cardId": "op-OP18-084_p2",
@@ -355,10 +2019,1322 @@
       "language": "en",
       "idProduct": 923772,
       "idExpansion": 6772,
-      "name": "Saint Gunko (OP18-084)",
-      "verifiedImage": "cards/onepiece/OP18/OP18_084_A02.webp",
-      "matchSource": "https://holotrends.com/one-piece/the-dominance-of-god/saint-gunko-op18-084-v3/",
-      "trend": 95.24
+      "trend": 94.85,
+      "low": 94,
+      "avg": 132.5,
+      "avg1": 97.4,
+      "avg7": 98.57,
+      "avg30": 101.44
+    },
+    {
+      "cardId": "op-ST24-004_p1",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923819,
+      "idExpansion": 6772,
+      "trend": 62.1,
+      "low": 65.99,
+      "avg": 99.99,
+      "avg1": 70.45,
+      "avg7": 67.14,
+      "avg30": 68.65
+    },
+    {
+      "cardId": "op-ST34-004_p1",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923821,
+      "idExpansion": 6772,
+      "trend": 57.57,
+      "low": 58,
+      "avg": 99.5,
+      "avg1": 62.82,
+      "avg7": 62.5,
+      "avg30": 66.53
+    },
+    {
+      "cardId": "op-don-735288",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923826,
+      "idExpansion": 6772,
+      "trend": 3,
+      "low": 1.99,
+      "avg": 6.61,
+      "avg1": 3.88,
+      "avg7": 3.48,
+      "avg30": 3.57
+    },
+    {
+      "cardId": "op-TCG712889",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923824,
+      "idExpansion": 6772,
+      "trend": 291.07,
+      "low": 340,
+      "avg": 320,
+      "avg1": 300,
+      "avg7": 317.06,
+      "avg30": 317.22
+    },
+    {
+      "cardId": "op-OP18-preview-OP18-001",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926594,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP17-119_p2",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926592,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-001_p1",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926595,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-002",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926596,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-003",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926597,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-004",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926598,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-004_p1",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926599,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-005",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926600,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-006",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926601,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-007",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926602,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-008",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926603,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-009",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926605,
+      "idExpansion": 6987,
+      "trend": null,
+      "low": 3
+    },
+    {
+      "cardId": "op-OP18-010",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926606,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-011",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926607,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-011_p1",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926608,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-012",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926907,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-013",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926908,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-014",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926909,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-015",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926910,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-016",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926911,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-017",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926912,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-018",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926913,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-019",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926914,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-020",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926915,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-021",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926916,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-021_p1",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926917,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-022",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926918,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-022_p1",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926919,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-023",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926920,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-024",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926921,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-025",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926922,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-026",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926923,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-027",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926924,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-028",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926925,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-029",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926926,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-029_p1",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926927,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-030",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926928,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-031",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926929,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-031_p1",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926930,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-031_p2",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926931,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-032",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926932,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-033",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926933,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-034",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926934,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-034_p1",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926935,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-035",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926936,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-036",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926937,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-037",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926938,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-038",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926939,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-039",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926940,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-040",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926941,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-041",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926942,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-041_p1",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926943,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-042",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926944,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-043",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926945,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-044",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926946,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-045",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926947,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-046",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926948,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-046_p1",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926949,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-047",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926950,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-048",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926951,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-048_p1",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926952,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-049",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926953,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-050",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926954,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-051",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926955,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-051_p1",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926956,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-052",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926957,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-053",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926958,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-054",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926959,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-055",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926960,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-056",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926961,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-057",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926962,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-058",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926963,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-059",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926964,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-060",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926965,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-060_p1",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926966,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-060_p2",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926967,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-061",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926968,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-061_p1",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926969,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-062",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926970,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-063",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926971,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-064",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926972,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-065",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926974,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-065_p1",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926975,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-065_p2",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926976,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-066",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926977,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-067",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926978,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-068",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926979,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-069",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926980,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-070",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926981,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-071",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926982,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-072",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926983,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-073",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926984,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-074",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926985,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-075",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926986,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-076",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926987,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-077",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926988,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-078",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926989,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-079",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926990,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-079_p1",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926991,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-080",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926992,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-081",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926993,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-082",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926994,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-083",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926995,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-083_p1",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926996,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-084",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926997,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-084_p1",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926998,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-085",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 927000,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-086",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 927001,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-087",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 927002,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-088",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 927003,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-088_p1",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 927004,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-089",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 927005,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-090",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 927006,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-091",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 927007,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-092",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 927008,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-093",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 927009,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-093_p1",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 927010,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-093_p2",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 927011,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-094",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 927012,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-095",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 927013,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-096",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 927014,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-096_p1",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 927015,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-097",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 927016,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-098",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 927017,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-099",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 927018,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-099_p1",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 927019,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-100",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 927020,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-100_p1",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 927021,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-101",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 927022,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-102",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 927023,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-103",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 927024,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-104",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 927025,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-105",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 927026,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-106",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 927027,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-107",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 927028,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-108",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 927029,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-109",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 927030,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-110",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 927031,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-111",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 927032,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-112",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 927033,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-113",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 927034,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-113_p1",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 927035,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-114",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 927036,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-115",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 927037,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-116",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 927038,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-117",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 927039,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-118",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 927040,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-118_p1",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 927041,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-119",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 927042,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-119_p1",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 927043,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP13-012_p1",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926589,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP13-113_p2",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926590,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP17-040_p2",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926591,
+      "idExpansion": 6987,
+      "trend": null,
+      "low": 80
+    },
+    {
+      "cardId": "op-OP18-084_p2",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926999,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-ST24-004_p1",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 927045,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-ST34-004_p1",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 927046,
+      "idExpansion": 6987,
+      "trend": null
+    },
+    {
+      "cardId": "op-OP18-064_p1JP",
+      "productId": "OP18",
+      "language": "ja",
+      "idProduct": 926973,
+      "idExpansion": 6987,
+      "trend": null
     }
   ]
 }

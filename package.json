@@ -15,6 +15,10 @@
     "test": "node scripts/site.mjs --test",
     "deploy": "npx --yes firebase-tools deploy --only hosting,firestore:rules",
     "note:leggi": "node scripts/firebase.mjs --notes",
-    "hosting:pulisci": "node scripts/firebase.mjs --hosting-cleanup"
+    "hosting:pulisci": "node scripts/firebase.mjs --hosting-cleanup",
+    "cardmarket:aggiorna": "node scripts/cardmarket.mjs refresh",
+    "cardmarket:verifica": "node scripts/cardmarket.mjs audit",
+    "cardmarket:report": "node scripts/cardmarket.mjs report",
+    "cardmarket:candidati": "node scripts/cardmarket.mjs candidates"
   }
 }

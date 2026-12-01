@@ -3,8 +3,10 @@ const LEGACY_STORAGE_KEYS = ['tcg-art-collector.collection.v1', 'clist.collectio
 const emptyCollection = () => ({ schemaVersion: 1, favorites: [], notes: {} });
 function cardmarketQuote(data, card, productId, language) {
   const entry = data?.entries?.find(entry => entry.cardId === card.id && entry.productId === productId && entry.language === language);
-  if (!Number.isInteger(entry?.idProduct) || entry.idProduct <= 0 || !Number.isFinite(entry.trend) || entry.trend <= 0) return null;
-  return {price:new Intl.NumberFormat('it-IT', {style:'currency', currency:'EUR'}).format(entry.trend), date:data.createdAt?.slice(0,10) || '', url:`https://www.cardmarket.com/${card.game === 'pokemon' ? 'Pokemon' : 'OnePiece'}/Products?idProduct=${entry.idProduct}`};
+  const marketLanguage = {en:1,ja:7}[language];
+  if (!Number.isInteger(entry?.idProduct) || entry.idProduct <= 0 || !marketLanguage) return null;
+  const hasTrend = Number.isFinite(entry.trend) && entry.trend > 0;
+  return {price:hasTrend ? new Intl.NumberFormat('it-IT', {style:'currency', currency:'EUR'}).format(entry.trend) : 'N.D.', hasTrend, date:data.createdAt?.slice(0,10) || '', url:`https://www.cardmarket.com/${card.game === 'pokemon' ? 'Pokemon' : 'OnePiece'}/Products?idProduct=${entry.idProduct}&language=${marketLanguage}`};
 }
 let cardmarketPricesRequest;
 function loadCardmarketPrices() {
@@ -786,7 +788,7 @@ async function renderCardmarketPrice(panel, references, language) {
     if (!panel.isConnected) return;
     panel.innerHTML = references.map(reference => {
       const quote = cardmarketQuote(data, reference, reference.productId, language);
-      return `<span class="price-reference">${quote ? `<span>${esc(quote.price)}</span><a href="${esc(quote.url)}" target="_blank" rel="noopener noreferrer" aria-label="Apri su CardMarket: ${esc(reference.product?.name || reference.productId)}" title="Listino del ${esc(shortDateLabel(quote.date))}; tutte le condizioni e lingue, spedizione esclusa">${icon('external')}</a>` : 'N.D.'}</span>`;
+      return `<span class="price-reference">${quote ? `<span>${esc(quote.price)}</span><a href="${esc(quote.url)}" target="_blank" rel="noopener noreferrer" aria-label="Apri su CardMarket: ${esc(reference.product?.name || reference.productId)} — ${esc(languageName(language))}" title="${quote.hasTrend ? 'Trend ufficiale aggregato del prodotto' : 'Trend non disponibile'}; listino del ${esc(shortDateLabel(quote.date))}; offerte filtrate per lingua, spedizione esclusa">${icon('external')}</a>` : 'N.D.'}</span>`;
     }).join('');
   } catch {
     if (panel.isConnected) panel.innerHTML = references.map(() => '<span class="price-reference">N.D.</span>').join('');
