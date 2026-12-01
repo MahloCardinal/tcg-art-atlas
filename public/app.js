@@ -696,14 +696,17 @@ function trackImageLoading(image, complete = () => {}) {
 }
 
 function loadVisibleImages(root, {Observer = globalThis.IntersectionObserver, concurrency = 6} = {}) {
+  if (!root) return () => {};
   const pending = [...root.querySelectorAll('img[data-src], image[data-src], img.image-pending, image.image-pending')];
   const resumed = pending.filter(image => !image.dataset.src).map(image => trackImageLoading(image));
   const images = pending.filter(image => image.dataset.src);
   const targetFor = image => image.ownerSVGElement || image;
   const targets = new Map(images.map(image => [targetFor(image), image]));
   const load = image => {
-    if (image.ownerSVGElement) image.setAttribute('href', image.dataset.src);
-    else image.src = image.dataset.src;
+    const source = image.dataset.src;
+    if (!source) return;
+    if (image.ownerSVGElement) image.setAttribute('href', source);
+    else image.src = source;
     image.removeAttribute('data-src');
   };
   if (!Observer) {
@@ -884,7 +887,8 @@ function syncFilters() {
     const masculine = key === 'traits' || key === 'categories';
     const suffix = masculine ? count === 1 ? 'o' : 'i' : count === 1 ? 'a' : 'e';
     const nouns = {sets:['espansione','espansioni'],categories:['tipo','tipi'],rarities:['rarità','rarità'],traits:state.game==='pokemon'?['tipo','tipi']:['colore','colori']};
-    $('.filter-value', root).textContent = count ? `${count} ${nouns[key][count===1?0:1]} selezionat${suffix}` : filterDefaultLabel(key,state.game);
+    const selectedLabel = count === 1 ? $$('input',root).find(input => input.value === state[key][0])?.closest('label')?.querySelector('span')?.textContent : null;
+    $('.filter-value', root).textContent = selectedLabel || (count ? `${count} ${nouns[key][count===1?0:1]} selezionat${suffix}` : filterDefaultLabel(key,state.game));
     root.classList.toggle('has-selection', count > 0);
   }
 }
@@ -1421,7 +1425,7 @@ function openCard(id, mode = 'card', productSetId, preferredLanguage) {
   $('.detail-body').scrollTop = popupScroll.body;
   if ($('.variant-list')) $('.variant-list').scrollTop = variantScroll;
   stopDetailImage = loadVisibleImages($('.detail-art',dialog));
-  if (variantsChanged) { stopVariantImages(); stopVariantImages = loadVisibleImages($('.detail-variants',dialog) || dialog); }
+  if (variantsChanged) { stopVariantImages(); stopVariantImages = loadVisibleImages($('.detail-variants',dialog)); }
 }
 $('#card-dialog').addEventListener('close',()=>{ imageLanguages.clear(); popupLanguage = undefined; stopDetailImage(); stopVariantImages(); if (visibleCount < results.length) { galleryObserver?.disconnect(); galleryObserver?.observe($('#gallery-more')); } });
 function selectPopupLanguage(language) {

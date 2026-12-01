@@ -52,7 +52,7 @@ html[data-app-loading=true] .app-loading { display: block; position: fixed; inse
   .catalog-toolbar>#mobile-filter-toggle .mobile-filter-label { display: inline; }
   .mobile-filter-heading { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
   .site-menu-panel { width: 210px; }
-  .site-menu-panel .view-tabs button { display: grid; grid-template-columns: 20px minmax(0,1fr) 20px; gap: 6px; text-align: center; }
+  .site-menu-panel .view-tabs button { display: grid; grid-template-columns: 20px minmax(0,1fr); gap: 6px; text-align: center; }
   .list-toolbar>[data-select=favorite-list] { flex-basis: 100%; max-width: none; }
   .favorite-preference>[data-select=default-favorite-list] { flex-basis: 120px; }
   #expansion-filters { position: relative; inset: auto; z-index: auto; width: auto; max-height: none; margin: 0 0 16px; padding: 0 0 12px; border: 0; border-bottom: 1px solid var(--line); background: transparent; overflow: visible; scrollbar-gutter: auto; transform: none; visibility: visible; transition: none; }
@@ -98,6 +98,9 @@ html[data-app-loading=true] .app-loading { display: block; position: fixed; inse
 /* Catalog controls and progressive batches. */
 #filters .filter-label, #filters .select-filter>span.sr-only { margin: 0; }
 #filters .filter-bar { align-items: center; }
+@media (min-width:701px) {
+  #reset-filters { margin-left: auto; }
+}
 #filters .multi-filter summary::after { top: calc(50% - 4px); }
 .catalog-toolbar { flex-wrap: wrap; justify-content: flex-start; }
 .catalog-toolbar>#catalog-search { flex: 0 1 280px; width: 280px; max-width: 100%; }
