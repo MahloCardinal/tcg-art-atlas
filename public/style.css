@@ -188,10 +188,7 @@ select { width: 100%; appearance: none; background-image: url("data:image/svg+xm
 .illustrator-games span { padding: 2px 6px; border-radius: 10px; background: #ffffff08; font-variant-numeric: tabular-nums; }
 .gallery-game-heading { grid-column: 1/-1; margin: 7px 0 0; font-size: 16px; color: var(--accent); }
 .catalog-tools { display: flex; align-items: center; justify-content: flex-end; gap: 14px; flex-wrap: wrap; margin-left: auto; }
-.page-controls, .page-size-label { display: flex; align-items: center; white-space: nowrap; }
-.page-size-label { gap: 9px; }
-.page-size-label select { width: 76px; padding: 6px 26px 6px 9px; }
-.page-size-label { font-size: 14px; color: var(--muted); }
+.page-controls { display: flex; align-items: center; white-space: nowrap; }
 .page-controls { gap: 8px; }
 .page-controls>span { font-size: 14px; color: #d1d6e2; min-width: 48px; text-align: center; font-variant-numeric: tabular-nums; }
 
@@ -255,7 +252,6 @@ img[data-src], image[data-src], .image-pending, .image-error { opacity: 0; }
 .is-favorite svg { fill: currentColor; }
 .card-name { display: block; width: 100%; padding: 0; border: 0; font-weight: 600; text-align: left; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .card-name:hover { color: var(--accent); }
-.page-bottom { justify-content: center; padding: 26px 0 12px; }
 #reset-filters { align-self: flex-end; white-space: nowrap; color: #b91c1c; background: #fff; border: 3px solid #b91c1c; box-shadow: 0 4px 24px #0006; font-weight: 750; }
 .back-to-top.dragging { cursor: grabbing; box-shadow: 0 6px 28px #0009; }
 #reset-filters:hover:not(:disabled), .back-to-top:hover:not(:disabled) { color: #991b1b; background: #fff1f1; border-color: #991b1b; }
@@ -553,9 +549,6 @@ dialog::backdrop { background: #090b12cf; backdrop-filter: blur(4px); animation:
 .list-toolbar { align-items: center; }
 .list-toolbar>#favorite-list { flex: 1 1 220px; max-width: 320px; }
 .list-transfer-actions { display: flex; align-items: center; flex-wrap: nowrap; gap: 8px; margin-left: 12px; }
-.page-controls>.page-jump { display: inline-flex; align-items: center; justify-content: center; gap: 5px; min-width: 0; }
-.page-jump input { width: 3ch; min-width: 30px; border-color: #ffffff20; background: #ffffff04; font-size: 13px; text-align: center; font-variant-numeric: tabular-nums; }
-.page-jump input:disabled { opacity: .65; }
 .mobile-filter-toggle { touch-action: none; }
 @media (max-width:700px) {
   .list-toolbar>.list-actions { width: auto; }
@@ -563,17 +556,12 @@ dialog::backdrop { background: #090b12cf; backdrop-filter: blur(4px); animation:
   .catalog-tools { flex-wrap: wrap; }
   .display-controls { gap: 8px; }
   #card-size { width: 82px; }
-  .page-size-label { gap: 5px; font-size: 12px; }
-  .page-size-label select { width: 64px; }
   .page-controls { gap: 4px; }
-  .page-controls>.page-jump { gap: 3px; font-size: 12px; }
 }
 @media (max-width:360px) {
-  .page-size-label { font-size: 11px; }
-  .page-size-label select { width: 58px; }
 }
 :is(#reset-filters,#reset-expansion-filters,#delete-list,#confirm-delete-list), :is(.primary-button,.secondary-button,.import-button) { min-height: var(--control-height); height: var(--control-height); padding: 6px 10px; font-size: 12px; }
-#expansion-search, .page-size-label select, .search-input input, input:not([type=checkbox]):not([type=radio]):not([type=file]), select { height: var(--control-height); padding-top: 6px; padding-bottom: 6px; font-size: 12px; }
+#expansion-search, .search-input input, input:not([type=checkbox]):not([type=radio]):not([type=file]), select { height: var(--control-height); padding-top: 6px; padding-bottom: 6px; font-size: 12px; }
 .search-input input { padding-left: 34px; }
 .search-input>span { left: 10px; }
 .icon-button { height: var(--control-height); padding: 6px; }
@@ -593,8 +581,7 @@ dialog::backdrop { background: #090b12cf; backdrop-filter: blur(4px); animation:
 .illustrator-directory-controls .illustrator-games button { height: var(--control-height); min-height: var(--control-height); }
 .illustrator-name { font-size: 14px; }
 .observation-fields textarea { min-height: 52px; padding: 6px 10px; font-size: 12px; }
-.language-flags button, .observation-fields button, .page-jump input { height: var(--control-height); }
-.page-jump input { padding: 4px 3px; }
+.language-flags button, .observation-fields button { height: var(--control-height); }
 .favorite-preference { margin: 12px 0 6px; }
 @media (max-width:700px) {
   .list-toolbar { gap: 8px; }

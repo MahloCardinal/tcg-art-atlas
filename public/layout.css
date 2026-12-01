@@ -38,7 +38,7 @@ html[data-app-loading=true] .app-loading { display: block; position: fixed; inse
 .legal-page nav { font-size: 14px; }
 .legal-page h1 { height: auto; margin: 24px 0 12px; font-size: 30px; }
 .legal-page h2 { margin: 24px 0 8px; font-size: 20px; }
-.legal-page p { margin: 12px 0; }
+.legal-page p { margin: 12px 0; text-align: justify; hyphens: auto; }
 .legal-page a { overflow-wrap: anywhere; }
 @media (max-width:700px) {
   .back-to-top { --back-top-gap: 16; }
@@ -62,18 +62,12 @@ html[data-app-loading=true] .app-loading { display: block; position: fixed; inse
   #expansion-filters #reset-expansion-filters { align-self: flex-end; }
   .mobile-native-select { display: none; }
 .choice-select { display: block; }
-  .page-size-label .choice-select { width: 64px; }
   .display-controls>[data-select=card-size] { width: 88px; flex-shrink: 0; }
 }
 @media (max-width:360px) {
   .catalog-tools { gap: 4px; }
   .display-controls { gap: 2px; }
-  .page-size-label select { width: 50px; padding-inline: 5px 14px; }
   #card-size { width: 64px; padding-inline: 5px 14px; }
-  .catalog-tools .page-controls { gap: 2px; }
-  .catalog-tools .page-controls .icon-button { width: 28px; }
-  .catalog-tools .page-jump input { max-width: 3ch; }
-  .page-size-label .choice-select { width: 50px; }
   .display-controls>[data-select=card-size] { width: 64px; }
   .display-controls .choice-trigger { padding-inline: 5px 14px; }
   .display-controls .choice-trigger::after { right: 6px; }
@@ -83,15 +77,15 @@ html[data-app-loading=true] .app-loading { display: block; position: fixed; inse
 .detail-facts .expansion-reference { display: block; }
 .detail-facts .expansion-reference+.expansion-reference { margin-top: 5px; }
 
-.language-switch { display: inline-flex; align-items: center; gap: 3px; padding: 3px; border: 1px solid var(--line); border-radius: 22px; background: var(--surface); }
-.language-switch button { padding: 5px 9px; border: 0; border-radius: 18px; font: inherit; font-size: 12px; font-weight: 600; color: var(--muted); background: transparent; }
+.language-switch { display: inline-flex; align-items: center; vertical-align: middle; box-sizing: border-box; gap: 3px; padding: 3px; border: 1px solid var(--line); border-radius: 22px; background: var(--surface); }
+.language-switch button { display: inline-flex; align-items: center; justify-content: center; height: 28px; min-height: 28px; line-height: 1; box-sizing: border-box; padding: 0 9px; border: 0; border-radius: 18px; font: inherit; font-size: 12px; font-weight: 600; color: var(--muted); background: transparent; }
 .language-switch button[aria-pressed=true] { color: #24232b; background: var(--accent); }
 .language-switch button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .detail-variants { margin-top: 20px; }
 .detail-variants h3 { margin: 0 0 10px; font-size: 14px; }
 .detail-variants .variant-list { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 8px; max-height: 360px; overflow-y: auto; overflow-x: hidden; overscroll-behavior: contain; padding: 2px; }
 .detail-variants .variant-thumb { width: 100%; min-width: 0; font-size: 11px; }
-.detail-variants .variant-thumb span { -webkit-line-clamp: 2; line-clamp: 2; min-height: 2.4em; text-overflow: ellipsis; }
+.detail-variants .variant-thumb span { -webkit-line-clamp: 2; line-clamp: 2; line-height: 17px; height: 34px; min-height: 34px; text-overflow: ellipsis; }
 .cardmarket-price-value { display: flex; flex-direction: column; align-items: flex-end; gap: 5px; }
 .price-reference { display: flex; align-items: center; justify-content: flex-end; gap: 6px; min-height: 20px; }
 .price-reference a { display: inline-flex; align-items: center; justify-content: center; width: 18px; height: 18px; }
@@ -100,3 +94,22 @@ html[data-app-loading=true] .app-loading { display: block; position: fixed; inse
   .detail-variants .variant-list { max-height: none; overflow: visible; overscroll-behavior: auto; }
   .language-switch { flex-wrap: wrap; justify-content: flex-end; }
 }
+
+/* Catalog controls and progressive batches. */
+#filters .filter-label, #filters .select-filter>span.sr-only { margin: 0; }
+#filters .filter-bar { align-items: center; }
+#filters .multi-filter summary::after { top: calc(50% - 4px); }
+.catalog-toolbar { flex-wrap: wrap; justify-content: flex-start; }
+.catalog-toolbar>#catalog-search { flex: 0 1 280px; width: 280px; max-width: 100%; }
+.catalog-toolbar>.filter-chips { flex: 1 1 160px; margin: 0; }
+.catalog-toolbar>.catalog-tools { width: auto; flex: 0 0 auto; margin-left: auto; }
+.display-controls>[data-select=card-size], .display-controls>#card-size { width: 104px; }
+.gallery-more { display: flex; margin: 24px auto 8px; min-height: var(--control-height); }
+@media (max-width:700px) {
+  .catalog-toolbar>#catalog-search { flex: 1 1 210px; width: 210px; }
+  .catalog-toolbar>#mobile-filter-toggle { order: 0; }
+  .catalog-toolbar>.filter-chips { order: 2; flex: 1 1 calc(100% - 115px); }
+  .catalog-toolbar>.catalog-tools { order: 3; }
+}
+
+.price-kind { color: var(--muted); font-size: 10px; white-space: nowrap; }

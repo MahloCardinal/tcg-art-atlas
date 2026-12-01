@@ -24,7 +24,7 @@ export async function readObservations(client,{all=false}={}){
   notes.sort((a,b)=>(Date.parse(a.createdAt)||0)-(Date.parse(b.createdAt)||0)||a.id.localeCompare(b.id));
   return{project:'tcg-art-atlas',fetchedAt:new Date().toISOString(),status:all?'all':'open',count:notes.length,notes};
 }
-async function firebaseClient(urlPrefix,apiVersion='v1'){
+export async function firebaseClient(urlPrefix,apiVersion='v1'){
   const require=createRequire(import.meta.url);
   let globalModules;
   try{globalModules=execFileSync(process.platform==='win32'?'npm.cmd':'npm',['root','--global'],{encoding:'utf8',shell:process.platform==='win32',stdio:['ignore','pipe','pipe']}).trim();}

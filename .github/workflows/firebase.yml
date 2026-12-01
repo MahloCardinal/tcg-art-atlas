@@ -1,0 +1,67 @@
+name: Firebase Hosting incrementale
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'public/**'
+      - 'firebase.json'
+      - 'scripts/**'
+      - 'package.json'
+      - 'package-lock.json'
+      - '.github/workflows/firebase.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  id-token: write
+
+concurrency:
+  group: firebase-hosting-main
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Scarica il codice senza le immagini delle carte
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/public/cards/
+
+      - name: Prepara Node.js
+        uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '24'
+
+      - name: Installa gli strumenti dei test
+        run: npm ci --ignore-scripts
+
+      - name: Accesso temporaneo a Firebase, senza chiavi private
+        id: auth
+        uses: google-github-actions/auth@7c6bc770dae815cd3e89ee6cdf493a5fab2cc093 # v3
+        with:
+          project_id: tcg-art-atlas
+          workload_identity_provider: projects/1042950505907/locations/global/workloadIdentityPools/github-incremental/providers/github
+          service_account: github-firebase-deploy@tcg-art-atlas.iam.gserviceaccount.com
+          token_format: access_token
+          create_credentials_file: false
+          export_environment_variables: false
+
+      - name: Prepara solo i file nuovi o modificati
+        run: npm run hosting:piano
+        env:
+          GOOGLE_OAUTH_ACCESS_TOKEN: ${{ steps.auth.outputs.access_token }}
+
+      - name: Test del sito e delle immagini cambiate
+        run: npm test -- --hosting-inventory .firebase/incremental-plan.json
+
+      - name: Pubblica, verifica e rimuovi le versioni precedenti
+        run: npm run hosting:pubblica
+        env:
+          GOOGLE_OAUTH_ACCESS_TOKEN: ${{ steps.auth.outputs.access_token }}
