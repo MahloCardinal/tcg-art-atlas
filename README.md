@@ -23,7 +23,6 @@ Il catalogo è statico e funziona interamente nel browser. Firebase Hosting pubb
 | `scripts/firebase.mjs` | Lettura amministrativa delle note e pulizia sicura dello storico Hosting |
 | `scripts/cardmarket.mjs` | Associazioni curate carta/variante/lingua, aggiornamento del listino e controlli CardMarket |
 | `scripts/cardmarket-images.mjs` | Strumento facoltativo per raccogliere riferimenti pubblici e confrontare immagini; produce candidati, senza assegnazioni automatiche |
-| `.github/workflows/firebase.yml` | Pubblicazione automatica su Firebase dopo ogni push su main |
 | `.firebaserc`, `firebase.json`, `firestore.rules` | Progetto Firebase, Hosting e permessi dati |
 | `package.json`, `.gitattributes`, `.gitignore` | Comandi e trasferimento Git; gitignore volutamente vuoto |
 
@@ -46,7 +45,7 @@ Serve Node >=20; non è necessario installare dipendenze del progetto.
 
 La destinazione è [tcg-art-atlas.web.app](https://tcg-art-atlas.web.app), progetto Firebase `tcg-art-atlas`. Il contenuto statico può essere aperto anche con `public/index.html`; account e osservazioni richiedono un’origine supportata da Firebase e connessione. Il server locale non scrive più note in un documento locale.
 
-Ogni push su `main` avvia il workflow GitHub che esegue test, autenticazione Google Cloud tramite identità federata, pulizia dello storico, pubblicazione di `public/` e regole Firestore, e conservazione della sola versione online. Non serve un deploy manuale aggiuntivo: attendere l’esito in [GitHub Actions](https://github.com/MahloCardinal/tcg-art-atlas/actions/workflows/firebase.yml). In caso di errore rimane online l’ultima pubblicazione riuscita; correggere l’errore e rilanciare il workflow oppure fare un nuovo push. È disponibile anche l’avvio manuale da Actions per `main`. I deploy sono serializzati per evitare pubblicazioni sovrapposte. Mantenere i percorsi dei comandi sincronizzati con `package.json`; non aggiungere chiavi private o credenziali al repository. La manutenzione tramite CLI usa la sessione Firebase/ADC già autorizzata, senza trasferire credenziali tra PC.
+GitHub e Firebase si aggiornano separatamente: `git push origin main` aggiorna il repository, mentre `npm run deploy -- --project tcg-art-atlas` pubblica il sito e le regole Firestore. Un push non avvia pubblicazioni automatiche. La manutenzione tramite CLI usa la sessione Firebase/ADC già autorizzata, senza trasferire credenziali tra PC; non aggiungere chiavi private o credenziali al repository.
 
 Prima di intervenire, controllare stato Git e release Firebase, soprattutto se l’utente ha lavorato su un altro PC. La release attiva è il riferimento per un ripristino richiesto dall’utente; Hosting non contiene README, script, configurazioni locali o cronologia Git. Non sovrascrivere modifiche locali senza valutarle. Non committare, effettuare push o pubblicare senza autorizzazione; usare messaggi di commit descrittivi. Non ricreare la configurazione con `firebase init`.
 
