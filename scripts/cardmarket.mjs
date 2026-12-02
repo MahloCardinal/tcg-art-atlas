@@ -693,8 +693,18 @@ export const curatedBindings=()=>Object.entries(SET_MARKETS).flatMap(([productId
 export const UNLISTED=[{cardId:'op-don-735288',productId:'OP18',language:'ja',reason:'Nessun prodotto DON OP18 nella relativa espansione asiatica del catalogo ufficiale.'},...Object.entries(additionalMarkets).flatMap(([productId,market])=>market.unlisted.map(row=>({...row,productId})))];
 
 const positive=value=>typeof value==='number'&&Number.isFinite(value)&&value>0;
-export function marketCode(product){return /\(((?:OP|ST|EB|PRB)\d{2}-\d{3}|P-\d{3})\)/.exec(product.name)?.[1]||(/^Don!! \((?:OP|EB)\d{2}(?: [^)]*)?\)$/i.test(product.name)?'DON!!':'');}
+export function marketCode(product,market){
+  const code=/\(\s*((?:OP|ST|EB|PRB)\d{2}-\d{3}|P-\d{3})\s*\)/.exec(product.name)?.[1]||(/^Don!!(?:\s*\(|$)/i.test(product.name)?'DON!!':'');
+  const correction=market?.codeCorrections?.[product.idProduct];
+  if(!correction||code===correction.code)return code;
+  if(product.name!==correction.catalogName||!correction.reason?.trim()||!/^https:\/\/www\.cardmarket\.com\/[a-z]+\/OnePiece\/Products\/Singles\//.test(correction.source)||!/^((OP|ST|EB|PRB)\d{2}-\d{3}|P-\d{3})$/.test(correction.code))throw Error('Correzione del codice CM non confermata: '+product.idProduct);
+  return correction.code;
+}
 const views=card=>card.imageVersions?.length?card.imageVersions:[{image:card.image,language:card.imageLanguage}];
+export function marketSearches(card,market,language){
+  const search=(name,edition)=>{const url=new URL('https://www.cardmarket.com/it/OnePiece/Products/Search');url.searchParams.set('searchString',name);if(edition)url.searchParams.set('idExpansion',edition);return url.href;};
+  return{byNameAndSet:search(card.name+' '+card.code,market?.editions[language]),byName:search(card.name)};
+}
 
 export function auditMappings(catalog,productsData,productId='OP18'){
   const market=SET_MARKETS[productId];if(!market)throw Error('Espansione Cardmarket non configurata: '+productId);
@@ -703,20 +713,21 @@ export function auditMappings(catalog,productsData,productId='OP18'){
   const seen=new Set(),marketIds=new Map();
   for(const[id,language,idProduct,version]of market.bindings){
     const key=id+':'+productId+':'+language,card=cards.get(id);
-    if(seen.has(key)||!card||card.game!=='onepiece'||!Number.isInteger(idProduct)||idProduct<=0||!Number.isInteger(version)||version<1)throw Error('Associazione non valida: '+key);
+    if(seen.has(key)||!card||card.game!=='onepiece'||!Number.isInteger(idProduct)||idProduct<=0||(version!==null&&(!Number.isInteger(version)||version<1))||!Number.isInteger(market.editions[language])||market.editions[language]<=0)throw Error('Associazione non valida: '+key);
     seen.add(key);
     if(marketIds.has(idProduct)){
-      const previous=marketIds.get(idProduct),shared=market.sharedProducts?.[idProduct]?.cardIds;
-      if(!shared?.includes(previous.id)||!shared.includes(id)||previous.language!==language||previous.code!==card.code)throw Error('Prodotto Cardmarket associato a più stampe non verificate: '+idProduct);
+      const previous=marketIds.get(idProduct),evidence=market.sharedProducts?.[idProduct],shared=evidence?.cardIds;
+      const sharedLanguage=evidence?.languages?.includes(previous.language)&&evidence.languages.includes(language)&&market.editions[previous.language]===market.editions[language]&&evidence.reason?.trim()&&/^https:\/\/www\.cardmarket\.com\//.test(evidence.source||'');
+      if(!shared?.includes(previous.id)||!shared.includes(id)||(previous.language!==language&&!sharedLanguage)||previous.code!==card.code)throw Error('Prodotto Cardmarket associato a più stampe non verificate: '+idProduct);
     }
     marketIds.set(idProduct,{id,language,code:card.code});
     if(!views(card).some(view=>view.language===language)||!card.productVersions.some(product=>product.productId===productId&&product.languages.includes(language)))throw Error('Stampa/lingua non disponibile: '+key);
-    if(products){const product=products.get(idProduct);if(!product||product.idCategory!==1621||product.idExpansion!==market.editions[language]||marketCode(product)!==card.code)throw Error('Il catalogo Cardmarket non conferma prodotto/espansione/codice: '+key+' -> '+idProduct);}
+    if(products){const product=products.get(idProduct);if(!product||product.idCategory!==1621||product.idExpansion!==market.editions[language]||marketCode(product,market)!==card.code)throw Error('Il catalogo Cardmarket non conferma prodotto/espansione/codice: '+key+' -> '+idProduct);}
   }
   const prints=catalog.cards.filter(card=>card.game==='onepiece'&&card.productVersions.some(product=>product.productId===productId)).flatMap(card=>views(card).filter(view=>card.productVersions.some(product=>product.productId===productId&&product.languages.includes(view.language))).map(view=>({cardId:card.id,productId,language:view.language})));
   const missing=prints.filter(print=>!seen.has(print.cardId+':'+productId+':'+print.language));
   for(const print of missing)if(!exclusions.some(item=>item.cardId===print.cardId&&item.language===print.language))throw Error('Nuova stampa senza associazione: '+JSON.stringify(print));
-  for(const item of exclusions)if(!missing.some(print=>print.cardId===item.cardId&&print.language===item.language))throw Error('Esclusione obsoleta: '+item.cardId);
+  for(const item of exclusions){if(!item.reason?.trim())throw Error('Esclusione senza motivazione: '+item.cardId);if(!missing.some(print=>print.cardId===item.cardId&&print.language===item.language))throw Error('Esclusione obsoleta: '+item.cardId);}
   return{productId,cards:new Set(prints.map(print=>print.cardId)).size,scans:prints.length,mapped:seen.size,english:market.bindings.filter(item=>item[1]==='en').length,japanese:market.bindings.filter(item=>item[1]==='ja').length,unlisted:missing.map(print=>({...print,reason:exclusions.find(item=>item.cardId===print.cardId&&item.language===print.language).reason}))};
 }
 
@@ -735,9 +746,32 @@ export function languageReport(catalog,guide,language='ja',productId){
   const cards=new Map(catalog.cards.map(card=>[card.id,card])),entries=guide.entries.filter(entry=>entry.language===language&&(!productId||entry.productId===productId));
   return{language,...(productId?{productId}:{}),createdAt:guide.createdAt,associated:entries.length,withTrend:entries.filter(entry=>positive(entry.trend)).length,available:entries.filter(entry=>PRICE_FIELDS.some(field=>positive(entry[field]))).map(entry=>({cardId:entry.cardId,productId:entry.productId,name:cards.get(entry.cardId)?.name,code:cards.get(entry.cardId)?.code,idProduct:entry.idProduct,...Object.fromEntries(PRICE_FIELDS.filter(field=>positive(entry[field])).map(field=>[field,entry[field]]))}))};
 }
+export function missingReport(catalog,selection='families',guide){
+  const cards=new Map(catalog.cards.map(card=>[card.id,card]));
+  const productIds=Object.keys(SET_MARKETS).filter(id=>{
+    if(selection==='all')return true;
+    if(selection==='families')return /^(ST|EB|PRB)\d/.test(id);
+    return ['ST','EB','PRB'].includes(selection)?id.startsWith(selection):id===selection;
+  });
+  if(!productIds.length)throw Error('Prodotto o famiglia non configurata: '+selection);
+  const entries=productIds.flatMap(productId=>auditMappings(catalog,undefined,productId).unlisted.map(item=>{
+    const card=cards.get(item.cardId),details=SET_MARKETS[productId].unlisted?.find(row=>row.cardId===item.cardId&&row.language===item.language);
+    return{...item,status:details?.candidateProductIds?.length?'unverified':'unlisted',name:card.name,code:card.code,variantLabel:card.variantLabel,rarity:card.rarity,searches:marketSearches(card,SET_MARKETS[productId],item.language),...(details?.candidateProductIds?{candidateProductIds:details.candidateProductIds}:{})};
+  }));
+  for(const entry of guide?.entries||[]){
+    if(!productIds.includes(entry.productId)||positive(entry.trend)||positive(entry.low))continue;
+    const card=cards.get(entry.cardId);
+    entries.push({cardId:card.id,productId:entry.productId,language:entry.language,status:'no_price',name:card.name,code:card.code,variantLabel:card.variantLabel,rarity:card.rarity,idProduct:entry.idProduct,reason:'Prodotto verificato; il listino ufficiale non contiene un Trend o un minimo positivo.'});
+  }
+  return{products:productIds.length,...(guide?{createdAt:guide.createdAt}:{}),count:entries.length,byStatus:Object.fromEntries(['unlisted','unverified','no_price'].map(status=>[status,entries.filter(row=>row.status===status).length])),byProduct:Object.fromEntries(productIds.map(id=>[id,entries.filter(row=>row.productId===id).length])),entries};
+}
 export function candidateProducts(catalog,productsData,productId='OP18'){
   const cards=catalog.cards.filter(card=>card.game==='onepiece'&&card.productVersions.some(product=>product.productId===productId));
-  return [...new Set(cards.map(card=>card.code))].map(code=>({code,cards:cards.filter(card=>card.code===code).map(card=>({cardId:card.id,name:card.name,rarity:card.rarity,images:views(card)})),products:productsData.products.filter(product=>marketCode(product)===code&&(!SET_MARKETS[productId]||Object.values(SET_MARKETS[productId].editions).includes(product.idExpansion))).map(product=>({idProduct:product.idProduct,idExpansion:product.idExpansion,idMetacard:product.idMetacard,name:product.name,dateAdded:product.dateAdded}))}));
+  const nameKey=value=>value.replace(/\s*\((?:(?:OP|ST|EB|PRB)\d{2}-\d{3}|P-\d{3})\)\s*$/,'').normalize('NFKD').replace(/\p{M}/gu,'').toLowerCase().replace(/[^a-z0-9]/g,''),summary=product=>({idProduct:product.idProduct,idExpansion:product.idExpansion,idMetacard:product.idMetacard,name:product.name,dateAdded:product.dateAdded});
+  return [...new Set(cards.map(card=>card.code))].map(code=>{
+    const prints=cards.filter(card=>card.code===code),names=new Set(prints.map(card=>nameKey(card.name)));
+    return{code,cards:prints.map(card=>({cardId:card.id,name:card.name,rarity:card.rarity,images:views(card)})),products:productsData.products.filter(product=>marketCode(product,SET_MARKETS[productId])===code&&(!SET_MARKETS[productId]||Object.values(SET_MARKETS[productId].editions).includes(product.idExpansion))).map(summary),nameCandidates:productsData.products.filter(product=>product.idCategory===1621&&names.has(nameKey(product.name))).map(summary)};
+  });
 }
 
 async function loadCatalog(){const source=(await readFile(path.join(root,'public/catalog.js'),'utf8')).trim(),prefix='globalThis.TCG_ART_ATLAS_CATALOG=';if(!source.startsWith(prefix)||!source.endsWith(';'))throw Error('Formato del catalogo locale non valido');return JSON.parse(source.slice(prefix.length,-1));}
@@ -762,6 +796,9 @@ async function command(){
     console.log(JSON.stringify(candidateProducts(catalog,products,productId),null,2));
   }else if(action==='report'){
     const language=process.argv[3]||'ja',guide=JSON.parse(await readFile(target,'utf8'));console.log(JSON.stringify(languageReport(catalog,guide,language,process.argv[4]),null,2));
-  }else throw Error('Usa refresh [--source-dir cartella], audit, report [ja|en] o candidates [set] [--source-dir cartella]');
+  }else if(action==='missing'){
+    const guide=JSON.parse(await readFile(target,'utf8'));
+    console.log(JSON.stringify(missingReport(catalog,process.argv[3]||'families',guide),null,2));
+  }else throw Error('Usa refresh [--source-dir cartella], audit, report [ja|en], missing [ST|EB|PRB|prodotto|all] o candidates [set] [--source-dir cartella]');
 }
 if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url))command().catch(error=>{console.error(error.message);process.exitCode=1;});

@@ -202,13 +202,13 @@ function filterCards(cards, filters, favorites = []) {
   const query = normalize(filters.query || '').trim().split(/\s+/).filter(Boolean);
   const favoriteSet = favorites instanceof Set ? favorites : new Set(favorites);
   const selectedRarities = (filters.rarities ?? filters.rarity)?.map?.(value=>canonicalRarity(value,filters.game)) || canonicalRarity(filters.rarities ?? filters.rarity,filters.game);
-  const standardCodes = new Set(cards.filter(card => card.game === 'onepiece' && !card.isAlternative && matchesAny(selectedRarities,cardRarities(card)) && (card.game !== 'onepiece' || matchesAny(filters.sets ?? filters.set, (card.setIds || [card.setId]).map(set => `${card.game}:${set}`)))).map(card => `${card.game}:${card.code}`));
+  const standardCodes = new Set(cards.filter(card => card.game === 'onepiece' && !card.isAlternative && matchesAny(selectedRarities,cardRarities(card)) && (card.game !== 'onepiece' || matchesAny(filters.sets ?? filters.set, (card.setIds || [card.setId]).map(set => `${card.game}:${set}`)))).map(cardArtworkKey));
   const result = cards.filter(card =>
     (filters.game === 'all' || card.game === filters.game) &&
     (!filters.illustrator || illustratorKey(card.illustrator) === illustratorKey(filters.illustrator)) &&
     matchesAny(filters.categories, [card.category]) &&
     matchesAny(filters.sets ?? filters.set, (card.setIds || [card.setId]).map(set => `${card.game}:${set}`)) &&
-    (card.game === 'pokemon' || !filters.art || filters.art === 'all' || card.isAlternative === (filters.art === 'alternative') || (filters.art === 'standard' && !standardCodes.has(`${card.game}:${card.code}`))) &&
+    (card.game === 'pokemon' || !filters.art || filters.art === 'all' || card.isAlternative === (filters.art === 'alternative') || (filters.art === 'standard' && !standardCodes.has(cardArtworkKey(card)))) &&
     matchesAny(selectedRarities, cardRarities(card)) &&
     matchesAny(filters.traits, cardTraits(card)) &&
     (!filters.onlyFavorites || favoriteSet.has(card.id)) &&
@@ -231,7 +231,8 @@ function filterCards(cards, filters, favorites = []) {
 }
 
 function cardArtworkKey(card) {
-  return `${card.game}:${card.game === 'pokemon' && card.artworkGroup ? card.artworkGroup : card.code}`;
+  const artwork = card.game === 'onepiece' && card.category === 'DON!!' ? card.artworkGroup || card.id : card.game === 'pokemon' && card.artworkGroup ? card.artworkGroup : card.code;
+  return `${card.game}:${artwork}`;
 }
 // Verified Pokemon reprints share an illustration; each printed card keeps its own ID.
 function groupCardResults(cards) {
@@ -319,7 +320,9 @@ function cardPopupVersions(cards, card, sets, productCatalog = []) {
         const suffix=other.variantLabel && other.variantLabel!=='Standard' && !normalize(other.variantLabel).includes(normalize(set.name)) ? ' · '+other.variantLabel.replace(/Prima edizione/gi,'1° edizione') : '';
         label=other.game==='pokemon' ? `${set.name} · ${cardPrintCode(other)}${suffix}` : `${setFullLabel(set)}${suffix}`;
       }
-      return { ...other, setId: product.setId, productId, product:set, versionKey: `${other.id}:${productId}`, variantLabel: label, imageVersions: images, image: image.image, imageLanguage:image.language };
+      const provenanceLabel = collectionProvenance(other, set);
+      if (provenanceLabel) label = `${setFullLabel(set)} · ${provenanceLabel}`;
+      return { ...other, setId: product.setId, productId, product:set, provenanceLabel, versionKey: `${other.id}:${productId}`, variantLabel: label, imageVersions: images, image: image.image, imageLanguage:image.language };
     });
   });
   return mergePopupLanguages(versions);
@@ -343,7 +346,8 @@ function popupExpansionReferences(versions, activeVersion, language) {
   const references = new Map();
   for (const version of versions.flatMap(version => version.languagePrints || [version])) {
     if (version.code !== activeVersion.code || !version.imageVersions.some(view => view.language === language && view.image === image?.image)) continue;
-    if (!references.has(version.productId)) references.set(version.productId, version);
+    const key = `${version.productId}:${version.provenanceLabel || ''}`;
+    if (!references.has(key)) references.set(key, version);
   }
   return references.size ? [...references.values()] : [activeVersion];
 }
@@ -424,6 +428,23 @@ function setPreviewTitle(set) {
 function setFullLabel(set) {
   if (prereleaseSetCode(set)) return setPreviewTitle(set);
   return set.game === 'onepiece' && /^(?:(?:OP|EB|PRB|ST|LD|SD)\d{2}(?:_PRE)?|P)$/.test(set.id) ? `[${set.id.replace('_PRE', ' PRE')}] ${set.name}` : set.name;
+}
+function collectionProvenance(card, product) {
+  if (card.game !== 'onepiece' || !product?.collection) return '';
+  let label = String(card.variantLabel || '').trim();
+  const prefixes = [setFullLabel(product), product.name, 'Carte da prodotti speciali', 'Carte da eventi e campagne', 'Carte da eventi o campagne', 'Carte promozionali giapponesi', 'Carte Promo Giapponesi', 'Prodotti speciali Giapponesi'];
+  let previous;
+  do {
+    previous = label;
+    for (const prefix of prefixes.filter(Boolean)) {
+      if (normalize(label) === normalize(prefix)) label = '';
+      else if (normalize(label).startsWith(normalize(prefix)) && /^[\s]*[·:|–—-]/.test(label.slice(prefix.length))) label = label.slice(prefix.length).replace(/^[\s·:|–—-]+/, '').trim();
+    }
+  } while (label !== previous);
+  return label && normalize(label) !== 'standard' ? label : '';
+}
+function popupExpansionLabel(version, fallback) {
+  return version.provenanceLabel || setFullLabel(version.product || fallback);
 }
 function setFilterLabel(set, labels = new Map()) {
   return set.game === 'onepiece' ? setPreviewTitle(set) : labels.get(`${set.game}:${set.id}`) || set.name;
@@ -1395,7 +1416,7 @@ function openCard(id, mode = 'card', productSetId, preferredLanguage) {
   imageLanguages.set(activeVersion.versionKey, image.language);
   const expansionReferences = popupExpansionReferences(variants, activeVersion, image.language);
   const facts = [
-    ['Espansione', expansionReferences.map(reference => `<span class="expansion-reference"><button class="text-button" data-open-set="${esc(reference.setId)}" data-set-game="${card.game}">${esc(setFullLabel(reference.product || displaySet))}</button></span>`).join(''), true],
+    ['Espansione', expansionReferences.map(reference => `<span class="expansion-reference"><button class="text-button" data-open-set="${esc(reference.setId)}" data-set-game="${card.game}">${esc(popupExpansionLabel(reference, displaySet))}</button></span>`).join(''), true],
     ['Illustratore', card.illustrator ? `<a href="#illustratore/${encodeURIComponent(card.illustrator)}" data-illustrator="${esc(card.illustrator)}">${esc(card.illustrator)}</a>` : 'N.D.', true],
   ];
   const previewVersions = popupVariantPreviews(variants, activeVersion);
@@ -1415,7 +1436,7 @@ function openCard(id, mode = 'card', productSetId, preferredLanguage) {
         <div class="language-row"><dt>Lingua</dt><dd>${versions.length > 1 ? `<div class="language-switch" role="group" aria-label="Lingua della carta">${versions.map(version => `<button type="button" data-image-language="${esc(version.language)}" aria-pressed="${version.language === image.language}">${esc(languageName(version.language))}</button>`).join('')}</div>` : `<span>${esc(languageName(image.language))}</span>`}</dd></div>
         ${printTypes ? `<div class="print-types-row"><dt>Tipologie</dt><dd>${esc(printTypes)}</dd></div>` : ''}
         <div class="release-date-row"><dt>Uscita</dt><dd class="inline-facts release-date-values">${popupReleaseDateRows(displaySet,card).map(row => `<span>${row.region ? `<span class="region-code">${esc(row.region)}:</span> ` : ''}${row.date ? `<time datetime="${esc(row.date)}" title="${esc(dateLabel(row.date)+(card.releaseDateDayDefault ? " — giorno 1 convenzionale: la fonte indica solo il mese" : card.releaseDateSharedJapanese ? " — prima distribuzione giapponese" : ""))}">${shortDateLabel(row.date)}</time>` : 'N.D.'}</span>`).join('')}</dd></div>
-        <div class="cardmarket-price-row"><dt>Prezzo</dt><dd class="cardmarket-price-value" aria-live="polite">${expansionReferences.map(() => '<span class="price-reference">N.D.</span>').join('')}</dd></div>
+        <div class="cardmarket-price-row"><dt>Prezzo (trend)</dt><dd class="cardmarket-price-value" aria-live="polite">${expansionReferences.map(() => '<span class="price-reference">N.D.</span>').join('')}</dd></div>
       </dl>
       <form class="card-observation-form" data-card-id="${esc(card.id)}" data-product-set="${esc(currentCardSetId)}" data-product-id="${esc(currentCardProductId)}" data-version-key="${esc(card.id+':'+currentCardProductId)}" data-language="${esc(image.language)}"><label for="card-observation">Osservazioni</label><div class="observation-fields"><textarea id="card-observation" name="text" maxlength="5000" rows="2" placeholder="Segnala un problema con questa variante" required>${esc(reviewDrafts.get(card.id+':'+currentCardProductId)?.text || '')}</textarea><button type="submit" class="secondary-button">Invia</button></div><p class="observation-status" role="status" aria-live="polite"></p></form>
       ${previewVersions.length > 1 ? `<section class="detail-variants" aria-labelledby="variants-title"><h3 id="variants-title">Varianti</h3><div class="variant-list" tabindex="0" aria-label="Varianti disponibili">${variantItems}</div></section>` : ''}

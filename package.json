@@ -12,7 +12,7 @@
     "start": "node scripts/site.mjs",
     "build": "node scripts/site.mjs --check",
     "preview": "node scripts/site.mjs",
-    "test": "node --test scripts/hosting.test.mjs scripts/ui.test.mjs && node scripts/site.mjs --test",
+    "test": "node --test scripts/hosting.test.mjs scripts/ui.test.mjs scripts/cardmarket.test.mjs && node scripts/site.mjs --test",
     "hosting:inizializza": "node scripts/hosting.mjs bootstrap",
     "hosting:piano": "node scripts/hosting.mjs plan",
     "hosting:pubblica": "node scripts/hosting.mjs deploy",
@@ -22,8 +22,10 @@
     "cardmarket:aggiorna": "node scripts/cardmarket.mjs refresh",
     "cardmarket:verifica": "node scripts/cardmarket.mjs audit",
     "cardmarket:report": "node scripts/cardmarket.mjs report",
+    "cardmarket:mancanti": "node scripts/cardmarket.mjs missing",
     "cardmarket:candidati": "node scripts/cardmarket.mjs candidates",
-    "cardmarket:prepara": "node scripts/cardmarket-images.mjs prepare"
+    "cardmarket:prepara": "node scripts/cardmarket-images.mjs prepare",
+    "cardmarket:originali": "node scripts/cardmarket-images.mjs originals"
   },
   "devDependencies": {
     "linkedom": "0.18.12"

@@ -20,7 +20,7 @@ from PIL import Image, ImageOps, ImageDraw
 ROOT = Path(__file__).resolve().parents[1]
 WORK = Path(sys.argv[1] if len(sys.argv) > 1 else ROOT / 'temp').resolve()
 WORK.mkdir(parents=True, exist_ok=True)
-REFS = json.loads((WORK / 'references.json').read_text(encoding='utf-8'))
+REFS = [ref for ref in json.loads((WORK / 'references.json').read_text(encoding='utf-8')) if ref.get('image')]
 CARDS = json.loads((WORK / 'price-local.json').read_text(encoding='utf-8'))
 C = np.cos(np.outer(np.arange(8), 2 * np.arange(32) + 1) * math.pi / 64)
 

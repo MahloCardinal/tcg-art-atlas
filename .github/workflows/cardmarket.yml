@@ -1,0 +1,59 @@
+name: Aggiorna i prezzi CardMarket
+
+on:
+  schedule:
+    - cron: '17 3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cardmarket-daily-main
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'MahloCardinal/tcg-art-atlas' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+      actions: write
+    steps:
+      - name: Scarica il codice senza le immagini delle carte
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/public/cards/
+
+      - name: Prepara Node.js
+        uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38 # v6
+        with:
+          node-version: '24'
+
+      - name: Aggiorna e verifica il listino ufficiale
+        run: |
+          npm run cardmarket:aggiorna
+          npm run cardmarket:verifica
+          node --test scripts/cardmarket.test.mjs
+
+      - name: Salva soltanto il listino aggiornato
+        run: |
+          if ! git diff --quiet -- public/cardmarket-prices.json; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git add -- public/cardmarket-prices.json
+            git commit -m 'Aggiorna il listino giornaliero CardMarket'
+            git push origin HEAD:main
+          fi
+
+      # Pushes made with GITHUB_TOKEN do not trigger another push workflow.
+      # Explicit dispatch also retries publication if the previous deploy failed.
+      - name: Avvia la pubblicazione incrementale del listino
+        run: gh workflow run firebase.yml --ref main
+        env:
+          GH_TOKEN: ${{ github.token }}

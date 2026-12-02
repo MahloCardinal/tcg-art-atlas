@@ -11,6 +11,41 @@ function fixture(){
   return{context,document,api:runInContext('({markupNode,patchPopupContent,reconcileChildren,cardProductImages,cardDisplaySet,loadVisibleImages})',context)};
 }
 
+test('Gli artwork DON!! restano separati anche nel catalogo standard e nei filtri espansione',async()=>{
+  const {context}=fixture(),raw=(await readFile(new URL('../public/catalog.js',import.meta.url),'utf8')).trim();
+  const catalog=JSON.parse(raw.slice('globalThis.TCG_ART_ATLAS_CATALOG='.length,-1));
+  const api=runInContext('({cardArtworkKey,filterCards,visibleCardResults,cardPopupVersions})',context),cards=catalog.cards.filter(card=>card.game==='onepiece'&&card.category==='DON!!'),byId=new Map(cards.map(card=>[card.id,card]));
+  const filtered=api.filterCards(cards,{game:'onepiece',art:'standard'}),tiles=api.visibleCardResults(filtered,'standard');
+  assert.equal(tiles.length,new Set(cards.map(api.cardArtworkKey)).size);
+  for(const setId of ['OP01','OP14','OP17','PRB01','PRB02']){
+    const selected=api.visibleCardResults(api.filterCards(cards,{game:'onepiece',art:'standard',sets:['onepiece:'+setId]}),'standard');
+    assert.ok(selected.length>0);assert.ok(selected.every(card=>card.setIds.includes(setId)));
+    assert.equal(selected.length,new Set(cards.filter(card=>card.setIds.includes(setId)).map(api.cardArtworkKey)).size);
+  }
+  assert.notEqual(api.cardArtworkKey(byId.get('op-don-712749')),api.cardArtworkKey(byId.get('op-don-712750')));
+  const plain=api.cardPopupVersions(cards,byId.get('op-don-549342'),catalog.sets,catalog.products);
+  assert.deepEqual([...new Set(plain.map(card=>card.id))].sort(),['op-TCG434340','op-TCG482236','op-don-549342'].sort());
+  const winner=api.cardPopupVersions(cards,byId.get('op-TCG483145'),catalog.sets,catalog.products);
+  assert.deepEqual([...new Set(winner.map(card=>card.id))].sort(),['op-TCG483145','op-TCG483146']);
+  assert.ok(api.visibleCardResults(api.filterCards(cards,{game:'onepiece',art:'standard',sets:['onepiece:P']}),'standard').some(card=>card.id==='op-TCG482236'),'La finitura oro resta raggiungibile quando si filtra la sua provenienza');
+});
+
+test('Le raccolte One Piece mostrano le provenienze specifiche senza perdere ristampe e collegamenti ai set',()=>{
+  const {context}=fixture(),api=runInContext('({cardPopupVersions,popupExpansionReferences,popupExpansionLabel})',context);
+  const product={id:'OTHER',setId:'OTHER',game:'onepiece',name:'Carte da prodotti speciali',collection:true};
+  const event={id:'PROMO_JP',setId:'P',game:'onepiece',name:'Carte da eventi e campagne',collection:true};
+  const base={game:'onepiece',name:'Luffy',code:'P-001',setId:'OTHER',image:'same.webp',imageLanguage:'en',productVersions:[{productId:'OTHER',setId:'OTHER',languages:['en']}]};
+  const cards=[{...base,id:'a',variantLabel:'Carte da prodotti speciali · Premium Card Collection -25th Edition-'},{...base,id:'b',variantLabel:'GIFT COLLECTION 2023 [GC-01]'}];
+  const versions=api.cardPopupVersions(cards,cards[0],[product],[product]),refs=api.popupExpansionReferences(versions,versions[0],'en');
+  assert.equal(refs.length,2,'Uno stesso contenitore generico può avere più provenienze della stessa scansione');
+  assert.deepEqual(Array.from(refs,version=>api.popupExpansionLabel(version,product)),['Premium Card Collection -25th Edition-','GIFT COLLECTION 2023 [GC-01]']);
+  assert.ok(refs.every(ref=>ref.productId==='OTHER'&&ref.setId==='OTHER'),'I link continuano ad aprire il set corretto');
+  const campaign={...base,id:'c',setId:'P',variantLabel:'Carte da eventi o campagne · Championship 2026 [Winner]',productVersions:[{productId:'PROMO_JP',setId:'P',languages:['en']}]};
+  const variant=api.cardPopupVersions([campaign],campaign,[event],[event])[0];assert.equal(api.popupExpansionLabel(variant,event),'Championship 2026 [Winner]');
+  const regular={id:'OP18',game:'onepiece',name:'The Dominance Of God'};
+  assert.equal(api.popupExpansionLabel({product:regular},regular),'[OP18] The Dominance Of God');
+});
+
 test('Un caricamento concorrente non invalida l’indirizzo delle carte senza varianti',()=>{
   const {document,api}=fixture();document.body.innerHTML='<div class="detail-art"><img data-src="cards/onepiece/ST35/ST35_003.webp"></div>';
   const observers=[];class Observer{constructor(callback){this.callback=callback;observers.push(this);}observe(image){this.image=image;}unobserve(){}disconnect(){}}
