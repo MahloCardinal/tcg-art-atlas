@@ -1874,20 +1874,23 @@
         "en",
         891008,
         1
+      ],
+      [
+        "op-don-698313",
+        "ja",
+        891010,
+        1
       ]
     ],
-    "unlisted": [
-      {
-        "cardId": "op-don-698313",
-        "language": "ja",
-        "reason": "Associazione da verificare: varianti con anteprime mancanti o identiche"
-      }
-    ],
+    "unlisted": [],
     "sharedProducts": {},
     "reviewNotes": [
       "Codice ed edizione verificati nel Product Catalog CardMarket. Le tabelle sono curate: non riassegnare durante il refresh.",
       "Le ristampe di tornei/prodotti diversi dal booster e le lingue non verificate restano nel report senza prendere prezzi di altre stampe.",
       "Le anteprime esterne possono riutilizzare la base per le varianti. Oro/argento e cornici speciali sono distinti; non dedurre le versioni dai suffissi locali o dall’ordine numerico degli ID."
+    ],
+    "verificationNotes": [
+      "op-don-698313 giapponese: confrontata la scansione originale CM 891010, V.1 con bordo nero. Non usare il prezzo V.2 con bordo oro. Fonte: https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Time-of-Battle-Asia-Region-Legal/Don-OP16-V1"
     ]
   },
   "OP15": {
@@ -3993,48 +3996,59 @@
         "en",
         880062,
         1
+      ],
+      [
+        "op-TCG686291",
+        "en",
+        883931,
+        1
+      ],
+      [
+        "op-TCG686292",
+        "en",
+        883930,
+        1
+      ],
+      [
+        "op-TCG686293",
+        "en",
+        883932,
+        1
+      ],
+      [
+        "op-TCG686294",
+        "en",
+        883933,
+        1
+      ],
+      [
+        "op-TCG686295",
+        "en",
+        883934,
+        1
+      ],
+      [
+        "op-TCG686296",
+        "en",
+        883935,
+        1
+      ],
+      [
+        "op-don-686650",
+        "ja",
+        874982,
+        1
       ]
     ],
     "unlisted": [
       {
-        "cardId": "op-don-686650",
-        "language": "ja",
-        "reason": "Associazione da verificare: varianti con anteprime mancanti o identiche"
-      },
-      {
-        "cardId": "op-TCG686291",
-        "language": "en",
-        "reason": "Stampa di un prodotto evento/promo diverso dal booster; non usare il prezzo della stampa base"
-      },
-      {
-        "cardId": "op-TCG686292",
-        "language": "en",
-        "reason": "Stampa di un prodotto evento/promo diverso dal booster; non usare il prezzo della stampa base"
-      },
-      {
-        "cardId": "op-TCG686293",
-        "language": "en",
-        "reason": "Stampa di un prodotto evento/promo diverso dal booster; non usare il prezzo della stampa base"
-      },
-      {
-        "cardId": "op-TCG686294",
-        "language": "en",
-        "reason": "Stampa di un prodotto evento/promo diverso dal booster; non usare il prezzo della stampa base"
-      },
-      {
-        "cardId": "op-TCG686295",
-        "language": "en",
-        "reason": "Stampa di un prodotto evento/promo diverso dal booster; non usare il prezzo della stampa base"
-      },
-      {
-        "cardId": "op-TCG686296",
-        "language": "en",
-        "reason": "Stampa di un prodotto evento/promo diverso dal booster; non usare il prezzo della stampa base"
-      },
-      {
         "cardId": "op-TCG710740",
         "language": "en",
-        "reason": "Stampa di un prodotto evento/promo diverso dal booster; non usare il prezzo della stampa base"
+        "reason": "Confrontate le scansioni CM originali delle Nami da torneo: 901284 (V.2) ha il timbro FINALIST, 901285 (V.1) ha WINNER. La scansione locale Top 64 non mostra questi timbri. Non assegnare i prezzi delle due finiture alla versione senza timbro; la sola illustrazione coincidente non è sufficiente.",
+        "candidateProductIds": [
+          901284,
+          901285
+        ]
       }
     ],
     "sharedProducts": {},
@@ -4042,6 +4056,77 @@
       "Codice ed edizione verificati nel Product Catalog CardMarket. Le tabelle sono curate: non riassegnare durante il refresh.",
       "Le ristampe di tornei/prodotti diversi dal booster e le lingue non verificate restano nel report senza prendere prezzi di altre stampe.",
       "Le anteprime esterne possono riutilizzare la base per le varianti. Oro/argento e cornici speciali sono distinti; non dedurre le versioni dai suffissi locali o dall’ordine numerico degli ID."
+    ],
+    "externalProducts": {
+      "883930": {
+        "cardIds": [
+          "op-TCG686292"
+        ],
+        "languages": [
+          "en"
+        ],
+        "idExpansion": 5303,
+        "source": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/Bartolomeo-OP15-014",
+        "reason": "Dash Pack inglese: codice, illustrazione, bordo e dicitura NOT FOR SALE confrontati visivamente con la scansione originale CM. CardMarket la cataloga in Unnumbered Promos, distinta dalla carta base del booster e dalle versioni promozionali o torneo successive."
+      },
+      "883931": {
+        "cardIds": [
+          "op-TCG686291"
+        ],
+        "languages": [
+          "en"
+        ],
+        "idExpansion": 5303,
+        "source": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/Arlong-OP15-023",
+        "reason": "Dash Pack inglese: codice, illustrazione, bordo e dicitura NOT FOR SALE confrontati visivamente con la scansione originale CM. CardMarket la cataloga in Unnumbered Promos, distinta dalla carta base del booster e dalle versioni promozionali o torneo successive."
+      },
+      "883932": {
+        "cardIds": [
+          "op-TCG686293"
+        ],
+        "languages": [
+          "en"
+        ],
+        "idExpansion": 5303,
+        "source": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/Kyros-OP15-042",
+        "reason": "Dash Pack inglese: codice, illustrazione, bordo e dicitura NOT FOR SALE confrontati visivamente con la scansione originale CM. CardMarket la cataloga in Unnumbered Promos, distinta dalla carta base del booster e dalle versioni promozionali o torneo successive."
+      },
+      "883933": {
+        "cardIds": [
+          "op-TCG686294"
+        ],
+        "languages": [
+          "en"
+        ],
+        "idExpansion": 5303,
+        "source": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/Lightning-Beast-Kiten-OP15-076",
+        "reason": "Dash Pack inglese: codice, illustrazione, bordo e dicitura NOT FOR SALE confrontati visivamente con la scansione originale CM. CardMarket la cataloga in Unnumbered Promos, distinta dalla carta base del booster e dalle versioni promozionali o torneo successive."
+      },
+      "883934": {
+        "cardIds": [
+          "op-TCG686295"
+        ],
+        "languages": [
+          "en"
+        ],
+        "idExpansion": 5303,
+        "source": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/Roronoa-Zoro-OP15-094",
+        "reason": "Dash Pack inglese: codice, illustrazione, bordo e dicitura NOT FOR SALE confrontati visivamente con la scansione originale CM. CardMarket la cataloga in Unnumbered Promos, distinta dalla carta base del booster e dalle versioni promozionali o torneo successive."
+      },
+      "883935": {
+        "cardIds": [
+          "op-TCG686296"
+        ],
+        "languages": [
+          "en"
+        ],
+        "idExpansion": 5303,
+        "source": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/Nami-OP15-108",
+        "reason": "Dash Pack inglese: codice, illustrazione, bordo e dicitura NOT FOR SALE confrontati visivamente con la scansione originale CM. CardMarket la cataloga in Unnumbered Promos, distinta dalla carta base del booster e dalle versioni promozionali o torneo successive."
+      }
+    },
+    "verificationNotes": [
+      "op-don-686650 giapponese: confrontata la scansione originale CM 874982, V.1 con bordo nero. Non usare il prezzo V.2 con bordo oro. Fonte: https://www.cardmarket.com/it/OnePiece/Products/Singles/Adventure-on-Kamis-Island-Asia-Region-Legal/Don-OP15-V1"
     ]
   },
   "OP14": {
@@ -6189,50 +6274,93 @@
         "en",
         865556,
         2
+      ],
+      [
+        "op-complete-en-OP14-014_p3",
+        "en",
+        867182,
+        1
+      ],
+      [
+        "op-complete-en-OP14-043_p1",
+        "en",
+        867184,
+        1
+      ],
+      [
+        "op-complete-en-OP14-087_p1",
+        "en",
+        867186,
+        1
+      ],
+      [
+        "op-complete-en-OP14-108_p2",
+        "en",
+        867187,
+        1
+      ],
+      [
+        "op-don-672185",
+        "ja",
+        862018,
+        1
       ]
     ],
-    "unlisted": [
-      {
-        "cardId": "op-EB04-028",
-        "language": "ja",
-        "reason": "Associazione da verificare: varianti con anteprime mancanti o identiche"
-      },
-      {
-        "cardId": "op-don-672185",
-        "language": "ja",
-        "reason": "Associazione da verificare: varianti con anteprime mancanti o identiche"
-      },
-      {
-        "cardId": "op-don-672188",
-        "language": "ja",
-        "reason": "Associazione da verificare: varianti con anteprime mancanti o identiche"
-      },
-      {
-        "cardId": "op-complete-en-OP14-014_p3",
-        "language": "en",
-        "reason": "Stampa di un prodotto evento/promo diverso dal booster; non usare il prezzo della stampa base"
-      },
-      {
-        "cardId": "op-complete-en-OP14-043_p1",
-        "language": "en",
-        "reason": "Stampa di un prodotto evento/promo diverso dal booster; non usare il prezzo della stampa base"
-      },
-      {
-        "cardId": "op-complete-en-OP14-087_p1",
-        "language": "en",
-        "reason": "Stampa di un prodotto evento/promo diverso dal booster; non usare il prezzo della stampa base"
-      },
-      {
-        "cardId": "op-complete-en-OP14-108_p2",
-        "language": "en",
-        "reason": "Stampa di un prodotto evento/promo diverso dal booster; non usare il prezzo della stampa base"
-      }
-    ],
+    "unlisted": [],
     "sharedProducts": {},
     "reviewNotes": [
       "Codice ed edizione verificati nel Product Catalog CardMarket. Le tabelle sono curate: non riassegnare durante il refresh.",
       "Le ristampe di tornei/prodotti diversi dal booster e le lingue non verificate restano nel report senza prendere prezzi di altre stampe.",
       "Le anteprime esterne possono riutilizzare la base per le varianti. Oro/argento e cornici speciali sono distinti; non dedurre le versioni dai suffissi locali o dall’ordine numerico degli ID."
+    ],
+    "externalProducts": {
+      "867182": {
+        "cardIds": [
+          "op-complete-en-OP14-014_p3"
+        ],
+        "languages": [
+          "en"
+        ],
+        "idExpansion": 5303,
+        "source": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/EustassCaptainKid-OP14-014-V1",
+        "reason": "Dash Pack inglese: codice, illustrazione, bordo e dicitura NOT FOR SALE confrontati visivamente con la scansione originale CM. CardMarket la cataloga in Unnumbered Promos, distinta dalla carta base del booster e dalle versioni promozionali o torneo successive."
+      },
+      "867184": {
+        "cardIds": [
+          "op-complete-en-OP14-043_p1"
+        ],
+        "languages": [
+          "en"
+        ],
+        "idExpansion": 5303,
+        "source": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/Aladine-OP14-043-V1",
+        "reason": "Dash Pack inglese: codice, illustrazione, bordo e dicitura NOT FOR SALE confrontati visivamente con la scansione originale CM. CardMarket la cataloga in Unnumbered Promos, distinta dalla carta base del booster e dalle versioni promozionali o torneo successive."
+      },
+      "867186": {
+        "cardIds": [
+          "op-complete-en-OP14-087_p1"
+        ],
+        "languages": [
+          "en"
+        ],
+        "idExpansion": 5303,
+        "source": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/MissValentineMikita-OP14-087-V1",
+        "reason": "Dash Pack inglese: codice, illustrazione, bordo e dicitura NOT FOR SALE confrontati visivamente con la scansione originale CM. CardMarket la cataloga in Unnumbered Promos, distinta dalla carta base del booster e dalle versioni promozionali o torneo successive."
+      },
+      "867187": {
+        "cardIds": [
+          "op-complete-en-OP14-108_p2"
+        ],
+        "languages": [
+          "en"
+        ],
+        "idExpansion": 5303,
+        "source": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/Silvers-Rayleigh-OP14-108-V1",
+        "reason": "Dash Pack inglese: codice, illustrazione, bordo e dicitura NOT FOR SALE confrontati visivamente con la scansione originale CM. CardMarket la cataloga in Unnumbered Promos, distinta dalla carta base del booster e dalle versioni promozionali o torneo successive."
+      }
+    },
+    "verificationNotes": [
+      "op-don-672185 giapponese: confrontata la scansione originale CM 862018, V.1 con bordo nero. Non usare il prezzo V.2 con bordo oro. Fonte: https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Azure-Seas-Seven-Asia-Region-Legal/Don-OP14-Dracule-Mihawk-V1"
     ]
   },
   "OP13": {
@@ -35369,7 +35497,7 @@
       {
         "cardId": "op-P-105_r1",
         "language": "ja",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (14 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       }
     ],
     "sharedProducts": {
@@ -35392,7 +35520,20 @@
         "source": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-RedBlack-Sabo/Koala-OP13-019",
         "reason": "La pagina CM e la scansione 900561 mostrano Numero OP13-081; titolo e slug del catalogo CM riportano erroneamente OP13-019. Verificati immagine, set ST35 e codice stampato."
       }
-    }
+    },
+    "exclusionReviews": [
+      {
+        "language": "ja",
+        "cardIds": [
+          "op-P-105_r1"
+        ],
+        "checkedAt": "2026-12-02",
+        "sources": [
+          "https://www.cardmarket.com/it/OnePiece/Products/Search?searchMode=v2&idCategory=0&idExpansion=6709&idRarity=0&perSite=30"
+        ],
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (14 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
+      }
+    ]
   },
   "ST01": {
     "editions": {
@@ -38393,107 +38534,149 @@
       {
         "cardId": "op-OP02-028",
         "language": "en",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (5 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP02-028",
         "language": "ja",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (5 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP02-033",
         "language": "en",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (5 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP02-033",
         "language": "ja",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (5 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP02-034",
         "language": "en",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (5 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP02-034",
         "language": "ja",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (5 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP02-035",
         "language": "en",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (5 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP02-035",
         "language": "ja",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (5 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP02-037",
         "language": "en",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (5 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP02-037",
         "language": "ja",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (5 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP02-039",
         "language": "en",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (5 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP02-039",
         "language": "ja",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (5 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP02-040",
         "language": "en",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (5 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP02-040",
         "language": "ja",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (5 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP02-041",
         "language": "en",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (5 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP02-041",
         "language": "ja",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (5 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP02-043",
         "language": "en",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (5 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP02-043",
         "language": "ja",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (5 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP02-045",
         "language": "en",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (5 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP02-045",
         "language": "ja",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (5 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       }
     ],
     "verificationNotes": [
       "Associazioni fissate per codice, prodotto, lingua e tipo di stampa; il refresh giornaliero non riassegna gli ID.",
       "Le anteprime esterne possono confondere normale, foil, full art e alternate art. Non usare il prezzo o l’ordine numerico degli ID per scegliere una versione."
+    ],
+    "exclusionReviews": [
+      {
+        "language": "en",
+        "cardIds": [
+          "op-OP02-028",
+          "op-OP02-033",
+          "op-OP02-034",
+          "op-OP02-035",
+          "op-OP02-037",
+          "op-OP02-039",
+          "op-OP02-040",
+          "op-OP02-041",
+          "op-OP02-043",
+          "op-OP02-045"
+        ],
+        "checkedAt": "2026-12-02",
+        "sources": [
+          "https://www.cardmarket.com/it/OnePiece/Products/Search?searchMode=v2&idCategory=0&idExpansion=5427&idRarity=0&perSite=30"
+        ],
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (5 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
+      },
+      {
+        "language": "ja",
+        "cardIds": [
+          "op-OP02-028",
+          "op-OP02-033",
+          "op-OP02-034",
+          "op-OP02-035",
+          "op-OP02-037",
+          "op-OP02-039",
+          "op-OP02-040",
+          "op-OP02-041",
+          "op-OP02-043",
+          "op-OP02-045"
+        ],
+        "checkedAt": "2026-12-02",
+        "sources": [
+          "https://www.cardmarket.com/it/OnePiece/Products/Search?searchMode=v2&idCategory=0&idExpansion=5591&idRarity=0&perSite=30"
+        ],
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (5 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
+      }
     ]
   },
   "ST12": {
@@ -39498,67 +39681,101 @@
       {
         "cardId": "op-OP02-019",
         "language": "en",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (9 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP02-019",
         "language": "ja",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (9 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP02-023",
         "language": "en",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (9 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP02-023",
         "language": "ja",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (9 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP03-006",
         "language": "en",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (9 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP03-006",
         "language": "ja",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (9 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP03-007",
         "language": "en",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (9 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP03-007",
         "language": "ja",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (9 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP03-009",
         "language": "en",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (9 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP03-009",
         "language": "ja",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (9 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP03-010",
         "language": "en",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (9 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP03-010",
         "language": "ja",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (9 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       }
     ],
     "verificationNotes": [
       "Associazioni fissate per codice, prodotto, lingua e tipo di stampa; il refresh giornaliero non riassegna gli ID.",
       "Le anteprime esterne possono confondere normale, foil, full art e alternate art. Non usare il prezzo o l’ordine numerico degli ID per scegliere una versione."
+    ],
+    "exclusionReviews": [
+      {
+        "language": "en",
+        "cardIds": [
+          "op-OP02-019",
+          "op-OP02-023",
+          "op-OP03-006",
+          "op-OP03-007",
+          "op-OP03-009",
+          "op-OP03-010"
+        ],
+        "checkedAt": "2026-12-02",
+        "sources": [
+          "https://www.cardmarket.com/it/OnePiece/Products/Search?searchMode=v2&idCategory=0&idExpansion=5747&idRarity=0&perSite=30"
+        ],
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (9 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
+      },
+      {
+        "language": "ja",
+        "cardIds": [
+          "op-OP02-019",
+          "op-OP02-023",
+          "op-OP03-006",
+          "op-OP03-007",
+          "op-OP03-009",
+          "op-OP03-010"
+        ],
+        "checkedAt": "2026-12-02",
+        "sources": [
+          "https://www.cardmarket.com/it/OnePiece/Products/Search?searchMode=v2&idCategory=0&idExpansion=5968&idRarity=0&perSite=30"
+        ],
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (9 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
+      }
     ]
   },
   "ST16": {
@@ -39896,67 +40113,101 @@
       {
         "cardId": "op-OP02-054",
         "language": "en",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (9 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP02-054",
         "language": "ja",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (9 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP02-057",
         "language": "en",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (9 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP02-057",
         "language": "ja",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (9 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-ST03-002",
         "language": "en",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (9 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-ST03-002",
         "language": "ja",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (9 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-ST03-004",
         "language": "en",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (9 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-ST03-004",
         "language": "ja",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (9 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-ST03-005",
         "language": "en",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (9 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-ST03-005",
         "language": "ja",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (9 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-ST03-008",
         "language": "en",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (9 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-ST03-008",
         "language": "ja",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (9 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       }
     ],
     "verificationNotes": [
       "Associazioni fissate per codice, prodotto, lingua e tipo di stampa; il refresh giornaliero non riassegna gli ID.",
       "Le anteprime esterne possono confondere normale, foil, full art e alternate art. Non usare il prezzo o l’ordine numerico degli ID per scegliere una versione."
+    ],
+    "exclusionReviews": [
+      {
+        "language": "en",
+        "cardIds": [
+          "op-OP02-054",
+          "op-OP02-057",
+          "op-ST03-002",
+          "op-ST03-004",
+          "op-ST03-005",
+          "op-ST03-008"
+        ],
+        "checkedAt": "2026-12-02",
+        "sources": [
+          "https://www.cardmarket.com/it/OnePiece/Products/Search?searchMode=v2&idCategory=0&idExpansion=5749&idRarity=0&perSite=30"
+        ],
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (9 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
+      },
+      {
+        "language": "ja",
+        "cardIds": [
+          "op-OP02-054",
+          "op-OP02-057",
+          "op-ST03-002",
+          "op-ST03-004",
+          "op-ST03-005",
+          "op-ST03-008"
+        ],
+        "checkedAt": "2026-12-02",
+        "sources": [
+          "https://www.cardmarket.com/it/OnePiece/Products/Search?searchMode=v2&idCategory=0&idExpansion=5970&idRarity=0&perSite=30"
+        ],
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (9 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
+      }
     ]
   },
   "ST18": {
@@ -40082,67 +40333,101 @@
       {
         "cardId": "op-OP05-061",
         "language": "en",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (9 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP05-061",
         "language": "ja",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (9 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP05-063",
         "language": "en",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (9 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP05-063",
         "language": "ja",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (9 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP05-066",
         "language": "en",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (9 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP05-066",
         "language": "ja",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (9 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP05-068",
         "language": "en",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (9 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP05-068",
         "language": "ja",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (9 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP05-070",
         "language": "en",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (9 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP05-070",
         "language": "ja",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (9 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP05-072",
         "language": "en",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (9 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP05-072",
         "language": "ja",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (9 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       }
     ],
     "verificationNotes": [
       "Associazioni fissate per codice, prodotto, lingua e tipo di stampa; il refresh giornaliero non riassegna gli ID.",
       "Le anteprime esterne possono confondere normale, foil, full art e alternate art. Non usare il prezzo o l’ordine numerico degli ID per scegliere una versione."
+    ],
+    "exclusionReviews": [
+      {
+        "language": "en",
+        "cardIds": [
+          "op-OP05-061",
+          "op-OP05-063",
+          "op-OP05-066",
+          "op-OP05-068",
+          "op-OP05-070",
+          "op-OP05-072"
+        ],
+        "checkedAt": "2026-12-02",
+        "sources": [
+          "https://www.cardmarket.com/it/OnePiece/Products/Search?searchMode=v2&idCategory=0&idExpansion=5750&idRarity=0&perSite=30"
+        ],
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (9 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
+      },
+      {
+        "language": "ja",
+        "cardIds": [
+          "op-OP05-061",
+          "op-OP05-063",
+          "op-OP05-066",
+          "op-OP05-068",
+          "op-OP05-070",
+          "op-OP05-072"
+        ],
+        "checkedAt": "2026-12-02",
+        "sources": [
+          "https://www.cardmarket.com/it/OnePiece/Products/Search?searchMode=v2&idCategory=0&idExpansion=5971&idRarity=0&perSite=30"
+        ],
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (9 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
+      }
     ]
   },
   "ST19": {
@@ -40256,77 +40541,113 @@
       {
         "cardId": "op-OP02-106",
         "language": "en",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (8 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP02-106",
         "language": "ja",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (8 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP02-108",
         "language": "en",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (8 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP02-108",
         "language": "ja",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (8 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP02-109",
         "language": "en",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (8 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP02-109",
         "language": "ja",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (8 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP02-113",
         "language": "en",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (8 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP02-113",
         "language": "ja",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (8 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP02-116",
         "language": "en",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (8 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP02-116",
         "language": "ja",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (8 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP02-117",
         "language": "en",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (8 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP02-117",
         "language": "ja",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (8 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP03-079",
         "language": "en",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (8 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP03-079",
         "language": "ja",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (8 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       }
     ],
     "verificationNotes": [
       "Associazioni fissate per codice, prodotto, lingua e tipo di stampa; il refresh giornaliero non riassegna gli ID.",
       "Le anteprime esterne possono confondere normale, foil, full art e alternate art. Non usare il prezzo o l’ordine numerico degli ID per scegliere una versione."
+    ],
+    "exclusionReviews": [
+      {
+        "language": "en",
+        "cardIds": [
+          "op-OP02-106",
+          "op-OP02-108",
+          "op-OP02-109",
+          "op-OP02-113",
+          "op-OP02-116",
+          "op-OP02-117",
+          "op-OP03-079"
+        ],
+        "checkedAt": "2026-12-02",
+        "sources": [
+          "https://www.cardmarket.com/it/OnePiece/Products/Search?searchMode=v2&idCategory=0&idExpansion=5751&idRarity=0&perSite=30"
+        ],
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (8 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
+      },
+      {
+        "language": "ja",
+        "cardIds": [
+          "op-OP02-106",
+          "op-OP02-108",
+          "op-OP02-109",
+          "op-OP02-113",
+          "op-OP02-116",
+          "op-OP02-117",
+          "op-OP03-079"
+        ],
+        "checkedAt": "2026-12-02",
+        "sources": [
+          "https://www.cardmarket.com/it/OnePiece/Products/Search?searchMode=v2&idCategory=0&idExpansion=5972&idRarity=0&perSite=30"
+        ],
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (8 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
+      }
     ]
   },
   "ST20": {
@@ -40458,62 +40779,62 @@
       {
         "cardId": "op-OP03-106",
         "language": "en",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (9 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP03-106",
         "language": "ja",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (9 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP03-107",
         "language": "en",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (9 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP03-107",
         "language": "ja",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (9 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP03-118",
         "language": "en",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (9 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP03-118",
         "language": "ja",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (9 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP03-121",
         "language": "en",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (9 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-OP03-121",
         "language": "ja",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (9 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-ST07-005",
         "language": "en",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (9 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-ST07-005",
         "language": "ja",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (9 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-ST07-014",
         "language": "en",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (9 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-ST07-014",
         "language": "ja",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (9 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       }
     ],
     "sharedProducts": {
@@ -40528,6 +40849,40 @@
     "verificationNotes": [
       "Associazioni fissate per codice, prodotto, lingua e tipo di stampa; il refresh giornaliero non riassegna gli ID.",
       "Le anteprime esterne possono confondere normale, foil, full art e alternate art. Non usare il prezzo o l’ordine numerico degli ID per scegliere una versione."
+    ],
+    "exclusionReviews": [
+      {
+        "language": "en",
+        "cardIds": [
+          "op-OP03-106",
+          "op-OP03-107",
+          "op-OP03-118",
+          "op-OP03-121",
+          "op-ST07-005",
+          "op-ST07-014"
+        ],
+        "checkedAt": "2026-12-02",
+        "sources": [
+          "https://www.cardmarket.com/it/OnePiece/Products/Search?searchMode=v2&idCategory=0&idExpansion=5752&idRarity=0&perSite=30"
+        ],
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (9 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
+      },
+      {
+        "language": "ja",
+        "cardIds": [
+          "op-OP03-106",
+          "op-OP03-107",
+          "op-OP03-118",
+          "op-OP03-121",
+          "op-ST07-005",
+          "op-ST07-014"
+        ],
+        "checkedAt": "2026-12-02",
+        "sources": [
+          "https://www.cardmarket.com/it/OnePiece/Products/Search?searchMode=v2&idCategory=0&idExpansion=5973&idRarity=0&perSite=30"
+        ],
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (9 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
+      }
     ]
   },
   "ST21": {
@@ -42808,15 +43163,15 @@
         "en",
         829179,
         1
+      ],
+      [
+        "op-OP07-116",
+        "ja",
+        850888,
+        1
       ]
     ],
-    "unlisted": [
-      {
-        "cardId": "op-OP07-116",
-        "language": "ja",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
-      }
-    ],
+    "unlisted": [],
     "sharedProducts": {
       "829173": {
         "cardIds": [
@@ -42864,7 +43219,15 @@
     "verificationNotes": [
       "Associazioni fissate per codice, prodotto, lingua e tipo di stampa; il refresh giornaliero non riassegna gli ID.",
       "Le anteprime esterne possono confondere normale, foil, full art e alternate art. Non usare il prezzo o l’ordine numerico degli ID per scegliere una versione."
-    ]
+    ],
+    "codeCorrections": {
+      "850888": {
+        "catalogName": "Blaze Slice (OP06-116)",
+        "code": "OP07-116",
+        "source": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Starter-Deck-Green-Yellow-Yamato-Non-English/Blaze-Slice-OP06-116",
+        "reason": "Nome e campo Numero CM errati: la scansione originale 850888 mostra OP07-116 in basso a destra, in accordo con Blaze Slice e la carta giapponese locale. Edizione ST28 asiatica 6224 verificata."
+      }
+    }
   },
   "ST29": {
     "editions": {
@@ -43815,7 +44178,7 @@
       {
         "cardId": "op-P-101_r1",
         "language": "ja",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (14 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       }
     ],
     "sharedProducts": {
@@ -43830,6 +44193,19 @@
     "verificationNotes": [
       "Associazioni fissate per codice, prodotto, lingua e tipo di stampa; il refresh giornaliero non riassegna gli ID.",
       "Le anteprime esterne possono confondere normale, foil, full art e alternate art. Non usare il prezzo o l’ordine numerico degli ID per scegliere una versione."
+    ],
+    "exclusionReviews": [
+      {
+        "language": "ja",
+        "cardIds": [
+          "op-P-101_r1"
+        ],
+        "checkedAt": "2026-12-02",
+        "sources": [
+          "https://www.cardmarket.com/it/OnePiece/Products/Search?searchMode=v2&idCategory=0&idExpansion=6713&idRarity=0&perSite=30"
+        ],
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (14 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
+      }
     ]
   },
   "ST32": {
@@ -44451,7 +44827,7 @@
       {
         "cardId": "op-P-090_r1",
         "language": "ja",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (14 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       }
     ],
     "sharedProducts": {
@@ -44466,6 +44842,19 @@
     "verificationNotes": [
       "Associazioni fissate per codice, prodotto, lingua e tipo di stampa; il refresh giornaliero non riassegna gli ID.",
       "Le anteprime esterne possono confondere normale, foil, full art e alternate art. Non usare il prezzo o l’ordine numerico degli ID per scegliere una versione."
+    ],
+    "exclusionReviews": [
+      {
+        "language": "ja",
+        "cardIds": [
+          "op-P-090_r1"
+        ],
+        "checkedAt": "2026-12-02",
+        "sources": [
+          "https://www.cardmarket.com/it/OnePiece/Products/Search?searchMode=v2&idCategory=0&idExpansion=6710&idRarity=0&perSite=30"
+        ],
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (14 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
+      }
     ]
   },
   "ST36": {
@@ -44651,17 +45040,31 @@
       {
         "cardId": "op-P-085_r2",
         "language": "ja",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (13 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       },
       {
         "cardId": "op-P-088_r2",
         "language": "ja",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (13 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
       }
     ],
     "verificationNotes": [
       "Associazioni fissate per codice, prodotto, lingua e tipo di stampa; il refresh giornaliero non riassegna gli ID.",
       "Le anteprime esterne possono confondere normale, foil, full art e alternate art. Non usare il prezzo o l’ordine numerico degli ID per scegliere una versione."
+    ],
+    "exclusionReviews": [
+      {
+        "language": "ja",
+        "cardIds": [
+          "op-P-085_r2",
+          "op-P-088_r2"
+        ],
+        "checkedAt": "2026-12-02",
+        "sources": [
+          "https://www.cardmarket.com/it/OnePiece/Products/Search?searchMode=v2&idCategory=0&idExpansion=6708&idRarity=0&perSite=30"
+        ],
+        "reason": "Controllato il 2 dicembre 2026 l’elenco completo CM dell’edizione (13 schede, pagina 1 di 1, Solo disponibile disattivato): nessuna scheda dedicata per queste ristampe in questa lingua. Non sostituire la quotazione della stampa originale a quella dello starter."
+      }
     ]
   },
   "EB01": {
@@ -48111,30 +48514,33 @@
         "en",
         873730,
         1
+      ],
+      [
+        "op-complete-en-EB02-026_p2",
+        "en",
+        873872,
+        1
+      ],
+      [
+        "op-complete-en-ST18-002_p2",
+        "en",
+        873874,
+        1
+      ],
+      [
+        "op-TCG675746",
+        "en",
+        873873,
+        1
+      ],
+      [
+        "op-TCG675747",
+        "en",
+        873871,
+        2
       ]
     ],
-    "unlisted": [
-      {
-        "cardId": "op-complete-en-EB02-026_p2",
-        "language": "en",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
-      },
-      {
-        "cardId": "op-complete-en-ST18-002_p2",
-        "language": "en",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
-      },
-      {
-        "cardId": "op-TCG675746",
-        "language": "en",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
-      },
-      {
-        "cardId": "op-TCG675747",
-        "language": "en",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
-      }
-    ],
+    "unlisted": [],
     "sharedProducts": {
       "864639": {
         "cardIds": [
@@ -48177,7 +48583,53 @@
     "verificationNotes": [
       "Associazioni fissate per codice, prodotto, lingua e tipo di stampa; il refresh giornaliero non riassegna gli ID.",
       "Le anteprime esterne possono confondere normale, foil, full art e alternate art. Non usare il prezzo o l’ordine numerico degli ID per scegliere una versione."
-    ]
+    ],
+    "externalProducts": {
+      "873871": {
+        "cardIds": [
+          "op-TCG675747"
+        ],
+        "languages": [
+          "en"
+        ],
+        "idExpansion": 5303,
+        "source": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/Perona-OP09-034-V2",
+        "reason": "Promo inglese distribuita con Heroines Edition: CardMarket la cataloga in Unnumbered Promos. Codice, illustrazione, cornice e dicitura NOT FOR SALE confrontati con la scansione originale CM, non con una versione standard o una SP giapponese."
+      },
+      "873872": {
+        "cardIds": [
+          "op-complete-en-EB02-026_p2"
+        ],
+        "languages": [
+          "en"
+        ],
+        "idExpansion": 5303,
+        "source": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/Nefeltari-Vivi-EB02-026-V1",
+        "reason": "Promo inglese distribuita con Heroines Edition: CardMarket la cataloga in Unnumbered Promos. Codice, illustrazione, cornice e dicitura NOT FOR SALE confrontati con la scansione originale CM, non con una versione standard o una SP giapponese."
+      },
+      "873873": {
+        "cardIds": [
+          "op-TCG675746"
+        ],
+        "languages": [
+          "en"
+        ],
+        "idExpansion": 5303,
+        "source": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/Koala-OP05-006-V1",
+        "reason": "Promo inglese distribuita con Heroines Edition: CardMarket la cataloga in Unnumbered Promos. Codice, illustrazione, cornice e dicitura NOT FOR SALE confrontati con la scansione originale CM, non con una versione standard o una SP giapponese."
+      },
+      "873874": {
+        "cardIds": [
+          "op-complete-en-ST18-002_p2"
+        ],
+        "languages": [
+          "en"
+        ],
+        "idExpansion": 5303,
+        "source": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/O-Nami-ST18-002-V1",
+        "reason": "Promo inglese distribuita con Heroines Edition: CardMarket la cataloga in Unnumbered Promos. Codice, illustrazione, cornice e dicitura NOT FOR SALE confrontati con la scansione originale CM, non con una versione standard o una SP giapponese."
+      }
+    }
   },
   "EB04": {
     "editions": {
@@ -48696,12 +49148,20 @@
         "ja",
         871175,
         2
+      ],
+      [
+        "op-don-672188",
+        "ja",
+        883607,
+        1
       ]
     ],
     "unlisted": [],
     "verificationNotes": [
       "Associazioni fissate per codice, prodotto, lingua e tipo di stampa; il refresh giornaliero non riassegna gli ID.",
-      "Le anteprime esterne possono confondere normale, foil, full art e alternate art. Non usare il prezzo o l’ordine numerico degli ID per scegliere una versione."
+      "Le anteprime esterne possono confondere normale, foil, full art e alternate art. Non usare il prezzo o l’ordine numerico degli ID per scegliere una versione.",
+      "op-don-672188 giapponese: confrontata la scansione originale CM 883607, V.1 con bordo nero. Non usare il prezzo V.2 con bordo oro. Fonte: https://www.cardmarket.com/it/OnePiece/Products/Singles/Egghead-Crisis-Asia-Region-Legal/Don-EB04-Egghead-V1",
+      "La stampa giapponese di Ice Time EB04-028 e del DON Egghead proviene da EB04, non dal booster giapponese OP14. Le corrispondenti scansioni inglesi restano nel prodotto combinato OP14. Fonti: https://www.onepiece-cardgame.com/products/boosters/eb04.php e https://www.onepiece-cardgame.com/cardlist/?series=550204; elenco CM e confronti delle scansioni originali."
     ]
   },
   "EB05": {
@@ -49883,12 +50343,12 @@
       {
         "cardId": "op-don-728077",
         "language": "ja",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "L’edizione asiatica EB05 non restituisce alcuna scheda con rarità DON!!; le schede inglesi ammettono Inglese e Francese, non Giapponese. Non usare il prezzo inglese per queste scansioni."
       },
       {
         "cardId": "op-don-725205",
         "language": "ja",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "L’edizione asiatica EB05 non restituisce alcuna scheda con rarità DON!!; le schede inglesi ammettono Inglese e Francese, non Giapponese. Non usare il prezzo inglese per queste scansioni."
       }
     ],
     "verificationNotes": [
@@ -49901,7 +50361,21 @@
     "imageSets": {
       "en": "EB05",
       "ja": "EB05-JP"
-    }
+    },
+    "exclusionReviews": [
+      {
+        "language": "ja",
+        "cardIds": [
+          "op-don-728077",
+          "op-don-725205"
+        ],
+        "checkedAt": "2026-12-02",
+        "sources": [
+          "https://www.cardmarket.com/it/OnePiece/Products/Search?searchMode=v2&idCategory=0&idExpansion=6945&idRarity=290&perSite=30"
+        ],
+        "reason": "L’edizione asiatica EB05 non restituisce alcuna scheda con rarità DON!!; le schede inglesi ammettono Inglese e Francese, non Giapponese. Non usare il prezzo inglese per queste scansioni."
+      }
+    ]
   },
   "PRB01": {
     "editions": {
@@ -54232,27 +54706,27 @@
       {
         "cardId": "op-complete-en-OP06-118_r1",
         "language": "en",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllate tutte le 12 schede CM del codice OP06-118: nessuna è attribuita a PRB01. Le Manga V.3 di OP06 sono prodotti di un’altra espansione; non attribuirne automaticamente il prezzo alla ristampa PRB01."
       },
       {
         "cardId": "op-complete-en-OP06-118_r1",
         "language": "ja",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllate tutte le 12 schede CM del codice OP06-118: nessuna è attribuita a PRB01. Le Manga V.3 di OP06 sono prodotti di un’altra espansione; non attribuirne automaticamente il prezzo alla ristampa PRB01."
       },
       {
         "cardId": "op-complete-ja-OP05-069_r1",
         "language": "ja",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllate tutte le 7 versioni CM di OP05-069. La scheda PRB01 862075 ammette Inglese e Francese, non Giapponese; nessuna scheda PRB01 giapponese separata nelle versioni elencate."
       },
       {
         "cardId": "op-complete-ja-OP06-118_r1",
         "language": "en",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllate tutte le 12 schede CM del codice OP06-118: nessuna è attribuita a PRB01. Le Manga V.3 di OP06 sono prodotti di un’altra espansione; non attribuirne automaticamente il prezzo alla ristampa PRB01."
       },
       {
         "cardId": "op-complete-ja-OP06-118_r1",
         "language": "ja",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
+        "reason": "Controllate tutte le 12 schede CM del codice OP06-118: nessuna è attribuita a PRB01. Le Manga V.3 di OP06 sono prodotti di un’altra espansione; non attribuirne automaticamente il prezzo alla ristampa PRB01."
       }
     ],
     "sharedProducts": {
@@ -55874,7 +56348,45 @@
     "imageSets": {
       "en": "PRB01",
       "ja": "PRB01-JP"
-    }
+    },
+    "exclusionReviews": [
+      {
+        "language": "en",
+        "cardIds": [
+          "op-complete-en-OP06-118_r1",
+          "op-complete-ja-OP06-118_r1"
+        ],
+        "checkedAt": "2026-12-02",
+        "sources": [
+          "https://www.cardmarket.com/it/OnePiece/Products/Search?searchString=OP06-118"
+        ],
+        "reason": "Controllate tutte le 12 schede CM del codice OP06-118: nessuna è attribuita a PRB01. Le Manga V.3 di OP06 sono prodotti di un’altra espansione; non attribuirne automaticamente il prezzo alla ristampa PRB01."
+      },
+      {
+        "language": "ja",
+        "cardIds": [
+          "op-complete-en-OP06-118_r1",
+          "op-complete-ja-OP06-118_r1"
+        ],
+        "checkedAt": "2026-12-02",
+        "sources": [
+          "https://www.cardmarket.com/it/OnePiece/Products/Search?searchString=OP06-118"
+        ],
+        "reason": "Controllate tutte le 12 schede CM del codice OP06-118: nessuna è attribuita a PRB01. Le Manga V.3 di OP06 sono prodotti di un’altra espansione; non attribuirne automaticamente il prezzo alla ristampa PRB01."
+      },
+      {
+        "language": "ja",
+        "cardIds": [
+          "op-complete-ja-OP05-069_r1"
+        ],
+        "checkedAt": "2026-12-02",
+        "sources": [
+          "https://www.cardmarket.com/it/OnePiece/Cards/Trafalgar-Law-OP05-069/Versions",
+          "https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Best/Trafalgar-Law-OP05-069"
+        ],
+        "reason": "Controllate tutte le 7 versioni CM di OP05-069. La scheda PRB01 862075 ammette Inglese e Francese, non Giapponese; nessuna scheda PRB01 giapponese separata nelle versioni elencate."
+      }
+    ]
   },
   "PRB02": {
     "editions": {
@@ -61599,19 +62111,32 @@
         "en",
         691014,
         2
+      ],
+      [
+        "op-TCG434340",
+        "en",
+        691713,
+        2
       ]
     ],
-    "unlisted": [
-      {
-        "cardId": "op-TCG434340",
-        "language": "en",
-        "reason": "Nessuna associazione verificata nel listino per questa provenienza/lingua. Ripetere la ricerca nel sito, gestire l’eventuale rinvio diretto alla carta e cercare anche per nome senza espansione; non considerare questa voce una prova di assenza su CardMarket."
-      }
-    ],
+    "unlisted": [],
     "verificationNotes": [
       "Associazioni fissate per codice, prodotto, lingua e tipo di stampa; il refresh giornaliero non riassegna gli ID.",
       "Le anteprime esterne possono confondere normale, foil, full art e alternate art. Non usare il prezzo o l’ordine numerico degli ID per scegliere una versione."
-    ]
+    ],
+    "externalProducts": {
+      "691713": {
+        "cardIds": [
+          "op-TCG434340"
+        ],
+        "languages": [
+          "en"
+        ],
+        "idExpansion": 5244,
+        "source": "https://www.cardmarket.com/it/OnePiece/Products/Singles/One-Piece-Products/DON-V2",
+        "reason": "DON classico con timbro giallo Super Pre-Release: scansione CM V.2 confrontata con il file locale. CM lo cataloga in One Piece Products; V.1 è il DON senza timbro e non è equivalente."
+      }
+    }
   },
   "ST02_PRE": {
     "editions": {

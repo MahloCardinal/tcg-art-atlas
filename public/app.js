@@ -9,8 +9,7 @@ function cardmarketQuote(data, card, productId, language) {
     return {price:'N.D.',hasTrend:false,metric:null,matched:false,date:data?.createdAt?.slice(0,10)||'',url:`https://www.cardmarket.com/en/${game}/Products/Search?searchString=${encodeURIComponent(card.code === 'DON!!' ? 'Don!! '+productId : card.code || card.name)}${marketLanguage ? '&language='+marketLanguage : ''}`};
   }
   const hasTrend = Number.isFinite(entry.trend) && entry.trend > 0;
-  const hasLow = Number.isFinite(entry.low) && entry.low > 0;
-  const metric = hasTrend ? 'trend' : hasLow ? 'low' : null;
+  const metric = ['trend','low','avg1','avg7','avg30','avg'].find(field => Number.isFinite(entry[field]) && entry[field] > 0) || null;
   return {price:metric ? new Intl.NumberFormat('it-IT', {style:'currency', currency:'EUR'}).format(entry[metric]) : 'N.D.', hasTrend, metric, matched:true, date:data.createdAt?.slice(0,10) || '', url:`https://www.cardmarket.com/${game}/Products?idProduct=${entry.idProduct}&language=${marketLanguage}`};
 }
 let cardmarketPricesRequest;
@@ -854,7 +853,9 @@ async function renderCardmarketPrice(panel, references, language) {
     if (!panel.isConnected) return;
     panel.innerHTML = references.map(reference => {
       const quote = cardmarketQuote(data, reference, reference.productId, language);
-      return `<span class="price-reference">${quote ? `<span>${esc(quote.price)}${quote.metric === 'low' ? ' <small class="price-kind">min.</small>' : ''}</span><a href="${esc(quote.url)}" target="_blank" rel="noopener noreferrer" aria-label="${quote.matched ? 'Apri' : 'Cerca'} su CardMarket: ${esc(reference.product?.name || reference.productId)} — ${esc(languageName(language))}" title="${quote.hasTrend ? 'Trend ufficiale aggregato del prodotto' : quote.metric === 'low' ? 'Prezzo minimo del prodotto (Trend non disponibile)' : quote.matched ? 'Trend e minimo non disponibili' : 'Cerca su CardMarket: stampa non ancora associata'}; listino del ${esc(shortDateLabel(quote.date))}; offerte filtrate per lingua, spedizione esclusa">${icon('external')}</a>` : 'N.D.'}</span>`;
+      const priceKind = {low:'min.',avg1:'media 1 g',avg7:'media 7 g',avg30:'media 30 g',avg:'media'}[quote.metric];
+      const description = {trend:'Trend ufficiale aggregato del prodotto',low:'Prezzo minimo del prodotto (Trend non disponibile)',avg1:'Media di vendita di 1 giorno (Trend e minimo non disponibili)',avg7:'Media di vendita di 7 giorni (Trend e minimo non disponibili)',avg30:'Media di vendita di 30 giorni (Trend e minimo non disponibili)',avg:'Media di vendita generale (Trend e minimo non disponibili)'}[quote.metric] || (quote.matched ? 'Trend, minimo e medie non disponibili' : 'Cerca su CardMarket: stampa non ancora associata');
+      return `<span class="price-reference"><span>${esc(quote.price)}${priceKind ? ` <small class="price-kind">${priceKind}</small>` : ''}</span><a href="${esc(quote.url)}" target="_blank" rel="noopener noreferrer" aria-label="${quote.matched ? 'Apri' : 'Cerca'} su CardMarket: ${esc(reference.product?.name || reference.productId)} — ${esc(languageName(language))}" title="${esc(description)}; listino del ${esc(shortDateLabel(quote.date))}; offerte filtrate per lingua, spedizione esclusa">${icon('external')}</a></span>`;
     }).join('');
   } catch {
     if (panel.isConnected) panel.innerHTML = references.map(reference=>{ const quote=cardmarketQuote(null,reference,reference.productId,language); return `<span class="price-reference"><span>N.D.</span><a href="${esc(quote.url)}" target="_blank" rel="noopener noreferrer" aria-label="Cerca su CardMarket" title="Listino non disponibile">${icon('external')}</a></span>`; }).join('');
@@ -1196,7 +1197,8 @@ function favoriteMarkup(card, detail = false) {
 function tile(card) {
   const images = cardProductImages(card, cardDisplaySet(card, state.sets, catalog.sets).id);
   const image = images.find(image => image.language === card.imageLanguage) || images[0];
-  return `<article class="card-tile" data-card-game="${card.game}"><div class="card-art"><button class="art-open" data-open-card="${esc(card.id)}" aria-label="Apri ${esc(card.name)} — ${esc(card.code)} — ${esc(card.variantLabel)}"><img data-src="${image.image}" alt="${esc(card.name)} — ${esc(card.variantLabel)}" width="${card.imageWidth}" height="${card.imageHeight}" decoding="async"/></button>${favoriteMarkup(card)}</div><div class="card-caption"><button class="card-name" data-open-card="${esc(card.id)}">${esc(card.name)}</button></div></article>`;
+  const subtitle = [cardPrintCode(card), ...cardRarities(card).filter(rarity => rarity && rarity !== 'Unknown')].join(' · ');
+  return `<article class="card-tile" data-card-game="${card.game}"><div class="card-art"><button class="art-open" data-open-card="${esc(card.id)}" aria-label="Apri ${esc(card.name)} — ${esc(card.code)} — ${esc(card.variantLabel)}"><img data-src="${image.image}" alt="${esc(card.name)} — ${esc(card.variantLabel)}" width="${card.imageWidth}" height="${card.imageHeight}" decoding="async"/></button>${favoriteMarkup(card)}</div><div class="card-caption"><button class="card-name" data-open-card="${esc(card.id)}" title="${esc(card.name)}">${esc(card.name)}</button><p class="card-subtitle" title="${esc(subtitle)}">${esc(subtitle)}</p></div></article>`;
 }
 function render() {
   if (!catalog) return;
@@ -1383,7 +1385,6 @@ function openCard(id, mode = 'card', productSetId, preferredLanguage) {
   const previous = catalog.cards.find(card => card.id === currentCardId);
   const sameArtwork = previous && cardArtworkKey(previous) === cardArtworkKey(card) && $('#card-dialog').open;
   if (!sameArtwork) { stopVariantImages(); imageLanguages.clear(); popupLanguage = undefined; }
-  const variantScroll = sameArtwork ? $('.variant-list')?.scrollTop || 0 : 0;
   currentCardId = id;
   const dialog = $('#card-dialog');
   const preservePosition = dialog.open && ['variant','language','refresh'].includes(mode);
@@ -1450,7 +1451,6 @@ function openCard(id, mode = 'card', productSetId, preferredLanguage) {
   dialog.scrollTop = popupScroll.dialog;
   $('.detail-info-content').scrollTop = popupScroll.content;
   $('.detail-body').scrollTop = popupScroll.body;
-  if ($('.variant-list')) $('.variant-list').scrollTop = variantScroll;
   stopDetailImage = loadVisibleImages($('.detail-art',dialog));
   if (variantsChanged) { stopVariantImages(); stopVariantImages = loadVisibleImages($('.detail-variants',dialog)); }
 }

@@ -24,6 +24,11 @@ html[data-app-loading=true] .app-loading { display: block; position: fixed; inse
 .list-toolbar>[data-select=favorite-list] { flex: 1 1 220px; max-width: 320px; }
 .favorite-preference>[data-select=default-favorite-list] { width: 150px; flex: 0 1 150px; }
 .gallery[data-size=small] .card-name { font-size: 12px; }
+.card-tile { padding: 8px; border-radius: 18px; background: var(--panel); overflow: hidden; }
+.card-tile .card-caption { padding: 10px 2px 2px; }
+.card-name { font: inherit; font-size: 13px; font-weight: 650; }
+.card-subtitle { margin: 3px 0 0; color: var(--muted); font-size: 11px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.gallery[data-size=small] .card-subtitle { font-size: 10px; }
 .detail-heading { align-items: center; }
 .detail-heading h2 { margin: 0; }
 .mobile-filter-heading { display: none; }
@@ -83,7 +88,7 @@ html[data-app-loading=true] .app-loading { display: block; position: fixed; inse
 .language-switch button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .detail-variants { margin-top: 20px; }
 .detail-variants h3 { margin: 0 0 10px; font-size: 14px; }
-.detail-variants .variant-list { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 8px; max-height: 360px; overflow-y: auto; overflow-x: hidden; overscroll-behavior: contain; padding: 2px; }
+.detail-variants .variant-list { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 8px; overflow: visible; padding: 2px; }
 .detail-variants .variant-thumb { width: 100%; min-width: 0; font-size: 11px; }
 .detail-variants .variant-thumb span { -webkit-line-clamp: 2; line-clamp: 2; line-height: 17px; height: 34px; min-height: 34px; text-overflow: ellipsis; }
 .cardmarket-price-value { display: flex; flex-direction: column; align-items: flex-end; gap: 5px; }
@@ -91,7 +96,6 @@ html[data-app-loading=true] .app-loading { display: block; position: fixed; inse
 .price-reference a { display: inline-flex; align-items: center; justify-content: center; width: 18px; height: 18px; }
 .price-reference svg { display: block; width: 14px; height: 14px; transform: translateY(2px); }
 @media (max-width:700px) {
-  .detail-variants .variant-list { max-height: none; overflow: visible; overscroll-behavior: auto; }
   .language-switch { flex-wrap: wrap; justify-content: flex-end; }
 }
 

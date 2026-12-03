@@ -11,6 +11,25 @@ function fixture(){
   return{context,document,api:runInContext('({markupNode,patchPopupContent,reconcileChildren,cardProductImages,cardDisplaySet,loadVisibleImages})',context)};
 }
 
+test('I prezzi preferiscono Trend e minimo, poi la media più recente, senza mescolare stampe o lingue',async()=>{
+  const {context,document}=fixture(),quote=runInContext('cardmarketQuote',context);
+  const card={id:'chopper',game:'onepiece',code:'OP18-010'},entry={cardId:card.id,productId:'OP18',language:'ja',idProduct:926606,trend:10,low:9,avg1:8,avg7:7,avg30:6,avg:5};
+  const data={createdAt:'2026-12-03T02:00:00Z',entries:[entry]};
+  const expected=[['trend','10,00 €'],['low','9,00 €'],['avg1','8,00 €'],['avg7','7,00 €'],['avg30','6,00 €'],['avg','5,00 €']];
+  for(const [metric,price]of expected){const actual=quote(data,card,'OP18','ja');assert.equal(actual.metric,metric);assert.equal(actual.price,price);assert.equal(actual.hasTrend,metric==='trend');assert.ok(actual.url.endsWith('idProduct=926606&language=7'));entry[metric]=null;}
+  assert.equal(quote(data,card,'OP18','ja').price,'N.D.');
+  for(const invalid of [0,-1,NaN,Infinity,'0.02']){for(const [field]of expected)entry[field]=invalid;assert.equal(quote(data,card,'OP18','ja').metric,null);}
+  Object.assign(entry,{trend:null,low:null,avg1:0.02,avg7:0.03,avg30:0.04,avg:0.05});
+  for(const [other,product,language]of [[{...card,id:'other'},'OP18','ja'],[card,'OP17','ja'],[card,'OP18','en']]){const unmatched=quote(data,other,product,language);assert.equal(unmatched.matched,false);assert.equal(unmatched.price,'N.D.');}
+  document.body.innerHTML='<div id="price"></div>';
+  Object.assign(context,{loadCardmarketPrices:async()=>data,esc:v=>String(v),shortDateLabel:v=>v,languageName:v=>v,icon:()=>'<svg></svg>'});
+  new Script(source.slice(source.indexOf('async function renderCardmarketPrice('),source.indexOf('function toast('))).runInContext(context);
+  await runInContext('renderCardmarketPrice',context)(document.querySelector('#price'),[{...card,productId:'OP18'}],'ja');
+  assert.equal(document.querySelector('.price-kind').textContent,'media 1 g');
+  assert.match(document.querySelector('.price-reference').textContent,/0,02/);
+  assert.match(document.querySelector('a').title,/Media di vendita di 1 giorno/);
+});
+
 test('Gli artwork DON!! restano separati anche nel catalogo standard e nei filtri espansione',async()=>{
   const {context}=fixture(),raw=(await readFile(new URL('../public/catalog.js',import.meta.url),'utf8')).trim();
   const catalog=JSON.parse(raw.slice('globalThis.TCG_ART_ATLAS_CATALOG='.length,-1));

@@ -1,7 +1,7 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
-import {marketCode,marketSearches,candidateProducts,SET_MARKETS,curatedBindings,auditMappings,buildGuide,missingReport} from './cardmarket.mjs';
+import {marketCode,marketEdition,marketSearches,candidateProducts,SET_MARKETS,curatedBindings,auditMappings,buildGuide,missingReport} from './cardmarket.mjs';
 import {referenceIndex,primaryIndex,imageDistance,printingDistance} from './cardmarket-images.mjs';
 
 const raw=(await readFile(new URL('../public/catalog.js',import.meta.url),'utf8')).trim();
@@ -37,8 +37,8 @@ test('Una ricerca che rinvia alla carta riconosce il dettaglio e il numero stamp
 });
 
 test('La ricerca alternativa per nome include altre provenienze senza assegnarne automaticamente i prodotti',()=>{
-  const searches=marketSearches({name:'Koala',code:'OP13-081'},SET_MARKETS.ST35,'en'),first=new URL(searches.byNameAndSet),fallback=new URL(searches.byName);
-  assert.equal(first.searchParams.get('idExpansion'),'6646');assert.equal(fallback.searchParams.has('idExpansion'),false);assert.equal(fallback.searchParams.get('searchString'),'Koala');
+  const searches=marketSearches({name:'Koala',code:'OP13-081'},SET_MARKETS.ST35,'en'),first=new URL(searches.byCodeAndSet),fallback=new URL(searches.byName);
+  assert.equal(first.searchParams.get('searchString'),'OP13-081');assert.equal(first.searchParams.get('idExpansion'),'6646');assert.equal(fallback.searchParams.has('idExpansion'),false);assert.equal(fallback.searchParams.get('searchString'),'Koala');
   const products={products:[{idProduct:900561,idCategory:1621,idExpansion:6646,name:'Koala (OP13-019)'},{idProduct:123,idCategory:1621,idExpansion:999,name:'Koala (OP13-081)'}]};
   const candidates=candidateProducts(catalog,products,'ST35').find(row=>row.code==='OP13-081');assert.deepEqual(candidates.products.map(row=>row.idProduct),[900561]);assert.equal(candidates.nameCandidates.length,2);
 });
@@ -64,6 +64,61 @@ test('Gli starter ST05–ST08 verificati condividono il prodotto CM tra inglese 
       const entries=['en','ja'].map(language=>guide.entries.find(row=>row.cardId===cardId&&row.productId===productId&&row.language===language));
       assert.ok(entries.every(row=>row?.idProduct===idProduct));assert.equal(entries[0].trend,entries[1].trend);
     }
+  }
+});
+
+test('Le promo EB03 catalogate separatamente da CM conservano codice, lingua e reale edizione del prezzo',async()=>{
+  const guide=JSON.parse(await readFile(new URL('../public/cardmarket-prices.json',import.meta.url),'utf8')),market=SET_MARKETS.EB03;
+  for(const [cardId,idProduct]of [['op-complete-en-EB02-026_p2',873872],['op-complete-en-ST18-002_p2',873874],['op-TCG675746',873873],['op-TCG675747',873871]]){
+    assert.equal(marketEdition(market,'en',idProduct,cardId),5303);
+    const entry=guide.entries.find(row=>row.cardId===cardId&&row.productId==='EB03'&&row.language==='en');assert.equal(entry?.idProduct,idProduct);assert.equal(entry.idExpansion,5303);
+    assert.throws(()=>marketEdition(market,'ja',idProduct,cardId),/esterna non confermata/);
+    assert.throws(()=>marketEdition(market,'en',idProduct,'altra-carta'),/esterna non confermata/);
+    const proof=market.externalProducts[idProduct],source=proof.source;
+    try{proof.source='https://example.com';assert.throws(()=>auditMappings(catalog,undefined,'EB03'),/esterna non confermata/);}finally{proof.source=source;}
+  }
+});
+
+test('Blaze Slice ST28 corregge il codice CM e il DON prerelease mantiene la V.2 con timbro',async()=>{
+  const market=SET_MARKETS.ST28,raw={idProduct:850888,name:'Blaze Slice (OP06-116)'};
+  assert.equal(marketCode(raw),'OP06-116');assert.equal(marketCode(raw,market),'OP07-116');
+  assert.throws(()=>marketCode({...raw,name:'Reject (OP06-116)'},market),/non confermata/);
+  const guide=JSON.parse(await readFile(new URL('../public/cardmarket-prices.json',import.meta.url),'utf8'));
+  assert.equal(guide.entries.find(row=>row.cardId==='op-OP07-116'&&row.productId==='ST28'&&row.language==='ja')?.idProduct,850888);
+  const don=guide.entries.find(row=>row.cardId==='op-TCG434340'&&row.productId==='ST01_PRE'&&row.language==='en');
+  assert.equal(don?.idProduct,691713);assert.equal(don.idExpansion,5244);
+  assert.equal(SET_MARKETS.ST01_PRE.bindings.find(row=>row[0]==='op-TCG434340')?.[3],2);
+  assert.notEqual(don.idProduct,691712,'La V.1 senza timbro non è il DON Super Pre-Release');
+});
+
+test('Le verifiche negative documentate restano distinte dai casi incerti e dalle quotazioni mancanti',()=>{
+  const report=missingReport(catalog,'families');assert.equal(report.byStatus.unlisted,0);assert.equal(report.byStatus.unverified,0);assert.equal(report.byStatus.no_product,94);
+  for(const entry of report.entries){assert.equal(entry.status,'no_product');assert.equal(entry.checkedAt,'2026-12-02');assert.ok(entry.sources.length);}
+  const review=SET_MARKETS.ST11.exclusionReviews[0],source=review.sources[0];
+  try{review.sources=['https://example.com'];assert.throws(()=>missingReport(catalog,'ST11'),/non documentata/);}finally{review.sources=[source];}
+  const nami=missingReport(catalog,'OP15').entries.find(row=>row.cardId==='op-TCG710740');
+  assert.equal(nami.status,'unverified');assert.deepEqual(nami.candidateProductIds,[901284,901285]);
+  assert.ok(!curatedBindings().some(row=>row.cardId==='op-TCG710740'&&row.productId==='OP15'),'Non assegnare prezzi Finalist/Winner alla scansione senza timbro');
+});
+
+test('Le dieci Dash Pack OP14 e OP15 usano le promo CM, senza prezzi delle carte base',async()=>{
+  const guide=JSON.parse(await readFile(new URL('../public/cardmarket-prices.json',import.meta.url),'utf8'));
+  const expected=[['OP15','op-TCG686291',883931],['OP15','op-TCG686292',883930],['OP15','op-TCG686293',883932],['OP15','op-TCG686294',883933],['OP15','op-TCG686295',883934],['OP15','op-TCG686296',883935],['OP14','op-complete-en-OP14-014_p3',867182],['OP14','op-complete-en-OP14-043_p1',867184],['OP14','op-complete-en-OP14-087_p1',867186],['OP14','op-complete-en-OP14-108_p2',867187]];
+  for(const [productId,cardId,idProduct]of expected){const row=guide.entries.find(entry=>entry.cardId===cardId&&entry.productId===productId&&entry.language==='en');assert.equal(row?.idProduct,idProduct);assert.equal(row.idExpansion,5303);assert.ok(SET_MARKETS[productId].externalProducts[idProduct].source.includes('/Unnumbered-Promos/'));}
+});
+
+test('I DON giapponesi mantengono le V.1 nere e la provenienza EB04 delle stampe Egghead',async()=>{
+  const guide=JSON.parse(await readFile(new URL('../public/cardmarket-prices.json',import.meta.url),'utf8'));
+  for(const [productId,cardId,idProduct]of [['OP16','op-don-698313',891010],['OP15','op-don-686650',874982],['OP14','op-don-672185',862018],['EB04','op-don-672188',883607]]){
+    assert.equal(guide.entries.find(row=>row.productId===productId&&row.cardId===cardId&&row.language==='ja')?.idProduct,idProduct);
+    assert.equal(SET_MARKETS[productId].bindings.find(row=>row[0]===cardId&&row[1]==='ja')?.[3],1);
+  }
+  for(const id of ['op-EB04-028','op-don-672188']){
+    const card=catalog.cards.find(row=>row.id===id);
+    assert.deepEqual(card.productVersions.find(row=>row.productId==='OP14').languages,['en']);
+    assert.deepEqual(card.productVersions.find(row=>row.productId==='EB04').languages,['ja']);
+    assert.ok(!guide.entries.some(row=>row.cardId===id&&row.productId==='OP14'&&row.language==='ja'));
+    assert.ok(guide.entries.some(row=>row.cardId===id&&row.productId==='EB04'&&row.language==='ja'));
   }
 });
 
@@ -126,11 +181,15 @@ test('Il report delle finiture incerte conserva carta, prodotto, lingua e motivo
   const binding=curatedBindings().find(row=>row.productId==='ST01'&&row.language==='en');
   const missingPrice=missingReport(catalog,'ST01',{entries:[{...binding,trend:null,low:null}]});
   assert.equal(missingPrice.byStatus.no_price,1);assert.equal(missingPrice.entries.find(entry=>entry.status==='no_price').idProduct,binding.idProduct);
+  for(const metric of ['avg1','avg7','avg30','avg']){
+    const withAverage=missingReport(catalog,'ST01',{entries:[{...binding,trend:null,low:null,[metric]:0.02}]});
+    assert.equal(withAverage.byStatus.no_price,0,'Una media positiva è un prezzo disponibile: '+metric);
+  }
 });
 
 test('Un nuovo listino aggiorna i valori senza cambiare lingua, prodotto o finitura',()=>{
   const cards=new Map(catalog.cards.map(card=>[card.id,card])),bindings=curatedBindings(),products=new Map();
-  for(const binding of bindings){const card=cards.get(binding.cardId);products.set(binding.idProduct,{idProduct:binding.idProduct,idCategory:1621,idExpansion:SET_MARKETS[binding.productId].editions[binding.language],name:card.code==='DON!!'?'Don!! ('+binding.productId+')':card.name+' ('+card.code+')'});}
+  for(const binding of bindings){const card=cards.get(binding.cardId);products.set(binding.idProduct,{idProduct:binding.idProduct,idCategory:1621,idExpansion:marketEdition(SET_MARKETS[binding.productId],binding.language,binding.idProduct,binding.cardId),name:card.code==='DON!!'?'Don!! ('+binding.productId+')':card.name+' ('+card.code+')'});}
   const selected=bindings.find(binding=>binding.productId==='ST01'&&binding.language==='en');assert.ok(selected);
   const guide=buildGuide(catalog,{version:1,createdAt:'2026-12-01T01:00:00Z',products:[...products.values()]},{version:1,createdAt:'2026-12-01T02:00:00Z',priceGuides:[{idProduct:selected.idProduct,trend:7.89,low:3.21}]});
   const entry=guide.entries.find(entry=>entry.cardId===selected.cardId&&entry.productId==='ST01'&&entry.language==='en');assert.equal(entry.idProduct,selected.idProduct);assert.equal(entry.trend,7.89);assert.equal(entry.low,3.21);
