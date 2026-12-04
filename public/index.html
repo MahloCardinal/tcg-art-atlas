@@ -8,7 +8,17 @@
   <meta name="application-name" content="TCG Art Atlas" />
   <title>TCG Art Atlas</title>
   <script>const initialPage=location.hash.slice(1).split('/')[0];document.documentElement.dataset.view=!initialPage||initialPage==='home'?'home':'catalog';if(document.documentElement.dataset.view!=='home')document.documentElement.dataset.appLoading='true';</script>
-  <link rel="icon" href="./favicon.svg?v=7d387c08" type="image/svg+xml" sizes="any" />
+  <style>
+    html[data-app-loading=true] { background: #20232d; overflow: hidden; }
+    html[data-app-loading=true] body>:not(.app-loading):not(noscript) { visibility: hidden; }
+    .app-loading { display: none; }
+    html[data-app-loading=true] .app-loading { position: fixed; inset: 0; z-index: 100; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 20px; margin: 0; background: #20232d; color: #b4b8c5; font: 14px system-ui,sans-serif; text-align: center; }
+    .app-loading img { width: 144px; height: 65px; object-fit: contain; }
+    .app-loading::after { content: ''; width: 24px; height: 24px; border: 2px solid #d59aa92b; border-top-color: #d59aa9; border-radius: 50%; animation: boot-spin .9s linear infinite; }
+    @keyframes boot-spin { to { transform: rotate(360deg); } }
+    @media(prefers-reduced-motion:reduce) { .app-loading::after { animation: none; } }
+  </style>
+  <link rel="icon" href="./favicon.svg?v=a4707535" type="image/svg+xml" sizes="any" />
   <link rel="stylesheet" href="./style.css" />
   <link rel="stylesheet" href="./layout.css" />
   <script defer src="./review-notes.js"></script>
@@ -17,10 +27,10 @@
   <script defer src="./auth.js"></script>
 </head>
 <body>
-  <p class="app-loading" role="status">Caricamento del catalogo…</p>
+  <div class="app-loading" role="status" aria-live="polite"><img src="./logos/tcg_art_atlas_logo.webp?v=a1477d9a" alt="TCG Art Atlas" width="144" height="65"/><span>Caricamento del catalogo…</span></div>
   <a class="skip-link" href="#home-page">Vai al contenuto</a>
   <header class="app-header directory-header"><div class="app-header-inner">
-    <h1><a id="home-link" href="#home" aria-label="TCG Art Atlas — Homepage"><img class="site-logo" src="./logos/tcg_art_atlas_logo.webp?v=3bd199b5" alt="TCG Art Atlas" width="92" height="52" /></a></h1>
+    <h1><a id="home-link" href="#home" aria-label="TCG Art Atlas — Homepage"><img class="site-logo" src="./logos/tcg_art_atlas_logo.webp?v=a1477d9a" alt="TCG Art Atlas" width="92" height="52" /></a></h1>
     <details class="game-picker" id="game-picker"><summary aria-label="Scegli gioco"><span class="game-logo"><img id="current-game-logo" src="./logos/pokemon_logo.webp" alt="Pokémon Trading Card Game" width="112" height="40"/></span><span class="picker-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m7 9 5 5 5-5"/></svg></span></summary><div class="game-options" role="group" aria-label="Gioco"><button data-game="pokemon" aria-pressed="true"><img src="./logos/pokemon_logo.webp" alt="Pokémon Trading Card Game" width="112" height="40"/></button><button data-game="onepiece" aria-pressed="false"><img src="./logos/onepiece_logo.webp" alt="One Piece Card Game" width="112" height="40"/></button></div></details>
     <nav class="view-tabs" aria-label="Sezioni">
         <button data-view="catalog" class="active" aria-current="page"><span data-icon="cards"></span><span class="tab-label"><span>Catalogo</span><span class="tab-label-reserve" aria-hidden="true">Catalogo</span></span></button>
@@ -62,9 +72,10 @@
       <section id="illustrators-page" hidden aria-label="Illustratori"><div class="illustrator-directory-controls"><label class="search-filter illustrator-search" for="illustrator-search"><span class="sr-only">Nome illustratore</span><span class="search-input"><span data-icon="search"></span><input id="illustrator-search" type="search" placeholder="Cerca un illustratore…" autocomplete="off"/></span></label><div class="illustrator-game-controls"><div class="illustrator-games" role="group" aria-label="Filtra illustratori per gioco"><button class="secondary-button active" data-illustrator-game="pokemon" aria-pressed="true">Pokémon</button><button class="secondary-button" data-illustrator-game="onepiece" aria-pressed="false">One Piece</button></div><p id="illustrators-count" class="directory-count" role="status" aria-live="polite"></p></div></div><div id="illustrators-grid" class="illustrators-grid"></div><p id="illustrators-empty" class="directory-empty" hidden>Nessun illustratore trovato.</p></section>
       <section id="cards-page" hidden>
       <section id="favorites-heading" class="favorites-heading" aria-label="Liste preferite" hidden>
+        <div class="favorites-title-row"><div><h2>Preferiti</h2><p class="secondary-text">Le tue carte, organizzate in liste.</p></div><button class="primary-button" data-new-list><span aria-hidden="true">+</span>Nuova</button></div>
         <p id="library-status" role="status" hidden></p>
-        <div class="list-toolbar"><select id="favorite-list" aria-label="Lista preferiti"></select><div class="list-actions"><button id="rename-list" class="secondary-button">Rinomina</button><button id="clear-list" class="secondary-button filter-reset">Svuota</button><button id="delete-list" class="secondary-button filter-reset">Elimina</button><button class="secondary-button" data-new-list>Nuova</button></div><div class="list-transfer-actions"><label class="import-button secondary-button"><span data-icon="upload"></span>Importa<input id="import-list" type="file" accept="application/json,.json" aria-label="Importa contenuto nella lista"/></label><button id="export-list" class="secondary-button"><span data-icon="download"></span>Esporta</button></div></div>
-        <div class="favorite-preference"><label class="auto-save-label"><input id="auto-save-list" type="checkbox"/><span>Inserisci automaticamente in:</span></label><select id="default-favorite-list" aria-label="Lista per il salvataggio automatico"></select></div>
+        <div class="list-toolbar"><select id="favorite-list" aria-label="Lista preferiti"></select><div class="list-actions"><button id="rename-list" class="secondary-button">Rinomina</button><button id="clear-list" class="secondary-button filter-reset">Svuota</button><button id="delete-list" class="secondary-button filter-reset">Elimina</button></div></div>
+        <div class="favorites-settings"><div class="list-transfer-actions"><label class="import-button secondary-button"><span data-icon="upload"></span>Importa<input id="import-list" type="file" accept="application/json,.json" aria-label="Importa contenuto nella lista"/></label><button id="export-list" class="secondary-button"><span data-icon="download"></span>Esporta</button></div><div class="favorite-preference"><label class="auto-save-label"><input id="auto-save-list" type="checkbox"/><span>Inserisci automaticamente in:</span></label><select id="default-favorite-list" aria-label="Lista per il salvataggio automatico"></select></div></div>
       </section>
       <header id="illustrator-heading" class="illustrator-heading" hidden><h2 id="illustrator-title"></h2><div class="illustrator-directory-controls"><label class="search-filter illustrator-search" for="artist-card-search"><span class="sr-only">Cerca carte per nome o espansione</span><span class="search-input"><span data-icon="search"></span><input id="artist-card-search" type="search" placeholder="Nome o espansione…" autocomplete="off"/></span></label><div class="illustrator-game-controls"><div id="illustrator-games" class="illustrator-games" role="group" aria-label="Giochi dell’illustratore"></div></div></div></header>
       <div class="catalog-toolbar" tabindex="-1">

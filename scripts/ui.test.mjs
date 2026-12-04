@@ -18,6 +18,37 @@ test('La home è la destinazione iniziale e i collegamenti diretti conservano gi
   assert.equal(route('#espansioni/pokemon').view,'expansions');assert.equal(route('#illustratore/REND').rawIllustrator,'REND');
 });
 
+test('Aprire il menu mobile non nasconde Altri filtri e non modifica il suo contenitore',()=>{
+  const {context,document}=fixture();
+  document.body.innerHTML='<header class="app-header"></header><details id="site-menu"></details><section id="filters"></section><section id="expansion-filters"></section><div class="catalog-toolbar"><input id="search"><button id="mobile-filter-toggle"></button></div><div id="mobile-filter-backdrop"></div>';
+  document.querySelector('.app-header').getBoundingClientRect=()=>({bottom:72});
+  const toggle=document.querySelector('#mobile-filter-toggle'),toolbar=toggle.parentNode;
+  Object.assign(context,{$:selector=>document.querySelector(selector),state:{view:'catalog'},mobileFilterMedia:{matches:true},mobileFiltersOpen:false,closeFilterPanels:()=>{}});
+  new Script(source.slice(source.indexOf('function currentFilterPanel('),source.indexOf('function toggleMobileFilters('))).runInContext(context);
+  runInContext('syncMobileFilters()',context);assert.equal(toggle.hidden,false);
+  document.querySelector('#site-menu').open=true;runInContext('setMobileFiltersOpen(false)',context);
+  assert.equal(toggle.hidden,false);assert.equal(toggle.parentNode,toolbar);assert.equal(toolbar.children.length,2);
+  assert.equal(document.querySelector('#filters').inert,true);assert.equal(document.querySelector('#mobile-filter-backdrop').hidden,true);
+  document.querySelector('#site-menu').open=false;runInContext('setMobileFiltersOpen(true)',context);
+  assert.equal(toggle.getAttribute('aria-expanded'),'true');assert.equal(document.querySelector('#filters').inert,false);
+});
+
+test('Il caricamento dei collegamenti diretti è coperto prima dei CSS esterni e la home resta immediata',async()=>{
+  const html=await readFile(new URL('../public/index.html',import.meta.url),'utf8'),{document}=parseHTML(html);
+  const bootstrap=document.querySelector('head script').textContent;
+  for(const hash of ['#catalogo/pokemon','#espansioni/onepiece','#preferiti/pokemon']){
+    const context=createContext({document,location:{hash}});new Script(bootstrap).runInContext(context);
+    assert.equal(document.documentElement.dataset.appLoading,'true',hash);
+  }
+  delete document.documentElement.dataset.appLoading;
+  new Script(bootstrap).runInContext(createContext({document,location:{hash:''}}));
+  assert.equal(document.documentElement.dataset.appLoading,undefined);
+  const critical=document.querySelector('head style');assert.ok(critical);
+  assert.ok(html.indexOf('<style>')<html.indexOf('rel="stylesheet"'));
+  assert.match(critical.textContent,/body>:not\(\.app-loading\):not\(noscript\).*visibility: hidden/);
+  assert.ok(document.querySelector('.app-loading[role=status]'));
+});
+
 test('Il precaricamento della home è limitato, cancellabile e rispetta il risparmio dati',()=>{
   const {context}=fixture(),preload=runInContext('preloadHomeImages',context),created=[];
   const createImage=()=>{const image={removeAttribute(name){if(name==='src')this.cancelled=true;}};created.push(image);return image;};

@@ -876,7 +876,6 @@ window.addEventListener('resize', () => syncBackToTop());
 const languageName = code => ({ en: 'Inglese', ja: 'Giapponese', it: 'Italiano', de: 'Tedesco', fr: 'Francese', es: 'Spagnolo', pt: 'Portoghese', ko: 'Coreano', pl: 'Polacco', nl: 'Olandese', 'zh-hant': 'Cinese tradizionale', und: 'N.D.' }[code] || code.toUpperCase());
 const gameName = value => value === 'pokemon' ? 'Pokémon' : 'One Piece';
 const favoriteIds = () => favoriteIndex.ids;
-const knownFavorites = () => favoriteIndex.known;
 const numbersLabel = card => card.game === 'pokemon' ? Object.hasOwn(card, 'printedNumber') ? card.printedNumber ? '#' + card.printedNumber : 'Senza numero' : '#' + (card.numbers || [card.number]).join(' / ') : card.code;
 const dateLabel = date => printedDateLabel(date);
 const shortDateLabel = (date, year = 'numeric') => printedDateLabel(date,true,year);
@@ -1047,7 +1046,7 @@ function syncMobileFilters() {
   if (!available) mobileFiltersOpen = false;
   const open = available && mobileFiltersOpen;
   const toggle = $('#mobile-filter-toggle');
-  toggle.hidden = !available || $('#site-menu').open;
+  toggle.hidden = !available;
   toggle.setAttribute('aria-expanded', String(open));
   toggle.setAttribute('aria-label', 'Altri filtri');
   if (open) $('#site-menu').open = false;
@@ -1149,7 +1148,7 @@ function renderIllustrators() {
   if ($('#illustrator-search').value !== state.artistQuery) $('#illustrator-search').value = state.artistQuery;
   $$('[data-illustrator-game]').forEach(button => { const active = button.dataset.illustratorGame === state.artistFilter; button.classList.toggle('active', active); button.setAttribute('aria-pressed', String(active)); });
   $('#illustrators-count').textContent = `${artists.length} ${artists.length === 1 ? 'illustratore' : 'illustratori'}`;
-  $('#illustrators-grid').innerHTML = artists.map(artist => `<button class="illustrator-tile" data-illustrator="${esc(artist.name)}"><span class="illustrator-name">${esc(artist.name)}</span><span class="illustrator-pills">${['pokemon','onepiece'].filter(game => artist.games[game]).map(game => `<span class="illustrator-pill"><strong>${artist.games[game]}</strong> ${gameName(game)}</span>`).join('')}</span></button>`).join('');
+  $('#illustrators-grid').innerHTML = artists.map(artist => `<button class="illustrator-tile" data-illustrator="${esc(artist.name)}" title="${esc(artist.name)}"><span class="illustrator-name">${esc(artist.name)}</span><span class="illustrator-pills">${['pokemon','onepiece'].filter(game => artist.games[game]).map(game => `<span class="illustrator-pill"><strong>${artist.games[game]}</strong> ${gameName(game)}</span>`).join('')}</span></button>`).join('');
   $('#illustrators-empty').hidden = !!artists.length;
 }
 function expansionDatesMarkup(set) {
@@ -1294,7 +1293,10 @@ function renderCardResults() {
   }
   appendCardBatch(false);
   $('#empty-state').hidden = !!results.length;
-  if (!results.length) $('#empty-state').innerHTML = `<p>${state.view === 'favorites' && !knownFavorites().length ? 'Nessuna carta di questa lista nel gioco selezionato.' : 'Nessuna carta trovata.'}</p>${favorites ? '' : `<button class="secondary-button filter-reset" data-action="reset" ${hasCatalogFilters(state) ? '' : 'disabled'}>${icon('reset')}<span>Azzera filtri</span></button>`}`;
+  if (!results.length) {
+    const emptyList = favorites && !activeList().favorites.length;
+    $('#empty-state').innerHTML = `<p>${emptyList ? 'La lista è ancora vuota.' : favorites ? 'Nessuna carta di questa lista nel gioco selezionato.' : 'Nessuna carta trovata.'}</p>${emptyList ? '<p class="secondary-text">Esplora il catalogo e tocca il cuore sulle carte da conservare.</p><button class="secondary-button" data-view="catalog">Esplora il catalogo</button>' : favorites ? '' : `<button class="secondary-button filter-reset" data-action="reset" ${hasCatalogFilters(state) ? '' : 'disabled'}>${icon('reset')}<span>Azzera filtri</span></button>`}`;
+  }
   renderFilterChips();
   if (artist || favorites) $('#filter-chips').hidden = true;
   syncBackToTop();
@@ -1536,6 +1538,8 @@ document.addEventListener('click', event => {
   const button = event.target.closest('button');
   if (!button) return;
   if (button.dataset.close) return document.getElementById(button.dataset.close).close();
+  if (button.dataset.view) return navigate(button.dataset.view);
+  if (button.dataset.game) return navigate(['home','illustrator'].includes(state.view) ? 'catalog' : state.view, button.dataset.game);
   if (!catalog) return;
   if (libraryLoading && button.matches('[data-favorite],[data-new-list],#rename-list,#clear-list,#delete-list,#confirm-clear-list,#confirm-delete-list')) return;
   if (button.dataset.removeFilter) {
@@ -1549,10 +1553,8 @@ document.addEventListener('click', event => {
   if (button.dataset.imageLanguage) return selectPopupLanguage(button.dataset.imageLanguage);
   if (button.dataset.variant) return openCard(button.dataset.variant, 'variant', button.dataset.variantSet);
   if (button.dataset.openCard) return openCard(button.dataset.openCard);
-  if (button.dataset.game) return navigate(['home','illustrator'].includes(state.view) ? 'catalog' : state.view, button.dataset.game);
   if (button.dataset.illustratorGame) { state.artistFilter = button.dataset.illustratorGame; renderIllustrators(); return; }
   if (button.dataset.artistGame && state.artistGame !== button.dataset.artistGame) { state.artistGame = button.dataset.artistGame; renderCardResults(); return; }
-  if (button.dataset.view) return navigate(button.dataset.view);
   if (button.dataset.openSet) { $('#card-dialog').close(); navigate('catalog', button.dataset.setGame, button.dataset.openSet); return; }
   if (button.dataset.step) return stepCard(Number(button.dataset.step));
   if (button.id === 'reset-filters' || button.dataset.action === 'reset') return resetFilters();
@@ -1793,7 +1795,12 @@ function requestCatalog() {
   });
   catalogRequest = loaded.then(data => { catalogData = data; initialize(); return catalog; }).catch(error => {
     catalogRequest = null;
-    if (state.view !== 'home') { delete document.documentElement.dataset.appLoading; $('#cards-page').hidden = false; $('#empty-state').hidden = false; $('#empty-state').innerHTML = '<p>Impossibile caricare il catalogo. <button class="secondary-button" data-view="catalog">Riprova</button></p>'; }
+    if (state.view !== 'home') {
+      for (const id of ['expansions-page','illustrators-page','filters']) $('#'+id).hidden = true;
+      $('#cards-page').hidden = false; $('#empty-state').hidden = false;
+      $('#empty-state').innerHTML = '<p>Impossibile caricare il catalogo.</p><button class="secondary-button" data-view="catalog">Riprova</button>';
+      delete document.documentElement.dataset.appLoading;
+    }
     console.error(error);
   });
   return catalogRequest;

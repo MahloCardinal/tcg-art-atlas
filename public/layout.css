@@ -1,5 +1,4 @@
-/* Disposizioni aggiuntive; preservare integralmente style.css dell’utente. */
-.app-loading { display: none; }
+/* Disposizioni aggiuntive e componenti responsive. */
 html:not([data-view=home]) .home-page, html[data-view=home] .layout { display: none; }
 .home-page { position: relative; isolation: isolate; display: flex; align-items: center; min-height: calc(100svh - 128px); overflow: hidden; background: #161920; }
 html[data-view=home] .home-page::before { content: ''; position: absolute; inset: 0; z-index: -2; background: url('./home-background.webp') center right / cover no-repeat; }
@@ -16,11 +15,7 @@ html[data-view=home] .home-page::before { content: ''; position: absolute; inset
 .home-game>span { display: flex; justify-content: space-between; gap: 16px; font-size: 12px; color: #d3d8e2; }
 .home-game>span>span { color: var(--accent); }
 @media(max-width:700px) { .home-page { min-height: calc(100svh - 128px); } .home-page::after { background: linear-gradient(90deg,#161920ef,#161920a6),linear-gradient(0deg,#161920b3,transparent); } .home-content { padding: 56px 24px 64px; } .home-description { font-size: 15px; } .home-games { gap: 10px; margin-top: 30px; } .home-game { min-width: 0; flex: 1 1 135px; padding: 16px 12px; } .home-game img { width: 120px; max-width: 100%; height: 44px; } .home-game>span { font-size: 11px; gap: 8px; } }
-html[data-app-loading=true] .app-header,
-html[data-app-loading=true] .layout,
-html[data-app-loading=true] .site-footer { visibility: hidden; }
-html[data-app-loading=true] .app-loading { display: block; position: fixed; inset: 120px 20px auto; margin: 0; color: var(--muted); text-align: center; }
-.list-toolbar>.list-transfer-actions { flex-basis: 100%; margin-left: 0; justify-content: flex-start; }
+.favorites-settings>.list-transfer-actions { margin-left: 0; justify-content: flex-start; }
 .account-identity { display: flex; align-items: center; gap: 8px; min-width: 0; }
 .account-identity #account-name { margin: 0; }
 .account-identity #google-logout { width: auto; flex-shrink: 0; }
@@ -31,17 +26,17 @@ html[data-app-loading=true] .app-loading { display: block; position: fixed; inse
 .choice-native-always { display: none; }
 .choice-select { display: none; position: relative; min-width: 0; width: 100%; }
 .choice-select.is-open { z-index: 80; }
-.choice-trigger { position: relative; display: block; width: 100%; height: var(--control-height); padding: 6px 26px 6px 10px; border: 1px solid var(--line); color: var(--text); background: var(--surface); font: inherit; font-size: 12px; text-align: left; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.choice-trigger { border-radius: 7px; position: relative; display: block; width: 100%; height: var(--control-height); padding: 6px 26px 6px 10px; border: 1px solid var(--line); color: var(--text); background: var(--surface); font: inherit; font-size: 12px; text-align: left; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .choice-trigger::after { content: ''; position: absolute; right: 11px; top: 40%; width: 5px; height: 5px; border-right: 1px solid var(--muted); border-bottom: 1px solid var(--muted); transform: rotate(45deg); }
 .choice-options { position: absolute; left: 0; width: 100%; min-width: 0; max-width: 100%; padding: 3px; scrollbar-gutter: auto; }
 .choice-options [role=option] { display: block; width: 100%; padding: 8px 5px; border: 0; background: transparent; color: var(--text); font: inherit; font-size: 12px; text-align: left; white-space: normal; overflow-wrap: anywhere; }
-.choice-options [aria-selected=true], .choice-options [role=option]:hover { background: #ffe05a16; color: var(--accent); }
+.choice-options [aria-selected=true], .choice-options [role=option]:hover { background: #d59aa916; color: var(--accent); }
 .choice-always { display: block; }
 .list-toolbar>[data-select=favorite-list] { flex: 1 1 220px; max-width: 320px; }
 .favorite-preference>[data-select=default-favorite-list] { width: 150px; flex: 0 1 150px; }
 .gallery[data-size=small] .card-name { font-size: 12px; }
-.card-tile { padding: 8px; border-radius: 18px; background: var(--panel); overflow: hidden; }
-.card-tile .card-caption { padding: 10px 2px 2px; }
+.card-tile { padding: 8px; border-radius: 14px; background: var(--panel); overflow: hidden; }
+.card-tile .card-caption { padding: 7px 2px 2px; }
 .card-name { font: inherit; font-size: 13px; font-weight: 650; }
 .card-subtitle { margin: 3px 0 0; color: var(--muted); font-size: 11px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .gallery[data-size=small] .card-subtitle { font-size: 10px; }
@@ -69,7 +64,7 @@ html[data-app-loading=true] .app-loading { display: block; position: fixed; inse
   .display-controls { gap: 6px; }
   .catalog-tools { column-gap: 6px; }
   .catalog-toolbar>#catalog-search { flex: 1 1 0; min-width: 0; }
-  .catalog-toolbar>#mobile-filter-toggle { position: static; z-index: auto; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; width: auto; height: var(--control-height); padding: 6px 9px; border: 1px solid var(--accent); border-radius: 0; color: var(--accent); background: var(--surface); box-shadow: none; transition: none; touch-action: manipulation; }
+  .catalog-toolbar>#mobile-filter-toggle { position: static; z-index: auto; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; width: auto; height: var(--control-height); padding: 6px 9px; border: 1px solid var(--accent); border-radius: 7px; color: var(--accent); background: var(--surface); box-shadow: none; transition: none; touch-action: manipulation; }
   .catalog-toolbar>#mobile-filter-toggle .mobile-filter-label { display: inline; }
   .mobile-filter-heading { display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; }
   .site-menu-panel { width: 210px; }
@@ -141,3 +136,15 @@ html[data-app-loading=true] .app-loading { display: block; position: fixed; inse
 }
 
 .price-kind { color: var(--muted); font-size: 10px; white-space: nowrap; }
+
+@media (max-width:700px) {
+  .favorites-title-row { margin-bottom: 20px; gap: 12px; }
+  .favorites-title-row h2 { font-size: 25px; }
+  .favorites-title-row .secondary-text { font-size: 12px; }
+  .favorites-settings { align-items: flex-start; flex-direction: column; gap: 18px; }
+  .favorites-settings .favorite-preference { width: 100%; }
+  .favorites-settings .auto-save-label { white-space: normal; }
+  .favorites-settings .favorite-preference>[data-select=default-favorite-list] { margin-left: auto; width: 132px; flex: 0 1 132px; }
+  .illustrator-tile { padding: 14px 12px; gap: 16px; }
+  .illustrator-name { font-size: 13px; }
+}

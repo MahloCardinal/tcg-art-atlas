@@ -14,13 +14,84 @@ const guide=JSON.parse(await readFile(new URL('../public/cardmarket-pokemon-pric
 const bindings=pokemonBindings(),byId=new Map(catalog.cards.map(card=>[card.id,card]));
 const products={version:1,createdAt:'2026-12-03T14:00:00+0100',products:bindings.map(binding=>({idProduct:binding.idProduct,idCategory:51,idExpansion:binding.idExpansion,name:binding.catalogName}))};
 
-test('Centocinque espansioni inglesi e le provenienze giapponesi hanno associazioni esplicite',()=>{
-  const report=auditPokemonMappings(catalog,products);assert.equal(report.products,399);assert.equal(report.mapped,42299);
+test('174 prodotti inglesi e le provenienze giapponesi hanno associazioni esplicite',()=>{
+  const report=auditPokemonMappings(catalog,products);assert.equal(report.products,530);assert.equal(report.mapped,52625);
+  assert.equal(Object.values(POKEMON_MARKETS).filter(m=>m.editions.en).length,174);
   for(const [productId,count]of [['BASE_SET',102],['JUNGLE',64],['FOSSIL',62],['BASE_SET_2',130],['TEAM_ROCKET',83],['gym1',132],['gym2',132],['neo1',111],['neo2',75],['neo3',66],['neo4',113],['ecard1',165],['cc_aquapolis',186],['cc_skyridge',182],['cc_ex-ruby-sapphire',112]]){
     assert.equal(bindings.filter(b=>b.productId===productId&&b.language==='en').length,count,productId);
   }
-  assert.equal(auditPokemonGuide(catalog,guide).mapped,42299);assert.equal(bindings.filter(b=>b.language==='ja').length,27670);
+  assert.equal(auditPokemonGuide(catalog,guide).mapped,52625);assert.equal(bindings.filter(b=>b.language==='ja').length,33192);
   for(const [id,market]of Object.entries(POKEMON_MARKETS))if(!market.imageSet&&market.checkedAt!=='2026-12-04'&&id!=='cc_ex-ruby-sapphire'&&id!=='jp_adv-expansion-pack')assert.equal(market.unlisted.length,0,id);
+});
+
+test('Promo, prodotti speciali e mazzi conservano formato, numerazione e finiture verificati',()=>{
+  const ids=['cc_stellar-crown','cc_surging-sparks','cc_prismatic-evolutions','cc_journey-together','cc_destined-rivals','cc_black-bolt','cc_white-flare','cc_mega-evolution-base-set','cc_phantasmal-flames','cc_ascended-heroes','cc_perfect-order','cc_chaos-rising','cc_pitch-black','cc_30th-celebration','cc_delta-reign','cc_wizards-black-star-promos','cc_southern-islands','lc','cc_best-of-game','cc_nintendo-black-star-promos','cc_poke-card-creator-pack','cc_dp-black-star-promos','cc_dp-trainer-kit-lucario','cc_dp-trainer-kit-manaphy','cc_pokemon-rumble','cc_hgss-black-star-promos','cc_hs-trainer-kit-gyarados','cc_hs-trainer-kit-raichu','cc_bw-black-star-promos','cc_bw-trainer-kit-excadrill','cc_bw-trainer-kit-zoroark',...Array.from({length:9},(_,i)=>'cc_pop-series-'+(i+1))];
+  assert.equal(ids.length,40);
+  for(const id of ids){const rows=bindings.filter(b=>b.productId===id&&b.language==='en');assert.ok(rows.length,id);assert.ok(rows.every(b=>b.imageVerification?.source.includes('/'+b.idProduct+'/')));}
+  const en=id=>bindings.find(b=>b.cardId===id&&b.language==='en');
+  for(const [number,id]of [['s1',362871],['s2',362872],['s3',362873],['s4',362874]])assert.equal(en('pk-lc-'+number).idProduct,id,'Box Topper Oversized '+number);
+  assert.equal(en('pk-cc_bw-black-star-promos-bw32').idProduct,279936);
+  assert.equal(en('pk-cc_dp-trainer-kit-lucario-1').idProduct,278009);
+  assert.equal(en('pk-cc_bw-trainer-kit-excadrill-1').idProduct,280123);assert.equal(en('pk-cc_bw-trainer-kit-excadrill-1').marketNumber,'1E');
+  assert.equal(en('pk-cc_bw-trainer-kit-excadrill-17').idProduct,280096);assert.equal(en('pk-cc_bw-trainer-kit-excadrill-17').marketNumber,'17E');
+  const energy=en('pk-cc_30th-celebration-009-basic-grass-energy');assert.equal(energy.idProduct,909307);assert.equal(energy.idExpansion,6324);assert.equal(energy.sourceName,'Mega Evolution Energies');
+  assert.equal(en('pk-cc_delta-reign-094').idProduct,918923);assert.equal(en('pk-cc_delta-reign-095').idProduct,918924,'Le due metà non condividono il prodotto CM');
+  for(const field of ['localNumber','reason']){const markets=structuredClone(POKEMON_MARKETS),row=markets['cc_delta-reign'].bindings.find(b=>b.cardId==='pk-cc_delta-reign-094');row.nameAlias[field]='';assert.throws(()=>auditPokemonMappings(catalog,products,markets));}
+  for(const [a,b]of [['Growing Grass Energy','Growing [G] Energy'],['Rocky Fighting Energy','Rocky [F] Energy'],['Voltaic Lightning Energy','Voltaic [L] Energy']])assert.equal(pokemonNameKey(a),pokemonNameKey(b));
+  assert.notEqual(pokemonNameKey('Growing Grass Energy'),pokemonNameKey('Basic Grass Energy'));
+  for(const [image,id]of [['MEGA_BRAVE_JP/092_JAP.webp',840387],['MEGA_SYMPHONIA_JP/092_JAP.webp',840651],['FUECOCO_AMPHAROS_EX_STARTER_SET_EX_JP/004_JAP.webp',692922]]){
+    const rows=bindings.filter(b=>b.language==='ja'&&b.image==='cards/pokemon/'+image);assert.ok(rows.length);assert.ok(rows.every(b=>b.idProduct===id),'Non scegliere una Special Illustration o una holo dal solo punteggio visivo');
+  }
+});
+
+test('Le nuove raccolte promo e giapponesi distinguono jumbo, energie ripetute e artwork alternativi',()=>{
+  const lookup=(id,language='en')=>bindings.find(b=>b.cardId===id&&b.language===language);
+  for(const [id,product]of [
+    ['pk-cc_swsh-black-star-promos-swsh005',427101],
+    ['pk-cc_sm-black-star-promos-sm195',368856],
+    ['pk-cc_sm-black-star-promos-sm196',370782],
+    ['pk-cc_generations-82',288419],
+    ['pk-cc_mega-evolution-basic-energy-003',851010],
+    ['pk-cc_pokemon-tcg-classic-charizard-034',745726],
+    ['pk-cc_ex-trainer-kit-2-minun-12',277196],
+    ['pk-cc_ex-trainer-kit-2-plusle-11',277185],
+    ['pk-cc_xy-trainer-kit-noivern-12',281615],
+    ['pk-cc_xy-trainer-kit-sylveon-10',281611]
+  ])assert.equal(lookup(id)?.idProduct,product,id);
+  assert.equal(lookup('pk-cc_xy-trainer-kit-sylveon-10').marketNumber,'10S');
+  assert.equal(lookup('pk-cc_ex-trainer-kit-2-minun-12').marketNumber,'M12');
+  assert.equal(lookup('pk-cc_ex-trainer-kit-2-plusle-11').marketNumber,'P11');
+  const pichu=['009','010','011'].map(number=>lookup('pk-jp_movie-commemoration-random-pack-'+number,'ja'));
+  assert.deepEqual(pichu.map(b=>b.idProduct),[566347,566348,566349]);
+  assert.ok(pichu.every(b=>b.idExpansion===4276&&b.nameAlias?.marketName===b.catalogName&&b.imageVerification));
+  assert.equal(lookup('pk-jp_shining-legends-075','ja').idProduct,560233);
+  assert.equal(lookup('pk-jp_shining-legends-080','ja').idProduct,560238);
+  assert.equal(lookup('pk-jp_dragon-storm-063','ja').idProduct,559397);
+  const vending=POKEMON_MARKETS['jp_vending-sheet-1'];
+  assert.ok(vending.unlisted.some(b=>b.cardId==='pk-jp_vending-sheet-1-no-004'&&b.candidateProductIds.includes(548556)&&b.candidateProductIds.includes(925712)),'Le finiture Vending non confermate non ricevono il prezzo per somiglianza');
+});
+
+test('Paradox Rift–Shrouded Fable distingue timbri, jumbo, full art, dorate e reverse giapponesi',()=>{
+  const lookup=(product,number,language='en')=>bindings.find(b=>b.productId===product&&b.number===number&&b.language===language&&!b.cardId.includes('-v-'));
+  for(const [product,count]of [['cc_paradox-rift',266],['cc_paldean-fates',182],['cc_temporal-forces',218],['cc_twilight-masquerade',226],['cc_shrouded-fable',3]]){
+    const market=POKEMON_MARKETS[product],main=market.bindings.filter(b=>b.language==='en'&&!b.cardId.includes('-v-'));
+    assert.equal(main.length,count,product);assert.ok(main.every(b=>b.imageVerification?.source.includes('/'+b.idProduct+'/')));
+  }
+  assert.equal(lookup('cc_twilight-masquerade','68').idProduct,769242,'Luxray normale non usa la scheda Oversized 901089');
+  assert.equal(lookup('cc_twilight-masquerade','24').idProduct,769198,'Il normale non usa la ristampa GameStop');
+  assert.equal(lookup('cc_paradox-rift','144').idProduct,740682,'Porygon-Z normale non usa il Cosmos Holo dei blister');
+  const exact=id=>bindings.find(b=>b.cardId===id&&b.language==='en');
+  assert.equal(exact('pk-cc_paradox-rift-028-v-reverse-holo-ebgames-stamp').idProduct,782654);
+  assert.equal(exact('pk-cc_paradox-rift-028-v-reverse-holo-gamestop-stamp').idProduct,743159);
+  assert.equal(exact('pk-cc_temporal-forces-051-v-cosmos-holo-pokemon-day-2026-stamp').idProduct,870424);
+  assert.equal(exact('pk-cc_temporal-forces-123-v-jumbo-temporal-forces-stamp').idProduct,764114,'Il formato jumbo viene associato solo alla variante jumbo');
+  assert.ok(!exact('pk-cc_paradox-rift-163-v-non-holo-great-ball-league-stamp'),'Nessun prezzo normale per il timbro non verificato');
+  const jp=bindings.filter(b=>b.language==='ja');
+  const full=jp.find(b=>b.image==='cards/pokemon/WILD_FORCE_JP/086_JAP.webp'),gold=jp.find(b=>b.image==='cards/pokemon/WILD_FORCE_JP/099_JAP.webp');
+  assert.equal(full.idProduct,752867);assert.equal(gold.idProduct,752880);assert.notEqual(full.idProduct,gold.idProduct);
+  const xatu=jp.find(b=>b.image==='cards/pokemon/MEWTWO_EX_STARTER_SET_TERASTAL_JP/005_JAP.webp');
+  assert.equal(xatu.idProduct,734223);assert.notEqual(xatu.idProduct,734224,'La texture fotografica non deve scegliere la reverse');
+  assert.equal(lookup('cc_paradox-rift','72','ja').idProduct,xatu.idProduct);
 });
 
 test('Set Base, shadowless, guance gialle, Machamp e ristampe mantengono i rispettivi prodotti',()=>{
@@ -36,7 +107,7 @@ test('Set Base, shadowless, guance gialle, Machamp e ristampe mantengono i rispe
 });
 
 test('Le trenta espansioni successive coprono tutte le carte principali senza riusare i candidati errati',()=>{
-  const markets=Object.entries(POKEMON_MARKETS).filter(([id,market])=>market.imageSet&&market.editions.en&&catalog.products.find(p=>p.id===id).releaseDate<'2011-01-01');
+  const markets=Object.entries(POKEMON_MARKETS).filter(([id,market])=>market.imageSet&&[].concat(market.editions.en||[]).some(edition=>edition>=1540&&edition<=1569));
   assert.equal(markets.length,30);
   const lookup=(product,number)=>bindings.find(b=>b.productId===product&&b.language==='en'&&b.number===number&&!b.cardId.includes('-v-'));
   for(const [product,market]of markets){
@@ -82,7 +153,7 @@ test('La preparazione diagnostica sceglie i nuovi set richiesti e distingue le f
 });
 
 test('Call of Legends–Forbidden Light aggiunge trenta set e distingue finiture e ristampe',()=>{
-  const recent=Object.entries(POKEMON_MARKETS).filter(([id,m])=>m.editions.en&&catalog.products.find(p=>p.id===id).releaseDate>='2011-01-01'&&catalog.products.find(p=>p.id===id).releaseDate<'2018-06-01');
+  const recent=Object.entries(POKEMON_MARKETS).filter(([id,m])=>m.editions.en&&catalog.products.find(p=>p.id===id).setId===id&&catalog.products.find(p=>p.id===id).releaseDate>='2011-01-01'&&catalog.products.find(p=>p.id===id).releaseDate<'2018-06-01');
   assert.equal(recent.length,30);
   const lookup=(product,number)=>bindings.find(b=>b.productId===product&&b.language==='en'&&b.number===number&&!b.cardId.includes('-v-'));
   assert.ok(lookup('cc_call-of-legends','1'));assert.ok(lookup('cc_forbidden-light','146'));
@@ -113,7 +184,8 @@ test('Le nuove scansioni giapponesi conservano Gold Rare, parole delle Mega EX e
 });
 
 test('Celestial Storm–151 copre altri trenta set, sottoserie e numerazioni corrette',()=>{
-  const sets=Object.entries(POKEMON_MARKETS).filter(([id,m])=>m.editions.en&&catalog.products.find(p=>p.id===id).releaseDate>='2018-08-01');
+  const lastDate=catalog.products.find(p=>p.id==='cc_scarlet-violet-151').releaseDate;
+  const sets=Object.entries(POKEMON_MARKETS).filter(([id,m])=>m.editions.en&&!/^(PROMOS|ENERGIES|COLLABORATIONS)_/.test(catalog.products.find(p=>p.id===id).setId)&&catalog.products.find(p=>p.id===id).releaseDate>='2018-08-01'&&catalog.products.find(p=>p.id===id).releaseDate<=lastDate);
   assert.equal(sets.length,30);
   for(const[id,m]of sets)for(const card of catalog.cards.filter(c=>c.game==='pokemon'&&!c.id.includes('-v-')&&c.productVersions.some(p=>p.productId===id&&p.languages.includes('en')))){
     assert.ok(m.bindings.some(b=>b.cardId===card.id&&b.language==='en')||card.name.includes('Unnumbered')&&m.unlisted.some(b=>b.cardId===card.id&&b.language==='en'),card.id);
