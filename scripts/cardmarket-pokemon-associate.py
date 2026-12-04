@@ -22,6 +22,9 @@ C = np.cos(np.outer(np.arange(8), 2 * np.arange(32) + 1) * math.pi / 64)
 def feature(file):
     with Image.open(file) as original:
         im = original.convert('RGB')
+    # CM BREAK scans are landscape; local scans store the same card vertically.
+    if im.width > im.height:
+        im = im.transpose(Image.Transpose.ROTATE_90)
     w, h = im.size
     result = []
     for box in [(0.08, .13, .92, .54), (.03, .025, .97, .975), (.06, .52, .94, .88)]:
@@ -48,11 +51,14 @@ def main():
     refs = data['references']
     features, groups = {}, defaultdict(list)
     for ref in refs:
-        features[ref['idProduct']] = feature(ref['file'])
+        if ref['idProduct'] not in features:
+            features[ref['idProduct']] = feature(ref['file'])
         groups[(ref['productId'], ref['nameKey'])].append(ref)
-    matches = []
+    matches, local_features = [], {}
     for i, card in enumerate(data['cards']):
-        local = feature(ROOT/'public'/card['image'])
+        if card['image'] not in local_features:
+            local_features[card['image']] = feature(ROOT/'public'/card['image'])
+        local = local_features[card['image']]
         candidates = [{**ref, **distance(local, features[ref['idProduct']])}
                       for ref in groups[(card['productId'], card['nameKey'])]]
         candidates.sort(key=lambda c: c['score'])

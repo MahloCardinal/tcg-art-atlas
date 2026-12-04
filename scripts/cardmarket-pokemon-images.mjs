@@ -35,10 +35,10 @@ async function main(){
   const folder=path.join(directory,'pokemon-originals');await mkdir(folder,{recursive:true});
   const references=[];
   for(const set of plan.sets){
-    if(!set.productId||!Number.isInteger(set.idExpansion)||set.idExpansion<=0||!/^[A-Za-z0-9_-]+$/.test(set.imageSet)||set.source!=='https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion='+set.idExpansion)throw Error('Edizione non documentata: '+set.productId);
+    if(!set.productId||!Number.isInteger(set.idExpansion)||set.idExpansion<=0||!/^[A-Za-z0-9_+-]+$/.test(set.imageSet)||set.source!=='https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion='+set.idExpansion)throw Error('Edizione non documentata: '+set.productId);
     const products=catalog.products.filter(product=>product.idCategory===51&&product.idExpansion===set.idExpansion);
     if(!products.length)throw Error('Nessun prodotto ufficiale per '+set.productId);
-    for(const product of products)references.push({...product,productId:set.productId,imageSet:set.imageSet,source:set.source,image:`https://product-images.s3.cardmarket.com/51/${set.imageSet}/${product.idProduct}/${product.idProduct}.jpg`,file:path.join(folder,product.idProduct+'.jpg')});
+    for(const product of products)references.push({...product,productId:set.productId,imageSet:set.imageSet,source:set.source,image:`https://product-images.s3.cardmarket.com/51/${encodeURIComponent(set.imageSet)}/${product.idProduct}/${product.idProduct}.jpg`,file:path.join(folder,product.idProduct+'.jpg')});
   }
   let cursor=0,done=0;const failures=[];
   await Promise.all(Array.from({length:4},async()=>{while(cursor<references.length){const ref=references[cursor++];

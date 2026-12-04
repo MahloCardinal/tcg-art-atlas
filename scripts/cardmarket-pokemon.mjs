@@ -9,16 +9,20 @@ export const POKEMON_MARKETS=table.markets;
 export const POKEMON_SOURCES={products:'https://downloads.s3.cardmarket.com/productCatalog/productList/products_singles_6.json',prices:'https://downloads.s3.cardmarket.com/productCatalog/priceGuide/price_guide_6.json'};
 const positive=value=>Number.isFinite(value)&&value>0;
 export function pokemonNameKey(name){
-  return String(name).replace(/^Unown\s*\[\?\]/i,'Unown Question Mark').replace(/^Unown\s*\[!\]/i,'Unown Exclamation Mark').replace(/\s+\[(?!(?:[A-Z]{1,2}|4|[!?])\])[^]*$/,'').replace(/^Prof\.\s+/i,'Professor ').replace(/\s+Lv\.\s*\d+\b/gi,'').replace(/δ\s+Delta Species/gi,'δ').replace(/^δ\s+Rainbow Energy$/i,'Rainbow Energy δ').replace(/[☆★]/g,' Gold Star ').replace(/\bE4\b/g,'4').replace(/Technical Machine/gi,'TM').replace(/[αβγδ]/g,c=>({α:'alpha',β:'beta',γ:'gamma',δ:'delta'}[c])).replace(/♀/g,'f').replace(/♂/g,'m').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-zA-Z0-9]/g,'').toLowerCase().replace(/^impostorprofessoroak$/,'imposterprofessoroak');
+  name=String(name).replace(/&female;/g,'♀').replace(/&male;/g,'♂').replace(/^Fairy Charm (Grass|Psychic|Fighting|Dragon|Lightning)$/,(all,type)=>'Fairy Charm ['+({Grass:'G',Psychic:'P',Fighting:'F',Dragon:'N',Lightning:'L'}[type])+']');
+  name=String(name).replace(/^(Professor['’]s Research|Boss['’]s Orders) - .+$/,'$1').replace(/^(Horror|Speed|Heat|Hiding|Powerful|Aromatic|Coating|Stone|Wash) (Psychic|Lightning|Fire|Darkness|Colorless|Grass|Metal|Fighting|Water) Energy$/,(all,prefix,type)=>prefix+' ['+({Psychic:'P',Lightning:'L',Fire:'R',Darkness:'D',Colorless:'C',Grass:'G',Metal:'M',Fighting:'F',Water:'W'}[type])+'] Energy');
+  return String(name).replace(/^Blend Energy GRPD$/,'Blend Energy GFPD').replace(/^(Battle Compressor|Head Ringer|Jamming Net|Robo Substitute|Target Whistle) Team Flare (?:Hyper )?Gear$/,'$1').replace(/^Unown\s*\[\?\]/i,'Unown Question Mark').replace(/^Unown\s*\[!\]/i,'Unown Exclamation Mark').replace(/\s+\[(?!(?:[A-Z]{1,2}|GRW|LPM|FDY|4|[!?])\])[^]*$/,'').replace(/^Prof\.\s+/i,'Professor ').replace(/\s+Lv\.\s*\d+\b/gi,'').replace(/δ\s+Delta Species/gi,'δ').replace(/^δ\s+Rainbow Energy$/i,'Rainbow Energy δ').replace(/[☆★]/g,' Gold Star ').replace(/\bE4\b/g,'4').replace(/Technical Machine/gi,'TM').replace(/[αβγδ]/g,c=>({α:'alpha',β:'beta',γ:'gamma',δ:'delta'}[c])).replace(/♀/g,'f').replace(/♂/g,'m').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-zA-Z0-9]/g,'').toLowerCase().replace(/^impostorprofessoroak$/,'imposterprofessoroak');
 }
 const views=card=>card.imageVersions||[{image:card.image,language:card.imageLanguage}];
 const printedNumber=card=>String(card.printedNumber||card.number||'').split('/')[0].replace(/^0+(?=\d)/,'');
 export function pokemonCardNameKey(card){
   const number=printedNumber(card);
   if(card.name==='Unown'&&/^[a-z!?]$/i.test(number))return pokemonNameKey('Unown ['+number.toUpperCase()+']');
+  if(/^Vivillon \(High Plains \(Orange\)\)$/.test(card.name))return pokemonNameKey('Vivillon');
   return pokemonNameKey(card.name);
 }
 const editionsFor=(market,language)=>[].concat(market.editions[language]||[]);
+export const pokemonSourceEvidence=(source,edition)=>typeof source==='string'&&(source.startsWith('https://www.cardmarket.com/en/Pokemon/Products/Singles/')||source==='https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion='+edition);
 export const pokemonBindings=(markets=POKEMON_MARKETS)=>Object.entries(markets).flatMap(([productId,market])=>market.bindings.map(binding=>({...binding,productId,idExpansion:binding.idExpansion||editionsFor(market,binding.language)[0]})));
 
 export function auditPokemonMappings(catalog,productsData,markets=POKEMON_MARKETS){
@@ -35,14 +39,16 @@ export function auditPokemonMappings(catalog,productsData,markets=POKEMON_MARKET
       const card=cards.get(binding.cardId),key=binding.cardId+':'+productId+':'+binding.language;
       const edition=binding.idExpansion||editionsFor(market,binding.language)[0];
       if(seen.has(key)||!Number.isInteger(binding.idProduct)||binding.idProduct<=0||!card||card.game!=='pokemon'||!prints.some(print=>print.cardId===card.id&&print.language===binding.language)||!['product','shadowless'].includes(binding.printing)||!editionsFor(market,binding.language).includes(edition))throw Error('Associazione Pokémon non valida o duplicata: '+key);
-      const nameAlias=binding.nameAlias,aliasValid=binding.language==='ja'&&nameAlias?.localName===card.name&&nameAlias.marketName===binding.catalogName&&nameAlias.reason?.trim()&&binding.source?.startsWith('https://www.cardmarket.com/en/Pokemon/Products/Singles/');
+      const nameAlias=binding.nameAlias,aliasValid=binding.language==='ja'&&nameAlias?.localName===card.name&&nameAlias.marketName===binding.catalogName&&nameAlias.reason?.trim()&&pokemonSourceEvidence(binding.source,edition);
       if(binding.number!==printedNumber(card)||(pokemonNameKey(binding.catalogName)!==pokemonCardNameKey(card)&&!aliasValid)||!views(card).some(view=>view.language===binding.language&&view.image===binding.image))throw Error('Numero, nome o immagine Pokémon non confermati: '+key);
       const evidence=binding.imageVerification;
-      if(evidence?.artDistance!=null&&(!new RegExp('^https://product-images\\.s3\\.cardmarket\\.com/51/[A-Za-z0-9_-]+/'+binding.idProduct+'/'+binding.idProduct+'\\.jpg$').test(evidence.source)||!Number.isInteger(evidence.artDistance)||evidence.artDistance<0||evidence.artDistance>64||!evidence.comparison?.trim()))throw Error('Riscontro immagine Pokémon non valido: '+key);
+      if(evidence?.artDistance!=null&&(!new RegExp('^https://product-images\\.s3\\.cardmarket\\.com/51/(?:[A-Za-z0-9_-]|%2B)+/'+binding.idProduct+'/'+binding.idProduct+'\\.jpg$').test(evidence.source)||!Number.isInteger(evidence.artDistance)||evidence.artDistance<0||evidence.artDistance>64||!evidence.comparison?.trim()))throw Error('Riscontro immagine Pokémon non valido: '+key);
+      const sourceEvidence=binding.sourceVerification,provenance=table.japaneseProvenances?.[binding.image.split('/')[2]];
+      if(sourceEvidence&&(!['source-and-unique-name','source-and-metacard','same-source-and-image','curated-product'].includes(sourceEvidence.matchedBy)||!pokemonSourceEvidence(sourceEvidence.source,edition)||sourceEvidence.source!==binding.source||!provenance?.editions.some(e=>e.idExpansion===edition&&e.source==='https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion='+edition)))throw Error('Riscontro provenienza Pokémon non valido: '+key);
       if(binding.printing==='shadowless'&&(productId!=='BASE_SET'||!card.editions?.includes('firstEdition')))throw Error('Stampa shadowless non confermata: '+key);
       const previous=usedProducts.get(binding.idProduct),proof=table.sharedProducts?.[binding.idProduct];
       if(table.excludedProducts?.[binding.idProduct])throw Error('Prodotto Pokémon escluso per formato o finitura: '+key);
-      if(previous&&(!proof||proof.language!=='ja'||binding.language!=='ja'||previous.language!==binding.language||!proof.images?.includes(previous.image)||!proof.images.includes(binding.image)||!proof.cardIds?.includes(previous.cardId)||!proof.cardIds.includes(binding.cardId)||previous.idExpansion!==edition||proof.idExpansion!==edition||!proof.source?.startsWith('https://www.cardmarket.com/en/Pokemon/Products/Singles/')||!proof.reason?.trim()))throw Error('Prodotto Pokémon condiviso senza riscontro della stessa stampa: '+key);
+      if(previous&&(!proof||proof.language!=='ja'||binding.language!=='ja'||previous.language!==binding.language||!proof.images?.includes(previous.image)||!proof.images.includes(binding.image)||!proof.cardIds?.includes(previous.cardId)||!proof.cardIds.includes(binding.cardId)||previous.idExpansion!==edition||proof.idExpansion!==edition||!pokemonSourceEvidence(proof.source,edition)||!proof.reason?.trim()))throw Error('Prodotto Pokémon condiviso senza riscontro della stessa stampa: '+key);
       if(binding.language==='ja'&&(!binding.sourceName||!market.japaneseSources?.some(source=>source.idExpansion===edition&&source.name===binding.sourceName&&source.source==='https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion='+edition)))throw Error('Provenienza giapponese non verificata: '+key);
       seen.add(key);usedProducts.set(binding.idProduct,{...binding,idExpansion:edition});bound.add(card.id+':'+binding.language);
       if(products){const product=products.get(binding.idProduct);if(!product||product.idCategory!==51||product.idExpansion!==edition||product.name!==binding.catalogName)throw Error('Il catalogo CardMarket non conferma la stampa Pokémon: '+key);}
@@ -86,12 +92,13 @@ export function referenceSets(catalog,index,selection=[]){
   return targets.map(productId=>{
     const product=catalog.products.find(product=>product.game==='pokemon'&&product.id===productId),market=POKEMON_MARKETS[productId];
     if(!product)throw Error('Prodotto Pokémon sconosciuto: '+productId);
-    const name=market?.referenceName||product.name.replace(/^EX\s+/i,'');
+    const name=market?.referenceName||product.name.replace(/^EX\s+/i,'').replace(/ Base Set$/i,'').replace(/^Scarlet\s*&\s*Violet\s+151$/i,'151');
     const matches=index.filter(set=>pokemonNameKey(set.name)===pokemonNameKey(name));
     if(matches.length!==1)throw Error('Riferimento del set ambiguo: '+productId);
     return{productId,reference:matches[0]};
   });
 }
+export const pokemonSupplementSets=(index,name)=>index.filter(set=>['Shiny Vault','Trainer Gallery','Galarian Gallery'].some(suffix=>set.name===name+' '+suffix));
 async function prepareReferences(directory,catalog,selection=[]){
   await mkdir(directory,{recursive:true});const cache=path.join(directory,'pokemon-reference-cache');await mkdir(cache,{recursive:true});
   async function cached(kind,id,url){
@@ -104,8 +111,10 @@ async function prepareReferences(directory,catalog,selection=[]){
   for(const {productId,reference}of referenceSets(catalog,index,selection)){
     // Japanese editions use the original CM inventories documented in the table.
     // TCGdex Japanese records currently provide no usable CM product references.
-    const set=await cached('set',reference.id,'https://api.tcgdex.net/v2/en/sets/'+encodeURIComponent(reference.id)),cards=new Array(set.cards.length);let cursor=0;
-    await Promise.all(Array.from({length:4},async()=>{while(cursor<cards.length){const i=cursor++,card=await cached('card',set.cards[i].id,'https://api.tcgdex.net/v2/en/cards/'+encodeURIComponent(set.cards[i].id));cards[i]={number:String(card.localId),name:card.name,image:card.image,rarity:card.rarity,idProduct:card.pricing?.cardmarket?.idProduct,variants:(card.variants_detailed||[]).map(variant=>({type:variant.type,subtype:variant.subtype,size:variant.size,stamp:variant.stamp,idProduct:variant.thirdParty?.cardmarket||variant.pricing?.cardmarket?.idProduct}))};}}));
+    const set=await cached('set',reference.id,'https://api.tcgdex.net/v2/en/sets/'+encodeURIComponent(reference.id)),referenceCards=[...set.cards];
+    for(const subset of pokemonSupplementSets(index,set.name)){const extra=await cached('set',subset.id,'https://api.tcgdex.net/v2/en/sets/'+encodeURIComponent(subset.id));referenceCards.push(...extra.cards);}
+    const cards=new Array(referenceCards.length);let cursor=0;
+    await Promise.all(Array.from({length:4},async()=>{while(cursor<cards.length){const i=cursor++,card=await cached('card',referenceCards[i].id,'https://api.tcgdex.net/v2/en/cards/'+encodeURIComponent(referenceCards[i].id));cards[i]={number:String(card.localId),name:card.name,image:card.image,rarity:card.rarity,idProduct:card.pricing?.cardmarket?.idProduct||card.thirdParty?.cardmarket,variants:(card.variants_detailed||[]).map(variant=>({type:variant.type,subtype:variant.subtype,size:variant.size,stamp:variant.stamp,idProduct:variant.thirdParty?.cardmarket||variant.pricing?.cardmarket?.idProduct}))};}}));
     result.push({productId,referenceId:reference.id,name:set.name,cards});
     console.log(productId+': '+cards.length+' candidati (nessuna assegnazione)');
   }

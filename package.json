@@ -22,11 +22,13 @@
     "cardmarket:aggiorna": "node scripts/cardmarket.mjs refresh && node scripts/cardmarket-pokemon.mjs refresh",
     "cardmarket:verifica": "node scripts/cardmarket.mjs audit && node scripts/cardmarket-pokemon.mjs audit",
     "cardmarket:pokemon": "node scripts/cardmarket-pokemon.mjs",
+    "cardmarket:provenienze": "node scripts/cardmarket-pokemon-provenances.mjs",
     "cardmarket:report": "node scripts/cardmarket.mjs report",
     "cardmarket:mancanti": "node scripts/cardmarket.mjs missing",
     "cardmarket:candidati": "node scripts/cardmarket.mjs candidates",
     "cardmarket:prepara": "node scripts/cardmarket-images.mjs prepare",
-    "cardmarket:originali": "node scripts/cardmarket-images.mjs originals"
+    "cardmarket:originali": "node scripts/cardmarket-images.mjs originals",
+    "cardmarket:da-verificare": "node scripts/cardmarket-review.mjs"
   },
   "devDependencies": {
     "linkedom": "0.18.12"
