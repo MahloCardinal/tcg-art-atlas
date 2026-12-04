@@ -2,7 +2,8 @@ import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {createContext,Script,runInContext} from 'node:vm';
-import {POKEMON_MARKETS,pokemonBindings,pokemonNameKey,auditPokemonMappings,buildPokemonGuide,auditPokemonGuide} from './cardmarket-pokemon.mjs';
+import {comparisonInput} from './cardmarket-pokemon-images.mjs';
+import {POKEMON_MARKETS,pokemonBindings,pokemonNameKey,pokemonCardNameKey,referenceSets,auditPokemonMappings,buildPokemonGuide,auditPokemonGuide} from './cardmarket-pokemon.mjs';
 
 const raw=(await readFile(new URL('../public/catalog.js',import.meta.url),'utf8')).trim();
 const catalog=JSON.parse(raw.slice('globalThis.TCG_ART_ATLAS_CATALOG='.length,-1));
@@ -10,13 +11,13 @@ const guide=JSON.parse(await readFile(new URL('../public/cardmarket-pokemon-pric
 const bindings=pokemonBindings(),byId=new Map(catalog.cards.map(card=>[card.id,card]));
 const products={version:1,createdAt:'2026-12-03T14:00:00+0100',products:bindings.map(binding=>({idProduct:binding.idProduct,idCategory:51,idExpansion:binding.idExpansion,name:binding.catalogName}))};
 
-test('Quindici espansioni inglesi e le provenienze giapponesi hanno associazioni esplicite',()=>{
-  const report=auditPokemonMappings(catalog,products);assert.equal(report.products,39);assert.equal(report.mapped,4967);
+test('Quarantacinque espansioni inglesi e le provenienze giapponesi hanno associazioni esplicite',()=>{
+  const report=auditPokemonMappings(catalog,products);assert.equal(report.products,100);assert.equal(report.mapped,14067);
   for(const [productId,count]of [['BASE_SET',102],['JUNGLE',64],['FOSSIL',62],['BASE_SET_2',130],['TEAM_ROCKET',83],['gym1',132],['gym2',132],['neo1',111],['neo2',75],['neo3',66],['neo4',113],['ecard1',165],['cc_aquapolis',186],['cc_skyridge',182],['cc_ex-ruby-sapphire',112]]){
     assert.equal(bindings.filter(b=>b.productId===productId&&b.language==='en').length,count,productId);
   }
-  assert.equal(auditPokemonGuide(catalog,guide).mapped,4967);assert.equal(bindings.filter(b=>b.language==='ja').length,3252);
-  for(const [id,market]of Object.entries(POKEMON_MARKETS))if(id!=='cc_ex-ruby-sapphire'&&id!=='jp_adv-expansion-pack')assert.equal(market.unlisted.length,0,id);
+  assert.equal(auditPokemonGuide(catalog,guide).mapped,14067);assert.equal(bindings.filter(b=>b.language==='ja').length,8864);
+  for(const [id,market]of Object.entries(POKEMON_MARKETS))if(!market.imageSet&&market.checkedAt!=='2026-12-04'&&id!=='cc_ex-ruby-sapphire'&&id!=='jp_adv-expansion-pack')assert.equal(market.unlisted.length,0,id);
 });
 
 test('Set Base, shadowless, guance gialle, Machamp e ristampe mantengono i rispettivi prodotti',()=>{
@@ -29,6 +30,52 @@ test('Set Base, shadowless, guance gialle, Machamp e ristampe mantengono i rispe
   assert.equal(pokemonNameKey('Nidoran [M] [Horn Hazard]'),pokemonNameKey('Nidoran♂'));assert.notEqual(pokemonNameKey('Nidoran♀'),pokemonNameKey('Nidoran♂'));
   assert.equal(pokemonNameKey('Unown [A]'),pokemonNameKey('Unown A'));assert.notEqual(pokemonNameKey('Unown [A]'),pokemonNameKey('Unown [B]'));
   assert.equal(pokemonNameKey('Alph Lithograph α'),pokemonNameKey('Alph Lithograph alpha'));
+});
+
+test('Le trenta espansioni successive coprono tutte le carte principali senza riusare i candidati errati',()=>{
+  const markets=Object.entries(POKEMON_MARKETS).filter(([,market])=>market.imageSet&&market.editions.en);
+  assert.equal(markets.length,30);
+  const lookup=(product,number)=>bindings.find(b=>b.productId===product&&b.language==='en'&&b.number===number&&!b.cardId.includes('-v-'));
+  for(const [product,market]of markets){
+    for(const card of catalog.cards.filter(c=>c.game==='pokemon'&&!c.id.includes('-v-')&&c.productVersions.some(p=>p.productId===product&&p.languages.includes('en')))){
+      assert.ok(market.bindings.some(b=>b.cardId===card.id&&b.language==='en'),card.id);
+    }
+    assert.ok(market.bindings.filter(b=>b.language==='en').every(b=>b.imageVerification?.source.includes('/'+b.idProduct+'/')));
+  }
+  assert.equal(lookup('cc_ex-sandstorm','1').idProduct,275778);
+  assert.equal(lookup('cc_ex-dragon','15').idProduct,275892);
+  assert.equal(lookup('cc_ex-dragon','19').idProduct,275896);
+  assert.equal(lookup('cc_ex-team-magma-vs-team-aqua','24').idProduct,276001);
+  assert.equal(lookup('cc_rising-rivals','1').idProduct,278575);
+  assert.ok(!bindings.some(b=>b.idProduct===362910),'Multi Energy Oversized non sostituisce la carta Winner standard');
+  assert.ok(POKEMON_MARKETS['cc_ex-sandstorm'].unlisted.some(b=>b.cardId.includes('winner-stamp')));
+  const unown=bindings.filter(b=>b.productId==='cc_ex-unseen-forces'&&b.language==='en'&&/^[a-z]$/i.test(b.number));
+  assert.equal(unown.length,26);assert.equal(new Set(unown.map(b=>b.idProduct)).size,26);
+  for(const b of unown)assert.equal(pokemonCardNameKey(byId.get(b.cardId)),pokemonNameKey(b.catalogName));
+});
+
+test('Nomi, forme Unown e provenienze giapponesi conservano le differenze della carta',()=>{
+  for(const [local,market]of [['Charizard ☆ δ','Charizard Gold Star δ Delta Species'],['Alakazam E4','Alakazam [4] Lv.56'],['Prof. Oak’s Research','Professor Oak’s Research'],['δ Rainbow Energy','Rainbow Energy δ Delta Species']])assert.equal(pokemonNameKey(local),pokemonNameKey(market));
+  assert.notEqual(pokemonNameKey('Charizard'),pokemonNameKey('Charizard ☆'));
+  assert.notEqual(pokemonNameKey('Unown [!]'),pokemonNameKey('Unown [?]'));
+  assert.equal(pokemonCardNameKey({name:'Unown',printedNumber:'a/28'}),pokemonNameKey('Unown [A]'));
+  const sandstorm=bindings.filter(b=>b.productId==='cc_ex-sandstorm'),en=sandstorm.find(b=>b.number==='1'&&b.language==='en'),ja=sandstorm.find(b=>b.number==='1'&&b.language==='ja');
+  assert.equal(ja.idExpansion,5873);assert.notEqual(ja.idProduct,en.idProduct);
+  assert.ok(bindings.some(b=>b.productId==='jp_miracle-of-the-desert'&&b.idProduct===ja.idProduct));
+  for(const b of bindings.filter(b=>b.language==='ja'&&b.imageVerification?.artDistance!=null))assert.ok(!/NO_RARITY/.test(b.image));
+  const markets=structuredClone(POKEMON_MARKETS);markets['cc_ex-sandstorm'].bindings[0].imageVerification.source='https://example.com/wrong.jpg';
+  assert.throws(()=>auditPokemonMappings(catalog,products,markets),/Riscontro immagine/);
+});
+
+test('La preparazione diagnostica sceglie i nuovi set richiesti e distingue le forme nelle scansioni',()=>{
+  const index=[{id:'ex2',name:'Sandstorm'},{id:'ex3',name:'Dragon'}];
+  assert.equal(referenceSets(catalog,index,['cc_ex-sandstorm'])[0].reference.id,'ex2');
+  assert.throws(()=>referenceSets(catalog,index,['non-esiste']),/sconosciuto/);
+  assert.throws(()=>referenceSets(catalog,[...index,index[0]],['cc_ex-sandstorm']),/ambiguo/);
+  const card={id:'unown-a',game:'pokemon',name:'Unown',printedNumber:'A/28',image:'cards/a.webp',imageLanguage:'en',productVersions:[{productId:'uf',languages:['en']}]};
+  const input=comparisonInput({cards:[card]},[{productId:'uf',idExpansion:1}],[{productId:'uf',idExpansion:1,idProduct:7,name:'Unown [A]'}]);
+  assert.equal(input.cards.length,1);assert.equal(input.cards[0].nameKey,input.references[0].nameKey);
+  assert.ok(!('selected' in input.cards[0]),'I riferimenti non diventano associazioni durante la preparazione');
 });
 
 test('Le finiture Winner e il formato jumbo non sostituiscono le carte normali',()=>{
