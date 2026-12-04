@@ -2,22 +2,31 @@ const STORAGE_KEY = 'tcg-art-atlas.collection.v1';
 const LEGACY_STORAGE_KEYS = ['tcg-art-collector.collection.v1', 'clist.collection.v1'];
 const emptyCollection = () => ({ schemaVersion: 1, favorites: [], notes: {} });
 function cardmarketQuote(data, card, productId, language) {
-  const entry = data?.entries?.find(entry => entry.cardId === card.id && entry.productId === productId && entry.language === language);
+  const entry = (!data?.game || data.game === card.game) ? data?.entries?.find(entry => entry.cardId === card.id && entry.productId === productId && entry.language === language) : undefined;
   const marketLanguage = {en:1,ja:7}[language];
   const game = card.game === 'pokemon' ? 'Pokemon' : 'OnePiece';
   if (!Number.isInteger(entry?.idProduct) || entry.idProduct <= 0 || !marketLanguage) {
-    return {price:'N.D.',hasTrend:false,metric:null,matched:false,date:data?.createdAt?.slice(0,10)||'',url:`https://www.cardmarket.com/en/${game}/Products/Search?searchString=${encodeURIComponent(card.code === 'DON!!' ? 'Don!! '+productId : card.code || card.name)}${marketLanguage ? '&language='+marketLanguage : ''}`};
+    const search = card.game === 'pokemon' ? `${card.name} ${cardPrintCode(card).replace(/^#/,'')}` : card.code === 'DON!!' ? 'Don!! '+productId : card.code || card.name;
+    return {price:'N.D.',hasTrend:false,metric:null,matched:false,date:data?.createdAt?.slice(0,10)||'',url:`https://www.cardmarket.com/en/${game}/Products/Search?searchString=${encodeURIComponent(search)}${marketLanguage ? '&language='+marketLanguage : ''}`};
   }
   const hasTrend = Number.isFinite(entry.trend) && entry.trend > 0;
   const metric = ['trend','low','avg1','avg7','avg30','avg'].find(field => Number.isFinite(entry[field]) && entry[field] > 0) || null;
-  return {price:metric ? new Intl.NumberFormat('it-IT', {style:'currency', currency:'EUR'}).format(entry[metric]) : 'N.D.', hasTrend, metric, matched:true, date:data.createdAt?.slice(0,10) || '', url:`https://www.cardmarket.com/${game}/Products?idProduct=${entry.idProduct}&language=${marketLanguage}`};
+  return {price:metric ? new Intl.NumberFormat('it-IT', {style:'currency', currency:'EUR'}).format(entry[metric]) : 'N.D.', hasTrend, metric, matched:true, sourceName:entry.sourceName || '', date:data.createdAt?.slice(0,10) || '', url:`https://www.cardmarket.com/${game}/Products?idProduct=${entry.idProduct}&language=${marketLanguage}`};
 }
-let cardmarketPricesRequest;
-function loadCardmarketPrices() {
-  return cardmarketPricesRequest ||= fetch('./cardmarket-prices.json', {cache:'no-cache'}).then(response => {
+const cardmarketPricesRequests = new Map();
+function loadCardmarketPrices(game = 'onepiece') {
+  const file = {onepiece:'cardmarket-prices.json',pokemon:'cardmarket-pokemon-prices.json'}[game];
+  if (!file) return Promise.reject(new Error('Gioco non supportato'));
+  if (cardmarketPricesRequests.has(game)) return cardmarketPricesRequests.get(game);
+  const request = fetch('./'+file, {cache:'no-cache'}).then(response => {
     if (!response.ok) throw new Error('Listino non disponibile');
     return response.json();
-  }).catch(error => {cardmarketPricesRequest = null; throw error;});
+  }).then(data => {
+    if (data.game !== game || !Array.isArray(data.entries)) throw new Error('Listino del gioco errato');
+    return data;
+  }).catch(error => {cardmarketPricesRequests.delete(game); throw error;});
+  cardmarketPricesRequests.set(game, request);
+  return request;
 }
 
 const emptyLibrary = () => ({ schemaVersion: 2, listOrder: 'newest-first', lists: [{ id: 'preferiti', name: 'Preferiti', favorites: [], notes: {} }], defaultListId: null });
@@ -201,7 +210,9 @@ function filterCards(cards, filters, favorites = []) {
   const query = normalize(filters.query || '').trim().split(/\s+/).filter(Boolean);
   const favoriteSet = favorites instanceof Set ? favorites : new Set(favorites);
   const selectedRarities = (filters.rarities ?? filters.rarity)?.map?.(value=>canonicalRarity(value,filters.game)) || canonicalRarity(filters.rarities ?? filters.rarity,filters.game);
-  const standardCodes = new Set(cards.filter(card => card.game === 'onepiece' && !card.isAlternative && matchesAny(selectedRarities,cardRarities(card)) && (card.game !== 'onepiece' || matchesAny(filters.sets ?? filters.set, (card.setIds || [card.setId]).map(set => `${card.game}:${set}`)))).map(cardArtworkKey));
+  // Playable cards keep their standard classification across sets. DON!! use
+  // artwork groups: a border finish can represent that artwork in its product.
+  const standardCodes = new Set(cards.filter(card => card.game === 'onepiece' && !card.isAlternative && matchesAny(selectedRarities,cardRarities(card)) && (card.category !== 'DON!!' || matchesAny(filters.sets ?? filters.set, (card.setIds || [card.setId]).map(set => `${card.game}:${set}`)))).map(cardArtworkKey));
   const result = cards.filter(card =>
     (filters.game === 'all' || card.game === filters.game) &&
     (!filters.illustrator || illustratorKey(card.illustrator) === illustratorKey(filters.illustrator)) &&
@@ -849,13 +860,13 @@ const shortDateLabel = (date, year = 'numeric') => printedDateLabel(date,true,ye
 async function renderCardmarketPrice(panel, references, language) {
   if (!panel) return;
   try {
-    const data = await loadCardmarketPrices();
+    const data = await loadCardmarketPrices(references[0]?.game || 'onepiece');
     if (!panel.isConnected) return;
     panel.innerHTML = references.map(reference => {
       const quote = cardmarketQuote(data, reference, reference.productId, language);
       const priceKind = {low:'min.',avg1:'media 1 g',avg7:'media 7 g',avg30:'media 30 g',avg:'media'}[quote.metric];
       const description = {trend:'Trend ufficiale aggregato del prodotto',low:'Prezzo minimo del prodotto (Trend non disponibile)',avg1:'Media di vendita di 1 giorno (Trend e minimo non disponibili)',avg7:'Media di vendita di 7 giorni (Trend e minimo non disponibili)',avg30:'Media di vendita di 30 giorni (Trend e minimo non disponibili)',avg:'Media di vendita generale (Trend e minimo non disponibili)'}[quote.metric] || (quote.matched ? 'Trend, minimo e medie non disponibili' : 'Cerca su CardMarket: stampa non ancora associata');
-      return `<span class="price-reference"><span>${esc(quote.price)}${priceKind ? ` <small class="price-kind">${priceKind}</small>` : ''}</span><a href="${esc(quote.url)}" target="_blank" rel="noopener noreferrer" aria-label="${quote.matched ? 'Apri' : 'Cerca'} su CardMarket: ${esc(reference.product?.name || reference.productId)} — ${esc(languageName(language))}" title="${esc(description)}; listino del ${esc(shortDateLabel(quote.date))}; offerte filtrate per lingua, spedizione esclusa">${icon('external')}</a></span>`;
+      return `<span class="price-reference"><span>${esc(quote.price)}${priceKind ? ` <small class="price-kind">${priceKind}</small>` : ''}</span><a href="${esc(quote.url)}" target="_blank" rel="noopener noreferrer" aria-label="${quote.matched ? 'Apri' : 'Cerca'} su CardMarket: ${esc(quote.sourceName || reference.product?.name || reference.productId)} — ${esc(languageName(language))}" title="${esc(description)}${quote.sourceName ? '; '+esc(quote.sourceName) : ''}; listino del ${esc(shortDateLabel(quote.date))}; offerte filtrate per lingua, spedizione esclusa">${icon('external')}</a></span>`;
     }).join('');
   } catch {
     if (panel.isConnected) panel.innerHTML = references.map(reference=>{ const quote=cardmarketQuote(null,reference,reference.productId,language); return `<span class="price-reference"><span>N.D.</span><a href="${esc(quote.url)}" target="_blank" rel="noopener noreferrer" aria-label="Cerca su CardMarket" title="Listino non disponibile">${icon('external')}</a></span>`; }).join('');

@@ -8,6 +8,7 @@ import '../public/review-notes.js';
 import {cleanupHostingVersions,readObservations} from './firebase.mjs';
 import {auditMappings,buildGuide,OP18_BINDINGS,EDITIONS,OP17_BINDINGS,OP17_EDITIONS,SET_MARKETS,curatedBindings,marketCode,marketEdition,languageReport} from './cardmarket.mjs';
 import {validatePlan} from './hosting.mjs';
+import {auditPokemonGuide} from './cardmarket-pokemon.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const site=path.join(root,'public');
 const prefix='globalThis.TCG_ART_ATLAS_CATALOG=';
@@ -18,6 +19,7 @@ async function check(){
   if(inventory)validatePlan(inventory);
   const changedImages=new Set(inventory?.changed.map(name=>name.slice(1)));
   const catalog=await readCatalog();const app=await readFile(path.join(site,'app.js'),'utf8');new Script(app,{filename:'app.js'});new Script(await readFile(path.join(site,'auth.js'),'utf8'),{filename:'auth.js'});
+  auditPokemonGuide(catalog,JSON.parse(await readFile(path.join(site,'cardmarket-pokemon-prices.json'),'utf8')));
   const ids=new Set(),images=new Set(['logos/pokemon_logo.webp','logos/onepiece_logo.webp','logos/tcg_art_atlas_logo.webp']);
   const sets=new Map(catalog.sets.map(s=>[s.game+':'+s.id,s]));assert.equal(sets.size,catalog.sets.length);
   const products=new Map(catalog.products.map(p=>[p.game+':'+p.id,p]));assert.equal(products.size,catalog.products.length);

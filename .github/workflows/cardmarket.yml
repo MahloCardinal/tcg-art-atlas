@@ -39,15 +39,15 @@ jobs:
         run: |
           npm run cardmarket:aggiorna
           npm run cardmarket:verifica
-          node --test scripts/cardmarket.test.mjs
+          node --test scripts/cardmarket.test.mjs scripts/cardmarket-pokemon.test.mjs
 
-      - name: Salva soltanto il listino aggiornato
+      - name: Salva soltanto i listini aggiornati
         run: |
-          if ! git diff --quiet -- public/cardmarket-prices.json; then
+          if ! git diff --quiet -- public/cardmarket-prices.json public/cardmarket-pokemon-prices.json; then
             git config user.name 'github-actions[bot]'
             git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-            git add -- public/cardmarket-prices.json
-            git commit -m 'Aggiorna il listino giornaliero CardMarket'
+            git add -- public/cardmarket-prices.json public/cardmarket-pokemon-prices.json
+            git commit -m 'Aggiorna i listini giornalieri CardMarket'
             git push origin HEAD:main
           fi
 

@@ -28,6 +28,18 @@ test('I prezzi preferiscono Trend e minimo, poi la media più recente, senza mes
   assert.equal(document.querySelector('.price-kind').textContent,'media 1 g');
   assert.match(document.querySelector('.price-reference').textContent,/0,02/);
   assert.match(document.querySelector('a').title,/Media di vendita di 1 giorno/);
+  entry.sourceName='ADV Expansion Pack';
+  await runInContext('renderCardmarketPrice',context)(document.querySelector('#price'),[{...card,productId:'OP18'}],'ja');
+  assert.match(document.querySelector('a').title,/ADV Expansion Pack/);assert.match(document.querySelector('a').getAttribute('aria-label'),/ADV Expansion Pack/);
+});
+
+test('Il filtro OP18 non promuove le alternative di Loki ad artwork standard',async()=>{
+  const {context}=fixture(),raw=(await readFile(new URL('../public/catalog.js',import.meta.url),'utf8')).trim(),catalog=JSON.parse(raw.slice('globalThis.TCG_ART_ATLAS_CATALOG='.length,-1));
+  const filter=runInContext('filterCards',context),cards=catalog.cards.filter(card=>card.game==='onepiece');
+  const standard=filter(cards,{game:'onepiece',art:'standard'}),standardIds=new Set(standard.map(card=>card.id));
+  const selected=filter(cards,{game:'onepiece',art:'standard',sets:['onepiece:OP18']});
+  assert.ok(standardIds.has('op-OP17-119'));assert.ok(selected.filter(card=>card.category!=='DON!!').every(card=>standardIds.has(card.id)));
+  for(const id of ['op-OP17-119_p2','op-TCG712889']){assert.ok(!selected.some(card=>card.id===id));assert.ok(filter(cards,{game:'onepiece',art:'alternative',sets:['onepiece:OP18']}).some(card=>card.id===id));}
 });
 
 test('Gli artwork DON!! restano separati anche nel catalogo standard e nei filtri espansione',async()=>{
