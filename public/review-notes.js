@@ -13,7 +13,7 @@
     const image=images.find(image=>image.language===payload.language && product.languages.includes(image.language));
     if (!image) throw new Error('Lingua non disponibile per questa versione.');
     const source=catalog.products?.find(product=>product.game===card.game && product.id===productId) || catalog.sets.find(set=>set.game===card.game && set.id===setId);
-    const imagePath=image.image.slice(image.image.indexOf('cards/'));
+    const imagePath=image.image.slice(image.image.indexOf('cards/')).split(/[?#]/)[0];
     const id=payload.id || crypto.randomUUID();
     if (!/^[a-f0-9]{8}-(?:[a-f0-9]{4}-){3}[a-f0-9]{12}$/i.test(id)) throw new Error('Identificatore della segnalazione non valido.');
     return {schemaVersion:2,id,cardId:card.id,versionKey:`${card.id}:${productId}`,game:card.game,code:card.code,name:card.name,setId,productId,variantLabel:source?.name || card.variantLabel || 'Standard',language:image.language,image:imagePath,text:payload.text.trim().replace(/\r\n/g,'\n')};

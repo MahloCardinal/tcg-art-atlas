@@ -1,5 +1,21 @@
 /* Disposizioni aggiuntive; preservare integralmente style.css dell’utente. */
 .app-loading { display: none; }
+html:not([data-view=home]) .home-page, html[data-view=home] .layout { display: none; }
+.home-page { position: relative; isolation: isolate; display: flex; align-items: center; min-height: calc(100svh - 128px); overflow: hidden; background: #161920; }
+html[data-view=home] .home-page::before { content: ''; position: absolute; inset: 0; z-index: -2; background: url('./home-background.webp') center right / cover no-repeat; }
+.home-page::after { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg,#161920f5 0%,#161920d9 32%,#16192038 76%),linear-gradient(0deg,#16192080,transparent 45%,#16192030); }
+.home-content { width: 100%; max-width: 1300px; margin: auto; padding: 80px 28px 96px; }
+.home-eyebrow { color: var(--accent); font-size: 12px; font-weight: 650; letter-spacing: .22em; text-transform: uppercase; margin-bottom: 24px; }
+.home-content h2 { font-size: clamp(42px,5.5vw,76px); line-height: 1.04; letter-spacing: -.055em; font-weight: 750; }
+.home-description { margin-top: 24px; color: #c4c9d4; font-size: 17px; line-height: 1.65; }
+.home-games { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 38px; }
+.home-game { display: flex; flex-direction: column; justify-content: space-between; gap: 20px; min-width: 185px; padding: 20px; border: 1px solid #ffffff30; border-radius: 12px; color: var(--text); text-decoration: none; background: #161920bf; }
+.home-game:hover { border-color: var(--accent); background: #20232de6; }
+.home-game img { width: 132px; height: 48px; object-fit: contain; }
+.home-game[data-home-game=onepiece] img { filter: brightness(0) invert(1); }
+.home-game>span { display: flex; justify-content: space-between; gap: 16px; font-size: 12px; color: #d3d8e2; }
+.home-game>span>span { color: var(--accent); }
+@media(max-width:700px) { .home-page { min-height: calc(100svh - 128px); } .home-page::after { background: linear-gradient(90deg,#161920ef,#161920a6),linear-gradient(0deg,#161920b3,transparent); } .home-content { padding: 56px 24px 64px; } .home-description { font-size: 15px; } .home-games { gap: 10px; margin-top: 30px; } .home-game { min-width: 0; flex: 1 1 135px; padding: 16px 12px; } .home-game img { width: 120px; max-width: 100%; height: 44px; } .home-game>span { font-size: 11px; gap: 8px; } }
 html[data-app-loading=true] .app-header,
 html[data-app-loading=true] .layout,
 html[data-app-loading=true] .site-footer { visibility: hidden; }

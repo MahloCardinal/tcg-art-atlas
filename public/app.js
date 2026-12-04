@@ -66,8 +66,28 @@ const defaultCatalogFilters = game => ({query:'',sets:[],categories:[],rarities:
 const defaultExpansionFilters = game => ({expansionQuery:'',expansionLanguage:game === 'onepiece' ? 'all' : 'en',expansionCategory:game === 'onepiece' ? 'all' : 'expansion'});
 function routeSelection(hash, currentGame = 'pokemon') {
   const [name, game, rawSet = ''] = String(hash || '').replace(/^#/, '').split('/');
-  const view = ({illustratore:'illustrator',illustratori:'illustrators',espansioni:'expansions',preferiti:'favorites'})[name] || 'catalog';
+  const view = !name || name === 'home' ? 'home' : ({illustratore:'illustrator',illustratori:'illustrators',espansioni:'expansions',preferiti:'favorites'})[name] || 'catalog';
   return {view, game:view !== 'illustrator' && ['pokemon','onepiece'].includes(game) ? game : currentGame, rawIllustrator:view === 'illustrator' ? game || '' : '', rawSet};
+}
+function preloadHomeImages(urls, {createImage = () => new Image(), connection = globalThis.navigator?.connection, concurrency = 2} = {}) {
+  let stopped = false, cursor = 0;
+  const pending = new Set(), queue = [...new Set(urls)];
+  const stop = () => { stopped = true; for (const image of pending) { image.onload = image.onerror = null; image.removeAttribute('src'); } pending.clear(); };
+  if (connection?.saveData || /(^|-)2g$/.test(connection?.effectiveType || '')) return stop;
+  function next() {
+    if (stopped || cursor >= queue.length) return;
+    const image = createImage(); pending.add(image);
+    image.decoding = 'async'; image.fetchPriority = 'low';
+    image.onload = image.onerror = () => { pending.delete(image); image.onload = image.onerror = null; next(); };
+    image.src = queue[cursor++];
+  }
+  for (let i = 0; i < Math.min(concurrency,queue.length); i++) next();
+  return stop;
+}
+function imageAssetURL(image, base, revision) {
+  const url = new URL(image.replace(/^\//,''),base);
+  if (revision) url.searchParams.set('v',String(revision));
+  return url.href;
 }
 function rememberViewFilters(memory, state) {
   if (state.view === 'illustrator') { memory.set(`illustrator:${illustratorKey(state.illustrator)}`, {artistGame:state.artistGame,artistCardQuery:state.artistCardQuery}); return; }
@@ -806,11 +826,14 @@ const initialRoute = routeSelection(location.hash);
 const state = { game: initialRoute.game, view: initialRoute.view, illustrator: '', artistGame: 'all', artistCardQuery: '', artistQuery: '', artistFilter: 'pokemon', ...defaultExpansionFilters(initialRoute.game), ...defaultCatalogFilters(initialRoute.game), size: window.matchMedia('(max-width: 700px)').matches ? 'small' : 'medium' };
 const viewFilterMemory = new Map();
 let catalog;
+let catalogRequest, catalogIdleTimer;
+let stopHomeImages = () => {}, homeImagesStarted = false, homeImagesTimer;
 let routeReady = false;
 let stopDetailImage = () => {};
 let stopGalleryImages = () => {}, stopVariantImages = () => {}, stopExpansionImages = () => {}, stopFullscreenImage = () => {};
 let collection = emptyLibrary();
 let libraryStore, libraryLoading = false;
+let pendingAccount;
 let activeListId = collection.lists[0].id;
 let pendingFavoriteId;
 let pendingListAction;
@@ -1112,7 +1135,7 @@ window.addEventListener('scroll', event => {
 }, true);
 function syncBackToTop() {
   const expansions = state.view === 'expansions';
-  backTop.hidden = state.view === 'illustrators' || window.scrollY < 240 || (expansions ? !$('#expansions-empty').hidden : !results.length || $('.catalog-toolbar').getBoundingClientRect().bottom > 0);
+  backTop.hidden = ['home','illustrators'].includes(state.view) || window.scrollY < 240 || (expansions ? !$('#expansions-empty').hidden : !results.length || $('.catalog-toolbar').getBoundingClientRect().bottom > 0);
   if (!backTop.hidden) positionBackTop();
 }
 window.addEventListener('scroll', syncBackToTop, { passive: true });
@@ -1172,11 +1195,11 @@ function renderExpansions() {
   syncBackToTop();
 }
 function navigate(view, game = state.game, setId) {
-  const route = `${view === 'expansions' ? 'espansioni' : view === 'illustrators' ? 'illustratori' : view === 'favorites' ? 'preferiti' : 'catalogo'}/${game}${setId ? '/' + encodeURIComponent(setId) : ''}`;
+  const route = view === 'home' ? 'home' : `${view === 'expansions' ? 'espansioni' : view === 'illustrators' ? 'illustratori' : view === 'favorites' ? 'preferiti' : 'catalogo'}/${game}${setId ? '/' + encodeURIComponent(setId) : ''}`;
   if (location.hash.slice(1) === route) readRoute(); else location.hash = route;
 }
 function readRoute() {
-  rememberViewFilters(viewFilterMemory, state);
+  if (routeReady) rememberViewFilters(viewFilterMemory, state);
   setMobileFiltersOpen(false);
   closeFilterPanels();
   $('#game-picker').open = false;
@@ -1186,6 +1209,8 @@ function readRoute() {
   const route = routeSelection(location.hash, state.game);
   state.view = route.view;
   state.game = route.game;
+  if (state.view === 'home') { delete document.documentElement.dataset.appLoading; render(); window.scrollTo({top:0}); return; }
+  if (!catalog) { document.documentElement.dataset.appLoading = 'true'; render(); requestCatalog(); return; }
   try { state.illustrator = state.view === 'illustrator' ? canonicalIllustrator(decodeURIComponent(route.rawIllustrator)) : ''; } catch { state.illustrator = ''; }
   let setId;
   try { setId = decodeURIComponent(route.rawSet); } catch { setId = ''; }
@@ -1212,15 +1237,23 @@ function tile(card) {
   return `<article class="card-tile" data-card-game="${card.game}"><div class="card-art"><button class="art-open" data-open-card="${esc(card.id)}" aria-label="Apri ${esc(card.name)} — ${esc(card.code)} — ${esc(card.variantLabel)}"><img data-src="${image.image}" alt="${esc(card.name)} — ${esc(card.variantLabel)}" width="${card.imageWidth}" height="${card.imageHeight}" decoding="async"/></button>${favoriteMarkup(card)}</div><div class="card-caption"><button class="card-name" data-open-card="${esc(card.id)}" title="${esc(card.name)}">${esc(card.name)}</button><p class="card-subtitle" title="${esc(subtitle)}">${esc(subtitle)}</p></div></article>`;
 }
 function render() {
+  const home = state.view === 'home';
+  document.documentElement.dataset.view = state.view;
+  $('#home-page').hidden = !home;
+  $('.layout').hidden = home;
+  $('.skip-link').href = home ? '#home-page' : '#gallery';
+  $('.skip-link').textContent = home ? 'Vai al contenuto' : 'Vai alle carte';
+  $('#home-link').href = '#home';
+  $('#home-link').setAttribute('aria-label', 'TCG Art Atlas — Homepage');
+  $$('[data-view]').forEach(button => { const active = button.dataset.view === state.view || (state.view === 'illustrator' && button.dataset.view === 'illustrators'); button.classList.toggle('active', active); if (active) button.setAttribute('aria-current','page'); else button.removeAttribute('aria-current'); });
+  if (home) { stopGalleryImages(); stopExpansionImages(); galleryObserver?.disconnect(); backTop.hidden = true; syncMobileFilters(); warmHomeImages(); return; }
+  clearTimeout(homeImagesTimer); stopHomeImages(); homeImagesStarted = false;
   if (!catalog) return;
   if (['expansions','illustrators'].includes(state.view)) { stopGalleryImages(); galleryObserver?.disconnect(); }
   if (state.view !== 'expansions') stopExpansionImages();
   const allFavorites = indexFavorites(catalog.cards, collection.lists.flatMap(list => list.favorites));
   favoriteIndex = state.view === 'favorites' ? indexFavorites(catalog.cards, activeList().favorites) : allFavorites;
   $$('[data-game]').forEach(button => { const active = button.dataset.game === state.game; button.classList.toggle('active', active); button.setAttribute('aria-pressed', active); });
-  $$('[data-view]').forEach(button => { const active = button.dataset.view === state.view || (state.view === 'illustrator' && button.dataset.view === 'illustrators'); button.classList.toggle('active', active); if (active) button.setAttribute('aria-current', 'page'); else button.removeAttribute('aria-current'); });
-  $('#home-link').href = `#catalogo/${state.game}`;
-  $('#home-link').setAttribute('aria-label', `TCG Art Atlas — Catalogo ${gameName(state.game)}`);
   $('#current-game-logo').src = new URL(`logos/${state.game}_logo.webp`, assetBase).href;
   $('#current-game-logo').alt = state.game === 'pokemon' ? 'Pokémon Trading Card Game' : 'One Piece Card Game';
   const expansions = state.view === 'expansions';
@@ -1516,7 +1549,7 @@ document.addEventListener('click', event => {
   if (button.dataset.imageLanguage) return selectPopupLanguage(button.dataset.imageLanguage);
   if (button.dataset.variant) return openCard(button.dataset.variant, 'variant', button.dataset.variantSet);
   if (button.dataset.openCard) return openCard(button.dataset.openCard);
-  if (button.dataset.game) return navigate(state.view === 'illustrator' ? 'catalog' : state.view, button.dataset.game);
+  if (button.dataset.game) return navigate(['home','illustrator'].includes(state.view) ? 'catalog' : state.view, button.dataset.game);
   if (button.dataset.illustratorGame) { state.artistFilter = button.dataset.illustratorGame; renderIllustrators(); return; }
   if (button.dataset.artistGame && state.artistGame !== button.dataset.artistGame) { state.artistGame = button.dataset.artistGame; renderCardResults(); return; }
   if (button.dataset.view) return navigate(button.dataset.view);
@@ -1578,7 +1611,8 @@ $('#expansion-languages').addEventListener('click', event => {
 $('#expansion-category').addEventListener('change', event => { state.expansionCategory = event.target.value; renderExpansions(); });
 $('#reset-expansion-filters').addEventListener('click', () => { if (!hasExpansionFilters(state)) return; Object.assign(state,defaultExpansionFilters(state.game)); renderExpansions(); });
 $('#search').addEventListener('input', event => { state.query = event.target.value; renderCardResults(); });
-$('#home-link').addEventListener('click', event => { event.preventDefault(); navigate('catalog'); });
+$('#home-link').addEventListener('click', event => { event.preventDefault(); navigate('home'); });
+$('.skip-link').addEventListener('click', event => { event.preventDefault(); const target = state.view === 'home' ? $('#home-page') : $('#gallery'); target.focus({preventScroll:true}); target.scrollIntoView({block:'start'}); });
 for (const [id, key] of [['art-filter', 'art'], ['sort', 'sort'], ['card-size', 'size']]) {
   document.getElementById(id).addEventListener('change', event => {
     if (state[key] === event.target.value) return;
@@ -1728,12 +1762,42 @@ window.addEventListener('storage', event => {
   catch { toast('Impossibile leggere la selezione aggiornata.'); }
 });
 window.addEventListener('tcg-account-changed', event => {
+  pendingAccount = event.detail;
   if (!libraryStore || libraryStore.scope?.uid === event.detail.uid) return;
   for (const id of ['favorite-dialog','list-name-dialog','clear-list-dialog','delete-list-dialog']) if ($('#'+id).open) $('#'+id).close();
   libraryStore.switchAccount(event.detail.uid,() => event.detail.connect(event.detail.uid));
 });
 window.addEventListener('online', () => libraryStore?.retry());
-window.addEventListener('hashchange', () => { if (catalog && location.hash !== '#gallery') readRoute(); });
+window.addEventListener('hashchange', () => { if (location.hash !== '#gallery') readRoute(); });
+function warmHomeImages() {
+  if (!catalog || homeImagesStarted || document.hidden) return;
+  homeImagesStarted = true;
+  homeImagesTimer = setTimeout(() => {
+    if (state.view !== 'home' || document.hidden) { homeImagesStarted = false; return; }
+    const urls = ['pokemon','onepiece'].map(game => visibleCardResults(filterCards(catalog.cards,{game,...defaultCatalogFilters(game)}),defaultCatalogFilters(game).art).slice(0,8).map(card => {
+      const versions = cardProductImages(card,cardDisplaySet(card,[],catalog.sets).id);
+      return (versions.find(v=>v.language===card.imageLanguage)||versions[0]).image;
+    }));
+    stopHomeImages = preloadHomeImages(Array.from({length:8},(_,i)=>urls.flatMap(game=>game[i] ? [game[i]] : [] )).flat());
+  },150);
+}
+function requestCatalog() {
+  clearTimeout(catalogIdleTimer);
+  if (catalogRequest) return catalogRequest;
+  const loaded = catalogData ? Promise.resolve(catalogData) : new Promise((resolve,reject) => {
+    const script = document.createElement('script'); script.src = new URL('catalog.js',assetBase).href; script.async = true;
+    script.fetchPriority = state.view === 'home' ? 'low' : 'high';
+    script.onload = () => { const data = globalThis.TCG_ART_ATLAS_CATALOG; delete globalThis.TCG_ART_ATLAS_CATALOG; script.remove(); data?.cards && data?.sets ? resolve(data) : reject(new Error('Catalogo non valido')); };
+    script.onerror = () => { script.remove(); reject(new Error('Catalogo non disponibile')); };
+    document.head.append(script);
+  });
+  catalogRequest = loaded.then(data => { catalogData = data; initialize(); return catalog; }).catch(error => {
+    catalogRequest = null;
+    if (state.view !== 'home') { delete document.documentElement.dataset.appLoading; $('#cards-page').hidden = false; $('#empty-state').hidden = false; $('#empty-state').innerHTML = '<p>Impossibile caricare il catalogo. <button class="secondary-button" data-view="catalog">Riprova</button></p>'; }
+    console.error(error);
+  });
+  return catalogRequest;
+}
 function initialize() {
   try {
     const displaySets = catalogData.sets.map(set => ({ ...set, name: formatSetName(set.name, set.game) }));
@@ -1743,8 +1807,8 @@ function initialize() {
     catalog = { ...catalogData, cards: catalogData.cards.map(card => ({
       ...card,
       setName: setLabels.get(`${card.game}:${card.setId}`),
-      image: new URL(card.image.replace(/^\//, ''), assetBase).href,
-      imageVersions: card.imageVersions?.map(version => ({ ...version, image: new URL(version.image.replace(/^\//, ''), assetBase).href })),
+      image: imageAssetURL(card.image,assetBase,card.imageRevision),
+      imageVersions: card.imageVersions?.map(version => ({ ...version, image: imageAssetURL(version.image,assetBase,card.imageRevision) })),
     })), sets: displaySets.map(set => ({ ...set, image: set.image ? new URL(set.image.replace(/^\//, ''), assetBase).href : '', symbol: set.symbol ? new URL(set.symbol, assetBase).href : '' })) };
     try { const saved = loadCollection(localStorage); collection = saved.collection; if (saved.needsMigration) persist(); }
     catch { toast('Preferiti non leggibili. Puoi ripristinare un backup.'); }
@@ -1758,6 +1822,7 @@ function initialize() {
       onStatus(message) { $('#library-status').textContent = message; $('#library-status').hidden = !message; },
     });
     libraryStore.switchAccount(null);
+    if (pendingAccount?.uid) libraryStore.switchAccount(pendingAccount.uid,() => pendingAccount.connect(pendingAccount.uid));
     readRoute();
     routeReady = true;
   } catch (error) {
@@ -1765,7 +1830,14 @@ function initialize() {
     $('#empty-state').innerHTML = '<p>Impossibile leggere il catalogo. Riapri index.html dalla cartella public di TCG Art Atlas.</p>'; console.error(error);
   } finally { delete document.documentElement.dataset.appLoading; }
 }
-initialize();
+if (catalogData) { initialize(); catalogRequest = Promise.resolve(catalog); }
+else {
+  readRoute();
+  if (state.view === 'home' && !navigator.connection?.saveData && !/(^|-)2g$/.test(navigator.connection?.effectiveType || '')) catalogIdleTimer = setTimeout(() => {
+    if (state.view === 'home') { if (window.requestIdleCallback) window.requestIdleCallback(requestCatalog,{timeout:1500}); else requestCatalog(); }
+  },1000);
+}
+for (const name of ['pointerover','focusin']) document.addEventListener(name,event => { if (event.target.closest('[data-home-game]')) requestCatalog(); });
 }
 
 if (typeof document !== 'undefined') {

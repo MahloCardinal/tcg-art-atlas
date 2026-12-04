@@ -61,7 +61,7 @@ img { max-width: 100%; }
 .app-header-inner, h1, h1 a { display: flex; align-items: center; }
 h1 { flex-shrink: 0; }
 h1 a { gap: 8px; color: inherit; text-decoration: none; }
-.site-logo { width: 120px; height: 64px; object-fit: contain; }
+.site-logo { width: 92px; height: 52px; object-fit: contain; }
 .game-picker { position: relative; flex-shrink: 0; }
 .game-picker summary { display: flex; align-items: stretch; cursor: pointer; list-style: none; background: 0 0; transition: background .18s; }
 .game-picker summary:hover, .game-picker[open] summary { background: #ffffff08; }
@@ -380,8 +380,8 @@ dialog::backdrop { background: #090b12cf; backdrop-filter: blur(4px); animation:
 @media (max-width:700px) {
   .app-header { height: 72px; }
   .app-header-inner { flex-wrap: nowrap; gap: 8px; padding: 7px 12px; }
-  .site-logo, h1 { height: 48px; }
-  .site-logo { width: 88px; }
+  .site-logo, h1 { height: 44px; }
+  .site-logo { width: 70px; }
   .game-picker { margin-left: 0; }
   .directory-filters { padding: 14px; }
   .directory-filter-fields .search-filter { flex-basis: 100%; }

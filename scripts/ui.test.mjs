@@ -11,6 +11,34 @@ function fixture(){
   return{context,document,api:runInContext('({markupNode,patchPopupContent,reconcileChildren,cardProductImages,cardDisplaySet,loadVisibleImages})',context)};
 }
 
+test('La home è la destinazione iniziale e i collegamenti diretti conservano gioco e sezione',()=>{
+  const {context}=fixture(),route=runInContext('routeSelection',context);
+  assert.equal(route('').view,'home');assert.equal(route('#home','onepiece').view,'home');assert.equal(route('#home','onepiece').game,'onepiece');
+  assert.equal(route('#catalogo/onepiece').view,'catalog');assert.equal(route('#catalogo/onepiece').game,'onepiece');
+  assert.equal(route('#espansioni/pokemon').view,'expansions');assert.equal(route('#illustratore/REND').rawIllustrator,'REND');
+});
+
+test('Il precaricamento della home è limitato, cancellabile e rispetta il risparmio dati',()=>{
+  const {context}=fixture(),preload=runInContext('preloadHomeImages',context),created=[];
+  const createImage=()=>{const image={removeAttribute(name){if(name==='src')this.cancelled=true;}};created.push(image);return image;};
+  const stop=preload(['a.webp','b.webp','a.webp','c.webp','d.webp'],{createImage,connection:{effectiveType:'4g'}});
+  assert.equal(created.length,2);assert.equal(created[0].fetchPriority,'low');created[0].onload();assert.equal(created.length,3);assert.equal(created[2].src,'c.webp');
+  stop();assert.equal(created.length,3);assert.equal(created[1].cancelled,true);assert.equal(created[2].cancelled,true);assert.equal(created[1].onload,null);
+  for(const connection of[{saveData:true},{effectiveType:'2g'},{effectiveType:'slow-2g'}])preload(['e.webp'],{connection,createImage:()=>{throw Error('Scaricamento non richiesto');}});
+});
+
+test('Una scansione aggiornata cambia cache senza cambiare ID e percorso della carta',async()=>{
+  const {context}=fixture(),url=runInContext('imageAssetURL',context);
+  assert.equal(url('cards/a.webp','https://example.test/'),'https://example.test/cards/a.webp');
+  assert.equal(url('cards/a.webp','https://example.test/','updated'),'https://example.test/cards/a.webp?v=updated');
+  const raw=(await readFile(new URL('../public/catalog.js',import.meta.url),'utf8')).trim(),catalog=JSON.parse(raw.slice('globalThis.TCG_ART_ATLAS_CATALOG='.length,-1)),card=catalog.cards.find(c=>c.id==='pk-cc_gym-series-three-028');
+  assert.equal(card.printedNumber,'028/132');assert.equal(card.image,'cards/pokemon/GYM_SERIES_THREE/028.webp');assert.ok(card.imageRevision);assert.match(card.imageSource,/714565/);
+  await import('../public/review-notes.js');
+  const rendered={...card,image:url(card.image,'https://example.test/',card.imageRevision)};
+  const note=globalThis.TCG_REVIEW_NOTES.createObservation({cards:[rendered],sets:catalog.sets,products:catalog.products},{cardId:card.id,setId:card.setId,productId:'cc_gym-series-three',language:'en',text:'Osservazione simulata',id:'11111111-1111-4111-8111-111111111111'});
+  assert.equal(note.image,card.image,'Le segnalazioni conservano il percorso canonico, senza parametri di cache');
+});
+
 test('I prezzi preferiscono Trend e minimo, poi la media più recente, senza mescolare stampe o lingue',async()=>{
   const {context,document}=fixture(),quote=runInContext('cardmarketQuote',context);
   const card={id:'chopper',game:'onepiece',code:'OP18-010'},entry={cardId:card.id,productId:'OP18',language:'ja',idProduct:926606,trend:10,low:9,avg1:8,avg7:7,avg30:6,avg:5};

@@ -20,7 +20,7 @@ async function check(){
   const changedImages=new Set(inventory?.changed.map(name=>name.slice(1)));
   const catalog=await readCatalog();const app=await readFile(path.join(site,'app.js'),'utf8');new Script(app,{filename:'app.js'});new Script(await readFile(path.join(site,'auth.js'),'utf8'),{filename:'auth.js'});
   auditPokemonGuide(catalog,JSON.parse(await readFile(path.join(site,'cardmarket-pokemon-prices.json'),'utf8')));
-  const ids=new Set(),images=new Set(['logos/pokemon_logo.webp','logos/onepiece_logo.webp','logos/tcg_art_atlas_logo.webp']);
+  const ids=new Set(),images=new Set(['logos/pokemon_logo.webp','logos/onepiece_logo.webp','logos/tcg_art_atlas_logo.webp','home-background.webp']);
   const sets=new Map(catalog.sets.map(s=>[s.game+':'+s.id,s]));assert.equal(sets.size,catalog.sets.length);
   const products=new Map(catalog.products.map(p=>[p.game+':'+p.id,p]));assert.equal(products.size,catalog.products.length);
   const obsolete=/\bbase[1-9]\d*\b/i;assert.ok(!obsolete.test(JSON.stringify(catalog)),'Identificatore espansione obsoleto nel catalogo');
