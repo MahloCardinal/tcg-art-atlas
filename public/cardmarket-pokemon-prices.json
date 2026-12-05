@@ -5,7 +5,7 @@
   "currency": "EUR",
   "metric": "trend-or-low-or-average",
   "createdAt": "2026-12-05T00:53:12+0100",
-  "catalogCreatedAt": "2026-12-04T12:40:37+0100",
+  "catalogCreatedAt": "2026-12-05T11:53:05+0100",
   "sources": {
     "products": "https://downloads.s3.cardmarket.com/productCatalog/productList/products_singles_6.json",
     "prices": "https://downloads.s3.cardmarket.com/productCatalog/priceGuide/price_guide_6.json"
