@@ -6,7 +6,7 @@ function cardmarketQuote(data, card, productId, language) {
   const marketLanguage = {en:1,ja:7}[language];
   const game = card.game === 'pokemon' ? 'Pokemon' : 'OnePiece';
   if (!Number.isInteger(entry?.idProduct) || entry.idProduct <= 0 || !marketLanguage) {
-    const search = card.game === 'pokemon' ? `${card.name} ${cardPrintCode(card).replace(/^#/,'')}` : card.code === 'DON!!' ? 'Don!! '+productId : card.code || card.name;
+    const search = card.game === 'pokemon' ? [card.name,String(cardExportCode(card) || '').split('/')[0]].filter(Boolean).join(' ') : card.code === 'DON!!' ? 'Don!! '+productId : card.code || card.name;
     return {price:'N.D.',hasTrend:false,metric:null,matched:false,date:data?.createdAt?.slice(0,10)||'',url:`https://www.cardmarket.com/en/${game}/Products/Search?searchString=${encodeURIComponent(search)}${marketLanguage ? '&language='+marketLanguage : ''}`};
   }
   const hasTrend = Number.isFinite(entry.trend) && entry.trend > 0;
@@ -54,7 +54,7 @@ const categoryNames = { LEADER: 'Leader', CHARACTER: 'Personaggio', EVENT: 'Even
 const onepieceRarityNames = { C: 'Common', UC: 'Uncommon', R: 'Rare', SR: 'Super Rare', SEC: 'Secret Rare', 'SP CARD': 'Special Card', TR: 'Treasure Rare', L: 'Leader' };
 const rarityOrders = {
   pokemon: ['Common', 'Uncommon', 'Rare', 'Holo Rare', 'Amazing Rare', 'Double Rare', 'Super Rare', 'Ultra Rare', 'Prism Rare', 'LEGEND', 'Shining Rare', 'Gold Star', 'Promo', 'Unknown'],
-  onepiece: ['C', 'UC', 'R', 'SR', 'SEC', 'SP CARD', 'TR', 'L', 'Promo (P)', 'DON!!'],
+  onepiece: ['C', 'UC', 'R', 'SR', 'SEC', 'SP CARD', 'TR', 'L', 'Promo (P)'],
 };
 const pokemonRarityAliases = {'Common (C)':'Common','Uncommon (U)':'Uncommon','Rare (R)':'Rare','Double Rare (RR)':'Double Rare','Super Rare (SR)':'Super Rare','Ultra Rare (UR)':'Ultra Rare','Unknow':'Unknown'};
 const onepieceRarityAliases = {P:'Promo (P)',PR:'Promo (P)',SP:'SP CARD'};
@@ -62,7 +62,7 @@ const canonicalRarity = (value, game) => {
   const name = (game === 'pokemon' ? pokemonRarityAliases[value] : onepieceRarityAliases[value]) || value;
   return game === 'pokemon' && typeof name === 'string' ? name.replace(/\s+\([^()]+\)$/, '') : name;
 };
-const cardRarities = card => [...new Set((card.rarities || [card.rarity]).map(value => canonicalRarity(value,card.game)))];
+const cardRarities = card => card.game === 'onepiece' && card.category === 'DON!!' ? [] : [...new Set((card.rarities || [card.rarity]).filter(Boolean).map(value => canonicalRarity(value,card.game)))];
 const traitColors = {Grass:'#8bd58b',Fire:'#ff9878',Water:'#82bfff',Lightning:'#ffe05a',Psychic:'#d9a1ec',Fighting:'#e8a17b',Darkness:'#b7a9d2',Metal:'#b9cbd5',Dragon:'#d8bd74',Fairy:'#f2accf',Colorless:'#e1e3e8',Trainer:'#b9c5de',Stadium:'#9ccdb2',Energy:'#e9d497',Extra:'#c7b9e9',Unknown:'#a6adbf',Red:'#ff8585',Green:'#88d59c',Blue:'#82bfff',Purple:'#c6a2f4',Black:'#b7bdc9',Yellow:'#ffe05a'};
 function orderedTraits(values, game) {
   const last = game === 'pokemon' ? ['Trainer','Stadium','Energy','Extra','Unknown'] : ['Unknown'];
@@ -290,6 +290,7 @@ function filterCards(cards, filters, favorites = []) {
   const standardCodes = filters.game !== 'pokemon' && filters.art === 'standard' ? new Set(cards.filter(card=>card.game === 'onepiece' && !card.isAlternative && matchesAny(selectedRarities,cardFilterData(card).rarities) && (card.category !== 'DON!!' || matchesAny(selectedSets,cardFilterData(card).sets))).map(cardArtworkKey)) : null;
   return orderedFilterCards(cards,filters).filter(card => {
     const data = cardFilterData(card);
+    if (card.game === 'onepiece' && card.category === 'DON!!' && !filters.onlyFavorites && !filters.illustrator && ![].concat(filters.categories || []).includes('DON!!')) return false;
     if (artist && !data.artists.includes(artist) || !matchesAny(filters.categories,[card.category]) || !matchesAny(selectedSets,data.sets) || !matchesAny(selectedRarities,data.rarities) || !matchesAny(filters.traits,data.traits) || filters.onlyFavorites && !favoriteSet.has(card.id)) return false;
     if (card.game !== 'pokemon' && filters.art && filters.art !== 'all' && card.isAlternative !== (filters.art === 'alternative') && !(filters.art === 'standard' && !standardCodes.has(cardArtworkKey(card)))) return false;
     if (!query.length) return true;
@@ -325,7 +326,7 @@ function visibleCardResults(cards, art = 'standard') {
     translations.get(signature).push(card);
   }
   for (const [signature,prints] of translations) {
-    if (prints.length < 2 || new Set(prints.map(card=>card.imageLanguage)).size !== prints.length) continue;
+    if (new Set(prints.map(card=>card.imageLanguage)).size < 2 || !prints.every(card=>card.imageVersions.some(image=>image.language===card.imageLanguage&&image.image===card.image))) continue;
     for (const card of prints) translationKeys.set(card.id,`translation:${signature}`);
   }
   const illustrations = new Map();
@@ -350,20 +351,22 @@ function cardProductImages(card, setId) {
 }
 function mergePopupLanguages(versions) {
   const signatures = new Map();
+  const signatureFor = version => JSON.stringify([version.game === 'onepiece' ? version.productId || version.setId : null,version.imageVersions.map(image=>`${image.language}:${image.image}`).sort()]);
   for (const version of versions) {
-    const signature = version.imageVersions.map(image=>`${image.language}:${image.image}`).sort().join('|');
+    const signature = signatureFor(version);
     if (!signatures.has(signature)) signatures.set(signature, []);
     signatures.get(signature).push(version);
   }
   const combined = [], handled = new Set();
   for (const version of versions) {
     if (handled.has(version)) continue;
-    const signature = version.imageVersions.map(image=>`${image.language}:${image.image}`).sort().join('|');
+    const signature = signatureFor(version);
     const peers = signatures.get(signature);
     const languages = new Set(peers.map(peer=>peer.imageLanguage));
     // Reciprocal scan pairs identify translations, not merely a shared illustration.
-    const exclusive = !versions.some(other=>!peers.includes(other) && version.imageVersions.some(image=>image.image===other.image));
-    const translations = languages.size > 1 && languages.size === peers.length && exclusive && new Set(peers.map(peer=>peer.id)).size === peers.length && peers.every(peer=>peer.imageVersions.some(image=>image.language===peer.imageLanguage && image.image===peer.image));
+    const exclusive = !versions.some(other=>(version.game !== 'onepiece' || other.productId === version.productId) && !peers.includes(other) && version.imageVersions.some(image=>image.image===other.image));
+    const uniquePrints = version.game === 'onepiece' || languages.size === peers.length && new Set(peers.map(peer=>peer.id)).size === peers.length;
+    const translations = languages.size > 1 && uniquePrints && exclusive && peers.every(peer=>peer.imageVersions.some(image=>image.language===peer.imageLanguage && image.image===peer.image));
     const prints = translations ? peers : [version];
     prints.forEach(print=>handled.add(print));
     const primary = prints.find(print=>print.imageLanguage==='en') || version;
@@ -503,6 +506,14 @@ function setPreviewTitle(set) {
 function setFullLabel(set) {
   if (prereleaseSetCode(set)) return setPreviewTitle(set);
   return set.game === 'onepiece' && /^(?:(?:OP|EB|PRB|ST|LD|SD)\d{2}(?:_PRE)?|P)$/.test(set.id) ? `[${set.id.replace('_PRE', ' PRE')}] ${set.name}` : set.name;
+}
+function donProvenanceLabel(card, setId, products) {
+  const product=card.productVersions?.find(p=>p.setId===setId)||card.productVersions?.[0];
+  const origin=products.find(p=>p.game===card.game&&p.id===(product?.productId||setId));
+  if (/^(?:OP|EB|PRB|ST|DP|LD|SD)\d{2}(?:_PRE)?$/.test(origin?.id||setId)) return (origin?.id||setId).replace('_PRE',' PRE');
+  const label=collectionProvenance(card,origin).replace(/^DON!!(?: Card)?[\s·:–—-]*/i,'');
+  const parts=[...label.matchAll(/\(([^()]*)\)/g)].map(match=>match[1]);
+  return parts.length>1 ? parts.slice(1).join(' · ') : label.replace(/^\((.*)\)$/,'$1') || origin?.name || setId;
 }
 function collectionProvenance(card, product) {
   if (card.game !== 'onepiece' || !product?.collection) return '';
@@ -1357,7 +1368,7 @@ function favoriteMarkup(card, detail = false) {
 function tile(card) {
   const images = cardProductImages(card, cardDisplaySet(card, state.sets, catalog.sets).id);
   const image = images.find(image => image.language === card.imageLanguage) || images[0];
-  const subtitle = [cardPrintCode(card), ...cardRarities(card).filter(rarity => rarity && rarity !== 'Unknown')].join(' · ');
+  const subtitle = card.category === 'DON!!' ? donProvenanceLabel(card,cardDisplaySet(card,state.sets,catalog.sets).id,catalog.products) : [cardPrintCode(card), ...cardRarities(card).filter(rarity => rarity && rarity !== 'Unknown')].join(' · ');
   return `<article class="card-tile" data-card-game="${card.game}"><div class="card-art"><button class="art-open" data-open-card="${esc(card.id)}" aria-label="Apri ${esc(card.name)} — ${esc(card.code)} — ${esc(card.variantLabel)}"><img data-src="${image.image}" alt="${esc(card.name)} — ${esc(card.variantLabel)}" width="${card.imageWidth}" height="${card.imageHeight}" decoding="async"/></button>${favoriteMarkup(card)}</div><div class="card-caption"><button class="card-name" data-open-card="${esc(card.id)}" title="${esc(card.name)}">${esc(card.name)}</button><p class="card-subtitle" title="${esc(subtitle)}">${esc(subtitle)}</p></div></article>`;
 }
 function syncHeaderGame() {
@@ -1621,7 +1632,7 @@ function openCard(id, mode = 'card', productSetId, preferredLanguage) {
     <div class="detail-art"><div class="detail-image-frame"><button class="detail-image-open" data-enlarge-image aria-label="Schermo intero: ${esc(card.name)}"><img id="detail-image" fetchpriority="high" decoding="async" data-src="${esc(image.image)}" width="${image.width || card.imageWidth}" height="${image.height || card.imageHeight}" alt="${esc(card.name)} — ${esc(card.code)} — ${esc(languageName(image.language))}"/></button><div class="detail-image-actions"><button class="detail-fullscreen" data-enlarge-image>${icon('expand')}Schermo intero</button><a class="detail-new-tab" data-image-tab href="${esc(image.image)}" target="_blank" rel="noopener">Immagine in una nuova scheda${icon('external')}</a></div></div><p class="detail-image-hint">Tocca l’immagine per ingrandirla</p></div>
     <div class="detail-info"><div class="detail-info-content">
       <header class="detail-heading">${favoriteMarkup(card, true)}<h2 id="detail-title">${esc(card.name)}</h2></header>
-      <dl class="detail-facts">${facts.map(([name, value, markup], index) => `<div><dt>${esc(name)}</dt><dd>${markup ? factValue(value) : esc(factValue(value))}</dd></div>${index === 0 ? `<div class="card-identity-row"><dt class="inline-facts"><span>${card.game === 'pokemon' ? 'Numero' : 'Codice'}</span><span>Rarità</span></dt><dd class="inline-facts"><span class="card-number">${esc(numbersLabel(card))}</span><span>${esc(factValue(cardRarities(card).join(' / ')))}</span></dd></div>` : ''}`).join('')}
+      <dl class="detail-facts">${facts.map(([name, value, markup], index) => `<div><dt>${esc(name)}</dt><dd>${markup ? factValue(value) : esc(factValue(value))}</dd></div>${index === 0 && card.category !== 'DON!!' ? `<div class="card-identity-row"><dt class="inline-facts"><span>${card.game === 'pokemon' ? 'Numero' : 'Codice'}</span><span>Rarità</span></dt><dd class="inline-facts"><span class="card-number">${esc(numbersLabel(card))}</span><span>${esc(factValue(cardRarities(card).join(' / ')))}</span></dd></div>` : ''}`).join('')}
         <div class="language-row"><dt>Lingua</dt><dd>${versions.length > 1 ? `<div class="language-switch" role="group" aria-label="Lingua della carta">${versions.map(version => `<button type="button" data-image-language="${esc(version.language)}" aria-pressed="${version.language === image.language}">${esc(languageName(version.language))}</button>`).join('')}</div>` : `<span>${esc(languageName(image.language))}</span>`}</dd></div>
         ${printTypes ? `<div class="print-types-row"><dt>Tipologie</dt><dd>${esc(printTypes)}</dd></div>` : ''}
         <div class="release-date-row"><dt>Uscita</dt><dd class="inline-facts release-date-values">${popupReleaseDateRows(displaySet,card).map(row => `<span>${row.region ? `<span class="region-code">${esc(row.region)}:</span> ` : ''}${row.date ? `<time datetime="${esc(row.date)}" title="${esc(dateLabel(row.date)+(card.releaseDateDayDefault ? " — giorno 1 convenzionale: la fonte indica solo il mese" : card.releaseDateSharedJapanese ? " — prima distribuzione giapponese" : ""))}">${shortDateLabel(row.date)}</time>` : 'N.D.'}</span>`).join('')}</dd></div>

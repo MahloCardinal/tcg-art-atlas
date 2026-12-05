@@ -11,17 +11,40 @@ import {POKEMON_MARKETS,pokemonBindings,pokemonNameKey,pokemonCardNameKey,pokemo
 
 const catalog=await loadCatalog();
 const guide=JSON.parse(await readFile(new URL('../public/cardmarket-pokemon-prices.json',import.meta.url),'utf8'));
+const quoteSource=await readFile(new URL('../public/app.js',import.meta.url),'utf8');
 const bindings=pokemonBindings(),byId=new Map(catalog.cards.map(card=>[card.id,card]));
 const products={version:1,createdAt:'2026-12-03T14:00:00+0100',products:bindings.map(binding=>({idProduct:binding.idProduct,idCategory:51,idExpansion:binding.idExpansion,name:binding.catalogName}))};
 
 test('174 prodotti inglesi e le provenienze giapponesi hanno associazioni esplicite',()=>{
-  const report=auditPokemonMappings(catalog,products);assert.equal(report.products,530);assert.equal(report.mapped,52991);
+  const report=auditPokemonMappings(catalog,products);assert.equal(report.products,530);assert.equal(report.mapped,53011);
   assert.equal(Object.values(POKEMON_MARKETS).filter(m=>m.editions.en).length,174);
   for(const [productId,count]of [['BASE_SET',102],['JUNGLE',64],['FOSSIL',62],['BASE_SET_2',130],['TEAM_ROCKET',83],['gym1',132],['gym2',132],['neo1',111],['neo2',75],['neo3',66],['neo4',113],['ecard1',165],['cc_aquapolis',186],['cc_skyridge',182],['cc_ex-ruby-sapphire',112]]){
     assert.equal(bindings.filter(b=>b.productId===productId&&b.language==='en').length,count,productId);
   }
-  assert.equal(auditPokemonGuide(catalog,guide).mapped,52991);assert.equal(bindings.filter(b=>b.language==='ja').length,33543);
+  assert.equal(auditPokemonGuide(catalog,guide).mapped,53011);assert.equal(bindings.filter(b=>b.language==='ja').length,33552);
 });
+
+test('Le promo verificate distinguono numero giapponese, timbro di Lega e STAFF',()=>{
+  const exact=(id,language)=>bindings.find(b=>b.cardId===id&&b.language===language);
+  for(const [id,language,product]of [
+    ['pk-cc_ex-team-magma-vs-team-aqua-96','ja',571021],
+    ['pk-cc_ex-hidden-legends-102','ja',571013],
+    ['pk-cc_black-white-104','ja',875551],
+    ['pk-cc_black-white-81-v-crosshatch-holo-play-pokemon-stamp','en',371575],
+    ['pk-cc_black-white-105-v-crosshatch-holo-play-pokemon-stamp','en',449593],
+    ['pk-cc_noble-victories-87-v-crosshatch-holo-play-pokemon-stamp','en',371589]
+  ])assert.equal(exact(id,language)?.idProduct,product,id);
+  assert.equal(exact('pk-cc_noble-victories-11-v-crosshatch-holo-staff-regional-championships-stamp','en'),undefined);
+});
+
+test('La ricerca di riserva Pokémon usa il numeratore, senza denominatore',()=>{
+  const context=createContext({Intl,URL});new Script(quoteSource).runInContext(context);
+  const quote=runInContext('cardmarketQuote',context)({entries:[]},{game:'pokemon',id:'heracross',name:'Heracross',number:'11',printedNumber:'11/90'},'und','en');
+  assert.equal(new URL(quote.url).searchParams.get('searchString'),'Heracross 11');
+  const rows=pokemonMissing({cards:[{id:'heracross',name:'Heracross',number:'11',printedNumber:'11/90',image:'card.webp',imageLanguage:'en'}]},{entries:[]},{demo:{unlisted:[{cardId:'heracross',language:'en',reason:'Da verificare'}]}});
+  assert.equal(new URL(rows[0].search).searchParams.get('searchString'),'Heracross 11');
+});
+
 
 test('Promo, prodotti speciali e mazzi conservano formato, numerazione e finiture verificati',()=>{
   const ids=['cc_stellar-crown','cc_surging-sparks','cc_prismatic-evolutions','cc_journey-together','cc_destined-rivals','cc_black-bolt','cc_white-flare','cc_mega-evolution-base-set','cc_phantasmal-flames','cc_ascended-heroes','cc_perfect-order','cc_chaos-rising','cc_pitch-black','cc_30th-celebration','cc_delta-reign','cc_wizards-black-star-promos','cc_southern-islands','lc','cc_best-of-game','cc_nintendo-black-star-promos','cc_poke-card-creator-pack','cc_dp-black-star-promos','cc_dp-trainer-kit-lucario','cc_dp-trainer-kit-manaphy','cc_pokemon-rumble','cc_hgss-black-star-promos','cc_hs-trainer-kit-gyarados','cc_hs-trainer-kit-raichu','cc_bw-black-star-promos','cc_bw-trainer-kit-excadrill','cc_bw-trainer-kit-zoroark',...Array.from({length:9},(_,i)=>'cc_pop-series-'+(i+1))];
@@ -325,7 +348,7 @@ test('Il frontend conserva prezzi separati per gioco, espansione e lingua anche 
   assert.deepEqual(Array.from(popup.find(v=>v.productId==='BASE_SET').imageVersions,v=>v.language),['en','ja']);
   for(const productId of ['BASE_SET_2','lc'])assert.deepEqual(Array.from(popup.find(v=>v.productId===productId).imageVersions,v=>v.language),['en']);
   assert.equal(quote({...guide,game:'onepiece'},base,'BASE_SET','en').matched,false);
-  const search=new URL(quote(null,base,'BASE_SET','ja').url);assert.equal(search.searchParams.get('searchString'),'Alakazam 1/102');
+  const search=new URL(quote(null,base,'BASE_SET','ja').url);assert.equal(search.searchParams.get('searchString'),'Alakazam 1');
 });
 
 test('La cache scarica un solo listino per gioco, rifiuta giochi errati e permette di riprovare dopo un errore',async()=>{

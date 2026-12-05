@@ -68049,7 +68049,7 @@
     },
     "imageSet": "MA",
     "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1542",
-    "checkedAt": "2026-12-04",
+    "checkedAt": "2026-12-05",
     "bindings": [
       {
         "cardId": "pk-cc_ex-team-magma-vs-team-aqua-1",
@@ -71152,19 +71152,27 @@
           "artDistance": 6,
           "comparison": "Scansione originale CM confrontata con quella locale: illustrazione, numero e stampa; i timbri inglesi sono stati controllati separatamente."
         }
-      }
-    ],
-    "unlisted": [
+      },
       {
         "cardId": "pk-cc_ex-team-magma-vs-team-aqua-96",
+        "idProduct": 571021,
+        "number": "96",
+        "catalogName": "Absol [Quick Attack | Feint Attack]",
+        "image": "cards/pokemon/ADV_PROMOS_JP/034_JAP.webp",
+        "printing": "product",
         "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          571021,
-          571022
-        ]
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4350",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ADV-P/571021/571021.jpg",
+          "artDistance": 16,
+          "comparison": "Confronto manuale della scansione originale CM con illustrazione, testo, cornice e simbolo/numero stampato. Per le promo inglesi verificato il timbro Play! Pokémon: non assegnare questa quotazione alle versioni STAFF, prerelease o senza timbro."
+        },
+        "idExpansion": 4350,
+        "sourceName": "ADV Promos",
+        "marketNumber": "034"
       }
     ],
+    "unlisted": [],
     "japaneseSources": [
       {
         "idExpansion": 5869,
@@ -71203,7 +71211,7 @@
     },
     "imageSet": "HL",
     "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1543",
-    "checkedAt": "2026-12-04",
+    "checkedAt": "2026-12-05",
     "bindings": [
       {
         "cardId": "pk-cc_ex-hidden-legends-1",
@@ -74576,6 +74584,24 @@
           "marketName": "Rocket's Celebi [Dark Provide | Poison Powder]",
           "reason": "Stessa scansione già associata o scheda esplicita della provenienza CardMarket."
         }
+      },
+      {
+        "cardId": "pk-cc_ex-hidden-legends-102",
+        "idProduct": 571013,
+        "number": "102",
+        "catalogName": "Groudon [Mud Shot | Earthquake]",
+        "image": "cards/pokemon/ADV_PROMOS_JP/026_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4350",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ADV-P/571013/571013.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto manuale della scansione originale CM con illustrazione, testo, cornice e simbolo/numero stampato. Per le promo inglesi verificato il timbro Play! Pokémon: non assegnare questa quotazione alle versioni STAFF, prerelease o senza timbro."
+        },
+        "idExpansion": 4350,
+        "sourceName": "ADV Promos",
+        "marketNumber": "026"
       }
     ],
     "unlisted": [
@@ -74583,15 +74609,6 @@
         "cardId": "pk-cc_ex-hidden-legends-9-v-non-holo-national-championships-stamp",
         "language": "en",
         "reason": "Variante speciale locale (National Championships stamp): il prodotto con questa stampa non è ancora confermato nella fonte CM; non utilizzare il prezzo della carta normale."
-      },
-      {
-        "cardId": "pk-cc_ex-hidden-legends-102",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          571013,
-          571014
-        ]
       }
     ],
     "japaneseSources": [

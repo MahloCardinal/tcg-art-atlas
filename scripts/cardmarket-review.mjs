@@ -23,7 +23,7 @@ export function pokemonMissing(catalog,guide,markets=POKEMON_MARKETS){
   for(const entry of guide.entries)if(!PRICE_FIELDS.some(k=>Number.isFinite(entry[k])&&entry[k]>0))rows.push({...entry,status:'no_price',reason:'Prodotto verificato; il listino ufficiale non contiene Trend, minimo o medie positivi.'});
   return rows.map(row=>{
     const card=cards.get(row.cardId),view=views(card).find(v=>v.language===row.language);
-    const query=new URL('https://www.cardmarket.com/en/Pokemon/Products/Search');query.searchParams.set('searchString',row.language==='ja'?card.name:card.name+' '+String(card.printedNumber||card.number||''));query.searchParams.set('language',row.language==='ja'?'7':'1');
+    const query=new URL('https://www.cardmarket.com/en/Pokemon/Products/Search');query.searchParams.set('searchString',row.language==='ja'?card.name:[card.name,String(card.printedNumber||card.number||'').split('/')[0]].filter(Boolean).join(' '));query.searchParams.set('language',row.language==='ja'?'7':'1');
     return{...row,game:'pokemon',name:card.name,code:card.printedNumber||card.number||'',variantLabel:card.variantLabel||'',image:view.image,search:query.href};
   });
 }

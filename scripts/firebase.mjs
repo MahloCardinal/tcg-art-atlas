@@ -29,7 +29,7 @@ export async function firebaseClient(urlPrefix,apiVersion='v1'){
   let globalModules;
   try{globalModules=execFileSync(process.platform==='win32'?'npm.cmd':'npm',['root','--global'],{encoding:'utf8',shell:process.platform==='win32',stdio:['ignore','pipe','pipe']}).trim();}
   catch{throw new Error('Serve Firebase CLI 15.36.0: npm install --global firebase-tools@15.36.0');}
-  const cli=path.join(globalModules,'firebase-tools');
+  const cli=process.env.TCG_FIREBASE_TOOLS_MODULE || path.join(globalModules,'firebase-tools');
   let auth,requireAuth,Client;
   try{
     auth=require(path.join(cli,'lib/auth.js'));

@@ -23415,11 +23415,6 @@
     ],
     "unlisted": [
       {
-        "cardId": "op-OP06-003_p3",
-        "language": "en",
-        "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP06."
-      },
-      {
         "cardId": "op-OP06-016_p1",
         "language": "en",
         "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP06."
@@ -54700,6 +54695,414 @@
         "en",
         799227,
         2
+      ],
+      [
+        "op-don-prb01-uta-gold",
+        "en",
+        799530,
+        null
+      ],
+      [
+        "op-don-prb01-uta-gold",
+        "ja",
+        781262,
+        null
+      ],
+      [
+        "op-don-prb01-sakazuki-gold",
+        "en",
+        799455,
+        null
+      ],
+      [
+        "op-don-prb01-sakazuki-gold",
+        "ja",
+        781258,
+        null
+      ],
+      [
+        "op-don-prb01-ivankov-gold",
+        "en",
+        799479,
+        null
+      ],
+      [
+        "op-don-prb01-ivankov-gold",
+        "ja",
+        781226,
+        null
+      ],
+      [
+        "op-don-prb01-oden-gold",
+        "en",
+        799509,
+        null
+      ],
+      [
+        "op-don-prb01-oden-gold",
+        "ja",
+        781260,
+        null
+      ],
+      [
+        "op-don-prb01-katakuri-gold",
+        "en",
+        799485,
+        null
+      ],
+      [
+        "op-don-prb01-katakuri-gold",
+        "ja",
+        781230,
+        null
+      ],
+      [
+        "op-don-prb01-magellan-gold",
+        "en",
+        799503,
+        null
+      ],
+      [
+        "op-don-prb01-magellan-gold",
+        "ja",
+        781240,
+        null
+      ],
+      [
+        "op-don-prb01-rebecca-gold",
+        "en",
+        799518,
+        null
+      ],
+      [
+        "op-don-prb01-rebecca-gold",
+        "ja",
+        781250,
+        null
+      ],
+      [
+        "op-don-prb01-kaido-gold",
+        "en",
+        799482,
+        null
+      ],
+      [
+        "op-don-prb01-kaido-gold",
+        "ja",
+        781228,
+        null
+      ],
+      [
+        "op-don-prb01-crocodile-gold",
+        "en",
+        799464,
+        null
+      ],
+      [
+        "op-don-prb01-crocodile-gold",
+        "ja",
+        781216,
+        null
+      ],
+      [
+        "op-don-prb01-vivi-gold",
+        "en",
+        799533,
+        null
+      ],
+      [
+        "op-don-prb01-vivi-gold",
+        "ja",
+        781264,
+        null
+      ],
+      [
+        "op-don-prb01-king-gold",
+        "en",
+        799491,
+        null
+      ],
+      [
+        "op-don-prb01-king-gold",
+        "ja",
+        781232,
+        null
+      ],
+      [
+        "op-don-prb01-eustass_captain_kid-gold",
+        "en",
+        799488,
+        null
+      ],
+      [
+        "op-don-prb01-eustass_captain_kid-gold",
+        "ja",
+        781212,
+        null
+      ],
+      [
+        "op-don-prb01-rob_lucci-gold",
+        "en",
+        799497,
+        null
+      ],
+      [
+        "op-don-prb01-rob_lucci-gold",
+        "ja",
+        781236,
+        null
+      ],
+      [
+        "op-don-prb01-trafalgar_law-gold",
+        "en",
+        799494,
+        null
+      ],
+      [
+        "op-don-prb01-trafalgar_law-gold",
+        "ja",
+        781234,
+        null
+      ],
+      [
+        "op-don-prb01-yamato-gold",
+        "en",
+        799540,
+        null
+      ],
+      [
+        "op-don-prb01-yamato-gold",
+        "ja",
+        781268,
+        null
+      ],
+      [
+        "op-don-prb01-sabo-gold",
+        "en",
+        799527,
+        null
+      ],
+      [
+        "op-don-prb01-sabo-gold",
+        "ja",
+        781256,
+        null
+      ],
+      [
+        "op-don-prb01-gecko_moria-gold",
+        "en",
+        799506,
+        null
+      ],
+      [
+        "op-don-prb01-gecko_moria-gold",
+        "ja",
+        781244,
+        null
+      ],
+      [
+        "op-don-prb01-perona-gold",
+        "en",
+        799512,
+        null
+      ],
+      [
+        "op-don-prb01-perona-gold",
+        "ja",
+        781246,
+        null
+      ],
+      [
+        "op-don-prb01-iceberg-gold",
+        "en",
+        799476,
+        null
+      ],
+      [
+        "op-don-prb01-iceberg-gold",
+        "ja",
+        781224,
+        null
+      ],
+      [
+        "op-don-prb01-hody_jones-gold",
+        "en",
+        799473,
+        null
+      ],
+      [
+        "op-don-prb01-hody_jones-gold",
+        "ja",
+        781222,
+        null
+      ],
+      [
+        "op-don-prb01-rosinante-gold",
+        "en",
+        799524,
+        null
+      ],
+      [
+        "op-don-prb01-rosinante-gold",
+        "ja",
+        781254,
+        null
+      ],
+      [
+        "op-don-prb01-zoro-gold",
+        "en",
+        799543,
+        null
+      ],
+      [
+        "op-don-prb01-zoro-gold",
+        "ja",
+        781270,
+        null
+      ],
+      [
+        "op-don-prb01-donquixote_doflamingo-gold",
+        "en",
+        799467,
+        null
+      ],
+      [
+        "op-don-prb01-donquixote_doflamingo-gold",
+        "ja",
+        781218,
+        null
+      ],
+      [
+        "op-don-prb01-queen-gold",
+        "en",
+        799515,
+        null
+      ],
+      [
+        "op-don-prb01-queen-gold",
+        "ja",
+        781248,
+        null
+      ],
+      [
+        "op-don-prb01-reiju-gold",
+        "en",
+        799521,
+        null
+      ],
+      [
+        "op-don-prb01-reiju-gold",
+        "ja",
+        781252,
+        null
+      ],
+      [
+        "op-don-prb01-enel-gold",
+        "en",
+        799470,
+        null
+      ],
+      [
+        "op-don-prb01-enel-gold",
+        "ja",
+        781220,
+        null
+      ],
+      [
+        "op-don-prb01-luffy-gold",
+        "en",
+        799500,
+        null
+      ],
+      [
+        "op-don-prb01-luffy-gold",
+        "ja",
+        781238,
+        null
+      ],
+      [
+        "op-don-prb01-big_mom-gold",
+        "en",
+        799458,
+        null
+      ],
+      [
+        "op-don-prb01-big_mom-gold",
+        "ja",
+        781242,
+        null
+      ],
+      [
+        "op-don-prb01-whitebeard-gold",
+        "en",
+        799537,
+        null
+      ],
+      [
+        "op-don-prb01-whitebeard-gold",
+        "ja",
+        781266,
+        null
+      ],
+      [
+        "op-don-prb01-ace-gold",
+        "en",
+        799452,
+        null
+      ],
+      [
+        "op-don-prb01-ace-gold",
+        "ja",
+        781214,
+        null
+      ],
+      [
+        "op-OP06-003_p3",
+        "en",
+        799352,
+        3
+      ],
+      [
+        "op-complete-en-OP06-003_p2",
+        "ja",
+        781128,
+        null
+      ],
+      [
+        "op-complete-ja-OP06-003_p1",
+        "en",
+        799351,
+        2
+      ],
+      [
+        "op-OP06-003_p3",
+        "ja",
+        781129,
+        2
+      ],
+      [
+        "op-TCG593483",
+        "ja",
+        781129,
+        2
+      ],
+      [
+        "op-complete-ja-OP06-003_p2",
+        "en",
+        799352,
+        3
+      ],
+      [
+        "op-complete-en-OP05-117_p2",
+        "ja",
+        781124,
+        null
+      ],
+      [
+        "op-complete-ja-OP05-117_p1",
+        "en",
+        799343,
+        2
       ]
     ],
     "unlisted": [
@@ -55073,9 +55476,10 @@
         "cardIds": [
           "op-OP05-117",
           "op-complete-ja-OP05-117_p1",
-          "op-complete-ja-OP05-117_p2"
+          "op-complete-ja-OP05-117_p2",
+          "op-complete-en-OP05-117_p2"
         ],
-        "reason": "Scansioni/anteprime della stessa illustrazione e finitura, confrontate con l’immagine originale CardMarket nella stessa edizione e lingua. Gli ID locali vengono conservati."
+        "reason": "Stessa stampa con traduzioni EN/JA confrontate visivamente: illustrazione, cornice e codice coincidenti; ID sorgente conservati."
       },
       "781126": {
         "cardIds": [
@@ -55094,9 +55498,18 @@
       "781128": {
         "cardIds": [
           "op-OP06-003",
-          "op-complete-ja-OP06-003_p1"
+          "op-complete-ja-OP06-003_p1",
+          "op-complete-en-OP06-003_p2"
         ],
-        "reason": "Stessa stampa base/foil rappresentata anche da una ristampa o scheda sorgente del catalogo; conservati gli ID locali."
+        "reason": "Stessa stampa e finitura nelle schede sorgente conservate; traduzioni verificate tramite immagine, bordo, codice e provenienza."
+      },
+      "781129": {
+        "cardIds": [
+          "op-complete-ja-OP06-003_p2",
+          "op-OP06-003_p3",
+          "op-TCG593483"
+        ],
+        "reason": "Stessa stampa e finitura nelle schede sorgente conservate; traduzioni verificate tramite immagine, bordo, codice e provenienza."
       },
       "781130": {
         "cardIds": [
@@ -55913,9 +56326,10 @@
       "799343": {
         "cardIds": [
           "op-OP05-117",
-          "op-complete-en-OP05-117_p2"
+          "op-complete-en-OP05-117_p2",
+          "op-complete-ja-OP05-117_p1"
         ],
-        "reason": "Scansioni/anteprime della stessa illustrazione e finitura, confrontate con l’immagine originale CardMarket nella stessa edizione e lingua. Gli ID locali vengono conservati."
+        "reason": "Stessa stampa con traduzioni EN/JA confrontate visivamente: illustrazione, cornice e codice coincidenti; ID sorgente conservati."
       },
       "799347": {
         "cardIds": [
@@ -55944,6 +56358,21 @@
           "op-complete-ja-OP05-119_r2"
         ],
         "reason": "Stessa stampa base/foil rappresentata anche da una ristampa o scheda sorgente del catalogo; conservati gli ID locali."
+      },
+      "799351": {
+        "cardIds": [
+          "op-complete-en-OP06-003_p2",
+          "op-complete-ja-OP06-003_p1"
+        ],
+        "reason": "Stessa stampa e finitura nelle schede sorgente conservate; traduzioni verificate tramite immagine, bordo, codice e provenienza."
+      },
+      "799352": {
+        "cardIds": [
+          "op-TCG593483",
+          "op-OP06-003_p3",
+          "op-complete-ja-OP06-003_p2"
+        ],
+        "reason": "Stessa stampa e finitura nelle schede sorgente conservate; traduzioni verificate tramite immagine, bordo, codice e provenienza."
       },
       "799354": {
         "cardIds": [
@@ -56343,7 +56772,307 @@
       "Le anteprime Otama V2/V4 sono incoerenti: distinguere la ristampa normale V1 e il foil V2 dalle illustrazioni alternative. Le versioni non confermate restano in unlisted.",
       "OP04-036: la pagina https://www.cardmarket.com/it/OnePiece/Cards/Donquixote-Family-OP04-036/Versions mostra Textured Foil sulla V.3 inglese (799275) e V.2 giapponese (781076). Verifica visiva nel browser il 2026-12-01; le scansioni con/senza stella condividono il prodotto textured, non la V.1 normale.",
       "Riscontro primario ID/versione OP04-036: la pagina CM The-Best/Donquixote-Family-OP04-036-V3 visualizza Textured Foil e usa https://product-images.s3.cardmarket.com/1621/PRB01/799275/799275.jpg. L’indice esterno classificava erroneamente 799275 come V.2 e 818032 come V.3: non affidarsi al suo numero V senza verifica della pagina originale.",
-      "Verifica delle scansioni originali CardMarket: https://product-images.s3.cardmarket.com/1621/ (immagini pubbliche servite con Referer https://www.cardmarket.com/it/OnePiece/). Le miniature Holotrends possono essere assegnate all’ID sbagliato e i numeri V possono essere obsoleti. Per l’identità della stampa usare sempre ID CM, edizione, lingua, bordo e illustrazione; null nel quarto campo indica un numero V non confermato sulla pagina originale, non un abbinamento di prezzo mancante."
+      "Verifica delle scansioni originali CardMarket: https://product-images.s3.cardmarket.com/1621/ (immagini pubbliche servite con Referer https://www.cardmarket.com/it/OnePiece/). Le miniature Holotrends possono essere assegnate all’ID sbagliato e i numeri V possono essere obsoleti. Per l’identità della stampa usare sempre ID CM, edizione, lingua, bordo e illustrazione; null nel quarto campo indica un numero V non confermato sulla pagina originale, non un abbinamento di prezzo mancante.",
+      {
+        "cardIds": [
+          "op-don-prb01-uta-gold"
+        ],
+        "reason": "Bordo oro confrontato con scansioni originali CM inglesi e giapponesi e immagine TCGPlayer 586181. Normale/foil con bordo nero non aggiunte come varianti.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/PRB01/799530/799530.jpg",
+          "https://product-images.s3.cardmarket.com/1621/PRB01-JP/781262/781262.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-prb01-sakazuki-gold"
+        ],
+        "reason": "Bordo oro confrontato con scansioni originali CM inglesi e giapponesi e immagine TCGPlayer 586188. Normale/foil con bordo nero non aggiunte come varianti.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/PRB01/799455/799455.jpg",
+          "https://product-images.s3.cardmarket.com/1621/PRB01-JP/781258/781258.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-prb01-ivankov-gold"
+        ],
+        "reason": "Bordo oro confrontato con scansioni originali CM inglesi e giapponesi e immagine TCGPlayer 586191. Normale/foil con bordo nero non aggiunte come varianti.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/PRB01/799479/799479.jpg",
+          "https://product-images.s3.cardmarket.com/1621/PRB01-JP/781226/781226.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-prb01-oden-gold"
+        ],
+        "reason": "Bordo oro confrontato con scansioni originali CM inglesi e giapponesi e immagine TCGPlayer 586202. Normale/foil con bordo nero non aggiunte come varianti.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/PRB01/799509/799509.jpg",
+          "https://product-images.s3.cardmarket.com/1621/PRB01-JP/781260/781260.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-prb01-katakuri-gold"
+        ],
+        "reason": "Bordo oro confrontato con scansioni originali CM inglesi e giapponesi e immagine TCGPlayer 586481. Normale/foil con bordo nero non aggiunte come varianti.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/PRB01/799485/799485.jpg",
+          "https://product-images.s3.cardmarket.com/1621/PRB01-JP/781230/781230.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-prb01-magellan-gold"
+        ],
+        "reason": "Bordo oro confrontato con scansioni originali CM inglesi e giapponesi e immagine TCGPlayer 586482. Normale/foil con bordo nero non aggiunte come varianti.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/PRB01/799503/799503.jpg",
+          "https://product-images.s3.cardmarket.com/1621/PRB01-JP/781240/781240.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-prb01-rebecca-gold"
+        ],
+        "reason": "Bordo oro confrontato con scansioni originali CM inglesi e giapponesi e immagine TCGPlayer 586550. Normale/foil con bordo nero non aggiunte come varianti.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/PRB01/799518/799518.jpg",
+          "https://product-images.s3.cardmarket.com/1621/PRB01-JP/781250/781250.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-prb01-kaido-gold"
+        ],
+        "reason": "Bordo oro confrontato con scansioni originali CM inglesi e giapponesi e immagine TCGPlayer 586552. Normale/foil con bordo nero non aggiunte come varianti.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/PRB01/799482/799482.jpg",
+          "https://product-images.s3.cardmarket.com/1621/PRB01-JP/781228/781228.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-prb01-crocodile-gold"
+        ],
+        "reason": "Bordo oro confrontato con scansioni originali CM inglesi e giapponesi e immagine TCGPlayer 586553. Normale/foil con bordo nero non aggiunte come varianti.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/PRB01/799464/799464.jpg",
+          "https://product-images.s3.cardmarket.com/1621/PRB01-JP/781216/781216.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-prb01-vivi-gold"
+        ],
+        "reason": "Bordo oro confrontato con scansioni originali CM inglesi e giapponesi e immagine TCGPlayer 586554. Normale/foil con bordo nero non aggiunte come varianti.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/PRB01/799533/799533.jpg",
+          "https://product-images.s3.cardmarket.com/1621/PRB01-JP/781264/781264.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-prb01-king-gold"
+        ],
+        "reason": "Bordo oro confrontato con scansioni originali CM inglesi e giapponesi e immagine TCGPlayer 586556. Normale/foil con bordo nero non aggiunte come varianti.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/PRB01/799491/799491.jpg",
+          "https://product-images.s3.cardmarket.com/1621/PRB01-JP/781232/781232.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-prb01-eustass_captain_kid-gold"
+        ],
+        "reason": "Bordo oro confrontato con scansioni originali CM inglesi e giapponesi e immagine TCGPlayer 586557. Normale/foil con bordo nero non aggiunte come varianti.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/PRB01/799488/799488.jpg",
+          "https://product-images.s3.cardmarket.com/1621/PRB01-JP/781212/781212.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-prb01-rob_lucci-gold"
+        ],
+        "reason": "Bordo oro confrontato con scansioni originali CM inglesi e giapponesi e immagine TCGPlayer 586558. Normale/foil con bordo nero non aggiunte come varianti.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/PRB01/799497/799497.jpg",
+          "https://product-images.s3.cardmarket.com/1621/PRB01-JP/781236/781236.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-prb01-trafalgar_law-gold"
+        ],
+        "reason": "Bordo oro confrontato con scansioni originali CM inglesi e giapponesi e immagine TCGPlayer 586723. Normale/foil con bordo nero non aggiunte come varianti.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/PRB01/799494/799494.jpg",
+          "https://product-images.s3.cardmarket.com/1621/PRB01-JP/781234/781234.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-prb01-yamato-gold"
+        ],
+        "reason": "Bordo oro confrontato con scansioni originali CM inglesi e giapponesi e immagine TCGPlayer 586810. Normale/foil con bordo nero non aggiunte come varianti.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/PRB01/799540/799540.jpg",
+          "https://product-images.s3.cardmarket.com/1621/PRB01-JP/781268/781268.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-prb01-sabo-gold"
+        ],
+        "reason": "Bordo oro confrontato con scansioni originali CM inglesi e giapponesi e immagine TCGPlayer 586884. Normale/foil con bordo nero non aggiunte come varianti.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/PRB01/799527/799527.jpg",
+          "https://product-images.s3.cardmarket.com/1621/PRB01-JP/781256/781256.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-prb01-gecko_moria-gold"
+        ],
+        "reason": "Bordo oro confrontato con scansioni originali CM inglesi e giapponesi e immagine TCGPlayer 586885. Normale/foil con bordo nero non aggiunte come varianti.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/PRB01/799506/799506.jpg",
+          "https://product-images.s3.cardmarket.com/1621/PRB01-JP/781244/781244.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-prb01-perona-gold"
+        ],
+        "reason": "Bordo oro confrontato con scansioni originali CM inglesi e giapponesi e immagine TCGPlayer 586886. Normale/foil con bordo nero non aggiunte come varianti.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/PRB01/799512/799512.jpg",
+          "https://product-images.s3.cardmarket.com/1621/PRB01-JP/781246/781246.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-prb01-iceberg-gold"
+        ],
+        "reason": "Bordo oro confrontato con scansioni originali CM inglesi e giapponesi e immagine TCGPlayer 586887. Normale/foil con bordo nero non aggiunte come varianti.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/PRB01/799476/799476.jpg",
+          "https://product-images.s3.cardmarket.com/1621/PRB01-JP/781224/781224.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-prb01-hody_jones-gold"
+        ],
+        "reason": "Bordo oro confrontato con scansioni originali CM inglesi e giapponesi e immagine TCGPlayer 586888. Normale/foil con bordo nero non aggiunte come varianti.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/PRB01/799473/799473.jpg",
+          "https://product-images.s3.cardmarket.com/1621/PRB01-JP/781222/781222.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-prb01-rosinante-gold"
+        ],
+        "reason": "Bordo oro confrontato con scansioni originali CM inglesi e giapponesi e immagine TCGPlayer 587191. Normale/foil con bordo nero non aggiunte come varianti.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/PRB01/799524/799524.jpg",
+          "https://product-images.s3.cardmarket.com/1621/PRB01-JP/781254/781254.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-prb01-zoro-gold"
+        ],
+        "reason": "Bordo oro confrontato con scansioni originali CM inglesi e giapponesi e immagine TCGPlayer 587192. Normale/foil con bordo nero non aggiunte come varianti.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/PRB01/799543/799543.jpg",
+          "https://product-images.s3.cardmarket.com/1621/PRB01-JP/781270/781270.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-prb01-donquixote_doflamingo-gold"
+        ],
+        "reason": "Bordo oro confrontato con scansioni originali CM inglesi e giapponesi e immagine TCGPlayer 587237. Normale/foil con bordo nero non aggiunte come varianti.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/PRB01/799467/799467.jpg",
+          "https://product-images.s3.cardmarket.com/1621/PRB01-JP/781218/781218.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-prb01-queen-gold"
+        ],
+        "reason": "Bordo oro confrontato con scansioni originali CM inglesi e giapponesi e immagine TCGPlayer 587399. Normale/foil con bordo nero non aggiunte come varianti.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/PRB01/799515/799515.jpg",
+          "https://product-images.s3.cardmarket.com/1621/PRB01-JP/781248/781248.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-prb01-reiju-gold"
+        ],
+        "reason": "Bordo oro confrontato con scansioni originali CM inglesi e giapponesi e immagine TCGPlayer 587573. Normale/foil con bordo nero non aggiunte come varianti.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/PRB01/799521/799521.jpg",
+          "https://product-images.s3.cardmarket.com/1621/PRB01-JP/781252/781252.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-prb01-enel-gold"
+        ],
+        "reason": "Bordo oro confrontato con scansioni originali CM inglesi e giapponesi e immagine TCGPlayer 587705. Normale/foil con bordo nero non aggiunte come varianti.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/PRB01/799470/799470.jpg",
+          "https://product-images.s3.cardmarket.com/1621/PRB01-JP/781220/781220.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-prb01-luffy-gold"
+        ],
+        "reason": "Bordo oro confrontato con scansioni originali CM inglesi e giapponesi e immagine TCGPlayer 587706. Normale/foil con bordo nero non aggiunte come varianti.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/PRB01/799500/799500.jpg",
+          "https://product-images.s3.cardmarket.com/1621/PRB01-JP/781238/781238.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-prb01-big_mom-gold"
+        ],
+        "reason": "Bordo oro confrontato con scansioni originali CM inglesi e giapponesi e immagine TCGPlayer 587954. Normale/foil con bordo nero non aggiunte come varianti.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/PRB01/799458/799458.jpg",
+          "https://product-images.s3.cardmarket.com/1621/PRB01-JP/781242/781242.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-prb01-whitebeard-gold"
+        ],
+        "reason": "Bordo oro confrontato con scansioni originali CM inglesi e giapponesi e immagine TCGPlayer 587955. Normale/foil con bordo nero non aggiunte come varianti.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/PRB01/799537/799537.jpg",
+          "https://product-images.s3.cardmarket.com/1621/PRB01-JP/781266/781266.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-prb01-ace-gold"
+        ],
+        "reason": "Bordo oro confrontato con scansioni originali CM inglesi e giapponesi e immagine TCGPlayer 587957. Normale/foil con bordo nero non aggiunte come varianti.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/PRB01/799452/799452.jpg",
+          "https://product-images.s3.cardmarket.com/1621/PRB01-JP/781214/781214.jpg"
+        ]
+      }
     ],
     "imageSets": {
       "en": "PRB01",
@@ -60981,6 +61710,420 @@
         "ja",
         838936,
         null
+      ],
+      [
+        "op-don-prb02-marco-gold",
+        "en",
+        852262,
+        null
+      ],
+      [
+        "op-don-prb02-marco-gold",
+        "ja",
+        838645,
+        null
+      ],
+      [
+        "op-don-prb02-bonney-gold",
+        "en",
+        852223,
+        null
+      ],
+      [
+        "op-don-prb02-bonney-gold",
+        "ja",
+        838606,
+        null
+      ],
+      [
+        "op-don-prb02-dragon-gold",
+        "en",
+        852214,
+        null
+      ],
+      [
+        "op-don-prb02-dragon-gold",
+        "ja",
+        838597,
+        null
+      ],
+      [
+        "op-don-prb02-boa_hancock-gold",
+        "en",
+        852220,
+        null
+      ],
+      [
+        "op-don-prb02-boa_hancock-gold",
+        "ja",
+        838603,
+        null
+      ],
+      [
+        "op-don-prb02-gear5_luffy-gold",
+        "en",
+        852271,
+        null
+      ],
+      [
+        "op-don-prb02-gear5_luffy-gold",
+        "ja",
+        838654,
+        null
+      ],
+      [
+        "op-don-prb02-rob_lucci-gold",
+        "en",
+        852259,
+        null
+      ],
+      [
+        "op-don-prb02-rob_lucci-gold",
+        "ja",
+        838642,
+        null
+      ],
+      [
+        "op-don-prb02-hannyabal-gold",
+        "en",
+        852241,
+        null
+      ],
+      [
+        "op-don-prb02-hannyabal-gold",
+        "ja",
+        838624,
+        null
+      ],
+      [
+        "op-don-prb02-shanks-gold",
+        "en",
+        852280,
+        null
+      ],
+      [
+        "op-don-prb02-shanks-gold",
+        "ja",
+        838663,
+        null
+      ],
+      [
+        "op-don-prb02-teach-gold",
+        "en",
+        852217,
+        null
+      ],
+      [
+        "op-don-prb02-teach-gold",
+        "ja",
+        838600,
+        null
+      ],
+      [
+        "op-don-prb02-koby-gold",
+        "en",
+        852250,
+        null
+      ],
+      [
+        "op-don-prb02-koby-gold",
+        "ja",
+        838633,
+        null
+      ],
+      [
+        "op-don-prb02-buggy-gold",
+        "en",
+        852226,
+        null
+      ],
+      [
+        "op-don-prb02-buggy-gold",
+        "ja",
+        838609,
+        null
+      ],
+      [
+        "op-don-prb02-smoker-gold",
+        "en",
+        852286,
+        null
+      ],
+      [
+        "op-don-prb02-smoker-gold",
+        "ja",
+        838669,
+        null
+      ],
+      [
+        "op-don-prb02-jinbe-gold",
+        "en",
+        852244,
+        null
+      ],
+      [
+        "op-don-prb02-jinbe-gold",
+        "ja",
+        838627,
+        null
+      ],
+      [
+        "op-don-prb02-yamato-gold",
+        "en",
+        852301,
+        null
+      ],
+      [
+        "op-don-prb02-yamato-gold",
+        "ja",
+        838684,
+        null
+      ],
+      [
+        "op-don-prb02-carrot-gold",
+        "en",
+        852232,
+        null
+      ],
+      [
+        "op-don-prb02-carrot-gold",
+        "ja",
+        838612,
+        null
+      ],
+      [
+        "op-don-prb02-pudding-gold",
+        "en",
+        852274,
+        null
+      ],
+      [
+        "op-don-prb02-pudding-gold",
+        "ja",
+        838657,
+        null
+      ],
+      [
+        "op-don-prb02-vegapunk-gold",
+        "en",
+        852298,
+        null
+      ],
+      [
+        "op-don-prb02-vegapunk-gold",
+        "ja",
+        838681,
+        null
+      ],
+      [
+        "op-don-prb02-lim-gold",
+        "en",
+        852256,
+        null
+      ],
+      [
+        "op-don-prb02-lim-gold",
+        "ja",
+        838639,
+        null
+      ],
+      [
+        "op-don-prb02-caesar_clown-gold",
+        "en",
+        852229,
+        null
+      ],
+      [
+        "op-don-prb02-caesar_clown-gold",
+        "ja",
+        838615,
+        null
+      ],
+      [
+        "op-don-prb02-foxy-gold",
+        "en",
+        852238,
+        null
+      ],
+      [
+        "op-don-prb02-foxy-gold",
+        "ja",
+        838621,
+        null
+      ],
+      [
+        "op-don-prb02-shirahoshi-gold",
+        "en",
+        852283,
+        null
+      ],
+      [
+        "op-don-prb02-shirahoshi-gold",
+        "ja",
+        838666,
+        null
+      ],
+      [
+        "op-don-prb02-sugar-gold",
+        "en",
+        852292,
+        null
+      ],
+      [
+        "op-don-prb02-sugar-gold",
+        "ja",
+        838675,
+        null
+      ],
+      [
+        "op-don-prb02-kalgara-gold",
+        "en",
+        852247,
+        null
+      ],
+      [
+        "op-don-prb02-kalgara-gold",
+        "ja",
+        838628,
+        null
+      ],
+      [
+        "op-don-prb02-kyros-gold",
+        "en",
+        852253,
+        null
+      ],
+      [
+        "op-don-prb02-kyros-gold",
+        "ja",
+        838636,
+        null
+      ],
+      [
+        "op-don-prb02-gear_4_luffy-gold",
+        "en",
+        852289,
+        null
+      ],
+      [
+        "op-don-prb02-gear_4_luffy-gold",
+        "ja",
+        838672,
+        null
+      ],
+      [
+        "op-don-prb02-nami-gold",
+        "en",
+        852265,
+        null
+      ],
+      [
+        "op-don-prb02-nami-gold",
+        "ja",
+        838648,
+        null
+      ],
+      [
+        "op-don-prb02-usopp-gold",
+        "en",
+        852295,
+        null
+      ],
+      [
+        "op-don-prb02-usopp-gold",
+        "ja",
+        838678,
+        null
+      ],
+      [
+        "op-don-prb02-chopper-gold",
+        "en",
+        852235,
+        null
+      ],
+      [
+        "op-don-prb02-chopper-gold",
+        "ja",
+        838618,
+        null
+      ],
+      [
+        "op-don-prb02-sanji-gold",
+        "en",
+        852277,
+        null
+      ],
+      [
+        "op-don-prb02-sanji-gold",
+        "ja",
+        838660,
+        null
+      ],
+      [
+        "op-don-prb02-robin-gold",
+        "en",
+        852268,
+        null
+      ],
+      [
+        "op-don-prb02-robin-gold",
+        "ja",
+        838651,
+        null
+      ],
+      [
+        "op-complete-en-PRB02-016",
+        "ja",
+        839484,
+        null
+      ],
+      [
+        "op-complete-ja-PRB02-016",
+        "en",
+        852551,
+        null
+      ],
+      [
+        "op-complete-en-PRB02-017",
+        "ja",
+        839486,
+        null
+      ],
+      [
+        "op-complete-ja-PRB02-017",
+        "en",
+        852553,
+        null
+      ],
+      [
+        "op-complete-ja-OP04-077_p1",
+        "en",
+        852340,
+        null
+      ],
+      [
+        "op-complete-en-OP04-077_r1",
+        "ja",
+        838726,
+        null
+      ],
+      [
+        "op-complete-en-ST01-011_p4",
+        "ja",
+        839489,
+        null
+      ],
+      [
+        "op-complete-ja-OP05-077_p1",
+        "en",
+        852355,
+        null
+      ],
+      [
+        "op-complete-en-OP05-077_r1",
+        "ja",
+        838799,
+        null
       ]
     ],
     "unlisted": [],
@@ -61012,6 +62155,13 @@
           "op-TCG656022"
         ],
         "reason": "Scansioni/anteprime della stessa illustrazione e finitura, confrontate con l’immagine originale CardMarket nella stessa edizione e lingua. Gli ID locali vengono conservati."
+      },
+      "838726": {
+        "cardIds": [
+          "op-complete-ja-OP04-077_p1",
+          "op-complete-en-OP04-077_r1"
+        ],
+        "reason": "Stessa stampa con traduzioni EN/JA confrontate visivamente: illustrazione, cornice e codice coincidenti; ID sorgente conservati."
       },
       "838729": {
         "cardIds": [
@@ -61048,6 +62198,13 @@
           "op-complete-ja-OP05-052_p1"
         ],
         "reason": "Scansioni/anteprime della stessa illustrazione e finitura, confrontate con l’immagine originale CardMarket nella stessa edizione e lingua. Gli ID locali vengono conservati."
+      },
+      "838799": {
+        "cardIds": [
+          "op-complete-ja-OP05-077_p1",
+          "op-complete-en-OP05-077_r1"
+        ],
+        "reason": "Stessa stampa con traduzioni EN/JA confrontate visivamente: illustrazione, cornice e codice coincidenti; ID sorgente conservati."
       },
       "838804": {
         "cardIds": [
@@ -61326,12 +62483,26 @@
         ],
         "reason": "Stessa stampa base/foil rappresentata anche da una ristampa o scheda sorgente del catalogo; conservati gli ID locali."
       },
+      "839484": {
+        "cardIds": [
+          "op-complete-ja-PRB02-016",
+          "op-complete-en-PRB02-016"
+        ],
+        "reason": "Stessa stampa e finitura nelle schede sorgente conservate; traduzioni verificate tramite immagine, bordo, codice e provenienza."
+      },
       "839485": {
         "cardIds": [
           "op-complete-en-PRB02-016_p1",
           "op-complete-ja-PRB02-016_p1"
         ],
         "reason": "Stessa stampa base/foil rappresentata anche da una ristampa o scheda sorgente del catalogo; conservati gli ID locali."
+      },
+      "839486": {
+        "cardIds": [
+          "op-complete-ja-PRB02-017",
+          "op-complete-en-PRB02-017"
+        ],
+        "reason": "Stessa stampa e finitura nelle schede sorgente conservate; traduzioni verificate tramite immagine, bordo, codice e provenienza."
       },
       "839487": {
         "cardIds": [
@@ -61343,9 +62514,10 @@
       "839489": {
         "cardIds": [
           "op-complete-en-ST01-011_r1",
-          "op-complete-ja-ST01-011_r2"
+          "op-complete-ja-ST01-011_r2",
+          "op-complete-en-ST01-011_p4"
         ],
-        "reason": "Scansioni/anteprime della stessa illustrazione e finitura, confrontate con l’immagine originale CardMarket nella stessa edizione e lingua. Gli ID locali vengono conservati."
+        "reason": "Stessa stampa con traduzioni EN/JA confrontate visivamente: illustrazione, cornice e codice coincidenti; ID sorgente conservati."
       },
       "839492": {
         "cardIds": [
@@ -61556,6 +62728,13 @@
         ],
         "reason": "Scansioni/anteprime della stessa illustrazione e finitura, confrontate con l’immagine originale CardMarket nella stessa edizione e lingua. Gli ID locali vengono conservati."
       },
+      "852340": {
+        "cardIds": [
+          "op-complete-en-OP04-077_r1",
+          "op-complete-ja-OP04-077_p1"
+        ],
+        "reason": "Stessa stampa con traduzioni EN/JA confrontate visivamente: illustrazione, cornice e codice coincidenti; ID sorgente conservati."
+      },
       "852343": {
         "cardIds": [
           "op-complete-en-OP04-096_p1",
@@ -61590,6 +62769,13 @@
           "op-complete-ja-OP05-052_p1"
         ],
         "reason": "Scansioni/anteprime della stessa illustrazione e finitura, confrontate con l’immagine originale CardMarket nella stessa edizione e lingua. Gli ID locali vengono conservati."
+      },
+      "852355": {
+        "cardIds": [
+          "op-complete-en-OP05-077_r1",
+          "op-complete-ja-OP05-077_p1"
+        ],
+        "reason": "Stessa stampa con traduzioni EN/JA confrontate visivamente: illustrazione, cornice e codice coincidenti; ID sorgente conservati."
       },
       "852358": {
         "cardIds": [
@@ -61870,12 +63056,26 @@
         ],
         "reason": "Stessa stampa base/foil rappresentata anche da una ristampa o scheda sorgente del catalogo; conservati gli ID locali."
       },
+      "852551": {
+        "cardIds": [
+          "op-complete-en-PRB02-016",
+          "op-complete-ja-PRB02-016"
+        ],
+        "reason": "Stessa stampa e finitura nelle schede sorgente conservate; traduzioni verificate tramite immagine, bordo, codice e provenienza."
+      },
       "852552": {
         "cardIds": [
           "op-complete-en-PRB02-016_p1",
           "op-complete-ja-PRB02-016_p1"
         ],
         "reason": "Stessa stampa base/foil rappresentata anche da una ristampa o scheda sorgente del catalogo; conservati gli ID locali."
+      },
+      "852553": {
+        "cardIds": [
+          "op-complete-en-PRB02-017",
+          "op-complete-ja-PRB02-017"
+        ],
+        "reason": "Stessa stampa e finitura nelle schede sorgente conservate; traduzioni verificate tramite immagine, bordo, codice e provenienza."
       },
       "852554": {
         "cardIds": [
@@ -61890,7 +63090,7 @@
           "op-complete-en-ST01-011_r1",
           "op-complete-ja-ST01-011_r2"
         ],
-        "reason": "Scansioni/anteprime della stessa illustrazione e finitura, confrontate con l’immagine originale CardMarket nella stessa edizione e lingua. Gli ID locali vengono conservati."
+        "reason": "Stessa stampa con traduzioni EN/JA confrontate visivamente: illustrazione, cornice e codice coincidenti; ID sorgente conservati."
       },
       "852559": {
         "cardIds": [
@@ -61995,7 +63195,307 @@
     "verificationNotes": [
       "Associazioni fissate per codice, prodotto, lingua e tipo di stampa; il refresh giornaliero non riassegna gli ID.",
       "Le anteprime esterne possono confondere normale, foil, full art e alternate art. Non usare il prezzo o l’ordine numerico degli ID per scegliere una versione.",
-      "Verifica delle scansioni originali CardMarket: https://product-images.s3.cardmarket.com/1621/ (immagini pubbliche servite con Referer https://www.cardmarket.com/it/OnePiece/). Le miniature Holotrends possono essere assegnate all’ID sbagliato e i numeri V possono essere obsoleti. Per l’identità della stampa usare sempre ID CM, edizione, lingua, bordo e illustrazione; null nel quarto campo indica un numero V non confermato sulla pagina originale, non un abbinamento di prezzo mancante."
+      "Verifica delle scansioni originali CardMarket: https://product-images.s3.cardmarket.com/1621/ (immagini pubbliche servite con Referer https://www.cardmarket.com/it/OnePiece/). Le miniature Holotrends possono essere assegnate all’ID sbagliato e i numeri V possono essere obsoleti. Per l’identità della stampa usare sempre ID CM, edizione, lingua, bordo e illustrazione; null nel quarto campo indica un numero V non confermato sulla pagina originale, non un abbinamento di prezzo mancante.",
+      {
+        "cardIds": [
+          "op-don-prb02-marco-gold"
+        ],
+        "reason": "Bordo oro confrontato con scansioni originali CM inglesi e giapponesi e immagine TCGPlayer 655111. Normale/foil con bordo nero non aggiunte come varianti.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/PRB02/852262/852262.jpg",
+          "https://product-images.s3.cardmarket.com/1621/PRB02-JP/838645/838645.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-prb02-bonney-gold"
+        ],
+        "reason": "Bordo oro confrontato con scansioni originali CM inglesi e giapponesi e immagine TCGPlayer 655112. Normale/foil con bordo nero non aggiunte come varianti.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/PRB02/852223/852223.jpg",
+          "https://product-images.s3.cardmarket.com/1621/PRB02-JP/838606/838606.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-prb02-dragon-gold"
+        ],
+        "reason": "Bordo oro confrontato con scansioni originali CM inglesi e giapponesi e immagine TCGPlayer 655115. Normale/foil con bordo nero non aggiunte come varianti.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/PRB02/852214/852214.jpg",
+          "https://product-images.s3.cardmarket.com/1621/PRB02-JP/838597/838597.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-prb02-boa_hancock-gold"
+        ],
+        "reason": "Bordo oro confrontato con scansioni originali CM inglesi e giapponesi e immagine TCGPlayer 655116. Normale/foil con bordo nero non aggiunte come varianti.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/PRB02/852220/852220.jpg",
+          "https://product-images.s3.cardmarket.com/1621/PRB02-JP/838603/838603.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-prb02-gear5_luffy-gold"
+        ],
+        "reason": "Bordo oro confrontato con scansioni originali CM inglesi e giapponesi e immagine TCGPlayer 655118. Normale/foil con bordo nero non aggiunte come varianti.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/PRB02/852271/852271.jpg",
+          "https://product-images.s3.cardmarket.com/1621/PRB02-JP/838654/838654.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-prb02-rob_lucci-gold"
+        ],
+        "reason": "Bordo oro confrontato con scansioni originali CM inglesi e giapponesi e immagine TCGPlayer 655121. Normale/foil con bordo nero non aggiunte come varianti.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/PRB02/852259/852259.jpg",
+          "https://product-images.s3.cardmarket.com/1621/PRB02-JP/838642/838642.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-prb02-hannyabal-gold"
+        ],
+        "reason": "Bordo oro confrontato con scansioni originali CM inglesi e giapponesi e immagine TCGPlayer 655123. Normale/foil con bordo nero non aggiunte come varianti.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/PRB02/852241/852241.jpg",
+          "https://product-images.s3.cardmarket.com/1621/PRB02-JP/838624/838624.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-prb02-shanks-gold"
+        ],
+        "reason": "Bordo oro confrontato con scansioni originali CM inglesi e giapponesi e immagine TCGPlayer 655124. Normale/foil con bordo nero non aggiunte come varianti.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/PRB02/852280/852280.jpg",
+          "https://product-images.s3.cardmarket.com/1621/PRB02-JP/838663/838663.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-prb02-teach-gold"
+        ],
+        "reason": "Bordo oro confrontato con scansioni originali CM inglesi e giapponesi e immagine TCGPlayer 655126. Normale/foil con bordo nero non aggiunte come varianti.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/PRB02/852217/852217.jpg",
+          "https://product-images.s3.cardmarket.com/1621/PRB02-JP/838600/838600.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-prb02-koby-gold"
+        ],
+        "reason": "Bordo oro confrontato con scansioni originali CM inglesi e giapponesi e immagine TCGPlayer 655129. Normale/foil con bordo nero non aggiunte come varianti.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/PRB02/852250/852250.jpg",
+          "https://product-images.s3.cardmarket.com/1621/PRB02-JP/838633/838633.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-prb02-buggy-gold"
+        ],
+        "reason": "Bordo oro confrontato con scansioni originali CM inglesi e giapponesi e immagine TCGPlayer 655131. Normale/foil con bordo nero non aggiunte come varianti.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/PRB02/852226/852226.jpg",
+          "https://product-images.s3.cardmarket.com/1621/PRB02-JP/838609/838609.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-prb02-smoker-gold"
+        ],
+        "reason": "Bordo oro confrontato con scansioni originali CM inglesi e giapponesi e immagine TCGPlayer 655132. Normale/foil con bordo nero non aggiunte come varianti.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/PRB02/852286/852286.jpg",
+          "https://product-images.s3.cardmarket.com/1621/PRB02-JP/838669/838669.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-prb02-jinbe-gold"
+        ],
+        "reason": "Bordo oro confrontato con scansioni originali CM inglesi e giapponesi e immagine TCGPlayer 655134. Normale/foil con bordo nero non aggiunte come varianti.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/PRB02/852244/852244.jpg",
+          "https://product-images.s3.cardmarket.com/1621/PRB02-JP/838627/838627.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-prb02-yamato-gold"
+        ],
+        "reason": "Bordo oro confrontato con scansioni originali CM inglesi e giapponesi e immagine TCGPlayer 655137. Normale/foil con bordo nero non aggiunte come varianti.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/PRB02/852301/852301.jpg",
+          "https://product-images.s3.cardmarket.com/1621/PRB02-JP/838684/838684.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-prb02-carrot-gold"
+        ],
+        "reason": "Bordo oro confrontato con scansioni originali CM inglesi e giapponesi e immagine TCGPlayer 655138. Normale/foil con bordo nero non aggiunte come varianti.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/PRB02/852232/852232.jpg",
+          "https://product-images.s3.cardmarket.com/1621/PRB02-JP/838612/838612.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-prb02-pudding-gold"
+        ],
+        "reason": "Bordo oro confrontato con scansioni originali CM inglesi e giapponesi e immagine TCGPlayer 655141. Normale/foil con bordo nero non aggiunte come varianti.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/PRB02/852274/852274.jpg",
+          "https://product-images.s3.cardmarket.com/1621/PRB02-JP/838657/838657.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-prb02-vegapunk-gold"
+        ],
+        "reason": "Bordo oro confrontato con scansioni originali CM inglesi e giapponesi e immagine TCGPlayer 655481. Normale/foil con bordo nero non aggiunte come varianti.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/PRB02/852298/852298.jpg",
+          "https://product-images.s3.cardmarket.com/1621/PRB02-JP/838681/838681.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-prb02-lim-gold"
+        ],
+        "reason": "Bordo oro confrontato con scansioni originali CM inglesi e giapponesi e immagine TCGPlayer 655483. Normale/foil con bordo nero non aggiunte come varianti.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/PRB02/852256/852256.jpg",
+          "https://product-images.s3.cardmarket.com/1621/PRB02-JP/838639/838639.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-prb02-caesar_clown-gold"
+        ],
+        "reason": "Bordo oro confrontato con scansioni originali CM inglesi e giapponesi e immagine TCGPlayer 655486. Normale/foil con bordo nero non aggiunte come varianti.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/PRB02/852229/852229.jpg",
+          "https://product-images.s3.cardmarket.com/1621/PRB02-JP/838615/838615.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-prb02-foxy-gold"
+        ],
+        "reason": "Bordo oro confrontato con scansioni originali CM inglesi e giapponesi e immagine TCGPlayer 655487. Normale/foil con bordo nero non aggiunte come varianti.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/PRB02/852238/852238.jpg",
+          "https://product-images.s3.cardmarket.com/1621/PRB02-JP/838621/838621.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-prb02-shirahoshi-gold"
+        ],
+        "reason": "Bordo oro confrontato con scansioni originali CM inglesi e giapponesi e immagine TCGPlayer 655514. Normale/foil con bordo nero non aggiunte come varianti.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/PRB02/852283/852283.jpg",
+          "https://product-images.s3.cardmarket.com/1621/PRB02-JP/838666/838666.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-prb02-sugar-gold"
+        ],
+        "reason": "Bordo oro confrontato con scansioni originali CM inglesi e giapponesi e immagine TCGPlayer 655516. Normale/foil con bordo nero non aggiunte come varianti.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/PRB02/852292/852292.jpg",
+          "https://product-images.s3.cardmarket.com/1621/PRB02-JP/838675/838675.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-prb02-kalgara-gold"
+        ],
+        "reason": "Bordo oro confrontato con scansioni originali CM inglesi e giapponesi e immagine TCGPlayer 655740. Normale/foil con bordo nero non aggiunte come varianti.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/PRB02/852247/852247.jpg",
+          "https://product-images.s3.cardmarket.com/1621/PRB02-JP/838628/838628.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-prb02-kyros-gold"
+        ],
+        "reason": "Bordo oro confrontato con scansioni originali CM inglesi e giapponesi e immagine TCGPlayer 655743. Normale/foil con bordo nero non aggiunte come varianti.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/PRB02/852253/852253.jpg",
+          "https://product-images.s3.cardmarket.com/1621/PRB02-JP/838636/838636.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-prb02-gear_4_luffy-gold"
+        ],
+        "reason": "Bordo oro confrontato con scansioni originali CM inglesi e giapponesi e immagine TCGPlayer 655896. Normale/foil con bordo nero non aggiunte come varianti.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/PRB02/852289/852289.jpg",
+          "https://product-images.s3.cardmarket.com/1621/PRB02-JP/838672/838672.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-prb02-nami-gold"
+        ],
+        "reason": "Bordo oro confrontato con scansioni originali CM inglesi e giapponesi e immagine TCGPlayer 655899. Normale/foil con bordo nero non aggiunte come varianti.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/PRB02/852265/852265.jpg",
+          "https://product-images.s3.cardmarket.com/1621/PRB02-JP/838648/838648.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-prb02-usopp-gold"
+        ],
+        "reason": "Bordo oro confrontato con scansioni originali CM inglesi e giapponesi e immagine TCGPlayer 655911. Normale/foil con bordo nero non aggiunte come varianti.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/PRB02/852295/852295.jpg",
+          "https://product-images.s3.cardmarket.com/1621/PRB02-JP/838678/838678.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-prb02-chopper-gold"
+        ],
+        "reason": "Bordo oro confrontato con scansioni originali CM inglesi e giapponesi e immagine TCGPlayer 655914. Normale/foil con bordo nero non aggiunte come varianti.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/PRB02/852235/852235.jpg",
+          "https://product-images.s3.cardmarket.com/1621/PRB02-JP/838618/838618.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-prb02-sanji-gold"
+        ],
+        "reason": "Bordo oro confrontato con scansioni originali CM inglesi e giapponesi e immagine TCGPlayer 655915. Normale/foil con bordo nero non aggiunte come varianti.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/PRB02/852277/852277.jpg",
+          "https://product-images.s3.cardmarket.com/1621/PRB02-JP/838660/838660.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-prb02-robin-gold"
+        ],
+        "reason": "Bordo oro confrontato con scansioni originali CM inglesi e giapponesi e immagine TCGPlayer 655918. Normale/foil con bordo nero non aggiunte come varianti.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/PRB02/852268/852268.jpg",
+          "https://product-images.s3.cardmarket.com/1621/PRB02-JP/838651/838651.jpg"
+        ]
+      }
     ],
     "imageSets": {
       "en": "PRB02",

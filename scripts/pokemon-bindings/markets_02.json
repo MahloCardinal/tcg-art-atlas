@@ -94877,7 +94877,7 @@
     },
     "imageSet": "BLW",
     "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1571",
-    "checkedAt": "2026-12-04",
+    "checkedAt": "2026-12-05",
     "bindings": [
       {
         "cardId": "pk-cc_black-white-1",
@@ -98521,18 +98521,204 @@
           "artDistance": 4,
           "comparison": "Scansione originale CM confrontata con quella locale: illustrazione, numero e stampa; i timbri inglesi sono stati controllati separatamente."
         }
+      },
+      {
+        "cardId": "pk-cc_black-white-15",
+        "idProduct": 569860,
+        "number": "15",
+        "catalogName": "Tepig [Tackle | Rollout]",
+        "image": "cards/pokemon/BEGINNING_SET_JP/006_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4216",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/HSBW/569860/569860.jpg",
+          "artDistance": 10,
+          "comparison": "Confronto manuale della scansione originale CM con illustrazione, testo, cornice e simbolo/numero stampato. Per le promo inglesi verificato il timbro Play! Pokémon: non assegnare questa quotazione alle versioni STAFF, prerelease o senza timbro."
+        },
+        "idExpansion": 4216,
+        "sourceName": "Beginning Set",
+        "marketNumber": "006"
+      },
+      {
+        "cardId": "pk-cc_black-white-31",
+        "idProduct": 569871,
+        "number": "31",
+        "catalogName": "Samurott [Pike | Surf]",
+        "image": "cards/pokemon/BEGINNING_SET_JP/013_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4216",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/HSBW/569871/569871.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto manuale della scansione originale CM con illustrazione, testo, cornice e simbolo/numero stampato. Per le promo inglesi verificato il timbro Play! Pokémon: non assegnare questa quotazione alle versioni STAFF, prerelease o senza timbro."
+        },
+        "idExpansion": 4216,
+        "sourceName": "Beginning Set",
+        "marketNumber": "013"
+      },
+      {
+        "cardId": "pk-cc_black-white-42-v-crosshatch-holo-play-pokemon-stamp",
+        "idProduct": 371590,
+        "number": "42",
+        "catalogName": "Zebstrika [Stomp | Wild Charge]",
+        "image": "cards/pokemon/BLACK_WHITE/042_CROSSHATCH_HOLO_PLAY_POKEMON_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1571",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/BLW/371590/371590.jpg",
+          "artDistance": 8,
+          "comparison": "Confronto manuale della scansione originale CM con illustrazione, testo, cornice e simbolo/numero stampato. Per le promo inglesi verificato il timbro Play! Pokémon: non assegnare questa quotazione alle versioni STAFF, prerelease o senza timbro."
+        }
+      },
+      {
+        "cardId": "pk-cc_black-white-53-v-crosshatch-holo-play-pokemon-stamp",
+        "idProduct": 371585,
+        "number": "53",
+        "catalogName": "Whirlipede [Poison Sting | Rollout]",
+        "image": "cards/pokemon/BLACK_WHITE/053_CROSSHATCH_HOLO_PLAY_POKEMON_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1571",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/BLW/371585/371585.jpg",
+          "artDistance": 10,
+          "comparison": "Confronto manuale della scansione originale CM con illustrazione, testo, cornice e simbolo/numero stampato. Per le promo inglesi verificato il timbro Play! Pokémon: non assegnare questa quotazione alle versioni STAFF, prerelease o senza timbro."
+        }
+      },
+      {
+        "cardId": "pk-cc_black-white-64-v-crosshatch-holo-play-pokemon-stamp",
+        "idProduct": 371586,
+        "number": "64",
+        "catalogName": "Krokorok [Torment | Bite]",
+        "image": "cards/pokemon/BLACK_WHITE/064_CROSSHATCH_HOLO_PLAY_POKEMON_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1571",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/BLW/371586/371586.jpg",
+          "artDistance": 14,
+          "comparison": "Confronto manuale della scansione originale CM con illustrazione, testo, cornice e simbolo/numero stampato. Per le promo inglesi verificato il timbro Play! Pokémon: non assegnare questa quotazione alle versioni STAFF, prerelease o senza timbro."
+        }
+      },
+      {
+        "cardId": "pk-cc_black-white-81-v-crosshatch-holo-play-pokemon-stamp",
+        "idProduct": 371575,
+        "number": "81",
+        "catalogName": "Lillipup [Collect | Tackle]",
+        "image": "cards/pokemon/BLACK_WHITE/081_CROSSHATCH_HOLO_PLAY_POKEMON_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1571",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/BLW/371575/371575.jpg",
+          "artDistance": 8,
+          "comparison": "Confronto manuale della scansione originale CM con illustrazione, testo, cornice e simbolo/numero stampato. Per le promo inglesi verificato il timbro Play! Pokémon: non assegnare questa quotazione alle versioni STAFF, prerelease o senza timbro."
+        }
+      },
+      {
+        "cardId": "pk-cc_black-white-97",
+        "idProduct": 569895,
+        "number": "97",
+        "catalogName": "Poké Ball",
+        "image": "cards/pokemon/BEGINNING_SET_JP/037_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4216",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/HSBW/569895/569895.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto manuale della scansione originale CM con illustrazione, testo, cornice e simbolo/numero stampato. Per le promo inglesi verificato il timbro Play! Pokémon: non assegnare questa quotazione alle versioni STAFF, prerelease o senza timbro."
+        },
+        "idExpansion": 4216,
+        "sourceName": "Beginning Set",
+        "marketNumber": "037"
+      },
+      {
+        "cardId": "pk-cc_black-white-98",
+        "idProduct": 569894,
+        "number": "98",
+        "catalogName": "Pokédex",
+        "image": "cards/pokemon/BEGINNING_SET_JP/036_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4216",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/HSBW/569894/569894.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto manuale della scansione originale CM con illustrazione, testo, cornice e simbolo/numero stampato. Per le promo inglesi verificato il timbro Play! Pokémon: non assegnare questa quotazione alle versioni STAFF, prerelease o senza timbro."
+        },
+        "idExpansion": 4216,
+        "sourceName": "Beginning Set",
+        "marketNumber": "036"
+      },
+      {
+        "cardId": "pk-cc_black-white-104",
+        "idProduct": 875551,
+        "number": "104",
+        "catalogName": "Switch",
+        "image": "cards/pokemon/BEGINNING_SET_JP/035_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4216",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/HSBW/875551/875551.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto manuale della scansione originale CM con illustrazione, testo, cornice e simbolo/numero stampato. Per le promo inglesi verificato il timbro Play! Pokémon: non assegnare questa quotazione alle versioni STAFF, prerelease o senza timbro."
+        },
+        "idExpansion": 4216,
+        "sourceName": "Beginning Set",
+        "marketNumber": "035"
+      },
+      {
+        "cardId": "pk-cc_black-white-105-v-crosshatch-holo-play-pokemon-stamp",
+        "idProduct": 449593,
+        "number": "105",
+        "catalogName": "Grass Energy",
+        "image": "cards/pokemon/BLACK_WHITE/105_CROSSHATCH_HOLO_PLAY_POKEMON_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1571",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/BLW/449593/449593.jpg",
+          "artDistance": 8,
+          "comparison": "Confronto manuale della scansione originale CM con illustrazione, testo, cornice e simbolo/numero stampato. Per le promo inglesi verificato il timbro Play! Pokémon: non assegnare questa quotazione alle versioni STAFF, prerelease o senza timbro."
+        }
+      },
+      {
+        "cardId": "pk-cc_black-white-106-v-crosshatch-holo-play-pokemon-stamp",
+        "idProduct": 449543,
+        "number": "106",
+        "catalogName": "Fire Energy",
+        "image": "cards/pokemon/BLACK_WHITE/106_CROSSHATCH_HOLO_PLAY_POKEMON_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1571",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/BLW/449543/449543.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto manuale della scansione originale CM con illustrazione, testo, cornice e simbolo/numero stampato. Per le promo inglesi verificato il timbro Play! Pokémon: non assegnare questa quotazione alle versioni STAFF, prerelease o senza timbro."
+        }
+      },
+      {
+        "cardId": "pk-cc_black-white-108-v-crosshatch-holo-play-pokemon-stamp",
+        "idProduct": 449688,
+        "number": "108",
+        "catalogName": "Lightning Energy",
+        "image": "cards/pokemon/BLACK_WHITE/108_CROSSHATCH_HOLO_PLAY_POKEMON_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1571",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/BLW/449688/449688.jpg",
+          "artDistance": 2,
+          "comparison": "Confronto manuale della scansione originale CM con illustrazione, testo, cornice e simbolo/numero stampato. Per le promo inglesi verificato il timbro Play! Pokémon: non assegnare questa quotazione alle versioni STAFF, prerelease o senza timbro."
+        }
       }
     ],
     "unlisted": [
-      {
-        "cardId": "pk-cc_black-white-15",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          569860,
-          569861
-        ]
-      },
       {
         "cardId": "pk-cc_black-white-25-v-non-holo-prerelease",
         "language": "en",
@@ -98561,53 +98747,6 @@
         ]
       },
       {
-        "cardId": "pk-cc_black-white-31",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          569870,
-          569871
-        ]
-      },
-      {
-        "cardId": "pk-cc_black-white-42-v-crosshatch-holo-play-pokemon-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          371590,
-          279780,
-          279781
-        ]
-      },
-      {
-        "cardId": "pk-cc_black-white-53-v-crosshatch-holo-play-pokemon-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          371585,
-          279791
-        ]
-      },
-      {
-        "cardId": "pk-cc_black-white-64-v-crosshatch-holo-play-pokemon-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          371586,
-          279802
-        ]
-      },
-      {
-        "cardId": "pk-cc_black-white-81-v-crosshatch-holo-play-pokemon-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          371575,
-          279819,
-          279818
-        ]
-      },
-      {
         "cardId": "pk-cc_black-white-93",
         "language": "ja",
         "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
@@ -98615,26 +98754,6 @@
           569809,
           569823,
           569837
-        ]
-      },
-      {
-        "cardId": "pk-cc_black-white-97",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          569895,
-          875556,
-          875557
-        ]
-      },
-      {
-        "cardId": "pk-cc_black-white-98",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          569894,
-          875554,
-          875555
         ]
       },
       {
@@ -98656,54 +98775,14 @@
         ]
       },
       {
-        "cardId": "pk-cc_black-white-104",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          569893,
-          875551,
-          875552
-        ]
-      },
-      {
-        "cardId": "pk-cc_black-white-105-v-crosshatch-holo-play-pokemon-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          279843,
-          449593,
-          371576
-        ]
-      },
-      {
         "cardId": "pk-cc_black-white-106",
         "language": "ja",
         "reason": "Nessuna scheda con questo nome nel catalogo ufficiale della raccolta CardMarket."
       },
       {
-        "cardId": "pk-cc_black-white-106-v-crosshatch-holo-play-pokemon-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          449543,
-          279844,
-          371577
-        ]
-      },
-      {
         "cardId": "pk-cc_black-white-108",
         "language": "ja",
         "reason": "Nessuna scheda con questo nome nel catalogo ufficiale della raccolta CardMarket."
-      },
-      {
-        "cardId": "pk-cc_black-white-108-v-crosshatch-holo-play-pokemon-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          449688,
-          279846,
-          371579
-        ]
       },
       {
         "cardId": "pk-cc_black-white-110",
@@ -98784,7 +98863,7 @@
     },
     "imageSet": "EPO",
     "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1572",
-    "checkedAt": "2026-12-04",
+    "checkedAt": "2026-12-05",
     "bindings": [
       {
         "cardId": "pk-cc_emerging-powers-1",
@@ -101894,6 +101973,39 @@
           "artDistance": 4,
           "comparison": "Scansione originale CM confrontata con quella locale: illustrazione, numero e stampa; i timbri inglesi sono stati controllati separatamente."
         }
+      },
+      {
+        "cardId": "pk-cc_emerging-powers-65",
+        "idProduct": 562172,
+        "number": "65",
+        "catalogName": "Liepard [Feint Attack | Claw Rend]",
+        "image": "cards/pokemon/BLACK_WHITE_PROMOS_JP/066_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4218",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/BW-P/562172/562172.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto manuale della scansione originale CM con illustrazione, testo, cornice e simbolo/numero stampato. Per le promo inglesi verificato il timbro Play! Pokémon: non assegnare questa quotazione alle versioni STAFF, prerelease o senza timbro."
+        },
+        "idExpansion": 4218,
+        "sourceName": "Black & White Promos",
+        "marketNumber": "066"
+      },
+      {
+        "cardId": "pk-cc_emerging-powers-82-v-crosshatch-holo-play-pokemon-stamp",
+        "idProduct": 371587,
+        "number": "82",
+        "catalogName": "Unfezant [Tailwind | Feather Strike]",
+        "image": "cards/pokemon/EMERGING_POWERS/082_CROSSHATCH_HOLO_PLAY_POKEMON_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1572",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/EPO/371587/371587.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto manuale della scansione originale CM con illustrazione, testo, cornice e simbolo/numero stampato. Per le promo inglesi verificato il timbro Play! Pokémon: non assegnare questa quotazione alle versioni STAFF, prerelease o senza timbro."
+        }
       }
     ],
     "unlisted": [
@@ -101911,24 +102023,6 @@
         "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
         "candidateProductIds": [
           280018
-        ]
-      },
-      {
-        "cardId": "pk-cc_emerging-powers-65",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          562172,
-          562317
-        ]
-      },
-      {
-        "cardId": "pk-cc_emerging-powers-82-v-crosshatch-holo-play-pokemon-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          371587,
-          280047
         ]
       },
       {
@@ -102009,7 +102103,7 @@
     },
     "imageSet": "NVI",
     "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1573",
-    "checkedAt": "2026-12-04",
+    "checkedAt": "2026-12-05",
     "bindings": [
       {
         "cardId": "pk-cc_noble-victories-1",
@@ -105311,6 +105405,69 @@
           "matchedBy": "source-and-unique-name",
           "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4211"
         }
+      },
+      {
+        "cardId": "pk-cc_noble-victories-32-v-crosshatch-holo-play-pokemon-stamp",
+        "idProduct": 371588,
+        "number": "32",
+        "catalogName": "Cryogonal [Icy Wind | Ice Shard]",
+        "image": "cards/pokemon/NOBLE_VICTORIES/032_CROSSHATCH_HOLO_PLAY_POKEMON_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1573",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/NVI/371588/371588.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto manuale della scansione originale CM con illustrazione, testo, cornice e simbolo/numero stampato. Per le promo inglesi verificato il timbro Play! Pokémon: non assegnare questa quotazione alle versioni STAFF, prerelease o senza timbro."
+        }
+      },
+      {
+        "cardId": "pk-cc_noble-victories-36",
+        "idProduct": 562160,
+        "number": "36",
+        "catalogName": "Zebstrika [Quick Attack | Shock Bolt]",
+        "image": "cards/pokemon/BLACK_WHITE_PROMOS_JP/054_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4218",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/BW-P/562160/562160.jpg",
+          "artDistance": 8,
+          "comparison": "Confronto manuale della scansione originale CM con illustrazione, testo, cornice e simbolo/numero stampato. Per le promo inglesi verificato il timbro Play! Pokémon: non assegnare questa quotazione alle versioni STAFF, prerelease o senza timbro."
+        },
+        "idExpansion": 4218,
+        "sourceName": "Black & White Promos",
+        "marketNumber": "054"
+      },
+      {
+        "cardId": "pk-cc_noble-victories-87-v-crosshatch-holo-play-pokemon-stamp",
+        "idProduct": 371589,
+        "number": "87",
+        "catalogName": "Fraxure [Scratch | Dual Chop]",
+        "image": "cards/pokemon/NOBLE_VICTORIES/087_CROSSHATCH_HOLO_PLAY_POKEMON_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1573",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/NVI/371589/371589.jpg",
+          "artDistance": 10,
+          "comparison": "Confronto manuale della scansione originale CM con illustrazione, testo, cornice e simbolo/numero stampato. Per le promo inglesi verificato il timbro Play! Pokémon: non assegnare questa quotazione alle versioni STAFF, prerelease o senza timbro."
+        }
+      },
+      {
+        "cardId": "pk-cc_noble-victories-91-v-crosshatch-holo-play-pokemon-stamp",
+        "idProduct": 449498,
+        "number": "91",
+        "catalogName": "Eviolite",
+        "image": "cards/pokemon/NOBLE_VICTORIES/091_CROSSHATCH_HOLO_PLAY_POKEMON_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1573",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/NVI/449498/449498.jpg",
+          "artDistance": 14,
+          "comparison": "Confronto manuale della scansione originale CM con illustrazione, testo, cornice e simbolo/numero stampato. Per le promo inglesi verificato il timbro Play! Pokémon: non assegnare questa quotazione alle versioni STAFF, prerelease o senza timbro."
+        }
       }
     ],
     "unlisted": [
@@ -105330,25 +105487,6 @@
         "candidateProductIds": [
           450378,
           280134
-        ]
-      },
-      {
-        "cardId": "pk-cc_noble-victories-32-v-crosshatch-holo-play-pokemon-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          280155,
-          371588,
-          280156
-        ]
-      },
-      {
-        "cardId": "pk-cc_noble-victories-36",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          562160,
-          562316
         ]
       },
       {
@@ -105398,24 +105536,6 @@
         "candidateProductIds": [
           449488,
           280203
-        ]
-      },
-      {
-        "cardId": "pk-cc_noble-victories-87-v-crosshatch-holo-play-pokemon-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          280210,
-          371589
-        ]
-      },
-      {
-        "cardId": "pk-cc_noble-victories-91-v-crosshatch-holo-play-pokemon-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          449498,
-          280214
         ]
       }
     ],

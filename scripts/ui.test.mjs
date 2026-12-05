@@ -158,10 +158,12 @@ test('Il filtro OP18 non promuove le alternative di Loki ad artwork standard',as
 test('Gli artwork DON!! restano separati anche nel catalogo standard e nei filtri espansione',async()=>{
   const {context}=fixture(),catalog=await loadCatalog();
   const api=runInContext('({cardArtworkKey,filterCards,visibleCardResults,cardPopupVersions})',context),cards=catalog.cards.filter(card=>card.game==='onepiece'&&card.category==='DON!!'),byId=new Map(cards.map(card=>[card.id,card]));
-  const filtered=api.filterCards(cards,{game:'onepiece',art:'standard'}),tiles=api.visibleCardResults(filtered,'standard');
+  assert.equal(api.filterCards(cards,{game:'onepiece',art:'all'}).length,0,'I DON richiedono il filtro Tipo');
+  assert.equal(api.filterCards(cards,{game:'onepiece',onlyFavorites:true},[cards[0].id]).length,1,'I preferiti conservano i DON salvati');
+  const filtered=api.filterCards(cards,{game:'onepiece',art:'standard',categories:['DON!!']}),tiles=api.visibleCardResults(filtered,'standard');
   assert.equal(tiles.length,new Set(cards.map(api.cardArtworkKey)).size);
   for(const setId of ['OP01','OP14','OP17','PRB01','PRB02']){
-    const selected=api.visibleCardResults(api.filterCards(cards,{game:'onepiece',art:'standard',sets:['onepiece:'+setId]}),'standard');
+    const selected=api.visibleCardResults(api.filterCards(cards,{game:'onepiece',art:'standard',categories:['DON!!'],sets:['onepiece:'+setId]}),'standard');
     assert.ok(selected.length>0);assert.ok(selected.every(card=>card.setIds.includes(setId)));
     assert.equal(selected.length,new Set(cards.filter(card=>card.setIds.includes(setId)).map(api.cardArtworkKey)).size);
   }
@@ -170,7 +172,43 @@ test('Gli artwork DON!! restano separati anche nel catalogo standard e nei filtr
   assert.deepEqual([...new Set(plain.map(card=>card.id))].sort(),['op-TCG434340','op-TCG482236','op-don-549342'].sort());
   const winner=api.cardPopupVersions(cards,byId.get('op-TCG483145'),catalog.sets,catalog.products);
   assert.deepEqual([...new Set(winner.map(card=>card.id))].sort(),['op-TCG483145','op-TCG483146']);
-  assert.ok(api.visibleCardResults(api.filterCards(cards,{game:'onepiece',art:'standard',sets:['onepiece:P']}),'standard').some(card=>card.id==='op-TCG482236'),'La finitura oro resta raggiungibile quando si filtra la sua provenienza');
+  assert.ok(api.visibleCardResults(api.filterCards(cards,{game:'onepiece',art:'standard',categories:['DON!!'],sets:['onepiece:P']}),'standard').some(card=>card.id==='op-TCG482236'),'La finitura oro resta raggiungibile quando si filtra la sua provenienza');
+});
+
+test('Ivankov riunisce le traduzioni senza confondere full art, cornici e ristampe',async()=>{
+  const {context}=fixture(),catalog=await loadCatalog(),api=runInContext('({cardPopupVersions,selectPopupVersion,visibleCardResults})',context),cards=catalog.cards.filter(c=>c.game==='onepiece'&&c.code==='OP06-003');
+  const versions=api.cardPopupVersions(cards,cards[0],catalog.sets,catalog.products);
+  for(const ids of [['op-complete-en-OP06-003_p2','op-complete-ja-OP06-003_p1'],['op-OP06-003_p3','op-TCG593483','op-complete-ja-OP06-003_p2']]){
+    const matching=versions.filter(v=>v.languagePrints.some(p=>ids.includes(p.id)));
+    assert.equal(matching.length,1);assert.equal(matching[0].productId,'PRB01');
+    assert.deepEqual(Array.from(matching[0].imageVersions,v=>v.language).sort(),['en','ja']);
+    for(const id of ids)assert.equal(api.selectPopupVersion(versions,id,'PRB01').id,id,'Ogni ID salvato resta selezionabile');
+    assert.equal(api.visibleCardResults(cards.filter(c=>ids.includes(c.id)),'all').length,1);
+  }
+  assert.ok(versions.some(v=>v.id==='op-TCG541722'&&v.productId==='OP06_RELEASE'));
+  assert.ok(versions.some(v=>v.id==='op-complete-en-OP06-003_r1'&&v.imageVersions.length===1));
+});
+
+test('I DON mostrano la provenienza e soltanto varianti di bordo visibili',async()=>{
+  const {context}=fixture(),catalog=await loadCatalog(),api=runInContext('({cardPopupVersions,cardArtworkKey,cardRarities,donProvenanceLabel})',context),cards=catalog.cards.filter(c=>c.game==='onepiece'&&c.category==='DON!!');
+  assert.ok(cards.every(c=>!Object.hasOwn(c,'rarity')&&!Object.hasOwn(c,'colors')&&api.cardRarities(c).length===0));
+  for(const product of ['PRB01','PRB02']){
+    const golds=cards.filter(c=>c.setId===product&&c.finishes?.includes('gold'));
+    assert.equal(golds.length,30);
+    for(const gold of golds){
+      const versions=api.cardPopupVersions(cards,gold,catalog.sets,catalog.products),base=cards.find(c=>!c.isAlternative&&api.cardArtworkKey(c)===api.cardArtworkKey(gold));
+      assert.ok(base);assert.equal(versions.length,2,'Nessuna anteprima separata per normale/foil');
+      assert.equal(api.donProvenanceLabel(gold,product,catalog.products),product);
+      assert.ok(versions.every(v=>v.productId===product));
+    }
+  }
+  assert.equal(api.donProvenanceLabel(cards.find(c=>c.id==='op-don-EB02'),'EB02',catalog.products),'EB02');
+  assert.equal(api.donProvenanceLabel(cards.find(c=>c.id==='op-TCG561656'),'P',catalog.products),'2023 World Championship Finals');
+  for(const card of cards.filter(c=>/^DP\d{2}$/.test(c.productVersions[0].productId))){
+    const product=catalog.products.find(p=>p.game==='onepiece'&&p.id===card.productVersions[0].productId);
+    assert.ok(product.releaseDates.en);assert.equal(card.releaseDate,product.releaseDates.en);
+    assert.equal(api.donProvenanceLabel(card,'DOUBLE_PACKS',catalog.products),product.id);
+  }
 });
 
 test('Le raccolte One Piece mostrano le provenienze specifiche senza perdere ristampe e collegamenti ai set',()=>{

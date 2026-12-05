@@ -6,6 +6,10 @@ Questo documento descrive struttura e comportamenti da preservare. È una guida 
 
 Il catalogo è statico e funziona interamente nel browser. Firebase Hosting pubblica soltanto `public/`; Firebase Authentication gestisce gli account e Firestore soltanto preferiti e segnalazioni. Non trasferire carte, immagini o dati del catalogo nel database.
 
+I DON!! non hanno rarità né colore e nel catalogo compaiono selezionando esplicitamente il tipo DON!!; restano raggiungibili dai preferiti e dagli illustratori. Ogni illustrazione ha il proprio `artworkGroup`: il bordo oro/argento visibilmente diverso è una variante dello stesso gruppo, mentre normale/foil con immagini equivalenti non richiedono un’anteprima aggiuntiva. Il sottotitolo indica la provenienza. Le date devono seguire il prodotto reale: verificare le pagine Bandai, per esempio [DP01](https://en.onepiece-cardgame.com/products/other/dp01.php) e [DP13](https://en.onepiece-cardgame.com/products/dp13.html), senza dedurre la data dalla progressione dei codici.
+
+Le traduzioni verificate della stessa stampa condividono `imageVersions` e le lingue della rispettiva `productVersions`. Conservare gli ID sorgente, le provenienze e i prezzi per lingua; nel popup le traduzioni devono usare il selettore lingua e una sola anteprima. Confrontare anche bordi e timbri: STAFF, Winner, Finalist e altre stampe da torneo non ereditano il prezzo della copia senza timbro. Se manca una corrispondenza specifica mostrare N.D. Per cercare Pokémon su CardMarket usare nome e numeratore (es. `Heracross 11`), senza `/90`.
+
 | File | Scopo |
 | --- | --- |
 | `public/index.html` | Struttura delle sezioni e dei dialoghi |
@@ -70,6 +74,8 @@ Serve Node >=20. Il sito statico non ha dipendenze da installare; per i test ese
 - `npm run hosting:pubblica`: applica il piano già testato, controlla il contenuto online e pulisce le vecchie versioni non servite.
 
 La destinazione è [tcg-art-atlas.web.app](https://tcg-art-atlas.web.app), progetto Firebase `tcg-art-atlas`. Il contenuto statico può essere aperto anche con `public/index.html`; account e osservazioni richiedono un’origine supportata da Firebase e connessione. Il server locale non scrive più note in un documento locale.
+
+Gli strumenti amministrativi possono usare una Firebase CLI temporanea impostando `TCG_FIREBASE_TOOLS_MODULE` al percorso del modulo `firebase-tools`, in alternativa all’installazione globale. Non salvare la sessione o i dati personali delle osservazioni nel repository.
 
 Un normale `git push origin main` attiva `.github/workflows/firebase.yml` se cambia il sito, la configurazione Hosting o i suoi strumenti. Il runner esegue un checkout parziale, senza scaricare `public/cards/`; legge l'albero Git e il manifesto della release Firebase. Recupera i byte delle sole immagini aggiunte o modificate; le immagini invariate conservano gli hash già presenti su Firebase, mentre quelle eliminate non entrano nella nuova versione. Le rinomine vengono gestite come rimozione e aggiunta. Non dipende da una cache GitHub contenente tutte le immagini.
 
