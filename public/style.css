@@ -64,13 +64,14 @@ h1 { flex-shrink: 0; }
 h1 a { gap: 8px; color: inherit; text-decoration: none; }
 .site-logo { width: 92px; height: 52px; object-fit: contain; }
 .game-picker { position: relative; flex-shrink: 0; }
-.game-picker summary { display: flex; align-items: center; width: 154px; height: 46px; gap: 6px; cursor: pointer; list-style: none; border: 0; background: transparent; }
+.game-picker summary { display: flex; align-items: center; width: max-content; height: 46px; gap: 6px; cursor: pointer; list-style: none; border: 0; background: transparent; }
 .game-picker summary:hover .picker-chevron, .game-picker[open] .picker-chevron { color: var(--accent); background: var(--accent-soft); }
 .game-picker summary::-webkit-details-marker, .multi-filter summary::-webkit-details-marker { display: none; }
 .game-picker img { object-fit: contain; }
 .game-picker img[src$="/onepiece_logo.webp"] { filter: brightness(0) invert(1); }
 .game-logo, .picker-chevron { display: grid; place-items: center; }
-.game-logo { flex: 1; min-width: 0; }
+.game-logo { flex: 0 0 auto; min-width: 0; }
+#current-game-logo { width: auto; height: 40px; max-width: 112px; }
 .picker-chevron { width: 28px; height: 30px; flex-shrink: 0; border-radius: 7px; background: #ffffff06; transition: color .18s,background-color .18s; }
 .expansion-group-toggle[aria-expanded=false] svg, .game-picker[open] .picker-chevron svg { transform: rotate(180deg); }
 .game-options { position: absolute; top: calc(100% + 8px); left: 0; width: 186px; padding: 6px; display: grid; gap: 6px; border-radius: 12px; background: #1c2029; border: 1px solid var(--line); box-shadow: 0 12px 30px #0004; }
@@ -211,7 +212,8 @@ select { width: 100%; appearance: none; background-image: url("data:image/svg+xm
 .view-tabs button.active { color: var(--accent); background: var(--accent-soft); font-weight: 750; }
 .view-tabs button:hover { background: #ffffff0d; color: var(--text); }
 .view-tabs button.active:hover { color: var(--accent-hover); background: #d59aa91f; }
-.account-menu :is(#google-login,#google-logout) { background: transparent; border-color: transparent; }
+.account-menu #google-login { background: transparent; border-color: transparent; }
+.account-menu #google-logout { background: #ffffff08; border-color: var(--line); padding-inline: 12px; }
 .account-menu :is(#google-login,#google-logout):hover { background: #ffffff0d; border-color: transparent; color: var(--accent-hover); }
 .view-tabs [data-icon] { display: flex; }
 .tab-label { display: grid; }
@@ -247,7 +249,7 @@ select { width: 100%; appearance: none; background-image: url("data:image/svg+xm
 img[data-src], image[data-src], .image-pending, .image-error { opacity: 0; }
 .art-open, .variant-thumb, .expansion-art, .detail-image-open { position: relative; }
 :is(.art-open,.variant-thumb,.expansion-art,.detail-image-open,.image-dialog):has([data-src],.image-pending)::after { content: ""; position: absolute; top: 50%; left: 50%; width: 24px; height: 24px; border: 2px solid #ffffff20; border-top-color: var(--accent); border-radius: 50%; transform: translate(-50%,-50%); animation: image-spin .8s linear infinite; pointer-events: none; }
-:is(.art-open,.variant-thumb,.expansion-art,.detail-image-open,.image-dialog):has(.image-error)::after { content: "Immagine non disponibile"; position: absolute; top: 50%; left: 50%; width: 90%; transform: translate(-50%,-50%); text-align: center; color: var(--muted); font-size: 11px; pointer-events: none; }
+:is(.art-open,.variant-thumb,.expansion-art,.detail-image-open,.image-dialog):has(.image-error)::after { content: var(--image-error-label,"Immagine non disponibile"); position: absolute; top: 50%; left: 50%; width: 90%; transform: translate(-50%,-50%); text-align: center; color: var(--muted); font-size: 11px; pointer-events: none; }
 @keyframes image-spin { to { transform: translate(-50%,-50%) rotate(360deg); } }
 
 .favorite-button { position: absolute; top: 9px; right: 9px; width: 34px; height: 34px; padding: 6px; display: grid; place-items: center; border: 1px solid #555d70; background: #161920ed; border-radius: 50%; color: #d1d6e2; box-shadow: 0 1px 4px #0004; }
@@ -523,7 +525,7 @@ dialog::backdrop { background: #090b12cf; backdrop-filter: blur(4px); animation:
 .multi-filter .filter-label { color: var(--filter-color); }
 .has-selection .filter-value { font-weight: 500; color: var(--filter-color); border-color: color-mix(in srgb,var(--filter-color) 55%,transparent); background: color-mix(in srgb,var(--filter-color) 6%,transparent); }
 .has-selection summary::after { border-color: var(--filter-color); }
-.check-option { white-space: normal; align-items: flex-start; gap: 8px; }
+.check-option { white-space: normal; align-items: center; gap: 8px; }
 .check-option>span { min-width: 0; overflow-wrap: anywhere; }
 .check-option input { accent-color: var(--filter-color); }
 .check-option:has(input:checked) { color: var(--filter-color); background: color-mix(in srgb,var(--filter-color) 7%,transparent); }
@@ -576,14 +578,14 @@ dialog::backdrop { background: #090b12cf; backdrop-filter: blur(4px); animation:
 .search-input>span { left: 10px; }
 .icon-button { height: var(--control-height); padding: 6px; }
 .detail-favorite, .icon-button { width: var(--control-height); }
-.filter-value { height: var(--control-height); padding: 6px 30px 6px 10px; font-size: 12px; }
+.filter-value { height: var(--control-height); line-height: calc(var(--control-height) - 2px); padding: 0 30px 0 10px; font-size: 12px; }
 .multi-filter summary::after { bottom: 13px; }
 .check-option { padding: 6px 8px; font-size: 12px; }
 .check-option[data-trait]>span { color: var(--trait-color); }
 .filter-reset:disabled { opacity: .4; box-shadow: none; cursor: default; }
 [data-new-list] { color: var(--accent); border-color: #d59aa999; background: 0 0; }
 [data-new-list]:hover { background: #d59aa90d; border-color: var(--accent); }
-.game-logo { padding: 2px 6px; }
+.game-logo { padding: 2px 0; }
 .game-options button { padding: 0 6px; }
 .language-flags button { width: 36px; }
 .language-flags button svg { width: 24px; height: 16px; }
@@ -598,7 +600,7 @@ dialog::backdrop { background: #090b12cf; backdrop-filter: blur(4px); animation:
   .list-toolbar>#favorite-list { min-width: 0; flex: 1 1 100%; max-width: none; }
   .list-toolbar>.list-actions { flex: 1 1 100%; flex-wrap: wrap; gap: 6px; }
   .list-transfer-actions { margin-left: 8px; }
-  .game-picker summary { height: 44px; width: clamp(120px,calc(100vw - 184px),154px); }
+  .game-picker summary { height: 44px; width: max-content; }
   .game-picker img { height: 40px; width: 132px; max-width: 100%; }
   .game-options { width: 180px; }
   .game-options button { height: 52px; min-height: 52px; }

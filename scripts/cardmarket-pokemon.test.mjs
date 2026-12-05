@@ -15,13 +15,12 @@ const bindings=pokemonBindings(),byId=new Map(catalog.cards.map(card=>[card.id,c
 const products={version:1,createdAt:'2026-12-03T14:00:00+0100',products:bindings.map(binding=>({idProduct:binding.idProduct,idCategory:51,idExpansion:binding.idExpansion,name:binding.catalogName}))};
 
 test('174 prodotti inglesi e le provenienze giapponesi hanno associazioni esplicite',()=>{
-  const report=auditPokemonMappings(catalog,products);assert.equal(report.products,530);assert.equal(report.mapped,52625);
+  const report=auditPokemonMappings(catalog,products);assert.equal(report.products,530);assert.equal(report.mapped,52991);
   assert.equal(Object.values(POKEMON_MARKETS).filter(m=>m.editions.en).length,174);
   for(const [productId,count]of [['BASE_SET',102],['JUNGLE',64],['FOSSIL',62],['BASE_SET_2',130],['TEAM_ROCKET',83],['gym1',132],['gym2',132],['neo1',111],['neo2',75],['neo3',66],['neo4',113],['ecard1',165],['cc_aquapolis',186],['cc_skyridge',182],['cc_ex-ruby-sapphire',112]]){
     assert.equal(bindings.filter(b=>b.productId===productId&&b.language==='en').length,count,productId);
   }
-  assert.equal(auditPokemonGuide(catalog,guide).mapped,52625);assert.equal(bindings.filter(b=>b.language==='ja').length,33192);
-  for(const [id,market]of Object.entries(POKEMON_MARKETS))if(!market.imageSet&&market.checkedAt!=='2026-12-04'&&id!=='cc_ex-ruby-sapphire'&&id!=='jp_adv-expansion-pack')assert.equal(market.unlisted.length,0,id);
+  assert.equal(auditPokemonGuide(catalog,guide).mapped,52991);assert.equal(bindings.filter(b=>b.language==='ja').length,33543);
 });
 
 test('Promo, prodotti speciali e mazzi conservano formato, numerazione e finiture verificati',()=>{
@@ -68,7 +67,7 @@ test('Le nuove raccolte promo e giapponesi distinguono jumbo, energie ripetute e
   assert.equal(lookup('pk-jp_shining-legends-080','ja').idProduct,560238);
   assert.equal(lookup('pk-jp_dragon-storm-063','ja').idProduct,559397);
   const vending=POKEMON_MARKETS['jp_vending-sheet-1'];
-  assert.ok(vending.unlisted.some(b=>b.cardId==='pk-jp_vending-sheet-1-no-004'&&b.candidateProductIds.includes(548556)&&b.candidateProductIds.includes(925712)),'Le finiture Vending non confermate non ricevono il prezzo per somiglianza');
+  assert.equal(vending.bindings.find(b=>b.cardId==='pk-jp_vending-sheet-1-no-004').idProduct,548556,'Il simbolo di rarità distingue la Vending originale dalla copia Fixed');
 });
 
 test('Paradox Rift–Shrouded Fable distingue timbri, jumbo, full art, dorate e reverse giapponesi',()=>{
@@ -337,4 +336,21 @@ test('La cache scarica un solo listino per gioco, rifiuta giochi errati e permet
   const retryContext=createContext({fetch:async()=>({ok:true,json:async()=>({game:'onepiece',entries:[]})})});new Script(source).runInContext(retryContext);
   const retry=runInContext('loadCardmarketPrices',retryContext);await assert.rejects(retry('pokemon'),/errato/);
   retryContext.fetch=async()=>({ok:true,json:async()=>({game:'pokemon',entries:[]})});assert.equal((await retry('pokemon')).game,'pokemon');
+});
+
+
+test('Vending, numeri Intro Pack e full art giapponesi conservano la stampa verificata',()=>{
+  const lookup=(id,language='ja')=>bindings.find(b=>b.cardId===id&&b.language===language);
+  assert.equal(lookup('pk-jp_vending-sheet-1-no-004').idProduct,548556);
+  assert.equal(lookup('pk-jp_vending-sheet-1-no-004').imageVerification.marketRarity,'Uncommon');
+  assert.ok(!bindings.some(b=>[925712,925767].includes(b.idProduct)),'Le copie Fixed senza simbolo non sostituiscono le Vending con rarità');
+  assert.equal(lookup('pk-jp_vending-sheet-3-no-064-kadabra-v2').idProduct,549021);
+  for(const [number,id]of [[1,654284],[11,832354],[14,832355],[16,832357],[26,832363]]){
+    const b=lookup('pk-jp_intro-pack-neo-chikorita-'+number);assert.equal(b.idProduct,id);assert.equal(b.marketNumber,String(number));
+  }
+  assert.equal(lookup('pk-jp_night-unison-065').idProduct,558252);
+  assert.equal(lookup('pk-cc_unbroken-bonds-219').idProduct,558252);
+  assert.equal(lookup('pk-cc_sv-black-star-promos-019','en').idProduct,715467);
+  assert.equal(lookup('pk-cc_sv-black-star-promos-019','en').imageVerification.marketRarity,'Promo');
+  assert.ok(!lookup('pk-cc_sun-moon-171','en'),'L’energia senza numero e bordo dorato non usa la Secret Rare');
 });

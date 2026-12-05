@@ -1,10 +1,11 @@
+import {loadPokemonBindings} from './pokemon-bindings.mjs';
 import path from 'node:path';
 import {readFile,writeFile,mkdir} from 'node:fs/promises';
 import {fileURLToPath} from 'node:url';
 import {PRICE_FIELDS} from './cardmarket.mjs';
 
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
-const table=JSON.parse(await readFile(path.join(root,'scripts/cardmarket-pokemon-bindings.json'),'utf8'));
+const table=await loadPokemonBindings();
 export const POKEMON_MARKETS=table.markets;
 export const POKEMON_SOURCES={products:'https://downloads.s3.cardmarket.com/productCatalog/productList/products_singles_6.json',prices:'https://downloads.s3.cardmarket.com/productCatalog/priceGuide/price_guide_6.json'};
 const positive=value=>Number.isFinite(value)&&value>0;
@@ -25,7 +26,7 @@ const editionsFor=(market,language)=>[].concat(market.editions[language]||[]);
 export const pokemonSourceEvidence=(source,edition)=>typeof source==='string'&&(source.startsWith('https://www.cardmarket.com/en/Pokemon/Products/Singles/')||source==='https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion='+edition);
 export const pokemonBindings=(markets=POKEMON_MARKETS)=>Object.entries(markets).flatMap(([productId,market])=>market.bindings.map(binding=>({...binding,productId,idExpansion:binding.idExpansion||editionsFor(market,binding.language)[0]})));
 
-export function auditPokemonMappings(catalog,productsData,markets=POKEMON_MARKETS){
+export function auditPokemonMappings(catalog,productsData,markets=POKEMON_MARKETS,metadata=table){
   const cards=new Map(catalog.cards.map(card=>[card.id,card]));
   const products=productsData&&new Map(productsData.products.map(product=>[product.idProduct,product]));
   const seen=new Set(),usedProducts=new Map(),byProduct={};
@@ -43,11 +44,11 @@ export function auditPokemonMappings(catalog,productsData,markets=POKEMON_MARKET
       if(binding.number!==printedNumber(card)||(pokemonNameKey(binding.catalogName)!==pokemonCardNameKey(card)&&!aliasValid)||!views(card).some(view=>view.language===binding.language&&view.image===binding.image))throw Error('Numero, nome o immagine Pokémon non confermati: '+key);
       const evidence=binding.imageVerification;
       if(evidence?.artDistance!=null&&(!new RegExp('^https://product-images\\.s3\\.cardmarket\\.com/51/(?:[A-Za-z0-9_-]|%2B)+/'+binding.idProduct+'/'+binding.idProduct+'\\.jpg$').test(evidence.source)||!Number.isInteger(evidence.artDistance)||evidence.artDistance<0||evidence.artDistance>64||!evidence.comparison?.trim()))throw Error('Riscontro immagine Pokémon non valido: '+key);
-      const sourceEvidence=binding.sourceVerification,provenance=table.japaneseProvenances?.[binding.image.split('/')[2]];
+      const sourceEvidence=binding.sourceVerification,provenance=metadata.japaneseProvenances?.[binding.image.split('/')[2]];
       if(sourceEvidence&&(!['source-and-unique-name','source-and-metacard','same-source-and-image','curated-product'].includes(sourceEvidence.matchedBy)||!pokemonSourceEvidence(sourceEvidence.source,edition)||sourceEvidence.source!==binding.source||!provenance?.editions.some(e=>e.idExpansion===edition&&e.source==='https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion='+edition)))throw Error('Riscontro provenienza Pokémon non valido: '+key);
       if(binding.printing==='shadowless'&&(productId!=='BASE_SET'||!card.editions?.includes('firstEdition')))throw Error('Stampa shadowless non confermata: '+key);
-      const previous=usedProducts.get(binding.idProduct),proof=table.sharedProducts?.[binding.idProduct];
-      if(table.excludedProducts?.[binding.idProduct])throw Error('Prodotto Pokémon escluso per formato o finitura: '+key);
+      const previous=usedProducts.get(binding.idProduct),proof=metadata.sharedProducts?.[binding.idProduct];
+      if(metadata.excludedProducts?.[binding.idProduct])throw Error('Prodotto Pokémon escluso per formato o finitura: '+key);
       if(previous&&(!proof||proof.language!=='ja'||binding.language!=='ja'||previous.language!==binding.language||!proof.images?.includes(previous.image)||!proof.images.includes(binding.image)||!proof.cardIds?.includes(previous.cardId)||!proof.cardIds.includes(binding.cardId)||previous.idExpansion!==edition||proof.idExpansion!==edition||!pokemonSourceEvidence(proof.source,edition)||!proof.reason?.trim()))throw Error('Prodotto Pokémon condiviso senza riscontro della stessa stampa: '+key);
       if(binding.language==='ja'&&(!binding.sourceName||!market.japaneseSources?.some(source=>source.idExpansion===edition&&source.name===binding.sourceName&&source.source==='https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion='+edition)))throw Error('Provenienza giapponese non verificata: '+key);
       seen.add(key);usedProducts.set(binding.idProduct,{...binding,idExpansion:edition});bound.add(card.id+':'+binding.language);

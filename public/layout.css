@@ -4,8 +4,7 @@ html:not([data-view=home]) .home-page, html[data-view=home] .layout { display: n
 html[data-view=home] .home-page::before { content: ''; position: absolute; inset: 0; z-index: -2; background: url('./home-background.webp') center right / cover no-repeat; }
 .home-page::after { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg,#161920f5 0%,#161920d9 32%,#16192038 76%),linear-gradient(0deg,#16192080,transparent 45%,#16192030); }
 .home-content { width: 100%; max-width: 1300px; margin: auto; padding: 80px 28px 96px; }
-.home-eyebrow { color: var(--accent); font-size: 12px; font-weight: 650; letter-spacing: .22em; text-transform: uppercase; margin-bottom: 24px; }
-.home-content h2 { font-size: clamp(42px,5.5vw,76px); line-height: 1.04; letter-spacing: -.055em; font-weight: 750; }
+.home-content h2 { max-width: 600px; font-size: clamp(32px,4.2vw,52px); line-height: 1.1; letter-spacing: -.04em; font-weight: 750; }
 .home-description { margin-top: 24px; color: #c4c9d4; font-size: 17px; line-height: 1.65; }
 .home-games { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 38px; }
 .home-game { display: flex; flex-direction: column; justify-content: space-between; gap: 20px; min-width: 185px; padding: 20px; border: 1px solid #ffffff30; border-radius: 12px; color: var(--text); text-decoration: none; background: #161920bf; }
@@ -127,12 +126,25 @@ html[data-view=home] .home-page::before { content: ''; position: absolute; inset
 .catalog-toolbar>.filter-chips { flex: 1 1 160px; margin: 0; }
 .catalog-toolbar>.catalog-tools { width: auto; flex: 0 0 auto; margin-left: auto; }
 .display-controls>[data-select=card-size], .display-controls>#card-size { width: 104px; }
+.display-controls>label { font-size: 12px; color: var(--muted); white-space: nowrap; }
+.locale-switch { display: flex; align-items: center; gap: 2px; flex-shrink: 0; }
+.locale-switch button { display: grid; place-items: center; width: 32px; height: 32px; padding: 6px; border: 1px solid transparent; background: transparent; opacity: .6; }
+.locale-switch button:hover { opacity: 1; background: #ffffff08; }
+.locale-switch button[aria-pressed=true] { border-color: #d59aa965; opacity: 1; }
+.locale-switch svg { width: 22px; height: 16px; border-radius: 2px; }
+body:not(.legal-page) { min-height: 100svh; display: flex; flex-direction: column; }
+.app-header, .site-footer { flex-shrink: 0; }
+.layout { width: 100%; flex: 1; }
+.home-page { flex: 1; }
+.legal-page #site-language { justify-content: flex-end; margin-top: 12px; }
 .gallery-more { display: flex; margin: 24px auto 8px; min-height: var(--control-height); }
 @media (max-width:700px) {
   .catalog-toolbar>#catalog-search { flex: 1 1 210px; width: 210px; }
   .catalog-toolbar>#mobile-filter-toggle { order: 0; }
   .catalog-toolbar>.filter-chips { order: 2; flex: 1 1 calc(100% - 115px); }
-  .catalog-toolbar>.catalog-tools { order: 3; }
+  .catalog-toolbar>.catalog-tools { order: 3; flex-basis: 100%; margin-left: 0; justify-content: flex-start; }
+  .site-menu-panel .locale-switch { justify-content: center; padding-top: 12px; margin-top: 8px; border-top: 1px solid var(--line); }
+  .account-identity #account-name { padding-left: 10px; }
 }
 
 .price-kind { color: var(--muted); font-size: 10px; white-space: nowrap; }

@@ -20,7 +20,8 @@ async function check(){
   const changedImages=new Set(inventory?.changed.map(name=>name.slice(1)));
   const catalog=await readCatalog();const app=await readFile(path.join(site,'app.js'),'utf8');new Script(app,{filename:'app.js'});new Script(await readFile(path.join(site,'auth.js'),'utf8'),{filename:'auth.js'});
   auditPokemonGuide(catalog,JSON.parse(await readFile(path.join(site,'cardmarket-pokemon-prices.json'),'utf8')));
-  const ids=new Set(),images=new Set(['logos/pokemon_logo.webp','logos/onepiece_logo.webp','logos/tcg_art_atlas_logo.webp','home-background.webp']);
+  for(const file of ['translations.js','i18n.js'])new Script(await readFile(path.join(site,file),'utf8'),{filename:file});
+  const ids=new Set(),images=new Set(['logos/pokemon/pokemon_logo.webp','logos/onepiece/onepiece_logo.webp','logos/tcg_art_atlas_logo.webp','home-background.webp']);
   const sets=new Map(catalog.sets.map(s=>[s.game+':'+s.id,s]));assert.equal(sets.size,catalog.sets.length);
   const products=new Map(catalog.products.map(p=>[p.game+':'+p.id,p]));assert.equal(products.size,catalog.products.length);
   const obsolete=/\bbase[1-9]\d*\b/i;assert.ok(!obsolete.test(JSON.stringify(catalog)),'Identificatore espansione obsoleto nel catalogo');
@@ -53,7 +54,7 @@ async function check(){
   if(inventory)for(const image of images)assert.ok(inventory.files['/'+image],'Immagine mancante dal piano Hosting: '+image);
   let bytes=0;const queue=[...images].filter(image=>!inventory||changedImages.has(image));let cursor=0;
   await Promise.all(Array.from({length:12},async()=>{while(cursor<queue.length){const image=queue[cursor++],handle=await open(path.join(site,image),'r');try{const header=Buffer.alloc(12);await handle.read(header,0,12,0);const info=await handle.stat();assert.equal(header.toString('ascii',0,4),'RIFF',image);assert.equal(header.toString('ascii',8,12),'WEBP',image);assert.equal(header.readUInt32LE(4)+8,info.size,image);assert.ok(info.size<=2_000_000_000,image);bytes+=info.size;}finally{await handle.close();}}}));
-  async function files(relative=''){let result=[];for(const item of await readdir(path.join(site,relative),{withFileTypes:true})){const name=relative?relative+'/'+item.name:item.name;if(item.isDirectory()){assert.ok(!relative||name.startsWith('cards/'),'Annidamento eccessivo');result.push(...await files(name));}else result.push(name);}return result;}
+  async function files(relative=''){let result=[];for(const item of await readdir(path.join(site,relative),{withFileTypes:true})){const name=relative?relative+'/'+item.name:item.name;if(item.isDirectory()){assert.ok(!relative||name.startsWith('cards/')||/^logos\/(pokemon|onepiece)$/.test(name),'Annidamento eccessivo');result.push(...await files(name));}else result.push(name);}return result;}
   const publicFiles=inventory?Object.keys(inventory.files).filter(name=>!name.startsWith('/__/')).map(name=>name.slice(1)):await files();
   for(const file of publicFiles)if(file.endsWith('.webp'))assert.ok(images.has(file),'Immagine inutilizzata: '+file);
   let hostingBytes=inventory?inventory.upperBytes:bytes;

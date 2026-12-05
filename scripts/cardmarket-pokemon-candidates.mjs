@@ -1,3 +1,4 @@
+import {loadPokemonBindings} from './pokemon-bindings.mjs';
 // Download only the candidates already recorded in the maintenance table.
 // Diagnostic output is consumed by cardmarket-pokemon-associate.py; no bindings
 // or prices are assigned here.
@@ -21,7 +22,7 @@ export function candidateInput(catalog,table,productsData,imageSets={},options={
 }
 async function main(){
   const directory=path.resolve(process.argv[2]||'temp'),hintFile=process.argv[3]&&!process.argv[3].startsWith('--')?process.argv[3]:null,raw=(await readFile(path.join(root,'public/catalog.js'),'utf8')).trim();
-  const table=JSON.parse(await readFile(path.join(root,'scripts/cardmarket-pokemon-bindings.json'),'utf8')),products=JSON.parse(await readFile(path.join(directory,'pokemon-products.json'),'utf8')),hints=hintFile?JSON.parse(await readFile(hintFile,'utf8')):{};
+  const table=await loadPokemonBindings(),products=JSON.parse(await readFile(path.join(directory,'pokemon-products.json'),'utf8')),hints=hintFile?JSON.parse(await readFile(hintFile,'utf8')):{};
   const languageIndex=process.argv.indexOf('--language'),language=languageIndex>=0?process.argv[languageIndex+1]:null;
   if(language&&!['en','ja'].includes(language))throw Error('Lingua non valida');
   const folderIndex=process.argv.indexOf('--folder'),folders=folderIndex>=0?(process.argv[folderIndex+1]||'').split(','):[];

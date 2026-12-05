@@ -948,13 +948,14 @@ function syncFilters() {
   }
 }
 const mobileFilterMedia = window.matchMedia('(max-width: 700px)');
-const headerNavigation = $('.view-tabs'), headerAccount = $('.account-menu');
+const headerNavigation = $('.view-tabs'), headerAccount = $('.account-menu'), headerLanguage = $('#site-language');
 function syncHeaderLayout() {
   const menu = $('#site-menu');
-  if (mobileFilterMedia.matches) $('.site-menu-panel').append(headerAccount, headerNavigation);
+  if (mobileFilterMedia.matches) $('.site-menu-panel').append(headerAccount, headerNavigation, headerLanguage);
   else {
     $('.app-header-inner').insertBefore(headerNavigation, menu);
     $('.app-header-inner').insertBefore(headerAccount, menu);
+    $('.app-header-inner').insertBefore(headerLanguage, menu);
     menu.open = false;
   }
 }
@@ -1253,7 +1254,7 @@ function render() {
   const allFavorites = indexFavorites(catalog.cards, collection.lists.flatMap(list => list.favorites));
   favoriteIndex = state.view === 'favorites' ? indexFavorites(catalog.cards, activeList().favorites) : allFavorites;
   $$('[data-game]').forEach(button => { const active = button.dataset.game === state.game; button.classList.toggle('active', active); button.setAttribute('aria-pressed', active); });
-  $('#current-game-logo').src = new URL(`logos/${state.game}_logo.webp`, assetBase).href;
+  $('#current-game-logo').src = new URL(`logos/${state.game}/${state.game}_logo.webp`, assetBase).href;
   $('#current-game-logo').alt = state.game === 'pokemon' ? 'Pokémon Trading Card Game' : 'One Piece Card Game';
   const expansions = state.view === 'expansions';
   const artist = state.view === 'illustrator';
