@@ -1,3 +1,4 @@
+import {loadCatalog} from './catalog.mjs';
 // Rebuild the single homepage background from existing catalog artwork.
 // Optional development tool: pass an installed playwright-core module path.
 import http from 'node:http';
@@ -9,8 +10,7 @@ const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const modulePath=process.argv[2];
 if(!modulePath)throw Error('Indica il percorso del modulo playwright-core/index.mjs.');
 const {chromium}=await import(pathToFileURL(path.resolve(modulePath)).href);
-const raw=(await readFile(path.join(root,'public/catalog.js'),'utf8')).trim();
-const catalog=JSON.parse(raw.slice('globalThis.TCG_ART_ATLAS_CATALOG='.length,-1));
+const catalog=await loadCatalog();
 const chosen=[],seen=new Set();
 const names={pokemon:['Pikachu','Charizard','Mew','Gengar','Lugia','Umbreon','Celebi','Dragonite','Gardevoir','Raichu','Blastoise','Venusaur'],onepiece:['Luffy','Zoro','Nami','Ace','Sanji','Robin','Law','Shanks','Yamato','Sabo','Hancock','Chopper']};
 for(let round=0;round<2;round++)for(const game of['pokemon','onepiece'])for(const name of names[game]){

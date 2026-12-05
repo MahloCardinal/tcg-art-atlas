@@ -1,11 +1,11 @@
+import {loadCatalog} from './catalog.mjs';
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {marketCode,marketEdition,marketSearches,candidateProducts,SET_MARKETS,curatedBindings,auditMappings,buildGuide,missingReport} from './cardmarket.mjs';
 import {referenceIndex,primaryIndex,imageDistance,printingDistance} from './cardmarket-images.mjs';
 
-const raw=(await readFile(new URL('../public/catalog.js',import.meta.url),'utf8')).trim();
-const catalog=JSON.parse(raw.slice('globalThis.TCG_ART_ATLAS_CATALOG='.length,-1));
+const catalog=await loadCatalog();
 
 test('Codici CardMarket: starter, ristampe, spazi e DON!! mantengono la loro identità',()=>{
   for(const [name,code] of [['Luffy (ST01-001)','ST01-001'],['Uta ( ST11-001)','ST11-001'],['Sanji (PRB02-001)','PRB02-001'],['Nami (EB05-018)','EB05-018'],['DON!! (PRB02 - Marco)','DON!!'],['Don!! (ST01)','DON!!']])assert.equal(marketCode({name}),code);

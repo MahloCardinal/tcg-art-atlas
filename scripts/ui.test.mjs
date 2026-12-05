@@ -1,3 +1,4 @@
+import {loadCatalog} from './catalog.mjs';
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
@@ -11,11 +12,64 @@ function fixture(){
   return{context,document,api:runInContext('({markupNode,patchPopupContent,reconcileChildren,cardProductImages,cardDisplaySet,loadVisibleImages})',context)};
 }
 
+test('La ricerca ignora un solo carattere e gli spazi e non ridisegna risultati identici',()=>{
+  const {context,document}=fixture(),bind=runInContext('bindSearchInput',context),active=runInContext('activeSearchQuery',context),input=document.createElement('input'),state={query:''};let redraws=0;
+  bind(input,state,'query',()=>redraws++);
+  for(const [text,expected]of [[' a ',0],[' a b ',1],['ab',2],['AB ',2],['a',3],['  ',3],['pk',4]]){
+    input.value=text;input.dispatchEvent(new document.defaultView.Event('input'));assert.equal(redraws,expected,text);assert.equal(state.query,text);
+  }
+  assert.equal(active(' a '),'');assert.equal(active('  a b '),'a b');
+});
+
+test('I crediti condivisi hanno sezioni individuali e Pikachu Project riunisce gli anni',()=>{
+  const {context}=fixture(),index=runInContext('indexIllustrators',context),filter=runInContext('filterCards',context),credits=runInContext('illustratorCredits',context);
+  const make=(id,name,game='pokemon')=>({id,game,name:id,code:id,illustrator:name,rarity:'Rare',artworkGroup:id,image:id,releaseDate:'2020-01-01'});
+  const cards=[make('shared','Akira Egawa & Atsuko Nishida'),make('year1','2009 Pikachu Project'),make('year2','2010 Pikachu Project'),make('separate','Akira Egawa','onepiece')],artists=index(cards);
+  assert.deepEqual(Array.from(artists,a=>a.name).sort(),['Akira Egawa','Atsuko Nishida','Pikachu Project']);
+  for(const name of ['Akira Egawa','Atsuko Nishida'])assert.ok(filter(cards,{game:'all',illustrator:name}).some(c=>c.id==='shared'));
+  assert.equal(filter(cards,{game:'all',illustrator:'Pikachu Project'}).length,2);
+  assert.equal(filter(cards,{game:'all',illustrator:'2009 Pikachu Project'}).length,2);
+  assert.equal(credits(cards[1].illustrator)[0],'2009 Pikachu Project','Il credito della singola carta conserva l’anno');
+  assert.equal(filter(cards,{game:'all',onlyFavorites:true},['shared','separate']).length,2,'Le liste includono entrambi i giochi');
+});
+
+test('La pagina preferiti mostra entrambi i giochi e distingue una lista vuota',()=>{
+  const {context,document}=fixture();
+  document.body.innerHTML='<div id="gallery"></div><div id="empty-state"></div><div id="filter-chips"></div>';
+  const cards=['pokemon','onepiece'].map((game,index)=>({id:String(index),game,name:game,code:String(index),image:game+'.webp',artworkGroup:game})),favorites=['0','1'];
+  Object.assign(context,{catalog:{cards},state:{view:'favorites',game:'pokemon'},galleryObserver:undefined,visibleCount:0,results:[],
+    $:selector=>document.querySelector(selector),stopGalleryImages:()=>{},favoriteIds:()=>new Set(favorites),activeList:()=>({favorites}),renderFilterChips:()=>{},syncBackToTop:()=>{}});
+  new Script(source.slice(source.indexOf('function renderCardResults('),source.indexOf('function appendCardBatch('))+`function appendCardBatch(){document.querySelector('#gallery').replaceChildren(...results.map(card=>{const node=document.createElement('article');node.dataset.game=card.game;return node;}));}`).runInContext(context);
+  for(const game of ['pokemon','onepiece']){
+    context.state.game=game;runInContext('renderCardResults()',context);
+    assert.deepEqual([...document.querySelectorAll('article')].map(node=>node.dataset.game).sort(),['onepiece','pokemon']);
+    assert.equal(document.querySelector('#empty-state').hidden,true);
+  }
+  favorites.length=0;runInContext('renderCardResults()',context);
+  assert.deepEqual([...document.querySelectorAll('#empty-state p')].map(node=>node.textContent),['La lista è ancora vuota','Clicca sul bottone con il cuore delle carte che vuoi aggiungere']);
+});
+
 test('La home è la destinazione iniziale e i collegamenti diretti conservano gioco e sezione',()=>{
   const {context}=fixture(),route=runInContext('routeSelection',context);
   assert.equal(route('').view,'home');assert.equal(route('#home','onepiece').view,'home');assert.equal(route('#home','onepiece').game,'onepiece');
   assert.equal(route('#catalogo/onepiece').view,'catalog');assert.equal(route('#catalogo/onepiece').game,'onepiece');
   assert.equal(route('#espansioni/pokemon').view,'expansions');assert.equal(route('#illustratore/REND').rawIllustrator,'REND');
+});
+
+test('Cambiare gioco mantiene la sezione e aggiorna i contenuti soltanto nei cataloghi e nelle espansioni',()=>{
+  const {context}=fixture(),change=runInContext('changeHeaderGame',context);
+  for(const view of ['home','catalog','expansions','favorites','illustrators','illustrator']){
+    const state={view,game:'pokemon',illustrator:'Akira Egawa',artistGame:'all',artistFilter:'pokemon',query:'Pikachu'},calls=[];
+    change(state,'onepiece',{navigate:(...args)=>calls.push(args),syncHeader:()=>calls.push('header')});
+    if(['catalog','expansions'].includes(view)){
+      assert.deepEqual(calls,[[view,'onepiece']]);assert.equal(state.game,'pokemon','La navigazione salva i filtri prima di cambiare gioco');
+    }else{
+      assert.deepEqual(calls,['header']);assert.equal(state.game,'onepiece');
+    }
+    assert.equal(state.view,view);assert.equal(state.illustrator,'Akira Egawa');assert.equal(state.artistGame,'all');assert.equal(state.artistFilter,'pokemon');assert.equal(state.query,'Pikachu');
+  }
+  const state={view:'catalog',game:'pokemon'};
+  change(state,'pokemon',{navigate:()=>assert.fail('Nessuna navigazione selezionando il gioco già attivo'),syncHeader(){}});
 });
 
 test('Aprire il menu mobile non nasconde Altri filtri e non modifica il suo contenitore',()=>{
@@ -62,7 +116,7 @@ test('Una scansione aggiornata cambia cache senza cambiare ID e percorso della c
   const {context}=fixture(),url=runInContext('imageAssetURL',context);
   assert.equal(url('cards/a.webp','https://example.test/'),'https://example.test/cards/a.webp');
   assert.equal(url('cards/a.webp','https://example.test/','updated'),'https://example.test/cards/a.webp?v=updated');
-  const raw=(await readFile(new URL('../public/catalog.js',import.meta.url),'utf8')).trim(),catalog=JSON.parse(raw.slice('globalThis.TCG_ART_ATLAS_CATALOG='.length,-1)),card=catalog.cards.find(c=>c.id==='pk-cc_gym-series-three-028');
+  const catalog=await loadCatalog(),card=catalog.cards.find(c=>c.id==='pk-cc_gym-series-three-028');
   assert.equal(card.printedNumber,'028/132');assert.equal(card.image,'cards/pokemon/GYM_SERIES_THREE/028.webp');assert.ok(card.imageRevision);assert.match(card.imageSource,/714565/);
   await import('../public/review-notes.js');
   const rendered={...card,image:url(card.image,'https://example.test/',card.imageRevision)};
@@ -84,7 +138,7 @@ test('I prezzi preferiscono Trend e minimo, poi la media più recente, senza mes
   Object.assign(context,{loadCardmarketPrices:async()=>data,esc:v=>String(v),shortDateLabel:v=>v,languageName:v=>v,icon:()=>'<svg></svg>'});
   new Script(source.slice(source.indexOf('async function renderCardmarketPrice('),source.indexOf('function toast('))).runInContext(context);
   await runInContext('renderCardmarketPrice',context)(document.querySelector('#price'),[{...card,productId:'OP18'}],'ja');
-  assert.equal(document.querySelector('.price-kind').textContent,'media 1 g');
+  assert.equal(document.querySelector('.price-kind'),null,'Il valore non mostra più etichette min./media');
   assert.match(document.querySelector('.price-reference').textContent,/0,02/);
   assert.match(document.querySelector('a').title,/Media di vendita di 1 giorno/);
   entry.sourceName='ADV Expansion Pack';
@@ -93,7 +147,7 @@ test('I prezzi preferiscono Trend e minimo, poi la media più recente, senza mes
 });
 
 test('Il filtro OP18 non promuove le alternative di Loki ad artwork standard',async()=>{
-  const {context}=fixture(),raw=(await readFile(new URL('../public/catalog.js',import.meta.url),'utf8')).trim(),catalog=JSON.parse(raw.slice('globalThis.TCG_ART_ATLAS_CATALOG='.length,-1));
+  const {context}=fixture(),catalog=await loadCatalog();
   const filter=runInContext('filterCards',context),cards=catalog.cards.filter(card=>card.game==='onepiece');
   const standard=filter(cards,{game:'onepiece',art:'standard'}),standardIds=new Set(standard.map(card=>card.id));
   const selected=filter(cards,{game:'onepiece',art:'standard',sets:['onepiece:OP18']});
@@ -102,8 +156,7 @@ test('Il filtro OP18 non promuove le alternative di Loki ad artwork standard',as
 });
 
 test('Gli artwork DON!! restano separati anche nel catalogo standard e nei filtri espansione',async()=>{
-  const {context}=fixture(),raw=(await readFile(new URL('../public/catalog.js',import.meta.url),'utf8')).trim();
-  const catalog=JSON.parse(raw.slice('globalThis.TCG_ART_ATLAS_CATALOG='.length,-1));
+  const {context}=fixture(),catalog=await loadCatalog();
   const api=runInContext('({cardArtworkKey,filterCards,visibleCardResults,cardPopupVersions})',context),cards=catalog.cards.filter(card=>card.game==='onepiece'&&card.category==='DON!!'),byId=new Map(cards.map(card=>[card.id,card]));
   const filtered=api.filterCards(cards,{game:'onepiece',art:'standard'}),tiles=api.visibleCardResults(filtered,'standard');
   assert.equal(tiles.length,new Set(cards.map(api.cardArtworkKey)).size);
@@ -178,8 +231,7 @@ test('La prima apertura di ogni filtro posiziona solo il menu e conserva tutte l
 });
 
 test('Tutti i mazzi ST e le loro lingue caricano il popup con un solo caricatore per immagine',async()=>{
-  const {document,context}=fixture(),raw=(await readFile(new URL('../public/catalog.js',import.meta.url),'utf8')).trim();
-  const catalog=JSON.parse(raw.slice('globalThis.TCG_ART_ATLAS_CATALOG='.length,-1));
+  const {document,context}=fixture(),catalog=await loadCatalog();
   document.body.innerHTML='<dialog id="card-dialog"></dialog>';
   document.defaultView.HTMLElement.prototype.focus=function(){};
   Object.defineProperty(document,'activeElement',{get:()=>document.body});

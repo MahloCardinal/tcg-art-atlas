@@ -1,0 +1,68 @@
+import {test} from 'node:test';
+import assert from 'node:assert/strict';
+import {readFile,writeFile,mkdir,mkdtemp,rm,stat} from 'node:fs/promises';
+import {createContext,Script,runInContext} from 'node:vm';
+import {Worker as ThreadWorker} from 'node:worker_threads';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {parseHTML} from 'linkedom';
+import {loadCatalog,saveCatalog} from './catalog.mjs';
+const root=fileURLToPath(new URL('../',import.meta.url)),source=await readFile(new URL('../public/app.js',import.meta.url),'utf8');
+function api(){const context=createContext({Intl,URL,setTimeout,clearTimeout});new Script(source).runInContext(context);return{context,...runInContext('({createCatalogLoader,cardGamesForView,createCardFilterWorker,filterCards,visibleCardResults,bindSearchInput})',context)};}
+
+test('I blocchi conservano tutte le stampe, l’ordine e i metadati senza duplicare il catalogo',async()=>{
+  const temp=path.join(root,'temp');await mkdir(temp,{recursive:true});const directory=await mkdtemp(path.join(temp,'catalog-test-'));
+  try{
+    const catalog={sets:[],products:[],illustratorAliases:{},cards:Array.from({length:6},(_,i)=>({id:String(i),game:i%2?'onepiece':'pokemon',image:'cards/'+i+'.webp',name:'Card '+i,code:String(i),description:'x'.repeat(650)}))};
+    const files=await saveCatalog(catalog,directory,{maxBytes:1000});assert.deepEqual(await loadCatalog(directory),catalog);assert.equal(files.length,6);
+    const manifest=JSON.parse((await readFile(path.join(directory,'catalog.js'),'utf8')).trim().slice('globalThis.TCG_ART_ATLAS_CATALOG='.length,-1));assert.deepEqual(manifest.cards,[]);
+    const old=files.at(-1).file;catalog.cards.pop();await saveCatalog(catalog,directory,{maxBytes:1000});await assert.rejects(stat(path.join(directory,old)));assert.deepEqual(await loadCatalog(directory),catalog);
+    const first=files[0].file;await writeFile(path.join(directory,first),(await readFile(path.join(directory,first),'utf8')).replace('Card 0','Other 0'));await assert.rejects(loadCatalog(directory),/Contenuto blocco/);
+    manifest.cardFiles[0].file='../private.js';await writeFile(path.join(directory,'catalog.js'),'globalThis.TCG_ART_ATLAS_CATALOG='+JSON.stringify(manifest)+';');await assert.rejects(loadCatalog(directory),/Blocco catalogo/);
+  }finally{assert.ok(directory.startsWith(temp+path.sep));await rm(directory,{recursive:true,force:true});}
+});
+
+test('Le espansioni non richiedono carte; i download concorrenti e i retry riusano i blocchi',async()=>{
+  const {createCatalogLoader,cardGamesForView}=api(),files=[{key:'a',game:'pokemon',count:1},{key:'b',game:'onepiece',count:1}],calls=[];let fail=true;
+  const loader=createCatalogLoader({cardFiles:files},async file=>{calls.push(file.key);if(file.key==='b'&&fail){fail=false;throw Error('offline');}return[{id:file.key,game:file.game}];});
+  assert.deepEqual(Array.from(cardGamesForView('expansions','onepiece')),[]);assert.deepEqual(Array.from(cardGamesForView('catalog','onepiece')),['onepiece']);
+  assert.deepEqual(Array.from(cardGamesForView('favorites','pokemon')),['pokemon','onepiece']);
+  await Promise.all([loader.load(['pokemon']),loader.load(['pokemon'])]);assert.deepEqual(calls,['a']);assert.equal(loader.ready('pokemon'),true);assert.equal(loader.ready('onepiece'),false);
+  await assert.rejects(loader.load(['onepiece']),/offline/);const cards=await loader.load(['onepiece']);assert.deepEqual(calls,['a','b','b']);assert.deepEqual(Array.from(cards,c=>c.id),['a','b']);
+});
+
+test('Il worker reale conserva artwork, lingue, ordini e filtri e scarta le ricerche superate',async()=>{
+  const {createCardFilterWorker,filterCards,visibleCardResults}=api(),catalog=await loadCatalog();
+  class BrowserWorker{
+    constructor(){
+      this.thread=new ThreadWorker(`const {parentPort,workerData}=require('node:worker_threads'),{readFileSync}=require('node:fs'),{createContext,Script}=require('node:vm');
+        const self={postMessage:data=>parentPort.postMessage(data)},context=createContext({self,URL,Intl,setTimeout,clearTimeout,importScripts:file=>{if(file!=='app.js')throw Error('Unexpected import');new Script(readFileSync(workerData.app,'utf8')).runInContext(context);}});
+        new Script(readFileSync(workerData.worker,'utf8')).runInContext(context);parentPort.on('message',data=>self.onmessage({data}));`,{eval:true,workerData:{app:path.join(root,'public/app.js'),worker:path.join(root,'public/filter-worker.js')}});
+      this.thread.on('message',data=>this.onmessage?.({data}));this.thread.on('error',error=>this.onerror?.(error));
+    }
+    postMessage(data){this.thread.postMessage(data);}terminate(){this.thread.terminate();}
+  }
+  const engine=createCardFilterWorker('https://example.test/filter-worker.js',{Worker:BrowserWorker});
+  try{
+    const names=new Map([...catalog.sets,...catalog.products].map(p=>[p.game+':'+p.id,p.name]));engine.setCards(catalog.cards,catalog.illustratorAliases,names);
+    const filters=[...['recent','oldest','name','name-desc'].map(sort=>({game:'pokemon',sort,art:'all'})),{game:'onepiece',sets:['onepiece:OP18'],sort:'index',art:'standard'},{game:'onepiece',sort:'index-desc',art:'alternative'},
+      {game:'pokemon',query:'pikachu',traits:['Lightning']},{game:'all',illustrator:'Pikachu Project'},{game:'all',illustrator:'Akira Egawa',searchExpansions:true,query:'op18',expansionNames:names},
+      {game:'onepiece',rarities:['SP CARD'],art:'standard'},{game:'all',art:'all',onlyFavorites:true}];
+    const favorites=[catalog.cards.find(c=>c.game==='pokemon').id,catalog.cards.find(c=>c.game==='onepiece').id];
+    for(const filter of filters)assert.deepEqual(await engine.search(filter,favorites),Array.from(visibleCardResults(filterCards(catalog.cards,filter,favorites),filter.art),c=>c.id),JSON.stringify(filter));
+    const old=engine.search({game:'pokemon',query:'charizard'},[]),current=engine.search({game:'pokemon',query:'pikachu'},[]);assert.equal(await old,null);assert.ok((await current).length);
+  }finally{engine.close();}
+  assert.equal(createCardFilterWorker('file:///catalog/filter-worker.js',{Worker:BrowserWorker}),null);
+});
+
+test('Le ricerche attendono una pausa e una risposta tardiva non sovrascrive una nuova sezione',async()=>{
+  const {context,bindSearchInput}=api(),{document}=parseHTML('<html><body><input><div id="gallery"></div><div id="empty-state"></div><div id="filter-chips"></div></body></html>');
+  const timers=new Map();let sequence=0,updates=0;context.setTimeout=callback=>{timers.set(++sequence,callback);return sequence;};context.clearTimeout=id=>timers.delete(id);
+  const input=document.querySelector('input'),state={query:'',view:'catalog',game:'pokemon'},jobs=[];
+  bindSearchInput(input,state,'query',()=>updates++,{delay:160,active:()=>state.view==='catalog'});
+  for(const value of ['pi','pik','pika']){input.value=value;input.dispatchEvent(new document.defaultView.Event('input'));}assert.equal(updates,0);assert.equal(timers.size,1);[...timers.values()][0]();assert.equal(updates,1);
+  Object.assign(context,{document,state,catalog:{cards:[]},galleryObserver:undefined,stopGalleryImages:()=>{},favoriteIds:()=>new Set(),filterEngine:{search:()=>new Promise(resolve=>jobs.push(resolve))},cardsById:new Map([['new',{id:'new'}],['old',{id:'old'}]]),$:selector=>document.querySelector(selector),renderFilterChips:()=>{},syncBackToTop:()=>{}});
+  new Script(source.slice(source.indexOf('function renderCardResults('),source.indexOf('function appendCardBatch('))+`function appendCardBatch(){document.querySelector('#gallery').textContent=results.map(c=>c.id).join(',');}`).runInContext(context);
+  runInContext('renderCardResults();renderCardResults()',context);jobs[1](['new']);await Promise.resolve();jobs[0](['old']);await Promise.resolve();assert.equal(document.querySelector('#gallery').textContent,'new');
+  runInContext('renderCardResults()',context);state.view='expansions';jobs[2](['old']);await Promise.resolve();assert.equal(document.querySelector('#gallery').textContent,'new');
+});

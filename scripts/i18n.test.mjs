@@ -34,6 +34,8 @@ test('Tooltip, etichette dei selettori e lingue delle immagini usano la traduzio
   assert.equal(api.t('Lingua della carta'),'Card language');
   assert.equal(api.t('Apri Cacnea — 004/103 — Inglese'),'Open Cacnea — 004/103 — English');
   assert.equal(api.t('N.D.'),'N/A');
+  assert.equal(api.t('Holo · 1° edizione'),'Holo · 1st edition');
+  assert.equal(api.t('Rimuovi filtro: Blue'),'Remove filter: Blue');
 });
 
 test('Le etichette composte ricopiate dai selettori tornano in italiano',()=>{

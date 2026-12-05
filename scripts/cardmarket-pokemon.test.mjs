@@ -1,3 +1,4 @@
+import {loadCatalog} from './catalog.mjs';
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
@@ -8,8 +9,7 @@ import {comparisonInput} from './cardmarket-pokemon-images.mjs';
 import {provenanceCandidates,applyProvenances} from './cardmarket-pokemon-provenances.mjs';
 import {POKEMON_MARKETS,pokemonBindings,pokemonNameKey,pokemonCardNameKey,pokemonSourceEvidence,pokemonSupplementSets,referenceSets,auditPokemonMappings,buildPokemonGuide,auditPokemonGuide} from './cardmarket-pokemon.mjs';
 
-const raw=(await readFile(new URL('../public/catalog.js',import.meta.url),'utf8')).trim();
-const catalog=JSON.parse(raw.slice('globalThis.TCG_ART_ATLAS_CATALOG='.length,-1));
+const catalog=await loadCatalog();
 const guide=JSON.parse(await readFile(new URL('../public/cardmarket-pokemon-prices.json',import.meta.url),'utf8'));
 const bindings=pokemonBindings(),byId=new Map(catalog.cards.map(card=>[card.id,card]));
 const products={version:1,createdAt:'2026-12-03T14:00:00+0100',products:bindings.map(binding=>({idProduct:binding.idProduct,idCategory:51,idExpansion:binding.idExpansion,name:binding.catalogName}))};

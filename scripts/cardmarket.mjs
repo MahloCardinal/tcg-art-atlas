@@ -1,3 +1,4 @@
+import {loadCatalog} from './catalog.mjs';
 import path from 'node:path';
 import {readFile,writeFile} from 'node:fs/promises';
 import {fileURLToPath} from 'node:url';
@@ -789,7 +790,7 @@ export function candidateProducts(catalog,productsData,productId='OP18'){
   });
 }
 
-async function loadCatalog(){const source=(await readFile(path.join(root,'public/catalog.js'),'utf8')).trim(),prefix='globalThis.TCG_ART_ATLAS_CATALOG=';if(!source.startsWith(prefix)||!source.endsWith(';'))throw Error('Formato del catalogo locale non valido');return JSON.parse(source.slice(prefix.length,-1));}
+
 async function download(url){const response=await fetch(url,{signal:AbortSignal.timeout(60000)});if(!response.ok)throw Error('Download ufficiale non riuscito: '+response.status);return response.json();}
 async function command(){
   const action=process.argv[2]||'audit',catalog=await loadCatalog(),target=path.join(root,'public/cardmarket-prices.json');

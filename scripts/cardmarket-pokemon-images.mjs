@@ -1,3 +1,4 @@
+import {loadCatalog} from './catalog.mjs';
 // Read-only diagnostic downloads; this tool never edits bindings or prices.
 // Usage: node scripts/cardmarket-pokemon-images.mjs temp plan.json
 // plan.sets: [{productId, idExpansion, imageSet, source}]. Use verified CM editions.
@@ -51,9 +52,8 @@ async function main(){
   }}));
   await writeFile(path.join(directory,'pokemon-primary-references.json'),JSON.stringify(references.filter(ref=>!failures.some(f=>f.idProduct===ref.idProduct)),null,2)+'\n');
   await writeFile(path.join(directory,'pokemon-image-failures.json'),JSON.stringify(failures,null,2)+'\n');
-  const raw=(await readFile(path.join(root,'public/catalog.js'),'utf8')).trim(),prefix='globalThis.TCG_ART_ATLAS_CATALOG=';
-  if(!raw.startsWith(prefix)||!raw.endsWith(';'))throw Error('Catalogo locale non valido');
-  const input=comparisonInput(JSON.parse(raw.slice(prefix.length,-1)),plan.sets,references.filter(ref=>!failures.some(f=>f.idProduct===ref.idProduct)));
+
+  const input=comparisonInput(await loadCatalog(),plan.sets,references.filter(ref=>!failures.some(f=>f.idProduct===ref.idProduct)));
   await writeFile(path.join(directory,'pokemon-image-input.json'),JSON.stringify(input,null,2)+'\n');
   console.log(JSON.stringify({downloaded:references.length-failures.length,failures:failures.length,automaticAssignments:0}));
 }

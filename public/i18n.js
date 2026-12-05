@@ -41,6 +41,7 @@
     if(source.includes('; '))return source.split('; ').map(part=>translate(part)).join('; ');
     if(source.includes(' — '))return source.split(' — ').map((part,i)=>i>0?translate(part):part).join(' — ');
     if(source.includes(' / '))return source.split(' / ').map(part=>translate(part)).join(' / ');
+    if(source.includes(' · '))return source.split(' · ').map(part=>translate(part)).join(' · ');
     return source;
   }
   const excluded='script,style,textarea,.locale-switch,[data-no-i18n],.card-name,.card-subtitle,.illustrator-name,#illustrator-title,#detail-title,#account-name,#favorite-list,#default-favorite-list,#favorite-list-choices,#favorite-card-label,.variant-thumb,.expansion-name,.expansion-wordmark';
@@ -74,13 +75,18 @@
       apply(root.document.documentElement);
       for(const button of root.document.querySelectorAll('[data-ui-language]'))button.setAttribute('aria-pressed',String(button.dataset.uiLanguage===next));
       for(const group of root.document.querySelectorAll('.locale-switch'))group.setAttribute('aria-label',translate('Lingua del sito'));
+      for(const picker of root.document.querySelectorAll('.locale-picker')){
+        const selected=picker.querySelector('[data-ui-language="'+next+'"] svg');
+        if(selected)picker.querySelector('.locale-current').replaceChildren(selected.cloneNode(true));
+        picker.querySelector('summary').setAttribute('aria-label',translate('Lingua del sito')+': '+(next==='it'?'Italiano':'English'));
+      }
       root.document.dispatchEvent(new CustomEvent('tcg:language-change',{detail:{language:next}}));
     }
   }
   function start(){
     try{language=root.localStorage?.getItem(KEY)==='en'?'en':'it';}catch{}
     setLanguage(language,{persist:false});
-    root.document.addEventListener('click',event=>{const button=event.target.closest('[data-ui-language]');if(button)setLanguage(button.dataset.uiLanguage);});
+    root.document.addEventListener('click',event=>{const button=event.target.closest('[data-ui-language]');if(button){setLanguage(button.dataset.uiLanguage);const picker=button.closest('.locale-picker');if(picker&&!root.matchMedia?.('(max-width:700px)').matches)picker.open=false;}});
     if(root.MutationObserver)new root.MutationObserver(changes=>{
       for(const change of changes){
         if(change.type==='childList')for(const node of change.addedNodes)apply(node);

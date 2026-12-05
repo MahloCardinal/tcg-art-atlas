@@ -1,3 +1,4 @@
+import {loadCatalog} from './catalog.mjs';
 import {loadPokemonBindings} from './pokemon-bindings.mjs';
 // Download only the candidates already recorded in the maintenance table.
 // Diagnostic output is consumed by cardmarket-pokemon-associate.py; no bindings
@@ -21,13 +22,13 @@ export function candidateInput(catalog,table,productsData,imageSets={},options={
   return{cards,references};
 }
 async function main(){
-  const directory=path.resolve(process.argv[2]||'temp'),hintFile=process.argv[3]&&!process.argv[3].startsWith('--')?process.argv[3]:null,raw=(await readFile(path.join(root,'public/catalog.js'),'utf8')).trim();
+  const directory=path.resolve(process.argv[2]||'temp'),hintFile=process.argv[3]&&!process.argv[3].startsWith('--')?process.argv[3]:null;
   const table=await loadPokemonBindings(),products=JSON.parse(await readFile(path.join(directory,'pokemon-products.json'),'utf8')),hints=hintFile?JSON.parse(await readFile(hintFile,'utf8')):{};
   const languageIndex=process.argv.indexOf('--language'),language=languageIndex>=0?process.argv[languageIndex+1]:null;
   if(language&&!['en','ja'].includes(language))throw Error('Lingua non valida');
   const folderIndex=process.argv.indexOf('--folder'),folders=folderIndex>=0?(process.argv[folderIndex+1]||'').split(','):[];
   if(folders.some(folder=>!/^[A-Z0-9_]+$/.test(folder)))throw Error('Cartella non valida');
-  const input=candidateInput(JSON.parse(raw.slice('globalThis.TCG_ART_ATLAS_CATALOG='.length,-1)),table,products,hints,{language,folders});
+  const input=candidateInput(await loadCatalog(),table,products,hints,{language,folders});
   const originals=path.join(directory,'originals');await mkdir(originals,{recursive:true});
   const unique=[...new Map(input.references.map(r=>[r.image,r])).values()],failures=[];let cursor=0;
   await Promise.all(Array.from({length:6},async()=>{while(cursor<unique.length){const r=unique[cursor++];r.file=path.join(originals,r.idProduct+'.jpg');try{await stat(r.file);}catch{try{const response=await fetch(r.image,{headers:{Referer:'https://www.cardmarket.com/en/Pokemon/'},signal:AbortSignal.timeout(30000)});if(!response.ok){failures.push(r.image);continue;}await writeFile(r.file,Buffer.from(await response.arrayBuffer()));}catch{failures.push(r.image);}}}}));

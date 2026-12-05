@@ -1,3 +1,4 @@
+import {loadCatalog} from './catalog.mjs';
 import path from 'node:path';
 import {readFile,writeFile,mkdir} from 'node:fs/promises';
 import {createRequire} from 'node:module';
@@ -72,7 +73,7 @@ async function command(){
     const response=await fetch(SOURCES.products);if(!response.ok)throw Error('Catalogo ufficiale: '+response.status);
     const official=await response.json();if(official.version!==1||!Array.isArray(official.products))throw Error('Catalogo ufficiale non riconosciuto');
     await writeFile(path.join(directory,'cm-products.json'),JSON.stringify(official));
-    const raw=(await readFile(path.join(root,'public/catalog.js'),'utf8')).trim(),catalog=JSON.parse(raw.slice('globalThis.TCG_ART_ATLAS_CATALOG='.length,-1)),refs=[];
+    const catalog=await loadCatalog(),refs=[];
     for(const productId of sets){
       const market=config[productId];if(!market?.imageSets)throw Error('Percorso immagini CM non verificato per '+productId);
       const codes=new Set(catalog.cards.filter(card=>card.game==='onepiece'&&card.productVersions.some(version=>version.productId===productId)).map(card=>card.code));
@@ -107,7 +108,7 @@ async function command(){
         console.log(productId+' '+language+': '+rows.length+' anteprime');
       }
     }
-    const source=(await readFile(path.join(root,'public/catalog.js'),'utf8')).trim(),catalog=JSON.parse(source.slice('globalThis.TCG_ART_ATLAS_CATALOG='.length,-1));
+    const catalog=await loadCatalog();
     await writeFile(path.join(directory,'references.json'),JSON.stringify(refs,null,2));
     await writeFile(path.join(directory,'price-local.json'),JSON.stringify(catalog.cards.filter(card=>card.game==='onepiece'&&card.productVersions.some(version=>sets.includes(version.productId)))));
     console.log('Eseguire python scripts/cardmarket-associate.py '+directory+'; nessuna associazione automatica.');
@@ -121,7 +122,7 @@ async function command(){
     const manifest=process.argv[4],productId=process.argv[5]||'OP18';if(!manifest)throw Error('Usa compare temp file-riferimenti.json [OP18]');
     const sharp=imageLibrary(),references=JSON.parse(await readFile(manifest,'utf8')).filter(ref=>ref.image||ref.file),features=new Map();
     for(const ref of references)features.set(ref.idProduct,await imageFeature(ref.file||path.join(directory,'reference_'+ref.idProduct+'.webp'),sharp));
-    const source=(await readFile(path.join(root,'public/catalog.js'),'utf8')).trim(),prefix='globalThis.TCG_ART_ATLAS_CATALOG=',catalog=JSON.parse(source.slice(prefix.length,-1)),matches=[];
+    const catalog=await loadCatalog(),matches=[];
     for(const card of catalog.cards.filter(card=>card.game==='onepiece'&&card.productVersions.some(product=>product.productId===productId)))for(const view of(card.imageVersions||[{image:card.image,language:card.imageLanguage}])){
       if(!card.productVersions.some(version=>version.productId===productId&&version.languages.includes(view.language)))continue;
       const feature=await imageFeature(path.join(root,'public',view.image),sharp),candidates=references.filter(ref=>(!ref.productId||ref.productId===productId)&&ref.code===card.code&&ref.language===view.language).map(ref=>({...ref,...imageDistance(feature,features.get(ref.idProduct)),...printingDistance(feature,features.get(ref.idProduct))})).sort((a,b)=>a.finishScore-b.finishScore).slice(0,4);

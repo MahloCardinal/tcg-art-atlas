@@ -1,7 +1,7 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="30px" height="30px" viewBox="0 0 30 30" version="1.1">
-<g id="surface1">
-<path style="fill-rule:nonzero;fill:rgb(6.666667%,7.450981%,9.411765%);fill-opacity:1;stroke-width:4;stroke-linecap:butt;stroke-linejoin:miter;stroke:rgb(100%,76.862746%,0%);stroke-opacity:1;stroke-miterlimit:4;" d="M 54 32 C 54 19.85 44.15 10 32 10 C 19.85 10 10 19.85 10 32 C 10 44.15 19.85 54 32 54 C 44.15 54 54 44.15 54 32 Z M 54 32 " transform="matrix(0.46875,0,0,0.46875,0,0)"/>
-<path style=" stroke:none;fill-rule:nonzero;fill:rgb(100%,76.862746%,0%);fill-opacity:1;" d="M 15 0.9375 L 17.8125 12.1875 L 29.0625 15 L 17.8125 17.8125 L 15 29.0625 L 12.1875 17.8125 L 0.9375 15 L 12.1875 12.1875 Z M 15 0.9375 "/>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" width="157" height="157" viewBox="0 0 157 157">
+  <rect width="157" height="157" rx="33" fill="#0002EE"/>
+  <g fill="#FED801">
+    <circle cx="78.16" cy="78.05" r="53.61" fill="none" stroke="#FED801" stroke-width="9.73"/>
+    <path d="M78.2 4.2 L93.15 63.15 L152.2 78.2 L93.15 93.15 L78.2 152 L63.15 93.15 L4.2 78.2 L63.15 63.15 Z"/>
+  </g>
 </svg>

@@ -1,3 +1,4 @@
+import {loadCatalog} from './catalog.mjs';
 import {loadPokemonBindings} from './pokemon-bindings.mjs';
 import path from 'node:path';
 import {readFile,writeFile,mkdir} from 'node:fs/promises';
@@ -84,7 +85,7 @@ export function auditPokemonGuide(catalog,guide,markets=POKEMON_MARKETS){
 }
 
 async function download(url){const response=await fetch(url,{signal:AbortSignal.timeout(60000)});if(!response.ok)throw Error('Download Pokémon non riuscito: '+response.status);return response.json();}
-async function loadCatalog(){const source=(await readFile(path.join(root,'public/catalog.js'),'utf8')).trim(),prefix='globalThis.TCG_ART_ATLAS_CATALOG=';if(!source.startsWith(prefix)||!source.endsWith(';'))throw Error('Catalogo locale non valido');return JSON.parse(source.slice(prefix.length,-1));}
+
 
 // Diagnostic only: a candidate ID, even from variants_detailed, must be checked
 // against the local scan and the official product catalog before being curated.

@@ -1,3 +1,4 @@
+import {loadCatalog} from './catalog.mjs';
 import {loadPokemonBindings,savePokemonBindings} from './pokemon-bindings.mjs';
 import path from 'node:path';
 import {readFile,writeFile} from 'node:fs/promises';
@@ -122,7 +123,7 @@ export function applyProvenances(catalog,productsData,input){
 
 if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url)){
   const directory=path.resolve(process.argv[2]||'temp'),apply=process.argv.includes('--apply');
-  const raw=(await readFile(path.join(root,'public/catalog.js'),'utf8')).trim(),catalog=JSON.parse(raw.slice('globalThis.TCG_ART_ATLAS_CATALOG='.length,-1));
+  const catalog=await loadCatalog();
   const table=await loadPokemonBindings();
   const products=JSON.parse(await readFile(path.join(directory,'pokemon-products.json'),'utf8'));
   const rows=provenanceCandidates(catalog,products,table);
