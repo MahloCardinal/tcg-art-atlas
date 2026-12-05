@@ -3,6 +3,7 @@ name: Aggiorna i prezzi CardMarket
 on:
   schedule:
     - cron: '17 3 * * *'
+      timezone: 'Europe/Rome'
   workflow_dispatch:
 
 permissions:
