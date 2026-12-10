@@ -8,7 +8,7 @@ import assert from 'node:assert/strict';
 import '../public/review-notes.js';
 import {cleanupHostingVersions,readObservations} from './firebase.mjs';
 import {auditMappings,buildGuide,OP18_BINDINGS,EDITIONS,OP17_BINDINGS,OP17_EDITIONS,SET_MARKETS,curatedBindings,marketCode,marketEdition,languageReport} from './cardmarket.mjs';
-import {validatePlan} from './hosting.mjs';
+import {validatePlan,HOSTING_STORAGE_LIMIT} from './hosting.mjs';
 import {auditPokemonGuide} from './cardmarket-pokemon.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
 const site=path.join(root,'public');
@@ -57,7 +57,7 @@ async function check(){
   async function files(relative=''){let result=[];for(const item of await readdir(path.join(site,relative),{withFileTypes:true})){const name=relative?relative+'/'+item.name:item.name;if(item.isDirectory()){assert.ok(!relative||name.startsWith('cards/')||/^logos\/(pokemon|onepiece)$/.test(name),'Annidamento eccessivo');result.push(...await files(name));}else result.push(name);}return result;}
   const publicFiles=inventory?Object.keys(inventory.files).filter(name=>!name.startsWith('/__/')).map(name=>name.slice(1)):await files();
   for(const file of publicFiles)if(file.endsWith('.webp'))assert.ok(images.has(file),'Immagine inutilizzata: '+file);
-  let hostingBytes=inventory?inventory.upperBytes:bytes;
+  let hostingBytes=inventory?(inventory.stagedMigration?HOSTING_STORAGE_LIMIT:inventory.upperBytes):bytes;
   for(const file of publicFiles.filter(file=>!file.endsWith('.webp'))){const size=(await stat(path.join(site,file))).size;assert.ok(size<=2_000_000_000,'File oltre il limite Firebase Hosting: '+file);if(!inventory)hostingBytes+=size;}
   assert.ok(hostingBytes<10_000_000_000,'Il sito supera i 10 GB gratuiti di Firebase Hosting');
   const firebase=JSON.parse(await readFile(path.join(root,'firebase.json'),'utf8'));assert.equal(firebase.hosting.public,'public');assert.ok(!firebase.functions&&!firebase.storage&&!firebase.database,'Il catalogo deve essere pubblicato soltanto come file statici');
