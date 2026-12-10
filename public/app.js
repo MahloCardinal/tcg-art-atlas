@@ -29,7 +29,9 @@ function loadCardmarketPrices(game = 'onepiece') {
   return request;
 }
 
-const emptyLibrary = () => ({ schemaVersion: 2, listOrder: 'newest-first', lists: [{ id: 'preferiti', name: 'Preferiti', favorites: [], notes: {} }], defaultListId: null });
+const collectionList = () => ({id:'collection',name:'Collezione',kind:'collection',favorites:[],notes:{},purchases:{}});
+const emptyLibrary = () => ({ schemaVersion: 2, listOrder: 'newest-first', lists: [{ id: 'preferiti', name: 'Preferiti', favorites: [], notes: {} },collectionList()], defaultListId: null });
+function purchasePrice(value=1){const amount=Number(value);if(!Number.isFinite(amount)||amount<0||amount>1000000)throw Error('Prezzo di acquisto non valido.');return Math.round(amount*100)/100;}
 const normalize = (text) => String(text).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 const activeSearchQuery = value => {
   const query = normalize(value || '').trim().replace(/\s+/g,' ');
@@ -109,7 +111,7 @@ function preloadHomeImages(urls, {createImage = () => new Image(), connection = 
 }
 function imageAssetURL(image, base, revision) {
   const url = new URL(image.replace(/^\//,''),base);
-  if (revision) url.searchParams.set('v',String(revision));
+  url.searchParams.set('v',[revision,'webp82'].filter(Boolean).join('-'));
   return url.href;
 }
 function rememberViewFilters(memory, state) {
@@ -702,7 +704,7 @@ function groupExpansionSets(sets) {
 function portableList(list, cards) {
   const byId = new Map(cards.map(card=>[card.id,card]));
   const ids = [...new Set(list.favorites)];
-  return {name:list.name,cards:ids.map(id=>({code:byId.has(id) ? cardExportCode(byId.get(id)) : null,variant:id}))};
+  return {name:list.name,cards:ids.map(id=>({code:byId.has(id) ? cardExportCode(byId.get(id)) : null,variant:id,...(list.kind==='collection'?{purchasePrice:list.purchases?.[id]??1}:{})}))};
 }
 function portableContent(value, cards) {
   if (!value || typeof value.name !== 'string' || !value.name.trim() || value.name.length>80 || !Array.isArray(value.cards) || value.cards.length>50000) throw new Error('JSON della lista non valido.');
@@ -719,7 +721,8 @@ function portableContent(value, cards) {
     if (!matches.length || new Set(matches.map(card=>`${card.game}:${card.code}`)).size>1) throw new Error('Codice mancante o ambiguo: '+entry.code);
     return (matches.find(card=>card.game === 'onepiece' && !card.isAlternative) || matches[0]).id;
   });
-  return {schemaVersion:1,favorites:[...new Set(favorites)],notes:{}};
+  const purchases=Object.fromEntries(value.cards.flatMap((entry,index)=>entry.purchasePrice===undefined?[]:[[favorites[index],purchasePrice(entry.purchasePrice)]]));
+  return {schemaVersion:1,favorites:[...new Set(favorites)],notes:{},...(Object.keys(purchases).length?{purchases}:{})};
 }
 
 function validateCollection(value, knownIds) {
@@ -751,9 +754,11 @@ function validateLibrary(value) {
     if (!list || typeof list.id !== 'string' || !list.id || ids.has(list.id) || typeof list.name !== 'string' || !list.name.trim() || list.name.trim().length > 80) throw new Error('Lista preferiti non valida.');
     ids.add(list.id);
     const content = validateCollection({ schemaVersion: 1, favorites: list.favorites, notes: list.notes });
-    return { id: list.id, name: list.name.trim(), favorites: content.favorites, notes: content.notes };
+    const personal=list.kind==='collection'||list.id==='collection'||normalize(list.name)==='collezione';
+    return { id: list.id, name: personal?'Collezione':list.name.trim(), favorites: content.favorites, notes: content.notes,...(personal?{kind:'collection',purchases:Object.fromEntries(content.favorites.map(id=>[id,purchasePrice(list.purchases?.[id]??1)]))}:{}) };
   });
   if (value.listOrder !== 'newest-first') lists.reverse();
+  if(!lists.some(list=>list.kind==='collection'))lists.push(collectionList());
   return { schemaVersion: 2, listOrder: 'newest-first', lists, defaultListId: ids.has(value.defaultListId) ? value.defaultListId : null };
 }
 function listContent(list) {
@@ -765,25 +770,26 @@ function importListContent(library, listId, value, cards = []) {
   return { ...library, lists: library.lists.map(list => {
     if (list.id !== listId) return list;
     const merged = mergeCollections(list, incoming);
-    return { ...list, favorites: merged.favorites, notes: merged.notes };
+    return { ...list, favorites: merged.favorites, notes: merged.notes,...(list.kind==='collection'?{purchases:Object.fromEntries(merged.favorites.map(id=>[id,purchasePrice(incoming.purchases?.[id]??list.purchases?.[id]??1)]))}:{}) };
   }) };
 }
-function assignFavoriteLists(library, cardId, listIds) {
+function assignFavoriteLists(library, cardId, listIds, price) {
   const selected = new Set(listIds);
   const id = cardId;
   return { ...library, lists: library.lists.map(list => {
     const exists = list.favorites.includes(id);
     const favorites = selected.has(list.id) ? exists ? list.favorites : [...list.favorites, id] : list.favorites.filter(value => value !== id);
-    return { ...list, favorites };
+    const purchases=list.kind==='collection'?Object.fromEntries(favorites.map(key=>[key,key===id?purchasePrice(price??list.purchases?.[key]??1):list.purchases?.[key]??1])):null;
+    return { ...list, favorites,...(purchases?{purchases}:{}) };
   }) };
 }
-function saveFavoriteSelection(library, cardId, listIds) {
+function saveFavoriteSelection(library, cardId, listIds, price=1) {
   if (!cardId || !listIds.length || listIds.some(id=>!library.lists.some(list=>list.id===id))) throw new Error('Seleziona almeno una lista.');
-  return assignFavoriteLists(library, cardId, listIds);
+  return assignFavoriteLists(library, cardId, listIds, price);
 }
 function clearFavoriteList(library, listId) {
   if (!library.lists.some(list=>list.id===listId)) throw new Error('Lista non disponibile.');
-  return {...library,lists:library.lists.map(list=>list.id===listId ? {...list,favorites:[],notes:{}} : list)};
+  return {...library,lists:library.lists.map(list=>list.id===listId ? {...list,favorites:[],notes:{},...(list.kind==='collection'?{purchases:{}}:{})} : list)};
 }
 function loadCollection(storage) {
   const current = storage.getItem(STORAGE_KEY);
@@ -812,10 +818,13 @@ function trackImageLoading(image, complete = () => {}) {
   return stop;
 }
 
-function loadVisibleImages(root, {Observer = globalThis.IntersectionObserver, concurrency = 6} = {}) {
+function loadVisibleImages(root, {Observer = globalThis.IntersectionObserver, concurrency = 16} = {}) {
   if (!root) return () => {};
+  // Native HTML sources are discovered immediately; the browser prioritizes the viewport.
+  const nativeImages=new Set([...root.querySelectorAll('img[src][loading]')].filter(image=>image.getAttribute?.('src')));
+  const nativeStops=[...nativeImages].map(image=>trackImageLoading(image));
   const pending = [...root.querySelectorAll('img[data-src], image[data-src], img.image-pending, image.image-pending')];
-  const resumed = pending.filter(image => !image.dataset.src).map(image => trackImageLoading(image));
+  const resumed = pending.filter(image => !image.dataset.src&&!nativeImages.has(image)).map(image => trackImageLoading(image));
   const images = pending.filter(image => image.dataset.src);
   const targetFor = image => image.ownerSVGElement || image;
   const targets = new Map(images.map(image => [targetFor(image), image]));
@@ -828,7 +837,7 @@ function loadVisibleImages(root, {Observer = globalThis.IntersectionObserver, co
   };
   if (!Observer) {
     const stops = images.map(image => { const stop = trackImageLoading(image); load(image); return stop; });
-    return () => [...stops, ...resumed].forEach(stop => stop());
+    return () => [...stops, ...resumed,...nativeStops].forEach(stop => stop());
   }
   const waiting = new Set(), active = new Map();
   let stopped = false;
@@ -852,7 +861,7 @@ function loadVisibleImages(root, {Observer = globalThis.IntersectionObserver, co
       else waiting.delete(image);
     }
     pump();
-  }, {rootMargin:'150px'});
+  }, {rootMargin:'900px'});
   images.forEach(image => observer.observe(targetFor(image)));
   return () => {
     stopped = true;
@@ -860,6 +869,7 @@ function loadVisibleImages(root, {Observer = globalThis.IntersectionObserver, co
     waiting.clear();
     for (const stop of active.values()) stop();
     resumed.forEach(stop => stop());
+    nativeStops.forEach(stop=>stop());
     active.clear();
   };
 }
@@ -879,9 +889,10 @@ function createCatalogLoader(metadata, loadFile, transform = card => card) {
       }).then(resolve,reject).finally(()=>{active--;pump();});
     }
   };
-  const ready = game => !metadata.cardFiles || files.filter(file=>file.game===game).every(file=>chunks.has(file.key));
-  return {ready, async load(games) {
-    const needed=files.filter(file=>games.includes(file.game));
+  const matches=(file,{sets=[],group}={})=>group ? !file.groups||file.groups.includes(group) : !sets.length||!file.sets||sets.some(set=>set.startsWith(file.game+':')&&file.sets.includes(set.slice(file.game.length+1)));
+  const ready = (game,selection) => !metadata.cardFiles || files.filter(file=>file.game===game&&matches(file,selection)).every(file=>chunks.has(file.key));
+  return {ready, async load(games,selection) {
+    const needed=files.filter(file=>games.includes(file.game)&&matches(file,selection));
     const waiting=needed.map(file=>{
       if(!requests.has(file.key))requests.set(file.key,new Promise((resolve,reject)=>queue.push({file,resolve,reject})).catch(error=>{requests.delete(file.key);throw error;}));
       return requests.get(file.key);
@@ -1006,7 +1017,7 @@ const shortDateLabel = (date, year = 'numeric') => printedDateLabel(date,true,ye
 async function renderCardmarketPrice(panel, references, language) {
   if (!panel) return;
   try {
-    const data = await loadCardmarketPrices(references[0]?.game || 'onepiece');
+    const data=await loadCardmarketPrices(references[0]?.game || 'onepiece');
     if (!panel.isConnected) return;
     panel.innerHTML = references.map(reference => {
       const quote = cardmarketQuote(data, reference, reference.productId, language);
@@ -1267,7 +1278,7 @@ window.addEventListener('scroll', syncBackToTop, { passive: true });
 function expansionArtwork(set) {
   if (!set.image) return `<span class="expansion-wordmark">${esc(set.name)}</span>`;
   if (set.imageFit) return `<svg class="expansion-product" viewBox="${set.imageFit.viewBox.join(' ')}" role="img" aria-label="${esc(set.name)}" focusable="false"><image data-src="${esc(set.image)}" width="${set.imageFit.width}" height="${set.imageFit.height}"/></svg>`;
-  return `<img data-src="${esc(set.image)}" alt="${esc(set.name)}" width="720" height="400" decoding="async"/>`;
+  return `<img src="${esc(set.image)}" loading="lazy" alt="${esc(set.name)}" width="720" height="400" decoding="async"/>`;
 }
 function renderIllustrators() {
   if (!illustratorIndex.length) illustratorIndex=indexIllustrators(catalog.cards);
@@ -1349,10 +1360,11 @@ function readRoute() {
   Object.assign(state, restoredViewFilters(viewFilterMemory,state.view,state.game,setId ? selectedSets : undefined,state.illustrator));
   if (state.view === 'illustrator' && window.matchMedia('(max-width:700px)').matches) state.size = 'small';
   const needed = cardGamesForView(state.view,state.game);
-  if (needed.some(game=>!catalogLoader.ready(game))) {
+  const selection=state.view==='catalog'?{sets:state.sets}:undefined;
+  if (needed.some(game=>!catalogLoader.ready(game,selection))) {
     document.documentElement.dataset.appLoading = 'true';
     const hash=location.hash;
-    requestCards(needed).then(()=>{if(location.hash===hash)readRoute();}).catch(error=>{if(location.hash===hash)showCatalogError(error);});
+    requestCards(needed,selection).then(()=>{if(location.hash===hash)readRoute();}).catch(error=>{if(location.hash===hash)showCatalogError(error);});
     return;
   }
   populateFilters(); render();
@@ -1369,7 +1381,7 @@ function tile(card) {
   const images = cardProductImages(card, cardDisplaySet(card, state.sets, catalog.sets).id);
   const image = images.find(image => image.language === card.imageLanguage) || images[0];
   const subtitle = card.category === 'DON!!' ? donProvenanceLabel(card,cardDisplaySet(card,state.sets,catalog.sets).id,catalog.products) : [cardPrintCode(card), ...cardRarities(card).filter(rarity => rarity && rarity !== 'Unknown')].join(' · ');
-  return `<article class="card-tile" data-card-game="${card.game}"><div class="card-art"><button class="art-open" data-open-card="${esc(card.id)}" aria-label="Apri ${esc(card.name)} — ${esc(card.code)} — ${esc(card.variantLabel)}"><img data-src="${image.image}" alt="${esc(card.name)} — ${esc(card.variantLabel)}" width="${card.imageWidth}" height="${card.imageHeight}" decoding="async"/></button>${favoriteMarkup(card)}</div><div class="card-caption"><button class="card-name" data-open-card="${esc(card.id)}" title="${esc(card.name)}">${esc(card.name)}</button><p class="card-subtitle" title="${esc(subtitle)}">${esc(subtitle)}</p></div></article>`;
+  return `<article class="card-tile" data-card-game="${card.game}"><div class="card-art"><button class="art-open" data-open-card="${esc(card.id)}" aria-label="Apri ${esc(card.name)} — ${esc(card.code)} — ${esc(card.variantLabel)}"><img src="${image.image}" loading="lazy" alt="${esc(card.name)} — ${esc(card.variantLabel)}" width="${card.imageWidth}" height="${card.imageHeight}" decoding="async"/></button>${favoriteMarkup(card)}</div><div class="card-caption"><button class="card-name" data-open-card="${esc(card.id)}" title="${esc(card.name)}">${esc(card.name)}</button><p class="card-subtitle" title="${esc(subtitle)}">${esc(subtitle)}</p>${state.view==='favorites'&&activeList().kind==='collection'?`<label class="purchase-price">Prezzo di acquisto <span><input type="number" min="0" max="1000000" step="0.01" value="${activeList().purchases?.[card.id]??1}" data-purchase-price="${esc(card.id)}" aria-label="Prezzo di acquisto: ${esc(card.name)}"/> €</span></label>`:''}</div></article>`;
 }
 function syncHeaderGame() {
   $$('[data-game]').forEach(button => { const active = button.dataset.game === state.game; button.classList.toggle('active', active); button.setAttribute('aria-pressed', active); });
@@ -1415,6 +1427,10 @@ function render() {
 }
 function renderCardResults() {
   const request = renderCardResults.version = (renderCardResults.version || 0) + 1;
+  if(typeof catalogLoader!=='undefined'&&state.view==='catalog'&&!catalogLoader.ready(state.game,{sets:state.sets})){
+    $('#gallery').setAttribute('aria-busy','true');
+    requestCards([state.game],{sets:state.sets}).then(()=>{if(request===renderCardResults.version){populateFilters();renderCardResults();}}).catch(showCatalogError);return;
+  }
   const view = state.view;
   const artist = state.view === 'illustrator', favorites = state.view === 'favorites';
   if (artist && !illustratorIndex.length) illustratorIndex=indexIllustrators(catalog.cards);
@@ -1460,11 +1476,16 @@ function appendCardBatch(extend = true) {
   const items = batch.flatMap((card,index)=>{
     const images = cardProductImages(card,cardDisplaySet(card,state.sets,catalog.sets).id);
     const image = images.find(image=>image.language===card.imageLanguage) || images[0];
-    return [...(artist && (index===0 || batch[index-1].game!==card.game) ? [{key:`heading:${card.game}`,game:card.game}] : []),{key:`${card.id}:${image.image}`,card}];
+    return [...(artist && (index===0 || batch[index-1].game!==card.game) ? [{key:`heading:${card.game}`,game:card.game}] : []),{key:`${card.id}:${image.image}:${state.view==='favorites'&&activeList().kind==='collection'?'collection':''}`,card}];
   });
   stopGalleryImages();
   reconcileChildren($('#gallery'),items,item=>markupNode(item.card ? tile(item.card) : `<h3 class="gallery-game-heading">${esc(gameName(item.game))}</h3>`));
   syncFavoriteButtons($('#gallery'));
+  if(state.view==='favorites'&&activeList().kind==='collection')for(const input of $('#gallery').querySelectorAll('[data-purchase-price]')){
+    const value=String(activeList().purchases?.[input.dataset.purchasePrice]??1);
+    if(document.activeElement!==input&&input.value!==value)input.value=value;
+  }
+  for(const image of [...$('#gallery').querySelectorAll('img')].slice(0,12)){image.loading='eager';image.fetchPriority='high';}
   $('#card-size').value = state.size;
   $('#gallery').dataset.size = state.size;
   syncChoiceSelects();
@@ -1521,7 +1542,8 @@ function renderFavoriteLists() {
   $('#default-favorite-list').value = collection.defaultListId || activeListId;
   $('#auto-save-list').checked = !!collection.defaultListId;
   for (const control of $$('#favorites-heading button, #favorites-heading input, #favorites-heading select')) control.disabled = libraryLoading;
-  $('#delete-list').disabled = libraryLoading || collection.lists.length === 1;
+  $('#delete-list').disabled = libraryLoading || collection.lists.length === 1 || activeList().kind==='collection';
+  $('#rename-list').disabled = libraryLoading || activeList().kind==='collection';
   $('#clear-list').disabled = libraryLoading || !activeList().favorites.length && !Object.keys(activeList().notes).length;
 }
 function refreshFavorites(message, changedIds) {
@@ -1563,6 +1585,8 @@ function toggleFavorite(id) {
   const card = cardsById.get(id);
   $('#favorite-card-label').textContent = `${card.name} · ${cardPrintCode(card)}`;
   renderFavoriteChoices();
+  $('#purchase-price').value = collection.lists.find(l=>l.kind==='collection')?.purchases?.[id]??1;
+  syncPurchaseChoice();
   $('#favorite-dialog').showModal();
   $('#favorite-dialog').scrollTop = 0;
   $('#favorite-list-choices').scrollTop = 0;
@@ -1580,6 +1604,11 @@ function openListName(action) {
 function openCard(id, mode = 'card', productSetId, preferredLanguage) {
   let card = catalog.cards.find(card => card.id === id);
   if (!card) return;
+  const selection={group:cardArtworkKey(card)};
+  if(typeof catalogLoader!=='undefined'&&!catalogLoader.ready(card.game,selection)){
+    const request=openCard.request=(openCard.request||0)+1;
+    requestCards([card.game],selection).then(()=>{if(openCard.request===request)openCard(id,mode,productSetId,preferredLanguage);}).catch(error=>toast(error.message));return;
+  }
   stopDetailImage();
   const previous = catalog.cards.find(card => card.id === currentCardId);
   const sameArtwork = previous && cardArtworkKey(previous) === cardArtworkKey(card) && $('#card-dialog').open;
@@ -1716,7 +1745,7 @@ document.addEventListener('click', event => {
   if (button.dataset.step) return stepCard(Number(button.dataset.step));
   if (button.id === 'reset-filters' || button.dataset.action === 'reset') return resetFilters();
   if (button.hasAttribute('data-new-list')) return openListName('create');
-  if (button.id === 'rename-list') return openListName('rename');
+  if (button.id === 'rename-list' && activeList().kind!=='collection') return openListName('rename');
   if (button.id === 'clear-list' && (activeList().favorites.length || Object.keys(activeList().notes).length)) {
     pendingListAction = activeList().id;
     $('#clear-list-message').textContent = `Vuoi davvero svuotare la lista '${activeList().name}'?`;
@@ -1728,7 +1757,7 @@ document.addEventListener('click', event => {
     $('#clear-list-dialog').close();
     refreshFavorites('Lista svuotata');
   }
-  if (button.id === 'delete-list' && collection.lists.length > 1) {
+  if (button.id === 'delete-list' && collection.lists.length > 1 && activeList().kind!=='collection') {
     pendingListAction = activeList().id;
     $('#delete-list-message').textContent = `Eliminare “${activeList().name}”? Le carte salvate nelle altre liste rimangono disponibili.`;
     $('#delete-list-dialog').showModal();
@@ -1736,7 +1765,7 @@ document.addEventListener('click', event => {
   }
   if (button.id === 'confirm-delete-list') {
     if (collection.lists.length > 1) {
-      collection.lists = collection.lists.filter(list => list.id !== pendingListAction);
+      collection.lists = collection.lists.filter(list => list.id !== pendingListAction || list.kind==='collection');
       if (collection.defaultListId === pendingListAction) collection.defaultListId = null;
       activeListId = activeList().id;
         refreshFavorites('Lista eliminata');
@@ -1844,11 +1873,14 @@ $('#favorite-form').addEventListener('submit', event => {
   if (libraryLoading) return;
   const selected = $$('#favorite-list-choices input:checked').map(input => input.value);
   if (!selected.length) return;
-  collection = saveFavoriteSelection(collection, pendingFavoriteId, selected);
+  try { collection = saveFavoriteSelection(collection, pendingFavoriteId, selected, $('#purchase-price').value); } catch(error) { toast(error.message); return; }
   $('#favorite-dialog').close();
   refreshFavorites('Preferiti aggiornati', [pendingFavoriteId]);
 });
+function syncPurchaseChoice(){const personal=collection.lists.find(l=>l.kind==='collection');$('#purchase-price-row').hidden=!$$('#favorite-list-choices input:checked').some(input=>input.value===personal?.id);}
+$('#gallery').addEventListener('change',event=>{const input=event.target.closest('[data-purchase-price]');if(!input||activeList().kind!=='collection')return;try{activeList().purchases[input.dataset.purchasePrice]=purchasePrice(input.value);persist();}catch(error){input.value=activeList().purchases[input.dataset.purchasePrice]??1;toast(error.message);}});
 $('#favorite-list-choices').addEventListener('change', () => {
+  syncPurchaseChoice();
   $('#favorite-form button[type="submit"]').disabled = !$('#favorite-list-choices input:checked');
 });
 $('#list-name-form').addEventListener('submit', event => {
@@ -1952,8 +1984,8 @@ function loadCatalogFile(file) {
 function displayCard(card) {
   return {...card,setName:setLabels.get(card.game+':'+card.setId),image:imageAssetURL(card.image,assetBase,card.imageRevision),imageVersions:card.imageVersions?.map(version=>({...version,image:imageAssetURL(version.image,assetBase,card.imageRevision)}))};
 }
-function requestCards(games) {
-  return catalogLoader.load(games).then(cards=>{
+function requestCards(games,selection) {
+  return catalogLoader.load(games,selection).then(cards=>{
     if (cards.length === catalog.cards.length) return;
     catalog.cards=cards;cardsById=new Map(cards.map(card=>[card.id,card]));illustratorIndex=[];
     filterEngine ||= createCardFilterWorker(new URL('filter-worker.js',assetBase));

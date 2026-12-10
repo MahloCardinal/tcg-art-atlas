@@ -25,7 +25,7 @@
         ]
       },
       {
-        "source": "**/*.@(html|js|css|svg|json)",
+        "source": "**/*.@(html|js|css|svg|json|webmanifest)",
         "headers": [
           {
             "key": "Cache-Control",

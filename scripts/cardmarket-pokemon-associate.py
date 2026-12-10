@@ -27,7 +27,9 @@ def feature(file):
         im = im.transpose(Image.Transpose.ROTATE_90)
     w, h = im.size
     result = []
-    for box in [(0.08, .13, .92, .54), (.03, .025, .97, .975), (.06, .52, .94, .88)]:
+    # Keep the lower-right illustration stamp separate from the artwork score:
+    # glare can alter the full scan while the event mark identifies the printing.
+    for box in [(0.08, .13, .92, .54), (.03, .025, .97, .975), (.06, .52, .94, .88), (.60, .40, .96, .57)]:
         a, b, c, d = box
         patch = im.crop((round(w*a), round(h*b), round(w*c), round(h*d))).resize((32, 32), Image.Resampling.LANCZOS)
         pixels = np.asarray(patch, dtype=np.float32)
@@ -42,7 +44,7 @@ def distance(first, second):
         h = int(np.count_nonzero(a != b))
         mae = float(np.abs(x-y).mean())
         parts.append((h, mae))
-    return {'art': parts[0][0], 'full': parts[1][0], 'text': parts[2][0],
+    return {'art': parts[0][0], 'full': parts[1][0], 'text': parts[2][0], 'stamp': parts[3][0],
             'score': round(parts[0][0] + parts[1][0]*.45 + parts[2][0]*.25 + parts[0][1]/8 + parts[1][1]/16, 3)}
 
 
@@ -77,7 +79,7 @@ def main():
         for i, row in enumerate(review[start:start+24]):
             x, y = i%4*400, i//4*248
             draw.text((x+3,y), f"{start+i} {row['cardId']}", fill='black')
-            images = [(ROOT/'public'/row['image'], 'LOCAL')]+[(Path(ref['file']), f"{ref['idProduct']} {ref['score']}") for ref in row['candidates'][:2]]
+            images = [(ROOT/'public'/row['image'], 'LOCAL')]+[(Path(ref['file']), f"{ref['idProduct']} {ref['score']} stamp:{ref['stamp']}") for ref in row['candidates'][:2]]
             for j, (file, label) in enumerate(images):
                 with Image.open(file) as im:
                     thumb = ImageOps.contain(im.convert('RGB'), (125, 185))

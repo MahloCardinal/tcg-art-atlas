@@ -136,13 +136,14 @@ export async function prepare(api,{target,readBlob=changedBlob,savePayload=async
   assert.equal(previous.labels?.github_repository,REPOSITORY_ID,'Base incrementale assente: eseguire npm run hosting:inizializza');
   await ensureCommit(baseline);
   const previousTree=await treeAt(baseline),currentTree=await treeAt(target),previousFiles=await manifest(api,previous);
-  const plan=makePlan(previousTree,currentTree,previousFiles),payloads={},payloadPaths={};let changedBytes=0;
-  await mapLimit(plan.changed,6,async name=>{
+  const plan=makePlan(previousTree,currentTree,previousFiles),payloads={},payloadPaths={};let changedBytes=0,prepared=0;
+  await mapLimit(plan.changed,32,async name=>{
     const bytes=await readBlob(currentTree[name],name,target);changedBytes+=bytes.length;
     if(name.endsWith('.webp')){assert.equal(bytes.toString('ascii',0,4),'RIFF',name);assert.equal(bytes.toString('ascii',8,12),'WEBP',name);assert.equal(bytes.readUInt32LE(4)+8,bytes.length,name);}
     const compressed=await compress(bytes,{level:9}),digest=hash(compressed);plan.files[name]=digest;
     await savePayload(digest,compressed,name);payloads[digest]=compressed.length;
     if(name.startsWith('/cards/')){await materialize(name,bytes);payloadPaths[digest]=name;}
+    if(++prepared%1000===0)console.log(JSON.stringify({prepared,total:plan.changed.length}));
   });
   const configuration=JSON.parse((await blob((await git(['rev-parse',target+':firebase.json'])).toString().trim())).toString('utf8'));
   const config=servingConfig(configuration);
@@ -176,9 +177,11 @@ export async function publish(api,plan,{readPayload,verifyHead=async()=>{},verif
     if(result.uploadUrl){const url=new URL(result.uploadUrl);assert.equal(url.protocol,'https:');assert.equal(url.hostname,'upload-firebasehosting.googleapis.com');plan.uploadUrl=result.uploadUrl;}
   }
   assert.ok(!required.size||plan.uploadUrl,'URL caricamento assente');
-  await mapLimit([...required],6,async digest=>{
+  let uploaded=0;
+  await mapLimit([...required],50,async digest=>{
     const bytes=await readPayload(digest);assert.equal(hash(bytes),digest,'Payload alterato');
     await api.upload(plan.uploadUrl+'/'+digest,bytes);
+    if(++uploaded%500===0)console.log(JSON.stringify({uploaded,total:required.size}));
   });
   await api.request('PATCH','/'+created.name,{status:'FINALIZED'},{updateMask:'status'});
   assert.equal((await live(api)).name,expected,'Un altro deploy è intervenuto: nuova versione non pubblicata');

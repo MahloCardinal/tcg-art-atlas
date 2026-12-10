@@ -38,7 +38,10 @@ export async function saveCatalog(catalog,directory=site,{maxBytes=3_000_000}={}
   for(const chunk of chunks){
     const key=digest(chunk.json),file=`data/${chunk.game}_${String(counters[chunk.game]=(counters[chunk.game]||0)+1).padStart(2,'0')}_${key}.js`;
     await writeFile(path.join(directory,file),chunkPrefix(key)+chunk.json+';\n');
-    cardFiles.push({game:chunk.game,file,key,count:chunk.count});
+    const records=JSON.parse(chunk.json);
+    cardFiles.push({game:chunk.game,file,key,count:chunk.count,
+      sets:[...new Set(records.flatMap(c=>c.setIds||[c.setId]))],
+      groups:[...new Set(records.map(c=>c.game+':'+(c.game==='pokemon'?c.artworkGroup||c.code:c.category==='DON!!'?c.artworkGroup||c.id:c.code)))]});
   }
   const {cards,cardFiles:oldFiles,homeImages:oldImages,...metadata}=catalog;
   const homeImages=Object.fromEntries(['pokemon','onepiece'].map(game=>{

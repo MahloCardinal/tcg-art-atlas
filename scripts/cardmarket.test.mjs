@@ -109,17 +109,19 @@ test('Le dieci Dash Pack OP14 e OP15 usano le promo CM, senza prezzi delle carte
 
 test('I DON giapponesi mantengono le V.1 nere e la provenienza EB04 delle stampe Egghead',async()=>{
   const guide=JSON.parse(await readFile(new URL('../public/cardmarket-prices.json',import.meta.url),'utf8'));
-  for(const [productId,cardId,idProduct]of [['OP16','op-don-698313',891010],['OP15','op-don-686650',874982],['OP14','op-don-672185',862018],['EB04','op-don-672188',883607]]){
+  for(const [productId,cardId,idProduct]of [['OP16','op-don-698313',891010],['OP15','op-don-686650',874982],['OP14','op-don-672185',862018],['EB04','op-don-EB04-672188',883607]]){
     assert.equal(guide.entries.find(row=>row.productId===productId&&row.cardId===cardId&&row.language==='ja')?.idProduct,idProduct);
     assert.equal(SET_MARKETS[productId].bindings.find(row=>row[0]===cardId&&row[1]==='ja')?.[3],1);
   }
-  for(const id of ['op-EB04-028','op-don-672188']){
+  for(const id of ['op-EB04-028']){
     const card=catalog.cards.find(row=>row.id===id);
     assert.deepEqual(card.productVersions.find(row=>row.productId==='OP14').languages,['en']);
     assert.deepEqual(card.productVersions.find(row=>row.productId==='EB04').languages,['ja']);
     assert.ok(!guide.entries.some(row=>row.cardId===id&&row.productId==='OP14'&&row.language==='ja'));
     assert.ok(guide.entries.some(row=>row.cardId===id&&row.productId==='EB04'&&row.language==='ja'));
   }
+  assert.deepEqual(catalog.cards.find(c=>c.id==='op-don-672188').productVersions.map(p=>p.productId),['OP14']);
+  assert.deepEqual(catalog.cards.find(c=>c.id==='op-don-EB04-672188').productVersions.map(p=>p.productId),['EB04']);
 });
 
 test('Il confronto distingue le cornici anche se la sola illustrazione è identica',()=>{

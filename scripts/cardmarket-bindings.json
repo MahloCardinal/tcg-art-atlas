@@ -1880,6 +1880,18 @@
         "ja",
         891010,
         1
+      ],
+      [
+        "op-don-698314",
+        "en",
+        891009,
+        null
+      ],
+      [
+        "op-don-698314",
+        "ja",
+        891011,
+        null
       ]
     ],
     "unlisted": [],
@@ -1890,7 +1902,17 @@
       "Le anteprime esterne possono riutilizzare la base per le varianti. Oro/argento e cornici speciali sono distinti; non dedurre le versioni dai suffissi locali o dall’ordine numerico degli ID."
     ],
     "verificationNotes": [
-      "op-don-698313 giapponese: confrontata la scansione originale CM 891010, V.1 con bordo nero. Non usare il prezzo V.2 con bordo oro. Fonte: https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Time-of-Battle-Asia-Region-Legal/Don-OP16-V1"
+      "op-don-698313 giapponese: confrontata la scansione originale CM 891010, V.1 con bordo nero. Non usare il prezzo V.2 con bordo oro. Fonte: https://www.cardmarket.com/it/OnePiece/Products/Singles/The-Time-of-Battle-Asia-Region-Legal/Don-OP16-V1",
+      {
+        "cardIds": [
+          "op-don-698314"
+        ],
+        "checkedAt": "2026-12-10",
+        "reason": "Bordo oro e artwork confrontati sulle scansioni originali inglese e giapponese; stessa variante, lingue separate nel selettore.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/OP16/891011/891011.jpg"
+        ]
+      }
     ]
   },
   "OP15": {
@@ -8580,6 +8602,18 @@
         "en",
         858370,
         1
+      ],
+      [
+        "op-don-660710",
+        "en",
+        858371,
+        null
+      ],
+      [
+        "op-don-660710",
+        "ja",
+        845696,
+        null
       ]
     ],
     "unlisted": [
@@ -8848,6 +8882,24 @@
       "Codice ed edizione verificati nel Product Catalog CardMarket. Le tabelle sono curate: non riassegnare durante il refresh.",
       "Le ristampe di tornei/prodotti diversi dal booster e le lingue non verificate restano nel report senza prendere prezzi di altre stampe.",
       "Le anteprime esterne possono riutilizzare la base per le varianti. Oro/argento e cornici speciali sono distinti; non dedurre le versioni dai suffissi locali o dall’ordine numerico degli ID."
+    ],
+    "verificationNotes": [
+      {
+        "reason": "DON dei set principali: bordi oro confrontati con scansioni originali CM e TCGPlayer. OP18 nero 923825 privo di immagine CM; la scansione 923826 mostra il bordo oro e appartiene soltanto alla variante oro.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/OP18/923826/923826.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-660710"
+        ],
+        "checkedAt": "2026-12-10",
+        "reason": "Bordo oro e artwork confrontati sulle scansioni originali inglese e giapponese; stessa variante, lingue separate nel selettore.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/OP13/845696/845696.jpg"
+        ]
+      }
     ]
   },
   "OP12": {
@@ -48533,6 +48585,66 @@
         "en",
         873871,
         2
+      ],
+      [
+        "op-don-677559",
+        "en",
+        873733,
+        null
+      ],
+      [
+        "op-don-677567",
+        "en",
+        873737,
+        null
+      ],
+      [
+        "op-don-677569",
+        "en",
+        873735,
+        null
+      ],
+      [
+        "op-don-677571",
+        "en",
+        873739,
+        null
+      ],
+      [
+        "op-don-710746",
+        "en",
+        873731,
+        null
+      ],
+      [
+        "op-don-677559",
+        "ja",
+        864646,
+        null
+      ],
+      [
+        "op-don-677567",
+        "ja",
+        864644,
+        null
+      ],
+      [
+        "op-don-677569",
+        "ja",
+        864640,
+        null
+      ],
+      [
+        "op-don-677571",
+        "ja",
+        864642,
+        null
+      ],
+      [
+        "op-don-710746",
+        "ja",
+        864648,
+        null
       ]
     ],
     "unlisted": [],
@@ -48577,7 +48689,57 @@
     },
     "verificationNotes": [
       "Associazioni fissate per codice, prodotto, lingua e tipo di stampa; il refresh giornaliero non riassegna gli ID.",
-      "Le anteprime esterne possono confondere normale, foil, full art e alternate art. Non usare il prezzo o l’ordine numerico degli ID per scegliere una versione."
+      "Le anteprime esterne possono confondere normale, foil, full art e alternate art. Non usare il prezzo o l’ordine numerico degli ID per scegliere una versione.",
+      {
+        "cardIds": [
+          "op-don-677559"
+        ],
+        "checkedAt": "2026-12-10",
+        "reason": "Bordo oro e artwork confrontati sulle scansioni originali inglese e giapponese; stessa variante, lingue separate nel selettore.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/EB03/864646/864646.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-677567"
+        ],
+        "checkedAt": "2026-12-10",
+        "reason": "Bordo oro e artwork confrontati sulle scansioni originali inglese e giapponese; stessa variante, lingue separate nel selettore.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/EB03/864644/864644.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-677569"
+        ],
+        "checkedAt": "2026-12-10",
+        "reason": "Bordo oro e artwork confrontati sulle scansioni originali inglese e giapponese; stessa variante, lingue separate nel selettore.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/EB03/864640/864640.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-677571"
+        ],
+        "checkedAt": "2026-12-10",
+        "reason": "Bordo oro e artwork confrontati sulle scansioni originali inglese e giapponese; stessa variante, lingue separate nel selettore.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/EB03/864642/864642.jpg"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-don-710746"
+        ],
+        "checkedAt": "2026-12-10",
+        "reason": "Bordo oro e artwork confrontati sulle scansioni originali inglese e giapponese; stessa variante, lingue separate nel selettore.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/EB03/864648/864648.jpg"
+        ]
+      }
     ],
     "externalProducts": {
       "873871": {
@@ -49145,7 +49307,7 @@
         2
       ],
       [
-        "op-don-672188",
+        "op-don-EB04-672188",
         "ja",
         883607,
         1
@@ -50331,6 +50493,18 @@
         "op-EB05-016_p2",
         "en",
         918791,
+        null
+      ],
+      [
+        "op-don-728606",
+        "en",
+        920096,
+        null
+      ],
+      [
+        "op-don-728608",
+        "en",
+        920094,
         null
       ]
     ],
@@ -63987,6 +64161,229 @@
     "verificationNotes": [
       "Associazioni fissate per codice, prodotto, lingua e tipo di stampa; il refresh giornaliero non riassegna gli ID.",
       "Le anteprime esterne possono confondere normale, foil, full art e alternate art. Non usare il prezzo o l’ordine numerico degli ID per scegliere una versione."
+    ]
+  },
+  "SD01": {
+    "editions": {
+      "en": 6770
+    },
+    "references": {
+      "en": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Set-Sail-Deck-Set"
+    },
+    "imageSets": {
+      "en": "SD01"
+    },
+    "bindings": [
+      [
+        "op-OP16-001_p2",
+        "en",
+        909957,
+        null
+      ],
+      [
+        "op-OP15-098_p2",
+        "en",
+        909954,
+        null
+      ],
+      [
+        "op-TCG716431",
+        "en",
+        910139,
+        null
+      ],
+      [
+        "op-TCG716432",
+        "en",
+        910072,
+        null
+      ],
+      [
+        "op-TCG716433",
+        "en",
+        910105,
+        null
+      ],
+      [
+        "op-TCG716434",
+        "en",
+        910108,
+        null
+      ],
+      [
+        "op-TCG716518",
+        "en",
+        910080,
+        null
+      ],
+      [
+        "op-TCG716628",
+        "en",
+        910103,
+        null
+      ],
+      [
+        "op-TCG716634",
+        "en",
+        910091,
+        null
+      ],
+      [
+        "op-TCG716653",
+        "en",
+        910074,
+        null
+      ],
+      [
+        "op-TCG716663",
+        "en",
+        910081,
+        null
+      ],
+      [
+        "op-TCG716665",
+        "en",
+        910084,
+        null
+      ],
+      [
+        "op-TCG716666",
+        "en",
+        910112,
+        null
+      ],
+      [
+        "op-TCG716667",
+        "en",
+        910140,
+        null
+      ],
+      [
+        "op-TCG716668",
+        "en",
+        910138,
+        null
+      ],
+      [
+        "op-TCG716669",
+        "en",
+        910100,
+        null
+      ],
+      [
+        "op-TCG716670",
+        "en",
+        910095,
+        null
+      ],
+      [
+        "op-TCG716725",
+        "en",
+        910116,
+        null
+      ],
+      [
+        "op-TCG716726",
+        "en",
+        910088,
+        null
+      ],
+      [
+        "op-TCG716727",
+        "en",
+        910079,
+        null
+      ],
+      [
+        "op-TCG716741",
+        "en",
+        910131,
+        null
+      ],
+      [
+        "op-TCG716742",
+        "en",
+        910121,
+        null
+      ],
+      [
+        "op-TCG716743",
+        "en",
+        910124,
+        null
+      ],
+      [
+        "op-TCG716744",
+        "en",
+        910098,
+        null
+      ],
+      [
+        "op-TCG721562",
+        "en",
+        910077,
+        null
+      ],
+      [
+        "op-TCG721563",
+        "en",
+        910128,
+        null
+      ],
+      [
+        "op-TCG721564",
+        "en",
+        910141,
+        null
+      ],
+      [
+        "op-TCG721565",
+        "en",
+        910135,
+        null
+      ]
+    ],
+    "unlisted": [
+      {
+        "cardId": "op-TCG716430",
+        "language": "en",
+        "reason": "Numero e timbro Set Sail da verificare sulla scheda CM.",
+        "candidateProductIds": []
+      },
+      {
+        "cardId": "op-TCG716739",
+        "language": "en",
+        "reason": "Numero e timbro Set Sail da verificare sulla scheda CM.",
+        "candidateProductIds": []
+      }
+    ]
+  },
+  "SPECIAL_TOURNAMENTS": {
+    "editions": {
+      "en": 5262
+    },
+    "references": {
+      "en": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Nico-Robin-OP15-109-V1"
+    },
+    "bindings": [
+      [
+        "op-TCG710741",
+        "en",
+        901283,
+        1
+      ]
+    ],
+    "unlisted": [],
+    "verificationNotes": [
+      {
+        "cardIds": [
+          "op-TCG710741"
+        ],
+        "reason": "Nico Robin OP15-109 CS26-27 Regionals Season 2 Top 16: scheda esatta fornita dall’utente e confermata nel catalogo ufficiale CM, espansione 5262.",
+        "sources": [
+          "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Nico-Robin-OP15-109-V1"
+        ]
+      }
     ]
   }
 }

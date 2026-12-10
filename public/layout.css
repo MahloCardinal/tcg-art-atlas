@@ -172,3 +172,24 @@ body:not(.legal-page) { min-height: 100svh; display: flex; flex-direction: colum
   .illustrator-tile { padding: 14px 12px; gap: 16px; }
   .illustrator-name { font-size: 13px; }
 }
+
+/* Header, espansioni e collezione personale. */
+.purchase-price { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 5px 10px; margin-top: 12px; font-size: 11px; color: var(--muted); }
+.purchase-price>span { display: inline-flex; align-items: center; gap: 5px; }
+.purchase-price input { width: 76px; height: 30px; padding: 4px 7px; color: var(--text); }
+.app-header { background: #191c24f5; border-bottom-color: #ffffff0d; }
+.app-header-inner { gap: 20px; }
+.game-picker { flex: 0 0 auto; width: auto; }
+.game-picker summary { gap: 4px; padding: 0 4px; }
+.picker-chevron { background: transparent; width: 22px; }
+.app-header-inner>.view-tabs { border-left: 0; padding-left: 12px; gap: 4px; }
+.app-header-inner>.view-tabs button { position: relative; height: 44px; padding-inline: 12px; border-radius: 0; background: transparent; }
+.app-header-inner>.view-tabs button.active::after { content: ''; position: absolute; bottom: 1px; left: 12px; right: 12px; height: 2px; border-radius: 2px; background: var(--accent); }
+.app-header-inner>.view-tabs button:hover { color: var(--accent); background: transparent; }
+.app-header-inner>.account-menu { margin-left: auto; }
+.game-options { padding: 8px; border-color: #ffffff12; box-shadow: 0 16px 40px #0005; }
+.expansion-tile { padding: 14px; border: 1px solid #ffffff0a; border-radius: 14px; background: var(--panel); transition: border-color .2s,transform .2s,background-color .2s; }
+.expansion-tile .expansion-art { background: transparent; border: 0; margin-bottom: 12px; }
+.expansion-tile:hover { border-color: #d59aa940; background: #2d323e; }
+.expansion-tile .expansion-name { font-size: 13px; font-weight: 650; }
+@media(max-width:700px) { .app-header-inner { gap: 12px; } .expansion-tile { padding: 12px; } }

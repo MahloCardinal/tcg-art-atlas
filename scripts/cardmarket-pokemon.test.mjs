@@ -16,12 +16,12 @@ const bindings=pokemonBindings(),byId=new Map(catalog.cards.map(card=>[card.id,c
 const products={version:1,createdAt:'2026-12-03T14:00:00+0100',products:bindings.map(binding=>({idProduct:binding.idProduct,idCategory:51,idExpansion:binding.idExpansion,name:binding.catalogName}))};
 
 test('174 prodotti inglesi e le provenienze giapponesi hanno associazioni esplicite',()=>{
-  const report=auditPokemonMappings(catalog,products);assert.equal(report.products,530);assert.equal(report.mapped,53011);
+  const report=auditPokemonMappings(catalog,products);assert.equal(report.products,530);assert.equal(report.mapped,53053);
   assert.equal(Object.values(POKEMON_MARKETS).filter(m=>m.editions.en).length,174);
   for(const [productId,count]of [['BASE_SET',102],['JUNGLE',64],['FOSSIL',62],['BASE_SET_2',130],['TEAM_ROCKET',83],['gym1',132],['gym2',132],['neo1',111],['neo2',75],['neo3',66],['neo4',113],['ecard1',165],['cc_aquapolis',186],['cc_skyridge',182],['cc_ex-ruby-sapphire',112]]){
     assert.equal(bindings.filter(b=>b.productId===productId&&b.language==='en').length,count,productId);
   }
-  assert.equal(auditPokemonGuide(catalog,guide).mapped,53011);assert.equal(bindings.filter(b=>b.language==='ja').length,33552);
+  assert.equal(auditPokemonGuide(catalog,guide).mapped,53053);assert.equal(bindings.filter(b=>b.language==='ja').length,33552);
 });
 
 test('Le promo verificate distinguono numero giapponese, timbro di Lega e STAFF',()=>{
@@ -244,7 +244,7 @@ test('La preparazione dei casi aperti usa solo i candidati registrati e la lingu
 test('Il documento locale distingue prodotti senza prezzo e associazioni ancora da confermare',()=>{
   const base=byId.get('pk-BASE_SET-1'),markets={BASE_SET:{unlisted:[{cardId:base.id,language:'ja',reason:'Da controllare'}]}};
   const entries=pokemonMissing(catalog,{entries:[{cardId:base.id,productId:'BASE_SET',language:'en',idProduct:660227,trend:null}]},markets);
-  assert.equal(entries.length,2);assert.equal(entries[0].status,'unverified');assert.equal(entries[1].status,'no_price');
+  assert.equal(entries.length,2);assert.equal(entries[0].status,'unlisted');assert.equal(entries[1].status,'no_price');
   const search=new URL(entries[0].search);assert.equal(search.searchParams.get('language'),'7');assert.equal(search.searchParams.get('searchString'),base.name);
   const html=reviewHtml(catalog,entries);assert.match(html,/idProduct=660227&amp;language=1/);assert.match(html,/Ricerca CardMarket/);assert.match(html,/Prodotto associato, prezzo non disponibile/);
   assert.match(reviewHtml(catalog,[{...entries[0],name:'<script>test</script>'}]),/&lt;script&gt;test&lt;\/script&gt;/);

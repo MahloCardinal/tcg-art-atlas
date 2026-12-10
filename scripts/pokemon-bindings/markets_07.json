@@ -101331,6 +101331,70 @@
           "marketRarity": "Promo",
           "marketNumber": "178"
         }
+      },
+      {
+        "cardId": "pk-cc_swsh-black-star-promos-swsh028",
+        "language": "en",
+        "idProduct": 453308,
+        "idExpansion": 2916,
+        "printing": "product",
+        "number": "SWSH028",
+        "catalogName": "Duraludon [Metal Claw | Steel Beam]",
+        "image": "cards/pokemon/SWSH_BLACK_STAR_PROMOS/SWSH028.webp",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2916",
+        "checkedAt": "2026-12-10",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SWSH/453308/453308.jpg",
+          "comparison": "Confronto manuale della scansione originale CM con quella locale: numero, illustrazione, formato normale e timbri corrispondenti. Escluse le schede Oversized, STAFF e gli artwork differenti presenti fra i candidati. Controllo 2026-12-10."
+        }
+      },
+      {
+        "cardId": "pk-cc_swsh-black-star-promos-swsh217",
+        "language": "en",
+        "idProduct": 651355,
+        "idExpansion": 2916,
+        "printing": "product",
+        "number": "SWSH217",
+        "catalogName": "Morpeko V-UNION [Burst Wheel]",
+        "image": "cards/pokemon/SWSH_BLACK_STAR_PROMOS/SWSH217.webp",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2916",
+        "checkedAt": "2026-12-10",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SWSH/651355/651355.jpg",
+          "comparison": "Confronto manuale della scansione originale CM con quella locale: numero, illustrazione, formato normale e timbri corrispondenti. Escluse le schede Oversized, STAFF e gli artwork differenti presenti fra i candidati. Controllo 2026-12-10."
+        }
+      },
+      {
+        "cardId": "pk-cc_swsh-black-star-promos-swsh218",
+        "language": "en",
+        "idProduct": 651356,
+        "idExpansion": 2916,
+        "printing": "product",
+        "number": "SWSH218",
+        "catalogName": "Morpeko V-UNION [Electric Ball]",
+        "image": "cards/pokemon/SWSH_BLACK_STAR_PROMOS/SWSH218.webp",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2916",
+        "checkedAt": "2026-12-10",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SWSH/651356/651356.jpg",
+          "comparison": "Confronto manuale della scansione originale CM con quella locale: numero, illustrazione, formato normale e timbri corrispondenti. Escluse le schede Oversized, STAFF e gli artwork differenti presenti fra i candidati. Controllo 2026-12-10."
+        }
+      },
+      {
+        "cardId": "pk-cc_swsh-black-star-promos-swsh288",
+        "language": "en",
+        "idProduct": 682978,
+        "idExpansion": 2916,
+        "printing": "product",
+        "number": "SWSH288",
+        "catalogName": "Morpeko V-UNION [All You Can Eat]",
+        "image": "cards/pokemon/SWSH_BLACK_STAR_PROMOS/SWSH288.webp",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2916",
+        "checkedAt": "2026-12-10",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SWSH/682978/682978.jpg",
+          "comparison": "Confronto manuale della scansione originale CM con quella locale: numero, illustrazione, formato normale e timbri corrispondenti. Escluse le schede Oversized, STAFF e gli artwork differenti presenti fra i candidati. Controllo 2026-12-10."
+        }
       }
     ],
     "unlisted": [
@@ -101341,50 +101405,6 @@
         "candidateProductIds": [
           439963,
           549421
-        ]
-      },
-      {
-        "cardId": "pk-cc_swsh-black-star-promos-swsh028",
-        "language": "en",
-        "reason": "Da verificare su CardMarket: numero, formato o finitura non confermati con sufficiente certezza.",
-        "candidateProductIds": [
-          453308,
-          886516,
-          742039,
-          516324
-        ]
-      },
-      {
-        "cardId": "pk-cc_swsh-black-star-promos-swsh217",
-        "language": "en",
-        "reason": "Da verificare su CardMarket: numero, formato o finitura non confermati con sufficiente certezza.",
-        "candidateProductIds": [
-          651355,
-          682979,
-          651356,
-          682978
-        ]
-      },
-      {
-        "cardId": "pk-cc_swsh-black-star-promos-swsh218",
-        "language": "en",
-        "reason": "Da verificare su CardMarket: numero, formato o finitura non confermati con sufficiente certezza.",
-        "candidateProductIds": [
-          651356,
-          682977,
-          651355,
-          682978
-        ]
-      },
-      {
-        "cardId": "pk-cc_swsh-black-star-promos-swsh288",
-        "language": "en",
-        "reason": "Da verificare su CardMarket: numero, formato o finitura non confermati con sufficiente certezza.",
-        "candidateProductIds": [
-          682978,
-          651353,
-          651355,
-          651354
         ]
       }
     ]
@@ -104627,19 +104647,281 @@
           "artDistance": 8,
           "comparison": "Numero della carta verificato nell’inventario originale CardMarket e confronto di illustrazione e testo della scansione."
         }
-      }
-    ],
-    "unlisted": [
+      },
       {
         "cardId": "pk-cc_xy-black-star-promos-xy01",
         "language": "en",
-        "reason": "Da verificare su CardMarket: numero, formato o finitura non confermati con sufficiente certezza.",
-        "candidateProductIds": [
-          281337,
-          547311,
-          289811
-        ]
+        "idProduct": 281337,
+        "idExpansion": 1612,
+        "printing": "product",
+        "number": "XY01",
+        "catalogName": "Chespin [Vine Whip | Seed Bomb]",
+        "image": "cards/pokemon/XY_BLACK_STAR_PROMOS/XY01.webp",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1612",
+        "checkedAt": "2026-12-10",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/XYPR/281337/281337.jpg",
+          "comparison": "Confronto manuale della scansione originale CM con quella locale: numero, illustrazione, formato normale e timbri corrispondenti. Escluse le schede Oversized, STAFF e gli artwork differenti presenti fra i candidati. Controllo 2026-12-10."
+        }
       },
+      {
+        "cardId": "pk-cc_xy-black-star-promos-xy46",
+        "language": "en",
+        "idProduct": 289709,
+        "idExpansion": 1612,
+        "printing": "product",
+        "number": "XY46",
+        "catalogName": "Altaria [Clear Humming | Wing Attack]",
+        "image": "cards/pokemon/XY_BLACK_STAR_PROMOS/XY46.webp",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1612",
+        "checkedAt": "2026-12-10",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/XYPR/289709/289709.jpg",
+          "comparison": "Confronto manuale della scansione originale CM con quella locale: numero, illustrazione, formato normale e timbri corrispondenti. Escluse le schede Oversized, STAFF e gli artwork differenti presenti fra i candidati. Controllo 2026-12-10."
+        }
+      },
+      {
+        "cardId": "pk-cc_xy-black-star-promos-xy51",
+        "language": "en",
+        "idProduct": 289714,
+        "idExpansion": 1612,
+        "printing": "product",
+        "number": "XY51",
+        "catalogName": "Kyogre [Spring Tides | Ocean Cyclone]",
+        "image": "cards/pokemon/XY_BLACK_STAR_PROMOS/XY51.webp",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1612",
+        "checkedAt": "2026-12-10",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/XYPR/289714/289714.jpg",
+          "comparison": "Confronto manuale della scansione originale CM con quella locale: numero, illustrazione, formato normale e timbri corrispondenti. Escluse le schede Oversized, STAFF e gli artwork differenti presenti fra i candidati. Controllo 2026-12-10."
+        }
+      },
+      {
+        "cardId": "pk-cc_xy-black-star-promos-xy52",
+        "language": "en",
+        "idProduct": 289715,
+        "idExpansion": 1612,
+        "printing": "product",
+        "number": "XY52",
+        "catalogName": "Groudon [Rock Smash | Break Ground]",
+        "image": "cards/pokemon/XY_BLACK_STAR_PROMOS/XY52.webp",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1612",
+        "checkedAt": "2026-12-10",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/XYPR/289715/289715.jpg",
+          "comparison": "Confronto manuale della scansione originale CM con quella locale: numero, illustrazione, formato normale e timbri corrispondenti. Escluse le schede Oversized, STAFF e gli artwork differenti presenti fra i candidati. Controllo 2026-12-10."
+        }
+      },
+      {
+        "cardId": "pk-cc_xy-black-star-promos-xy64",
+        "language": "en",
+        "idProduct": 289722,
+        "idExpansion": 1612,
+        "printing": "product",
+        "number": "XY64",
+        "catalogName": "Rayquaza [Ozone Wall | Dragon Pulse]",
+        "image": "cards/pokemon/XY_BLACK_STAR_PROMOS/XY64.webp",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1612",
+        "checkedAt": "2026-12-10",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/XYPR/289722/289722.jpg",
+          "comparison": "Confronto manuale della scansione originale CM con quella locale: numero, illustrazione, formato normale e timbri corrispondenti. Escluse le schede Oversized, STAFF e gli artwork differenti presenti fra i candidati. Controllo 2026-12-10."
+        }
+      },
+      {
+        "cardId": "pk-cc_xy-black-star-promos-xy86",
+        "language": "en",
+        "idProduct": 289807,
+        "idExpansion": 1612,
+        "printing": "product",
+        "number": "XY86",
+        "catalogName": "MBlaziken EX [Moonsault Blaze]",
+        "image": "cards/pokemon/XY_BLACK_STAR_PROMOS/XY86.webp",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1612",
+        "checkedAt": "2026-12-10",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/XYPR/289807/289807.jpg",
+          "comparison": "Confronto manuale della scansione originale CM con quella locale: numero, illustrazione, formato normale e timbri corrispondenti. Escluse le schede Oversized, STAFF e gli artwork differenti presenti fra i candidati. Controllo 2026-12-10."
+        }
+      },
+      {
+        "cardId": "pk-cc_xy-black-star-promos-xy87",
+        "language": "en",
+        "idProduct": 289808,
+        "idExpansion": 1612,
+        "printing": "product",
+        "number": "XY87",
+        "catalogName": "MSwampert EX [Strongarm Impact]",
+        "image": "cards/pokemon/XY_BLACK_STAR_PROMOS/XY87.webp",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1612",
+        "checkedAt": "2026-12-10",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/XYPR/289808/289808.jpg",
+          "comparison": "Confronto manuale della scansione originale CM con quella locale: numero, illustrazione, formato normale e timbri corrispondenti. Escluse le schede Oversized, STAFF e gli artwork differenti presenti fra i candidati. Controllo 2026-12-10."
+        }
+      },
+      {
+        "cardId": "pk-cc_xy-black-star-promos-xy123",
+        "language": "en",
+        "idProduct": 291579,
+        "idExpansion": 1612,
+        "printing": "product",
+        "number": "XY123",
+        "catalogName": "Venusaur EX [Poison Powder | Jungle Hammer]",
+        "image": "cards/pokemon/XY_BLACK_STAR_PROMOS/XY123.webp",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1612",
+        "checkedAt": "2026-12-10",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/XYPR/291579/291579.jpg",
+          "comparison": "Confronto manuale della scansione originale CM con quella locale: numero, illustrazione, formato normale e timbri corrispondenti. Escluse le schede Oversized, STAFF e gli artwork differenti presenti fra i candidati. Controllo 2026-12-10."
+        }
+      },
+      {
+        "cardId": "pk-cc_xy-black-star-promos-xy171",
+        "language": "en",
+        "idProduct": 295162,
+        "idExpansion": 1612,
+        "printing": "product",
+        "number": "XY171",
+        "catalogName": "MSalamence EX [Savage Wing]",
+        "image": "cards/pokemon/XY_BLACK_STAR_PROMOS/XY171.webp",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1612",
+        "checkedAt": "2026-12-10",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/XYPR/295162/295162.jpg",
+          "comparison": "Confronto manuale della scansione originale CM con quella locale: numero, illustrazione, formato normale e timbri corrispondenti. Escluse le schede Oversized, STAFF e gli artwork differenti presenti fra i candidati. Controllo 2026-12-10."
+        }
+      },
+      {
+        "cardId": "pk-cc_xy-black-star-promos-xy183",
+        "language": "en",
+        "idProduct": 295172,
+        "idExpansion": 1612,
+        "printing": "product",
+        "number": "XY183",
+        "catalogName": "Mewtwo EX [Photon Wave | Psyburn]",
+        "image": "cards/pokemon/XY_BLACK_STAR_PROMOS/XY183.webp",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1612",
+        "checkedAt": "2026-12-10",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/XYPR/295172/295172.jpg",
+          "comparison": "Confronto manuale della scansione originale CM con quella locale: numero, illustrazione, formato normale e timbri corrispondenti. Escluse le schede Oversized, STAFF e gli artwork differenti presenti fra i candidati. Controllo 2026-12-10."
+        }
+      },
+      {
+        "cardId": "pk-cc_xy-black-star-promos-xy94",
+        "language": "en",
+        "idProduct": 289814,
+        "idExpansion": 1612,
+        "printing": "product",
+        "number": "XY94",
+        "catalogName": "Trevenant [Nervous Seed | Energy Press]",
+        "image": "cards/pokemon/XY_BLACK_STAR_PROMOS/XY94.webp",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1612",
+        "checkedAt": "2026-12-10",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/XYPR/289814/289814.jpg",
+          "comparison": "Confronto manuale della scansione originale CM con quella locale: numero, illustrazione, formato normale e timbri corrispondenti. Escluse le schede Oversized, STAFF e gli artwork differenti presenti fra i candidati. Controllo 2026-12-10."
+        }
+      },
+      {
+        "cardId": "pk-cc_xy-black-star-promos-xy104",
+        "language": "en",
+        "idProduct": 290097,
+        "idExpansion": 1612,
+        "printing": "product",
+        "number": "XY104",
+        "catalogName": "MMawile EX [Twin Grapple]",
+        "image": "cards/pokemon/XY_BLACK_STAR_PROMOS/XY104.webp",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1612",
+        "checkedAt": "2026-12-10",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/XYPR/290097/290097.jpg",
+          "comparison": "Confronto manuale della scansione originale CM con quella locale: numero, illustrazione, formato normale e timbri corrispondenti. Escluse le schede Oversized, STAFF e gli artwork differenti presenti fra i candidati. Controllo 2026-12-10."
+        }
+      },
+      {
+        "cardId": "pk-cc_xy-black-star-promos-xy122",
+        "language": "en",
+        "idProduct": 290099,
+        "idExpansion": 1612,
+        "printing": "product",
+        "number": "XY122",
+        "catalogName": "Blastoise EX [Rapid Spin | Splash Bomb]",
+        "image": "cards/pokemon/XY_BLACK_STAR_PROMOS/XY122.webp",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1612",
+        "checkedAt": "2026-12-10",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/XYPR/290099/290099.jpg",
+          "comparison": "Confronto manuale della scansione originale CM con quella locale: numero, illustrazione, formato normale e timbri corrispondenti. Escluse le schede Oversized, STAFF e gli artwork differenti presenti fra i candidati. Controllo 2026-12-10."
+        }
+      },
+      {
+        "cardId": "pk-cc_xy-black-star-promos-xy174",
+        "language": "en",
+        "idProduct": 295165,
+        "idExpansion": 1612,
+        "printing": "product",
+        "number": "XY174",
+        "catalogName": "Pikachu EX [Thunder Shock | Mega Thunderbolt]",
+        "image": "cards/pokemon/XY_BLACK_STAR_PROMOS/XY174.webp",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1612",
+        "checkedAt": "2026-12-10",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/XYPR/295165/295165.jpg",
+          "comparison": "Confronto manuale della scansione originale CM con quella locale: numero, illustrazione, formato normale e timbri corrispondenti. Escluse le schede Oversized, STAFF e gli artwork differenti presenti fra i candidati. Controllo 2026-12-10."
+        }
+      },
+      {
+        "cardId": "pk-cc_xy-black-star-promos-xy158",
+        "language": "en",
+        "idProduct": 290963,
+        "idExpansion": 1612,
+        "printing": "product",
+        "number": "XY158",
+        "catalogName": "MBeedrill EX [Hazard Stinger]",
+        "image": "cards/pokemon/XY_BLACK_STAR_PROMOS/XY158.webp",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1612",
+        "checkedAt": "2026-12-10",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/XYPR/290963/290963.jpg",
+          "comparison": "Confronto manuale della scansione originale CM con quella locale: numero, illustrazione, formato normale e timbri corrispondenti. Escluse le schede Oversized, STAFF e gli artwork differenti presenti fra i candidati. Controllo 2026-12-10."
+        }
+      },
+      {
+        "cardId": "pk-cc_xy-black-star-promos-xy198",
+        "language": "en",
+        "idProduct": 311401,
+        "idExpansion": 1612,
+        "printing": "product",
+        "number": "XY198",
+        "catalogName": "M Camerupt EX [Magma Eruption]",
+        "image": "cards/pokemon/XY_BLACK_STAR_PROMOS/XY198.webp",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1612",
+        "checkedAt": "2026-12-10",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/XYPR/311401/311401.jpg",
+          "comparison": "Confronto manuale della scansione originale CM con quella locale: numero, illustrazione, formato normale e timbri corrispondenti. Escluse le schede Oversized, STAFF e gli artwork differenti presenti fra i candidati. Controllo 2026-12-10."
+        }
+      },
+      {
+        "cardId": "pk-cc_xy-black-star-promos-xy200",
+        "language": "en",
+        "idProduct": 311398,
+        "idExpansion": 1612,
+        "printing": "product",
+        "number": "XY200",
+        "catalogName": "M Sharpedo EX [Torpedo Dive]",
+        "image": "cards/pokemon/XY_BLACK_STAR_PROMOS/XY200.webp",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1612",
+        "checkedAt": "2026-12-10",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/XYPR/311398/311398.jpg",
+          "comparison": "Confronto manuale della scansione originale CM con quella locale: numero, illustrazione, formato normale e timbri corrispondenti. Escluse le schede Oversized, STAFF e gli artwork differenti presenti fra i candidati. Controllo 2026-12-10."
+        }
+      }
+    ],
+    "unlisted": [
       {
         "cardId": "pk-cc_xy-black-star-promos-xy27",
         "language": "en",
@@ -104651,118 +104933,6 @@
         ]
       },
       {
-        "cardId": "pk-cc_xy-black-star-promos-xy46",
-        "language": "en",
-        "reason": "Da verificare su CardMarket: numero, formato o finitura non confermati con sufficiente certezza.",
-        "candidateProductIds": [
-          289709
-        ]
-      },
-      {
-        "cardId": "pk-cc_xy-black-star-promos-xy51",
-        "language": "en",
-        "reason": "Da verificare su CardMarket: numero, formato o finitura non confermati con sufficiente certezza.",
-        "candidateProductIds": [
-          289714,
-          363669
-        ]
-      },
-      {
-        "cardId": "pk-cc_xy-black-star-promos-xy52",
-        "language": "en",
-        "reason": "Da verificare su CardMarket: numero, formato o finitura non confermati con sufficiente certezza.",
-        "candidateProductIds": [
-          289715,
-          363670
-        ]
-      },
-      {
-        "cardId": "pk-cc_xy-black-star-promos-xy64",
-        "language": "en",
-        "reason": "Da verificare su CardMarket: numero, formato o finitura non confermati con sufficiente certezza.",
-        "candidateProductIds": [
-          289722,
-          363673,
-          291582
-        ]
-      },
-      {
-        "cardId": "pk-cc_xy-black-star-promos-xy86",
-        "language": "en",
-        "reason": "Da verificare su CardMarket: numero, formato o finitura non confermati con sufficiente certezza.",
-        "candidateProductIds": [
-          289807,
-          363680
-        ]
-      },
-      {
-        "cardId": "pk-cc_xy-black-star-promos-xy87",
-        "language": "en",
-        "reason": "Da verificare su CardMarket: numero, formato o finitura non confermati con sufficiente certezza.",
-        "candidateProductIds": [
-          289808,
-          363681
-        ]
-      },
-      {
-        "cardId": "pk-cc_xy-black-star-promos-xy123",
-        "language": "en",
-        "reason": "Da verificare su CardMarket: numero, formato o finitura non confermati con sufficiente certezza.",
-        "candidateProductIds": [
-          291579,
-          363897,
-          281319
-        ]
-      },
-      {
-        "cardId": "pk-cc_xy-black-star-promos-xy171",
-        "language": "en",
-        "reason": "Da verificare su CardMarket: numero, formato o finitura non confermati con sufficiente certezza.",
-        "candidateProductIds": [
-          295162,
-          363902
-        ]
-      },
-      {
-        "cardId": "pk-cc_xy-black-star-promos-xy183",
-        "language": "en",
-        "reason": "Da verificare su CardMarket: numero, formato o finitura non confermati con sufficiente certezza.",
-        "candidateProductIds": [
-          295172,
-          363907,
-          289557,
-          293004
-        ]
-      },
-      {
-        "cardId": "pk-cc_xy-black-star-promos-xy94",
-        "language": "en",
-        "reason": "Da verificare su CardMarket: numero, formato o finitura non confermati con sufficiente certezza.",
-        "candidateProductIds": [
-          289814,
-          281331
-        ]
-      },
-      {
-        "cardId": "pk-cc_xy-black-star-promos-xy104",
-        "language": "en",
-        "reason": "Da verificare su CardMarket: numero, formato o finitura non confermati con sufficiente certezza.",
-        "candidateProductIds": [
-          290097,
-          363894
-        ]
-      },
-      {
-        "cardId": "pk-cc_xy-black-star-promos-xy122",
-        "language": "en",
-        "reason": "Da verificare su CardMarket: numero, formato o finitura non confermati con sufficiente certezza.",
-        "candidateProductIds": [
-          290099,
-          363895,
-          281318
-        ]
-      },
-      {
         "cardId": "pk-cc_xy-black-star-promos-xy176",
         "language": "en",
         "reason": "Da verificare su CardMarket: numero, formato o finitura non confermati con sufficiente certezza.",
@@ -104770,46 +104940,6 @@
           291974,
           281314,
           289793
-        ]
-      },
-      {
-        "cardId": "pk-cc_xy-black-star-promos-xy174",
-        "language": "en",
-        "reason": "Da verificare su CardMarket: numero, formato o finitura non confermati con sufficiente certezza.",
-        "candidateProductIds": [
-          295165,
-          363931,
-          289809,
-          363899
-        ]
-      },
-      {
-        "cardId": "pk-cc_xy-black-star-promos-xy158",
-        "language": "en",
-        "reason": "Da verificare su CardMarket: numero, formato o finitura non confermati con sufficiente certezza.",
-        "candidateProductIds": [
-          290963,
-          363900
-        ]
-      },
-      {
-        "cardId": "pk-cc_xy-black-star-promos-xy198",
-        "language": "en",
-        "reason": "Da verificare su CardMarket: numero, formato o finitura non confermati con sufficiente certezza.",
-        "candidateProductIds": [
-          311401,
-          363914,
-          311405
-        ]
-      },
-      {
-        "cardId": "pk-cc_xy-black-star-promos-xy200",
-        "language": "en",
-        "reason": "Da verificare su CardMarket: numero, formato o finitura non confermati con sufficiente certezza.",
-        "candidateProductIds": [
-          311398,
-          363915,
-          311404
         ]
       }
     ]
@@ -108186,25 +108316,57 @@
           "artDistance": 2,
           "comparison": "Confronto visivo delle scansioni originali: illustrazione, cornice, testo e finitura; nei mazzi il numero include la sigla del mazzo verificata su CardMarket."
         }
-      }
-    ],
-    "unlisted": [
+      },
       {
         "cardId": "pk-cc_sm-black-star-promos-sm129",
         "language": "en",
-        "reason": "Da verificare su CardMarket: numero, formato o finitura non confermati con sufficiente certezza.",
-        "candidateProductIds": [
-          360556
-        ]
+        "idProduct": 360556,
+        "idExpansion": 1757,
+        "printing": "product",
+        "number": "SM129",
+        "catalogName": "Kyogre [Dual Splash | Grand Wave]",
+        "image": "cards/pokemon/SM_BLACK_STAR_PROMOS/SM129.webp",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1757",
+        "checkedAt": "2026-12-10",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SM/360556/360556.jpg",
+          "comparison": "Confronto manuale della scansione originale CM con quella locale: numero, illustrazione, formato normale e timbri corrispondenti. Escluse le schede Oversized, STAFF e gli artwork differenti presenti fra i candidati. Controllo 2026-12-10."
+        }
       },
       {
         "cardId": "pk-cc_sm-black-star-promos-sm132",
         "language": "en",
-        "reason": "Da verificare su CardMarket: numero, formato o finitura non confermati con sufficiente certezza.",
-        "candidateProductIds": [
-          360559
-        ]
+        "idProduct": 360559,
+        "idExpansion": 1757,
+        "printing": "product",
+        "number": "SM132",
+        "catalogName": "Delcatty [Search for Friends | Cat Kick]",
+        "image": "cards/pokemon/SM_BLACK_STAR_PROMOS/SM132.webp",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1757",
+        "checkedAt": "2026-12-10",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SM/360559/360559.jpg",
+          "comparison": "Confronto manuale della scansione originale CM con quella locale: numero, illustrazione, formato normale e timbri corrispondenti. Escluse le schede Oversized, STAFF e gli artwork differenti presenti fra i candidati. Controllo 2026-12-10."
+        }
       },
+      {
+        "cardId": "pk-cc_sm-black-star-promos-sm103a",
+        "language": "en",
+        "idProduct": 441403,
+        "idExpansion": 1757,
+        "printing": "product",
+        "number": "SM103a",
+        "catalogName": "Lunala GX [Glide | Lunar Javelin | Requiem GX]",
+        "image": "cards/pokemon/SM_BLACK_STAR_PROMOS/SM103A.webp",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1757",
+        "checkedAt": "2026-12-10",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SM/441403/441403.jpg",
+          "comparison": "Confronto manuale della scansione originale CM con quella locale: numero, illustrazione, formato normale e timbri corrispondenti. Escluse le schede Oversized, STAFF e gli artwork differenti presenti fra i candidati. Controllo 2026-12-10."
+        }
+      }
+    ],
+    "unlisted": [
       {
         "cardId": "pk-cc_sm-black-star-promos-sm148",
         "language": "en",
@@ -108213,17 +108375,6 @@
           363381,
           313448,
           394837
-        ]
-      },
-      {
-        "cardId": "pk-cc_sm-black-star-promos-sm103a",
-        "language": "en",
-        "reason": "Da verificare su CardMarket: numero, formato o finitura non confermati con sufficiente certezza.",
-        "candidateProductIds": [
-          441403,
-          296830,
-          366049,
-          611224
         ]
       }
     ]
@@ -111199,37 +111350,185 @@
           "marketRarity": "Promo",
           "marketNumber": "145"
         }
-      }
-    ],
-    "unlisted": [
+      },
       {
         "cardId": "pk-cc_sv-black-star-promos-020",
         "language": "en",
-        "reason": "Da verificare su CardMarket: numero, formato o finitura non confermati con sufficiente certezza.",
-        "candidateProductIds": [
-          715468,
-          761124,
-          785849
-        ]
+        "idProduct": 715468,
+        "idExpansion": 5241,
+        "printing": "product",
+        "number": "20",
+        "catalogName": "Tinkaton [Gather Materials | Special Hammer]",
+        "image": "cards/pokemon/SV_BLACK_STAR_PROMOS/020.webp",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5241",
+        "checkedAt": "2026-12-10",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SVP/715468/715468.jpg",
+          "comparison": "Confronto manuale della scansione originale CM con quella locale: numero, illustrazione, formato normale e timbri corrispondenti. Escluse le schede Oversized, STAFF e gli artwork differenti presenti fra i candidati. Controllo 2026-12-10."
+        }
       },
       {
         "cardId": "pk-cc_sv-black-star-promos-029",
         "language": "en",
-        "reason": "Da verificare su CardMarket: numero, formato o finitura non confermati con sufficiente certezza.",
-        "candidateProductIds": [
-          703198,
-          813956
-        ]
+        "idProduct": 703198,
+        "idExpansion": 5241,
+        "printing": "product",
+        "number": "29",
+        "catalogName": "Koraidon ex [Dino Cry | Wild Impact]",
+        "image": "cards/pokemon/SV_BLACK_STAR_PROMOS/029.webp",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5241",
+        "checkedAt": "2026-12-10",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SVP/703198/703198.jpg",
+          "comparison": "Confronto manuale della scansione originale CM con quella locale: numero, illustrazione, formato normale e timbri corrispondenti. Escluse le schede Oversized, STAFF e gli artwork differenti presenti fra i candidati. Controllo 2026-12-10."
+        }
       },
       {
         "cardId": "pk-cc_sv-black-star-promos-067",
         "language": "en",
-        "reason": "Da verificare su CardMarket: numero, formato o finitura non confermati con sufficiente certezza.",
-        "candidateProductIds": [
-          740407,
-          740408
-        ]
+        "idProduct": 740407,
+        "idExpansion": 5241,
+        "printing": "product",
+        "number": "67",
+        "catalogName": "Roaring Moon ex [Frenzied Gouging | Calamity Storm]",
+        "image": "cards/pokemon/SV_BLACK_STAR_PROMOS/067.webp",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5241",
+        "checkedAt": "2026-12-10",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SVP/740407/740407.jpg",
+          "comparison": "Confronto manuale della scansione originale CM con quella locale: numero, illustrazione, formato normale e timbri corrispondenti. Escluse le schede Oversized, STAFF e gli artwork differenti presenti fra i candidati. Controllo 2026-12-10."
+        }
       },
+      {
+        "cardId": "pk-cc_sv-black-star-promos-033",
+        "language": "en",
+        "idProduct": 720129,
+        "idExpansion": 5241,
+        "printing": "product",
+        "number": "33",
+        "catalogName": "Meowscarada ex [Bouquet Magic | Scratching Nails]",
+        "image": "cards/pokemon/SV_BLACK_STAR_PROMOS/033.webp",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5241",
+        "checkedAt": "2026-12-10",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SVP/720129/720129.jpg",
+          "comparison": "Confronto manuale della scansione originale CM con quella locale: numero, illustrazione, formato normale e timbri corrispondenti. Escluse le schede Oversized, STAFF e gli artwork differenti presenti fra i candidati. Controllo 2026-12-10."
+        }
+      },
+      {
+        "cardId": "pk-cc_sv-black-star-promos-063",
+        "language": "en",
+        "idProduct": 729207,
+        "idExpansion": 5241,
+        "printing": "product",
+        "number": "63",
+        "catalogName": "Cetitan [Avalanche | Rolling Slider]",
+        "image": "cards/pokemon/SV_BLACK_STAR_PROMOS/063.webp",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5241",
+        "checkedAt": "2026-12-10",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SVP/729207/729207.jpg",
+          "comparison": "Confronto manuale della scansione originale CM con quella locale: numero, illustrazione, formato normale e timbri corrispondenti. Escluse le schede Oversized, STAFF e gli artwork differenti presenti fra i candidati. Controllo 2026-12-10."
+        }
+      },
+      {
+        "cardId": "pk-cc_sv-black-star-promos-100",
+        "language": "en",
+        "idProduct": 764544,
+        "idExpansion": 5241,
+        "printing": "product",
+        "number": "100",
+        "catalogName": "Grafaiai ex [Stun Saliva | Toxic Throw]",
+        "image": "cards/pokemon/SV_BLACK_STAR_PROMOS/100.webp",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5241",
+        "checkedAt": "2026-12-10",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SVP/764544/764544.jpg",
+          "comparison": "Confronto manuale della scansione originale CM con quella locale: numero, illustrazione, formato normale e timbri corrispondenti. Escluse le schede Oversized, STAFF e gli artwork differenti presenti fra i candidati. Controllo 2026-12-10."
+        }
+      },
+      {
+        "cardId": "pk-cc_sv-black-star-promos-130",
+        "language": "en",
+        "idProduct": 770950,
+        "idExpansion": 5241,
+        "printing": "product",
+        "number": "130",
+        "catalogName": "Kingambit [Strike Down | Massive Rend]",
+        "image": "cards/pokemon/SV_BLACK_STAR_PROMOS/130.webp",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5241",
+        "checkedAt": "2026-12-10",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SVP/770950/770950.jpg",
+          "comparison": "Confronto manuale della scansione originale CM con quella locale: numero, illustrazione, formato normale e timbri corrispondenti. Escluse le schede Oversized, STAFF e gli artwork differenti presenti fra i candidati. Controllo 2026-12-10."
+        }
+      },
+      {
+        "cardId": "pk-cc_sv-black-star-promos-131",
+        "language": "en",
+        "idProduct": 780811,
+        "idExpansion": 5241,
+        "printing": "product",
+        "number": "131",
+        "catalogName": "Kingdra ex [King's Order | Hydro Pump]",
+        "image": "cards/pokemon/SV_BLACK_STAR_PROMOS/131.webp",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5241",
+        "checkedAt": "2026-12-10",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SVP/780811/780811.jpg",
+          "comparison": "Confronto manuale della scansione originale CM con quella locale: numero, illustrazione, formato normale e timbri corrispondenti. Escluse le schede Oversized, STAFF e gli artwork differenti presenti fra i candidati. Controllo 2026-12-10."
+        }
+      },
+      {
+        "cardId": "pk-cc_sv-black-star-promos-150",
+        "language": "en",
+        "idProduct": 783445,
+        "idExpansion": 5241,
+        "printing": "product",
+        "number": "150",
+        "catalogName": "Paradise Resort",
+        "image": "cards/pokemon/SV_BLACK_STAR_PROMOS/150.webp",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5241",
+        "checkedAt": "2026-12-10",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SVP/783445/783445.jpg",
+          "comparison": "Confronto manuale della scansione originale CM con quella locale: numero, illustrazione, formato normale e timbri corrispondenti. Escluse le schede Oversized, STAFF e gli artwork differenti presenti fra i candidati. Controllo 2026-12-10."
+        }
+      },
+      {
+        "cardId": "pk-cc_sv-black-star-promos-191",
+        "language": "en",
+        "idProduct": 784941,
+        "idExpansion": 5241,
+        "printing": "product",
+        "number": "191",
+        "catalogName": "Sprigatito [Scratch | Leafage]",
+        "image": "cards/pokemon/SV_BLACK_STAR_PROMOS/191.webp",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5241",
+        "checkedAt": "2026-12-10",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SVP/784941/784941.jpg",
+          "comparison": "Confronto manuale della scansione originale CM con quella locale: numero, illustrazione, formato normale e timbri corrispondenti. Escluse le schede Oversized, STAFF e gli artwork differenti presenti fra i candidati. Controllo 2026-12-10."
+        }
+      },
+      {
+        "cardId": "pk-cc_sv-black-star-promos-225",
+        "language": "en",
+        "idProduct": 832224,
+        "idExpansion": 5241,
+        "printing": "product",
+        "number": "225",
+        "catalogName": "Pikachu [Scrappy Spark]",
+        "image": "cards/pokemon/SV_BLACK_STAR_PROMOS/225.webp",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5241",
+        "checkedAt": "2026-12-10",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SVP/832224/832224.jpg",
+          "comparison": "Confronto manuale della scansione originale CM con quella locale: numero, illustrazione, formato normale e timbri corrispondenti. Escluse le schede Oversized, STAFF e gli artwork differenti presenti fra i candidati. Controllo 2026-12-10."
+        }
+      }
+    ],
+    "unlisted": [
       {
         "cardId": "pk-cc_sv-black-star-promos-014",
         "language": "en",
@@ -111242,87 +111541,11 @@
         ]
       },
       {
-        "cardId": "pk-cc_sv-black-star-promos-033",
-        "language": "en",
-        "reason": "Da verificare su CardMarket: numero, formato o finitura non confermati con sufficiente certezza.",
-        "candidateProductIds": [
-          720129,
-          751803,
-          782679
-        ]
-      },
-      {
-        "cardId": "pk-cc_sv-black-star-promos-063",
-        "language": "en",
-        "reason": "Da verificare su CardMarket: numero, formato o finitura non confermati con sufficiente certezza.",
-        "candidateProductIds": [
-          729207
-        ]
-      },
-      {
-        "cardId": "pk-cc_sv-black-star-promos-100",
-        "language": "en",
-        "reason": "Da verificare su CardMarket: numero, formato o finitura non confermati con sufficiente certezza.",
-        "candidateProductIds": [
-          764544,
-          764545
-        ]
-      },
-      {
-        "cardId": "pk-cc_sv-black-star-promos-130",
-        "language": "en",
-        "reason": "Da verificare su CardMarket: numero, formato o finitura non confermati con sufficiente certezza.",
-        "candidateProductIds": [
-          770950,
-          769409
-        ]
-      },
-      {
-        "cardId": "pk-cc_sv-black-star-promos-131",
-        "language": "en",
-        "reason": "Da verificare su CardMarket: numero, formato o finitura non confermati con sufficiente certezza.",
-        "candidateProductIds": [
-          780811
-        ]
-      },
-      {
-        "cardId": "pk-cc_sv-black-star-promos-150",
-        "language": "en",
-        "reason": "Da verificare su CardMarket: numero, formato o finitura non confermati con sufficiente certezza.",
-        "candidateProductIds": [
-          783445,
-          783446,
-          844367,
-          845339
-        ]
-      },
-      {
-        "cardId": "pk-cc_sv-black-star-promos-191",
-        "language": "en",
-        "reason": "Da verificare su CardMarket: numero, formato o finitura non confermati con sufficiente certezza.",
-        "candidateProductIds": [
-          784941,
-          690961,
-          751801
-        ]
-      },
-      {
         "cardId": "pk-cc_sv-black-star-promos-no-500",
         "language": "en",
         "reason": "Da verificare su CardMarket: numero, formato o finitura non confermati con sufficiente certezza.",
         "candidateProductIds": [
           784943
-        ]
-      },
-      {
-        "cardId": "pk-cc_sv-black-star-promos-225",
-        "language": "en",
-        "reason": "Da verificare su CardMarket: numero, formato o finitura non confermati con sufficiente certezza.",
-        "candidateProductIds": [
-          832224,
-          838393,
-          726923,
-          780209
         ]
       }
     ]
@@ -112962,77 +113185,127 @@
           "marketRarity": "Promo",
           "marketNumber": "111"
         }
-      }
-    ],
-    "unlisted": [
+      },
       {
         "cardId": "pk-cc_me-black-star-promos-017",
         "language": "en",
-        "reason": "Da verificare su CardMarket: numero, formato o finitura non confermati con sufficiente certezza.",
-        "candidateProductIds": [
-          857400,
-          859018
-        ]
+        "idProduct": 857400,
+        "idExpansion": 6232,
+        "printing": "product",
+        "number": "17",
+        "catalogName": "Toxtricity [Sinister Surge | Gentle Slap]",
+        "image": "cards/pokemon/ME_BLACK_STAR_PROMOS/017.webp",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6232",
+        "checkedAt": "2026-12-10",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/MEP/857400/857400.jpg",
+          "comparison": "Confronto manuale della scansione originale CM con quella locale: numero, illustrazione, formato normale e timbri corrispondenti. Escluse le schede Oversized, STAFF e gli artwork differenti presenti fra i candidati. Controllo 2026-12-10."
+        }
       },
       {
         "cardId": "pk-cc_me-black-star-promos-025",
         "language": "en",
-        "reason": "Da verificare su CardMarket: numero, formato o finitura non confermati con sufficiente certezza.",
-        "candidateProductIds": [
-          859037,
-          859039
-        ]
+        "idProduct": 859037,
+        "idExpansion": 6232,
+        "printing": "product",
+        "number": "25",
+        "catalogName": "Mega Kangaskhan ex [Run Errand | Rapid-Fire Combo]",
+        "image": "cards/pokemon/ME_BLACK_STAR_PROMOS/025.webp",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6232",
+        "checkedAt": "2026-12-10",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/MEP/859037/859037.jpg",
+          "comparison": "Confronto manuale della scansione originale CM con quella locale: numero, illustrazione, formato normale e timbri corrispondenti. Escluse le schede Oversized, STAFF e gli artwork differenti presenti fra i candidati. Controllo 2026-12-10."
+        }
       },
       {
         "cardId": "pk-cc_me-black-star-promos-035",
         "language": "en",
-        "reason": "Da verificare su CardMarket: numero, formato o finitura non confermati con sufficiente certezza.",
-        "candidateProductIds": [
-          873719,
-          873720
-        ]
+        "idProduct": 873719,
+        "idExpansion": 6232,
+        "printing": "product",
+        "number": "35",
+        "catalogName": "Mega Emboar ex [Crimson Blast]",
+        "image": "cards/pokemon/ME_BLACK_STAR_PROMOS/035.webp",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6232",
+        "checkedAt": "2026-12-10",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/MEP/873719/873719.jpg",
+          "comparison": "Confronto manuale della scansione originale CM con quella locale: numero, illustrazione, formato normale e timbri corrispondenti. Escluse le schede Oversized, STAFF e gli artwork differenti presenti fra i candidati. Controllo 2026-12-10."
+        }
       },
       {
         "cardId": "pk-cc_me-black-star-promos-101",
         "language": "en",
-        "reason": "Da verificare su CardMarket: numero, formato o finitura non confermati con sufficiente certezza.",
-        "candidateProductIds": [
-          895604,
-          895605
-        ]
+        "idProduct": 895604,
+        "idExpansion": 6232,
+        "printing": "product",
+        "number": "101",
+        "catalogName": "Nidorina [Share Happiness | Bite]",
+        "image": "cards/pokemon/ME_BLACK_STAR_PROMOS/101.webp",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6232",
+        "checkedAt": "2026-12-10",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/MEP/895604/895604.jpg",
+          "comparison": "Confronto manuale della scansione originale CM con quella locale: numero, illustrazione, formato normale e timbri corrispondenti. Escluse le schede Oversized, STAFF e gli artwork differenti presenti fra i candidati. Controllo 2026-12-10."
+        }
       },
+      {
+        "cardId": "pk-cc_me-black-star-promos-068",
+        "language": "en",
+        "idProduct": 879250,
+        "idExpansion": 6232,
+        "printing": "product",
+        "number": "68",
+        "catalogName": "Makuhita [Corkscrew Punch | Confront]",
+        "image": "cards/pokemon/ME_BLACK_STAR_PROMOS/068.webp",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6232",
+        "checkedAt": "2026-12-10",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/MEP/879250/879250.jpg",
+          "comparison": "Confronto manuale della scansione originale CM con quella locale: numero, illustrazione, formato normale e timbri corrispondenti. Escluse le schede Oversized, STAFF e gli artwork differenti presenti fra i candidati. Controllo 2026-12-10."
+        }
+      },
+      {
+        "cardId": "pk-cc_me-black-star-promos-099",
+        "language": "en",
+        "idProduct": 895611,
+        "idExpansion": 6232,
+        "printing": "product",
+        "number": "99",
+        "catalogName": "Greninja ex [Stealthy Slash | Aqua Edge]",
+        "image": "cards/pokemon/ME_BLACK_STAR_PROMOS/099.webp",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6232",
+        "checkedAt": "2026-12-10",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/MEP/895611/895611.jpg",
+          "comparison": "Confronto manuale della scansione originale CM con quella locale: numero, illustrazione, formato normale e timbri corrispondenti. Escluse le schede Oversized, STAFF e gli artwork differenti presenti fra i candidati. Controllo 2026-12-10."
+        }
+      },
+      {
+        "cardId": "pk-cc_me-black-star-promos-113",
+        "language": "en",
+        "idProduct": 921291,
+        "idExpansion": 6232,
+        "printing": "product",
+        "number": "113",
+        "catalogName": "Enamorus [Incarnate Union | Rising Heart]",
+        "image": "cards/pokemon/ME_BLACK_STAR_PROMOS/113.webp",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6232",
+        "checkedAt": "2026-12-10",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/MEP/921291/921291.jpg",
+          "comparison": "Confronto manuale della scansione originale CM con quella locale: numero, illustrazione, formato normale e timbri corrispondenti. Escluse le schede Oversized, STAFF e gli artwork differenti presenti fra i candidati. Controllo 2026-12-10."
+        }
+      }
+    ],
+    "unlisted": [
       {
         "cardId": "pk-cc_me-black-star-promos-no-500",
         "language": "en",
         "reason": "Da verificare su CardMarket: numero, formato o finitura non confermati con sufficiente certezza.",
         "candidateProductIds": [
           865392
-        ]
-      },
-      {
-        "cardId": "pk-cc_me-black-star-promos-068",
-        "language": "en",
-        "reason": "Da verificare su CardMarket: numero, formato o finitura non confermati con sufficiente certezza.",
-        "candidateProductIds": [
-          879250
-        ]
-      },
-      {
-        "cardId": "pk-cc_me-black-star-promos-099",
-        "language": "en",
-        "reason": "Da verificare su CardMarket: numero, formato o finitura non confermati con sufficiente certezza.",
-        "candidateProductIds": [
-          895611,
-          910855
-        ]
-      },
-      {
-        "cardId": "pk-cc_me-black-star-promos-113",
-        "language": "en",
-        "reason": "Da verificare su CardMarket: numero, formato o finitura non confermati con sufficiente certezza.",
-        "candidateProductIds": [
-          921291,
-          921292
         ]
       }
     ]

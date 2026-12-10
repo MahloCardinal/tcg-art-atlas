@@ -13,12 +13,17 @@
     html[data-app-loading=true] body>:not(.app-loading):not(noscript) { visibility: hidden; }
     .app-loading { display: none; }
     html[data-app-loading=true] .app-loading { position: fixed; inset: 0; z-index: 100; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 20px; margin: 0; background: #20232d; color: #b4b8c5; font: 14px system-ui,sans-serif; text-align: center; }
-    .app-loading img { width: 144px; height: 65px; object-fit: contain; }
+    .app-loading img { width: 200px; height: 130px; object-fit: contain; }
     .app-loading::after { content: ''; width: 24px; height: 24px; border: 2px solid #d59aa92b; border-top-color: #d59aa9; border-radius: 50%; animation: boot-spin .9s linear infinite; }
     @keyframes boot-spin { to { transform: rotate(360deg); } }
     @media(prefers-reduced-motion:reduce) { .app-loading::after { animation: none; } }
   </style>
-  <link rel="icon" href="./favicon.svg?v=d8a797ff" type="image/svg+xml" sizes="any" />
+  <link rel="icon" href="./favicon.svg?v=navy2" type="image/svg+xml" sizes="any" />
+  <link rel="manifest" href="./manifest.webmanifest?v=1" />
+  <link rel="apple-touch-icon" href="./logos/app_icon_512.png?v=1" sizes="512x512" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="TCG Art Atlas" />
   <link rel="stylesheet" href="./style.css" />
   <link rel="stylesheet" href="./layout.css" />
   <script defer src="./translations.js"></script>
@@ -29,7 +34,7 @@
   <script defer src="./auth.js"></script>
 </head>
 <body>
-  <div class="app-loading" role="status" aria-live="polite"><img src="./logos/tcg_art_atlas_logo.webp?v=1abe6b89" alt="TCG Art Atlas" width="144" height="65"/><span>Caricamento del catalogo…</span></div>
+  <div class="app-loading" role="status" aria-live="polite"><img src="./logos/app_wordmark.svg" alt="TCG Art Atlas" width="400" height="260" fetchpriority="high"/><span>Caricamento del catalogo…</span></div>
   <a class="skip-link" href="#home-page">Vai al contenuto</a>
   <header class="app-header directory-header"><div class="app-header-inner">
     <h1><a id="home-link" href="#home" aria-label="TCG Art Atlas — Homepage"><img class="site-logo" src="./logos/tcg_art_atlas_logo.webp?v=1abe6b89" alt="TCG Art Atlas" width="92" height="52" /></a></h1>
@@ -102,7 +107,7 @@
   <dialog id="favorite-dialog" class="list-dialog" aria-labelledby="favorite-dialog-title">
     <div class="dialog-heading"><h2 id="favorite-dialog-title">Aggiungi ai preferiti</h2><button class="icon-button" data-close="favorite-dialog" aria-label="Chiudi scelta lista"><span data-icon="close"></span></button></div>
     <p id="favorite-card-label" class="secondary-text"></p>
-    <form id="favorite-form"><fieldset class="favorite-choices"><legend class="sr-only">Scegli le liste della carta</legend><div id="favorite-list-choices"></div></fieldset><div class="dialog-actions"><button type="button" class="secondary-button" data-new-list>Nuova lista</button><button type="submit" class="primary-button" disabled>Salva</button></div></form>
+    <form id="favorite-form"><fieldset class="favorite-choices"><legend class="sr-only">Scegli le liste della carta</legend><div id="favorite-list-choices"></div></fieldset><label id="purchase-price-row" class="purchase-price" hidden>Prezzo di acquisto <span><input id="purchase-price" type="number" min="0" max="1000000" step="0.01" value="1"/> €</span></label><div class="dialog-actions"><button type="button" class="secondary-button" data-new-list>Nuova lista</button><button type="submit" class="primary-button" disabled>Salva</button></div></form>
   </dialog>
   <dialog id="list-name-dialog" class="list-dialog" aria-labelledby="list-name-title">
     <div class="dialog-heading"><h2 id="list-name-title">Nuova lista</h2><button class="icon-button" data-close="list-name-dialog" aria-label="Chiudi nome lista"><span data-icon="close"></span></button></div>

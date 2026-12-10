@@ -16,6 +16,7 @@ export const EDITIONS={en:6772,ja:6987};
 // OP18-009 has a separate French product (925834), not an English alternate art.
 // Loki silver/gold and Shamrock silver/gold are distinct market products.
 export const OP18_BINDINGS=[
+  ["op-don-735289","en",923826,null],
   ["op-OP18-preview-OP18-001","en",923665,1],
   ["op-OP17-119_p2","en",923823,1],
   ["op-OP18-001_p1","en",923666,2],
@@ -173,7 +174,7 @@ export const OP18_BINDINGS=[
   ["op-OP18-084_p2","en",923772,3],
   ["op-ST24-004_p1","en",923819,1],
   ["op-ST34-004_p1","en",923821,1],
-  ["op-don-735288","en",923826,2],
+  ["op-don-735288","en",923825,1],
   ["op-TCG712889","en",923824,2],
   ["op-OP18-preview-OP18-001","ja",926594,1],
   ["op-OP17-119_p2","ja",926592,1],
@@ -341,6 +342,12 @@ export const OP18_BINDINGS=[
 // The four DON scans here are the base printings, not the gold/foil alternatives.
 export const OP17_EDITIONS={en:6492,ja:6723};
 export const OP17_BINDINGS=[
+  ["op-don-710859","ja",911339,null],
+  ["op-don-710860","ja",911335,null],
+  ["op-don-711421","ja",911333,null],
+  ["op-don-710859","en",904164,null],
+  ["op-don-710860","en",904162,null],
+  ["op-don-711421","en",904166,null],
   ["op-OP13-028_p2","en",904152,1],
   ["op-OP17-preview-OP17-001","en",903879,1],
   ["op-EB04-061_p2","en",904160,1],
@@ -772,12 +779,12 @@ export function missingReport(catalog,selection='families',guide){
   if(!productIds.length)throw Error('Prodotto o famiglia non configurata: '+selection);
   const entries=productIds.flatMap(productId=>auditMappings(catalog,undefined,productId).unlisted.map(item=>{
     const card=cards.get(item.cardId),market=SET_MARKETS[productId],details=market.unlisted?.find(row=>row.cardId===item.cardId&&row.language===item.language),review=exclusionReview(market,item.cardId,item.language);
-    return{...item,status:review?'no_product':details?.candidateProductIds?.length?'unverified':'unlisted',...(review?{checkedAt:review.checkedAt,sources:review.sources}:{}),name:card.name,code:card.code,variantLabel:card.variantLabel,rarity:card.rarity,searches:marketSearches(card,market,item.language),...(details?.candidateProductIds?{candidateProductIds:details.candidateProductIds}:{})};
+    return{...item,...details,status:review?'no_product':details?.candidateProductIds?.length?'unverified':'unlisted',checkedAt:review?.checkedAt||details?.checkedAt,sources:[...new Set([...(review?.sources||[]),...(details?.sources||[])])],name:card.name,code:card.code,variantLabel:card.variantLabel,rarity:card.rarity,searches:marketSearches(card,market,item.language)};
   }));
   for(const entry of guide?.entries||[]){
     if(!productIds.includes(entry.productId)||PRICE_FIELDS.some(field=>positive(entry[field])))continue;
     const card=cards.get(entry.cardId);
-    entries.push({cardId:card.id,productId:entry.productId,language:entry.language,status:'no_price',name:card.name,code:card.code,variantLabel:card.variantLabel,rarity:card.rarity,idProduct:entry.idProduct,reason:'Prodotto verificato; il listino ufficiale non contiene Trend, minimo o medie di vendita positivi.'});
+    entries.push({cardId:card.id,productId:entry.productId,language:entry.language,status:'no_price',name:card.name,code:card.code,variantLabel:card.variantLabel,rarity:card.rarity,idProduct:entry.idProduct,checkedAt:guide.createdAt?.slice(0,10),sources:[guide.sources?.prices||SOURCES.prices],reason:'Prodotto verificato; il listino ufficiale non contiene Trend, minimo o medie di vendita positivi.'});
   }
   return{products:productIds.length,...(guide?{createdAt:guide.createdAt}:{}),count:entries.length,byStatus:Object.fromEntries(['unlisted','unverified','no_product','no_price'].map(status=>[status,entries.filter(row=>row.status===status).length])),byProduct:Object.fromEntries(productIds.map(id=>[id,entries.filter(row=>row.productId===id).length])),entries};
 }
@@ -786,7 +793,7 @@ export function candidateProducts(catalog,productsData,productId='OP18'){
   const nameKey=value=>value.replace(/\s*\((?:(?:OP|ST|EB|PRB)\d{2}-\d{3}|P-\d{3})\)\s*$/,'').normalize('NFKD').replace(/\p{M}/gu,'').toLowerCase().replace(/[^a-z0-9]/g,''),summary=product=>({idProduct:product.idProduct,idExpansion:product.idExpansion,idMetacard:product.idMetacard,name:product.name,dateAdded:product.dateAdded});
   return [...new Set(cards.map(card=>card.code))].map(code=>{
     const prints=cards.filter(card=>card.code===code),names=new Set(prints.map(card=>nameKey(card.name)));
-    return{code,cards:prints.map(card=>({cardId:card.id,name:card.name,rarity:card.rarity,images:views(card)})),products:productsData.products.filter(product=>marketCode(product,SET_MARKETS[productId])===code&&(!SET_MARKETS[productId]||Object.values(SET_MARKETS[productId].editions).includes(product.idExpansion)||SET_MARKETS[productId].externalProducts?.[product.idProduct]?.idExpansion===product.idExpansion)).map(summary),nameCandidates:productsData.products.filter(product=>product.idCategory===1621&&names.has(nameKey(product.name))).map(summary)};
+    return{code,cards:prints.map(card=>({cardId:card.id,name:card.name,rarity:card.rarity,images:views(card)})),products:productsData.products.filter(product=>product.idCategory===1621&&marketCode(product,SET_MARKETS[productId])===code&&(!SET_MARKETS[productId]||Object.values(SET_MARKETS[productId].editions).includes(product.idExpansion)||SET_MARKETS[productId].externalProducts?.[product.idProduct]?.idExpansion===product.idExpansion)).map(summary),nameCandidates:productsData.products.filter(product=>product.idCategory===1621&&names.has(nameKey(product.name))).map(summary)};
   });
 }
 

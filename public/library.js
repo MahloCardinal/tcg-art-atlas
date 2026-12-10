@@ -13,11 +13,13 @@ function mergeLibraries(base, local, remote) {
       if (mine.notes[key] === before?.notes[key]) continue;
       if (Object.hasOwn(mine.notes,key)) notes[key] = mine.notes[key]; else delete notes[key];
     }
-    return {...other,name:!before || mine.name !== before.name ? mine.name : other.name,favorites:[...favorites],notes};
+    const personal=mine.kind==='collection'||other.kind==='collection',purchases={...other.purchases};
+    if(personal)for(const id of favorites){if(mine.purchases?.[id]!==before?.purchases?.[id])purchases[id]=mine.purchases?.[id]??1;else purchases[id]??=1;}
+    return {...other,name:!before || mine.name !== before.name ? mine.name : other.name,favorites:[...favorites],notes,...(personal?{kind:'collection',purchases:Object.fromEntries([...favorites].map(id=>[id,purchases[id]??1]))}:{})};
   };
   const remoteIds = new Set(remote.lists.map(list => list.id));
-  const added = local.lists.filter(list => !original.has(list.id) && !remoteIds.has(list.id));
-  const lists = [...added,...remote.lists.filter(list => !deleted.has(list.id)).map(mergeList)];
+  const added = local.lists.filter(list => (!original.has(list.id)||list.kind==='collection') && !remoteIds.has(list.id));
+  const lists = [...added.filter(list=>list.kind!=='collection'),...remote.lists.filter(list => !deleted.has(list.id)).map(mergeList),...added.filter(list=>list.kind==='collection')];
   if (!lists.length) lists.push({id:'preferiti',name:'Preferiti',favorites:[],notes:{}});
   const preferred = local.defaultListId !== base.defaultListId ? local.defaultListId : remote.defaultListId;
   return {schemaVersion:2,listOrder:'newest-first',lists,defaultListId:lists.some(list => list.id === preferred) ? preferred : null};

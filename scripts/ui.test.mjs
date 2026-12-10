@@ -114,8 +114,8 @@ test('Il precaricamento della home è limitato, cancellabile e rispetta il rispa
 
 test('Una scansione aggiornata cambia cache senza cambiare ID e percorso della carta',async()=>{
   const {context}=fixture(),url=runInContext('imageAssetURL',context);
-  assert.equal(url('cards/a.webp','https://example.test/'),'https://example.test/cards/a.webp');
-  assert.equal(url('cards/a.webp','https://example.test/','updated'),'https://example.test/cards/a.webp?v=updated');
+  assert.equal(url('cards/a.webp','https://example.test/'),'https://example.test/cards/a.webp?v=webp82');
+  assert.equal(url('cards/a.webp','https://example.test/','updated'),'https://example.test/cards/a.webp?v=updated-webp82');
   const catalog=await loadCatalog(),card=catalog.cards.find(c=>c.id==='pk-cc_gym-series-three-028');
   assert.equal(card.printedNumber,'028/132');assert.equal(card.image,'cards/pokemon/GYM_SERIES_THREE/028.webp');assert.ok(card.imageRevision);assert.match(card.imageSource,/714565/);
   await import('../public/review-notes.js');
@@ -169,7 +169,8 @@ test('Gli artwork DON!! restano separati anche nel catalogo standard e nei filtr
   }
   assert.notEqual(api.cardArtworkKey(byId.get('op-don-712749')),api.cardArtworkKey(byId.get('op-don-712750')));
   const plain=api.cardPopupVersions(cards,byId.get('op-don-549342'),catalog.sets,catalog.products);
-  assert.deepEqual([...new Set(plain.map(card=>card.id))].sort(),['op-TCG434340','op-TCG482236','op-don-549342'].sort());
+  assert.deepEqual([...new Set(plain.map(card=>card.id))],['op-don-549342']);
+  assert.notEqual(api.cardArtworkKey(byId.get('op-TCG434340')),api.cardArtworkKey(byId.get('op-don-549342')),'La stessa immagine in prodotti distinti non unisce i DON');
   const winner=api.cardPopupVersions(cards,byId.get('op-TCG483145'),catalog.sets,catalog.products);
   assert.deepEqual([...new Set(winner.map(card=>card.id))].sort(),['op-TCG483145','op-TCG483146']);
   assert.ok(api.visibleCardResults(api.filterCards(cards,{game:'onepiece',art:'standard',categories:['DON!!'],sets:['onepiece:P']}),'standard').some(card=>card.id==='op-TCG482236'),'La finitura oro resta raggiungibile quando si filtra la sua provenienza');
@@ -325,4 +326,18 @@ test('I blocchi aggiungono 100 carte, conservano le precedenti e terminano senza
   observers.at(-1).callback([{isIntersecting:true}]);assert.equal(document.querySelectorAll('.card-tile').length,200);assert.equal(document.querySelector('.card-tile'),first);assert.equal(first.querySelector('img'),image);
   observers.at(-1).callback([{isIntersecting:true}]);assert.equal(document.querySelectorAll('.card-tile').length,237);assert.equal(document.querySelector('#gallery-more').hidden,true);
   runInContext('appendCardBatch()',context);assert.equal(document.querySelectorAll('.card-tile').length,237);assert.equal(new Set([...document.querySelectorAll('.card-tile')].map(node=>node.dataset.id)).size,237);
+});
+
+test('I DON dei set principali mantengono prezzi e lingue propri per bordo nero e oro',async()=>{
+const{context}=fixture(),catalog=await loadCatalog(),{curatedBindings}=await import('./cardmarket.mjs'),bindings=curatedBindings(),api=runInContext('({cardPopupVersions,cardArtworkKey,popupVariantPreviews})',context),dons=catalog.cards.filter(c=>c.game==='onepiece'&&c.category==='DON!!');
+assert.ok(dons.every(c=>c.productVersions.length===1));
+const base=dons.find(c=>c.id==='op-don-735288'),gold=dons.find(c=>c.id==='op-don-735289');assert.equal(api.cardArtworkKey(base),api.cardArtworkKey(gold));assert.equal(bindings.find(b=>b.cardId===base.id&&b.language==='en').idProduct,923825);assert.equal(bindings.find(b=>b.cardId===gold.id&&b.language==='en').idProduct,923826);
+for(let id of ['op-don-710859','op-don-710860','op-don-711421','op-don-698314','op-don-677559','op-don-677567','op-don-677569','op-don-677571','op-don-710746','op-don-660710']){const card=dons.find(c=>c.id===id);assert.deepEqual(Array.from(card.imageVersions,v=>v.language).sort(),['en','ja']);for(let language of ['en','ja'])assert.ok(bindings.some(b=>b.cardId===id&&b.language===language));}
+const origin=dons.find(c=>c.id==='op-don-EB04-672188'),international=dons.find(c=>c.id==='op-don-672188');assert.notEqual(api.cardArtworkKey(origin),api.cardArtworkKey(international));assert.equal(origin.releaseDate,'2026-01-31');assert.ok(api.cardPopupVersions(dons,origin,catalog.sets,catalog.products).every(v=>v.productId==='EB04'));
+});
+test('Set Sail mantiene trenta stampe con emblema e prezzi specifici senza scansioni duplicate',async()=>{
+const{context}=fixture(),catalog=await loadCatalog(),{SET_MARKETS}=await import('./cardmarket.mjs'),api=runInContext('({cardPopupVersions,popupVariantPreviews})',context),cards=catalog.cards.filter(c=>c.game==='onepiece'),sail=cards.filter(c=>c.productVersions.some(p=>p.productId==='SD01'));assert.equal(new Set(sail.map(c=>c.code)).size,30);assert.ok(sail.every(c=>c.isAlternative&&c.productVersions.length===1&&c.image.includes('/SD01/')));
+assert.ok(sail.some(c=>c.id==='op-OP16-001_p2'));assert.ok(sail.some(c=>c.id==='op-OP15-098_p2'));assert.equal(sail.length,30);assert.equal(SET_MARKETS.SD01.unlisted.length,2);
+for(let code of ['OP16-001','OP15-098']){const same=sail.filter(c=>c.code===code),versions=api.cardPopupVersions(same,same[0],catalog.sets,catalog.products);assert.equal(api.popupVariantPreviews(versions,versions[0]).length,1);}
+assert.equal(SET_MARKETS.SPECIAL_TOURNAMENTS.bindings.find(b=>b[0]==='op-TCG710741')[2],901283);
 });

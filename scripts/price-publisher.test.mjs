@@ -7,3 +7,10 @@ assert.throws(()=>pricePlan(previous,files,'f'.repeat(40),guides),/Pubblicare pr
 const fresh=pricePlan(previous,result.plan.files,commit,guides);assert.equal(fresh.plan.changed.length,0);
 const tree=Object.fromEntries(Object.keys(files).map(f=>[f,'a'.repeat(40)]));assert.equal(makePlan(tree,tree,result.plan.files).files[PRICE_FILES[0]],result.plan.files[PRICE_FILES[0]],'Un push senza modifiche agli abbinamenti riusa il listino aggiornato online');
 });
+
+test('Un commit senza abbinamenti nuovi non blocca il listino; gli ID non ancora online vengono rifiutati',async()=>{
+const{priceCommit}=await import('./price-publisher.mjs'),base='a'.repeat(40),next='b'.repeat(40),previous={labels:{github_commit:base,github_repository:REPOSITORY_ID}},guides=[{schemaVersion:2,game:'onepiece',currency:'EUR',scope:'A',entries:[{cardId:'a',productId:'A',language:'en',idProduct:1,idExpansion:2,trend:1}]},{schemaVersion:2,game:'pokemon',currency:'EUR',scope:'B',entries:[]}];let reads=0;
+assert.equal(await priceCommit(previous,base,guides,()=>assert.fail('Nessuna lettura aggiuntiva')),base);
+assert.equal(await priceCommit(previous,next,guides,async file=>{reads++;const i=PRICE_FILES.indexOf(file),copy=structuredClone(guides[i]);if(i===0)copy.entries[0].trend=2;return JSON.stringify(copy);}),base);assert.equal(reads,2);
+await assert.rejects(()=>priceCommit(previous,next,guides,async()=>JSON.stringify({...guides[0],entries:[]})),/Pubblicare prima/);
+});

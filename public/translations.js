@@ -2,6 +2,9 @@
  * Excludes card data and user-written text. Add English translations here. */
 globalThis.TCG_TRANSLATIONS={
   "en": {
+    "Collezione": "Collection",
+    "Prezzo di acquisto": "Purchase price",
+    "Prezzo di acquisto non valido.": "Invalid purchase price.",
     "Caricamento del catalogo…": "Loading the catalogue…",
     "Vai al contenuto": "Skip to content",
     "Vai alle carte": "Skip to cards",

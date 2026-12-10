@@ -1,0 +1,12 @@
+import{test}from'node:test';import assert from'node:assert/strict';import{marketLink,reviewLanguage,groupReviewEntries,reviewHtml,reviewCoverage,reviewOutput}from'./cardmarket-review.mjs';import{candidateInput}from'./cardmarket-pokemon-candidates.mjs';
+test('Lingua non determinata non diventa inglese; raggruppare conserva fonti e date',()=>{
+assert.equal(reviewLanguage('und'),'Lingua non determinata');const url=new URL(marketLink('onepiece','und',{query:'DON!!',edition:1}));assert.equal(url.searchParams.has('language'),false);assert.equal(url.searchParams.has('idExpansion'),false);
+assert.equal(new URL(marketLink('pokemon','ja',{idProduct:1})).searchParams.get('language'),'7');
+const base={game:'onepiece',language:'und',status:'no_product',image:'cards/same.webp',name:'DON!!',code:'DON!!',reason:'Controllo datato',productId:'X'},rows=[{...base,cardId:'a',sources:['https://example.test/one'],checkedAt:'2026-12-09'},{...base,cardId:'b',sources:['https://example.test/two'],checkedAt:'2026-12-10'}],group=groupReviewEntries(rows)[0];assert.deepEqual(group.sources,['https://example.test/one','https://example.test/two']);assert.deepEqual(group.checkedDates,['2026-12-09','2026-12-10']);
+const catalog={products:[],cards:[{game:'onepiece',productVersions:[{productId:'NOT_CONFIGURED'}]}]},html=reviewHtml(catalog,rows);assert.match(html,/Lingua non determinata/);assert.match(html,/https:\/\/example.test\/one/);assert.match(html,/2026-12-09/);assert.match(html,/data-status="no_product"/);assert.match(html,/id="status"/);assert.ok(reviewCoverage(catalog,rows).find(r=>r.game==='onepiece').unconfigured.includes('NOT_CONFIGURED'));
+assert.throws(()=>reviewOutput(['--unknown']),/Usa/);
+});
+test('La ricerca diagnostica estesa trova candidati omessi senza applicare associazioni',()=>{
+const catalog={cards:[{id:'a',name:'Heracross',image:'cards/pokemon/SET/011.webp',imageLanguage:'en'}]},table={markets:{s:{imageSet:'SET',editions:{en:1},unlisted:[{cardId:'a',language:'en',candidateProductIds:[10]}]}}},products={products:[{idProduct:10,idCategory:51,idExpansion:1,name:'Heracross'},{idProduct:11,idCategory:51,idExpansion:1,name:'Heracross [Attack]'},{idProduct:12,idCategory:51,idExpansion:2,name:'Heracross'}]};
+const input=candidateInput(catalog,table,products,{}, {expandCandidates:true});assert.deepEqual(input.references.map(r=>r.idProduct),[10,11]);assert.equal(table.markets.s.unlisted.length,1);assert.equal(table.markets.s.bindings,undefined);
+});

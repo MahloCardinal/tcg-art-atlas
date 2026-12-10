@@ -66,3 +66,10 @@ test('Le ricerche attendono una pausa e una risposta tardiva non sovrascrive una
   runInContext('renderCardResults();renderCardResults()',context);jobs[1](['new']);await Promise.resolve();jobs[0](['old']);await Promise.resolve();assert.equal(document.querySelector('#gallery').textContent,'new');
   runInContext('renderCardResults()',context);state.view='expansions';jobs[2](['old']);await Promise.resolve();assert.equal(document.querySelector('#gallery').textContent,'new');
 });
+
+test('La selezione di un set scarica solo i suoi blocchi; aprire una carta completa il gruppo fra set diversi',async()=>{
+const {createCatalogLoader}=api(),calls=[],files=[{key:'a',game:'pokemon',count:1,sets:['A'],groups:['pokemon:shared']},{key:'b',game:'pokemon',count:1,sets:['B'],groups:['pokemon:shared']},{key:'c',game:'pokemon',count:1,sets:['C'],groups:['pokemon:other']}],loader=createCatalogLoader({cardFiles:files},async f=>{calls.push(f.key);return[{id:f.key,game:'pokemon'}];});
+await loader.load(['pokemon'],{sets:['pokemon:A']});assert.deepEqual(calls,['a']);assert.equal(loader.ready('pokemon'),false);assert.equal(loader.ready('pokemon',{sets:['pokemon:A']}),true);assert.equal(loader.ready('pokemon',{group:'pokemon:shared'}),false);
+const cards=await loader.load(['pokemon'],{group:'pokemon:shared'});assert.deepEqual(calls,['a','b']);assert.deepEqual(Array.from(cards,c=>c.id),['a','b']);assert.equal(loader.ready('pokemon',{group:'pokemon:shared'}),true);
+await loader.load(['pokemon']);assert.deepEqual(calls,['a','b','c']);
+});

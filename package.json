@@ -12,7 +12,7 @@
     "start": "node scripts/site.mjs",
     "build": "node scripts/site.mjs --check",
     "preview": "node scripts/site.mjs",
-    "test": "node --test scripts/i18n.test.mjs scripts/pokemon-bindings.test.mjs scripts/hosting.test.mjs scripts/ui.test.mjs scripts/performance.test.mjs scripts/cardmarket.test.mjs scripts/cardmarket-pokemon.test.mjs && node scripts/site.mjs --test",
+    "test": "node --test scripts/i18n.test.mjs scripts/app-icons.test.mjs scripts/pokemon-bindings.test.mjs scripts/hosting.test.mjs scripts/price-publisher.test.mjs scripts/collection.test.mjs scripts/ui.test.mjs scripts/performance.test.mjs scripts/cardmarket.test.mjs scripts/cardmarket-review.test.mjs scripts/cardmarket-pokemon.test.mjs && node scripts/site.mjs --test",
     "hosting:inizializza": "node scripts/hosting.mjs bootstrap",
     "hosting:piano": "node scripts/hosting.mjs plan",
     "hosting:pubblica": "node scripts/hosting.mjs deploy",
