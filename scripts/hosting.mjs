@@ -99,7 +99,17 @@ export async function hostingApi(){
   const client={get:async(route,options={})=>({body:await request('GET',route,undefined,options.queryParams)}),patch:async(route,body,options={})=>({body:await request('PATCH',route,body,options.queryParams)}),delete:async route=>({body:await request('DELETE',route)})};
   return{request,client};
 }
-export async function live(api){return(await api.request('GET',base+'/channels/live')).release.version;}
+export async function live(api,{statistics=false}={}){
+  let version=(await api.request('GET',base+'/channels/live')).release.version;
+  if(statistics)for(let attempt=0;;attempt++){
+    if(version.fileCount!=null&&version.versionBytes!=null)return version;
+    version={...version,...await api.request('GET','/'+version.name)};
+    if(version.fileCount!=null&&version.versionBytes!=null)return version;
+    if(attempt>=59)throw Error('Statistiche della release Firebase non ancora disponibili; riprovare il workflow.');
+    await new Promise(resolve=>setTimeout(resolve,2000));
+  }
+  return version;
+}
 export async function manifest(api,version){
   const files={};let pageToken;
   do{
@@ -107,7 +117,9 @@ export async function manifest(api,version){
     for(const file of page.files||[]){assert.match(file.hash,/^[a-f0-9]{64}$/);assert.ok(!Object.hasOwn(files,file.path),'File duplicato nel manifesto');files[file.path]=file.hash;}
     pageToken=page.nextPageToken;
   }while(pageToken);
-  assert.equal(Object.keys(files).length,Number(version.fileCount),'Manifesto Firebase incompleto');return files;
+  // Channel summaries can omit fresh statistics. Pagination is authoritative;
+  // callers additionally compare every path/hash with the expected inventory.
+  if(version.fileCount!=null)assert.equal(Object.keys(files).length,Number(version.fileCount),'Manifesto Firebase incompleto');return files;
 }
 async function mapLimit(values,limit,callback){
   let index=0;
@@ -131,7 +143,7 @@ async function changedBlob(oid,name,target){
   }
 }
 export async function prepare(api,{target,readBlob=changedBlob,savePayload=async()=>{},materialize=async()=>{}}){
-  const previous=await live(api),baseline=previous.labels?.github_commit;
+  const previous=await live(api,{statistics:true}),baseline=previous.labels?.github_commit;
   if(previous.labels?.asset_migration_target)assert.equal(previous.labels.asset_migration_target,target,'Migrazione interrotta: rieseguire prima il workflow del commit '+previous.labels.asset_migration_target);
   assert.equal(previous.labels?.github_repository,REPOSITORY_ID,'Base incrementale assente: eseguire npm run hosting:inizializza');
   await ensureCommit(baseline);
@@ -217,7 +229,7 @@ export async function publishSafely(api,plan,options={},limits={}){
   if(plan.upperBytes<=storageLimit)return publish(api,plan,options);
   validatePlan(plan);await options.verifyHead?.();
   assert.ok(plan.payloads.every(digest=>Number.isInteger(plan.payloadSizes?.[digest])&&plan.payloadSizes[digest]>0),'Rigenerare il piano con le dimensioni dei payload prima della migrazione');
-  let current=await live(api);assert.equal(current.name,plan.previousVersion,'La release online è cambiata: rigenerare il piano');
+  let current=await live(api,{statistics:true});assert.equal(current.name,plan.previousVersion,'La release online è cambiata: rigenerare il piano');
   assert.equal(current.labels?.github_commit,plan.baseline,'Base della migrazione diversa dal commit verificato');
   if(current.labels?.asset_migration_target)assert.equal(current.labels.asset_migration_target,plan.target,'Riprendere prima il commit della migrazione interrotta');
   let files=await manifest(api,current),releases=0,uploaded=0;
@@ -236,7 +248,7 @@ export async function publishSafely(api,plan,options={},limits={}){
     const result=await publish(api,stage,{...options,verifyOnline:async()=>{
       const online=await live(api);assert.deepEqual(await manifest(api,online),updated,'Inventario della migrazione diverso dai payload verificati');
     }});
-    uploaded+=result.uploaded||0;releases++;current=await live(api);assert.equal(current.name,result.version,'Un altro deploy è intervenuto durante la migrazione');files=await manifest(api,current);
+    uploaded+=result.uploaded||0;releases++;current=await live(api,{statistics:true});assert.equal(current.name,result.version,'Un altro deploy è intervenuto durante la migrazione');files=await manifest(api,current);
     console.log(JSON.stringify({imageMigration:releases,images:batch.changed.length,versionBytes:current.versionBytes}));
   }
 }

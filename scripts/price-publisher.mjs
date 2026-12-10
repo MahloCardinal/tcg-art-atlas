@@ -37,7 +37,7 @@ async function main(){
   const expected=curatedBindings(),keys=new Map(guides[0].entries.map(e=>[e.cardId+':'+e.productId+':'+e.language,e.idProduct]));
   if(keys.size!==expected.length||expected.some(e=>keys.get(e.cardId+':'+e.productId+':'+e.language)!==e.idProduct))throw Error('Listino One Piece diverso dagli abbinamenti');
   if(!process.argv.includes('--apply')){console.log(JSON.stringify({files:PRICE_FILES,entries:guides.map(g=>g.entries.length),databasePermissionsRequired:false}));return;}
-  const commit=execFileSync('git',['rev-parse','HEAD'],{encoding:'utf8'}).trim(),api=await hostingApi(),previous=await live(api),files=await manifest(api,previous);
+  const commit=execFileSync('git',['rev-parse','HEAD'],{encoding:'utf8'}).trim(),api=await hostingApi(),previous=await live(api,{statistics:true}),files=await manifest(api,previous);
   const baseline=await priceCommit(previous,commit,guides,async file=>{const response=await fetch('https://'+SITE+'.web.app'+file,{cache:'no-store',signal:AbortSignal.timeout(60000)});if(!response.ok)throw Error('Listino online non disponibile: '+response.status);return response.text();});
   const {plan,payloads}=pricePlan(previous,files,baseline,guides);
   await configureUploads(api);

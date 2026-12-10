@@ -106,3 +106,8 @@ const changed=Object.keys(nextFiles).filter(f=>f.startsWith('/cards/')),payloads
 let verified=0,cleaned=0;const result=await publishSafely(api,input,{readPayload:d=>buffers.get(d),verifyOnline:()=>verified++,cleanup:()=>cleaned++},{storageLimit:1200,maxBatch:180,reserve:50});
 assert.equal(result.intermediateReleases,1);assert.equal(releases.length,2);assert.equal(releases[0].labels.github_commit,baseline);assert.equal(releases[0].labels.asset_migration_target,target);assert.equal(releases[1].labels.github_commit,target);assert.deepEqual(releases[1].files,nextFiles);assert.equal(verified,1);assert.equal(cleaned,2);assert.equal(releases[0].files['/index.html'],oldFiles['/index.html']);assert.equal(releases[0].versionBytes,'770');
 });
+
+test('Una release appena pubblicata può omettere le statistiche nel riepilogo del canale',async()=>{
+const{live,manifest}=await import('./hosting.mjs'),version={name:previous.slice(1)},api={async request(_method,route){if(route.endsWith('/channels/live'))return{release:{version}};if(route.endsWith('/files'))return{files:[{path:'/index.html',hash:h('a')},{path:'/catalog.js',hash:h('b')}]};return{...version,fileCount:'2',versionBytes:'200'};}};
+assert.equal((await live(api,{statistics:true})).versionBytes,'200');const files=await manifest(api,version);assert.equal(Object.keys(files).length,2);await assert.rejects(()=>manifest(api,{...version,fileCount:'3'}),/incompleto/);
+});
