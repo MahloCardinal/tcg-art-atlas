@@ -355,6 +355,9 @@ async function main(){
     console.log(JSON.stringify({files:Object.keys(plan.files).length,reused:Object.keys(plan.files).length-plan.changed.length,changed:plan.changed,removed:plan.removed,baseline:plan.baseline,target:plan.target}));return;
   }
   const plan=JSON.parse(await readFile(planFile,'utf8'));await configureUploads(api);
+  validatePlan(plan);
+  assert.equal((await live(api)).name,plan.previousVersion,'La release online è cambiata: rigenerare il piano');
+  await cleanupHostingVersions(api.client);
   const result=await publishSafely(api,plan,{readPayload:async digest=>plan.payloadPaths?.[digest]?compress(await readFile(path.join(root,'public',plan.payloadPaths[digest].slice(1))),{level:9}):readFile(path.join(root,'.firebase/payloads',digest+'.gz')),verifyHead:async()=>assert.equal(await commit(),plan.target,'HEAD è cambiato dopo i test'),verifyOnline:final=>verifyOnline(final,api),cleanup:()=>cleanupHostingVersions(api.client)});
   console.log(JSON.stringify(result));
 }
