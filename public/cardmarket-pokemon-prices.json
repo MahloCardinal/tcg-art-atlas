@@ -719684,6 +719684,20 @@
       "avg1": 74.95,
       "avg7": 47.12,
       "avg30": 47.76
+    },
+    {
+      "cardId": "pk-jp_super-electric-breaker-112",
+      "productId": "jp_super-electric-breaker",
+      "language": "en",
+      "idProduct": 796935,
+      "idExpansion": 5241,
+      "sourceName": "SV Black Star Promos",
+      "trend": 11.4,
+      "low": 8.8,
+      "avg": 12.98,
+      "avg1": 9.98,
+      "avg7": 13.24,
+      "avg30": 12.35
     }
   ]
 }

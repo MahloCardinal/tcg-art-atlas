@@ -13,14 +13,14 @@
     html[data-app-loading=true] body>:not(.app-loading):not(noscript) { visibility: hidden; }
     .app-loading { display: none; }
     html[data-app-loading=true] .app-loading { position: fixed; inset: 0; z-index: 100; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 20px; margin: 0; background: #20232d; color: #b4b8c5; font: 14px system-ui,sans-serif; text-align: center; }
-    .app-loading img { width: 200px; height: 130px; object-fit: contain; }
+    .app-loading img { width: 150px; height: auto; object-fit: contain; }
     .app-loading::after { content: ''; width: 24px; height: 24px; border: 2px solid #d59aa92b; border-top-color: #d59aa9; border-radius: 50%; animation: boot-spin .9s linear infinite; }
     @keyframes boot-spin { to { transform: rotate(360deg); } }
     @media(prefers-reduced-motion:reduce) { .app-loading::after { animation: none; } }
   </style>
   <link rel="icon" href="./favicon.svg?v=navy2" type="image/svg+xml" sizes="any" />
-  <link rel="manifest" href="./manifest.webmanifest?v=1" />
-  <link rel="apple-touch-icon" href="./logos/app_icon_512.png?v=1" sizes="512x512" />
+  <link rel="manifest" href="./manifest.webmanifest?v=2" />
+  <link rel="apple-touch-icon" href="./logos/app_icon_512.png?v=2" sizes="512x512" />
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-title" content="TCG Art Atlas" />
@@ -34,7 +34,7 @@
   <script defer src="./auth.js"></script>
 </head>
 <body>
-  <div class="app-loading" role="status" aria-live="polite"><img src="./logos/app_wordmark.svg" alt="TCG Art Atlas" width="400" height="260" fetchpriority="high"/><span>Caricamento del catalogo…</span></div>
+  <div class="app-loading" role="status" aria-live="polite"><img src="./logos/tcg_art_atlas_logo.webp?v=1abe6b89" alt="TCG Art Atlas" width="150" height="85" fetchpriority="high"/><span>Caricamento</span></div>
   <a class="skip-link" href="#home-page">Vai al contenuto</a>
   <header class="app-header directory-header"><div class="app-header-inner">
     <h1><a id="home-link" href="#home" aria-label="TCG Art Atlas — Homepage"><img class="site-logo" src="./logos/tcg_art_atlas_logo.webp?v=1abe6b89" alt="TCG Art Atlas" width="92" height="52" /></a></h1>
@@ -43,7 +43,7 @@
         <button data-view="expansions"><span data-icon="layers"></span><span class="tab-label"><span>Espansioni</span><span class="tab-label-reserve" aria-hidden="true">Espansioni</span></span></button>
         <button data-view="catalog" class="active" aria-current="page"><span data-icon="cards"></span><span class="tab-label"><span>Catalogo</span><span class="tab-label-reserve" aria-hidden="true">Catalogo</span></span></button>
         <button data-view="illustrators"><span data-icon="artists"></span><span class="tab-label"><span>Illustratori</span><span class="tab-label-reserve" aria-hidden="true">Illustratori</span></span></button>
-        <button data-view="favorites"><span data-icon="heart"></span><span class="tab-label"><span>Preferiti</span><span class="tab-label-reserve" aria-hidden="true">Preferiti</span></span></button><button data-view="collection" hidden>Collezione</button>
+        <button data-view="favorites"><span data-icon="heart"></span><span class="tab-label"><span>Preferiti</span><span class="tab-label-reserve" aria-hidden="true">Preferiti</span></span></button><button data-view="collection" hidden>Collezione</button><script>try { document.querySelector('button[data-view="collection"]').hidden = localStorage.getItem('tcg.header.signedIn') !== '1'; } catch {}</script>
       </nav>
     <section class="account-menu" aria-label="Account"><div class="account-identity"><p id="account-name" hidden></p><button id="google-logout" class="secondary-button" hidden>Logout</button><div id="logout-confirm" hidden>Vuoi davvero effettuare il logout? <button id="logout-yes">Sì</button> <button id="logout-no">No</button></div></div><button id="google-login" class="secondary-button"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M21.6 12.2c0-.7-.1-1.4-.2-2.1H12v4h5.4a4.6 4.6 0 0 1-2 3v2.5h3.2c1.9-1.8 3-4.3 3-7.4Z"/><path fill="#34A853" d="M12 22c2.7 0 5-.9 6.6-2.4l-3.2-2.5c-.9.6-2 1-3.4 1-2.6 0-4.8-1.8-5.6-4.2H3.1v2.6A10 10 0 0 0 12 22Z"/><path fill="#FBBC05" d="M6.4 13.9a6 6 0 0 1 0-3.8V7.5H3.1a10 10 0 0 0 0 9l3.3-2.6Z"/><path fill="#EA4335" d="M12 5.9c1.5 0 2.8.5 3.8 1.5l2.9-2.9A9.6 9.6 0 0 0 12 2a10 10 0 0 0-8.9 5.5l3.3 2.6A5.9 5.9 0 0 1 12 5.9Z"/></svg><span>Accedi con Google</span></button><p id="auth-status" role="status" hidden></p></section>
     <details id="site-language" class="locale-picker"><summary aria-label="Lingua del sito"><span class="locale-current" aria-hidden="true"><svg viewBox="0 0 60 40" aria-hidden="true"><path fill="#fff" d="M0 0h60v40H0z"/><path fill="#009246" d="M0 0h20v40H0z"/><path fill="#ce2b37" d="M40 0h20v40H40z"/></svg></span><svg class="locale-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m7 9 5 5 5-5"/></svg></summary><div class="locale-switch" role="group" aria-label="Lingua del sito"><button type="button" data-ui-language="it" title="Italiano" aria-label="Italiano" aria-pressed="true"><svg viewBox="0 0 60 40" aria-hidden="true"><path fill="#fff" d="M0 0h60v40H0z"/><path fill="#009246" d="M0 0h20v40H0z"/><path fill="#ce2b37" d="M40 0h20v40H40z"/></svg></button><button type="button" data-ui-language="en" title="English" aria-label="English" aria-pressed="false"><svg viewBox="0 0 60 40" aria-hidden="true"><path fill="#163878" d="M0 0h60v40H0z"/><path stroke="#fff" stroke-width="9" d="m0 0 60 40M0 40 60 0"/><path stroke="#cf243a" stroke-width="4" d="m0 0 60 40M0 40 60 0"/><path stroke="#fff" stroke-width="14" d="M30 0v40M0 20h60"/><path stroke="#cf243a" stroke-width="8" d="M30 0v40M0 20h60"/></svg></button></div></details>
@@ -62,7 +62,7 @@
       </nav>
     </div>
   </main>
-  <div class="layout show-expansions">
+  <div class="layout show-expansions"><div id="route-loading" role="status" hidden><img src="./logos/tcg_art_atlas_logo.webp?v=1abe6b89" alt="" width="118" height="67"/><span>Caricamento</span></div>
     <section id="filters" hidden class="filters" aria-label="Filtri catalogo"><div class="mobile-filter-heading"><strong>Filtri</strong><button id="mobile-filter-close" class="icon-button" aria-label="Chiudi filtri"><span data-icon="close"></span></button></div>
       <div class="filter-bar">
         <details id="set-filter" class="multi-filter"><summary><span class="filter-label sr-only">Espansione</span><span class="filter-value">Ogni espansione</span></summary><div class="filter-options" role="group" aria-label="Espansioni"></div></details>
@@ -70,7 +70,6 @@
         <details id="rarity-filter" class="multi-filter"><summary><span class="filter-label sr-only">Rarità</span><span class="filter-value">Ogni rarità</span></summary><div class="filter-options" role="group" aria-label="Rarità"></div></details>
         <details id="type-filter" class="multi-filter"><summary><span class="filter-label sr-only" id="type-filter-label">Tipo</span><span class="filter-value">Ogni tipo</span></summary><div class="filter-options" role="group" aria-label="Tipi"></div></details>
         <label class="select-filter" for="art-filter"><span class="sr-only">Artwork</span><select id="art-filter"><option value="all" selected>Ogni artwork</option><option value="standard">Artwork standard</option><option value="alternative">Artwork alternative</option></select></label>
-        <label class="select-filter sort-filter" for="sort"><span class="sr-only">Ordina per</span><select id="sort"><option value="recent">Uscita più recente</option><option value="oldest">Uscita meno recente</option><option value="name">Nome A–Z</option><option value="name-desc">Nome Z–A</option></select></label>
         <button id="reset-filters" disabled class="secondary-button filter-reset" aria-label="Azzera filtri" title="Azzera filtri"><span data-icon="reset"></span><span>Azzera filtri</span></button>
       </div>
     </section>
@@ -90,7 +89,7 @@
         <div id="catalog-search" class="search-filter catalog-search"><label class="sr-only" for="search">Nome, codice o artista</label><span class="search-input"><span data-icon="search"></span><input id="search" type="search" placeholder="Nome, codice o illustratore…" autocomplete="off" /></span></div>
         <button id="mobile-filter-toggle" class="mobile-filter-toggle" hidden aria-label="Altri filtri" aria-expanded="false" aria-controls="filters"><span class="mobile-filter-label">Altri filtri</span></button>
         </div>
-        <div class="catalog-tools"><div class="display-controls"><label for="card-size">Dimensioni anteprime</label><select id="card-size" aria-label="Dimensioni anteprime"><option value="small">Piccole</option><option value="medium" selected>Medie</option><option value="large">Grandi</option></select></div></div>
+        <div class="catalog-tools"><div class="display-controls"><select id="card-size" aria-label="Dimensioni anteprime"><option value="small">Dimensioni anteprima: piccola</option><option value="medium" selected>Dimensioni anteprima: media</option><option value="large">Dimensioni anteprima: grande</option></select><label class="select-filter sort-filter" for="sort"><span class="sr-only">Ordina per</span><select id="sort"><option value="recent">Uscita più recente</option><option value="oldest">Uscita meno recente</option><option value="name">Nome A–Z</option><option value="name-desc">Nome Z–A</option></select></label></div></div>
         </div><div id="filter-chips" class="filter-chips" aria-label="Filtri attivi" hidden></div>
       </div>
       <div id="gallery" class="gallery" tabindex="-1" aria-label="Carte"></div>
@@ -109,6 +108,7 @@
     <p id="favorite-card-label" class="secondary-text"></p>
     <form id="favorite-form"><fieldset class="favorite-choices"><legend class="sr-only">Scegli le liste della carta</legend><div id="favorite-list-choices"></div></fieldset><label id="purchase-price-row" class="purchase-price" hidden>Prezzo di acquisto <span><input id="purchase-price" type="number" min="0" max="1000000" step="0.01" value="1"/> €</span></label><div class="dialog-actions"><button type="button" class="secondary-button" data-new-list>Nuova lista</button><button type="submit" class="primary-button" disabled>Salva</button></div></form>
   </dialog>
+  <dialog id="purchase-dialog" class="list-dialog" aria-labelledby="purchase-title"><div class="dialog-heading"><h2 id="purchase-title">Aggiungi alla collezione</h2><button class="icon-button" data-close="purchase-dialog" aria-label="Chiudi"><span data-icon="close"></span></button></div><form id="owned-purchase-form"><label>Prezzo di acquisto (€)<input id="owned-amount" type="number" step="0.01" min="0" max="1000000" required autofocus></label><div class="dialog-actions"><button type="button" class="secondary-button" data-close="purchase-dialog">Annulla</button><button type="submit" class="primary-button">Salva</button></div></form></dialog>
   <dialog id="list-name-dialog" class="list-dialog" aria-labelledby="list-name-title">
     <div class="dialog-heading"><h2 id="list-name-title">Nuova lista</h2><button class="icon-button" data-close="list-name-dialog" aria-label="Chiudi nome lista"><span data-icon="close"></span></button></div>
     <form id="list-name-form"><label class="select-filter" for="list-name"><span class="sr-only">Nome della lista</span><input id="list-name" maxlength="15" pattern="[\p{L}\p{N} _.,\-]{1,15}" title="Massimo 15 lettere o numeri; ammessi anche spazi e - _ . ," required autocomplete="off"/></label><p id="list-name-error" class="form-error" role="alert"></p><div class="dialog-actions"><button type="button" class="secondary-button" data-close="list-name-dialog">Annulla</button><button type="submit" class="primary-button">Salva lista</button></div></form>

@@ -15,13 +15,16 @@ const quoteSource=await readFile(new URL('../public/app.js',import.meta.url),'ut
 const bindings=pokemonBindings(),byId=new Map(catalog.cards.map(card=>[card.id,card]));
 const products={version:1,createdAt:'2026-12-03T14:00:00+0100',products:bindings.map(binding=>({idProduct:binding.idProduct,idCategory:51,idExpansion:binding.idExpansion,name:binding.catalogName}))};
 
-test('174 prodotti inglesi e le provenienze giapponesi hanno associazioni esplicite',()=>{
-  const report=auditPokemonMappings(catalog,products);assert.equal(report.products,530);assert.equal(report.mapped,53053);
-  assert.equal(Object.values(POKEMON_MARKETS).filter(m=>m.editions.en).length,174);
+test('Le edizioni inglesi e le provenienze giapponesi hanno associazioni esplicite',()=>{
+  const report=auditPokemonMappings(catalog,products);assert.equal(report.products,530);assert.equal(report.mapped,53054);
+  assert.equal(Object.values(POKEMON_MARKETS).filter(m=>m.editions.en).length,175);
   for(const [productId,count]of [['BASE_SET',102],['JUNGLE',64],['FOSSIL',62],['BASE_SET_2',130],['TEAM_ROCKET',83],['gym1',132],['gym2',132],['neo1',111],['neo2',75],['neo3',66],['neo4',113],['ecard1',165],['cc_aquapolis',186],['cc_skyridge',182],['cc_ex-ruby-sapphire',112]]){
     assert.equal(bindings.filter(b=>b.productId===productId&&b.language==='en').length,count,productId);
   }
-  assert.equal(auditPokemonGuide(catalog,guide).mapped,53053);assert.equal(bindings.filter(b=>b.language==='ja').length,33552);
+  assert.equal(auditPokemonGuide(catalog,guide).mapped,53054);assert.equal(bindings.filter(b=>b.language==='ja').length,33552);
+  const magneton=bindings.filter(b=>b.cardId==='pk-jp_super-electric-breaker-112');
+  assert.equal(magneton.find(b=>b.language==='en')?.idProduct,796935);
+  assert.equal(magneton.find(b=>b.language==='ja')?.idProduct,793576);
 });
 
 test('Le promo verificate distinguono numero giapponese, timbro di Lega e STAFF',()=>{

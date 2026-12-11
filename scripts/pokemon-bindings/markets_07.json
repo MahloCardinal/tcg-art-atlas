@@ -90708,6 +90708,9 @@
     "editions": {
       "ja": [
         5901
+      ],
+      "en": [
+        5241
       ]
     },
     "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5901",
@@ -93748,9 +93751,708 @@
           "artDistance": 16,
           "comparison": "Scansione originale CM riscontrata nella provenienza giapponese: illustrazione e stampa; escluse le alternative con altra immagine e le finiture non confermate."
         }
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-112",
+        "language": "en",
+        "idExpansion": 5241,
+        "idProduct": 796935,
+        "number": "112",
+        "catalogName": "Magneton [Overvolt Discharge | Electric Ball]",
+        "image": "cards/pokemon/SV_BLACK_STAR_PROMOS/159.webp",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles/SV-Black-Star-Promos/Magneton-V1-SVP159?sellerCountry=17&language=1&minCondition=2",
+        "sourceName": "SV Black Star Promos",
+        "marketNumber": "159"
       }
     ],
-    "unlisted": [],
+    "unlisted": [
+      {
+        "cardId": "pk-jp_super-electric-breaker-001",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-002",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-003",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-004",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-005",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-006",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-007",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-008",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-009",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-010",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-011",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-012",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-013",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-014",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-015",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-016",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-017",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-018",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-019",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-020",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-021",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-022",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-023",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-024",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-025",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-026",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-027",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-028",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-029",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-030",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-031",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-032",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-033",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-034",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-035",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-036",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-037",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-038",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-039",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-040",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-041",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-042",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-043",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-044",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-045",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-046",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-047",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-048",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-049",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-050",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-051",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-052",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-053",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-054",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-055",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-056",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-057",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-058",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-059",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-060",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-061",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-062",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-063",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-064",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-065",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-066",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-067",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-068",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-069",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-070",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-071",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-072",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-073",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-074",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-075",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-076",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-077",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-078",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-079",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-080",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-081",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-082",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-083",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-084",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-085",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-086",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-087",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-088",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-089",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-090",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-091",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-092",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-093",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-094",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-095",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-096",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-097",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-098",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-099",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-100",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-101",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-102",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-103",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-104",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-105",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-106",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-107",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-108",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-109",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-110",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-111",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-113",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-114",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-115",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-116",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-117",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-118",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-119",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-120",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-121",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-122",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-123",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-124",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-125",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-126",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-127",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-128",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-129",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-130",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-131",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-132",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-133",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-134",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-135",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-136",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-137",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      },
+      {
+        "cardId": "pk-jp_super-electric-breaker-138",
+        "language": "en",
+        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+      }
+    ],
     "japaneseSources": [
       {
         "idExpansion": 5901,

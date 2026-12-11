@@ -5,13 +5,15 @@ function cardmarketQuote(data, card, productId, language) {
   const entry = (!data?.game || data.game === card.game) ? data?.entries?.find(entry => entry.cardId === card.id && entry.productId === productId && entry.language === language) : undefined;
   const marketLanguage = {en:1,ja:7}[language];
   const game = card.game === 'pokemon' ? 'Pokemon' : 'OnePiece';
+  const savedLink = card.marketLinks?.[language];
+  const directLink = typeof savedLink === 'string' && savedLink.startsWith(`https://www.cardmarket.com/en/${game}/Products/Singles/`) ? savedLink : null;
   if (!Number.isInteger(entry?.idProduct) || entry.idProduct <= 0 || !marketLanguage) {
     const search = card.game === 'pokemon' ? [card.name,String(cardExportCode(card) || '').split('/')[0]].filter(Boolean).join(' ') : card.code === 'DON!!' ? 'Don!! '+productId : card.code || card.name;
-    return {price:'N.D.',hasTrend:false,metric:null,matched:false,date:data?.createdAt?.slice(0,10)||'',url:`https://www.cardmarket.com/en/${game}/Products/Search?searchString=${encodeURIComponent(search)}${marketLanguage ? '&language='+marketLanguage : ''}`};
+    return {price:'N.D.',hasTrend:false,metric:null,matched:!!directLink,date:data?.createdAt?.slice(0,10)||'',url:directLink || `https://www.cardmarket.com/en/${game}/Products/Search?searchString=${encodeURIComponent(search)}${marketLanguage ? '&language='+marketLanguage : ''}`};
   }
   const hasTrend = Number.isFinite(entry.trend) && entry.trend > 0;
   const metric = ['trend','low','avg1','avg7','avg30','avg'].find(field => Number.isFinite(entry[field]) && entry[field] > 0) || null;
-  return {idProduct:entry.idProduct,price:metric ? new Intl.NumberFormat('it-IT', {style:'currency', currency:'EUR'}).format(entry[metric]) : 'N.D.', hasTrend, metric, matched:true, sourceName:entry.sourceName || '', date:data.createdAt?.slice(0,10) || '', url:`https://www.cardmarket.com/${game}/Products?idProduct=${entry.idProduct}&language=${marketLanguage}`};
+  return {idProduct:entry.idProduct,price:metric ? new Intl.NumberFormat('it-IT', {style:'currency', currency:'EUR'}).format(entry[metric]) : 'N.D.', hasTrend, metric, matched:true, sourceName:entry.sourceName || '', date:data.createdAt?.slice(0,10) || '', url:directLink || `https://www.cardmarket.com/${game}/Products?idProduct=${entry.idProduct}&language=${marketLanguage}`};
 }
 const priceIndexes = new WeakMap();
 function priceEntry(guide,cardId,product,language){
@@ -1067,12 +1069,21 @@ function trendChart(data,id){
   const values=[(end-monthStart.getTime())/86400000,21,14,7,0].map(offset=>{const date=new Date(end-offset*86400000).toISOString().slice(0,10);return {date,value:offset?data.history?.[date]?.[id]?.[0]:entry?.trend};});
   const valid=values.filter(p=>p.value>0);
   if(!valid.length)return '<small>Storico trend non disponibile</small>';
-  const lo=Math.min(...valid.map(p=>p.value)),hi=Math.max(...valid.map(p=>p.value));
-  let prev=null, marks='';
-  values.forEach(({date,value},i)=>{if(!(value>0)){prev=null;return;}const x=8+i*38,y=hi===lo?24:40-32*(value-lo)/(hi-lo);
-    if(prev)marks+='<line x1="'+prev.x+'" y1="'+prev.y+'" x2="'+x+'" y2="'+y+'" stroke="currentColor"/>';
-    marks+='<circle cx="'+x+'" cy="'+y+'" r="3" fill="currentColor"><title>'+date+' · '+value+' €</title></circle>';prev={x,y};});
-  return '<svg class="trend-chart" viewBox="0 0 168 48" role="img" aria-label="Trend dell’ultimo mese"><title>'+values.map(p=>p.date+' '+(p.value||'N.D.')).join(', ')+'</title>'+marks+'</svg><small class="trend-range">'+values[0].date+' — '+day+'</small>';
+  const prices=valid.map(p=>p.value), bottom=Math.min(...prices),top=Math.max(...prices);
+  const lo=bottom===top?Math.max(0,bottom-.02):bottom,hi=bottom===top?top+.02:top;
+  let marks='',path='';
+  for(let i=0;i<5;i++){
+    const x=62+i*84,y=12+i*22,amount=hi-(hi-lo)*i/4;
+    marks+='<path class="gridline" d="M62 '+y+'h336 M'+x+' 12v88"/><text x="56" y="'+(y+3)+'" text-anchor="end">'+amount.toFixed(2)+' €</text><text transform="translate('+x+' 109) rotate(-35)" text-anchor="end">'+values[i].date.split('-').reverse().join('.')+'</text>';
+  }
+  let connected=false;
+  values.forEach(({date,value},i)=>{
+    if(!(value>0)){connected=false;return;}
+    const x=62+i*84,y=100-88*(value-lo)/(hi-lo);
+    path+=(connected?' L':' M')+x+' '+y;connected=true;
+    marks+='<circle cx="'+x+'" cy="'+y+'" r="3" fill="white"><title>'+date+' · '+value+' €</title></circle>';
+  });
+  return '<svg class="trend-chart" viewBox="0 0 412 148" role="img" aria-label="Trend dell’ultimo mese">'+marks+'<path d="'+path+'" stroke="white" fill="none" stroke-width="2"/></svg>';
 }
 function toast(message) {
   $('#toast').textContent = message;
@@ -1130,8 +1141,8 @@ const mobileFilterMedia = window.matchMedia('(max-width: 700px)');
 const desktopFilters=window.matchMedia('(min-width:701px)');
 function positionCatalogSearch(){
   const controls=$('.catalog-search-controls'),row=$('.catalog-search-row'),chips=$('#filter-chips');
-  if(desktopFilters.matches){$('#filters').append(row,chips);}
-  else{controls.prepend(row);$('.catalog-toolbar').append(chips);}
+  if(desktopFilters.matches) $('#filters').append(row,chips);
+  else { controls.prepend(row); $('.catalog-toolbar').append(chips); }
 }
 desktopFilters.addEventListener('change',positionCatalogSearch);
 positionCatalogSearch();
@@ -1388,7 +1399,15 @@ function navigate(view, game = state.game, setId) {
   const route = view === 'home' ? 'home' : `${view === 'expansions' ? 'espansioni' : view === 'illustrators' ? 'illustratori' : view === 'collection' ? 'collezione' : view === 'favorites' ? 'preferiti' : 'catalogo'}/${game}${setId ? '/' + encodeURIComponent(setId) : ''}`;
   if (location.hash.slice(1) === route) readRoute(); else location.hash = route;
 }
+function showRouteLoading(){
+  if(document.documentElement.dataset.appLoading)return;
+  render();
+  for(const id of ['filters','expansions-page','illustrators-page','cards-page'])$('#'+id).hidden=true;
+  $('#route-loading').hidden=false;
+  backTop.hidden=true;
+}
 function readRoute() {
+  $('#route-loading').hidden=true;
   renderCardResults.version = (renderCardResults.version || 0) + 1;
   if (routeReady) rememberViewFilters(viewFilterMemory, state);
   setMobileFiltersOpen(false);
@@ -1401,7 +1420,7 @@ function readRoute() {
   state.view = route.view;
   state.game = route.game;
   if (state.view === 'home') { delete document.documentElement.dataset.appLoading; render(); window.scrollTo({top:0}); return; }
-  if (!catalog) { document.documentElement.dataset.appLoading = 'true'; render(); requestCatalog(); return; }
+  if (!catalog) { showRouteLoading(); requestCatalog(); return; }
   try { state.illustrator = state.view === 'illustrator' ? illustratorSectionName(decodeURIComponent(route.rawIllustrator)) : ''; } catch { state.illustrator = ''; }
   let setId;
   try { setId = decodeURIComponent(route.rawSet); } catch { setId = ''; }
@@ -1415,7 +1434,7 @@ function readRoute() {
   const needed = cardGamesForView(state.view,state.game);
   const selection=state.view==='catalog'?{sets:state.sets}:undefined;
   if (needed.some(game=>!catalogLoader.ready(game,selection))) {
-    document.documentElement.dataset.appLoading = 'true';
+    showRouteLoading();
     const hash=location.hash;
     requestCards(needed,selection).then(()=>{if(location.hash===hash)readRoute();}).catch(error=>{if(location.hash===hash)showCatalogError(error);});
     return;
@@ -1453,12 +1472,12 @@ function render() {
   $('#home-link').href = '#home';
   $('#home-link').setAttribute('aria-label', 'TCG Art Atlas — Homepage');
   $$('[data-view]').forEach(button => { const active = button.dataset.view === state.view || (state.view === 'illustrator' && button.dataset.view === 'illustrators'); button.classList.toggle('active', active); if (active) button.setAttribute('aria-current','page'); else button.removeAttribute('aria-current'); });
-  $('[data-view="collection"]').hidden=!libraryStore?.scope?.uid;
+  if(pendingAccount) $('[data-view="collection"]').hidden=!pendingAccount.uid;
   if(ownedView()){for(const button of document.querySelectorAll('.view-tabs [data-view]')){button.classList.toggle('active',button.dataset.view==='collection');if(button.dataset.view==='collection')button.setAttribute('aria-current','page');else button.removeAttribute('aria-current');}}
   syncHeaderGame();
   if (home) { stopGalleryImages(); stopExpansionImages(); galleryObserver?.disconnect(); backTop.hidden = true; syncMobileFilters(); warmHomeImages(); return; }
   clearTimeout(homeImagesTimer); stopHomeImages(); homeImagesStarted = false;
-  if (!catalog || cardGamesForView(state.view,state.game).some(game=>!catalogLoader.ready(game))) return;
+  if (!catalog || cardGamesForView(state.view,state.game).some(game=>!catalogLoader.ready(game,state.view==='catalog'?{sets:state.sets}:undefined))) return;
   if (['expansions','illustrators'].includes(state.view)) { stopGalleryImages(); galleryObserver?.disconnect(); }
   if (state.view !== 'expansions') stopExpansionImages();
   const allFavorites = indexFavorites(catalog.cards, ordinaryLists().flatMap(list => list.favorites));
@@ -1472,6 +1491,7 @@ function render() {
   $('#cards-page').hidden = expansions || directory;
   $('#filters').hidden = expansions || artist || directory || favorites;
   $('#catalog-search').hidden = state.view !== 'catalog';
+  $('.sort-filter').hidden=state.view!=='catalog';
   $('.layout').classList.toggle('show-expansions', expansions || artist || directory || favorites);
   $('.app-header').classList.toggle('directory-header', expansions || artist || directory || favorites);
   syncMobileFilters();
@@ -1831,9 +1851,10 @@ document.addEventListener('click', event => {
   if(button.dataset.removeOwned && ownedView() && !libraryLoading){const id=button.dataset.removeOwned;collection=assignFavoriteLists(collection,id,memberLists(id).filter(key=>key!==activeList().id));refreshFavorites('Collezione aggiornata',[id]);return;}
   if(button.dataset.owned && !libraryLoading && libraryStore?.scope?.uid){
     const id=button.dataset.owned,list=collection.lists.find(l=>l.kind==='collection');
-    const price=window.prompt(globalThis.TCG_I18N?.t('Prezzo di acquisto (€)')||'Prezzo di acquisto (€)',String(list.purchases[id]??1));
-    if(price===null)return;
-    try{collection=assignFavoriteLists(collection,id,[...memberLists(id),list.id],purchasePrice(price.replace(',','.')));const owned=collection.lists.find(l=>l.kind==='collection');owned.prints={...owned.prints,[id]:{product:button.dataset.product,language:button.dataset.language}};refreshFavorites('Collezione aggiornata',[id]);}catch(error){toast(error.message);}
+    const dialog=$('#purchase-dialog');
+    Object.assign(dialog.dataset,{card:id,product:button.dataset.product,language:button.dataset.language,owner:libraryStore.scope.uid});
+    $('#owned-amount').value=String(list.purchases[id]??1);
+    dialog.showModal();$('#owned-amount').select();
     return;
   }
   if (button.dataset.favorite) return toggleFavorite(button.dataset.favorite);
@@ -1969,6 +1990,16 @@ $('#default-favorite-list').addEventListener('change', event => {
   if (libraryLoading) return;
   if ($('#auto-save-list').checked) { collection.defaultListId = event.target.value; persist(); }
 });
+$('#owned-purchase-form').addEventListener('submit',event=>{
+  event.preventDefault();
+  const dialog=$('#purchase-dialog'),{card:id,product,language,owner}=dialog.dataset;
+  if(libraryLoading||owner!==libraryStore?.scope?.uid)return;
+  const list=collection.lists.find(l=>l.kind==='collection');
+  collection=assignFavoriteLists(collection,id,[...memberLists(id),list.id],purchasePrice($('#owned-amount').value));
+  const owned=collection.lists.find(l=>l.kind==='collection');
+  owned.prints={...owned.prints,[id]:{product,language}};
+  dialog.close();refreshFavorites('Collezione aggiornata',[id]);
+});
 $('#favorite-form').addEventListener('submit', event => {
   event.preventDefault();
   if (libraryLoading) return;
@@ -2059,8 +2090,10 @@ window.addEventListener('storage', event => {
 });
 window.addEventListener('tcg-account-changed', event => {
   pendingAccount = event.detail;
+  $('[data-view="collection"]').hidden=!pendingAccount.uid;
+  try { if(pendingAccount.uid)localStorage.setItem('tcg.header.signedIn','1');else localStorage.removeItem('tcg.header.signedIn'); } catch {}
   if (!libraryStore || libraryStore.scope?.uid === event.detail.uid) return;
-  for (const id of ['favorite-dialog','list-name-dialog','clear-list-dialog','delete-list-dialog']) if ($('#'+id).open) $('#'+id).close();
+  for (const id of ['purchase-dialog','favorite-dialog','list-name-dialog','clear-list-dialog','delete-list-dialog']) if ($('#'+id).open) $('#'+id).close();
   if(!event.detail.uid && location.hash.startsWith('#collezione/'))navigate('favorites');
   libraryStore.switchAccount(event.detail.uid,() => event.detail.connect(event.detail.uid));
 });
@@ -2096,6 +2129,7 @@ function requestCards(games,selection) {
   });
 }
 function showCatalogError(error) {
+  $('#route-loading').hidden=true;
   if (state.view !== 'home') {
     for (const id of ['expansions-page','illustrators-page','filters']) $('#'+id).hidden=true;
     $('#cards-page').hidden=false;$('#empty-state').hidden=false;
