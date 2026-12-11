@@ -8685,24 +8685,9 @@
         "reason": "Lingua della scansione non verificata nel catalogo locale"
       },
       {
-        "cardId": "op-OP13-043_p1",
-        "language": "en",
-        "reason": "Stampa di un prodotto evento/promo diverso dal booster; non usare il prezzo della stampa base"
-      },
-      {
         "cardId": "op-unverified-OP13-057AA",
         "language": "und",
         "reason": "Lingua della scansione non verificata nel catalogo locale"
-      },
-      {
-        "cardId": "op-OP13-063_p1",
-        "language": "en",
-        "reason": "Stampa di un prodotto evento/promo diverso dal booster; non usare il prezzo della stampa base"
-      },
-      {
-        "cardId": "op-OP13-086_p1",
-        "language": "en",
-        "reason": "Stampa di un prodotto evento/promo diverso dal booster; non usare il prezzo della stampa base"
       },
       {
         "cardId": "op-unverified-OP13-099AA",
@@ -10805,11 +10790,6 @@
         "reason": "Lingua della scansione non verificata nel catalogo locale"
       },
       {
-        "cardId": "op-OP12-006_p1",
-        "language": "en",
-        "reason": "Stampa di un prodotto evento/promo diverso dal booster; non usare il prezzo della stampa base"
-      },
-      {
         "cardId": "op-unverified-OP12-006AA1",
         "language": "und",
         "reason": "Lingua della scansione non verificata nel catalogo locale"
@@ -10850,11 +10830,6 @@
         "reason": "Stampa di un prodotto evento/promo diverso dal booster; non usare il prezzo della stampa base"
       },
       {
-        "cardId": "op-OP12-026_p1",
-        "language": "en",
-        "reason": "Stampa di un prodotto evento/promo diverso dal booster; non usare il prezzo della stampa base"
-      },
-      {
         "cardId": "op-OP12-028_p1",
         "language": "en",
         "reason": "Stampa di un prodotto evento/promo diverso dal booster; non usare il prezzo della stampa base"
@@ -10886,11 +10861,6 @@
       },
       {
         "cardId": "op-OP12-039_p1",
-        "language": "en",
-        "reason": "Stampa di un prodotto evento/promo diverso dal booster; non usare il prezzo della stampa base"
-      },
-      {
-        "cardId": "op-OP12-051_p1",
         "language": "en",
         "reason": "Stampa di un prodotto evento/promo diverso dal booster; non usare il prezzo della stampa base"
       },
@@ -10961,11 +10931,6 @@
       },
       {
         "cardId": "op-OP12-108_p3",
-        "language": "en",
-        "reason": "Stampa di un prodotto evento/promo diverso dal booster; non usare il prezzo della stampa base"
-      },
-      {
-        "cardId": "op-OP12-112_p1",
         "language": "en",
         "reason": "Stampa di un prodotto evento/promo diverso dal booster; non usare il prezzo della stampa base"
       },
@@ -12999,11 +12964,6 @@
         "reason": "Lingua della scansione non verificata nel catalogo locale"
       },
       {
-        "cardId": "op-OP11-060_p1",
-        "language": "en",
-        "reason": "Stampa di un prodotto evento/promo diverso dal booster; non usare il prezzo della stampa base"
-      },
-      {
         "cardId": "op-OP11-067_p2",
         "language": "en",
         "reason": "Stampa di un prodotto evento/promo diverso dal booster; non usare il prezzo della stampa base"
@@ -15011,11 +14971,6 @@
         "reason": "Stampa di un prodotto evento/promo diverso dal booster; non usare il prezzo della stampa base"
       },
       {
-        "cardId": "op-OP10-028_p1",
-        "language": "en",
-        "reason": "Stampa di un prodotto evento/promo diverso dal booster; non usare il prezzo della stampa base"
-      },
-      {
         "cardId": "op-unverified-OP10-032AA1",
         "language": "und",
         "reason": "Lingua della scansione non verificata nel catalogo locale"
@@ -15031,11 +14986,6 @@
         "reason": "Lingua della scansione non verificata nel catalogo locale"
       },
       {
-        "cardId": "op-OP10-049_p1",
-        "language": "en",
-        "reason": "Stampa di un prodotto evento/promo diverso dal booster; non usare il prezzo della stampa base"
-      },
-      {
         "cardId": "op-unverified-OP10-049AA1",
         "language": "und",
         "reason": "Lingua della scansione non verificata nel catalogo locale"
@@ -15044,11 +14994,6 @@
         "cardId": "op-unverified-OP10-057AA",
         "language": "und",
         "reason": "Lingua della scansione non verificata nel catalogo locale"
-      },
-      {
-        "cardId": "op-OP10-092_p3",
-        "language": "en",
-        "reason": "Stampa di un prodotto evento/promo diverso dal booster; non usare il prezzo della stampa base"
       },
       {
         "cardId": "op-OP10-095_p1",
@@ -17207,11 +17152,6 @@
         "reason": "Stampa di un prodotto evento/promo diverso dal booster; non usare il prezzo della stampa base"
       },
       {
-        "cardId": "op-OP09-008_p1",
-        "language": "en",
-        "reason": "Stampa di un prodotto evento/promo diverso dal booster; non usare il prezzo della stampa base"
-      },
-      {
         "cardId": "op-OP09-011_p1",
         "language": "en",
         "reason": "Stampa di un prodotto evento/promo diverso dal booster; non usare il prezzo della stampa base"
@@ -17335,11 +17275,6 @@
         "cardId": "op-unverified-OP09-068AA",
         "language": "und",
         "reason": "Lingua della scansione non verificata nel catalogo locale"
-      },
-      {
-        "cardId": "op-OP09-070_p1",
-        "language": "en",
-        "reason": "Stampa di un prodotto evento/promo diverso dal booster; non usare il prezzo della stampa base"
       },
       {
         "cardId": "op-OP09-076_p2",
@@ -19472,11 +19407,6 @@
         "reason": "Lingua della scansione non verificata nel catalogo locale"
       },
       {
-        "cardId": "op-OP08-036_p1",
-        "language": "en",
-        "reason": "Stampa di un prodotto evento/promo diverso dal booster; non usare il prezzo della stampa base"
-      },
-      {
         "cardId": "op-unverified-OP08-036AA",
         "language": "und",
         "reason": "Lingua della scansione non verificata nel catalogo locale"
@@ -19500,11 +19430,6 @@
         "cardId": "op-unverified-OP08-074AA1",
         "language": "und",
         "reason": "Lingua della scansione non verificata nel catalogo locale"
-      },
-      {
-        "cardId": "op-OP08-099_p2",
-        "language": "en",
-        "reason": "Stampa di un prodotto evento/promo diverso dal booster; non usare il prezzo della stampa base"
       },
       {
         "cardId": "op-unverified-OP08-105AA",
@@ -21531,11 +21456,6 @@
         "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP07."
       },
       {
-        "cardId": "op-OP07-057_p1",
-        "language": "en",
-        "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP07."
-      },
-      {
         "cardId": "op-unverified-OP07-064AA2",
         "language": "und",
         "reason": "Lingua della stampa non verificata."
@@ -23493,11 +23413,6 @@
     ],
     "unlisted": [
       {
-        "cardId": "op-OP06-016_p1",
-        "language": "en",
-        "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP06."
-      },
-      {
         "cardId": "op-unverified-OP06-018AA",
         "language": "und",
         "reason": "Lingua della stampa non verificata."
@@ -23626,11 +23541,6 @@
         "cardId": "op-unverified-OP06-086AA",
         "language": "und",
         "reason": "Lingua della stampa non verificata."
-      },
-      {
-        "cardId": "op-OP06-090_p1",
-        "language": "en",
-        "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP06."
       },
       {
         "cardId": "op-OP06-091_p3",
@@ -25646,11 +25556,6 @@
         "cardId": "op-unverified-OP04-044AA1",
         "language": "und",
         "reason": "Lingua della stampa non verificata."
-      },
-      {
-        "cardId": "op-OP05-004_p2",
-        "language": "en",
-        "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP05."
       },
       {
         "cardId": "op-unverified-OP05-005AA",
@@ -27715,11 +27620,6 @@
         "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP04."
       },
       {
-        "cardId": "op-OP04-032_p4",
-        "language": "en",
-        "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP04."
-      },
-      {
         "cardId": "op-OP04-032_r1",
         "language": "en",
         "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP04."
@@ -27806,11 +27706,6 @@
       },
       {
         "cardId": "op-OP04-104_p3",
-        "language": "en",
-        "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP04."
-      },
-      {
-        "cardId": "op-OP04-105_p1",
         "language": "en",
         "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP04."
       },
@@ -29905,16 +29800,6 @@
         "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP03."
       },
       {
-        "cardId": "op-OP03-055AA",
-        "language": "ja",
-        "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP03."
-      },
-      {
-        "cardId": "op-OP03-055AA",
-        "language": "und",
-        "reason": "Lingua della stampa non verificata."
-      },
-      {
         "cardId": "op-OP03-056AA",
         "language": "en",
         "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP03."
@@ -30186,16 +30071,6 @@
       },
       {
         "cardId": "op-OP03-116_p2-ja",
-        "language": "ja",
-        "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP03."
-      },
-      {
-        "cardId": "op-OP03-121AA",
-        "language": "en",
-        "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP03."
-      },
-      {
-        "cardId": "op-OP03-121AA",
         "language": "ja",
         "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP03."
       },
@@ -32212,16 +32087,6 @@
         "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP02."
       },
       {
-        "cardId": "op-OP02-005AA",
-        "language": "en",
-        "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP02."
-      },
-      {
-        "cardId": "op-OP02-005AA",
-        "language": "ja",
-        "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP02."
-      },
-      {
         "cardId": "op-OP02-005_p4-ja",
         "language": "ja",
         "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP02."
@@ -32318,16 +32183,6 @@
       },
       {
         "cardId": "op-OP02-035AA",
-        "language": "ja",
-        "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP02."
-      },
-      {
-        "cardId": "op-OP02-036AA1",
-        "language": "en",
-        "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP02."
-      },
-      {
-        "cardId": "op-OP02-036AA1",
         "language": "ja",
         "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP02."
       },
@@ -32447,16 +32302,6 @@
         "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP02."
       },
       {
-        "cardId": "op-OP02-106AA2",
-        "language": "en",
-        "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP02."
-      },
-      {
-        "cardId": "op-OP02-106AA2",
-        "language": "ja",
-        "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP02."
-      },
-      {
         "cardId": "op-OP02-106AA3",
         "language": "en",
         "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP02."
@@ -32493,16 +32338,6 @@
       },
       {
         "cardId": "op-OP02-114AA2",
-        "language": "ja",
-        "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP02."
-      },
-      {
-        "cardId": "op-OP02-117AA",
-        "language": "en",
-        "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP02."
-      },
-      {
-        "cardId": "op-OP02-117AA",
         "language": "ja",
         "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP02."
       },
@@ -34904,16 +34739,6 @@
         "reason": "Lingua della stampa non verificata."
       },
       {
-        "cardId": "op-OP01-029AA",
-        "language": "en",
-        "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP01."
-      },
-      {
-        "cardId": "op-OP01-029AA",
-        "language": "ja",
-        "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP01."
-      },
-      {
         "cardId": "op-OP01-030AA",
         "language": "en",
         "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP01."
@@ -35079,16 +34904,6 @@
         "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP01."
       },
       {
-        "cardId": "op-OP01-057AA",
-        "language": "en",
-        "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP01."
-      },
-      {
-        "cardId": "op-OP01-057AA",
-        "language": "ja",
-        "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP01."
-      },
-      {
         "cardId": "op-OP01-060AA1",
         "language": "en",
         "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP01."
@@ -35175,16 +34990,6 @@
       },
       {
         "cardId": "op-OP01-108AA",
-        "language": "und",
-        "reason": "Lingua della stampa non verificata."
-      },
-      {
-        "cardId": "op-OP01-114AA",
-        "language": "ja",
-        "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP01."
-      },
-      {
-        "cardId": "op-OP01-114AA",
         "language": "und",
         "reason": "Lingua della stampa non verificata."
       },
@@ -64412,7 +64217,1164 @@
       }
     ]
   },
-  "OTHER": {
+  "PCC_BS1": {
+    "editions": {
+      "en": 5267,
+      "ja": 6625
+    },
+    "bindings": [
+      [
+        "op-OP04-105_p1",
+        "en",
+        768054,
+        1
+      ],
+      [
+        "op-complete-ja-OP04-105_p2",
+        "ja",
+        763456,
+        1
+      ],
+      [
+        "op-TCG546670",
+        "en",
+        768054,
+        1
+      ],
+      [
+        "op-complete-en-ST03-012_p1",
+        "en",
+        768059,
+        1
+      ],
+      [
+        "op-complete-ja-ST03-012_p2",
+        "ja",
+        764452,
+        1
+      ],
+      [
+        "op-TCG546672",
+        "en",
+        768059,
+        1
+      ],
+      [
+        "op-complete-en-ST03-017_p1",
+        "en",
+        768050,
+        1
+      ],
+      [
+        "op-complete-ja-ST03-017_p2",
+        "ja",
+        764453,
+        1
+      ],
+      [
+        "op-TCG546668",
+        "en",
+        768050,
+        1
+      ],
+      [
+        "op-complete-en-ST04-016_p4",
+        "en",
+        768040,
+        1
+      ],
+      [
+        "op-complete-ja-ST04-016_p2",
+        "ja",
+        764454,
+        1
+      ],
+      [
+        "op-TCG546671",
+        "en",
+        768040,
+        1
+      ],
+      [
+        "op-complete-en-ST05-014_p1",
+        "en",
+        768057,
+        1
+      ],
+      [
+        "op-complete-ja-ST05-014_p3",
+        "ja",
+        764455,
+        1
+      ],
+      [
+        "op-TCG546675",
+        "en",
+        768057,
+        1
+      ]
+    ],
+    "unlisted": [
+      {
+        "cardId": "op-OP01-029AA",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-OP01-029AA",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-OP01-057AA",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-OP01-057AA",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-OP02-005AA",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-OP02-005AA",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-OP02-036AA1",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-OP02-036AA1",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-OP02-106AA2",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-OP02-106AA2",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-OP02-117AA",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-OP02-117AA",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-OP03-121AA",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-OP03-121AA",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-en-ST03-012_p1",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-ST03-012_p2",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG546666",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG546667",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG546669",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG546673",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG546674",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG546676",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG546677",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      }
+    ],
+    "externalProducts": {
+      "763456": {
+        "idExpansion": 5510,
+        "cardIds": [
+          "op-complete-ja-OP04-105_p2"
+        ],
+        "languages": [
+          "ja"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Charlotte-Amande-OP04-105",
+        "reason": "Edizione CardMarket della stampa promozionale verificata con codice, lingua e prodotto di distribuzione."
+      },
+      "764452": {
+        "idExpansion": 5510,
+        "cardIds": [
+          "op-complete-ja-ST03-012_p2"
+        ],
+        "languages": [
+          "ja"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Pacifista-ST03-012",
+        "reason": "Edizione CardMarket della stampa promozionale verificata con codice, lingua e prodotto di distribuzione."
+      },
+      "764453": {
+        "idExpansion": 5510,
+        "cardIds": [
+          "op-complete-ja-ST03-017_p2"
+        ],
+        "languages": [
+          "ja"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Love-Love-Mellow-ST03-017",
+        "reason": "Edizione CardMarket della stampa promozionale verificata con codice, lingua e prodotto di distribuzione."
+      },
+      "764454": {
+        "idExpansion": 5510,
+        "cardIds": [
+          "op-complete-ja-ST04-016_p2"
+        ],
+        "languages": [
+          "ja"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Blast-Breath-ST04-016",
+        "reason": "Edizione CardMarket della stampa promozionale verificata con codice, lingua e prodotto di distribuzione."
+      },
+      "764455": {
+        "idExpansion": 5510,
+        "cardIds": [
+          "op-complete-ja-ST05-014_p3"
+        ],
+        "languages": [
+          "ja"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Buena-Festa-ST05-014",
+        "reason": "Edizione CardMarket della stampa promozionale verificata con codice, lingua e prodotto di distribuzione."
+      },
+      "768040": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-complete-en-ST04-016_p4",
+          "op-TCG546671"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Blast-Breath-ST04-016",
+        "reason": "Edizione CardMarket della stampa promozionale verificata con codice, lingua e prodotto di distribuzione."
+      },
+      "768050": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-complete-en-ST03-017_p1",
+          "op-TCG546668"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Love-Love-Mellow-ST03-017",
+        "reason": "Edizione CardMarket della stampa promozionale verificata con codice, lingua e prodotto di distribuzione."
+      },
+      "768054": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-OP04-105_p1",
+          "op-TCG546670"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Charlotte-Amande-OP04-105",
+        "reason": "Edizione CardMarket della stampa promozionale verificata con codice, lingua e prodotto di distribuzione."
+      },
+      "768057": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-complete-en-ST05-014_p1",
+          "op-TCG546675"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Buena-Festa-ST05-014",
+        "reason": "Edizione CardMarket della stampa promozionale verificata con codice, lingua e prodotto di distribuzione."
+      },
+      "768059": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-complete-en-ST03-012_p1",
+          "op-TCG546672"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Pacifista-ST03-012",
+        "reason": "Edizione CardMarket della stampa promozionale verificata con codice, lingua e prodotto di distribuzione."
+      }
+    },
+    "sharedProducts": {
+      "768040": {
+        "cardIds": [
+          "op-complete-en-ST04-016_p4",
+          "op-TCG546671"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Blast-Breath-ST04-016",
+        "reason": "Stessa stampa Best Selection e stessa lingua. Differiscono la scansione e la filigrana SAMPLE."
+      },
+      "768050": {
+        "cardIds": [
+          "op-complete-en-ST03-017_p1",
+          "op-TCG546668"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Love-Love-Mellow-ST03-017",
+        "reason": "Stessa stampa Best Selection e stessa lingua. Differiscono la scansione e la filigrana SAMPLE."
+      },
+      "768054": {
+        "cardIds": [
+          "op-OP04-105_p1",
+          "op-TCG546670"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Charlotte-Amande-OP04-105",
+        "reason": "Stessa stampa Best Selection e stessa lingua. Differiscono la scansione e la filigrana SAMPLE."
+      },
+      "768057": {
+        "cardIds": [
+          "op-complete-en-ST05-014_p1",
+          "op-TCG546675"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Buena-Festa-ST05-014",
+        "reason": "Stessa stampa Best Selection e stessa lingua. Differiscono la scansione e la filigrana SAMPLE."
+      },
+      "768059": {
+        "cardIds": [
+          "op-complete-en-ST03-012_p1",
+          "op-TCG546672"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Pacifista-ST03-012",
+        "reason": "Stessa stampa Best Selection e stessa lingua. Differiscono la scansione e la filigrana SAMPLE."
+      }
+    },
+    "verificationNotes": [
+      {
+        "cardIds": [
+          "op-OP04-105_p1",
+          "op-complete-ja-OP04-105_p2",
+          "op-TCG546670"
+        ],
+        "checkedAt": "2026-12-11",
+        "reason": "Stampa Best Selection Vol. 1 riconosciuta confrontando le immagini e le schede corrispondenti per lingua.",
+        "sources": [
+          "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Charlotte-Amande-OP04-105",
+          "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Charlotte-Amande-OP04-105",
+          "https://mugitcg.com/cards/op04-105-charlotte-amande"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-complete-en-ST03-012_p1",
+          "op-complete-ja-ST03-012_p2",
+          "op-TCG546672"
+        ],
+        "checkedAt": "2026-12-11",
+        "reason": "Stampa Best Selection Vol. 1 riconosciuta confrontando le immagini e le schede corrispondenti per lingua.",
+        "sources": [
+          "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Pacifista-ST03-012",
+          "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Pacifista-ST03-012",
+          "https://mugitcg.com/cards/st03-012-pacifista"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-complete-en-ST03-017_p1",
+          "op-complete-ja-ST03-017_p2",
+          "op-TCG546668"
+        ],
+        "checkedAt": "2026-12-11",
+        "reason": "Stampa Best Selection Vol. 1 riconosciuta confrontando le immagini e le schede corrispondenti per lingua.",
+        "sources": [
+          "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Love-Love-Mellow-ST03-017",
+          "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Love-Love-Mellow-ST03-017",
+          "https://mugitcg.com/cards/st03-017-love-love-mellow"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-complete-en-ST04-016_p4",
+          "op-complete-ja-ST04-016_p2",
+          "op-TCG546671"
+        ],
+        "checkedAt": "2026-12-11",
+        "reason": "Stampa Best Selection Vol. 1 riconosciuta confrontando le immagini e le schede corrispondenti per lingua.",
+        "sources": [
+          "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Blast-Breath-ST04-016",
+          "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Blast-Breath-ST04-016",
+          "https://mugitcg.com/cards/st04-016-blast-breath"
+        ]
+      },
+      {
+        "cardIds": [
+          "op-complete-en-ST05-014_p1",
+          "op-complete-ja-ST05-014_p3",
+          "op-TCG546675"
+        ],
+        "checkedAt": "2026-12-11",
+        "reason": "Stampa Best Selection Vol. 1 riconosciuta confrontando le immagini e le schede corrispondenti per lingua.",
+        "sources": [
+          "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Buena-Festa-ST05-014",
+          "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Buena-Festa-ST05-014",
+          "https://mugitcg.com/cards/st05-014-buena-festa"
+        ]
+      }
+    ]
+  },
+  "PCC_BS2": {
+    "editions": {
+      "en": 5267,
+      "ja": 6625
+    },
+    "bindings": [],
+    "unlisted": [
+      {
+        "cardId": "op-OP01-114AA",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-OP01-114AA",
+        "language": "und",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-OP03-055AA",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-OP03-055AA",
+        "language": "und",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-OP04-095_p1",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-OP05-005_p1",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-OP05-019_p1",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-OP05-114_p1",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-OP06-038_p1",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-OP06-104_p1",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-ST02-004_p2",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-ST03-013_p1",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-ST04-017_p1",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-ST06-008_p1",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG587221",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG587222",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG587223",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG587224",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG587225",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG587226",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG587227",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG587228",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG587229",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG587230",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG587231",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG587232",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      }
+    ]
+  },
+  "PCC_BS3": {
+    "editions": {
+      "en": 5267,
+      "ja": 6625
+    },
+    "bindings": [],
+    "unlisted": [
+      {
+        "cardId": "op-OP04-032_p4",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-OP05-004_p2",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-OP06-016_p1",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-OP06-090_p1",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-en-OP08-040_p1",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-en-ST04-002_p1",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-en-ST05-002_p1",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-en-ST13-012_p2",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-OP04-032_p3",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-OP05-004_p1",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-OP06-016_p1",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-OP06-090_p1",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-OP08-040_p1",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-ST04-002_p1",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-ST05-002_p2",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-ST13-012_p2",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-en-P-072",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG626673",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-P-072_p1",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG626674",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-en-P-073_p1",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-P-073_p1",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG626675",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-en-P-074_p1",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-P-074_p1",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG627095",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-en-P-075_p1",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-P-075_p1",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG626667",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG626668",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG626669",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG626671",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG626672",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG627239",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG627320",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG627456",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      }
+    ]
+  },
+  "PCC_BS4": {
+    "editions": {
+      "en": 5267,
+      "ja": 6625
+    },
+    "bindings": [],
+    "unlisted": [
+      {
+        "cardId": "op-OP07-057_p1",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-OP08-099_p2",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-OP09-008_p1",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-OP09-070_p1",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-OP10-028_p1",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-OP10-049_p1",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-OP10-092_p3",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-en-OP07-037_p1",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-en-OP09-077_p2",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-en-OP09-095_p1",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-en-OP09-117_p1",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-OP07-037_p1",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-OP07-057_p1",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-OP08-099_p2",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-OP09-008_p1",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-OP09-070_p1",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-OP09-077_p2",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-OP09-095_p1",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-OP09-117_p1",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-OP10-028_p1",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-OP10-049_p1",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-OP10-092_p1",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG649682",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG649683",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG649684",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG649685",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG649686",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG649687",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG649688",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG649689",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG649690",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG649691",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG649692",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG649693",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      }
+    ]
+  },
+  "PCC_BS5": {
+    "editions": {
+      "en": 5267,
+      "ja": 6625
+    },
+    "bindings": [],
+    "unlisted": [
+      {
+        "cardId": "op-OP08-036_p1",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-OP11-060_p1",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-OP12-006_p1",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-OP12-026_p1",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-OP12-051_p1",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-OP12-112_p1",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-OP13-063_p1",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-OP13-086_p1",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-en-EB02-041_p1",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-en-OP07-116_p2",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-en-OP12-098_p1",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-en-ST21-017_p1",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-EB02-041_p1",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-OP07-116_p2",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-OP08-036_p1",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-OP11-060_p1",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-OP12-006_p1",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-OP12-026_p1",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-OP12-051_p1",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-OP12-098_p1",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-OP12-112_p2",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-OP13-063_p1",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-OP13-086_p1",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-ST21-017_p1",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG657484",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG657823",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG657824",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG657825",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG657826",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG657827",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG657828",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG657829",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG657830",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG657831",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG657832",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG657833",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      }
+    ]
+  },
+  "PCC_BS6": {
     "editions": {
       "en": 5267,
       "ja": 6625
@@ -64421,10 +65383,6 @@
       "en": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Premium-Bandai-Products/Nami-OP15-108-V1",
       "ja": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Premium-Bandai-Products-Asia-Region-Legal/Nami-OP15-108-V1"
     },
-    "scopedCardIds": [
-      "op-complete-en-OP15-108_p1",
-      "op-complete-ja-OP15-108_p1"
-    ],
     "bindings": [
       [
         "op-complete-en-OP15-108_p1",
@@ -64439,7 +65397,228 @@
         1
       ]
     ],
-    "unlisted": [],
+    "unlisted": [
+      {
+        "cardId": "op-OP13-043_p1",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-en-EB04-028_p1",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-en-OP10-108_p2",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-en-OP13-037_p2",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-en-OP13-072_p1",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-en-OP13-072_p1",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-en-OP13-092_p1",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-en-OP13-092_p1",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-en-OP14-014_p1",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-en-OP14-037_p1",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-en-OP14-099_p1",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-en-OP14-099_p1",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-en-OP15-075_p1",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-en-OP15-108_p1",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-en-ST21-003_p3",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-en-ST21-003_p3",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-EB04-028_p1",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-OP10-108_p2",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-OP13-037_p1",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-OP13-043_p1",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-OP13-072_p1",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-OP13-072_p1",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-OP13-092_p1",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-OP13-092_p1",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-OP14-014_p1",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-OP14-037_p1",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-OP14-099_p1",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-OP14-099_p1",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-OP15-075_p1",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-OP15-108_p1",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-ST21-003_p3",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-complete-ja-ST21-003_p3",
+        "language": "ja",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG694875",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG694876",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG694877",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG694878",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG694879",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG694880",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG694881",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG694882",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG694883",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG694884",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG694885",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      },
+      {
+        "cardId": "op-TCG694886",
+        "language": "en",
+        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      }
+    ],
     "verificationNotes": [
       {
         "cardIds": [
@@ -64452,6 +65631,314 @@
           "https://product-images.s3.cardmarket.com/1621/PB-JP/894115/894115.jpg"
         ],
         "checkedAt": "2026-12-11"
+      }
+    ]
+  },
+  "TREASURE_3": {
+    "editions": {
+      "en": 5303,
+      "ja": 5510
+    },
+    "bindings": [
+      [
+        "op-complete-ja-OP07-033_p2",
+        "ja",
+        847928,
+        null
+      ],
+      [
+        "op-complete-ja-OP07-053_p4",
+        "ja",
+        847929,
+        null
+      ],
+      [
+        "op-complete-ja-OP10-049_p2",
+        "ja",
+        847930,
+        null
+      ],
+      [
+        "op-complete-ja-OP13-019_p1",
+        "ja",
+        847925,
+        null
+      ],
+      [
+        "op-complete-ja-OP13-040_p1",
+        "ja",
+        847926,
+        null
+      ],
+      [
+        "op-complete-ja-OP13-057_p1",
+        "ja",
+        847924,
+        null
+      ],
+      [
+        "op-complete-ja-ST10-006_p4",
+        "ja",
+        847927,
+        null
+      ],
+      [
+        "op-TCG661690",
+        "en",
+        858766,
+        1
+      ],
+      [
+        "op-TCG661692",
+        "en",
+        858767,
+        1
+      ],
+      [
+        "op-TCG661693",
+        "en",
+        858768,
+        1
+      ],
+      [
+        "op-TCG661694",
+        "en",
+        858769,
+        3
+      ],
+      [
+        "op-TCG661695",
+        "en",
+        858770,
+        1
+      ],
+      [
+        "op-TCG661701",
+        "en",
+        858772,
+        5
+      ],
+      [
+        "op-TCG661702",
+        "en",
+        858773,
+        2
+      ],
+      [
+        "op-TCG661704",
+        "en",
+        858771,
+        1
+      ]
+    ],
+    "unlisted": [],
+    "externalProducts": {},
+    "verificationNotes": [
+      {
+        "cardIds": [
+          "op-complete-ja-OP07-033_p2",
+          "op-complete-ja-OP07-053_p4",
+          "op-complete-ja-OP10-049_p2",
+          "op-complete-ja-OP13-019_p1",
+          "op-complete-ja-OP13-040_p1",
+          "op-complete-ja-OP13-057_p1",
+          "op-complete-ja-ST10-006_p4",
+          "op-TCG661690",
+          "op-TCG661692",
+          "op-TCG661693",
+          "op-TCG661694",
+          "op-TCG661695",
+          "op-TCG661701",
+          "op-TCG661702",
+          "op-TCG661704"
+        ],
+        "checkedAt": "2026-12-11",
+        "reason": "Campagna e checklist confermate. ID verificati nel listino ufficiale distinguendo il lotto di aggiunta di ogni lingua.",
+        "sources": [
+          "https://don.bdif.net/packs/3rd-anniversary-treasure-campaign-pack/",
+          "https://mugitcg.com/sets/3rd-anniversary-treasure-campaign-pack",
+          "https://downloads.s3.cardmarket.com/productCatalog/productList/products_singles_18.json"
+        ]
+      }
+    ],
+    "scopedCardIds": [
+      "op-complete-ja-OP07-033_p2",
+      "op-complete-ja-OP07-053_p4",
+      "op-complete-ja-OP10-049_p2",
+      "op-complete-ja-OP13-019_p1",
+      "op-complete-ja-OP13-040_p1",
+      "op-complete-ja-OP13-057_p1",
+      "op-complete-ja-ST10-006_p4",
+      "op-TCG661690",
+      "op-TCG661692",
+      "op-TCG661693",
+      "op-TCG661694",
+      "op-TCG661695",
+      "op-TCG661701",
+      "op-TCG661702",
+      "op-TCG661704"
+    ]
+  },
+  "TREASURE_4": {
+    "editions": {
+      "en": 5303,
+      "ja": 5510
+    },
+    "bindings": [
+      [
+        "op-TCG714352",
+        "en",
+        902492,
+        2
+      ],
+      [
+        "op-TCG714353",
+        "en",
+        902491,
+        2
+      ],
+      [
+        "op-P-100-TREASURE4-JA",
+        "ja",
+        902498,
+        2
+      ],
+      [
+        "op-TCG714349",
+        "en",
+        902495,
+        1
+      ],
+      [
+        "op-TCG714350",
+        "en",
+        902494,
+        1
+      ],
+      [
+        "op-TCG714351",
+        "en",
+        902493,
+        1
+      ],
+      [
+        "op-TCG714354",
+        "en",
+        902489,
+        1
+      ],
+      [
+        "op-TCG714355",
+        "en",
+        902487,
+        3
+      ]
+    ],
+    "unlisted": [],
+    "externalProducts": {
+      "902491": {
+        "idExpansion": 5230,
+        "cardIds": [
+          "op-TCG714353"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos/MarshallDTeach-P-100-V2",
+        "reason": "Edizione CardMarket della stampa promozionale verificata con codice, lingua e prodotto di distribuzione."
+      },
+      "902492": {
+        "idExpansion": 5230,
+        "cardIds": [
+          "op-TCG714352"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos/MonkeyDLuffy-P-099-V2",
+        "reason": "Edizione CardMarket della stampa promozionale verificata con codice, lingua e prodotto di distribuzione."
+      },
+      "902498": {
+        "idExpansion": 5511,
+        "cardIds": [
+          "op-P-100-TREASURE4-JA"
+        ],
+        "languages": [
+          "ja"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-Japanese/MarshallDTeach-P-100-V2",
+        "reason": "Edizione CardMarket della stampa promozionale verificata con codice, lingua e prodotto di distribuzione."
+      }
+    },
+    "verificationNotes": [
+      {
+        "cardIds": [
+          "op-TCG714352",
+          "op-TCG714353",
+          "op-P-100-TREASURE4-JA",
+          "op-TCG714349",
+          "op-TCG714350",
+          "op-TCG714351",
+          "op-TCG714354",
+          "op-TCG714355"
+        ],
+        "checkedAt": "2026-12-11",
+        "reason": "Campagna e checklist confermate. ID verificati nel listino ufficiale distinguendo il lotto di aggiunta di ogni lingua.",
+        "sources": [
+          "https://en.onepiece-cardgame.com/news/02_398.html",
+          "https://mugitcg.com/sets/4th-anniversary-treasure-campaign-pack",
+          "https://downloads.s3.cardmarket.com/productCatalog/productList/products_singles_18.json"
+        ]
+      }
+    ],
+    "scopedCardIds": [
+      "op-TCG714352",
+      "op-TCG714353",
+      "op-P-100-TREASURE4-JA",
+      "op-TCG714349",
+      "op-TCG714350",
+      "op-TCG714351",
+      "op-TCG714354",
+      "op-TCG714355"
+    ]
+  },
+  "P": {
+    "editions": {
+      "en": 5230,
+      "ja": 5511
+    },
+    "scopedCardIds": [
+      "op-complete-en-P-100",
+      "op-complete-ja-P-100"
+    ],
+    "bindings": [
+      [
+        "op-complete-en-P-100",
+        "en",
+        878021,
+        1
+      ],
+      [
+        "op-complete-ja-P-100",
+        "ja",
+        845916,
+        1
+      ]
+    ],
+    "unlisted": [],
+    "verificationNotes": [
+      {
+        "cardIds": [
+          "op-complete-en-P-100",
+          "op-complete-ja-P-100"
+        ],
+        "checkedAt": "2026-12-11",
+        "reason": "Versioni V.1 corrispondenti alle scansioni Event Pack EN e della distribuzione giapponese; il timbro Event Pack resta specifico della stampa inglese.",
+        "sources": [
+          "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos/MarshallDTeach-P-100-V1",
+          "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos-Japanese/MarshallDTeach-P-100-V1",
+          "https://mugitcg.com/cards/p-100-marshall-d-teach"
+        ]
       }
     ]
   }

@@ -27,7 +27,8 @@ test('Le espansioni non richiedono carte; i download concorrenti e i retry riusa
   const loader=createCatalogLoader({cardFiles:files},async file=>{calls.push(file.key);if(file.key==='b'&&fail){fail=false;throw Error('offline');}return[{id:file.key,game:file.game}];});
   assert.deepEqual(Array.from(cardGamesForView('expansions','onepiece')),[]);assert.deepEqual(Array.from(cardGamesForView('catalog','onepiece')),['onepiece']);
   assert.deepEqual(Array.from(cardGamesForView('favorites','pokemon')),['pokemon','onepiece']);
-  await Promise.all([loader.load(['pokemon']),loader.load(['pokemon'])]);assert.deepEqual(calls,['a']);assert.equal(loader.ready('pokemon'),true);assert.equal(loader.ready('onepiece'),false);
+  const ownedSelection={keys:new Set(['a'])};
+  await Promise.all([loader.load(['pokemon','onepiece'],ownedSelection),loader.load(['pokemon','onepiece'],ownedSelection)]);assert.deepEqual(calls,['a']);assert.equal(loader.ready('pokemon'),true);assert.equal(loader.ready('onepiece'),false);
   await assert.rejects(loader.load(['onepiece']),/offline/);const cards=await loader.load(['onepiece']);assert.deepEqual(calls,['a','b','b']);assert.deepEqual(Array.from(cards,c=>c.id),['a','b']);
 });
 
@@ -61,7 +62,7 @@ test('Le ricerche attendono una pausa e una risposta tardiva non sovrascrive una
   const input=document.querySelector('input'),state={query:'',view:'catalog',game:'pokemon'},jobs=[];
   bindSearchInput(input,state,'query',()=>updates++,{delay:160,active:()=>state.view==='catalog'});
   for(const value of ['pi','pik','pika']){input.value=value;input.dispatchEvent(new document.defaultView.Event('input'));}assert.equal(updates,0);assert.equal(timers.size,1);[...timers.values()][0]();assert.equal(updates,1);
-  Object.assign(context,{document,state,catalog:{cards:[]},galleryObserver:undefined,stopGalleryImages:()=>{},favoriteIds:()=>new Set(),filterEngine:{search:()=>new Promise(resolve=>jobs.push(resolve))},cardsById:new Map([['new',{id:'new'}],['old',{id:'old'}]]),$:selector=>document.querySelector(selector),renderFilterChips:()=>{},syncBackToTop:()=>{}});
+  Object.assign(context,{document,state,catalog:{cards:[]},galleryObserver:undefined,stopGalleryImages:()=>{},favoriteIds:()=>new Set(),filterEngine:{search:()=>new Promise(resolve=>jobs.push(resolve))},cardsById:new Map([['new',{id:'new'}],['old',{id:'old'}]]),$:selector=>document.querySelector(selector),collectionRoute:()=>false,renderFilterChips:()=>{},syncBackToTop:()=>{}});
   new Script(source.slice(source.indexOf('function renderCardResults('),source.indexOf('function appendCardBatch('))+`function appendCardBatch(){document.querySelector('#gallery').textContent=results.map(c=>c.id).join(',');}`).runInContext(context);
   runInContext('renderCardResults();renderCardResults()',context);jobs[1](['new']);await Promise.resolve();jobs[0](['old']);await Promise.resolve();assert.equal(document.querySelector('#gallery').textContent,'new');
   runInContext('renderCardResults()',context);state.view='expansions';jobs[2](['old']);await Promise.resolve();assert.equal(document.querySelector('#gallery').textContent,'new');

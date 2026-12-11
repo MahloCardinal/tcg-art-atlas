@@ -97,8 +97,9 @@ test('Le verifiche negative documentate restano distinte dai casi incerti e dall
   const review=SET_MARKETS.ST11.exclusionReviews[0],source=review.sources[0];
   try{review.sources=['https://example.com'];assert.throws(()=>missingReport(catalog,'ST11'),/non documentata/);}finally{review.sources=[source];}
   const nami=missingReport(catalog,'OP15').entries.find(row=>row.cardId==='op-TCG710740');
-  assert.equal(nami.status,'unverified');assert.deepEqual(nami.candidateProductIds,[901284,901285]);
-  assert.ok(!curatedBindings().some(row=>row.cardId==='op-TCG710740'&&row.productId==='OP15'),'Non assegnare prezzi Finalist/Winner alla scansione senza timbro');
+  assert.equal(nami,undefined);
+  const top64=curatedBindings().find(row=>row.cardId==='op-TCG710740'&&row.productId==='OP15'&&row.language==='en');
+  assert.equal(top64?.idProduct,901284,'La stampa Top 64 con timbro oro corrisponde alla V.2');
 });
 
 test('Le dieci Dash Pack OP14 e OP15 usano le promo CM, senza prezzi delle carte base',async()=>{

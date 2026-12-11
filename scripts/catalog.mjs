@@ -20,7 +20,15 @@ export async function loadCatalog(directory=site){
     if(digest(json)!==file.key||cards.length!==file.count||cards.some(card=>card.game!==file.game))throw Error('Contenuto blocco catalogo non valido');
     return cards;
   }));
-  const {cardFiles,homeImages,...catalog}=data;
+  const {cardFiles,collectionIndex,homeImages,...catalog}=data;
+  if (collectionIndex) {
+    if (!/^data\/collection_[a-f0-9]{16}\.js$/.test(collectionIndex.file)) throw Error('Indice della collezione non valido');
+    const raw=(await readFile(path.join(directory,collectionIndex.file),'utf8')).trim(),start=chunkPrefix(collectionIndex.key);
+    if (!raw.startsWith(start)||!raw.endsWith(';')) throw Error('Formato indice della collezione non valido');
+    const json=raw.slice(start.length,-1), locations=JSON.parse(json);
+    if (digest(json)!==collectionIndex.key || locations.length!==chunks.length ||
+        locations.some((ids,index)=>ids.length!==chunks[index].length||ids.some((id,row)=>id!==chunks[index][row].id))) throw Error('Indice della collezione incoerente con il catalogo');
+  }
   return {...catalog,cards:chunks.flat()};
 }
 export async function saveCatalog(catalog,directory=site,{maxBytes=3_000_000}={}){
@@ -34,16 +42,20 @@ export async function saveCatalog(catalog,directory=site,{maxBytes=3_000_000}={}
     game=card.game;parts.push(json);bytes+=size;
   }
   flush();await mkdir(path.join(directory,'data'),{recursive:true});
-  const counters={},cardFiles=[];
+  const counters={},cardFiles=[],cardLocations=[];
   for(const chunk of chunks){
     const key=digest(chunk.json),file=`data/${chunk.game}_${String(counters[chunk.game]=(counters[chunk.game]||0)+1).padStart(2,'0')}_${key}.js`;
     await writeFile(path.join(directory,file),chunkPrefix(key)+chunk.json+';\n');
     const records=JSON.parse(chunk.json);
+    cardLocations.push(records.map(card=>card.id));
     cardFiles.push({game:chunk.game,file,key,count:chunk.count,
       sets:[...new Set(records.flatMap(c=>c.setIds||[c.setId]))],
       groups:[...new Set(records.map(c=>c.game+':'+(c.game==='pokemon'?c.artworkGroup||c.code:c.category==='DON!!'?c.artworkGroup||c.id:c.code)))]});
   }
-  const {cards,cardFiles:oldFiles,homeImages:oldImages,...metadata}=catalog;
+  const {cards,cardFiles:oldFiles,homeImages:oldImages,collectionIndex:oldIndex,...metadata}=catalog;
+  const locations=JSON.stringify(cardLocations),indexKey=digest(locations);
+  const collectionIndex={key:indexKey,file:`data/collection_${indexKey}.js`};
+  await writeFile(path.join(directory,collectionIndex.file),chunkPrefix(indexKey)+locations+';\n');
   const homeImages=Object.fromEntries(['pokemon','onepiece'].map(game=>{
     const seen=new Set(),images=[];
     for(const card of cards.filter(card=>card.game===game&&!card.isAlternative).sort((a,b)=>(b.releaseDate||'').localeCompare(a.releaseDate||''))){
@@ -52,8 +64,8 @@ export async function saveCatalog(catalog,directory=site,{maxBytes=3_000_000}={}
     }
     return [game,images];
   }));
-  await writeFile(path.join(directory,'catalog.js'),prefix+JSON.stringify({...metadata,cards:[],cardFiles,homeImages})+';\n');
-  const retained=new Set(cardFiles.map(file=>path.basename(file.file)));
-  for(const name of await readdir(path.join(directory,'data')))if(/^(pokemon|onepiece)_\d+_[a-f0-9]{16}\.js$/.test(name)&&!retained.has(name))await unlink(path.join(directory,'data',name));
+  await writeFile(path.join(directory,'catalog.js'),prefix+JSON.stringify({...metadata,cards:[],cardFiles,collectionIndex,homeImages})+';\n');
+  const retained=new Set([...cardFiles,collectionIndex].map(file=>path.basename(file.file)));
+  for(const name of await readdir(path.join(directory,'data')))if(/^(?:(?:pokemon|onepiece)_\d+|collection)_[a-f0-9]{16}\.js$/.test(name)&&!retained.has(name))await unlink(path.join(directory,'data',name));
   return cardFiles;
 }

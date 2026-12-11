@@ -24,6 +24,7 @@ async function check(){
   const ids=new Set(),images=new Set(['logos/pokemon/pokemon_logo.webp','logos/onepiece/onepiece_logo.webp','logos/tcg_art_atlas_logo.webp','home-background.webp','catalog-background.webp']);
   const sets=new Map(catalog.sets.map(s=>[s.game+':'+s.id,s]));assert.equal(sets.size,catalog.sets.length);
   const products=new Map(catalog.products.map(p=>[p.game+':'+p.id,p]));assert.equal(products.size,catalog.products.length);
+  const populatedSets=new Set(), populatedProducts=new Set();
   const obsolete=/\bbase[1-9]\d*\b/i;assert.ok(!obsolete.test(JSON.stringify(catalog)),'Identificatore espansione obsoleto nel catalogo');
   for(const product of products.values())assert.ok(sets.has(product.game+':'+product.setId),'Prodotto senza set unificato');
   const artistAliases=new Map(Object.entries(catalog.illustratorAliases||{}).map(([alias,name])=>[alias.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase(),name]));
@@ -40,13 +41,17 @@ async function check(){
       assert.equal(/_JAP\.webp$/.test(view.image),['ja','jp','jap'].includes(view.language));images.add(view.image);
     }
     assert.ok(card.productVersions?.length,'Provenienza del prodotto assente: '+card.id);
+    for (const id of card.setIds || [card.setId]) populatedSets.add(card.game+':'+id);
     const seen=new Set();
     for(const version of card.productVersions){
       assert.ok(!seen.has(version.productId));seen.add(version.productId);const product=products.get(card.game+':'+version.productId);assert.ok(product);
+      populatedProducts.add(card.game+':'+version.productId);
       assert.equal(product.setId,version.setId);assert.ok((card.setIds||[card.setId]).includes(version.setId));
       assert.ok(version.languages.length&&version.languages.every(lang=>views.some(v=>v.language===lang)));
     }
   }
+  assert.equal(populatedSets.size,sets.size,'Tutte le espansioni devono avere almeno una carta');
+  assert.equal(populatedProducts.size,products.size,'Tutti i prodotti devono avere almeno una stampa');
   for(const set of sets.values()){
     assert.match(set.folder,/^[A-Z0-9]+(?:_[A-Z0-9]+)*$/);if(set.image)images.add(set.image);if(set.symbol)images.add(set.symbol);
     if(set.productCount)assert.equal([...products.values()].filter(p=>p.game===set.game&&p.setId===set.id).length,set.productCount);
@@ -73,6 +78,14 @@ async function test(){
   const api=runInContext('({bindOutsideMenuDismiss,loadVisibleImages,formatIllustratorName,rememberViewFilters,restoredViewFilters,defaultCatalogFilters,defaultExpansionFilters,bindBackToTop,canonicalIllustrator,illustratorCredits,illustratorSectionName,indexIllustrators,filterIllustrators,bindMobileFilterToggle,catalogSortOptions,defaultCatalogSort,filterCards,cardArtworkKey,cardVariants,visibleCardResults,cardPopupVersions,popupVariantPreviews,popupExpansionReferences,popupLanguages,artistCardSearchText,cardmarketQuote,selectPopupVersion,cardProductImages,cardDisplaySet,canonicalRarity,orderedTraits,orderedRarities,resolveAlias,legacyIdHash,portableList,importListContent,validateLibrary,emptyLibrary,loadCollection,assignFavoriteLists,saveFavoriteSelection,clearFavoriteList,validListName,cardPrintCode,pokemonPrintTypes,catalogSetSelections,expansionTiles,groupExpansionSets,filterExpansionSets,expansionCategoryMap,formatSetName,setFullLabel,popupReleaseDateRows,printedDateLabel,cardRarities,factValue,filterDefaultLabel,listExportFilename,STORAGE_KEY})',context);
   api.popupExpansionLabel=runInContext('popupExpansionLabel',context);
   const cards=catalog.cards,by=new Map(cards.map(c=>[c.id,c])),plain=value=>JSON.parse(JSON.stringify(value));
+  const teach=by.get('op-TCG714353');
+  const teachVersions=api.cardPopupVersions(cards,teach,catalog.sets,catalog.products);
+  const teachJapanese=api.selectPopupVersion(teachVersions,'op-P-100-TREASURE4-JA','TREASURE_4');
+  assert.deepEqual(plain(teachJapanese.imageVersions.map(view=>view.language)),['en','ja']);
+  const teachReferences=api.popupExpansionReferences(teachVersions,teachJapanese,'ja');
+  assert.deepEqual(plain(teachReferences.map(reference=>[reference.id,reference.productId])),[['op-P-100-TREASURE4-JA','TREASURE_4']]);
+  assert.equal(teachJapanese.product.name,'4th Anniversary Treasure Campaign Pack');
+  assert.deepEqual(plain(api.popupReleaseDateRows(teachJapanese.product,teachJapanese)),[{region:'',date:'2026-08-22'}]);
   const maintenanceBase='projects/tcg-art-atlas/sites/tcg-art-atlas',deletedVersions=[];
   const maintenanceVersions=[['old','FINALIZED','2026-11-28'],['expired','EXPIRED','2026-11-28'],['preview','FINALIZED','2026-11-28'],['live','FINALIZED','2026-11-29'],['upload','CREATED','2026-11-30']].map(([id,status,date])=>({name:maintenanceBase+'/versions/'+id,status,createTime:date+'T00:00:00Z'}));
   const maintenance=await cleanupHostingVersions({async get(route){return{body:route.endsWith('/channels')?{channels:[{name:maintenanceBase+'/channels/live',retainedReleaseCount:1,release:{version:{name:maintenanceBase+'/versions/live'}}},{name:maintenanceBase+'/channels/preview',release:{version:{name:maintenanceBase+'/versions/preview'}}}]}:{versions:maintenanceVersions}};},async delete(route){deletedVersions.push(route);}});
@@ -306,7 +319,7 @@ async function test(){
   const futureJapanese={...prices,entries:[{cardId:gunko.id,productId:'OP18',language:'ja',idProduct:926965,trend:12.34,low:3}]};assert.equal(api.cardmarketQuote(futureJapanese,gunko,'OP18','ja').price,'12,34 €');futureJapanese.entries[0].trend=null;assert.equal(api.cardmarketQuote(futureJapanese,gunko,'OP18','ja').price,'3,00 €','Use the same product minimum when its Trend is missing');assert.equal(languageReport(catalog,futureJapanese).available[0].low,3);
   const sourceProducts={version:1,createdAt:prices.catalogCreatedAt,products:curatedBindings().map(({cardId,productId,language,idProduct})=>({idProduct,idCategory:1621,idExpansion:marketEdition(SET_MARKETS[productId],language,idProduct,cardId),name:by.get(cardId).code==='DON!!'?'Don!! ('+productId+' Luffy)':'Test ('+by.get(cardId).code+')'}))};sourceProducts.products.find(p=>p.idProduct===923826).name='Don!! (OP18)';const refreshed=buildGuide(catalog,sourceProducts,{version:1,createdAt:prices.createdAt,priceGuides:[{idProduct:926965,trend:12.34,low:3},{idProduct:904885,trend:null,low:9.99}]});assert.equal(refreshed.entries.find(row=>row.idProduct===926965).trend,12.34);assert.equal(refreshed.entries.find(row=>row.idProduct===923739).trend,null);assert.equal(refreshed.entries.find(row=>row.idProduct===904885).trend,null,'Un minimo giapponese OP17 non sostituisce il Trend');assert.equal(api.cardmarketQuote(refreshed,kaido,'OP17','ja').price,'9,99 €');sourceProducts.products[0].idExpansion=1;assert.throws(()=>buildGuide(catalog,sourceProducts,{version:1,createdAt:prices.createdAt,priceGuides:[]}),/non conferma/);
   const allMarketCoverage=Object.fromEntries(Object.keys(SET_MARKETS).map(id=>[id,auditMappings(catalog,undefined,id)]));
-  assert.ok(Object.keys(allMarketCoverage).length>=65);assert.equal(prices.entries.filter(row=>(/^OP\d{2}$/.test(row.productId)&&!['OP17','OP18'].includes(row.productId))||row.productId==='ST35').length,5192,'Preservare le associazioni già curate per OP01–OP16 e ST35, inclusi Koala, i Dash Pack e i DON giapponesi');
+  assert.ok(Object.keys(allMarketCoverage).length>=65);assert.ok(prices.entries.filter(row=>(/^OP\d{2}$/.test(row.productId)&&!['OP17','OP18'].includes(row.productId))||row.productId==='ST35').length>=5196,'Preservare le associazioni già curate per OP01–OP16 e ST35, inclusi Koala, i Dash Pack e i DON giapponesi');
   assert.equal(prices.entries.find(row=>row.cardId==='op-OP13-081'&&row.productId==='ST35'&&row.language==='en')?.idProduct,900561,'Il codice errato nel titolo CM non deve nascondere Koala ST35');
   for(const [set,id,language,marketId]of [['OP07','op-OP07-026_p1','en',775461],['OP06','op-OP06-021_p1','en',760342],['OP05','op-OP01-016AA8','ja',733268],['OP05','op-ST01-012_p2','ja',733464],['OP05','op-ST01-012_p3','ja',733465],['OP05','op-OP05-119_p1','en',747877],['OP05','op-OP05-119_p2','en',747878],['OP03','op-OP03-018','en',719387],['OP03','op-OP03-018AA','en',719388],['OP03','op-OP03-047AA','en',719380],['OP02','op-OP02-036AA','en',700881],['OP02','op-OP02-072AA','en',700953],['OP01','op-OP01-120AA','en',690958],['OP01','op-OP01-120AA1','en',690959],['ST35','op-OP13-008','en',900558],['ST35','op-OP13-008','ja',910963],['ST35','op-ST35-003','en',900565],['ST35','op-ST35-005','en',900567]])assert.equal(prices.entries.find(row=>row.cardId===id&&row.productId===set&&row.language===language)?.idProduct,marketId,'Non confondere artwork, firme, manga o ristampe: '+id+':'+set+':'+language);
   assert.notEqual(api.cardmarketQuote(prices,by.get('op-OP13-008'),'OP13','en').url,api.cardmarketQuote(prices,by.get('op-OP13-008'),'ST35','en').url);

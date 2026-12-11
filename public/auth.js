@@ -47,6 +47,19 @@ async function loadGoogleAuth() {
 
 function bindGoogleAccount({menu, login, logout, name, status, onUser = () => {}}, load = loadGoogleAuth) {
   let client, preparation;
+  const document = logout.ownerDocument;
+  const confirmation = document?.getElementById('logout-confirm');
+  const showConfirmation = open => {
+    if (!confirmation) return;
+    confirmation.hidden = !open;
+    logout.setAttribute('aria-expanded', String(open));
+    if (!open) return;
+    const anchor = logout.getBoundingClientRect();
+    const width = confirmation.offsetWidth;
+    const center = anchor.left + anchor.width / 2;
+    const bounded = Math.min(document.documentElement.clientWidth - width / 2 - 8, Math.max(width / 2 + 8, center));
+    confirmation.style.setProperty('--logout-offset', `${bounded - center}px`);
+  };
   const message = text => { status.textContent = text; status.hidden = !text; };
   const prepare = () => {
     if (preparation) return preparation;
@@ -61,6 +74,7 @@ function bindGoogleAccount({menu, login, logout, name, status, onUser = () => {}
         name.hidden = !user;
         login.hidden = !!user;
         logout.hidden = !user;
+        if (!user) showConfirmation(false);
         onUser(user, uid => client.favorites(uid, globalThis.TCG_LIBRARIES.validate));
       });
       login.disabled = false;
@@ -73,7 +87,10 @@ function bindGoogleAccount({menu, login, logout, name, status, onUser = () => {}
     });
     return preparation;
   };
-  menu.addEventListener('toggle', () => menu.open ? prepare() : undefined);
+  menu.addEventListener('toggle', () => {
+    if (menu.open) prepare();
+    else showConfirmation(false);
+  });
   prepare();
   login.addEventListener('click', async () => {
     if (login.disabled) return;
@@ -84,13 +101,26 @@ function bindGoogleAccount({menu, login, logout, name, status, onUser = () => {}
     catch (error) { message(authErrorMessage(error)); }
     finally { login.disabled = false; }
   });
-  const confirmation=logout.ownerDocument?.getElementById('logout-confirm');
-  if(confirmation){
-    logout.addEventListener('click',()=>{confirmation.hidden=!confirmation.hidden;});
-    confirmation.querySelector('#logout-no').onclick=()=>{confirmation.hidden=true;logout.focus();};
+  if (confirmation) {
+    const cancel = () => { showConfirmation(false); logout.focus({preventScroll:true}); };
+    logout.addEventListener('click', () => showConfirmation(confirmation.hidden));
+    confirmation.querySelector('#logout-no').addEventListener('click', cancel);
+    document.addEventListener('click', event => {
+      if (!confirmation.hidden && !confirmation.contains(event.target) && !logout.contains(event.target)) showConfirmation(false);
+    }, true);
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && !confirmation.hidden) {
+        event.preventDefault();
+        event.stopPropagation();
+        cancel();
+      }
+    }, true);
+    document.defaultView.addEventListener('resize', () => {
+      if (!confirmation.hidden) showConfirmation(true);
+    });
   }
   (confirmation?.querySelector('#logout-yes')||logout).addEventListener('click', async () => {
-    if(confirmation)confirmation.hidden=true;
+    showConfirmation(false);
     if (!client) return;
     logout.disabled = true;
     try { await client.signOut(); message(''); }

@@ -3,6 +3,9 @@
 globalThis.TCG_TRANSLATIONS={
   "en": {
     "Vuoi davvero effettuare il logout?": "Do you really want to log out?",
+    "Sì": "Yes",
+    "Cerca nella collezione": "Search your collection",
+    "Nessuna carta corrisponde ai filtri.": "No cards match the filters.",
     "Azioni carta": "Card actions",
     "Aggiungi alla collezione": "Add to collection",
     "Storico trend non disponibile": "Trend history unavailable",
