@@ -72377,6 +72377,278 @@
           "artDistance": 4,
           "comparison": "Scansione originale CM confrontata con quella locale: illustrazione, numero e stampa; i timbri inglesi sono stati controllati separatamente."
         }
+      },
+      {
+        "cardId": "pk-jp_sun-moon-promos-079",
+        "idProduct": 468769,
+        "idExpansion": 3324,
+        "number": "79",
+        "catalogName": "Water Energy",
+        "image": "cards/pokemon/SUN_MOON_PROMOS_JP/079_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3324",
+        "sourceName": "Sun & Moon Promos",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SM-P/468769/468769.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-jp_sun-moon-promos-183",
+        "idProduct": 469439,
+        "idExpansion": 3324,
+        "number": "183",
+        "catalogName": "Fire Energy",
+        "image": "cards/pokemon/SUN_MOON_PROMOS_JP/183_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3324",
+        "sourceName": "Sun & Moon Promos",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SM-P/469439/469439.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-jp_sun-moon-promos-187",
+        "idProduct": 469459,
+        "idExpansion": 3324,
+        "number": "187",
+        "catalogName": "Fighting Energy",
+        "image": "cards/pokemon/SUN_MOON_PROMOS_JP/187_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3324",
+        "sourceName": "Sun & Moon Promos",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SM-P/469459/469459.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-jp_sun-moon-promos-190",
+        "idProduct": 469474,
+        "idExpansion": 3324,
+        "number": "190",
+        "catalogName": "Fairy Energy",
+        "image": "cards/pokemon/SUN_MOON_PROMOS_JP/190_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3324",
+        "sourceName": "Sun & Moon Promos",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SM-P/469474/469474.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-jp_sun-moon-promos-no-428",
+        "idProduct": 469159,
+        "idExpansion": 3324,
+        "number": "No. 428",
+        "catalogName": "Water Energy",
+        "image": "cards/pokemon/SUN_MOON_PROMOS_JP/NO_428_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3324",
+        "sourceName": "Sun & Moon Promos",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SM-P/469159/469159.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-jp_sun-moon-promos-173",
+        "idProduct": 469389,
+        "idExpansion": 3324,
+        "number": "173",
+        "catalogName": "Fire Energy",
+        "image": "cards/pokemon/SUN_MOON_PROMOS_JP/173_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3324",
+        "sourceName": "Sun & Moon Promos",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SM-P/469389/469389.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-jp_sun-moon-promos-174",
+        "idProduct": 469394,
+        "idExpansion": 3324,
+        "number": "174",
+        "catalogName": "Fire Energy",
+        "image": "cards/pokemon/SUN_MOON_PROMOS_JP/174_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3324",
+        "sourceName": "Sun & Moon Promos",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SM-P/469394/469394.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-jp_sun-moon-promos-188",
+        "idProduct": 469464,
+        "idExpansion": 3324,
+        "number": "188",
+        "catalogName": "Darkness Energy",
+        "image": "cards/pokemon/SUN_MOON_PROMOS_JP/188_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3324",
+        "sourceName": "Sun & Moon Promos",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SM-P/469464/469464.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-jp_sun-moon-promos-346",
+        "idProduct": 471064,
+        "idExpansion": 3324,
+        "number": "346",
+        "catalogName": "Water Energy",
+        "image": "cards/pokemon/SUN_MOON_PROMOS_JP/346_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3324",
+        "sourceName": "Sun & Moon Promos",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SM-P/471064/471064.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-jp_sun-moon-promos-345",
+        "idProduct": 471059,
+        "idExpansion": 3324,
+        "number": "345",
+        "catalogName": "Fire Energy",
+        "image": "cards/pokemon/SUN_MOON_PROMOS_JP/345_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3324",
+        "sourceName": "Sun & Moon Promos",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SM-P/471059/471059.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-jp_sun-moon-promos-348",
+        "idProduct": 471074,
+        "idExpansion": 3324,
+        "number": "348",
+        "catalogName": "Psychic Energy",
+        "image": "cards/pokemon/SUN_MOON_PROMOS_JP/348_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3324",
+        "sourceName": "Sun & Moon Promos",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SM-P/471074/471074.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-jp_sun-moon-promos-351",
+        "idProduct": 471389,
+        "idExpansion": 3324,
+        "number": "351",
+        "catalogName": "Metal Energy",
+        "image": "cards/pokemon/SUN_MOON_PROMOS_JP/351_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3324",
+        "sourceName": "Sun & Moon Promos",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SM-P/471389/471389.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-jp_sun-moon-promos-352",
+        "idProduct": 471394,
+        "idExpansion": 3324,
+        "number": "352",
+        "catalogName": "Fairy Energy",
+        "image": "cards/pokemon/SUN_MOON_PROMOS_JP/352_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3324",
+        "sourceName": "Sun & Moon Promos",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SM-P/471394/471394.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-jp_sun-moon-promos-349",
+        "idProduct": 471079,
+        "idExpansion": 3324,
+        "number": "349",
+        "catalogName": "Fighting Energy",
+        "image": "cards/pokemon/SUN_MOON_PROMOS_JP/349_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3324",
+        "sourceName": "Sun & Moon Promos",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SM-P/471079/471079.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-jp_sun-moon-promos-171",
+        "idProduct": 469379,
+        "idExpansion": 3324,
+        "number": "171",
+        "catalogName": "Grass Energy",
+        "image": "cards/pokemon/SUN_MOON_PROMOS_JP/171_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3324",
+        "sourceName": "Sun & Moon Promos",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SM-P/469379/469379.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-jp_sun-moon-promos-350",
+        "idProduct": 471084,
+        "idExpansion": 3324,
+        "number": "350",
+        "catalogName": "Darkness Energy",
+        "image": "cards/pokemon/SUN_MOON_PROMOS_JP/350_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3324",
+        "sourceName": "Sun & Moon Promos",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SM-P/471084/471084.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-jp_sun-moon-promos-344",
+        "idProduct": 471054,
+        "idExpansion": 3324,
+        "number": "344",
+        "catalogName": "Grass Energy",
+        "image": "cards/pokemon/SUN_MOON_PROMOS_JP/344_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3324",
+        "sourceName": "Sun & Moon Promos",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SM-P/471054/471054.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
       }
     ],
     "unlisted": [
@@ -72416,20 +72688,6 @@
         ]
       },
       {
-        "cardId": "pk-jp_sun-moon-promos-079",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          468769,
-          469159,
-          469404,
-          469409,
-          469444,
-          471064,
-          471534
-        ]
-      },
-      {
         "cardId": "pk-jp_sun-moon-promos-147",
         "language": "ja",
         "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
@@ -72439,48 +72697,6 @@
           469574,
           470024,
           471529
-        ]
-      },
-      {
-        "cardId": "pk-jp_sun-moon-promos-183",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          469154,
-          469389,
-          469394,
-          469439,
-          471059
-        ]
-      },
-      {
-        "cardId": "pk-jp_sun-moon-promos-187",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          469174,
-          469459,
-          471079
-        ]
-      },
-      {
-        "cardId": "pk-jp_sun-moon-promos-188",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          469179,
-          469464,
-          471084
-        ]
-      },
-      {
-        "cardId": "pk-jp_sun-moon-promos-190",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          469189,
-          469474,
-          471394
         ]
       },
       {
@@ -72496,147 +72712,9 @@
         ]
       },
       {
-        "cardId": "pk-jp_sun-moon-promos-no-428",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          468769,
-          469159,
-          469404,
-          469409,
-          469444,
-          471064,
-          471534
-        ]
-      },
-      {
-        "cardId": "pk-jp_sun-moon-promos-171",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          469149,
-          469374,
-          469379,
-          469434,
-          471054
-        ]
-      },
-      {
-        "cardId": "pk-jp_sun-moon-promos-173",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          469154,
-          469389,
-          469394,
-          469439,
-          471059
-        ]
-      },
-      {
-        "cardId": "pk-jp_sun-moon-promos-174",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          469154,
-          469389,
-          469394,
-          469439,
-          471059
-        ]
-      },
-      {
         "cardId": "pk-jp_sun-moon-promos-210",
         "language": "ja",
         "reason": "Nessuna scheda con questo nome nel catalogo ufficiale della raccolta CardMarket."
-      },
-      {
-        "cardId": "pk-jp_sun-moon-promos-344",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          469149,
-          469374,
-          469379,
-          469434,
-          471054
-        ]
-      },
-      {
-        "cardId": "pk-jp_sun-moon-promos-345",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          469154,
-          469389,
-          469394,
-          469439,
-          471059
-        ]
-      },
-      {
-        "cardId": "pk-jp_sun-moon-promos-346",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          468769,
-          469159,
-          469404,
-          469409,
-          469444,
-          471064,
-          471534
-        ]
-      },
-      {
-        "cardId": "pk-jp_sun-moon-promos-348",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          469169,
-          469454,
-          471074
-        ]
-      },
-      {
-        "cardId": "pk-jp_sun-moon-promos-349",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          469174,
-          469459,
-          471079
-        ]
-      },
-      {
-        "cardId": "pk-jp_sun-moon-promos-350",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          469179,
-          469464,
-          471084
-        ]
-      },
-      {
-        "cardId": "pk-jp_sun-moon-promos-351",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          469184,
-          469469,
-          471389
-        ]
-      },
-      {
-        "cardId": "pk-jp_sun-moon-promos-352",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          469189,
-          469474,
-          471394
-        ]
       },
       {
         "cardId": "pk-jp_sun-moon-promos-401",
@@ -75379,6 +75457,22 @@
           "artDistance": 2,
           "comparison": "Scansione originale CM confrontata con quella locale: illustrazione, numero e stampa; i timbri inglesi sono stati controllati separatamente."
         }
+      },
+      {
+        "cardId": "pk-jp_xy-promos-no-324",
+        "idProduct": 787853,
+        "idExpansion": 4159,
+        "number": "No. 324",
+        "catalogName": "Fire Energy",
+        "image": "cards/pokemon/XY_PROMOS_JP/NO_324_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4159",
+        "sourceName": "XY Promos",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/XY-P/787853/787853.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
       }
     ],
     "unlisted": [
@@ -75399,19 +75493,6 @@
       },
       {
         "cardId": "pk-jp_xy-promos-no-321",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          787824,
-          787841,
-          787853,
-          787856,
-          787870,
-          787886
-        ]
-      },
-      {
-        "cardId": "pk-jp_xy-promos-no-324",
         "language": "ja",
         "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
         "candidateProductIds": [
@@ -82436,21 +82517,25 @@
           "artDistance": 10,
           "comparison": "Scansione originale CM confrontata con quella locale: illustrazione, numero e stampa; i timbri inglesi sono stati controllati separatamente."
         }
-      }
-    ],
-    "unlisted": [
+      },
       {
         "cardId": "pk-jp_sky-legend-063",
+        "idProduct": 557265,
+        "idExpansion": 3821,
+        "number": "63",
+        "catalogName": "Rowlet & Alolan Exeggutor GX [Super Growth | Calming Hurricane | Tropical Hour GX]",
+        "image": "cards/pokemon/SKY_LEGEND_JP/063_JAP.webp",
+        "printing": "product",
         "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          557192,
-          557257,
-          557258,
-          557265
-        ]
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3821",
+        "sourceName": "Sky Legend",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/sm10b/557265/557265.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
       }
     ],
+    "unlisted": [],
     "japaneseSources": [
       {
         "idExpansion": 3821,
@@ -83849,21 +83934,25 @@
           "artDistance": 16,
           "comparison": "Confronto visivo degli originali CM e locali: stessa illustrazione, numero giapponese stampato e rarità/finitura SR, HR, AR, SAR o promo. Distinte le altre illustrazioni e numerazioni omonime; non usati i soli punteggi per le reverse holo o le energie con finitura diversa."
         }
-      }
-    ],
-    "unlisted": [
+      },
       {
         "cardId": "pk-jp_remix-bout-076",
+        "idProduct": 556785,
+        "idExpansion": 3811,
+        "number": "76",
+        "catalogName": "Blastoise & Piplup GX [Splash Maker | Bubble Launcher GX]",
+        "image": "cards/pokemon/REMIX_BOUT_JP/076_JAP.webp",
+        "printing": "product",
         "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          556595,
-          556763,
-          556768,
-          556785
-        ]
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3811",
+        "sourceName": "Remix Bout",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/sm11a/556785/556785.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
       }
     ],
+    "unlisted": [],
     "japaneseSources": [
       {
         "idExpansion": 3811,
@@ -87701,6 +87790,326 @@
           "artDistance": 4,
           "comparison": "Scansione originale CM confrontata con quella locale: illustrazione, numero e stampa; i timbri inglesi sono stati controllati separatamente."
         }
+      },
+      {
+        "cardId": "pk-jp_black-white-promos-072",
+        "idProduct": 562178,
+        "idExpansion": 4218,
+        "number": "72",
+        "catalogName": "Water Energy",
+        "image": "cards/pokemon/BLACK_WHITE_PROMOS_JP/072_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4218",
+        "sourceName": "Black & White Promos",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/BW-P/562178/562178.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-jp_black-white-promos-224",
+        "idProduct": 562354,
+        "idExpansion": 4218,
+        "number": "224",
+        "catalogName": "Lightning Energy",
+        "image": "cards/pokemon/BLACK_WHITE_PROMOS_JP/224_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4218",
+        "sourceName": "Black & White Promos",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/BW-P/562354/562354.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-jp_black-white-promos-085",
+        "idProduct": 562191,
+        "idExpansion": 4218,
+        "number": "85",
+        "catalogName": "Water Energy",
+        "image": "cards/pokemon/BLACK_WHITE_PROMOS_JP/085_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4218",
+        "sourceName": "Black & White Promos",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/BW-P/562191/562191.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-jp_black-white-promos-073",
+        "idProduct": 562179,
+        "idExpansion": 4218,
+        "number": "73",
+        "catalogName": "Psychic Energy",
+        "image": "cards/pokemon/BLACK_WHITE_PROMOS_JP/073_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4218",
+        "sourceName": "Black & White Promos",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/BW-P/562179/562179.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-jp_black-white-promos-223",
+        "idProduct": 562353,
+        "idExpansion": 4218,
+        "number": "223",
+        "catalogName": "Water Energy",
+        "image": "cards/pokemon/BLACK_WHITE_PROMOS_JP/223_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4218",
+        "sourceName": "Black & White Promos",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/BW-P/562353/562353.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-jp_black-white-promos-014",
+        "idProduct": 562103,
+        "idExpansion": 4218,
+        "number": "14",
+        "catalogName": "Fire Energy",
+        "image": "cards/pokemon/BLACK_WHITE_PROMOS_JP/014_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4218",
+        "sourceName": "Black & White Promos",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/BW-P/562103/562103.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-jp_black-white-promos-084",
+        "idProduct": 562190,
+        "idExpansion": 4218,
+        "number": "84",
+        "catalogName": "Fire Energy",
+        "image": "cards/pokemon/BLACK_WHITE_PROMOS_JP/084_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4218",
+        "sourceName": "Black & White Promos",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/BW-P/562190/562190.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-jp_black-white-promos-087",
+        "idProduct": 562193,
+        "idExpansion": 4218,
+        "number": "87",
+        "catalogName": "Psychic Energy",
+        "image": "cards/pokemon/BLACK_WHITE_PROMOS_JP/087_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4218",
+        "sourceName": "Black & White Promos",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/BW-P/562193/562193.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-jp_black-white-promos-100",
+        "idProduct": 562206,
+        "idExpansion": 4218,
+        "number": "100",
+        "catalogName": "Water Energy",
+        "image": "cards/pokemon/BLACK_WHITE_PROMOS_JP/100_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4218",
+        "sourceName": "Black & White Promos",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/BW-P/562206/562206.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-jp_black-white-promos-071",
+        "idProduct": 562177,
+        "idExpansion": 4218,
+        "number": "71",
+        "catalogName": "Grass Energy",
+        "image": "cards/pokemon/BLACK_WHITE_PROMOS_JP/071_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4218",
+        "sourceName": "Black & White Promos",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/BW-P/562177/562177.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-jp_black-white-promos-225",
+        "idProduct": 562355,
+        "idExpansion": 4218,
+        "number": "225",
+        "catalogName": "Psychic Energy",
+        "image": "cards/pokemon/BLACK_WHITE_PROMOS_JP/225_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4218",
+        "sourceName": "Black & White Promos",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/BW-P/562355/562355.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-jp_black-white-promos-101",
+        "idProduct": 562207,
+        "idExpansion": 4218,
+        "number": "101",
+        "catalogName": "Psychic Energy",
+        "image": "cards/pokemon/BLACK_WHITE_PROMOS_JP/101_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4218",
+        "sourceName": "Black & White Promos",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/BW-P/562207/562207.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-jp_black-white-promos-016",
+        "idProduct": 562105,
+        "idExpansion": 4218,
+        "number": "16",
+        "catalogName": "Fighting Energy",
+        "image": "cards/pokemon/BLACK_WHITE_PROMOS_JP/016_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4218",
+        "sourceName": "Black & White Promos",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/BW-P/562105/562105.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-jp_black-white-promos-222",
+        "idProduct": 562352,
+        "idExpansion": 4218,
+        "number": "222",
+        "catalogName": "Fire Energy",
+        "image": "cards/pokemon/BLACK_WHITE_PROMOS_JP/222_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4218",
+        "sourceName": "Black & White Promos",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/BW-P/562352/562352.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-jp_black-white-promos-221",
+        "idProduct": 562351,
+        "idExpansion": 4218,
+        "number": "221",
+        "catalogName": "Grass Energy",
+        "image": "cards/pokemon/BLACK_WHITE_PROMOS_JP/221_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4218",
+        "sourceName": "Black & White Promos",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/BW-P/562351/562351.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-jp_black-white-promos-099",
+        "idProduct": 562205,
+        "idExpansion": 4218,
+        "number": "99",
+        "catalogName": "Grass Energy",
+        "image": "cards/pokemon/BLACK_WHITE_PROMOS_JP/099_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4218",
+        "sourceName": "Black & White Promos",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/BW-P/562205/562205.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-jp_black-white-promos-226",
+        "idProduct": 562356,
+        "idExpansion": 4218,
+        "number": "226",
+        "catalogName": "Fighting Energy",
+        "image": "cards/pokemon/BLACK_WHITE_PROMOS_JP/226_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4218",
+        "sourceName": "Black & White Promos",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/BW-P/562356/562356.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-jp_black-white-promos-017",
+        "idProduct": 562106,
+        "idExpansion": 4218,
+        "number": "17",
+        "catalogName": "Darkness Energy",
+        "image": "cards/pokemon/BLACK_WHITE_PROMOS_JP/017_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4218",
+        "sourceName": "Black & White Promos",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/BW-P/562106/562106.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-jp_black-white-promos-089",
+        "idProduct": 562195,
+        "idExpansion": 4218,
+        "number": "89",
+        "catalogName": "Darkness Energy",
+        "image": "cards/pokemon/BLACK_WHITE_PROMOS_JP/089_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4218",
+        "sourceName": "Black & White Promos",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/BW-P/562195/562195.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-jp_black-white-promos-227",
+        "idProduct": 562357,
+        "idExpansion": 4218,
+        "number": "227",
+        "catalogName": "Darkness Energy",
+        "image": "cards/pokemon/BLACK_WHITE_PROMOS_JP/227_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4218",
+        "sourceName": "Black & White Promos",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/BW-P/562357/562357.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
       }
     ],
     "unlisted": [
@@ -87759,240 +88168,6 @@
           562208,
           562249,
           562358
-        ]
-      },
-      {
-        "cardId": "pk-jp_black-white-promos-084",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          562103,
-          562190,
-          562236,
-          562352
-        ]
-      },
-      {
-        "cardId": "pk-jp_black-white-promos-085",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          562178,
-          562191,
-          562206,
-          562247,
-          562353
-        ]
-      },
-      {
-        "cardId": "pk-jp_black-white-promos-087",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          562179,
-          562193,
-          562207,
-          562248,
-          562355
-        ]
-      },
-      {
-        "cardId": "pk-jp_black-white-promos-089",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          562106,
-          562115,
-          562195,
-          562239,
-          562357
-        ]
-      },
-      {
-        "cardId": "pk-jp_black-white-promos-014",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          562103,
-          562190,
-          562236,
-          562352
-        ]
-      },
-      {
-        "cardId": "pk-jp_black-white-promos-016",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          562105,
-          562194,
-          562238,
-          562356
-        ]
-      },
-      {
-        "cardId": "pk-jp_black-white-promos-017",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          562106,
-          562115,
-          562195,
-          562239,
-          562357
-        ]
-      },
-      {
-        "cardId": "pk-jp_black-white-promos-071",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          562177,
-          562189,
-          562205,
-          562246,
-          562351
-        ]
-      },
-      {
-        "cardId": "pk-jp_black-white-promos-072",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          562178,
-          562191,
-          562206,
-          562247,
-          562353
-        ]
-      },
-      {
-        "cardId": "pk-jp_black-white-promos-073",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          562179,
-          562193,
-          562207,
-          562248,
-          562355
-        ]
-      },
-      {
-        "cardId": "pk-jp_black-white-promos-099",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          562177,
-          562189,
-          562205,
-          562246,
-          562351
-        ]
-      },
-      {
-        "cardId": "pk-jp_black-white-promos-100",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          562178,
-          562191,
-          562206,
-          562247,
-          562353
-        ]
-      },
-      {
-        "cardId": "pk-jp_black-white-promos-101",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          562179,
-          562193,
-          562207,
-          562248,
-          562355
-        ]
-      },
-      {
-        "cardId": "pk-jp_black-white-promos-221",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          562177,
-          562189,
-          562205,
-          562246,
-          562351
-        ]
-      },
-      {
-        "cardId": "pk-jp_black-white-promos-222",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          562103,
-          562190,
-          562236,
-          562352
-        ]
-      },
-      {
-        "cardId": "pk-jp_black-white-promos-223",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          562178,
-          562191,
-          562206,
-          562247,
-          562353
-        ]
-      },
-      {
-        "cardId": "pk-jp_black-white-promos-224",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          562104,
-          562192,
-          562237,
-          562354
-        ]
-      },
-      {
-        "cardId": "pk-jp_black-white-promos-225",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          562179,
-          562193,
-          562207,
-          562248,
-          562355
-        ]
-      },
-      {
-        "cardId": "pk-jp_black-white-promos-226",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          562105,
-          562194,
-          562238,
-          562356
-        ]
-      },
-      {
-        "cardId": "pk-jp_black-white-promos-227",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          562106,
-          562115,
-          562195,
-          562239,
-          562357
         ]
       }
     ],
@@ -94016,63 +94191,191 @@
           "artDistance": 12,
           "comparison": "Illustrazione e testo confrontati con la scansione originale CM nella raccolta giapponese corrispondente."
         }
-      }
-    ],
-    "unlisted": [
-      {
-        "cardId": "pk-cc_celestial-storm-8-v-reverse-cosmos-holo-celestial-storm-stamp",
-        "language": "en",
-        "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
-        "candidateProductIds": [
-          888625,
-          361255,
-          361254
-        ]
       },
       {
-        "cardId": "pk-cc_celestial-storm-24-v-reverse-holo-1st-place-league-challenge-stamp",
+        "cardId": "pk-cc_celestial-storm-171",
+        "idProduct": 559228,
+        "idExpansion": 3886,
+        "number": "171",
+        "catalogName": "Articuno GX [Legendary Ascent | Ice Wing | Cold Crush GX]",
+        "image": "cards/pokemon/CHAMPION_ROAD_JP/078_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3886",
+        "sourceName": "Champion Road",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/sm6b/559228/559228.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_celestial-storm-173",
+        "idProduct": 559230,
+        "idExpansion": 3886,
+        "number": "173",
+        "catalogName": "Mr. Mime GX [Magic Evens | Breakdown | Life Trick GX]",
+        "image": "cards/pokemon/CHAMPION_ROAD_JP/080_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3886",
+        "sourceName": "Champion Road",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/sm6b/559230/559230.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_celestial-storm-8-v-reverse-cosmos-holo-celestial-storm-stamp",
+        "idProduct": 888625,
+        "idExpansion": 2320,
+        "number": "8",
+        "catalogName": "Treecko [Smack | Tail Whap]",
+        "image": "cards/pokemon/CELESTIAL_STORM/008_REVERSE_COSMOS_HOLO_CELESTIAL_STORM_STAMP.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
-        "candidateProductIds": [
-          449918,
-          449928,
-          449933,
-          449923
-        ]
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2320",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/CES/888625/888625.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_celestial-storm-142-v-reverse-holo-league-cup-stamp",
+        "idProduct": 450253,
+        "idExpansion": 2320,
+        "number": "142",
+        "catalogName": "Rare Candy",
+        "image": "cards/pokemon/CELESTIAL_STORM/142_REVERSE_HOLO_LEAGUE_CUP_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2320",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/CES/450253/450253.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
       },
       {
         "cardId": "pk-cc_celestial-storm-24-v-reverse-holo-2nd-place-league-challenge-stamp",
+        "idProduct": 449923,
+        "idExpansion": 2320,
+        "number": "24",
+        "catalogName": "Magcargo [Smooth Over | Combustion]",
+        "image": "cards/pokemon/CELESTIAL_STORM/024_REVERSE_HOLO_2ND_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
-        "candidateProductIds": [
-          449918,
-          449928,
-          449923,
-          449933
-        ]
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2320",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/CES/449923/449923.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
       },
       {
         "cardId": "pk-cc_celestial-storm-24-v-reverse-holo-3rd-place-league-challenge-stamp",
+        "idProduct": 449928,
+        "idExpansion": 2320,
+        "number": "24",
+        "catalogName": "Magcargo [Smooth Over | Combustion]",
+        "image": "cards/pokemon/CELESTIAL_STORM/024_REVERSE_HOLO_3RD_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
-        "candidateProductIds": [
-          449928,
-          449918,
-          449923,
-          449933
-        ]
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2320",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/CES/449928/449928.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
       },
       {
         "cardId": "pk-cc_celestial-storm-24-v-reverse-holo-4th-place-league-challenge-stamp",
+        "idProduct": 449933,
+        "idExpansion": 2320,
+        "number": "24",
+        "catalogName": "Magcargo [Smooth Over | Combustion]",
+        "image": "cards/pokemon/CELESTIAL_STORM/024_REVERSE_HOLO_4TH_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
-        "candidateProductIds": [
-          449918,
-          449928,
-          449933,
-          449923
-        ]
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2320",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/CES/449933/449933.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
       },
+      {
+        "cardId": "pk-cc_celestial-storm-145-v-reverse-holo-league",
+        "idProduct": 371635,
+        "idExpansion": 2320,
+        "number": "145",
+        "catalogName": "Steven's Resolve",
+        "image": "cards/pokemon/CELESTIAL_STORM/145_REVERSE_HOLO_LEAGUE.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2320",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/CES/371635/371635.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_celestial-storm-24-v-reverse-holo-1st-place-league-challenge-stamp",
+        "idProduct": 449918,
+        "idExpansion": 2320,
+        "number": "24",
+        "catalogName": "Magcargo [Smooth Over | Combustion]",
+        "image": "cards/pokemon/CELESTIAL_STORM/024_REVERSE_HOLO_1ST_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2320",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/CES/449918/449918.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_celestial-storm-127-v-reverse-holo-regional-championships-stamp",
+        "idProduct": 449353,
+        "idExpansion": 2320,
+        "number": "127",
+        "catalogName": "Copycat",
+        "image": "cards/pokemon/CELESTIAL_STORM/127_REVERSE_HOLO_REGIONAL_CHAMPIONSHIPS_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2320",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/CES/449353/449353.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_celestial-storm-100-v-reverse-holo-league",
+        "idProduct": 371633,
+        "idExpansion": 2320,
+        "number": "100",
+        "catalogName": "Celesteela [Moon Raker]",
+        "image": "cards/pokemon/CELESTIAL_STORM/100_REVERSE_HOLO_LEAGUE.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2320",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/CES/371633/371633.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_celestial-storm-95-v-reverse-holo-league",
+        "idProduct": 371634,
+        "idExpansion": 2320,
+        "number": "95",
+        "catalogName": "Metagross [Extend | Meteor Mash]",
+        "image": "cards/pokemon/CELESTIAL_STORM/095_REVERSE_HOLO_LEAGUE.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2320",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/CES/371634/371634.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      }
+    ],
+    "unlisted": [
       {
         "cardId": "pk-cc_celestial-storm-81-v-cosmos-holo-legendary-pokemon-stamp",
         "language": "en",
@@ -94082,79 +94385,12 @@
         ]
       },
       {
-        "cardId": "pk-cc_celestial-storm-95-v-reverse-holo-league",
-        "language": "en",
-        "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
-        "candidateProductIds": [
-          371634,
-          360408
-        ]
-      },
-      {
-        "cardId": "pk-cc_celestial-storm-100-v-reverse-holo-league",
-        "language": "en",
-        "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
-        "candidateProductIds": [
-          371633,
-          361342
-        ]
-      },
-      {
-        "cardId": "pk-cc_celestial-storm-127-v-reverse-holo-regional-championships-stamp",
-        "language": "en",
-        "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
-        "candidateProductIds": [
-          449353,
-          361365,
-          361400
-        ]
-      },
-      {
-        "cardId": "pk-cc_celestial-storm-142-v-reverse-holo-league-cup-stamp",
-        "language": "en",
-        "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
-        "candidateProductIds": [
-          450253,
-          361380
-        ]
-      },
-      {
         "cardId": "pk-cc_celestial-storm-142-v-reverse-holo-staff-league-cup-stamp",
         "language": "en",
         "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
         "candidateProductIds": [
           450253,
           361380
-        ]
-      },
-      {
-        "cardId": "pk-cc_celestial-storm-145-v-reverse-holo-league",
-        "language": "en",
-        "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
-        "candidateProductIds": [
-          371635,
-          360407,
-          361402
-        ]
-      },
-      {
-        "cardId": "pk-cc_celestial-storm-171",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          559164,
-          559217,
-          559228
-        ]
-      },
-      {
-        "cardId": "pk-cc_celestial-storm-173",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          559175,
-          559219,
-          559230
         ]
       }
     ],
@@ -101902,72 +102138,159 @@
           "artDistance": 18,
           "comparison": "Confronto visivo degli originali CM e locali: stessa illustrazione, numero giapponese stampato e rarità/finitura SR, HR, AR, SAR o promo. Distinte le altre illustrazioni e numerazioni omonime; non usati i soli punteggi per le reverse holo o le energie con finitura diversa."
         }
-      }
-    ],
-    "unlisted": [
+      },
+      {
+        "cardId": "pk-cc_lost-thunder-188-v-reverse-holo-regional-championships-stamp",
+        "idProduct": 451233,
+        "idExpansion": 2370,
+        "number": "188",
+        "catalogName": "Professor Elm's Lecture",
+        "image": "cards/pokemon/LOST_THUNDER/188_REVERSE_HOLO_REGIONAL_CHAMPIONSHIPS_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2370",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/LOT/451233/451233.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
       {
         "cardId": "pk-cc_lost-thunder-14-v-reverse-holo-league",
+        "idProduct": 371636,
+        "idExpansion": 2370,
+        "number": "14",
+        "catalogName": "Jumpluff [Lost March]",
+        "image": "cards/pokemon/LOST_THUNDER/014_REVERSE_HOLO_LEAGUE.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
-        "candidateProductIds": [
-          371636,
-          365607
-        ]
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2370",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/LOT/371636/371636.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
       },
       {
         "cardId": "pk-cc_lost-thunder-82-v-reverse-holo-1st-place-league-challenge-stamp",
+        "idProduct": 450548,
+        "idExpansion": 2370,
+        "number": "82",
+        "catalogName": "Zebstrika [Sprint | Head Bolt]",
+        "image": "cards/pokemon/LOST_THUNDER/082_REVERSE_HOLO_1ST_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
-        "candidateProductIds": [
-          450548,
-          450553,
-          450558,
-          398104
-        ]
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2370",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/LOT/450548/450548.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
       },
       {
         "cardId": "pk-cc_lost-thunder-82-v-reverse-holo-2nd-place-league-challenge-stamp",
+        "idProduct": 450553,
+        "idExpansion": 2370,
+        "number": "82",
+        "catalogName": "Zebstrika [Sprint | Head Bolt]",
+        "image": "cards/pokemon/LOST_THUNDER/082_REVERSE_HOLO_2ND_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
-        "candidateProductIds": [
-          450553,
-          450558,
-          450548,
-          398104
-        ]
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2370",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/LOT/450553/450553.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
       },
       {
         "cardId": "pk-cc_lost-thunder-82-v-reverse-holo-3rd-place-league-challenge-stamp",
+        "idProduct": 450558,
+        "idExpansion": 2370,
+        "number": "82",
+        "catalogName": "Zebstrika [Sprint | Head Bolt]",
+        "image": "cards/pokemon/LOST_THUNDER/082_REVERSE_HOLO_3RD_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
-        "candidateProductIds": [
-          450548,
-          450553,
-          450558,
-          398104
-        ]
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2370",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/LOT/450558/450558.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
       },
       {
         "cardId": "pk-cc_lost-thunder-82-v-reverse-holo-4th-place-league-challenge-stamp",
+        "idProduct": 398104,
+        "idExpansion": 2370,
+        "number": "82",
+        "catalogName": "Zebstrika [Sprint | Head Bolt]",
+        "image": "cards/pokemon/LOST_THUNDER/082_REVERSE_HOLO_4TH_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
-        "candidateProductIds": [
-          450553,
-          450558,
-          398104,
-          450548
-        ]
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2370",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/LOT/398104/398104.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_lost-thunder-188a-v-reverse-holo-4th-place-league-challenge-stamp",
+        "idProduct": 451213,
+        "idExpansion": 2370,
+        "number": "188a",
+        "catalogName": "Professor Elm's Lecture",
+        "image": "cards/pokemon/LOST_THUNDER/188A_REVERSE_HOLO_4TH_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2370",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/LOT/451213/451213.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_lost-thunder-188a-v-reverse-holo-3rd-place-league-challenge-stamp",
+        "idProduct": 451218,
+        "idExpansion": 2370,
+        "number": "188a",
+        "catalogName": "Professor Elm's Lecture",
+        "image": "cards/pokemon/LOST_THUNDER/188A_REVERSE_HOLO_3RD_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2370",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/LOT/451218/451218.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_lost-thunder-181-v-reverse-holo-league",
+        "idProduct": 371637,
+        "idExpansion": 2370,
+        "number": "181",
+        "catalogName": "Lost Blender",
+        "image": "cards/pokemon/LOST_THUNDER/181_REVERSE_HOLO_LEAGUE.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2370",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/LOT/371637/371637.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
       },
       {
         "cardId": "pk-cc_lost-thunder-108-v-reverse-holo-league",
+        "idProduct": 371638,
+        "idExpansion": 2370,
+        "number": "108",
+        "catalogName": "Naganadel [Charging Up | Turning Point]",
+        "image": "cards/pokemon/LOST_THUNDER/108_REVERSE_HOLO_LEAGUE.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
-        "candidateProductIds": [
-          407094,
-          371638,
-          365745
-        ]
-      },
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2370",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/LOT/371638/371638.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      }
+    ],
+    "unlisted": [
       {
         "cardId": "pk-cc_lost-thunder-172-v-reverse-holo-league-cup-stamp",
         "language": "en",
@@ -101991,27 +102314,6 @@
         ]
       },
       {
-        "cardId": "pk-cc_lost-thunder-181-v-reverse-holo-league",
-        "language": "en",
-        "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
-        "candidateProductIds": [
-          371637,
-          365866,
-          365867
-        ]
-      },
-      {
-        "cardId": "pk-cc_lost-thunder-188-v-reverse-holo-regional-championships-stamp",
-        "language": "en",
-        "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
-        "candidateProductIds": [
-          927059,
-          451233,
-          365822,
-          426051
-        ]
-      },
-      {
         "cardId": "pk-cc_lost-thunder-188-v-reverse-holo-staff-regional-championships-stamp",
         "language": "en",
         "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
@@ -102029,28 +102331,6 @@
         "candidateProductIds": [
           451223,
           426051,
-          451218,
-          451213
-        ]
-      },
-      {
-        "cardId": "pk-cc_lost-thunder-188a-v-reverse-holo-3rd-place-league-challenge-stamp",
-        "language": "en",
-        "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
-        "candidateProductIds": [
-          426051,
-          451223,
-          451218,
-          451213
-        ]
-      },
-      {
-        "cardId": "pk-cc_lost-thunder-188a-v-reverse-holo-4th-place-league-challenge-stamp",
-        "language": "en",
-        "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
-        "candidateProductIds": [
-          426051,
-          451223,
           451218,
           451213
         ]
@@ -124787,6 +125067,23 @@
           "artDistance": 14,
           "comparison": "Confronto visivo degli originali CM e locali: stessa illustrazione, numero giapponese stampato e rarità/finitura SR, HR, AR, SAR o promo. Distinte le altre illustrazioni e numerazioni omonime; non usati i soli punteggi per le reverse holo o le energie con finitura diversa."
         }
+      },
+      {
+        "cardId": "pk-cc_unified-minds-237",
+        "idProduct": 557265,
+        "idExpansion": 3821,
+        "number": "237",
+        "catalogName": "Rowlet & Alolan Exeggutor GX [Super Growth | Calming Hurricane | Tropical Hour GX]",
+        "image": "cards/pokemon/SKY_LEGEND_JP/063_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3821",
+        "sourceName": "Sky Legend",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/sm10b/557265/557265.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        },
+        "sameScanAs": "jp_sky-legend:pk-jp_sky-legend-063:ja"
       }
     ],
     "unlisted": [
@@ -124799,17 +125096,6 @@
           388742,
           407049,
           407184
-        ]
-      },
-      {
-        "cardId": "pk-cc_unified-minds-237",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          557192,
-          557257,
-          557258,
-          557265
         ]
       }
     ],

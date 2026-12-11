@@ -30,6 +30,9 @@ export const pokemonBindings=(markets=POKEMON_MARKETS)=>Object.entries(markets).
 export function auditPokemonMappings(catalog,productsData,markets=POKEMON_MARKETS,metadata=table){
   const cards=new Map(catalog.cards.map(card=>[card.id,card]));
   const products=productsData&&new Map(productsData.products.map(product=>[product.idProduct,product]));
+  const bindingsByKey=new Map(pokemonBindings(markets).map(binding=>[
+    binding.productId+':'+binding.cardId+':'+binding.language,binding
+  ]));
   const seen=new Set(),usedProducts=new Map(),byProduct={};
   for(const [productId,market]of Object.entries(markets)){
     if(!Object.keys(market.editions||{}).length||Object.entries(market.editions).some(([language,ids])=>!['en','ja'].includes(language)||![].concat(ids).length||[].concat(ids).some(id=>!Number.isInteger(id)||id<=0))||!/^https:\/\/www\.cardmarket\.com\/en\/Pokemon\/Products\/Singles(?:\/|\?)/.test(market.source)||!/^\d{4}-\d{2}-\d{2}$/.test(market.checkedAt)||!market.referenceName)throw Error('Espansione Pokémon non documentata: '+productId);
@@ -50,9 +53,14 @@ export function auditPokemonMappings(catalog,productsData,markets=POKEMON_MARKET
       if(binding.printing==='shadowless'&&(productId!=='BASE_SET'||!card.editions?.includes('firstEdition')))throw Error('Stampa shadowless non confermata: '+key);
       const previous=usedProducts.get(binding.idProduct),proof=metadata.sharedProducts?.[binding.idProduct];
       if(metadata.excludedProducts?.[binding.idProduct])throw Error('Prodotto Pokémon escluso per formato o finitura: '+key);
-      if(previous&&(!proof||proof.language!=='ja'||binding.language!=='ja'||previous.language!==binding.language||!proof.images?.includes(previous.image)||!proof.images.includes(binding.image)||!proof.cardIds?.includes(previous.cardId)||!proof.cardIds.includes(binding.cardId)||previous.idExpansion!==edition||proof.idExpansion!==edition||!pokemonSourceEvidence(proof.source,edition)||!proof.reason?.trim()))throw Error('Prodotto Pokémon condiviso senza riscontro della stessa stampa: '+key);
+      const currentKey=productId+':'+binding.cardId+':'+binding.language;
+      const reference=binding.sameScanAs&&bindingsByKey.get(binding.sameScanAs);
+      if(binding.sameScanAs&&(!reference||reference.sameScanAs||reference.language!==binding.language||reference.image!==binding.image||reference.idProduct!==binding.idProduct||reference.idExpansion!==edition||reference.printing!==binding.printing))throw Error('Riferimento alla stessa scansione non confermato: '+key);
+      const sameScan=previous?.language===binding.language && previous.image===binding.image && previous.idExpansion===edition &&
+        (previous.sameScanAs||previous.key)===(binding.sameScanAs||currentKey);
+      if(previous&&!sameScan&&(!proof||proof.language!=='ja'||binding.language!=='ja'||previous.language!==binding.language||!proof.images?.includes(previous.image)||!proof.images.includes(binding.image)||!proof.cardIds?.includes(previous.cardId)||!proof.cardIds.includes(binding.cardId)||previous.idExpansion!==edition||proof.idExpansion!==edition||!pokemonSourceEvidence(proof.source,edition)||!proof.reason?.trim()))throw Error('Prodotto Pokémon condiviso senza riscontro della stessa stampa: '+key);
       if(binding.language==='ja'&&(!binding.sourceName||!market.japaneseSources?.some(source=>source.idExpansion===edition&&source.name===binding.sourceName&&source.source==='https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion='+edition)))throw Error('Provenienza giapponese non verificata: '+key);
-      seen.add(key);usedProducts.set(binding.idProduct,{...binding,idExpansion:edition});bound.add(card.id+':'+binding.language);
+      seen.add(key);usedProducts.set(binding.idProduct,{...binding,idExpansion:edition,key:currentKey});bound.add(card.id+':'+binding.language);
       if(products){const product=products.get(binding.idProduct);if(!product||product.idCategory!==51||product.idExpansion!==edition||product.name!==binding.catalogName)throw Error('Il catalogo CardMarket non conferma la stampa Pokémon: '+key);}
     }
     const missing=prints.filter(print=>!bound.has(print.cardId+':'+print.language));

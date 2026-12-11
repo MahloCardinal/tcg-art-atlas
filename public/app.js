@@ -394,8 +394,10 @@ function mergePopupLanguages(versions) {
     const prints = translations ? peers : [version];
     prints.forEach(print=>handled.add(print));
     const primary = prints.find(print=>print.imageLanguage==='en') || version;
-    const images = primary.imageVersions;
-    combined.push({...primary, imageVersions:images, languagePrints:prints});
+    const languagePrints = translations && primary.game==='onepiece' && primary.imageLanguage==='en'
+      ? prints.map(print=>({...print,variantLabel:primary.variantLabel,provenanceLabel:primary.provenanceLabel}))
+      : prints;
+    combined.push({...primary, imageVersions:primary.imageVersions, languagePrints});
   }
   return combined.map(version => ({...version, imageVersions:version.imageVersions.filter(image => {
     if (image.language === version.imageLanguage || version.languagePrints.length > 1) return true;
@@ -960,6 +962,7 @@ const shapes = {
   cards: '<rect x="3" y="5" width="14" height="16" rx="2"/><path d="M7 2h12a2 2 0 0 1 2 2v13M6 15h8M6 18h5"/><circle cx="10" cy="10" r="2.5"/>',
   layers: '<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>',
   heart: '<path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0l-1 1-1-1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"/>',
+  euro: '<path d="M19 5a6.1 6.1 0 0 0-4.1-1.6C10.8 3.4 8 7.1 8 12s2.8 8.6 6.9 8.6A6.1 6.1 0 0 0 19 19M5 10h10M5 14h9"/>',
   download: '<path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/>',
   upload: '<path d="M12 16V4m-5 5 5-5 5 5M4 16v5h16v-5"/>',
   close: '<path d="m6 6 12 12M6 18 18 6"/>',
@@ -1449,7 +1452,8 @@ function favoriteMarkup(card, detail = false, product=card.setId,language=card.i
   const label = remove ? `Rimuovi da ${activeList().name}` : on ? 'Gestisci liste' : 'Aggiungi ai preferiti';
   const heart = `<button class="${detail ? 'detail-favorite icon-button' : 'favorite-button'} ${on ? 'is-favorite' : ''}" data-favorite="${esc(card.id)}" ${libraryLoading ? 'disabled' : ''} aria-label="${esc(label)}: ${esc(card.name)} — ${esc(card.code)} — ${esc(card.variantLabel)}" aria-pressed="${on}">${icon('heart')}</button>`;
   if(!window.matchMedia('(min-width:701px)').matches)return heart;
-  return `<span class="card-actions ${detail?'detail-actions':''}"><button data-actions="${esc(card.id)}" aria-label="Azioni carta" aria-expanded="false">+</button>${heart}<button data-owned="${esc(card.id)}" data-product="${esc(product)}" data-language="${esc(language)}" aria-label="Aggiungi alla collezione" ${libraryStore?.scope?.uid&&!libraryLoading?'':'disabled'}>€</button></span>`;
+  const actions=`<span class="card-actions"><button data-actions="${esc(card.id)}" aria-label="Azioni carta" aria-expanded="false">+</button>${heart}<button data-owned="${esc(card.id)}" data-product="${esc(product)}" data-language="${esc(language)}" aria-label="Aggiungi alla collezione" ${libraryStore?.scope?.uid&&!libraryLoading?'':'disabled'}>${icon('euro')}</button></span>`;
+  return detail ? `<span class="detail-action-slot">${actions}</span>` : actions;
 }
 function tile(card) {
   const images = cardProductImages(card, cardDisplaySet(card, state.sets, catalog.sets).id);
@@ -1808,7 +1812,17 @@ function stepCard(delta) {
   filteredCardIndex = (filteredCardIndex + delta + filteredCardIds.length) % filteredCardIds.length;
   openCard(filteredCardIds[filteredCardIndex], 'step');
 }
+function setCardActionsOpen(actions, open) {
+  actions.classList.toggle('expanded',open);
+  actions.querySelector('[data-actions]').setAttribute('aria-expanded',String(open));
+}
 document.addEventListener('click', event => {
+  const clickedActions = event.target.closest('.card-actions');
+  const actionButton = event.target.closest('[data-owned],[data-favorite]');
+  for(const actions of $$('.card-actions.expanded')) {
+    if(actions===clickedActions && actionButton) $('[data-actions]',actions).focus({preventScroll:true});
+    if(actions!==clickedActions || actionButton) setCardActionsOpen(actions,false);
+  }
   if (event.target.closest('[data-reload-catalog]')) { location.reload(); return; }
   const enlarge = event.target.closest('[data-enlarge-image]');
   if (enlarge) {
@@ -1847,7 +1861,7 @@ document.addEventListener('click', event => {
     else if (['sets', 'categories', 'rarities', 'traits'].includes(key)) state[key] = state[key].filter(value => value !== button.dataset.filterValue);
     syncFilters(); $('#search').value = state.query; $('#art-filter').value = state.art; renderCardResults(); return;
   }
-  if(button.dataset.actions){const open=button.parentElement.classList.toggle('expanded');button.textContent=open?'−':'+';button.setAttribute('aria-expanded',String(open));return;}
+  if(button.dataset.actions){setCardActionsOpen(clickedActions,!clickedActions.classList.contains('expanded'));return;}
   if(button.dataset.removeOwned && ownedView() && !libraryLoading){const id=button.dataset.removeOwned;collection=assignFavoriteLists(collection,id,memberLists(id).filter(key=>key!==activeList().id));refreshFavorites('Collezione aggiornata',[id]);return;}
   if(button.dataset.owned && !libraryLoading && libraryStore?.scope?.uid){
     const id=button.dataset.owned,list=collection.lists.find(l=>l.kind==='collection');

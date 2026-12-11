@@ -90710,7 +90710,8 @@
         5901
       ],
       "en": [
-        5241
+        5241,
+        5879
       ]
     },
     "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5901",
@@ -93764,695 +93765,2606 @@
         "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles/SV-Black-Star-Promos/Magneton-V1-SVP159?sellerCountry=17&language=1&minCondition=2",
         "sourceName": "SV Black Star Promos",
         "marketNumber": "159"
-      }
-    ],
-    "unlisted": [
+      },
       {
         "cardId": "pk-jp_super-electric-breaker-001",
+        "idProduct": 794257,
+        "idExpansion": 5879,
+        "number": "1",
+        "marketNumber": "2",
+        "catalogName": "Exeggcute [Absorb]",
+        "image": "cards/pokemon/SURGING_SPARKS/002.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-002:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794257/794257.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-002",
+        "idProduct": 794258,
+        "idExpansion": 5879,
+        "number": "2",
+        "marketNumber": "3",
+        "catalogName": "Exeggutor [Barrage O'Clock]",
+        "image": "cards/pokemon/SURGING_SPARKS/003.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-003:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794258/794258.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-003",
+        "idProduct": 794259,
+        "idExpansion": 5879,
+        "number": "3",
+        "marketNumber": "4",
+        "catalogName": "Durant ex [Sudden Shearing | Vengeful Crush]",
+        "image": "cards/pokemon/SURGING_SPARKS/004.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-004:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794259/794259.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-004",
+        "idProduct": 794260,
+        "idExpansion": 5879,
+        "number": "4",
+        "marketNumber": "5",
+        "catalogName": "Scatterbug [Call for Family]",
+        "image": "cards/pokemon/SURGING_SPARKS/005.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-005:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794260/794260.jpg",
+          "artDistance": 2,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-005",
+        "idProduct": 794261,
+        "idExpansion": 5879,
+        "number": "5",
+        "marketNumber": "6",
+        "catalogName": "Spewpa [Wander About | Tackle]",
+        "image": "cards/pokemon/SURGING_SPARKS/006.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-006:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794261/794261.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-006",
+        "idProduct": 794262,
+        "idExpansion": 5879,
+        "number": "6",
+        "marketNumber": "7",
+        "catalogName": "Vivillon [Evo-Powder | Cutting Wind]",
+        "image": "cards/pokemon/SURGING_SPARKS/007.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-007:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794262/794262.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-007",
+        "idProduct": 794267,
+        "idExpansion": 5879,
+        "number": "7",
+        "marketNumber": "12",
+        "catalogName": "Capsakid [Headbutt Bounce]",
+        "image": "cards/pokemon/SURGING_SPARKS/012.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-012:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794267/794267.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-008",
+        "idProduct": 794268,
+        "idExpansion": 5879,
+        "number": "8",
+        "marketNumber": "13",
+        "catalogName": "Rellor [Collect | Rollout]",
+        "image": "cards/pokemon/SURGING_SPARKS/013.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-013:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794268/794268.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-009",
+        "idProduct": 794269,
+        "idExpansion": 5879,
+        "number": "9",
+        "marketNumber": "14",
+        "catalogName": "Rabsca [Triple Draw | Counterturn]",
+        "image": "cards/pokemon/SURGING_SPARKS/014.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-014:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794269/794269.jpg",
+          "artDistance": 2,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-010",
+        "idProduct": 794270,
+        "idExpansion": 5879,
+        "number": "10",
+        "marketNumber": "15",
+        "catalogName": "Wo-Chien [Hazardous Greed | Entangling Whip]",
+        "image": "cards/pokemon/SURGING_SPARKS/015.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-015:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794270/794270.jpg",
+          "artDistance": 2,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-011",
+        "idProduct": 794273,
+        "idExpansion": 5879,
+        "number": "11",
+        "marketNumber": "18",
+        "catalogName": "Paldean Tauros [Rear Kick | Spirited Tackle]",
+        "image": "cards/pokemon/SURGING_SPARKS/018.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-018:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794273/794273.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-012",
+        "idProduct": 794276,
+        "idExpansion": 5879,
+        "number": "12",
+        "marketNumber": "21",
+        "catalogName": "Victini [Victory Cheer | Flare]",
+        "image": "cards/pokemon/SURGING_SPARKS/021.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-021:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794276/794276.jpg",
+          "artDistance": 8,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-013",
+        "idProduct": 794279,
+        "idExpansion": 5879,
+        "number": "13",
+        "marketNumber": "24",
+        "catalogName": "Larvesta [Ram | Steady Firebreathing]",
+        "image": "cards/pokemon/SURGING_SPARKS/024.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-024:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794279/794279.jpg",
+          "artDistance": 2,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-014",
+        "idProduct": 794280,
+        "idExpansion": 5879,
+        "number": "14",
+        "marketNumber": "25",
+        "catalogName": "Volcarona [Leech Life | Turbulent Wings]",
+        "image": "cards/pokemon/SURGING_SPARKS/025.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-025:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794280/794280.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-015",
+        "idProduct": 794282,
+        "idExpansion": 5879,
+        "number": "15",
+        "marketNumber": "27",
+        "catalogName": "Sizzlipede [Live Coal | Hook]",
+        "image": "cards/pokemon/SURGING_SPARKS/027.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-027:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794282/794282.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-016",
+        "idProduct": 794283,
+        "idExpansion": 5879,
+        "number": "16",
+        "marketNumber": "28",
+        "catalogName": "Centiskorch [Billowing Heat Wave | Heat Blast]",
+        "image": "cards/pokemon/SURGING_SPARKS/028.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-028:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794283/794283.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-017",
+        "idProduct": 794946,
+        "idExpansion": 5879,
+        "number": "17",
+        "marketNumber": "29",
+        "catalogName": "Fuecoco [Heat Burn]",
+        "image": "cards/pokemon/SURGING_SPARKS/029.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-029:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794946/794946.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-018",
+        "idProduct": 794287,
+        "idExpansion": 5879,
+        "number": "18",
+        "marketNumber": "30",
+        "catalogName": "Crocalor [Heat Breath]",
+        "image": "cards/pokemon/SURGING_SPARKS/030.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-030:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794287/794287.jpg",
+          "artDistance": 2,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-019",
+        "idProduct": 833332,
+        "idExpansion": 5879,
+        "number": "19",
+        "marketNumber": "31",
+        "catalogName": "Skeledirge [Unaware | Torcherto]",
+        "image": "cards/pokemon/SURGING_SPARKS/031.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-031:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/833332/833332.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-020",
+        "idProduct": 794295,
+        "idExpansion": 5879,
+        "number": "20",
+        "marketNumber": "33",
+        "catalogName": "Charcadet [Light Punch | Flamethrower]",
+        "image": "cards/pokemon/SURGING_SPARKS/033.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-033:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794295/794295.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-021",
+        "idProduct": 794297,
+        "idExpansion": 5879,
+        "number": "21",
+        "marketNumber": "34",
+        "catalogName": "Armarouge [Combustion | Crimson Blaster]",
+        "image": "cards/pokemon/SURGING_SPARKS/034.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-034:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794297/794297.jpg",
+          "artDistance": 0,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-022",
+        "idProduct": 794299,
+        "idExpansion": 5879,
+        "number": "22",
+        "marketNumber": "35",
+        "catalogName": "Ceruledge [Cursed Edge | Black Blaze Slash]",
+        "image": "cards/pokemon/SURGING_SPARKS/035.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-035:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794299/794299.jpg",
+          "artDistance": 8,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-023",
+        "idProduct": 794303,
+        "idExpansion": 5879,
+        "number": "23",
+        "marketNumber": "37",
+        "catalogName": "Scovillain ex [Double Type | Spicy Rage]",
+        "image": "cards/pokemon/SURGING_SPARKS/037.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-037:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794303/794303.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-024",
+        "idProduct": 794305,
+        "idExpansion": 5879,
+        "number": "24",
+        "marketNumber": "39",
+        "catalogName": "Paldean Tauros [Upthrusting Horns | Jet Headbutt]",
+        "image": "cards/pokemon/SURGING_SPARKS/039.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-039:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794305/794305.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-025",
+        "idProduct": 794307,
+        "idExpansion": 5879,
+        "number": "25",
+        "marketNumber": "41",
+        "catalogName": "Feebas [Leap Out]",
+        "image": "cards/pokemon/SURGING_SPARKS/041.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-041:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794307/794307.jpg",
+          "artDistance": 8,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-026",
+        "idProduct": 794308,
+        "idExpansion": 5879,
+        "number": "26",
+        "marketNumber": "42",
+        "catalogName": "Milotic ex [Sparkling Scales | Hypno Splash]",
+        "image": "cards/pokemon/SURGING_SPARKS/042.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-042:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794308/794308.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-027",
+        "idProduct": 794309,
+        "idExpansion": 5879,
+        "number": "27",
+        "marketNumber": "43",
+        "catalogName": "Spheal [Powder Snow]",
+        "image": "cards/pokemon/SURGING_SPARKS/043.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-043:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794309/794309.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-028",
+        "idProduct": 794310,
+        "idExpansion": 5879,
+        "number": "28",
+        "marketNumber": "44",
+        "catalogName": "Sealeo [Lunge Out | Ice Ball]",
+        "image": "cards/pokemon/SURGING_SPARKS/044.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-044:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794310/794310.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-029",
+        "idProduct": 794311,
+        "idExpansion": 5879,
+        "number": "29",
+        "marketNumber": "45",
+        "catalogName": "Walrein [Frigid Fangs | Megaton Fall]",
+        "image": "cards/pokemon/SURGING_SPARKS/045.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-045:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794311/794311.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-030",
+        "idProduct": 794312,
+        "idExpansion": 5879,
+        "number": "30",
+        "marketNumber": "46",
+        "catalogName": "Shellos [Sprinkle Water]",
+        "image": "cards/pokemon/SURGING_SPARKS/046.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-046:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794312/794312.jpg",
+          "artDistance": 2,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-031",
+        "idProduct": 794321,
+        "idExpansion": 5879,
+        "number": "31",
+        "marketNumber": "55",
+        "catalogName": "Iron Bundle [Gusting Collision]",
+        "image": "cards/pokemon/SURGING_SPARKS/055.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-055:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794321/794321.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-032",
+        "idProduct": 794322,
+        "idExpansion": 5879,
+        "number": "32",
+        "marketNumber": "56",
+        "catalogName": "Chien-Pao [Snow Sink | Icicle Loop]",
+        "image": "cards/pokemon/SURGING_SPARKS/056.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-056:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794322/794322.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-033",
+        "idProduct": 794329,
+        "idExpansion": 5879,
+        "number": "33",
+        "marketNumber": "57",
+        "catalogName": "Pikachu ex [Resolute Heart | Topaz Bolt]",
+        "image": "cards/pokemon/SURGING_SPARKS/057.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-057:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794329/794329.jpg",
+          "artDistance": 2,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-034",
+        "idProduct": 794332,
+        "idExpansion": 5879,
+        "number": "34",
+        "marketNumber": "58",
+        "catalogName": "Magnemite [Lightning Ball]",
+        "image": "cards/pokemon/SURGING_SPARKS/058.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-058:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794332/794332.jpg",
+          "artDistance": 2,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-035",
+        "idProduct": 794334,
+        "idExpansion": 5879,
+        "number": "35",
+        "marketNumber": "59",
+        "catalogName": "Magneton [Overvolt Discharge | Electric Ball]",
+        "image": "cards/pokemon/SURGING_SPARKS/059.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-059:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794334/794334.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-036",
+        "idProduct": 794336,
+        "idExpansion": 5879,
+        "number": "36",
+        "marketNumber": "60",
+        "catalogName": "Magnezone [Migthy Magnetism | Zap Cannon]",
+        "image": "cards/pokemon/SURGING_SPARKS/060.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-060:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794336/794336.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-037",
+        "idProduct": 794339,
+        "idExpansion": 5879,
+        "number": "37",
+        "marketNumber": "61",
+        "catalogName": "Rotom [Crushing Pulse | Energy Short]",
+        "image": "cards/pokemon/SURGING_SPARKS/061.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-061:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794339/794339.jpg",
+          "artDistance": 0,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-038",
+        "idProduct": 794341,
+        "idExpansion": 5879,
+        "number": "38",
+        "marketNumber": "62",
+        "catalogName": "Blitzle [Add On | Static Shock]",
+        "image": "cards/pokemon/SURGING_SPARKS/062.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-062:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794341/794341.jpg",
+          "artDistance": 10,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-039",
+        "idProduct": 794343,
+        "idExpansion": 5879,
+        "number": "39",
+        "marketNumber": "63",
+        "catalogName": "Zebstrika [Kick | Mach Bolt]",
+        "image": "cards/pokemon/SURGING_SPARKS/063.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-063:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794343/794343.jpg",
+          "artDistance": 8,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-040",
+        "idProduct": 794345,
+        "idExpansion": 5879,
+        "number": "40",
+        "marketNumber": "64",
+        "catalogName": "Stunfisk [Paralyzing Crackle]",
+        "image": "cards/pokemon/SURGING_SPARKS/064.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-064:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794345/794345.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-041",
+        "idProduct": 794346,
+        "idExpansion": 5879,
+        "number": "41",
+        "marketNumber": "65",
+        "catalogName": "Tapu Koko [Summon Lightning | Prize Count]",
+        "image": "cards/pokemon/SURGING_SPARKS/065.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-065:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794346/794346.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-042",
+        "idProduct": 794347,
+        "idExpansion": 5879,
+        "number": "42",
+        "marketNumber": "66",
+        "catalogName": "Wattrel [Aerial Ace]",
+        "image": "cards/pokemon/SURGING_SPARKS/066.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-066:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794347/794347.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-043",
+        "idProduct": 794349,
+        "idExpansion": 5879,
+        "number": "43",
+        "marketNumber": "67",
+        "catalogName": "Kilowattrel [Glide | Storm Bolt]",
+        "image": "cards/pokemon/SURGING_SPARKS/067.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-067:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794349/794349.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-044",
+        "idProduct": 794352,
+        "idExpansion": 5879,
+        "number": "44",
+        "marketNumber": "69",
+        "catalogName": "Miraidon [C.O.D.E.:Protect | Thunder Claws]",
+        "image": "cards/pokemon/SURGING_SPARKS/069.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-069:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794352/794352.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-045",
+        "idProduct": 794359,
+        "idExpansion": 5879,
+        "number": "45",
+        "marketNumber": "70",
+        "catalogName": "Togepi [Pound]",
+        "image": "cards/pokemon/SURGING_SPARKS/070.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-070:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794359/794359.jpg",
+          "artDistance": 2,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-046",
+        "idProduct": 794360,
+        "idExpansion": 5879,
+        "number": "46",
+        "marketNumber": "71",
+        "catalogName": "Togetic [Draining Kiss]",
+        "image": "cards/pokemon/SURGING_SPARKS/071.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-071:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794360/794360.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-047",
+        "idProduct": 833336,
+        "idExpansion": 5879,
+        "number": "47",
+        "marketNumber": "72",
+        "catalogName": "Togekiss [Wonder Kiss | Speed Wing]",
+        "image": "cards/pokemon/SURGING_SPARKS/072.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-072:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/833336/833336.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-048",
+        "idProduct": 794377,
+        "idExpansion": 5879,
+        "number": "48",
+        "marketNumber": "78",
+        "catalogName": "Uxie [Painful Memories]",
+        "image": "cards/pokemon/SURGING_SPARKS/078.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-078:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794377/794377.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-049",
+        "idProduct": 794379,
+        "idExpansion": 5879,
+        "number": "49",
+        "marketNumber": "79",
+        "catalogName": "Mesprit [Full Heart | Guardian Burst]",
+        "image": "cards/pokemon/SURGING_SPARKS/079.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-079:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794379/794379.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-050",
+        "idProduct": 794380,
+        "idExpansion": 5879,
+        "number": "50",
+        "marketNumber": "80",
+        "catalogName": "Azelf [Neurokinesis]",
+        "image": "cards/pokemon/SURGING_SPARKS/080.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-080:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794380/794380.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-051",
+        "idProduct": 794382,
+        "idExpansion": 5879,
+        "number": "51",
+        "marketNumber": "82",
+        "catalogName": "Yamask [Mumble | Petty Grudge]",
+        "image": "cards/pokemon/SURGING_SPARKS/082.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-082:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794382/794382.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-052",
+        "idProduct": 794384,
+        "idExpansion": 5879,
+        "number": "52",
+        "marketNumber": "83",
+        "catalogName": "Cofagrigus [Law of the Underworld | Spooky Shot]",
+        "image": "cards/pokemon/SURGING_SPARKS/083.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-083:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794384/794384.jpg",
+          "artDistance": 0,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-053",
+        "idProduct": 794386,
+        "idExpansion": 5879,
+        "number": "53",
+        "marketNumber": "84",
+        "catalogName": "Espurr [See Through | Psyshot]",
+        "image": "cards/pokemon/SURGING_SPARKS/084.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-084:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794386/794386.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-054",
+        "idProduct": 794388,
+        "idExpansion": 5879,
+        "number": "54",
+        "marketNumber": "85",
+        "catalogName": "Meowstic [Beckoning Tail | Psyshot]",
+        "image": "cards/pokemon/SURGING_SPARKS/085.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-085:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794388/794388.jpg",
+          "artDistance": 10,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-055",
+        "idProduct": 794393,
+        "idExpansion": 5879,
+        "number": "55",
+        "marketNumber": "87",
+        "catalogName": "Dedenne [Electromagnetic Sonar | Gnaw]",
+        "image": "cards/pokemon/SURGING_SPARKS/087.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-087:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794393/794393.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-056",
+        "idProduct": 794399,
+        "idExpansion": 5879,
+        "number": "56",
+        "marketNumber": "90",
+        "catalogName": "Sandygast [Sand Spray]",
+        "image": "cards/pokemon/SURGING_SPARKS/090.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-090:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794399/794399.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-057",
+        "idProduct": 794400,
+        "idExpansion": 5879,
+        "number": "57",
+        "marketNumber": "91",
+        "catalogName": "Palossand ex [Sand Tomb | Barite Jail]",
+        "image": "cards/pokemon/SURGING_SPARKS/091.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-091:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794400/794400.jpg",
+          "artDistance": 2,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-058",
+        "idProduct": 794402,
+        "idExpansion": 5879,
+        "number": "58",
+        "marketNumber": "93",
+        "catalogName": "Indeedee [Obliging Heal | Super Psy Bolt]",
+        "image": "cards/pokemon/SURGING_SPARKS/093.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-093:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794402/794402.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-059",
+        "idProduct": 794407,
+        "idExpansion": 5879,
+        "number": "59",
+        "marketNumber": "96",
+        "catalogName": "Flutter Mane [Perplexing Transfer | Moonblast]",
+        "image": "cards/pokemon/SURGING_SPARKS/096.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-096:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794407/794407.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-060",
+        "idProduct": 794412,
+        "idExpansion": 5879,
+        "number": "60",
+        "marketNumber": "98",
+        "catalogName": "Mankey [Dual Chop]",
+        "image": "cards/pokemon/SURGING_SPARKS/098.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-098:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794412/794412.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-061",
+        "idProduct": 794414,
+        "idExpansion": 5879,
+        "number": "61",
+        "marketNumber": "99",
+        "catalogName": "Primeape [Sweep the Leg | Mega Punch]",
+        "image": "cards/pokemon/SURGING_SPARKS/099.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-099:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794414/794414.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-062",
+        "idProduct": 794416,
+        "idExpansion": 5879,
+        "number": "62",
+        "marketNumber": "100",
+        "catalogName": "Annihilape [Tantrum | Destined Fight]",
+        "image": "cards/pokemon/SURGING_SPARKS/100.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-100:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794416/794416.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-063",
+        "idProduct": 794418,
+        "idExpansion": 5879,
+        "number": "63",
+        "marketNumber": "101",
+        "catalogName": "Paldean Tauros [Smash Kick | Blocking Stomp]",
+        "image": "cards/pokemon/SURGING_SPARKS/101.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-101:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794418/794418.jpg",
+          "artDistance": 10,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-064",
+        "idProduct": 794421,
+        "idExpansion": 5879,
+        "number": "64",
+        "marketNumber": "102",
+        "catalogName": "Phanpy [Headbutt]",
+        "image": "cards/pokemon/SURGING_SPARKS/102.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-102:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794421/794421.jpg",
+          "artDistance": 8,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-065",
+        "idProduct": 794423,
+        "idExpansion": 5879,
+        "number": "65",
+        "marketNumber": "103",
+        "catalogName": "Donphan [Knock Flat | Guarded Rolling]",
+        "image": "cards/pokemon/SURGING_SPARKS/103.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-103:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794423/794423.jpg",
+          "artDistance": 8,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-066",
+        "idProduct": 794433,
+        "idExpansion": 5879,
+        "number": "66",
+        "marketNumber": "107",
+        "catalogName": "Gastrodon [Sticky Bind | Mud Shot]",
+        "image": "cards/pokemon/SURGING_SPARKS/107.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-107:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794433/794433.jpg",
+          "artDistance": 2,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-067",
+        "idProduct": 794449,
+        "idExpansion": 5879,
+        "number": "67",
+        "marketNumber": "114",
+        "catalogName": "Glimmet [Rock Hurl]",
+        "image": "cards/pokemon/SURGING_SPARKS/114.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-114:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794449/794449.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-068",
+        "idProduct": 794452,
+        "idExpansion": 5879,
+        "number": "68",
+        "marketNumber": "115",
+        "catalogName": "Glimmora [Corrosive Shards | Rock Throw]",
+        "image": "cards/pokemon/SURGING_SPARKS/115.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-115:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794452/794452.jpg",
+          "artDistance": 2,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-069",
+        "idProduct": 794455,
+        "idExpansion": 5879,
+        "number": "69",
+        "marketNumber": "116",
+        "catalogName": "Koraidon [Unrelenting Onslaught | Hammer In]",
+        "image": "cards/pokemon/SURGING_SPARKS/116.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-116:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794455/794455.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-070",
+        "idProduct": 794457,
+        "idExpansion": 5879,
+        "number": "70",
+        "marketNumber": "117",
+        "catalogName": "Deino [Stomp Off | Bite]",
+        "image": "cards/pokemon/SURGING_SPARKS/117.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-117:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794457/794457.jpg",
+          "artDistance": 2,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-071",
+        "idProduct": 794459,
+        "idExpansion": 5879,
+        "number": "71",
+        "marketNumber": "118",
+        "catalogName": "Zweilous [Stomp Off | Darkness Fang]",
+        "image": "cards/pokemon/SURGING_SPARKS/118.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-118:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794459/794459.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-072",
+        "idProduct": 794461,
+        "idExpansion": 5879,
+        "number": "72",
+        "marketNumber": "119",
+        "catalogName": "Hydreigon ex [Crashing Headbutt | Obsidian]",
+        "image": "cards/pokemon/SURGING_SPARKS/119.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-119:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794461/794461.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-073",
+        "idProduct": 794463,
+        "idExpansion": 5879,
+        "number": "73",
+        "marketNumber": "120",
+        "catalogName": "Shroodle [Spray Fluid]",
+        "image": "cards/pokemon/SURGING_SPARKS/120.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-120:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794463/794463.jpg",
+          "artDistance": 2,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-074",
+        "idProduct": 794465,
+        "idExpansion": 5879,
+        "number": "74",
+        "marketNumber": "121",
+        "catalogName": "Grafaiai [Mischievous Paint | Energized Graffiti]",
+        "image": "cards/pokemon/SURGING_SPARKS/121.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-121:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794465/794465.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-075",
+        "idProduct": 770952,
+        "idExpansion": 5241,
+        "number": "75",
+        "marketNumber": "149",
+        "catalogName": "Pecharunt [Toxic Subjugation | Poison Chain]",
+        "image": "cards/pokemon/SV_BLACK_STAR_PROMOS/149.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles/SV-Black-Star-Promos/Pecharunt-SVP149",
+        "sourceName": "SV Black Star Promos"
       },
       {
         "cardId": "pk-jp_super-electric-breaker-076",
+        "idProduct": 794495,
+        "idExpansion": 5879,
+        "number": "76",
+        "marketNumber": "122",
+        "catalogName": "Alolan Diglett [Surprise Attack]",
+        "image": "cards/pokemon/SURGING_SPARKS/122.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-122:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794495/794495.jpg",
+          "artDistance": 2,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-077",
+        "idProduct": 794496,
+        "idExpansion": 5879,
+        "number": "77",
+        "marketNumber": "123",
+        "catalogName": "Alolan Dugtrio [Trio-Cheehoo]",
+        "image": "cards/pokemon/SURGING_SPARKS/123.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-123:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794496/794496.jpg",
+          "artDistance": 8,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-078",
+        "idProduct": 794499,
+        "idExpansion": 5879,
+        "number": "78",
+        "marketNumber": "126",
+        "catalogName": "Bronzor [Shield Attack]",
+        "image": "cards/pokemon/SURGING_SPARKS/126.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-126:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794499/794499.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-079",
+        "idProduct": 794500,
+        "idExpansion": 5879,
+        "number": "79",
+        "marketNumber": "127",
+        "catalogName": "Bronzong [Spinning Attack | Double Impact]",
+        "image": "cards/pokemon/SURGING_SPARKS/127.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-127:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794500/794500.jpg",
+          "artDistance": 8,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-080",
+        "idProduct": 794514,
+        "idExpansion": 5879,
+        "number": "80",
+        "marketNumber": "141",
+        "catalogName": "Eternatus [Dyna-Blast | World Ender]",
+        "image": "cards/pokemon/SURGING_SPARKS/141.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-141:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794514/794514.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-081",
+        "idProduct": 794515,
+        "idExpansion": 5879,
+        "number": "81",
+        "marketNumber": "142",
+        "catalogName": "Tatsugiri ex [Surprise Pump | Cinnabar Lure]",
+        "image": "cards/pokemon/SURGING_SPARKS/142.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-142:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794515/794515.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-082",
+        "idProduct": 794518,
+        "idExpansion": 5879,
+        "number": "82",
+        "marketNumber": "145",
+        "catalogName": "Slakoth [Take It Easy]",
+        "image": "cards/pokemon/SURGING_SPARKS/145.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-145:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794518/794518.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-083",
+        "idProduct": 794519,
+        "idExpansion": 5879,
+        "number": "83",
+        "marketNumber": "146",
+        "catalogName": "Vigoroth [Slashing Claw]",
+        "image": "cards/pokemon/SURGING_SPARKS/146.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-146:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794519/794519.jpg",
+          "artDistance": 8,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-084",
+        "idProduct": 794520,
+        "idExpansion": 5879,
+        "number": "84",
+        "marketNumber": "147",
+        "catalogName": "Slaking ex [Born to Slack | Great Swing]",
+        "image": "cards/pokemon/SURGING_SPARKS/147.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-147:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794520/794520.jpg",
+          "artDistance": 8,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-085",
+        "idProduct": 794522,
+        "idExpansion": 5879,
+        "number": "85",
+        "marketNumber": "149",
+        "catalogName": "Zangoose [Fury Cutter]",
+        "image": "cards/pokemon/SURGING_SPARKS/149.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-149:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794522/794522.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-086",
+        "idProduct": 794523,
+        "idExpansion": 5879,
+        "number": "86",
+        "marketNumber": "150",
+        "catalogName": "Kecleon [Expert Hider | Lick Whip]",
+        "image": "cards/pokemon/SURGING_SPARKS/150.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-150:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794523/794523.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-087",
+        "idProduct": 794524,
+        "idExpansion": 5879,
+        "number": "87",
+        "marketNumber": "151",
+        "catalogName": "Bouffalant [Ready to Ram | Smashing Headbutt]",
+        "image": "cards/pokemon/SURGING_SPARKS/151.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-151:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794524/794524.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-088",
+        "idProduct": 794527,
+        "idExpansion": 5879,
+        "number": "88",
+        "marketNumber": "154",
+        "catalogName": "Helioptile [Tiny Bolt | Reckless Charge]",
+        "image": "cards/pokemon/SURGING_SPARKS/154.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-154:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794527/794527.jpg",
+          "artDistance": 2,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-089",
+        "idProduct": 794528,
+        "idExpansion": 5879,
+        "number": "89",
+        "marketNumber": "155",
+        "catalogName": "Heliolisk [Parabolic Charge | Electroslug]",
+        "image": "cards/pokemon/SURGING_SPARKS/155.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-155:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794528/794528.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-090",
+        "idProduct": 794529,
+        "idExpansion": 5879,
+        "number": "90",
+        "marketNumber": "156",
+        "catalogName": "Oranguru [Now You're in My Power | Smack]",
+        "image": "cards/pokemon/SURGING_SPARKS/156.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-156:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794529/794529.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-091",
+        "idProduct": 794530,
+        "idExpansion": 5879,
+        "number": "91",
+        "marketNumber": "157",
+        "catalogName": "Tandemaus [Play Rough]",
+        "image": "cards/pokemon/SURGING_SPARKS/157.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-157:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794530/794530.jpg",
+          "artDistance": 8,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-092",
+        "idProduct": 794531,
+        "idExpansion": 5879,
+        "number": "92",
+        "marketNumber": "158",
+        "catalogName": "Maushold [Familial March | Incessant Incisors]",
+        "image": "cards/pokemon/SURGING_SPARKS/158.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-158:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794531/794531.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-093",
+        "idProduct": 794948,
+        "idExpansion": 5879,
+        "number": "93",
+        "marketNumber": "161",
+        "catalogName": "Terapagos [Prism Charge | Hard Tackle]",
+        "image": "cards/pokemon/SURGING_SPARKS/161.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-161:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794948/794948.jpg",
+          "artDistance": 10,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-094",
+        "idProduct": 794544,
+        "idExpansion": 5879,
+        "number": "94",
+        "marketNumber": "171",
+        "catalogName": "Deduction Kit",
+        "image": "cards/pokemon/SURGING_SPARKS/171.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-171:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794544/794544.jpg",
+          "artDistance": 10,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-095",
+        "idProduct": 794559,
+        "idExpansion": 5879,
+        "number": "95",
+        "marketNumber": "186",
+        "catalogName": "Scramble Switch",
+        "image": "cards/pokemon/SURGING_SPARKS/186.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-186:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794559/794559.jpg",
+          "artDistance": 8,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-096",
+        "idProduct": 794539,
+        "idExpansion": 5879,
+        "number": "96",
+        "marketNumber": "166",
+        "catalogName": "Chill Teaser Toy",
+        "image": "cards/pokemon/SURGING_SPARKS/166.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-166:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794539/794539.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-097",
+        "idProduct": 794556,
+        "idExpansion": 5879,
+        "number": "97",
+        "marketNumber": "183",
+        "catalogName": "Miracle Headset",
+        "image": "cards/pokemon/SURGING_SPARKS/183.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-183:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794556/794556.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-098",
+        "idProduct": 794535,
+        "idExpansion": 5879,
+        "number": "98",
+        "marketNumber": "162",
+        "catalogName": "Amulet of Hope",
+        "image": "cards/pokemon/SURGING_SPARKS/162.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-162:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794535/794535.jpg",
+          "artDistance": 2,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-099",
+        "idProduct": 794541,
+        "idExpansion": 5879,
+        "number": "99",
+        "marketNumber": "168",
+        "catalogName": "Colbur Berry",
+        "image": "cards/pokemon/SURGING_SPARKS/168.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-168:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794541/794541.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-100",
+        "idProduct": 794536,
+        "idExpansion": 5879,
+        "number": "100",
+        "marketNumber": "163",
+        "catalogName": "Babiri Berry",
+        "image": "cards/pokemon/SURGING_SPARKS/163.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-163:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794536/794536.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-101",
+        "idProduct": 794561,
+        "idExpansion": 5879,
+        "number": "101",
+        "marketNumber": "188",
+        "catalogName": "Technical Machine: Fluorite",
+        "image": "cards/pokemon/SURGING_SPARKS/188.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-188:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794561/794561.jpg",
+          "artDistance": 2,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-102",
+        "idProduct": 794543,
+        "idExpansion": 5879,
+        "number": "102",
+        "marketNumber": "170",
+        "catalogName": "Cyrano",
+        "image": "cards/pokemon/SURGING_SPARKS/170.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-170:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794543/794543.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-103",
+        "idProduct": 794540,
+        "idExpansion": 5879,
+        "number": "103",
+        "marketNumber": "167",
+        "catalogName": "Clemont's Quick Wit",
+        "image": "cards/pokemon/SURGING_SPARKS/167.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-167:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794540/794540.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-104",
+        "idProduct": 794551,
+        "idExpansion": 5879,
+        "number": "104",
+        "marketNumber": "178",
+        "catalogName": "Jasmine's Gaze",
+        "image": "cards/pokemon/SURGING_SPARKS/178.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-178:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794551/794551.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-105",
+        "idProduct": 794553,
+        "idExpansion": 5879,
+        "number": "105",
+        "marketNumber": "180",
+        "catalogName": "Lively Stadium",
+        "image": "cards/pokemon/SURGING_SPARKS/180.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-180:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794553/794553.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-106",
+        "idProduct": 794550,
+        "idExpansion": 5879,
+        "number": "106",
+        "marketNumber": "177",
+        "catalogName": "Gravity Mountain",
+        "image": "cards/pokemon/SURGING_SPARKS/177.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-177:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794550/794550.jpg",
+          "artDistance": 2,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-107",
+        "idProduct": 794566,
+        "idExpansion": 5879,
+        "number": "107",
+        "marketNumber": "193",
+        "catalogName": "Vivillon [Evo-Powder | Cutting Wind]",
+        "image": "cards/pokemon/SURGING_SPARKS/193.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-193:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794566/794566.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-108",
+        "idProduct": 794569,
+        "idExpansion": 5879,
+        "number": "108",
+        "marketNumber": "196",
+        "catalogName": "Larvesta [Ram | Steady Firebreathing]",
+        "image": "cards/pokemon/SURGING_SPARKS/196.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-196:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794569/794569.jpg",
+          "artDistance": 2,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-109",
+        "idProduct": 794570,
+        "idExpansion": 5879,
+        "number": "109",
+        "marketNumber": "197",
+        "catalogName": "Ceruledge [Cursed Edge | Black Blaze Slash]",
+        "image": "cards/pokemon/SURGING_SPARKS/197.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-197:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794570/794570.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-110",
+        "idProduct": 794571,
+        "idExpansion": 5879,
+        "number": "110",
+        "marketNumber": "198",
+        "catalogName": "Feebas [Leap Out]",
+        "image": "cards/pokemon/SURGING_SPARKS/198.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-198:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794571/794571.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-111",
+        "idProduct": 794572,
+        "idExpansion": 5879,
+        "number": "111",
+        "marketNumber": "199",
+        "catalogName": "Spheal [Powder Snow]",
+        "image": "cards/pokemon/SURGING_SPARKS/199.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-199:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794572/794572.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-113",
+        "idProduct": 794575,
+        "idExpansion": 5879,
+        "number": "113",
+        "marketNumber": "202",
+        "catalogName": "Stunfisk [Paralyzing Crackle]",
+        "image": "cards/pokemon/SURGING_SPARKS/202.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-202:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794575/794575.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-114",
+        "idProduct": 794577,
+        "idExpansion": 5879,
+        "number": "114",
+        "marketNumber": "204",
+        "catalogName": "Mesprit [Full Heart | Guardian Burst]",
+        "image": "cards/pokemon/SURGING_SPARKS/204.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-204:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794577/794577.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-115",
+        "idProduct": 794578,
+        "idExpansion": 5879,
+        "number": "115",
+        "marketNumber": "205",
+        "catalogName": "Phanpy [Headbutt]",
+        "image": "cards/pokemon/SURGING_SPARKS/205.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-205:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794578/794578.jpg",
+          "artDistance": 2,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-116",
+        "idProduct": 794581,
+        "idExpansion": 5879,
+        "number": "116",
+        "marketNumber": "208",
+        "catalogName": "Alolan Dugtrio [Trio-Cheehoo]",
+        "image": "cards/pokemon/SURGING_SPARKS/208.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-208:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794581/794581.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-117",
+        "idProduct": 794585,
+        "idExpansion": 5879,
+        "number": "117",
+        "marketNumber": "212",
+        "catalogName": "Slakoth [Take It Easy]",
+        "image": "cards/pokemon/SURGING_SPARKS/212.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-212:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794585/794585.jpg",
+          "artDistance": 2,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-118",
+        "idProduct": 794586,
+        "idExpansion": 5879,
+        "number": "118",
+        "marketNumber": "213",
+        "catalogName": "Kecleon [Expert Hider | Lick Whip]",
+        "image": "cards/pokemon/SURGING_SPARKS/213.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-213:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794586/794586.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-119",
+        "idProduct": 794588,
+        "idExpansion": 5879,
+        "number": "119",
+        "marketNumber": "215",
+        "catalogName": "Durant ex [Sudden Shearing | Vengeful Crush]",
+        "image": "cards/pokemon/SURGING_SPARKS/215.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-215:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794588/794588.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-120",
+        "idProduct": 794589,
+        "idExpansion": 5879,
+        "number": "120",
+        "marketNumber": "216",
+        "catalogName": "Scovillain ex [Double Type | Spicy Rage]",
+        "image": "cards/pokemon/SURGING_SPARKS/216.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-216:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794589/794589.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-121",
+        "idProduct": 794590,
+        "idExpansion": 5879,
+        "number": "121",
+        "marketNumber": "217",
+        "catalogName": "Milotic ex [Sparkling Scales | Hypno Splash]",
+        "image": "cards/pokemon/SURGING_SPARKS/217.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-217:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794590/794590.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-122",
+        "idProduct": 794592,
+        "idExpansion": 5879,
+        "number": "122",
+        "marketNumber": "219",
+        "catalogName": "Pikachu ex [Resolute Heart | Topaz Bolt]",
+        "image": "cards/pokemon/SURGING_SPARKS/219.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-219:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794592/794592.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-123",
+        "idProduct": 794594,
+        "idExpansion": 5879,
+        "number": "123",
+        "marketNumber": "221",
+        "catalogName": "Palossand ex [Sand Tomb | Barite Jail]",
+        "image": "cards/pokemon/SURGING_SPARKS/221.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-221:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794594/794594.jpg",
+          "artDistance": 8,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-124",
+        "idProduct": 794596,
+        "idExpansion": 5879,
+        "number": "124",
+        "marketNumber": "223",
+        "catalogName": "Hydreigon ex [Crashing Headbutt | Obsidian]",
+        "image": "cards/pokemon/SURGING_SPARKS/223.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-223:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794596/794596.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-125",
+        "idProduct": 794599,
+        "idExpansion": 5879,
+        "number": "125",
+        "marketNumber": "226",
+        "catalogName": "Tatsugiri ex [Surprise Pump | Cinnabar Lure]",
+        "image": "cards/pokemon/SURGING_SPARKS/226.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-226:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794599/794599.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-126",
+        "idProduct": 794600,
+        "idExpansion": 5879,
+        "number": "126",
+        "marketNumber": "227",
+        "catalogName": "Slaking ex [Born to Slack | Great Swing]",
+        "image": "cards/pokemon/SURGING_SPARKS/227.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-227:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794600/794600.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-127",
+        "idProduct": 794603,
+        "idExpansion": 5879,
+        "number": "127",
+        "marketNumber": "230",
+        "catalogName": "Cyrano",
+        "image": "cards/pokemon/SURGING_SPARKS/230.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-230:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794603/794603.jpg",
+          "artDistance": 8,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-128",
+        "idProduct": 794602,
+        "idExpansion": 5879,
+        "number": "128",
+        "marketNumber": "229",
+        "catalogName": "Clemont's Quick Wit",
+        "image": "cards/pokemon/SURGING_SPARKS/229.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-229:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794602/794602.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-129",
+        "idProduct": 794606,
+        "idExpansion": 5879,
+        "number": "129",
+        "marketNumber": "233",
+        "catalogName": "Jasmine's Gaze",
+        "image": "cards/pokemon/SURGING_SPARKS/233.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-233:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794606/794606.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-130",
+        "idProduct": 794609,
+        "idExpansion": 5879,
+        "number": "130",
+        "marketNumber": "236",
+        "catalogName": "Durant ex [Sudden Shearing | Vengeful Crush]",
+        "image": "cards/pokemon/SURGING_SPARKS/236.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-236:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794609/794609.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-131",
+        "idProduct": 794610,
+        "idExpansion": 5879,
+        "number": "131",
+        "marketNumber": "237",
+        "catalogName": "Milotic ex [Sparkling Scales | Hypno Splash]",
+        "image": "cards/pokemon/SURGING_SPARKS/237.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-237:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794610/794610.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-132",
+        "idProduct": 794611,
+        "idExpansion": 5879,
+        "number": "132",
+        "marketNumber": "238",
+        "catalogName": "Pikachu ex [Resolute Heart | Topaz Bolt]",
+        "image": "cards/pokemon/SURGING_SPARKS/238.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-238:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794611/794611.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-133",
+        "idProduct": 794613,
+        "idExpansion": 5879,
+        "number": "133",
+        "marketNumber": "240",
+        "catalogName": "Hydreigon ex [Crashing Headbutt | Obsidian]",
+        "image": "cards/pokemon/SURGING_SPARKS/240.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-240:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794613/794613.jpg",
+          "artDistance": 2,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-134",
+        "idProduct": 794616,
+        "idExpansion": 5879,
+        "number": "134",
+        "marketNumber": "243",
+        "catalogName": "Clemont's Quick Wit",
+        "image": "cards/pokemon/SURGING_SPARKS/243.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-243:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794616/794616.jpg",
+          "artDistance": 10,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-135",
+        "idProduct": 794618,
+        "idExpansion": 5879,
+        "number": "135",
+        "marketNumber": "245",
+        "catalogName": "Jasmine's Gaze",
+        "image": "cards/pokemon/SURGING_SPARKS/245.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-245:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794618/794618.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-136",
+        "idProduct": 794621,
+        "idExpansion": 5879,
+        "number": "136",
+        "marketNumber": "247",
+        "catalogName": "Pikachu ex [Resolute Heart | Topaz Bolt]",
+        "image": "cards/pokemon/SURGING_SPARKS/247.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-247:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794621/794621.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-137",
+        "idProduct": 794624,
+        "idExpansion": 5879,
+        "number": "137",
+        "marketNumber": "251",
+        "catalogName": "Night Stretcher",
+        "image": "cards/pokemon/SURGING_SPARKS/251.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-251:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794624/794624.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       },
       {
         "cardId": "pk-jp_super-electric-breaker-138",
+        "idProduct": 794623,
+        "idExpansion": 5879,
+        "number": "138",
+        "marketNumber": "250",
+        "catalogName": "Gravity Mountain",
+        "image": "cards/pokemon/SURGING_SPARKS/250.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Edizione inglese da identificare separatamente dalla stampa giapponese."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "sourceName": "Surging Sparks",
+        "sameScanAs": "cc_surging-sparks:pk-cc_surging-sparks-250:en",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794623/794623.jpg",
+          "artDistance": 10,
+          "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
+        }
       }
     ],
+    "unlisted": [],
     "japaneseSources": [
       {
         "idExpansion": 5901,

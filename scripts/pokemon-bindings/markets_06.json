@@ -3345,86 +3345,145 @@
           "artDistance": 24,
           "comparison": "Confronto visivo degli originali CM e locali: stessa illustrazione, numero giapponese stampato e rarità/finitura SR, HR, AR, SAR o promo. Distinte le altre illustrazioni e numerazioni omonime; non usati i soli punteggi per le reverse holo o le energie con finitura diversa."
         }
-      }
-    ],
-    "unlisted": [
-      {
-        "cardId": "pk-jp_fusion-arts-101",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          575561,
-          576179
-        ]
-      },
-      {
-        "cardId": "pk-jp_fusion-arts-104",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          575589,
-          576182
-        ]
-      },
-      {
-        "cardId": "pk-jp_fusion-arts-105",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          575594,
-          576183,
-          576184
-        ]
-      },
-      {
-        "cardId": "pk-jp_fusion-arts-108",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          575624,
-          576186,
-          576187
-        ]
-      },
-      {
-        "cardId": "pk-jp_fusion-arts-115",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          575653,
-          576193,
-          576202
-        ]
-      },
-      {
-        "cardId": "pk-jp_fusion-arts-116",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          575570,
-          576194
-        ]
       },
       {
         "cardId": "pk-jp_fusion-arts-117",
+        "idProduct": 576195,
+        "idExpansion": 4360,
+        "number": "117",
+        "catalogName": "Boltund VMAX [Bolt Storm | Max Bolt]",
+        "image": "cards/pokemon/FUSION_ARTS_JP/117_JAP.webp",
+        "printing": "product",
         "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          575590,
-          576195
-        ]
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4360",
+        "sourceName": "Fusion Arts",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s8/576195/576195.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        },
+        "sameScanAs": "cc_fusion-strike:pk-cc_fusion-strike-267:ja"
+      },
+      {
+        "cardId": "pk-jp_fusion-arts-108",
+        "idProduct": 576186,
+        "idExpansion": 4360,
+        "number": "108",
+        "catalogName": "Genesect V [Fusion Strike System | Techno Blast]",
+        "image": "cards/pokemon/FUSION_ARTS_JP/108_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4360",
+        "sourceName": "Fusion Arts",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s8/576186/576186.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        },
+        "sameScanAs": "cc_fusion-strike:pk-cc_fusion-strike-254:ja"
+      },
+      {
+        "cardId": "pk-jp_fusion-arts-115",
+        "idProduct": 576193,
+        "idExpansion": 4360,
+        "number": "115",
+        "catalogName": "Chili & Cilan & Cress",
+        "image": "cards/pokemon/FUSION_ARTS_JP/115_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4360",
+        "sourceName": "Fusion Arts",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s8/576193/576193.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        },
+        "sameScanAs": "cc_fusion-strike:pk-cc_fusion-strike-258:ja"
+      },
+      {
+        "cardId": "pk-jp_fusion-arts-116",
+        "idProduct": 576194,
+        "idExpansion": 4360,
+        "number": "116",
+        "catalogName": "Chandelure VMAX [Cursed Shimmer | Max Poltergeist]",
+        "image": "cards/pokemon/FUSION_ARTS_JP/116_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4360",
+        "sourceName": "Fusion Arts",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s8/576194/576194.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        },
+        "sameScanAs": "cc_fusion-strike:pk-cc_fusion-strike-265:ja"
       },
       {
         "cardId": "pk-jp_fusion-arts-118",
+        "idProduct": 576196,
+        "idExpansion": 4360,
+        "number": "118",
+        "catalogName": "Mew VMAX [Cross Fusion Strike | Max Miracle]",
+        "image": "cards/pokemon/FUSION_ARTS_JP/118_JAP.webp",
+        "printing": "product",
         "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          575595,
-          576196,
-          576197
-        ]
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4360",
+        "sourceName": "Fusion Arts",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s8/576196/576196.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        },
+        "sameScanAs": "cc_fusion-strike:pk-cc_fusion-strike-268:ja"
+      },
+      {
+        "cardId": "pk-jp_fusion-arts-104",
+        "idProduct": 576182,
+        "idExpansion": 4360,
+        "number": "104",
+        "catalogName": "Boltund V [Smash Turn | Electrobullet]",
+        "image": "cards/pokemon/FUSION_ARTS_JP/104_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4360",
+        "sourceName": "Fusion Arts",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s8/576182/576182.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        },
+        "sameScanAs": "cc_fusion-strike:pk-cc_fusion-strike-249:ja"
+      },
+      {
+        "cardId": "pk-jp_fusion-arts-101",
+        "idProduct": 576179,
+        "idExpansion": 4360,
+        "number": "101",
+        "catalogName": "Tsareena V [Queen's Orders]",
+        "image": "cards/pokemon/FUSION_ARTS_JP/101_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4360",
+        "sourceName": "Fusion Arts",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s8/576179/576179.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        },
+        "sameScanAs": "cc_fusion-strike:pk-cc_fusion-strike-246:ja"
+      },
+      {
+        "cardId": "pk-jp_fusion-arts-105",
+        "idProduct": 576183,
+        "idExpansion": 4360,
+        "number": "105",
+        "catalogName": "Mew V [Energy Mix | Psychic Leap]",
+        "image": "cards/pokemon/FUSION_ARTS_JP/105_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4360",
+        "sourceName": "Fusion Arts",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s8/576183/576183.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        },
+        "sameScanAs": "cc_fusion-strike:pk-cc_fusion-strike-250:ja"
       }
     ],
+    "unlisted": [],
     "japaneseSources": [
       {
         "idExpansion": 4360,
@@ -6523,40 +6582,60 @@
           "artDistance": 16,
           "comparison": "Confronto visivo degli originali CM e locali: stessa illustrazione, numero giapponese stampato e rarità/finitura SR, HR, AR, SAR o promo. Distinte le altre illustrazioni e numerazioni omonime; non usati i soli punteggi per le reverse holo o le energie con finitura diversa."
         }
-      }
-    ],
-    "unlisted": [
-      {
-        "cardId": "pk-jp_incandescent-arcana-086",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          673003,
-          673403,
-          673409
-        ]
-      },
-      {
-        "cardId": "pk-jp_incandescent-arcana-089",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          673062,
-          673398,
-          673406
-        ]
       },
       {
         "cardId": "pk-jp_incandescent-arcana-090",
+        "idProduct": 673407,
+        "idExpansion": 5127,
+        "number": "90",
+        "catalogName": "Furisode Girl",
+        "image": "cards/pokemon/INCANDESCENT_ARCANA_JP/090_JAP.webp",
+        "printing": "product",
         "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          673063,
-          673399,
-          673407
-        ]
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5127",
+        "sourceName": "Incandescent Arcana",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s11a/673407/673407.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        },
+        "sameScanAs": "cc_silver-tempest:pk-cc_silver-tempest-205:ja"
+      },
+      {
+        "cardId": "pk-jp_incandescent-arcana-089",
+        "idProduct": 673406,
+        "idExpansion": 5127,
+        "number": "89",
+        "catalogName": "Serena",
+        "image": "cards/pokemon/INCANDESCENT_ARCANA_JP/089_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5127",
+        "sourceName": "Incandescent Arcana",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s11a/673406/673406.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        },
+        "sameScanAs": "cc_silver-tempest:pk-cc_silver-tempest-207:ja"
+      },
+      {
+        "cardId": "pk-jp_incandescent-arcana-086",
+        "idProduct": 673403,
+        "idExpansion": 5127,
+        "number": "86",
+        "catalogName": "Serperior VSTAR [Regal Blender | Star Winder]",
+        "image": "cards/pokemon/INCANDESCENT_ARCANA_JP/086_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5127",
+        "sourceName": "Incandescent Arcana",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s11a/673403/673403.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        },
+        "sameScanAs": "cc_silver-tempest:pk-cc_silver-tempest-196:ja"
       }
     ],
+    "unlisted": [],
     "japaneseSources": [
       {
         "idExpansion": 5127,
@@ -8621,29 +8700,43 @@
           "artDistance": 14,
           "comparison": "Confronto visivo degli originali CM e locali: stessa illustrazione, numero giapponese stampato e rarità/finitura SR, HR, AR, SAR o promo. Distinte le altre illustrazioni e numerazioni omonime; non usati i soli punteggi per le reverse holo o le energie con finitura diversa."
         }
-      }
-    ],
-    "unlisted": [
+      },
       {
         "cardId": "pk-jp_infinity-zone-112",
+        "idProduct": 481659,
+        "idExpansion": 3274,
+        "number": "112",
+        "catalogName": "Eternatus VMAX [Eternal Zone | Dread End]",
+        "image": "cards/pokemon/INFINITY_ZONE_JP/112_JAP.webp",
+        "printing": "product",
         "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          481424,
-          481659
-        ]
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3274",
+        "sourceName": "Infinity Zone",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s3/481659/481659.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        },
+        "sameScanAs": "cc_darkness-ablaze:pk-cc_darkness-ablaze-192:ja"
       },
       {
         "cardId": "pk-jp_infinity-zone-116",
+        "idProduct": 481679,
+        "idExpansion": 3274,
+        "number": "116",
+        "catalogName": "Rose",
+        "image": "cards/pokemon/INFINITY_ZONE_JP/116_JAP.webp",
+        "printing": "product",
         "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          481579,
-          481649,
-          481679
-        ]
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3274",
+        "sourceName": "Infinity Zone",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s3/481679/481679.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        },
+        "sameScanAs": "cc_darkness-ablaze:pk-cc_darkness-ablaze-196:ja"
       }
     ],
+    "unlisted": [],
     "japaneseSources": [
       {
         "idExpansion": 3274,
@@ -10342,6 +10435,57 @@
           "artDistance": 16,
           "comparison": "Confronto visivo degli originali CM e locali: stessa illustrazione, numero giapponese stampato e rarità/finitura SR, HR, AR, SAR o promo. Distinte le altre illustrazioni e numerazioni omonime; non usati i soli punteggi per le reverse holo o le energie con finitura diversa."
         }
+      },
+      {
+        "cardId": "pk-jp_jet-black-spirit-090",
+        "idProduct": 560990,
+        "idExpansion": 4172,
+        "number": "90",
+        "catalogName": "Peonia",
+        "image": "cards/pokemon/JET_BLACK_SPIRIT_JP/090_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4172",
+        "sourceName": "Jet Black Spirit",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s6k/560990/560990.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        },
+        "sameScanAs": "cc_chilling-reign:pk-cc_chilling-reign-219:ja"
+      },
+      {
+        "cardId": "pk-jp_jet-black-spirit-084",
+        "idProduct": 560985,
+        "idExpansion": 4172,
+        "number": "84",
+        "catalogName": "Celebi VMAX [Curative Forest | Max Plant]",
+        "image": "cards/pokemon/JET_BLACK_SPIRIT_JP/084_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4172",
+        "sourceName": "Jet Black Spirit",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s6k/560985/560985.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        },
+        "sameScanAs": "cc_chilling-reign:pk-cc_chilling-reign-199:ja"
+      },
+      {
+        "cardId": "pk-jp_jet-black-spirit-073",
+        "idProduct": 560974,
+        "idExpansion": 4172,
+        "number": "73",
+        "catalogName": "Zeraora V [Cross Fist]",
+        "image": "cards/pokemon/JET_BLACK_SPIRIT_JP/073_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4172",
+        "sourceName": "Jet Black Spirit",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s6k/560974/560974.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        },
+        "sameScanAs": "cc_chilling-reign:pk-cc_chilling-reign-165:ja"
       }
     ],
     "unlisted": [
@@ -10349,35 +10493,6 @@
         "cardId": "pk-jp_jet-black-spirit-063",
         "language": "ja",
         "reason": "Nessuna scheda con questo nome nel catalogo ufficiale della raccolta CardMarket."
-      },
-      {
-        "cardId": "pk-jp_jet-black-spirit-073",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          560773,
-          560974,
-          560975
-        ]
-      },
-      {
-        "cardId": "pk-jp_jet-black-spirit-084",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          560705,
-          560985
-        ]
-      },
-      {
-        "cardId": "pk-jp_jet-black-spirit-090",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          560854,
-          560983,
-          560990
-        ]
       }
     ],
     "japaneseSources": [
@@ -12043,20 +12158,26 @@
           "artDistance": 10,
           "comparison": "Confronto visivo degli originali CM e locali: stessa illustrazione, numero giapponese stampato e rarità/finitura SR, HR, AR, SAR o promo. Distinte le altre illustrazioni e numerazioni omonime; non usati i soli punteggi per le reverse holo o le energie con finitura diversa."
         }
-      }
-    ],
-    "unlisted": [
+      },
       {
         "cardId": "pk-jp_legendary-heartbeat-090",
+        "idProduct": 481079,
+        "idExpansion": 3384,
+        "number": "90",
+        "catalogName": "Allister",
+        "image": "cards/pokemon/LEGENDARY_HEARTBEAT_JP/090_JAP.webp",
+        "printing": "product",
         "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          480984,
-          481049,
-          481079
-        ]
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3384",
+        "sourceName": "Legendary Heartbeat",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s3a/481079/481079.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        },
+        "sameScanAs": "cc_vivid-voltage:pk-cc_vivid-voltage-192:ja"
       }
     ],
+    "unlisted": [],
     "japaneseSources": [
       {
         "idExpansion": 3384,
@@ -14211,77 +14332,128 @@
           "artDistance": 22,
           "comparison": "Confronto visivo degli originali CM e locali: stessa illustrazione, numero giapponese stampato e rarità/finitura SR, HR, AR, SAR o promo. Distinte le altre illustrazioni e numerazioni omonime; non usati i soli punteggi per le reverse holo o le energie con finitura diversa."
         }
-      }
-    ],
-    "unlisted": [
+      },
       {
         "cardId": "pk-jp_lost-abyss-114",
+        "idProduct": 668232,
+        "idExpansion": 5094,
+        "number": "114",
+        "catalogName": "Lady",
+        "image": "cards/pokemon/LOST_ABYSS_JP/114_JAP.webp",
+        "printing": "product",
         "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          667971,
-          668232,
-          668240
-        ]
-      },
-      {
-        "cardId": "pk-jp_lost-abyss-117",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          667905,
-          668235
-        ]
-      },
-      {
-        "cardId": "pk-jp_lost-abyss-118",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          667932,
-          668236
-        ]
-      },
-      {
-        "cardId": "pk-jp_lost-abyss-119",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          667942,
-          668237
-        ]
-      },
-      {
-        "cardId": "pk-jp_lost-abyss-120",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          667956,
-          668238,
-          668243
-        ]
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5094",
+        "sourceName": "Lost Abyss",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s11/668232/668232.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        },
+        "sameScanAs": "cc_lost-origin:pk-cc_lost-origin-193:ja"
       },
       {
         "cardId": "pk-jp_lost-abyss-123",
+        "idProduct": 668241,
+        "idExpansion": 5094,
+        "number": "123",
+        "catalogName": "Thorton",
+        "image": "cards/pokemon/LOST_ABYSS_JP/123_JAP.webp",
+        "printing": "product",
         "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          667972,
-          668233,
-          668241
-        ]
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5094",
+        "sourceName": "Lost Abyss",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s11/668241/668241.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        },
+        "sameScanAs": "cc_lost-origin:pk-cc_lost-origin-210:ja"
       },
       {
         "cardId": "pk-jp_lost-abyss-124",
+        "idProduct": 668242,
+        "idExpansion": 5094,
+        "number": "124",
+        "catalogName": "Fantina",
+        "image": "cards/pokemon/LOST_ABYSS_JP/124_JAP.webp",
+        "printing": "product",
         "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          667973,
-          668234,
-          668242
-        ]
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5094",
+        "sourceName": "Lost Abyss",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s11/668242/668242.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        },
+        "sameScanAs": "cc_lost-origin:pk-cc_lost-origin-206:ja"
+      },
+      {
+        "cardId": "pk-jp_lost-abyss-120",
+        "idProduct": 668238,
+        "idExpansion": 5094,
+        "number": "120",
+        "catalogName": "Giratina VSTAR [Lost Impact | Star Requiem]",
+        "image": "cards/pokemon/LOST_ABYSS_JP/120_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5094",
+        "sourceName": "Lost Abyss",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s11/668238/668238.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        },
+        "sameScanAs": "cc_lost-origin:pk-cc_lost-origin-201:ja"
+      },
+      {
+        "cardId": "pk-jp_lost-abyss-117",
+        "idProduct": 668235,
+        "idExpansion": 5094,
+        "number": "117",
+        "catalogName": "Kyurem VMAX [Glaciated World | Max Frost]",
+        "image": "cards/pokemon/LOST_ABYSS_JP/117_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5094",
+        "sourceName": "Lost Abyss",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s11/668235/668235.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        },
+        "sameScanAs": "cc_lost-origin:pk-cc_lost-origin-197:ja"
+      },
+      {
+        "cardId": "pk-jp_lost-abyss-118",
+        "idProduct": 668236,
+        "idExpansion": 5094,
+        "number": "118",
+        "catalogName": "Aerodactyl VSTAR [Lost Dive | Ancient Star]",
+        "image": "cards/pokemon/LOST_ABYSS_JP/118_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5094",
+        "sourceName": "Lost Abyss",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s11/668236/668236.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        },
+        "sameScanAs": "cc_lost-origin:pk-cc_lost-origin-199:ja"
+      },
+      {
+        "cardId": "pk-jp_lost-abyss-119",
+        "idProduct": 668237,
+        "idExpansion": 5094,
+        "number": "119",
+        "catalogName": "Drapion VSTAR [Big Bang Arm | Hazard Star]",
+        "image": "cards/pokemon/LOST_ABYSS_JP/119_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5094",
+        "sourceName": "Lost Abyss",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s11/668237/668237.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        },
+        "sameScanAs": "cc_lost-origin:pk-cc_lost-origin-200:ja"
       }
     ],
+    "unlisted": [],
     "japaneseSources": [
       {
         "idExpansion": 5094,
@@ -18184,49 +18356,77 @@
           "artDistance": 20,
           "comparison": "Confronto visivo degli originali CM e locali: stessa illustrazione, numero giapponese stampato e rarità/finitura SR, HR, AR, SAR o promo. Distinte le altre illustrazioni e numerazioni omonime; non usati i soli punteggi per le reverse holo o le energie con finitura diversa."
         }
-      }
-    ],
-    "unlisted": [
-      {
-        "cardId": "pk-jp_paradigm-trigger-116",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          680175,
-          680850
-        ]
-      },
-      {
-        "cardId": "pk-jp_paradigm-trigger-120",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          680233,
-          680846,
-          680854
-        ]
-      },
-      {
-        "cardId": "pk-jp_paradigm-trigger-121",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          680234,
-          680847,
-          680855
-        ]
       },
       {
         "cardId": "pk-jp_paradigm-trigger-122",
+        "idProduct": 680856,
+        "idExpansion": 5156,
+        "number": "122",
+        "catalogName": "Lance",
+        "image": "cards/pokemon/PARADIGM_TRIGGER_JP/122_JAP.webp",
+        "printing": "product",
         "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          680235,
-          680848,
-          680856
-        ]
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5156",
+        "sourceName": "Paradigm Trigger",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s12/680856/680856.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        },
+        "sameScanAs": "cc_silver-tempest:pk-cc_silver-tempest-206:ja"
+      },
+      {
+        "cardId": "pk-jp_paradigm-trigger-120",
+        "idProduct": 680854,
+        "idExpansion": 5156,
+        "number": "120",
+        "catalogName": "Brandon",
+        "image": "cards/pokemon/PARADIGM_TRIGGER_JP/120_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5156",
+        "sourceName": "Paradigm Trigger",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s12/680854/680854.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        },
+        "sameScanAs": "cc_silver-tempest:pk-cc_silver-tempest-203:ja"
+      },
+      {
+        "cardId": "pk-jp_paradigm-trigger-121",
+        "idProduct": 680855,
+        "idExpansion": 5156,
+        "number": "121",
+        "catalogName": "Candice",
+        "image": "cards/pokemon/PARADIGM_TRIGGER_JP/121_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5156",
+        "sourceName": "Paradigm Trigger",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s12/680855/680855.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        },
+        "sameScanAs": "cc_silver-tempest:pk-cc_silver-tempest-204:ja"
+      },
+      {
+        "cardId": "pk-jp_paradigm-trigger-116",
+        "idProduct": 680850,
+        "idExpansion": 5156,
+        "number": "116",
+        "catalogName": "Unown VSTAR [Tri Power | Star Cypher]",
+        "image": "cards/pokemon/PARADIGM_TRIGGER_JP/116_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5156",
+        "sourceName": "Paradigm Trigger",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s12/680850/680850.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        },
+        "sameScanAs": "cc_silver-tempest:pk-cc_silver-tempest-199:ja"
       }
     ],
+    "unlisted": [],
     "japaneseSources": [
       {
         "idExpansion": 5156,
@@ -19953,59 +20153,89 @@
           "artDistance": 22,
           "comparison": "Confronto visivo degli originali CM e locali: stessa illustrazione, numero giapponese stampato e rarità/finitura SR, HR, AR, SAR o promo. Distinte le altre illustrazioni e numerazioni omonime; non usati i soli punteggi per le reverse holo o le energie con finitura diversa."
         }
-      }
-    ],
-    "unlisted": [
-      {
-        "cardId": "pk-jp_pokemon-go-084",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          664571,
-          664711,
-          664727
-        ]
-      },
-      {
-        "cardId": "pk-jp_pokemon-go-087",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          664657,
-          664702,
-          664718
-        ]
-      },
-      {
-        "cardId": "pk-jp_pokemon-go-088",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          664661,
-          664705,
-          664720
-        ]
-      },
-      {
-        "cardId": "pk-jp_pokemon-go-089",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          664706,
-          664722
-        ]
       },
       {
         "cardId": "pk-jp_pokemon-go-090",
+        "idProduct": 664724,
+        "idExpansion": 4786,
+        "number": "90",
+        "catalogName": "Blanche",
+        "image": "cards/pokemon/POKEMON_GO_JP/090_JAP.webp",
+        "printing": "product",
         "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          664663,
-          664709,
-          664724
-        ]
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4786",
+        "sourceName": "Pokemon Go",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s10b/664724/664724.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-jp_pokemon-go-089",
+        "idProduct": 664722,
+        "idExpansion": 4786,
+        "number": "89",
+        "catalogName": "Professor's Research - Professor Willow",
+        "image": "cards/pokemon/POKEMON_GO_JP/089_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4786",
+        "sourceName": "Pokemon Go",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s10b/664722/664722.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-jp_pokemon-go-088",
+        "idProduct": 664720,
+        "idExpansion": 4786,
+        "number": "88",
+        "catalogName": "Spark",
+        "image": "cards/pokemon/POKEMON_GO_JP/088_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4786",
+        "sourceName": "Pokemon Go",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s10b/664720/664720.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-jp_pokemon-go-087",
+        "idProduct": 664718,
+        "idExpansion": 4786,
+        "number": "87",
+        "catalogName": "Candela",
+        "image": "cards/pokemon/POKEMON_GO_JP/087_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4786",
+        "sourceName": "Pokemon Go",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s10b/664718/664718.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-jp_pokemon-go-084",
+        "idProduct": 664711,
+        "idExpansion": 4786,
+        "number": "84",
+        "catalogName": "Mewtwo VSTAR [Psy Purge | Star Raid]",
+        "image": "cards/pokemon/POKEMON_GO_JP/084_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4786",
+        "sourceName": "Pokemon Go",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s10b/664711/664711.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
       }
     ],
+    "unlisted": [],
     "japaneseSources": [
       {
         "idExpansion": 4786,
@@ -21644,29 +21874,43 @@
           "artDistance": 10,
           "comparison": "Confronto visivo degli originali CM e locali: stessa illustrazione, numero giapponese stampato e rarità/finitura SR, HR, AR, SAR o promo. Distinte le altre illustrazioni e numerazioni omonime; non usati i soli punteggi per le reverse holo o le energie con finitura diversa."
         }
-      }
-    ],
-    "unlisted": [
+      },
       {
         "cardId": "pk-jp_rapid-strike-master-085",
+        "idProduct": 538733,
+        "idExpansion": 3697,
+        "number": "85",
+        "catalogName": "Corviknight VMAX [Lustrous Body | G-Max Hurricane]",
+        "image": "cards/pokemon/RAPID_STRIKE_MASTER_JP/085_JAP.webp",
+        "printing": "product",
         "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          533852,
-          538733
-        ]
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3697",
+        "sourceName": "Rapid Strike Master",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s5R/538733/538733.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        },
+        "sameScanAs": "cc_battle-styles:pk-cc_battle-styles-171:ja"
       },
       {
         "cardId": "pk-jp_rapid-strike-master-088",
+        "idProduct": 538748,
+        "idExpansion": 3697,
+        "number": "88",
+        "catalogName": "Cheryl",
+        "image": "cards/pokemon/RAPID_STRIKE_MASTER_JP/088_JAP.webp",
+        "printing": "product",
         "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          533912,
-          538713,
-          538748
-        ]
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3697",
+        "sourceName": "Rapid Strike Master",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s5R/538748/538748.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        },
+        "sameScanAs": "cc_battle-styles:pk-cc_battle-styles-173:ja"
       }
     ],
+    "unlisted": [],
     "japaneseSources": [
       {
         "idExpansion": 3697,
@@ -26278,19 +26522,26 @@
           "artDistance": 16,
           "comparison": "Confronto visivo degli originali CM e locali: stessa illustrazione, numero giapponese stampato e rarità/finitura SR, HR, AR, SAR o promo. Distinte le altre illustrazioni e numerazioni omonime; non usati i soli punteggi per le reverse holo o le energie con finitura diversa."
         }
-      }
-    ],
-    "unlisted": [
+      },
       {
         "cardId": "pk-jp_ruler-of-the-black-flame-124",
+        "idProduct": 724980,
+        "idExpansion": 5409,
+        "number": "124",
+        "catalogName": "Glimmora ex [Dust Field | Poisonous Gem]",
+        "image": "cards/pokemon/RULER_OF_THE_BLACK_FLAME_JP/124_JAP.webp",
+        "printing": "product",
         "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          724015,
-          724980
-        ]
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5409",
+        "sourceName": "Ruler of the Black Flame",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/sv3/724980/724980.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        },
+        "sameScanAs": "cc_obsidian-flames:pk-cc_obsidian-flames-213:ja"
       }
     ],
+    "unlisted": [],
     "japaneseSources": [
       {
         "idExpansion": 5409,
@@ -31337,39 +31588,60 @@
           "artDistance": 18,
           "comparison": "Confronto visivo degli originali CM e locali: stessa illustrazione, numero giapponese stampato e rarità/finitura SR, HR, AR, SAR o promo. Distinte le altre illustrazioni e numerazioni omonime; non usati i soli punteggi per le reverse holo o le energie con finitura diversa."
         }
-      }
-    ],
-    "unlisted": [
-      {
-        "cardId": "pk-jp_silver-lance-086",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          560460,
-          560962
-        ]
       },
       {
         "cardId": "pk-jp_silver-lance-089",
+        "idProduct": 560965,
+        "idExpansion": 4171,
+        "number": "89",
+        "catalogName": "Doctor",
+        "image": "cards/pokemon/SILVER_LANCE_JP/089_JAP.webp",
+        "printing": "product",
         "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          560484,
-          560958,
-          560965
-        ]
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4171",
+        "sourceName": "Silver Lance",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s6h/560965/560965.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        },
+        "sameScanAs": "cc_chilling-reign:pk-cc_chilling-reign-214:ja"
       },
       {
         "cardId": "pk-jp_silver-lance-090",
+        "idProduct": 560966,
+        "idExpansion": 4171,
+        "number": "90",
+        "catalogName": "Peony",
+        "image": "cards/pokemon/SILVER_LANCE_JP/090_JAP.webp",
+        "printing": "product",
         "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          560486,
-          560959,
-          560966
-        ]
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4171",
+        "sourceName": "Silver Lance",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s6h/560966/560966.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        },
+        "sameScanAs": "cc_chilling-reign:pk-cc_chilling-reign-220:ja"
+      },
+      {
+        "cardId": "pk-jp_silver-lance-086",
+        "idProduct": 560962,
+        "idExpansion": 4171,
+        "number": "86",
+        "catalogName": "Sandaconda VMAX [Sand Pulse | G-MAX Cyclone]",
+        "image": "cards/pokemon/SILVER_LANCE_JP/086_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4171",
+        "sourceName": "Silver Lance",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s6h/560962/560962.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        },
+        "sameScanAs": "cc_chilling-reign:pk-cc_chilling-reign-206:ja"
       }
     ],
+    "unlisted": [],
     "japaneseSources": [
       {
         "idExpansion": 4171,
@@ -36868,21 +37140,26 @@
           "artDistance": 22,
           "comparison": "Confronto visivo degli originali CM e locali: stessa illustrazione, numero giapponese stampato e rarità/finitura SR, HR, AR, SAR o promo. Distinte le altre illustrazioni e numerazioni omonime; non usati i soli punteggi per le reverse holo o le energie con finitura diversa."
         }
-      }
-    ],
-    "unlisted": [
+      },
       {
         "cardId": "pk-jp_snow-hazard-085",
+        "idProduct": 707652,
+        "idExpansion": 5314,
+        "number": "85",
+        "catalogName": "Chien-Pao ex [Shivery Chill | Hail Blade]",
+        "image": "cards/pokemon/SNOW_HAZARD_JP/085_JAP.webp",
+        "printing": "product",
         "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          705261,
-          707652,
-          707660,
-          707664
-        ]
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5314",
+        "sourceName": "Snow Hazard",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/sv2P/707652/707652.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        },
+        "sameScanAs": "cc_paldea-evolved:pk-cc_paldea-evolved-236:ja"
       }
     ],
+    "unlisted": [],
     "japaneseSources": [
       {
         "idExpansion": 5314,
@@ -39104,49 +39381,77 @@
           "artDistance": 16,
           "comparison": "Confronto visivo degli originali CM e locali: stessa illustrazione, numero giapponese stampato e rarità/finitura SR, HR, AR, SAR o promo. Distinte le altre illustrazioni e numerazioni omonime; non usati i soli punteggi per le reverse holo o le energie con finitura diversa."
         }
-      }
-    ],
-    "unlisted": [
-      {
-        "cardId": "pk-jp_star-birth-119",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          605901,
-          606284
-        ]
       },
       {
         "cardId": "pk-jp_star-birth-120",
+        "idProduct": 606285,
+        "idExpansion": 4440,
+        "number": "120",
+        "catalogName": "Arceus VSTAR [Trinity Nova | Starbirth]",
+        "image": "cards/pokemon/STAR_BIRTH_JP/120_JAP.webp",
+        "printing": "product",
         "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          605935,
-          606285,
-          606290
-        ]
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4440",
+        "sourceName": "Star Birth",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s9/606285/606285.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        },
+        "sameScanAs": "cc_brilliant-stars:pk-cc_brilliant-stars-176:ja"
       },
       {
         "cardId": "pk-jp_star-birth-122",
+        "idProduct": 606287,
+        "idExpansion": 4440,
+        "number": "122",
+        "catalogName": "Cynthia's Ambition",
+        "image": "cards/pokemon/STAR_BIRTH_JP/122_JAP.webp",
+        "printing": "product",
         "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          605944,
-          606279,
-          606287
-        ]
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4440",
+        "sourceName": "Star Birth",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s9/606287/606287.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        },
+        "sameScanAs": "cc_brilliant-stars:pk-cc_brilliant-stars-178:ja"
       },
       {
         "cardId": "pk-jp_star-birth-124",
+        "idProduct": 606289,
+        "idExpansion": 4440,
+        "number": "124",
+        "catalogName": "Roseanne's Backup",
+        "image": "cards/pokemon/STAR_BIRTH_JP/124_JAP.webp",
+        "printing": "product",
         "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          605947,
-          606281,
-          606289
-        ]
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4440",
+        "sourceName": "Star Birth",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s9/606289/606289.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        },
+        "sameScanAs": "cc_brilliant-stars:pk-cc_brilliant-stars-180:ja"
+      },
+      {
+        "cardId": "pk-jp_star-birth-119",
+        "idProduct": 606284,
+        "idExpansion": 4440,
+        "number": "119",
+        "catalogName": "Whimsicott VSTAR [Trick Wind | Fluffball Star]",
+        "image": "cards/pokemon/STAR_BIRTH_JP/119_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4440",
+        "sourceName": "Star Birth",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s9/606284/606284.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        },
+        "sameScanAs": "cc_brilliant-stars:pk-cc_brilliant-stars-175:ja"
       }
     ],
+    "unlisted": [],
     "japaneseSources": [
       {
         "idExpansion": 4440,
@@ -46616,59 +46921,94 @@
           "artDistance": 22,
           "comparison": "Confronto visivo degli originali CM e locali: stessa illustrazione, numero giapponese stampato e rarità/finitura SR, HR, AR, SAR o promo. Distinte le altre illustrazioni e numerazioni omonime; non usati i soli punteggi per le reverse holo o le energie con finitura diversa."
         }
-      }
-    ],
-    "unlisted": [
-      {
-        "cardId": "pk-jp_time-gazer-075",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          651016,
-          651316,
-          651317
-        ]
-      },
-      {
-        "cardId": "pk-jp_time-gazer-080",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          650968,
-          651322
-        ]
-      },
-      {
-        "cardId": "pk-jp_time-gazer-083",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          651032,
-          651319,
-          651325
-        ]
-      },
-      {
-        "cardId": "pk-jp_time-gazer-084",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          651033,
-          651320,
-          651326
-        ]
       },
       {
         "cardId": "pk-jp_time-gazer-085",
+        "idProduct": 651327,
+        "idExpansion": 4973,
+        "number": "85",
+        "catalogName": "Zisu",
+        "image": "cards/pokemon/TIME_GAZER_JP/085_JAP.webp",
+        "printing": "product",
         "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          651034,
-          651321,
-          651327
-        ]
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4973",
+        "sourceName": "Time Gazer",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s10D/651327/651327.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        },
+        "sameScanAs": "cc_astral-radiance:pk-cc_astral-radiance-207:ja"
+      },
+      {
+        "cardId": "pk-jp_time-gazer-084",
+        "idProduct": 651326,
+        "idExpansion": 4973,
+        "number": "84",
+        "catalogName": "Gardenia's Vigor",
+        "image": "cards/pokemon/TIME_GAZER_JP/084_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4973",
+        "sourceName": "Time Gazer",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s10D/651326/651326.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        },
+        "sameScanAs": "cc_astral-radiance:pk-cc_astral-radiance-202:ja"
+      },
+      {
+        "cardId": "pk-jp_time-gazer-083",
+        "idProduct": 651325,
+        "idExpansion": 4973,
+        "number": "83",
+        "catalogName": "Adaman",
+        "image": "cards/pokemon/TIME_GAZER_JP/083_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4973",
+        "sourceName": "Time Gazer",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s10D/651325/651325.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        },
+        "sameScanAs": "cc_astral-radiance:pk-cc_astral-radiance-199:ja"
+      },
+      {
+        "cardId": "pk-jp_time-gazer-080",
+        "idProduct": 651322,
+        "idExpansion": 4973,
+        "number": "80",
+        "catalogName": "Hisuian Lilligant VSTAR [Parallel Spin | Star Perfume]",
+        "image": "cards/pokemon/TIME_GAZER_JP/080_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4973",
+        "sourceName": "Time Gazer",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s10D/651322/651322.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        },
+        "sameScanAs": "cc_astral-radiance:pk-cc_astral-radiance-190:ja"
+      },
+      {
+        "cardId": "pk-jp_time-gazer-075",
+        "idProduct": 651317,
+        "idExpansion": 4973,
+        "number": "75",
+        "catalogName": "Origin Forme Dialga V [Metal Coating | Temporal Rupture]",
+        "image": "cards/pokemon/TIME_GAZER_JP/075_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4973",
+        "sourceName": "Time Gazer",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s10D/651317/651317.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        },
+        "sameScanAs": "cc_astral-radiance:pk-cc_astral-radiance-177:ja"
       }
     ],
+    "unlisted": [],
     "japaneseSources": [
       {
         "idExpansion": 4973,
@@ -48683,30 +49023,43 @@
           "artDistance": 24,
           "comparison": "Confronto visivo degli originali CM e locali: stessa illustrazione, numero giapponese stampato e rarità/finitura SR, HR, AR, SAR o promo. Distinte le altre illustrazioni e numerazioni omonime; non usati i soli punteggi per le reverse holo o le energie con finitura diversa."
         }
-      }
-    ],
-    "unlisted": [
-      {
-        "cardId": "pk-jp_violet-ex-083",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          693095,
-          693158
-        ]
       },
       {
         "cardId": "pk-jp_violet-ex-094",
+        "idProduct": 693169,
+        "idExpansion": 5217,
+        "number": "94",
+        "catalogName": "Miraidon ex [Tandem Unit | Photon Blaster]",
+        "image": "cards/pokemon/VIOLET_EX_JP/094_JAP.webp",
+        "printing": "product",
         "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          693112,
-          693169,
-          693177,
-          693181
-        ]
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5217",
+        "sourceName": "Violet ex",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/sv1V/693169/693169.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        },
+        "sameScanAs": "cc_scarlet-violet:pk-cc_scarlet-violet-227:ja"
+      },
+      {
+        "cardId": "pk-jp_violet-ex-083",
+        "idProduct": 693158,
+        "idExpansion": 5217,
+        "number": "83",
+        "catalogName": "Clauncher [Vise Grip]",
+        "image": "cards/pokemon/VIOLET_EX_JP/083_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5217",
+        "sourceName": "Violet ex",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/sv1V/693158/693158.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        },
+        "sameScanAs": "cc_scarlet-violet:pk-cc_scarlet-violet-205:ja"
       }
     ],
+    "unlisted": [],
     "japaneseSources": [
       {
         "idExpansion": 5217,
@@ -51821,57 +52174,92 @@
           "artDistance": 10,
           "comparison": "Illustrazione e testo confrontati con la scansione originale CM nella raccolta giapponese corrispondente."
         }
-      }
-    ],
-    "unlisted": [
-      {
-        "cardId": "pk-jp_explosive-flame-walker-079",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          463254,
-          463674
-        ]
-      },
-      {
-        "cardId": "pk-jp_explosive-flame-walker-080",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          463329,
-          463719
-        ]
-      },
-      {
-        "cardId": "pk-jp_explosive-flame-walker-081",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          463439,
-          463724
-        ]
-      },
-      {
-        "cardId": "pk-jp_explosive-flame-walker-082",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          463649,
-          463699,
-          463704
-        ]
       },
       {
         "cardId": "pk-jp_explosive-flame-walker-083",
+        "idProduct": 463709,
+        "idExpansion": 3219,
+        "number": "83",
+        "catalogName": "Pokemon Breeder's Nurturing",
+        "image": "cards/pokemon/EXPLOSIVE_FLAME_WALKER_JP/083_JAP.webp",
+        "printing": "product",
         "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          463654,
-          463709,
-          463714
-        ]
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3219",
+        "sourceName": "Explosive Flame Walker",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/S2A/463709/463709.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        },
+        "sameScanAs": "cc_darkness-ablaze:pk-cc_darkness-ablaze-195:ja"
+      },
+      {
+        "cardId": "pk-jp_explosive-flame-walker-080",
+        "idProduct": 463719,
+        "idExpansion": 3219,
+        "number": "80",
+        "catalogName": "Centiskorch VMAX [G-Max Centiferno]",
+        "image": "cards/pokemon/EXPLOSIVE_FLAME_WALKER_JP/080_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3219",
+        "sourceName": "Explosive Flame Walker",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/S2A/463719/463719.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        },
+        "sameScanAs": "cc_darkness-ablaze:pk-cc_darkness-ablaze-191:ja"
+      },
+      {
+        "cardId": "pk-jp_explosive-flame-walker-079",
+        "idProduct": 463674,
+        "idExpansion": 3219,
+        "number": "79",
+        "catalogName": "Butterfree VMAX [G-Max Toxbreeze]",
+        "image": "cards/pokemon/EXPLOSIVE_FLAME_WALKER_JP/079_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3219",
+        "sourceName": "Explosive Flame Walker",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/S2A/463674/463674.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        },
+        "sameScanAs": "cc_darkness-ablaze:pk-cc_darkness-ablaze-190:ja"
+      },
+      {
+        "cardId": "pk-jp_explosive-flame-walker-082",
+        "idProduct": 463704,
+        "idExpansion": 3219,
+        "number": "82",
+        "catalogName": "Kabu",
+        "image": "cards/pokemon/EXPLOSIVE_FLAME_WALKER_JP/082_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3219",
+        "sourceName": "Explosive Flame Walker",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/S2A/463704/463704.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-jp_explosive-flame-walker-081",
+        "idProduct": 463724,
+        "idExpansion": 3219,
+        "number": "81",
+        "catalogName": "Gardevoir VMAX [Max Cure]",
+        "image": "cards/pokemon/EXPLOSIVE_FLAME_WALKER_JP/081_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3219",
+        "sourceName": "Explosive Flame Walker",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/S2A/463724/463724.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
       }
     ],
+    "unlisted": [],
     "japaneseSources": [
       {
         "idExpansion": 3219,
@@ -53482,20 +53870,26 @@
           "artDistance": 24,
           "comparison": "Confronto visivo degli originali CM e locali: stessa illustrazione, numero giapponese stampato e rarità/finitura SR, HR, AR, SAR o promo. Distinte le altre illustrazioni e numerazioni omonime; non usati i soli punteggi per le reverse holo o le energie con finitura diversa."
         }
-      }
-    ],
-    "unlisted": [
+      },
       {
         "cardId": "pk-jp_skyscraping-perfection-084",
+        "idProduct": 572066,
+        "idExpansion": 4329,
+        "number": "84",
+        "catalogName": "Raihan",
+        "image": "cards/pokemon/SKYSCRAPING_PERFECTION_JP/084_JAP.webp",
+        "printing": "product",
         "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          571653,
-          572059,
-          572066
-        ]
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4329",
+        "sourceName": "Skyscraping Perfection",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s7D/572066/572066.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        },
+        "sameScanAs": "cc_evolving-skies:pk-cc_evolving-skies-224:ja"
       }
     ],
+    "unlisted": [],
     "japaneseSources": [
       {
         "idExpansion": 4329,
@@ -55052,19 +55446,26 @@
           "artDistance": 22,
           "comparison": "Confronto visivo degli originali CM e locali: stessa illustrazione, numero giapponese stampato e rarità/finitura SR, HR, AR, SAR o promo. Distinte le altre illustrazioni e numerazioni omonime; non usati i soli punteggi per le reverse holo o le energie con finitura diversa."
         }
-      }
-    ],
-    "unlisted": [
+      },
       {
         "cardId": "pk-jp_space-juggler-082",
+        "idProduct": 651345,
+        "idExpansion": 4974,
+        "number": "82",
+        "catalogName": "Kleavor VSTAR [Axe Break | Rampaging Star]",
+        "image": "cards/pokemon/SPACE_JUGGLER_JP/082_JAP.webp",
+        "printing": "product",
         "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          651100,
-          651345
-        ]
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4974",
+        "sourceName": "Space Juggler",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s10P/651345/651345.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        },
+        "sameScanAs": "cc_astral-radiance:pk-cc_astral-radiance-196:ja"
       }
     ],
+    "unlisted": [],
     "japaneseSources": [
       {
         "idExpansion": 4974,
@@ -60792,21 +61193,25 @@
           "artDistance": 12,
           "comparison": "Confronto visivo degli originali CM e locali: stessa illustrazione, numero giapponese stampato e rarità/finitura SR, HR, AR, SAR o promo. Distinte le altre illustrazioni e numerazioni omonime; non usati i soli punteggi per le reverse holo o le energie con finitura diversa."
         }
-      }
-    ],
-    "unlisted": [
+      },
       {
         "cardId": "pk-jp_pokemon-card-151-195",
+        "idProduct": 719648,
+        "idExpansion": 5328,
+        "number": "195",
+        "catalogName": "Mew ex [Restart | Genome Hacking]",
+        "image": "cards/pokemon/POKEMON_CARD_151_JP/195_JAP.webp",
+        "printing": "product",
         "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          719604,
-          719648,
-          719658,
-          719661
-        ]
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5328",
+        "sourceName": "Pokemon Card 151",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/sv2a/719648/719648.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
       }
     ],
+    "unlisted": [],
     "japaneseSources": [
       {
         "idExpansion": 5328,
@@ -61651,109 +62056,123 @@
           "artDistance": 4,
           "comparison": "Illustrazione e testo confrontati con la scansione originale CM nella raccolta giapponese corrispondente."
         }
+      },
+      {
+        "cardId": "pk-jp_sword-shield-promos-012",
+        "idProduct": 462959,
+        "idExpansion": 3214,
+        "number": "12",
+        "catalogName": "Lightning Energy",
+        "image": "cards/pokemon/SWORD_SHIELD_PROMOS_JP/012_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3214",
+        "sourceName": "Sword Shield Promos",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/S-P/462959/462959.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-jp_sword-shield-promos-011",
+        "idProduct": 462954,
+        "idExpansion": 3214,
+        "number": "11",
+        "catalogName": "Water Energy",
+        "image": "cards/pokemon/SWORD_SHIELD_PROMOS_JP/011_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3214",
+        "sourceName": "Sword Shield Promos",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/S-P/462954/462954.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-jp_sword-shield-promos-091",
+        "idProduct": 525140,
+        "idExpansion": 3214,
+        "number": "91",
+        "catalogName": "Fire Energy",
+        "image": "cards/pokemon/SWORD_SHIELD_PROMOS_JP/091_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3214",
+        "sourceName": "Sword Shield Promos",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/S-P/525140/525140.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-jp_sword-shield-promos-094",
+        "idProduct": 525155,
+        "idExpansion": 3214,
+        "number": "94",
+        "catalogName": "Psychic Energy",
+        "image": "cards/pokemon/SWORD_SHIELD_PROMOS_JP/094_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3214",
+        "sourceName": "Sword Shield Promos",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/S-P/525155/525155.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-jp_sword-shield-promos-083",
+        "idProduct": 468299,
+        "idExpansion": 3214,
+        "number": "83",
+        "catalogName": "Darkness Energy",
+        "image": "cards/pokemon/SWORD_SHIELD_PROMOS_JP/083_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3214",
+        "sourceName": "Sword Shield Promos",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/S-P/468299/468299.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-jp_sword-shield-promos-015",
+        "idProduct": 462974,
+        "idExpansion": 3214,
+        "number": "15",
+        "catalogName": "Darkness Energy",
+        "image": "cards/pokemon/SWORD_SHIELD_PROMOS_JP/015_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3214",
+        "sourceName": "Sword Shield Promos",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/S-P/462974/462974.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-jp_sword-shield-promos-096",
+        "idProduct": 525165,
+        "idExpansion": 3214,
+        "number": "96",
+        "catalogName": "Darkness Energy",
+        "image": "cards/pokemon/SWORD_SHIELD_PROMOS_JP/096_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3214",
+        "sourceName": "Sword Shield Promos",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/S-P/525165/525165.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
       }
     ],
     "unlisted": [
       {
-        "cardId": "pk-jp_sword-shield-promos-011",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          462954,
-          525015,
-          525040,
-          525145,
-          525350,
-          605826,
-          738959
-        ]
-      },
-      {
-        "cardId": "pk-jp_sword-shield-promos-012",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          462959,
-          525005,
-          525045,
-          525150,
-          605827,
-          738960
-        ]
-      },
-      {
-        "cardId": "pk-jp_sword-shield-promos-015",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          462974,
-          468299,
-          524985,
-          525060,
-          525165,
-          525445,
-          605830,
-          738963
-        ]
-      },
-      {
         "cardId": "pk-jp_sword-shield-promos-153",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          462974,
-          468299,
-          524985,
-          525060,
-          525165,
-          525445,
-          605830,
-          738963
-        ]
-      },
-      {
-        "cardId": "pk-jp_sword-shield-promos-091",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          462949,
-          525000,
-          525035,
-          525140,
-          605825,
-          738958
-        ]
-      },
-      {
-        "cardId": "pk-jp_sword-shield-promos-094",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          462964,
-          524980,
-          525050,
-          525155,
-          605828,
-          738961
-        ]
-      },
-      {
-        "cardId": "pk-jp_sword-shield-promos-096",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          462974,
-          468299,
-          524985,
-          525060,
-          525165,
-          525445,
-          605830,
-          738963
-        ]
-      },
-      {
-        "cardId": "pk-jp_sword-shield-promos-083",
         "language": "ja",
         "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
         "candidateProductIds": [

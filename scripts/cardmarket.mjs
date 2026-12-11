@@ -731,6 +731,8 @@ export function auditMappings(catalog,productsData,productId='OP18'){
   const market=SET_MARKETS[productId];if(!market)throw Error('Espansione Cardmarket non configurata: '+productId);
   const exclusions=UNLISTED.filter(item=>item.productId===productId);
   const cards=new Map(catalog.cards.map(card=>[card.id,card])),products=productsData&&new Map(productsData.products.map(product=>[product.idProduct,product]));
+  const scopedCards=market.scopedCardIds&&new Set(market.scopedCardIds);
+  if(scopedCards&&(!scopedCards.size||scopedCards.size!==market.scopedCardIds.length||[...scopedCards].some(id=>!cards.get(id)?.productVersions?.some(product=>product.productId===productId))))throw Error('Copertura Cardmarket parziale non valida: '+productId);
   const seen=new Set(),marketIds=new Map();
   for(const[id,language,idProduct,version]of market.bindings){
     const key=id+':'+productId+':'+language,card=cards.get(id);
@@ -742,11 +744,11 @@ export function auditMappings(catalog,productsData,productId='OP18'){
       if(!shared?.includes(previous.id)||!shared.includes(id)||(previous.language!==language&&!sharedLanguage)||previous.code!==card.code)throw Error('Prodotto Cardmarket associato a più stampe non verificate: '+idProduct);
     }
     marketIds.set(idProduct,{id,language,code:card.code});
-    if(!views(card).some(view=>view.language===language)||!card.productVersions.some(product=>product.productId===productId&&product.languages.includes(language)))throw Error('Stampa/lingua non disponibile: '+key);
+    if((scopedCards&&(!scopedCards.has(id)||card.imageLanguage!==language))||!views(card).some(view=>view.language===language)||!card.productVersions.some(product=>product.productId===productId&&product.languages.includes(language)))throw Error('Stampa/lingua non disponibile: '+key);
     const edition=marketEdition(market,language,idProduct,id);
     if(products){const product=products.get(idProduct);if(!product||product.idCategory!==1621||product.idExpansion!==edition||marketCode(product,market)!==card.code)throw Error('Il catalogo Cardmarket non conferma prodotto/espansione/codice: '+key+' -> '+idProduct);}
   }
-  const prints=catalog.cards.filter(card=>card.game==='onepiece'&&card.productVersions.some(product=>product.productId===productId)).flatMap(card=>views(card).filter(view=>card.productVersions.some(product=>product.productId===productId&&product.languages.includes(view.language))).map(view=>({cardId:card.id,productId,language:view.language})));
+  const prints=catalog.cards.filter(card=>card.game==='onepiece'&&(!scopedCards||scopedCards.has(card.id))&&card.productVersions.some(product=>product.productId===productId)).flatMap(card=>views(card).filter(view=>card.productVersions.some(product=>product.productId===productId&&product.languages.includes(view.language))&&(!scopedCards||card.imageLanguage===view.language)).map(view=>({cardId:card.id,productId,language:view.language})));
   const missing=prints.filter(print=>!seen.has(print.cardId+':'+productId+':'+print.language));
   for(const print of missing)if(!exclusions.some(item=>item.cardId===print.cardId&&item.language===print.language))throw Error('Nuova stampa senza associazione: '+JSON.stringify(print));
   for(const item of exclusions){if(!item.reason?.trim())throw Error('Esclusione senza motivazione: '+item.cardId);if(!missing.some(print=>print.cardId===item.cardId&&print.language===item.language))throw Error('Esclusione obsoleta: '+item.cardId);}

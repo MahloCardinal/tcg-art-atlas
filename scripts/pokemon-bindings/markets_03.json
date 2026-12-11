@@ -8493,6 +8493,21 @@
           "matchedBy": "source-and-unique-name",
           "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4218"
         }
+      },
+      {
+        "cardId": "pk-cc_plasma-freeze-23-v-crosshatch-holo-city-championships-stamp",
+        "idProduct": 449148,
+        "idExpansion": 1579,
+        "number": "23",
+        "catalogName": "Glaceon [Freeze Zone | Icy Wind]",
+        "image": "cards/pokemon/PLASMA_FREEZE/023_CROSSHATCH_HOLO_CITY_CHAMPIONSHIPS_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1579",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PLF/449148/449148.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
       }
     ],
     "unlisted": [
@@ -8526,15 +8541,6 @@
         "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
         "candidateProductIds": [
           280889
-        ]
-      },
-      {
-        "cardId": "pk-cc_plasma-freeze-23-v-crosshatch-holo-city-championships-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          280901,
-          449148
         ]
       },
       {
@@ -16661,53 +16667,69 @@
           "artDistance": 4,
           "comparison": "Scansione originale CM confrontata con quella locale: illustrazione, numero e stampa; i timbri inglesi sono stati controllati separatamente."
         }
-      }
-    ],
-    "unlisted": [
-      {
-        "cardId": "pk-cc_legendary-treasures-97-v-crosshatch-holo-1st-place-league-challenge-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          449398,
-          449403,
-          449393,
-          449408
-        ]
       },
       {
-        "cardId": "pk-cc_legendary-treasures-97-v-crosshatch-holo-2nd-place-league-challenge-stamp",
+        "cardId": "pk-cc_legendary-treasures-97-v-crosshatch-holo-1st-place-league-challenge-stamp",
+        "idProduct": 449393,
+        "idExpansion": 1581,
+        "number": "97",
+        "catalogName": "Deino [Deep Growl | Power Breath]",
+        "image": "cards/pokemon/LEGENDARY_TREASURES/097_CROSSHATCH_HOLO_1ST_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          449403,
-          449398,
-          449408,
-          449393
-        ]
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1581",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/LTR/449393/449393.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
       },
       {
         "cardId": "pk-cc_legendary-treasures-97-v-crosshatch-holo-3rd-place-league-challenge-stamp",
+        "idProduct": 449403,
+        "idExpansion": 1581,
+        "number": "97",
+        "catalogName": "Deino [Deep Growl | Power Breath]",
+        "image": "cards/pokemon/LEGENDARY_TREASURES/097_CROSSHATCH_HOLO_3RD_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          449403,
-          449393,
-          449398,
-          449408
-        ]
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1581",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/LTR/449403/449403.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_legendary-treasures-97-v-crosshatch-holo-2nd-place-league-challenge-stamp",
+        "idProduct": 449398,
+        "idExpansion": 1581,
+        "number": "97",
+        "catalogName": "Deino [Deep Growl | Power Breath]",
+        "image": "cards/pokemon/LEGENDARY_TREASURES/097_CROSSHATCH_HOLO_2ND_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1581",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/LTR/449398/449398.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
       },
       {
         "cardId": "pk-cc_legendary-treasures-97-v-crosshatch-holo-4th-place-league-challenge-stamp",
+        "idProduct": 449408,
+        "idExpansion": 1581,
+        "number": "97",
+        "catalogName": "Deino [Deep Growl | Power Breath]",
+        "image": "cards/pokemon/LEGENDARY_TREASURES/097_CROSSHATCH_HOLO_4TH_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          449403,
-          449398,
-          449393,
-          281248
-        ]
-      },
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1581",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/LTR/449408/449408.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      }
+    ],
+    "unlisted": [
       {
         "cardId": "pk-cc_legendary-treasures-113",
         "language": "ja",
@@ -21626,42 +21648,84 @@
           "matchedBy": "source-and-unique-name",
           "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4134"
         }
-      }
-    ],
-    "unlisted": [
+      },
       {
-        "cardId": "pk-cc_xy-base-set-64-v-crosshatch-holo-1st-place-league-challenge-stamp",
+        "cardId": "pk-cc_xy-base-set-83-v-crosshatch-holo-regional-championships-stamp",
+        "idProduct": 449633,
+        "idExpansion": 1582,
+        "number": "83",
+        "catalogName": "Honedge [Pierce]",
+        "image": "cards/pokemon/XY_BASE_SET/083_CROSSHATCH_HOLO_REGIONAL_CHAMPIONSHIPS_STAMP.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          450393,
-          281401,
-          450398,
-          450403
-        ]
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1582",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/XY/449633/449633.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
       },
       {
         "cardId": "pk-cc_xy-base-set-64-v-crosshatch-holo-2nd-place-league-challenge-stamp",
+        "idProduct": 450398,
+        "idExpansion": 1582,
+        "number": "64",
+        "catalogName": "Solrock [Cosmic Spin | Solar Beam]",
+        "image": "cards/pokemon/XY_BASE_SET/064_CROSSHATCH_HOLO_2ND_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          450393,
-          281401,
-          450398,
-          450403
-        ]
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1582",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/XY/450398/450398.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
       },
       {
         "cardId": "pk-cc_xy-base-set-64-v-crosshatch-holo-3rd-place-league-challenge-stamp",
+        "idProduct": 450403,
+        "idExpansion": 1582,
+        "number": "64",
+        "catalogName": "Solrock [Cosmic Spin | Solar Beam]",
+        "image": "cards/pokemon/XY_BASE_SET/064_CROSSHATCH_HOLO_3RD_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          450393,
-          281401,
-          450398,
-          450403
-        ]
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1582",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/XY/450403/450403.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
       },
+      {
+        "cardId": "pk-cc_xy-base-set-64-v-crosshatch-holo-1st-place-league-challenge-stamp",
+        "idProduct": 450393,
+        "idExpansion": 1582,
+        "number": "64",
+        "catalogName": "Solrock [Cosmic Spin | Solar Beam]",
+        "image": "cards/pokemon/XY_BASE_SET/064_CROSSHATCH_HOLO_1ST_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1582",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/XY/450393/450393.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_xy-base-set-84-v-crosshatch-holo-regional-championships-stamp",
+        "idProduct": 449438,
+        "idExpansion": 1582,
+        "number": "84",
+        "catalogName": "Doublade [Dual Blades]",
+        "image": "cards/pokemon/XY_BASE_SET/084_CROSSHATCH_HOLO_REGIONAL_CHAMPIONSHIPS_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1582",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/XY/449438/449438.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      }
+    ],
+    "unlisted": [
       {
         "cardId": "pk-cc_xy-base-set-64-v-crosshatch-holo-4th-place-league-challenge-stamp",
         "language": "en",
@@ -21674,30 +21738,12 @@
         ]
       },
       {
-        "cardId": "pk-cc_xy-base-set-83-v-crosshatch-holo-regional-championships-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          449633,
-          281420
-        ]
-      },
-      {
         "cardId": "pk-cc_xy-base-set-83-v-crosshatch-holo-staff-regional-championships-stamp",
         "language": "en",
         "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
         "candidateProductIds": [
           449633,
           281420
-        ]
-      },
-      {
-        "cardId": "pk-cc_xy-base-set-84-v-crosshatch-holo-regional-championships-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          449438,
-          281421
         ]
       },
       {
@@ -25432,42 +25478,84 @@
           "matchedBy": "source-and-unique-name",
           "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4139"
         }
-      }
-    ],
-    "unlisted": [
-      {
-        "cardId": "pk-cc_flashfire-31-v-crosshatch-holo-1st-place-league-challenge-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          449263,
-          449268,
-          449273,
-          449278
-        ]
-      },
-      {
-        "cardId": "pk-cc_flashfire-31-v-crosshatch-holo-2nd-place-league-challenge-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          449268,
-          449273,
-          449263,
-          281514
-        ]
       },
       {
         "cardId": "pk-cc_flashfire-31-v-crosshatch-holo-3rd-place-league-challenge-stamp",
+        "idProduct": 449273,
+        "idExpansion": 1583,
+        "number": "31",
+        "catalogName": "Avalugg [Frost Barrier | Shatter]",
+        "image": "cards/pokemon/FLASHFIRE/031_CROSSHATCH_HOLO_3RD_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          449273,
-          449268,
-          449263,
-          449278
-        ]
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1583",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/FLF/449273/449273.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
       },
+      {
+        "cardId": "pk-cc_flashfire-31-v-crosshatch-holo-2nd-place-league-challenge-stamp",
+        "idProduct": 449268,
+        "idExpansion": 1583,
+        "number": "31",
+        "catalogName": "Avalugg [Frost Barrier | Shatter]",
+        "image": "cards/pokemon/FLASHFIRE/031_CROSSHATCH_HOLO_2ND_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1583",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/FLF/449268/449268.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_flashfire-31-v-crosshatch-holo-1st-place-league-challenge-stamp",
+        "idProduct": 449263,
+        "idExpansion": 1583,
+        "number": "31",
+        "catalogName": "Avalugg [Frost Barrier | Shatter]",
+        "image": "cards/pokemon/FLASHFIRE/031_CROSSHATCH_HOLO_1ST_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1583",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/FLF/449263/449263.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_flashfire-91-v-crosshatch-holo-league",
+        "idProduct": 371601,
+        "idExpansion": 1583,
+        "number": "91",
+        "catalogName": "Magnetic Storm",
+        "image": "cards/pokemon/FLASHFIRE/091_CROSSHATCH_HOLO_LEAGUE.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1583",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/FLF/371601/371601.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_flashfire-94-v-crosshatch-holo-league",
+        "idProduct": 371603,
+        "idExpansion": 1583,
+        "number": "94",
+        "catalogName": "Pokémon Fan Club",
+        "image": "cards/pokemon/FLASHFIRE/094_CROSSHATCH_HOLO_LEAGUE.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1583",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/FLF/371603/371603.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      }
+    ],
+    "unlisted": [
       {
         "cardId": "pk-cc_flashfire-88a",
         "language": "ja",
@@ -25475,25 +25563,6 @@
         "candidateProductIds": [
           561949,
           561990
-        ]
-      },
-      {
-        "cardId": "pk-cc_flashfire-91-v-crosshatch-holo-league",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          281574,
-          371601
-        ]
-      },
-      {
-        "cardId": "pk-cc_flashfire-94-v-crosshatch-holo-league",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          281577,
-          371603,
-          281589
         ]
       }
     ],
@@ -29325,6 +29394,36 @@
           "matchedBy": "source-and-unique-name",
           "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4159"
         }
+      },
+      {
+        "cardId": "pk-cc_furious-fists-102-v-crosshatch-holo-league",
+        "idProduct": 371606,
+        "idExpansion": 1584,
+        "number": "102",
+        "catalogName": "Training Center",
+        "image": "cards/pokemon/FURIOUS_FISTS/102_CROSSHATCH_HOLO_LEAGUE.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1584",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/FFI/371606/371606.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_furious-fists-88-v-crosshatch-holo-league",
+        "idProduct": 371604,
+        "idExpansion": 1584,
+        "number": "88",
+        "catalogName": "Battle Reporter",
+        "image": "cards/pokemon/FURIOUS_FISTS/088_CROSSHATCH_HOLO_LEAGUE.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1584",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/FFI/371604/371604.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
       }
     ],
     "unlisted": [
@@ -29402,25 +29501,6 @@
         "candidateProductIds": [
           552774,
           554013
-        ]
-      },
-      {
-        "cardId": "pk-cc_furious-fists-88-v-crosshatch-holo-league",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          281752,
-          371604,
-          281773
-        ]
-      },
-      {
-        "cardId": "pk-cc_furious-fists-102-v-crosshatch-holo-league",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          371606,
-          281766
         ]
       }
     ],
@@ -33443,6 +33523,67 @@
           "artDistance": 4,
           "comparison": "Scansione originale CM confrontata con quella locale: illustrazione, numero e stampa; i timbri inglesi sono stati controllati separatamente."
         }
+      },
+      {
+        "cardId": "pk-cc_phantom-forces-70",
+        "idProduct": 552744,
+        "idExpansion": 4159,
+        "number": "70",
+        "catalogName": "Dedenne [Nuzzle | Spiral Drain]",
+        "image": "cards/pokemon/XY_PROMOS_JP/013_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4159",
+        "sourceName": "XY Promos",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/XY-P/552744/552744.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_phantom-forces-66-v-crosshatch-holo-2nd-place-league-challenge-stamp",
+        "idProduct": 449663,
+        "idExpansion": 1521,
+        "number": "66",
+        "catalogName": "Klefki [Call for Family | Dull Light]",
+        "image": "cards/pokemon/PHANTOM_FORCES/066_CROSSHATCH_HOLO_2ND_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1521",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PHF/449663/449663.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_phantom-forces-66-v-crosshatch-holo-1st-place-league-challenge-stamp",
+        "idProduct": 449658,
+        "idExpansion": 1521,
+        "number": "66",
+        "catalogName": "Klefki [Call for Family | Dull Light]",
+        "image": "cards/pokemon/PHANTOM_FORCES/066_CROSSHATCH_HOLO_1ST_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1521",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PHF/449658/449658.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_phantom-forces-66-v-crosshatch-holo-3rd-place-league-challenge-stamp",
+        "idProduct": 449668,
+        "idExpansion": 1521,
+        "number": "66",
+        "catalogName": "Klefki [Call for Family | Dull Light]",
+        "image": "cards/pokemon/PHANTOM_FORCES/066_CROSSHATCH_HOLO_3RD_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1521",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PHF/449668/449668.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
       }
     ],
     "unlisted": [
@@ -33471,52 +33612,6 @@
         "candidateProductIds": [
           561895,
           561987
-        ]
-      },
-      {
-        "cardId": "pk-cc_phantom-forces-66-v-crosshatch-holo-1st-place-league-challenge-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          449658,
-          449673,
-          449668,
-          281872
-        ]
-      },
-      {
-        "cardId": "pk-cc_phantom-forces-66-v-crosshatch-holo-2nd-place-league-challenge-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          449668,
-          449663,
-          449673,
-          449658
-        ]
-      },
-      {
-        "cardId": "pk-cc_phantom-forces-66-v-crosshatch-holo-3rd-place-league-challenge-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          449668,
-          449673,
-          281872,
-          449658
-        ]
-      },
-      {
-        "cardId": "pk-cc_phantom-forces-70",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          552744,
-          552749,
-          552754,
-          552759,
-          552764,
-          553109
         ]
       },
       {
@@ -42656,51 +42751,41 @@
           "matchedBy": "source-and-unique-name",
           "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4119"
         }
-      }
-    ],
-    "unlisted": [
+      },
       {
         "cardId": "pk-cc_roaring-skies-20",
+        "idProduct": 553034,
+        "idExpansion": 4159,
+        "number": "20",
+        "catalogName": "Pikachu [Tail Whip | Electro Ball]",
+        "image": "cards/pokemon/XY_PROMOS_JP/064_JAP.webp",
+        "printing": "product",
         "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          552499,
-          553019,
-          553024,
-          553029,
-          553034,
-          553059,
-          553064,
-          553069,
-          553169,
-          553487,
-          553495,
-          553583,
-          553738,
-          554008,
-          554103,
-          554123,
-          554190,
-          554195,
-          554198,
-          554201,
-          554206,
-          554207,
-          554212,
-          554265,
-          554270,
-          882122
-        ]
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4159",
+        "sourceName": "XY Promos",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/XY-P/553034/553034.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
       },
       {
         "cardId": "pk-cc_roaring-skies-39",
+        "idProduct": 553039,
+        "idExpansion": 4159,
+        "number": "39",
+        "catalogName": "Hawlucha [Tackle | Midair Strike]",
+        "image": "cards/pokemon/XY_PROMOS_JP/065_JAP.webp",
+        "printing": "product",
         "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          553039,
-          553044
-        ]
-      },
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4159",
+        "sourceName": "XY Promos",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/XY-P/553039/553039.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      }
+    ],
+    "unlisted": [
       {
         "cardId": "pk-cc_roaring-skies-77a",
         "language": "ja",
@@ -46084,19 +46169,24 @@
           "matchedBy": "source-and-unique-name",
           "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4159"
         }
+      },
+      {
+        "cardId": "pk-cc_ancient-origins-69-v-reverse-holo-international-challenge-stamp",
+        "idProduct": 448198,
+        "idExpansion": 1660,
+        "number": "69",
+        "catalogName": "Ace Trainer",
+        "image": "cards/pokemon/ANCIENT_ORIGINS/069_REVERSE_HOLO_INTERNATIONAL_CHALLENGE_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1660",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/AOR/448198/448198.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
       }
     ],
     "unlisted": [
-      {
-        "cardId": "pk-cc_ancient-origins-69-v-reverse-holo-international-challenge-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          284250,
-          450563,
-          448198
-        ]
-      },
       {
         "cardId": "pk-cc_ancient-origins-69-v-reverse-holo-staff-regional-championships-stamp",
         "language": "en",
@@ -51569,31 +51659,54 @@
           "artDistance": 8,
           "comparison": "Scansione originale CM confrontata con quella locale: illustrazione, numero e stampa; i timbri inglesi sono stati controllati separatamente."
         }
-      }
-    ],
-    "unlisted": [
+      },
       {
         "cardId": "pk-cc_breakthrough-78-v-reverse-holo-2nd-place-league-challenge-stamp",
+        "idProduct": 450003,
+        "idExpansion": 1678,
+        "number": "78",
+        "catalogName": "Marowak [Sharpshooting | Bone Windmill]",
+        "image": "cards/pokemon/BREAKTHROUGH/078_REVERSE_HOLO_2ND_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          450003,
-          449998,
-          450013,
-          450008
-        ]
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1678",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/BKT/450003/450003.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
       },
       {
         "cardId": "pk-cc_breakthrough-78-v-reverse-holo-4th-place-league-challenge-stamp",
+        "idProduct": 450013,
+        "idExpansion": 1678,
+        "number": "78",
+        "catalogName": "Marowak [Sharpshooting | Bone Windmill]",
+        "image": "cards/pokemon/BREAKTHROUGH/078_REVERSE_HOLO_4TH_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          450013,
-          450003,
-          449998,
-          450008
-        ]
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1678",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/BKT/450013/450013.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
       },
+      {
+        "cardId": "pk-cc_breakthrough-138-v-reverse-holo-regional-championships-stamp",
+        "idProduct": 449573,
+        "idExpansion": 1678,
+        "number": "138",
+        "catalogName": "Giovanni's Scheme",
+        "image": "cards/pokemon/BREAKTHROUGH/138_REVERSE_HOLO_REGIONAL_CHAMPIONSHIPS_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1678",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/BKT/449573/449573.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      }
+    ],
+    "unlisted": [
       {
         "cardId": "pk-cc_breakthrough-102-v-mirror-holo-league",
         "language": "en",
@@ -51608,16 +51721,6 @@
         "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
         "candidateProductIds": [
           286349
-        ]
-      },
-      {
-        "cardId": "pk-cc_breakthrough-138-v-reverse-holo-regional-championships-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          286384,
-          449573,
-          286408
         ]
       },
       {
@@ -55744,53 +55847,69 @@
           "matchedBy": "source-and-unique-name",
           "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4159"
         }
-      }
-    ],
-    "unlisted": [
-      {
-        "cardId": "pk-cc_breakpoint-40-v-reverse-holo-1st-place-league-challenge-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          449598,
-          449603,
-          449613,
-          288215
-        ]
-      },
-      {
-        "cardId": "pk-cc_breakpoint-40-v-reverse-holo-2nd-place-league-challenge-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          288215,
-          449603,
-          449598,
-          449613
-        ]
-      },
-      {
-        "cardId": "pk-cc_breakpoint-40-v-reverse-holo-3rd-place-league-challenge-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          449608,
-          449613,
-          449603,
-          288215
-        ]
       },
       {
         "cardId": "pk-cc_breakpoint-40-v-reverse-holo-4th-place-league-challenge-stamp",
+        "idProduct": 449613,
+        "idExpansion": 1687,
+        "number": "40",
+        "catalogName": "Greninja [Shadow Stitching | Moonlight Slash]",
+        "image": "cards/pokemon/BREAKPOINT/040_REVERSE_HOLO_4TH_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          449613,
-          449603,
-          449598,
-          449608
-        ]
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1687",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/BKP/449613/449613.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
       },
+      {
+        "cardId": "pk-cc_breakpoint-40-v-reverse-holo-3rd-place-league-challenge-stamp",
+        "idProduct": 449608,
+        "idExpansion": 1687,
+        "number": "40",
+        "catalogName": "Greninja [Shadow Stitching | Moonlight Slash]",
+        "image": "cards/pokemon/BREAKPOINT/040_REVERSE_HOLO_3RD_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1687",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/BKP/449608/449608.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_breakpoint-40-v-reverse-holo-1st-place-league-challenge-stamp",
+        "idProduct": 449598,
+        "idExpansion": 1687,
+        "number": "40",
+        "catalogName": "Greninja [Shadow Stitching | Moonlight Slash]",
+        "image": "cards/pokemon/BREAKPOINT/040_REVERSE_HOLO_1ST_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1687",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/BKP/449598/449598.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_breakpoint-40-v-reverse-holo-2nd-place-league-challenge-stamp",
+        "idProduct": 449603,
+        "idExpansion": 1687,
+        "number": "40",
+        "catalogName": "Greninja [Shadow Stitching | Moonlight Slash]",
+        "image": "cards/pokemon/BREAKPOINT/040_REVERSE_HOLO_2ND_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1687",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/BKP/449603/449603.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      }
+    ],
+    "unlisted": [
       {
         "cardId": "pk-cc_breakpoint-98b",
         "language": "ja",
@@ -60006,6 +60125,81 @@
           "matchedBy": "source-and-unique-name",
           "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4084"
         }
+      },
+      {
+        "cardId": "pk-cc_fates-collide-63-v-reverse-holo-4th-place-league-challenge-stamp",
+        "idProduct": 449723,
+        "idExpansion": 1706,
+        "number": "63",
+        "catalogName": "Lucario [Vacuum Wave | Fight Alone]",
+        "image": "cards/pokemon/FATES_COLLIDE/063_REVERSE_HOLO_4TH_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1706",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/FCO/449723/449723.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_fates-collide-63-v-reverse-holo-2nd-place-league-challenge-stamp",
+        "idProduct": 449713,
+        "idExpansion": 1706,
+        "number": "63",
+        "catalogName": "Lucario [Vacuum Wave | Fight Alone]",
+        "image": "cards/pokemon/FATES_COLLIDE/063_REVERSE_HOLO_2ND_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1706",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/FCO/449713/449713.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_fates-collide-63-v-reverse-holo-1st-place-league-challenge-stamp",
+        "idProduct": 449708,
+        "idExpansion": 1706,
+        "number": "63",
+        "catalogName": "Lucario [Vacuum Wave | Fight Alone]",
+        "image": "cards/pokemon/FATES_COLLIDE/063_REVERSE_HOLO_1ST_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1706",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/FCO/449708/449708.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_fates-collide-13-v-reverse-holo-league",
+        "idProduct": 371658,
+        "idExpansion": 1706,
+        "number": "13",
+        "catalogName": "Delphox [Flickering Flames | Psystorm]",
+        "image": "cards/pokemon/FATES_COLLIDE/013_REVERSE_HOLO_LEAGUE.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1706",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/FCO/371658/371658.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_fates-collide-12-v-reverse-holo-league",
+        "idProduct": 371655,
+        "idExpansion": 1706,
+        "number": "12",
+        "catalogName": "Braixen [Destructive Flame | Crackling Ribbon]",
+        "image": "cards/pokemon/FATES_COLLIDE/012_REVERSE_HOLO_LEAGUE.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1706",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/FCO/371655/371655.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
       }
     ],
     "unlisted": [
@@ -60016,24 +60210,6 @@
         "candidateProductIds": [
           289836,
           289837
-        ]
-      },
-      {
-        "cardId": "pk-cc_fates-collide-12-v-reverse-holo-league",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          371655,
-          289838
-        ]
-      },
-      {
-        "cardId": "pk-cc_fates-collide-13-v-reverse-holo-league",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          371658,
-          289839
         ]
       },
       {
@@ -60052,39 +60228,6 @@
         "candidateProductIds": [
           561877,
           561985
-        ]
-      },
-      {
-        "cardId": "pk-cc_fates-collide-63-v-reverse-holo-1st-place-league-challenge-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          449718,
-          449723,
-          449708,
-          449713
-        ]
-      },
-      {
-        "cardId": "pk-cc_fates-collide-63-v-reverse-holo-2nd-place-league-challenge-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          449718,
-          449713,
-          449723,
-          289884
-        ]
-      },
-      {
-        "cardId": "pk-cc_fates-collide-63-v-reverse-holo-4th-place-league-challenge-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          449723,
-          449718,
-          449708,
-          289884
         ]
       },
       {
@@ -64000,62 +64143,99 @@
           "artDistance": 4,
           "comparison": "Scansione originale CM confrontata con quella locale: illustrazione, numero e stampa; i timbri inglesi sono stati controllati separatamente."
         }
-      }
-    ],
-    "unlisted": [
+      },
       {
         "cardId": "pk-cc_steam-siege-15-v-reverse-holo-1st-place-league-challenge-stamp",
+        "idProduct": 450468,
+        "idExpansion": 1716,
+        "number": "15",
+        "catalogName": "Volcarona [Shimmering Scales | Power Hurricane]",
+        "image": "cards/pokemon/STEAM_SIEGE/015_REVERSE_HOLO_1ST_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          450478,
-          450468,
-          450483,
-          291522
-        ]
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1716",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/STS/450468/450468.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
       },
       {
         "cardId": "pk-cc_steam-siege-15-v-reverse-holo-2nd-place-league-challenge-stamp",
+        "idProduct": 450473,
+        "idExpansion": 1716,
+        "number": "15",
+        "catalogName": "Volcarona [Shimmering Scales | Power Hurricane]",
+        "image": "cards/pokemon/STEAM_SIEGE/015_REVERSE_HOLO_2ND_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          450478,
-          450468,
-          450473,
-          450483
-        ]
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1716",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/STS/450473/450473.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
       },
       {
         "cardId": "pk-cc_steam-siege-15-v-reverse-holo-3rd-place-league-challenge-stamp",
+        "idProduct": 450478,
+        "idExpansion": 1716,
+        "number": "15",
+        "catalogName": "Volcarona [Shimmering Scales | Power Hurricane]",
+        "image": "cards/pokemon/STEAM_SIEGE/015_REVERSE_HOLO_3RD_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          450468,
-          450478,
-          450473,
-          450483
-        ]
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1716",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/STS/450478/450478.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
       },
       {
         "cardId": "pk-cc_steam-siege-15-v-reverse-holo-4th-place-league-challenge-stamp",
+        "idProduct": 450483,
+        "idExpansion": 1716,
+        "number": "15",
+        "catalogName": "Volcarona [Shimmering Scales | Power Hurricane]",
+        "image": "cards/pokemon/STEAM_SIEGE/015_REVERSE_HOLO_4TH_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          450483,
-          450468,
-          450478,
-          291522
-        ]
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1716",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/STS/450483/450483.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
       },
       {
         "cardId": "pk-cc_steam-siege-25-v-reverse-holo-league",
+        "idProduct": 371608,
+        "idExpansion": 1716,
+        "number": "25",
+        "catalogName": "Volcanion [Power Heater | Steam Artillery]",
+        "image": "cards/pokemon/STEAM_SIEGE/025_REVERSE_HOLO_LEAGUE.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          291617,
-          371608
-        ]
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1716",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/STS/371608/371608.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
       },
+      {
+        "cardId": "pk-cc_steam-siege-104-v-reverse-holo-regional-championships-stamp",
+        "idProduct": 451708,
+        "idExpansion": 1716,
+        "number": "104",
+        "catalogName": "Pokémon Ranger",
+        "image": "cards/pokemon/STEAM_SIEGE/104_REVERSE_HOLO_REGIONAL_CHAMPIONSHIPS_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1716",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/STS/451708/451708.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      }
+    ],
+    "unlisted": [
       {
         "cardId": "pk-cc_steam-siege-103-v-reverse-holo-league-cup-stamp",
         "language": "en",
@@ -64072,16 +64252,6 @@
         "candidateProductIds": [
           291481,
           449193
-        ]
-      },
-      {
-        "cardId": "pk-cc_steam-siege-104-v-reverse-holo-regional-championships-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          291551,
-          451708,
-          291560
         ]
       },
       {
@@ -67734,18 +67904,114 @@
           "artDistance": 2,
           "comparison": "Illustrazione e testo confrontati con la scansione originale CM nella raccolta giapponese corrispondente."
         }
+      },
+      {
+        "cardId": "pk-cc_evolutions-53-v-holo-2nd-place-league-challenge-stamp",
+        "idProduct": 449173,
+        "idExpansion": 1742,
+        "number": "53",
+        "catalogName": "Mew [Psy Bolt]",
+        "image": "cards/pokemon/EVOLUTIONS/053_HOLO_2ND_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1742",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/EVO/449173/449173.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_evolutions-53-v-holo-1st-place-league-challenge-stamp",
+        "idProduct": 449168,
+        "idExpansion": 1742,
+        "number": "53",
+        "catalogName": "Mew [Psy Bolt]",
+        "image": "cards/pokemon/EVOLUTIONS/053_HOLO_1ST_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1742",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/EVO/449168/449168.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_evolutions-53-v-holo-3rd-place-league-challenge-stamp",
+        "idProduct": 449178,
+        "idExpansion": 1742,
+        "number": "53",
+        "catalogName": "Mew [Psy Bolt]",
+        "image": "cards/pokemon/EVOLUTIONS/053_HOLO_3RD_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1742",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/EVO/449178/449178.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_evolutions-11-v-holo-prerelease",
+        "idProduct": 671274,
+        "idExpansion": 1742,
+        "number": "11",
+        "catalogName": "Charizard [Energy Burn | Fire Spin]",
+        "image": "cards/pokemon/EVOLUTIONS/011_HOLO_PRERELEASE.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1742",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/EVO/671274/671274.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_evolutions-34-v-holo-prerelease",
+        "idProduct": 671276,
+        "idExpansion": 1742,
+        "number": "34",
+        "catalogName": "Gyarados [Dragon Rage | Bubblebeam]",
+        "image": "cards/pokemon/EVOLUTIONS/034_HOLO_PRERELEASE.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1742",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/EVO/671276/671276.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_evolutions-53-v-holo-4th-place-league-challenge-stamp",
+        "idProduct": 450038,
+        "idExpansion": 1742,
+        "number": "53",
+        "catalogName": "Mew [Psy Bolt]",
+        "image": "cards/pokemon/EVOLUTIONS/053_HOLO_4TH_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1742",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/EVO/450038/450038.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_evolutions-59-v-holo-prerelease",
+        "idProduct": 671275,
+        "idExpansion": 1742,
+        "number": "59",
+        "catalogName": "Machamp [Counterattack | Seismic Toss]",
+        "image": "cards/pokemon/EVOLUTIONS/059_HOLO_PRERELEASE.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1742",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/EVO/671275/671275.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
       }
     ],
     "unlisted": [
-      {
-        "cardId": "pk-cc_evolutions-11-v-holo-prerelease",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          293368,
-          671274
-        ]
-      },
       {
         "cardId": "pk-cc_evolutions-11-v-holo-staff-prerelease",
         "language": "en",
@@ -67753,15 +68019,6 @@
         "candidateProductIds": [
           671274,
           293368
-        ]
-      },
-      {
-        "cardId": "pk-cc_evolutions-34-v-holo-prerelease",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          293391,
-          671276
         ]
       },
       {
@@ -67781,59 +68038,6 @@
           293405,
           901314,
           671277
-        ]
-      },
-      {
-        "cardId": "pk-cc_evolutions-53-v-holo-1st-place-league-challenge-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          449173,
-          449178,
-          450038,
-          449168
-        ]
-      },
-      {
-        "cardId": "pk-cc_evolutions-53-v-holo-2nd-place-league-challenge-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          450038,
-          449173,
-          449178,
-          449168
-        ]
-      },
-      {
-        "cardId": "pk-cc_evolutions-53-v-holo-3rd-place-league-challenge-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          449168,
-          450038,
-          449173,
-          449178
-        ]
-      },
-      {
-        "cardId": "pk-cc_evolutions-53-v-holo-4th-place-league-challenge-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          293407,
-          449168,
-          449178,
-          449173
-        ]
-      },
-      {
-        "cardId": "pk-cc_evolutions-59-v-holo-prerelease",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          293427,
-          671275
         ]
       },
       {
@@ -73553,49 +73757,84 @@
           "artDistance": 8,
           "comparison": "Scansione originale CM confrontata con quella locale: illustrazione, numero e stampa; i timbri inglesi sono stati controllati separatamente."
         }
-      }
-    ],
-    "unlisted": [
-      {
-        "cardId": "pk-cc_sun-moon-20-v-reverse-holo-2nd-place-league-challenge-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          450433,
-          450438,
-          450443,
-          450428
-        ]
       },
       {
-        "cardId": "pk-cc_sun-moon-20-v-reverse-holo-3rd-place-league-challenge-stamp",
+        "cardId": "pk-cc_sun-moon-128-v-reverse-holo-regional-championships-stamp",
+        "idProduct": 449198,
+        "idExpansion": 1745,
+        "number": "128",
+        "catalogName": "Professor Kukui",
+        "image": "cards/pokemon/SUN_MOON/128_REVERSE_HOLO_REGIONAL_CHAMPIONSHIPS_STAMP.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          450428,
-          450433,
-          450438,
-          450443
-        ]
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1745",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SUM/449198/449198.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
       },
       {
         "cardId": "pk-cc_sun-moon-26-v-reverse-holo-league",
+        "idProduct": 295336,
+        "idExpansion": 1745,
+        "number": "26",
+        "catalogName": "Incineroar [Fire Fang | Darkest Lariat]",
+        "image": "cards/pokemon/SUN_MOON/026_REVERSE_HOLO_LEAGUE.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          295336,
-          295335
-        ]
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1745",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SUM/295336/295336.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_sun-moon-20-v-reverse-holo-2nd-place-league-challenge-stamp",
+        "idProduct": 450433,
+        "idExpansion": 1745,
+        "number": "20",
+        "catalogName": "Tsareena [Queenly Majesty | Trop Kick]",
+        "image": "cards/pokemon/SUN_MOON/020_REVERSE_HOLO_2ND_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1745",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SUM/450433/450433.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_sun-moon-20-v-reverse-holo-3rd-place-league-challenge-stamp",
+        "idProduct": 450438,
+        "idExpansion": 1745,
+        "number": "20",
+        "catalogName": "Tsareena [Queenly Majesty | Trop Kick]",
+        "image": "cards/pokemon/SUN_MOON/020_REVERSE_HOLO_3RD_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1745",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SUM/450438/450438.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
       },
       {
         "cardId": "pk-cc_sun-moon-41-v-reverse-holo-league",
+        "idProduct": 295352,
+        "idExpansion": 1745,
+        "number": "41",
+        "catalogName": "Primarina [Disarming Voice | Sparkling Aria]",
+        "image": "cards/pokemon/SUN_MOON/041_REVERSE_HOLO_LEAGUE.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          295351,
-          295352
-        ]
-      },
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1745",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SUM/295352/295352.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      }
+    ],
+    "unlisted": [
       {
         "cardId": "pk-cc_sun-moon-123-v-reverse-holo-staff-league-cup-stamp",
         "language": "en",
@@ -73604,16 +73843,6 @@
           449188,
           295436,
           295471
-        ]
-      },
-      {
-        "cardId": "pk-cc_sun-moon-128-v-reverse-holo-regional-championships-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          449198,
-          295441,
-          295461
         ]
       },
       {
@@ -79745,76 +79974,118 @@
           "artDistance": 6,
           "comparison": "Scansione originale CM confrontata con quella locale: illustrazione, numero e stampa; i timbri inglesi sono stati controllati separatamente."
         }
+      },
+      {
+        "cardId": "pk-cc_guardians-rising-14-v-reverse-holo-league",
+        "idProduct": 371618,
+        "idExpansion": 1800,
+        "number": "14",
+        "catalogName": "Oricorio [Passionate Dance | Kindle]",
+        "image": "cards/pokemon/GUARDIANS_RISING/014_REVERSE_HOLO_LEAGUE.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1800",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/GRI/371618/371618.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_guardians-rising-55-v-reverse-holo-3rd-place-league-challenge-stamp",
+        "idProduct": 450068,
+        "idExpansion": 1800,
+        "number": "55",
+        "catalogName": "Oricorio [Vital Dance | Casual Slap]",
+        "image": "cards/pokemon/GUARDIANS_RISING/055_REVERSE_HOLO_3RD_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1800",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/GRI/450068/450068.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_guardians-rising-55-v-reverse-holo-4th-place-league-challenge-stamp",
+        "idProduct": 450073,
+        "idExpansion": 1800,
+        "number": "55",
+        "catalogName": "Oricorio [Vital Dance | Casual Slap]",
+        "image": "cards/pokemon/GUARDIANS_RISING/055_REVERSE_HOLO_4TH_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1800",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/GRI/450073/450073.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_guardians-rising-126-v-reverse-holo-regional-championships-stamp",
+        "idProduct": 448208,
+        "idExpansion": 1800,
+        "number": "126",
+        "catalogName": "Hala",
+        "image": "cards/pokemon/GUARDIANS_RISING/126_REVERSE_HOLO_REGIONAL_CHAMPIONSHIPS_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1800",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/GRI/448208/448208.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_guardians-rising-55-v-reverse-holo-2nd-place-league-challenge-stamp",
+        "idProduct": 450063,
+        "idExpansion": 1800,
+        "number": "55",
+        "catalogName": "Oricorio [Vital Dance | Casual Slap]",
+        "image": "cards/pokemon/GUARDIANS_RISING/055_REVERSE_HOLO_2ND_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1800",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/GRI/450063/450063.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_guardians-rising-21-v-cosmos-holo-toys-r-us-stamp",
+        "idProduct": 319255,
+        "idExpansion": 1800,
+        "number": "21",
+        "catalogName": "Alolan Vulpix [Beacon | Icy Snow]",
+        "image": "cards/pokemon/GUARDIANS_RISING/021_COSMOS_HOLO_TOYS_R_US_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1800",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/GRI/319255/319255.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_guardians-rising-119-v-reverse-holo-league-cup-stamp",
+        "idProduct": 371652,
+        "idExpansion": 1800,
+        "number": "119",
+        "catalogName": "Aqua Patch",
+        "image": "cards/pokemon/GUARDIANS_RISING/119_REVERSE_HOLO_LEAGUE_CUP_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1800",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/GRI/371652/371652.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
       }
     ],
     "unlisted": [
       {
-        "cardId": "pk-cc_guardians-rising-14-v-reverse-holo-league",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          371618,
-          297478,
-          371619,
-          297518
-        ]
-      },
-      {
-        "cardId": "pk-cc_guardians-rising-21-v-cosmos-holo-toys-r-us-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          319255,
-          886902
-        ]
-      },
-      {
-        "cardId": "pk-cc_guardians-rising-55-v-reverse-holo-2nd-place-league-challenge-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          450073,
-          450058,
-          450063,
-          450068
-        ]
-      },
-      {
-        "cardId": "pk-cc_guardians-rising-55-v-reverse-holo-3rd-place-league-challenge-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          450063,
-          450073,
-          450068,
-          450058
-        ]
-      },
-      {
-        "cardId": "pk-cc_guardians-rising-55-v-reverse-holo-4th-place-league-challenge-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          450063,
-          450068,
-          450073,
-          450058
-        ]
-      },
-      {
         "cardId": "pk-cc_guardians-rising-60a",
         "language": "ja",
         "reason": "Scansione proveniente da TAG_TEAM_GX_PREMIUM_TRAINER_BOX_JP: mazzo, raccolta o promo giapponesi da verificare separatamente. Non usare il prezzo inglese."
-      },
-      {
-        "cardId": "pk-cc_guardians-rising-119-v-reverse-holo-league-cup-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          371652,
-          297571,
-          297609
-        ]
       },
       {
         "cardId": "pk-cc_guardians-rising-119-v-reverse-holo-staff-league-cup-stamp",
@@ -79848,16 +80119,6 @@
         "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
         "candidateProductIds": [
           449138
-        ]
-      },
-      {
-        "cardId": "pk-cc_guardians-rising-126-v-reverse-holo-regional-championships-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          448208,
-          297578,
-          296848
         ]
       },
       {
@@ -85765,20 +86026,114 @@
           "artDistance": 4,
           "comparison": "Scansione originale CM confrontata con quella locale: illustrazione, numero e stampa; i timbri inglesi sono stati controllati separatamente."
         }
+      },
+      {
+        "cardId": "pk-cc_burning-shadows-115-v-reverse-holo-regional-championships-stamp",
+        "idProduct": 449618,
+        "idExpansion": 1824,
+        "number": "115",
+        "catalogName": "Guzma",
+        "image": "cards/pokemon/BURNING_SHADOWS/115_REVERSE_HOLO_REGIONAL_CHAMPIONSHIPS_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1824",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/BUS/449618/449618.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_burning-shadows-87-v-reverse-holo-league",
+        "idProduct": 371621,
+        "idExpansion": 1824,
+        "number": "87",
+        "catalogName": "Darkrai [Hypnoblast | Dark Raid]",
+        "image": "cards/pokemon/BURNING_SHADOWS/087_REVERSE_HOLO_LEAGUE.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1824",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/BUS/371621/371621.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_burning-shadows-100-v-reverse-holo-league",
+        "idProduct": 371623,
+        "idExpansion": 1824,
+        "number": "100",
+        "catalogName": "Zygarde [Land Crush | Core Enforcer]",
+        "image": "cards/pokemon/BURNING_SHADOWS/100_REVERSE_HOLO_LEAGUE.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1824",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/BUS/371623/371623.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_burning-shadows-112a-v-reverse-holo-4th-place-league-challenge-stamp",
+        "idProduct": 449253,
+        "idExpansion": 1824,
+        "number": "112a",
+        "catalogName": "Acerola",
+        "image": "cards/pokemon/BURNING_SHADOWS/112A_REVERSE_HOLO_4TH_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1824",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/BUS/449253/449253.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_burning-shadows-112a-v-reverse-holo-3rd-place-league-challenge-stamp",
+        "idProduct": 449248,
+        "idExpansion": 1824,
+        "number": "112a",
+        "catalogName": "Acerola",
+        "image": "cards/pokemon/BURNING_SHADOWS/112A_REVERSE_HOLO_3RD_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1824",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/BUS/449248/449248.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_burning-shadows-41-v-reverse-holo-2nd-place-league-challenge-stamp",
+        "idProduct": 450208,
+        "idExpansion": 1824,
+        "number": "41",
+        "catalogName": "Raichu [Evoshock | Volt Tackle]",
+        "image": "cards/pokemon/BURNING_SHADOWS/041_REVERSE_HOLO_2ND_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1824",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/BUS/450208/450208.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_burning-shadows-94-v-reverse-holo-league",
+        "idProduct": 371622,
+        "idExpansion": 1824,
+        "number": "94",
+        "catalogName": "Diancie [Sparkling Wish | Diamond Storm]",
+        "image": "cards/pokemon/BURNING_SHADOWS/094_REVERSE_HOLO_LEAGUE.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1824",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/BUS/371622/371622.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
       }
     ],
     "unlisted": [
-      {
-        "cardId": "pk-cc_burning-shadows-41-v-reverse-holo-2nd-place-league-challenge-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          450218,
-          450203,
-          299445,
-          450208
-        ]
-      },
       {
         "cardId": "pk-cc_burning-shadows-41-v-reverse-holo-3rd-place-league-challenge-stamp",
         "language": "en",
@@ -85791,56 +86146,7 @@
         ]
       },
       {
-        "cardId": "pk-cc_burning-shadows-87-v-reverse-holo-league",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          371621,
-          299489
-        ]
-      },
-      {
-        "cardId": "pk-cc_burning-shadows-94-v-reverse-holo-league",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          299495,
-          371622
-        ]
-      },
-      {
-        "cardId": "pk-cc_burning-shadows-100-v-reverse-holo-league",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          371623,
-          299501
-        ]
-      },
-      {
         "cardId": "pk-cc_burning-shadows-112a-v-reverse-holo-2nd-place-league-challenge-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          449243,
-          449248,
-          449253,
-          371642
-        ]
-      },
-      {
-        "cardId": "pk-cc_burning-shadows-112a-v-reverse-holo-3rd-place-league-challenge-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          449243,
-          449248,
-          449253,
-          371642
-        ]
-      },
-      {
-        "cardId": "pk-cc_burning-shadows-112a-v-reverse-holo-4th-place-league-challenge-stamp",
         "language": "en",
         "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
         "candidateProductIds": [
@@ -85858,17 +86164,6 @@
           299514,
           371654,
           299559
-        ]
-      },
-      {
-        "cardId": "pk-cc_burning-shadows-115-v-reverse-holo-regional-championships-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          298778,
-          449618,
-          449623,
-          299541
         ]
       },
       {
@@ -90155,96 +90450,139 @@
           "artDistance": 10,
           "comparison": "Scansione originale CM confrontata con quella locale: illustrazione, numero e stampa; i timbri inglesi sono stati controllati separatamente."
         }
+      },
+      {
+        "cardId": "pk-cc_crimson-invasion-68-v-reverse-holo-league",
+        "idProduct": 371626,
+        "idExpansion": 1843,
+        "number": "68",
+        "catalogName": "Registeel [Turbo Arm | Iron Hand]",
+        "image": "cards/pokemon/CRIMSON_INVASION/068_REVERSE_HOLO_LEAGUE.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1843",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/CIN/371626/371626.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_crimson-invasion-75-v-cosmos-holo-toys-r-us-stamp",
+        "idProduct": 708073,
+        "idExpansion": 1843,
+        "number": "75",
+        "catalogName": "Jangmo-o [Headbutt | Gentle Slap]",
+        "image": "cards/pokemon/CRIMSON_INVASION/075_COSMOS_HOLO_TOYS_R_US_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1843",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/CIN/708073/708073.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_crimson-invasion-84-v-reverse-holo-3rd-place-league-challenge-stamp",
+        "idProduct": 450298,
+        "idExpansion": 1843,
+        "number": "84",
+        "catalogName": "Regigigas [Seal of Antiquity | Giant Stomp]",
+        "image": "cards/pokemon/CRIMSON_INVASION/084_REVERSE_HOLO_3RD_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1843",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/CIN/450298/450298.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_crimson-invasion-84-v-reverse-holo-4th-place-league-challenge-stamp",
+        "idProduct": 450303,
+        "idExpansion": 1843,
+        "number": "84",
+        "catalogName": "Regigigas [Seal of Antiquity | Giant Stomp]",
+        "image": "cards/pokemon/CRIMSON_INVASION/084_REVERSE_HOLO_4TH_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1843",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/CIN/450303/450303.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_crimson-invasion-84-v-reverse-holo-1st-place-league-challenge-stamp",
+        "idProduct": 450288,
+        "idExpansion": 1843,
+        "number": "84",
+        "catalogName": "Regigigas [Seal of Antiquity | Giant Stomp]",
+        "image": "cards/pokemon/CRIMSON_INVASION/084_REVERSE_HOLO_1ST_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1843",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/CIN/450288/450288.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_crimson-invasion-84-v-reverse-holo-2nd-place-league-challenge-stamp",
+        "idProduct": 450293,
+        "idExpansion": 1843,
+        "number": "84",
+        "catalogName": "Regigigas [Seal of Antiquity | Giant Stomp]",
+        "image": "cards/pokemon/CRIMSON_INVASION/084_REVERSE_HOLO_2ND_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1843",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/CIN/450293/450293.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_crimson-invasion-28-v-reverse-holo-league",
+        "idProduct": 371624,
+        "idExpansion": 1843,
+        "number": "28",
+        "catalogName": "Regice [Iceberg Shield | Frost Smash]",
+        "image": "cards/pokemon/CRIMSON_INVASION/028_REVERSE_HOLO_LEAGUE.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1843",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/CIN/371624/371624.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_crimson-invasion-53-v-reverse-holo-league",
+        "idProduct": 371625,
+        "idExpansion": 1843,
+        "number": "53",
+        "catalogName": "Regirock [Rock Peak Growl | Tough Swing]",
+        "image": "cards/pokemon/CRIMSON_INVASION/053_REVERSE_HOLO_LEAGUE.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1843",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/CIN/371625/371625.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
       }
     ],
     "unlisted": [
       {
-        "cardId": "pk-cc_crimson-invasion-28-v-reverse-holo-league",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          311878,
-          371624
-        ]
-      },
-      {
-        "cardId": "pk-cc_crimson-invasion-53-v-reverse-holo-league",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          311903,
-          371625
-        ]
-      },
-      {
-        "cardId": "pk-cc_crimson-invasion-68-v-reverse-holo-league",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          371626,
-          311916
-        ]
-      },
-      {
         "cardId": "pk-cc_crimson-invasion-75-v-cosmos-holo-ebgames-stamp",
         "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
+        "reason": "La scansione 708073 mostra il timbro Toys “R” Us. La stampa locale ha il timbro EB Games: serve una scheda con quel logo e la stessa finitura.",
         "candidateProductIds": [
-          708073,
           311922
-        ]
-      },
-      {
-        "cardId": "pk-cc_crimson-invasion-75-v-cosmos-holo-toys-r-us-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          311922,
-          708073
-        ]
-      },
-      {
-        "cardId": "pk-cc_crimson-invasion-84-v-reverse-holo-1st-place-league-challenge-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          311931,
-          450303,
-          450293,
-          450288
-        ]
-      },
-      {
-        "cardId": "pk-cc_crimson-invasion-84-v-reverse-holo-2nd-place-league-challenge-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          311931,
-          450298,
-          450293,
-          450303
-        ]
-      },
-      {
-        "cardId": "pk-cc_crimson-invasion-84-v-reverse-holo-3rd-place-league-challenge-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          311931,
-          450298,
-          450293,
-          450303
-        ]
-      },
-      {
-        "cardId": "pk-cc_crimson-invasion-84-v-reverse-holo-4th-place-league-challenge-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          311931,
-          450298,
-          450303,
-          450293
+        ],
+        "checkedAt": "2026-12-11",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/51/CIN/708073/708073.jpg"
         ]
       },
       {
@@ -96220,18 +96558,144 @@
           "matchedBy": "source-and-unique-name",
           "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3821"
         }
+      },
+      {
+        "cardId": "pk-cc_ultra-prism-153a-v-reverse-holo-4th-place-league-challenge-stamp",
+        "idProduct": 449883,
+        "idExpansion": 2065,
+        "number": "153a",
+        "catalogName": "Lusamine",
+        "image": "cards/pokemon/ULTRA_PRISM/153A_REVERSE_HOLO_4TH_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2065",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/UPR/449883/449883.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_ultra-prism-9-v-reverse-holo-league",
+        "idProduct": 371627,
+        "idExpansion": 2065,
+        "number": "9",
+        "catalogName": "Torterra [Giga Drain | Earthquake]",
+        "image": "cards/pokemon/ULTRA_PRISM/009_REVERSE_HOLO_LEAGUE.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2065",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/UPR/371627/371627.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_ultra-prism-153a-v-reverse-holo-3rd-place-league-challenge-stamp",
+        "idProduct": 449888,
+        "idExpansion": 2065,
+        "number": "153a",
+        "catalogName": "Lusamine",
+        "image": "cards/pokemon/ULTRA_PRISM/153A_REVERSE_HOLO_3RD_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2065",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/UPR/449888/449888.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_ultra-prism-119-v-reverse-holo-regional-championships-stamp",
+        "idProduct": 448218,
+        "idExpansion": 2065,
+        "number": "119",
+        "catalogName": "Cynthia",
+        "image": "cards/pokemon/ULTRA_PRISM/119_REVERSE_HOLO_REGIONAL_CHAMPIONSHIPS_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2065",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/UPR/448218/448218.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_ultra-prism-34-v-reverse-holo-league",
+        "idProduct": 371629,
+        "idExpansion": 2065,
+        "number": "34",
+        "catalogName": "Empoleon [Total Command | Whirlpool]",
+        "image": "cards/pokemon/ULTRA_PRISM/034_REVERSE_HOLO_LEAGUE.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2065",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/UPR/371629/371629.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_ultra-prism-83-v-reverse-holo-3rd-place-league-challenge-stamp",
+        "idProduct": 449948,
+        "idExpansion": 2065,
+        "number": "83",
+        "catalogName": "Magnezone [Magnetic Circuit | Zap Cannon]",
+        "image": "cards/pokemon/ULTRA_PRISM/083_REVERSE_HOLO_3RD_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2065",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/UPR/449948/449948.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_ultra-prism-83-v-reverse-holo-2nd-place-league-challenge-stamp",
+        "idProduct": 449943,
+        "idExpansion": 2065,
+        "number": "83",
+        "catalogName": "Magnezone [Magnetic Circuit | Zap Cannon]",
+        "image": "cards/pokemon/ULTRA_PRISM/083_REVERSE_HOLO_2ND_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2065",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/UPR/449943/449943.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_ultra-prism-83-v-reverse-holo-1st-place-league-challenge-stamp",
+        "idProduct": 449938,
+        "idExpansion": 2065,
+        "number": "83",
+        "catalogName": "Magnezone [Magnetic Circuit | Zap Cannon]",
+        "image": "cards/pokemon/ULTRA_PRISM/083_REVERSE_HOLO_1ST_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2065",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/UPR/449938/449938.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_ultra-prism-83-v-reverse-holo-4th-place-league-challenge-stamp",
+        "idProduct": 449953,
+        "idExpansion": 2065,
+        "number": "83",
+        "catalogName": "Magnezone [Magnetic Circuit | Zap Cannon]",
+        "image": "cards/pokemon/ULTRA_PRISM/083_REVERSE_HOLO_4TH_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2065",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/UPR/449953/449953.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
       }
     ],
     "unlisted": [
-      {
-        "cardId": "pk-cc_ultra-prism-9-v-reverse-holo-league",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          315941,
-          371627
-        ]
-      },
       {
         "cardId": "pk-cc_ultra-prism-23-v-reverse-holo-league",
         "language": "en",
@@ -96241,75 +96705,11 @@
         ]
       },
       {
-        "cardId": "pk-cc_ultra-prism-34-v-reverse-holo-league",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          315965,
-          371629
-        ]
-      },
-      {
-        "cardId": "pk-cc_ultra-prism-83-v-reverse-holo-1st-place-league-challenge-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          449948,
-          449943,
-          449953,
-          449938
-        ]
-      },
-      {
-        "cardId": "pk-cc_ultra-prism-83-v-reverse-holo-2nd-place-league-challenge-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          449948,
-          449943,
-          449938,
-          449953
-        ]
-      },
-      {
-        "cardId": "pk-cc_ultra-prism-83-v-reverse-holo-3rd-place-league-challenge-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          449948,
-          449943,
-          449938,
-          449953
-        ]
-      },
-      {
-        "cardId": "pk-cc_ultra-prism-83-v-reverse-holo-4th-place-league-challenge-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          449948,
-          449943,
-          449938,
-          449953
-        ]
-      },
-      {
         "cardId": "pk-cc_ultra-prism-88-v-cosmos-holo-ultra-prism-stamp",
         "language": "en",
         "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
         "candidateProductIds": [
           316015
-        ]
-      },
-      {
-        "cardId": "pk-cc_ultra-prism-119-v-reverse-holo-regional-championships-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          316045,
-          448218,
-          449098,
-          316072
         ]
       },
       {
@@ -96364,28 +96764,6 @@
           449878,
           448153,
           449888
-        ]
-      },
-      {
-        "cardId": "pk-cc_ultra-prism-153a-v-reverse-holo-3rd-place-league-challenge-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          449888,
-          449878,
-          449883,
-          448153
-        ]
-      },
-      {
-        "cardId": "pk-cc_ultra-prism-153a-v-reverse-holo-4th-place-league-challenge-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          449883,
-          449878,
-          449888,
-          448153
         ]
       }
     ],
@@ -101436,53 +101814,114 @@
           "artDistance": 10,
           "comparison": "Scansione originale CM confrontata con quella locale: illustrazione, numero e stampa; i timbri inglesi sono stati controllati separatamente."
         }
-      }
-    ],
-    "unlisted": [
-      {
-        "cardId": "pk-cc_forbidden-light-51-v-reverse-holo-1st-place-league-challenge-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          449993,
-          449978,
-          449983,
-          449988
-        ]
       },
       {
-        "cardId": "pk-cc_forbidden-light-51-v-reverse-holo-2nd-place-league-challenge-stamp",
+        "cardId": "pk-cc_forbidden-light-102-v-reverse-holo-league",
+        "idProduct": 371632,
+        "idExpansion": 2075,
+        "number": "102",
+        "catalogName": "Beast Ring",
+        "image": "cards/pokemon/FORBIDDEN_LIGHT/102_REVERSE_HOLO_LEAGUE.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          449978,
-          449988,
-          449983,
-          449993
-        ]
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2075",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/FLI/371632/371632.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
       },
       {
-        "cardId": "pk-cc_forbidden-light-51-v-reverse-holo-3rd-place-league-challenge-stamp",
+        "cardId": "pk-cc_forbidden-light-80-v-reverse-holo-league",
+        "idProduct": 371631,
+        "idExpansion": 2075,
+        "number": "80",
+        "catalogName": "Guzzlord [Lord's Valley]",
+        "image": "cards/pokemon/FORBIDDEN_LIGHT/080_REVERSE_HOLO_LEAGUE.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          449993,
-          449988,
-          449978,
-          449983
-        ]
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2075",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/FLI/371631/371631.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
       },
       {
         "cardId": "pk-cc_forbidden-light-51-v-reverse-holo-4th-place-league-challenge-stamp",
+        "idProduct": 449993,
+        "idExpansion": 2075,
+        "number": "51",
+        "catalogName": "Malamar [Psychic Recharge | Psychic Sphere]",
+        "image": "cards/pokemon/FORBIDDEN_LIGHT/051_REVERSE_HOLO_4TH_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          449988,
-          449978,
-          449983,
-          449993
-        ]
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2075",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/FLI/449993/449993.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
       },
+      {
+        "cardId": "pk-cc_forbidden-light-51-v-reverse-holo-1st-place-league-challenge-stamp",
+        "idProduct": 449978,
+        "idExpansion": 2075,
+        "number": "51",
+        "catalogName": "Malamar [Psychic Recharge | Psychic Sphere]",
+        "image": "cards/pokemon/FORBIDDEN_LIGHT/051_REVERSE_HOLO_1ST_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2075",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/FLI/449978/449978.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_forbidden-light-105-v-reverse-holo-regional-championships-stamp",
+        "idProduct": 451703,
+        "idExpansion": 2075,
+        "number": "105",
+        "catalogName": "Diantha",
+        "image": "cards/pokemon/FORBIDDEN_LIGHT/105_REVERSE_HOLO_REGIONAL_CHAMPIONSHIPS_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2075",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/FLI/451703/451703.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_forbidden-light-51-v-reverse-holo-3rd-place-league-challenge-stamp",
+        "idProduct": 449983,
+        "idExpansion": 2075,
+        "number": "51",
+        "catalogName": "Malamar [Psychic Recharge | Psychic Sphere]",
+        "image": "cards/pokemon/FORBIDDEN_LIGHT/051_REVERSE_HOLO_3RD_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2075",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/FLI/449983/449983.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_forbidden-light-51-v-reverse-holo-2nd-place-league-challenge-stamp",
+        "idProduct": 449988,
+        "idExpansion": 2075,
+        "number": "51",
+        "catalogName": "Malamar [Psychic Recharge | Psychic Sphere]",
+        "image": "cards/pokemon/FORBIDDEN_LIGHT/051_REVERSE_HOLO_2ND_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2075",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/FLI/449988/449988.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      }
+    ],
+    "unlisted": [
       {
         "cardId": "pk-cc_forbidden-light-72-v-cosmos-holo-legendary-pokemon-stamp",
         "language": "en",
@@ -101490,26 +101929,6 @@
         "candidateProductIds": [
           355589,
           355658
-        ]
-      },
-      {
-        "cardId": "pk-cc_forbidden-light-80-v-reverse-holo-league",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          320584,
-          371631
-        ]
-      },
-      {
-        "cardId": "pk-cc_forbidden-light-102-v-reverse-holo-league",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          371632,
-          449288,
-          355615,
-          355652
         ]
       },
       {
@@ -101521,16 +101940,6 @@
           371632,
           355615,
           355652
-        ]
-      },
-      {
-        "cardId": "pk-cc_forbidden-light-105-v-reverse-holo-regional-championships-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          355618,
-          451703,
-          355641
         ]
       },
       {

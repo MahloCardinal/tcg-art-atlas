@@ -4060,19 +4060,15 @@
         "ja",
         874982,
         1
+      ],
+      [
+        "op-TCG710740",
+        "en",
+        901284,
+        2
       ]
     ],
-    "unlisted": [
-      {
-        "cardId": "op-TCG710740",
-        "language": "en",
-        "reason": "Confrontate le scansioni CM originali delle Nami da torneo: 901284 (V.2) ha il timbro FINALIST, 901285 (V.1) ha WINNER. La scansione locale Top 64 non mostra questi timbri. Non assegnare i prezzi delle due finiture alla versione senza timbro; la sola illustrazione coincidente non è sufficiente.",
-        "candidateProductIds": [
-          901284,
-          901285
-        ]
-      }
-    ],
+    "unlisted": [],
     "sharedProducts": {},
     "reviewNotes": [
       "Codice ed edizione verificati nel Product Catalog CardMarket. Le tabelle sono curate: non riassegnare durante il refresh.",
@@ -4145,6 +4141,17 @@
         "idExpansion": 5303,
         "source": "https://www.cardmarket.com/it/OnePiece/Products/Singles/Unnumbered-Promos/Nami-OP15-108",
         "reason": "Dash Pack inglese: codice, illustrazione, bordo e dicitura NOT FOR SALE confrontati visivamente con la scansione originale CM. CardMarket la cataloga in Unnumbered Promos, distinta dalla carta base del booster e dalle versioni promozionali o torneo successive."
+      },
+      "901284": {
+        "idExpansion": 5262,
+        "cardIds": [
+          "op-TCG710740"
+        ],
+        "languages": [
+          "en"
+        ],
+        "reason": "Nami Top 64, bordo oro. La scansione CardMarket V.2 coincide con quella locale. La V.1 ha bordo argento.",
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Special-Tournaments-Promos/Nami-OP15-108-V2"
       }
     },
     "verificationNotes": [
@@ -17133,6 +17140,24 @@
         "ja",
         786555,
         1
+      ],
+      [
+        "op-OP09-051_p1",
+        "ja",
+        786419,
+        null
+      ],
+      [
+        "op-OP09-051_p2",
+        "ja",
+        786421,
+        null
+      ],
+      [
+        "op-OP09-051_p3",
+        "ja",
+        786420,
+        null
       ]
     ],
     "unlisted": [
@@ -17270,21 +17295,6 @@
         "cardId": "op-OP09-050_p2",
         "language": "en",
         "reason": "Stampa di un prodotto evento/promo diverso dal booster; non usare il prezzo della stampa base"
-      },
-      {
-        "cardId": "op-OP09-051_p1",
-        "language": "ja",
-        "reason": "Associazione da verificare: varianti con anteprime mancanti o identiche"
-      },
-      {
-        "cardId": "op-OP09-051_p2",
-        "language": "ja",
-        "reason": "Associazione da verificare: varianti con anteprime mancanti o identiche"
-      },
-      {
-        "cardId": "op-OP09-051_p3",
-        "language": "ja",
-        "reason": "Associazione da verificare: varianti con anteprime mancanti o identiche"
       },
       {
         "cardId": "op-unverified-OP09-051AA",
@@ -17506,6 +17516,22 @@
       "Codice ed edizione verificati nel Product Catalog CardMarket. Le tabelle sono curate: non riassegnare durante il refresh.",
       "Le ristampe di tornei/prodotti diversi dal booster e le lingue non verificate restano nel report senza prendere prezzi di altre stampe.",
       "Le anteprime esterne possono riutilizzare la base per le varianti. Oro/argento e cornici speciali sono distinti; non dedurre le versioni dai suffissi locali o dall’ordine numerico degli ID."
+    ],
+    "verificationNotes": [
+      {
+        "cardIds": [
+          "op-OP09-051_p1",
+          "op-OP09-051_p2",
+          "op-OP09-051_p3"
+        ],
+        "reason": "Buggy OP09-051 giapponese: corrispondenza visiva univoca fra scansioni CardMarket e locali. 786419 artwork alternativo, 786421 manga, 786420 Wanted.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/OP09-JP/786419/786419.jpg",
+          "https://product-images.s3.cardmarket.com/1621/OP09-JP/786421/786421.jpg",
+          "https://product-images.s3.cardmarket.com/1621/OP09-JP/786420/786420.jpg"
+        ],
+        "checkedAt": "2026-12-11"
+      }
     ]
   },
   "OP08": {
@@ -64383,6 +64409,49 @@
         "sources": [
           "https://www.cardmarket.com/it/OnePiece/Products/Singles/Special-Tournaments-Promos/Nico-Robin-OP15-109-V1"
         ]
+      }
+    ]
+  },
+  "OTHER": {
+    "editions": {
+      "en": 5267,
+      "ja": 6625
+    },
+    "references": {
+      "en": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Premium-Bandai-Products/Nami-OP15-108-V1",
+      "ja": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Premium-Bandai-Products-Asia-Region-Legal/Nami-OP15-108-V1"
+    },
+    "scopedCardIds": [
+      "op-complete-en-OP15-108_p1",
+      "op-complete-ja-OP15-108_p1"
+    ],
+    "bindings": [
+      [
+        "op-complete-en-OP15-108_p1",
+        "en",
+        900753,
+        1
+      ],
+      [
+        "op-complete-ja-OP15-108_p1",
+        "ja",
+        894115,
+        1
+      ]
+    ],
+    "unlisted": [],
+    "verificationNotes": [
+      {
+        "cardIds": [
+          "op-complete-en-OP15-108_p1",
+          "op-complete-ja-OP15-108_p1"
+        ],
+        "reason": "Scansioni CardMarket EN e JA della Premium Card Collection -Best Selection Vol.6-, corrispondenti alle stampe locali.",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/1621/PB-XX/900753/900753.jpg",
+          "https://product-images.s3.cardmarket.com/1621/PB-JP/894115/894115.jpg"
+        ],
+        "checkedAt": "2026-12-11"
       }
     ]
   }

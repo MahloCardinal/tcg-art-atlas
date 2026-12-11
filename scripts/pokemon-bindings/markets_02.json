@@ -98716,18 +98716,24 @@
           "artDistance": 2,
           "comparison": "Confronto manuale della scansione originale CM con illustrazione, testo, cornice e simbolo/numero stampato. Per le promo inglesi verificato il timbro Play! Pokémon: non assegnare questa quotazione alle versioni STAFF, prerelease o senza timbro."
         }
+      },
+      {
+        "cardId": "pk-cc_black-white-25-v-non-holo-prerelease",
+        "idProduct": 576682,
+        "idExpansion": 1571,
+        "number": "25",
+        "catalogName": "Darmanitan [Fire Fang | Thrash]",
+        "image": "cards/pokemon/BLACK_WHITE/025_NON_HOLO_PRERELEASE.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1571",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/BLW/576682/576682.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
       }
     ],
     "unlisted": [
-      {
-        "cardId": "pk-cc_black-white-25-v-non-holo-prerelease",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          576682,
-          279763
-        ]
-      },
       {
         "cardId": "pk-cc_black-white-25-v-non-holo-staff-prerelease",
         "language": "en",
@@ -112758,18 +112764,69 @@
           "matchedBy": "source-and-unique-name",
           "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4207"
         }
+      },
+      {
+        "cardId": "pk-cc_dark-explorers-12-v-crosshatch-holo-regional-championships-stamp",
+        "idProduct": 449548,
+        "idExpansion": 1575,
+        "number": "12",
+        "catalogName": "Flareon [Sand-Attack | Fire Slash]",
+        "image": "cards/pokemon/DARK_EXPLORERS/012_CROSSHATCH_HOLO_REGIONAL_CHAMPIONSHIPS_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1575",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/DEX/449548/449548.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_dark-explorers-84-v-crosshatch-holo-city-championships-stamp",
+        "idProduct": 449458,
+        "idExpansion": 1575,
+        "number": "84",
+        "catalogName": "Eevee [Smash Kick | Tail Whap]",
+        "image": "cards/pokemon/DARK_EXPLORERS/084_CROSSHATCH_HOLO_CITY_CHAMPIONSHIPS_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1575",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/DEX/449458/449458.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_dark-explorers-48-v-crosshatch-holo-national-championships-stamp",
+        "idProduct": 449493,
+        "idExpansion": 1575,
+        "number": "48",
+        "catalogName": "Espeon [Solar Revelation | Psy Report]",
+        "image": "cards/pokemon/DARK_EXPLORERS/048_CROSSHATCH_HOLO_NATIONAL_CHAMPIONSHIPS_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1575",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/DEX/449493/449493.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_dark-explorers-98-v-crosshatch-holo-professor-program-stamp",
+        "idProduct": 450653,
+        "idExpansion": 1575,
+        "number": "98",
+        "catalogName": "Professor Juniper",
+        "image": "cards/pokemon/DARK_EXPLORERS/098_CROSSHATCH_HOLO_PROFESSOR_PROGRAM_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1575",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/DEX/450653/450653.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
       }
     ],
     "unlisted": [
-      {
-        "cardId": "pk-cc_dark-explorers-12-v-crosshatch-holo-regional-championships-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          449548,
-          280340
-        ]
-      },
       {
         "cardId": "pk-cc_dark-explorers-12-v-crosshatch-holo-staff-regional-championships-stamp",
         "language": "en",
@@ -112807,15 +112864,6 @@
         ]
       },
       {
-        "cardId": "pk-cc_dark-explorers-48-v-crosshatch-holo-national-championships-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          280376,
-          449493
-        ]
-      },
-      {
         "cardId": "pk-cc_dark-explorers-48-v-crosshatch-holo-staff-national-championships-stamp",
         "language": "en",
         "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
@@ -112835,16 +112883,6 @@
         ]
       },
       {
-        "cardId": "pk-cc_dark-explorers-84-v-crosshatch-holo-city-championships-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          449458,
-          280412,
-          280411
-        ]
-      },
-      {
         "cardId": "pk-cc_dark-explorers-84-v-crosshatch-holo-staff-city-championships-stamp",
         "language": "en",
         "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
@@ -112852,15 +112890,6 @@
           280412,
           449458,
           280411
-        ]
-      },
-      {
-        "cardId": "pk-cc_dark-explorers-98-v-crosshatch-holo-professor-program-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          280426,
-          450653
         ]
       }
     ],
@@ -117122,19 +117151,24 @@
           "matchedBy": "source-and-unique-name",
           "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4198"
         }
-      }
-    ],
-    "unlisted": [
+      },
       {
         "cardId": "pk-cc_dragons-exalted-118-v-crosshatch-holo-play-pokemon-stamp",
+        "idProduct": 449308,
+        "idExpansion": 1576,
+        "number": "118",
+        "catalogName": "Blend Energy WLFM",
+        "image": "cards/pokemon/DRAGONS_EXALTED/118_CROSSHATCH_HOLO_PLAY_POKEMON_STAMP.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          449308,
-          280557
-        ]
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1576",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/DRX/449308/449308.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
       }
     ],
+    "unlisted": [],
     "japaneseSources": [
       {
         "idExpansion": 4200,
@@ -122119,6 +122153,36 @@
           "matchedBy": "source-and-unique-name",
           "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4197"
         }
+      },
+      {
+        "cardId": "pk-cc_boundaries-crossed-38-v-crosshatch-holo-3rd-place-league-challenge-stamp",
+        "idProduct": 449423,
+        "idExpansion": 1577,
+        "number": "38",
+        "catalogName": "Delibird [Present | Icy Wind]",
+        "image": "cards/pokemon/BOUNDARIES_CROSSED/038_CROSSHATCH_HOLO_3RD_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1577",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/BCR/449423/449423.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
+      },
+      {
+        "cardId": "pk-cc_boundaries-crossed-38-v-crosshatch-holo-2nd-place-league-challenge-stamp",
+        "idProduct": 449418,
+        "idExpansion": 1577,
+        "number": "38",
+        "catalogName": "Delibird [Present | Icy Wind]",
+        "image": "cards/pokemon/BOUNDARIES_CROSSED/038_CROSSHATCH_HOLO_2ND_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1577",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/BCR/449418/449418.jpg",
+          "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
+        }
       }
     ],
     "unlisted": [
@@ -122130,28 +122194,6 @@
           449423,
           280625,
           449428,
-          449418
-        ]
-      },
-      {
-        "cardId": "pk-cc_boundaries-crossed-38-v-crosshatch-holo-2nd-place-league-challenge-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          449423,
-          449428,
-          280625,
-          449418
-        ]
-      },
-      {
-        "cardId": "pk-cc_boundaries-crossed-38-v-crosshatch-holo-3rd-place-league-challenge-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          449423,
-          449428,
-          280625,
           449418
         ]
       },
