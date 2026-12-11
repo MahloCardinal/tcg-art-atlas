@@ -251345,6 +251345,32 @@
       "avg30": 1.2
     },
     {
+      "cardId": "pk-cc_furious-fists-13-v-crosshatch-holo-arena-cup-stamp",
+      "productId": "cc_furious-fists",
+      "language": "en",
+      "idProduct": 449348,
+      "idExpansion": 1584,
+      "trend": 16.09,
+      "low": 49.95,
+      "avg": 5,
+      "avg1": 5,
+      "avg7": 17.34,
+      "avg30": 5.95
+    },
+    {
+      "cardId": "pk-cc_furious-fists-13-v-crosshatch-holo-state-championships-stamp",
+      "productId": "cc_furious-fists",
+      "language": "en",
+      "idProduct": 449343,
+      "idExpansion": 1584,
+      "trend": 9.96,
+      "low": 10,
+      "avg": 10,
+      "avg1": 10,
+      "avg7": 7.96,
+      "avg30": 6.72
+    },
+    {
       "cardId": "pk-cc_phantom-forces-1",
       "productId": "cc_phantom-forces",
       "language": "en",
@@ -296886,6 +296912,19 @@
       "avg30": 0.98
     },
     {
+      "cardId": "pk-cc_burning-shadows-41-v-reverse-holo-3rd-place-league-challenge-stamp",
+      "productId": "cc_burning-shadows",
+      "language": "en",
+      "idProduct": 450213,
+      "idExpansion": 1824,
+      "trend": 13.79,
+      "low": 29.98,
+      "avg": 27.4,
+      "avg1": 27.4,
+      "avg7": 16.91,
+      "avg30": 11.09
+    },
+    {
       "cardId": "pk-cc_crimson-invasion-1",
       "productId": "cc_crimson-invasion",
       "language": "en",
@@ -305300,6 +305339,19 @@
       "avg1": 1.5,
       "avg7": 3.42,
       "avg30": 3.07
+    },
+    {
+      "cardId": "pk-cc_ultra-prism-153a-v-reverse-holo-2nd-place-league-challenge-stamp",
+      "productId": "cc_ultra-prism",
+      "language": "en",
+      "idProduct": 449878,
+      "idExpansion": 2065,
+      "trend": 5.83,
+      "low": 3,
+      "avg": 3.83,
+      "avg1": 7,
+      "avg7": 5.31,
+      "avg30": 5.23
     },
     {
       "cardId": "pk-cc_forbidden-light-1",

@@ -24,7 +24,7 @@ async function check(){
   const ids=new Set(),images=new Set(['logos/pokemon/pokemon_logo.webp','logos/onepiece/onepiece_logo.webp','logos/tcg_art_atlas_logo.webp','home-background.webp','catalog-background.webp']);
   const sets=new Map(catalog.sets.map(s=>[s.game+':'+s.id,s]));assert.equal(sets.size,catalog.sets.length);
   const products=new Map(catalog.products.map(p=>[p.game+':'+p.id,p]));assert.equal(products.size,catalog.products.length);
-  const populatedSets=new Set(), populatedProducts=new Set();
+  const populatedSets=new Set(), populatedProducts=new Set(), translations=new Map();
   const obsolete=/\bbase[1-9]\d*\b/i;assert.ok(!obsolete.test(JSON.stringify(catalog)),'Identificatore espansione obsoleto nel catalogo');
   for(const product of products.values())assert.ok(sets.has(product.game+':'+product.setId),'Prodotto senza set unificato');
   const artistAliases=new Map(Object.entries(catalog.illustratorAliases||{}).map(([alias,name])=>[alias.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase(),name]));
@@ -48,7 +48,17 @@ async function check(){
       populatedProducts.add(card.game+':'+version.productId);
       assert.equal(product.setId,version.setId);assert.ok((card.setIds||[card.setId]).includes(version.setId));
       assert.ok(version.languages.length&&version.languages.every(lang=>views.some(v=>v.language===lang)));
+      if (version.translationGroup) {
+        assert.ok(version.languages.includes(card.imageLanguage));
+        const group=translations.get(version.translationGroup)||[];
+        group.push({card,productId:version.productId});
+        translations.set(version.translationGroup,group);
+      }
     }
+  }
+  for (const [group,prints] of translations) {
+    assert.equal(new Set(prints.map(({card,productId})=>[card.game,card.code,productId].join(':'))).size,1,group);
+    assert.deepEqual(prints.map(({card})=>card.imageLanguage).sort(),['en','ja'],group);
   }
   assert.equal(populatedSets.size,sets.size,'Tutte le espansioni devono avere almeno una carta');
   assert.equal(populatedProducts.size,products.size,'Tutti i prodotti devono avere almeno una stampa');
@@ -86,6 +96,15 @@ async function test(){
   assert.deepEqual(plain(teachReferences.map(reference=>[reference.id,reference.productId])),[['op-P-100-TREASURE4-JA','TREASURE_4']]);
   assert.equal(teachJapanese.product.name,'4th Anniversary Treasure Campaign Pack');
   assert.deepEqual(plain(api.popupReleaseDateRows(teachJapanese.product,teachJapanese)),[{region:'',date:'2026-08-22'}]);
+  const treasure=cards.filter(card=>card.setId==='TREASURE_3');
+  assert.equal(api.visibleCardResults(treasure,'all').length,8);
+  for (const en of treasure.filter(card=>card.imageLanguage==='en'&&card.code!=='ST21-014')) {
+    const ja=treasure.find(card=>card.imageLanguage==='ja'&&card.code===en.code);
+    const versions=api.cardPopupVersions(cards,en,catalog.sets,catalog.products);
+    const print=api.selectPopupVersion(versions,ja.id,'TREASURE_3');
+    assert.deepEqual(plain(print.imageVersions.map(view=>view.language).sort()),['en','ja'],en.id);
+    assert.deepEqual(plain(api.popupExpansionReferences(versions,print,'ja').map(reference=>reference.id)),[ja.id]);
+  }
   const maintenanceBase='projects/tcg-art-atlas/sites/tcg-art-atlas',deletedVersions=[];
   const maintenanceVersions=[['old','FINALIZED','2026-11-28'],['expired','EXPIRED','2026-11-28'],['preview','FINALIZED','2026-11-28'],['live','FINALIZED','2026-11-29'],['upload','CREATED','2026-11-30']].map(([id,status,date])=>({name:maintenanceBase+'/versions/'+id,status,createTime:date+'T00:00:00Z'}));
   const maintenance=await cleanupHostingVersions({async get(route){return{body:route.endsWith('/channels')?{channels:[{name:maintenanceBase+'/channels/live',retainedReleaseCount:1,release:{version:{name:maintenanceBase+'/versions/live'}}},{name:maintenanceBase+'/channels/preview',release:{version:{name:maintenanceBase+'/versions/preview'}}}]}:{versions:maintenanceVersions}};},async delete(route){deletedVersions.push(route);}});
@@ -292,7 +311,13 @@ async function test(){
     for(const version of grouped){
       assert.ok(version.imageVersions.length,version.versionKey);assert.equal(new Set(version.imageVersions.map(i=>i.language)).size,version.imageVersions.length);
       if(version.languagePrints.length>1)translationPairs++;
-      for(const image of version.imageVersions)if(image.language!==version.imageLanguage)assert.ok(!grouped.some(other=>other!==version&&other.id!==version.id&&other.image===image.image&&other.image!==version.image),'Language must not select a different artwork thumbnail; product editions of the same record may share translations: '+version.versionKey);
+      for (const image of version.imageVersions.filter(view=>view.language!==version.imageLanguage)) {
+        const peers=grouped.filter(other=>other!==version&&other.id!==version.id&&other.image===image.image);
+        if (!peers.length) continue;
+        const previewKey=print=>api.popupVariantPreviews(grouped,print).find(preview=>preview.versionKey===print.versionKey)?.previewKey;
+        assert.ok(version.translationGroup&&peers.every(other=>previewKey(other)===previewKey(version)),
+          'Il cambio di lingua deve mantenere la miniatura, anche quando la scansione compare in più espansioni: '+version.versionKey);
+      }
     }
   }
   assert.ok(translationPairs>9000);

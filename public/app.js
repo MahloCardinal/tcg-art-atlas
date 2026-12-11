@@ -345,6 +345,11 @@ function visibleCardResults(cards, art = 'standard') {
   if (art === 'standard') return groupCardResults(cards);
   const translations = new Map(), translationKeys = new Map();
   for (const card of cards) {
+    const confirmed = card.productVersions?.find(product=>product.translationGroup)?.translationGroup;
+    if (confirmed) {
+      translationKeys.set(card.id,`confirmed:${card.game}:${confirmed}`);
+      continue;
+    }
     if (card.game !== 'onepiece' || !card.imageVersions || card.imageVersions.length < 2) continue;
     const signature = JSON.stringify([card.code,(card.productVersions || []).map(product=>product.productId).sort(),card.imageVersions.map(image=>`${image.language}:${image.image}`).sort()]);
     if (!translations.has(signature)) translations.set(signature,[]);
@@ -376,7 +381,10 @@ function cardProductImages(card, setId) {
 }
 function mergePopupLanguages(versions) {
   const signatures = new Map();
-  const signatureFor = version => JSON.stringify([version.game === 'onepiece' ? version.productId || version.setId : null,version.imageVersions.map(image=>`${image.language}:${image.image}`).sort()]);
+  const signatureFor = version => JSON.stringify([
+    version.game === 'onepiece' ? version.productId || version.setId : null,
+    version.translationGroup || version.imageVersions.map(image=>`${image.language}:${image.image}`).sort(),
+  ]);
   for (const version of versions) {
     const signature = signatureFor(version);
     if (!signatures.has(signature)) signatures.set(signature, []);
@@ -389,7 +397,7 @@ function mergePopupLanguages(versions) {
     const peers = signatures.get(signature);
     const languages = new Set(peers.map(peer=>peer.imageLanguage));
     // Reciprocal scan pairs identify translations, not merely a shared illustration.
-    const exclusive = !versions.some(other=>(version.game !== 'onepiece' || other.productId === version.productId) && !peers.includes(other) && version.imageVersions.some(image=>image.image===other.image));
+    const exclusive = version.translationGroup || !versions.some(other=>(version.game !== 'onepiece' || other.productId === version.productId) && !peers.includes(other) && version.imageVersions.some(image=>image.image===other.image));
     const uniquePrints = version.game === 'onepiece' || languages.size === peers.length && new Set(peers.map(peer=>peer.id)).size === peers.length;
     const translations = languages.size > 1 && uniquePrints && exclusive && peers.every(peer=>peer.imageVersions.some(image=>image.language===peer.imageLanguage && image.image===peer.image));
     const prints = translations ? peers : [version];
@@ -423,9 +431,21 @@ function cardPopupVersions(cards, card, sets, productCatalog = []) {
       }
       const provenanceLabel = collectionProvenance(other, set);
       if (provenanceLabel) label = `${setFullLabel(set)} · ${provenanceLabel}`;
-      return { ...other, setId: product.setId, productId, product:set, provenanceLabel, versionKey: `${other.id}:${productId}`, variantLabel: label, imageVersions: images, image: image.image, imageLanguage:image.language };
+      return { ...other, setId: product.setId, productId, product:set, provenanceLabel, translationGroup:product.translationGroup, versionKey: `${other.id}:${productId}`, variantLabel: label, imageVersions: images, image: image.image, imageLanguage:image.language };
     });
   });
+  const confirmed = new Map();
+  for (const version of versions) {
+    if (!version.translationGroup) continue;
+    const group = confirmed.get(version.translationGroup) || [];
+    group.push(version);
+    confirmed.set(version.translationGroup,group);
+  }
+  for (const group of confirmed.values()) {
+    if (group.length < 2) continue;
+    const images = group.map(print=>print.imageVersions.find(view=>view.language===print.imageLanguage));
+    for (const version of group) version.imageVersions = images;
+  }
   return mergePopupLanguages(versions);
 }
 function popupVariantPreviews(versions, activeVersion) {
@@ -932,7 +952,7 @@ function filterCardProjection(card) {
   const result = {};
   for (const key of ['id','game','name','code','codes','number','numbers','printedNumber','illustrator','category','rarity','rarities','types','colors','isAlternative','artworkGroup','image','imageLanguage','releaseDate','setId','setIds']) if (Object.hasOwn(card,key)) result[key]=card[key];
   if (card.imageVersions) result.imageVersions=card.imageVersions.map(({image,language})=>({image,language}));
-  if (card.productVersions) result.productVersions=card.productVersions.map(({productId,setId})=>({productId,setId}));
+  if (card.productVersions) result.productVersions=card.productVersions.map(({productId,setId,translationGroup})=>({productId,setId,translationGroup}));
   return result;
 }
 function createCardFilterWorker(url, {Worker: WorkerClass = globalThis.Worker} = {}) {

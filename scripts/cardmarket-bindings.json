@@ -64312,22 +64312,108 @@
         "en",
         768057,
         1
+      ],
+      [
+        "op-OP01-029AA",
+        "en",
+        768038,
+        1
+      ],
+      [
+        "op-TCG546673",
+        "en",
+        768038,
+        1
+      ],
+      [
+        "op-OP01-057AA",
+        "en",
+        768069,
+        1
+      ],
+      [
+        "op-TCG546676",
+        "en",
+        768069,
+        1
+      ],
+      [
+        "op-OP02-005AA",
+        "en",
+        768042,
+        1
+      ],
+      [
+        "op-TCG546666",
+        "en",
+        768042,
+        1
+      ],
+      [
+        "op-OP02-036AA1",
+        "en",
+        768045,
+        1
+      ],
+      [
+        "op-TCG546669",
+        "en",
+        768045,
+        1
+      ],
+      [
+        "op-OP02-106AA2",
+        "en",
+        768064,
+        2
+      ],
+      [
+        "op-TCG546667",
+        "en",
+        768064,
+        2
+      ],
+      [
+        "op-OP02-117AA",
+        "en",
+        768044,
+        1
+      ],
+      [
+        "op-TCG546674",
+        "en",
+        768044,
+        1
+      ],
+      [
+        "op-OP03-121AA",
+        "en",
+        768048,
+        1
+      ],
+      [
+        "op-TCG546677",
+        "en",
+        768048,
+        1
+      ],
+      [
+        "op-complete-ja-ST03-012_p2",
+        "en",
+        768059,
+        1
+      ],
+      [
+        "op-complete-en-ST03-012_p1",
+        "ja",
+        764452,
+        1
       ]
     ],
     "unlisted": [
       {
         "cardId": "op-OP01-029AA",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-OP01-029AA",
         "language": "ja",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-OP01-057AA",
-        "language": "en",
         "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
       },
       {
@@ -64337,17 +64423,7 @@
       },
       {
         "cardId": "op-OP02-005AA",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-OP02-005AA",
         "language": "ja",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-OP02-036AA1",
-        "language": "en",
         "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
       },
       {
@@ -64357,17 +64433,7 @@
       },
       {
         "cardId": "op-OP02-106AA2",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-OP02-106AA2",
         "language": "ja",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-OP02-117AA",
-        "language": "en",
         "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
       },
       {
@@ -64377,57 +64443,7 @@
       },
       {
         "cardId": "op-OP03-121AA",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-OP03-121AA",
         "language": "ja",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-complete-en-ST03-012_p1",
-        "language": "ja",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-complete-ja-ST03-012_p2",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-TCG546666",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-TCG546667",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-TCG546669",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-TCG546673",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-TCG546674",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-TCG546676",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-TCG546677",
-        "language": "en",
         "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
       }
     ],
@@ -64446,13 +64462,14 @@
       "764452": {
         "idExpansion": 5510,
         "cardIds": [
-          "op-complete-ja-ST03-012_p2"
+          "op-complete-ja-ST03-012_p2",
+          "op-complete-en-ST03-012_p1"
         ],
         "languages": [
           "ja"
         ],
         "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Pacifista-ST03-012",
-        "reason": "Edizione CardMarket della stampa promozionale verificata con codice, lingua e prodotto di distribuzione."
+        "reason": "Stampa della checklist PCC_BS1 confermata dalla scheda https://mugitcg.com/cards/st03-012-pacifista e ricondotta all’edizione del listino ufficiale CardMarket."
       },
       "764453": {
         "idExpansion": 5510,
@@ -64487,6 +64504,18 @@
         "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Buena-Festa-ST05-014",
         "reason": "Edizione CardMarket della stampa promozionale verificata con codice, lingua e prodotto di distribuzione."
       },
+      "768038": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-OP01-029AA",
+          "op-TCG546673"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Radical-Beam-OP01-029",
+        "reason": "Stampa della checklist PCC_BS1 confermata dalla scheda https://mugitcg.com/cards/op01-029-radical-beam e ricondotta all’edizione del listino ufficiale CardMarket."
+      },
       "768040": {
         "idExpansion": 5303,
         "cardIds": [
@@ -64498,6 +64527,54 @@
         ],
         "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Blast-Breath-ST04-016",
         "reason": "Edizione CardMarket della stampa promozionale verificata con codice, lingua e prodotto di distribuzione."
+      },
+      "768042": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-OP02-005AA",
+          "op-TCG546666"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/CurlyDadan-OP02-005",
+        "reason": "Stampa della checklist PCC_BS1 confermata dalla scheda https://mugitcg.com/cards/op02-005-curly-dadan e ricondotta all’edizione del listino ufficiale CardMarket."
+      },
+      "768044": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-OP02-117AA",
+          "op-TCG546674"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Ice-Age-OP02-117",
+        "reason": "Stampa della checklist PCC_BS1 confermata dalla scheda https://mugitcg.com/cards/op02-117-ice-age e ricondotta all’edizione del listino ufficiale CardMarket."
+      },
+      "768045": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-OP02-036AA1",
+          "op-TCG546669"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Nami-OP02-036",
+        "reason": "Stampa della checklist PCC_BS1 confermata dalla scheda https://mugitcg.com/cards/op02-036-nami e ricondotta all’edizione del listino ufficiale CardMarket."
+      },
+      "768048": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-OP03-121AA",
+          "op-TCG546677"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Thunder-Bolt-OP03-121",
+        "reason": "Stampa della checklist PCC_BS1 confermata dalla scheda https://mugitcg.com/cards/op03-121-thunder-bolt e ricondotta all’edizione del listino ufficiale CardMarket."
       },
       "768050": {
         "idExpansion": 5303,
@@ -64539,16 +64616,63 @@
         "idExpansion": 5303,
         "cardIds": [
           "op-complete-en-ST03-012_p1",
-          "op-TCG546672"
+          "op-TCG546672",
+          "op-complete-ja-ST03-012_p2"
         ],
         "languages": [
           "en"
         ],
         "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Pacifista-ST03-012",
-        "reason": "Edizione CardMarket della stampa promozionale verificata con codice, lingua e prodotto di distribuzione."
+        "reason": "Stampa della checklist PCC_BS1 confermata dalla scheda https://mugitcg.com/cards/st03-012-pacifista e ricondotta all’edizione del listino ufficiale CardMarket."
+      },
+      "768064": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-OP02-106AA2",
+          "op-TCG546667"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Tsuru-OP02-106-V2",
+        "reason": "Stampa della checklist PCC_BS1 confermata dalla scheda https://mugitcg.com/cards/op02-106-tsuru e ricondotta all’edizione del listino ufficiale CardMarket."
+      },
+      "768069": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-OP01-057AA",
+          "op-TCG546676"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Paradise-Waterfall-OP01-057",
+        "reason": "Stampa della checklist PCC_BS1 confermata dalla scheda https://mugitcg.com/cards/op01-057-paradise-waterfall e ricondotta all’edizione del listino ufficiale CardMarket."
       }
     },
     "sharedProducts": {
+      "764452": {
+        "cardIds": [
+          "op-complete-ja-ST03-012_p2",
+          "op-complete-en-ST03-012_p1"
+        ],
+        "languages": [
+          "ja"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Pacifista-ST03-012",
+        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
+      },
+      "768038": {
+        "cardIds": [
+          "op-OP01-029AA",
+          "op-TCG546673"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Radical-Beam-OP01-029",
+        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
+      },
       "768040": {
         "cardIds": [
           "op-complete-en-ST04-016_p4",
@@ -64559,6 +64683,50 @@
         ],
         "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Blast-Breath-ST04-016",
         "reason": "Stessa stampa Best Selection e stessa lingua. Differiscono la scansione e la filigrana SAMPLE."
+      },
+      "768042": {
+        "cardIds": [
+          "op-OP02-005AA",
+          "op-TCG546666"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/CurlyDadan-OP02-005",
+        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
+      },
+      "768044": {
+        "cardIds": [
+          "op-OP02-117AA",
+          "op-TCG546674"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Ice-Age-OP02-117",
+        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
+      },
+      "768045": {
+        "cardIds": [
+          "op-OP02-036AA1",
+          "op-TCG546669"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Nami-OP02-036",
+        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
+      },
+      "768048": {
+        "cardIds": [
+          "op-OP03-121AA",
+          "op-TCG546677"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Thunder-Bolt-OP03-121",
+        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
       },
       "768050": {
         "cardIds": [
@@ -64596,13 +64764,36 @@
       "768059": {
         "cardIds": [
           "op-complete-en-ST03-012_p1",
-          "op-TCG546672"
+          "op-TCG546672",
+          "op-complete-ja-ST03-012_p2"
         ],
         "languages": [
           "en"
         ],
         "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Pacifista-ST03-012",
-        "reason": "Stessa stampa Best Selection e stessa lingua. Differiscono la scansione e la filigrana SAMPLE."
+        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
+      },
+      "768064": {
+        "cardIds": [
+          "op-OP02-106AA2",
+          "op-TCG546667"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Tsuru-OP02-106-V2",
+        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
+      },
+      "768069": {
+        "cardIds": [
+          "op-OP01-057AA",
+          "op-TCG546676"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Paradise-Waterfall-OP01-057",
+        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
       }
     },
     "verificationNotes": [
@@ -64683,7 +64874,110 @@
       "en": 5267,
       "ja": 6625
     },
-    "bindings": [],
+    "bindings": [
+      [
+        "op-TCG587223",
+        "en",
+        799693,
+        1
+      ],
+      [
+        "op-TCG587229",
+        "en",
+        799688,
+        1
+      ],
+      [
+        "op-TCG587231",
+        "en",
+        799682,
+        1
+      ],
+      [
+        "op-TCG587221",
+        "en",
+        799690,
+        1
+      ],
+      [
+        "op-complete-ja-OP05-005_p1",
+        "ja",
+        813730,
+        1
+      ],
+      [
+        "op-TCG587227",
+        "en",
+        799687,
+        1
+      ],
+      [
+        "op-TCG587232",
+        "en",
+        799686,
+        1
+      ],
+      [
+        "op-TCG587228",
+        "en",
+        799683,
+        1
+      ],
+      [
+        "op-TCG587226",
+        "en",
+        799691,
+        1
+      ],
+      [
+        "op-complete-ja-OP06-104_p1",
+        "ja",
+        813729,
+        1
+      ],
+      [
+        "op-TCG587222",
+        "en",
+        799685,
+        1
+      ],
+      [
+        "op-complete-ja-ST02-004_p2",
+        "ja",
+        813736,
+        1
+      ],
+      [
+        "op-TCG587224",
+        "en",
+        799684,
+        1
+      ],
+      [
+        "op-TCG587230",
+        "en",
+        799692,
+        1
+      ],
+      [
+        "op-complete-ja-ST04-017_p1",
+        "ja",
+        813728,
+        1
+      ],
+      [
+        "op-TCG587225",
+        "en",
+        799689,
+        1
+      ],
+      [
+        "op-complete-ja-ST06-008_p1",
+        "ja",
+        813734,
+        1
+      ]
+    ],
     "unlisted": [
       {
         "cardId": "op-OP01-114AA",
@@ -64711,11 +65005,6 @@
         "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
       },
       {
-        "cardId": "op-complete-ja-OP05-005_p1",
-        "language": "ja",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
         "cardId": "op-complete-ja-OP05-019_p1",
         "language": "ja",
         "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
@@ -64731,139 +65020,353 @@
         "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
       },
       {
-        "cardId": "op-complete-ja-OP06-104_p1",
-        "language": "ja",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-complete-ja-ST02-004_p2",
-        "language": "ja",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
         "cardId": "op-complete-ja-ST03-013_p1",
         "language": "ja",
         "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-complete-ja-ST04-017_p1",
-        "language": "ja",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-complete-ja-ST06-008_p1",
-        "language": "ja",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-TCG587221",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-TCG587222",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-TCG587223",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-TCG587224",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-TCG587225",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-TCG587226",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-TCG587227",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-TCG587228",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-TCG587229",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-TCG587230",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-TCG587231",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-TCG587232",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
       }
-    ]
+    ],
+    "externalProducts": {
+      "799682": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-TCG587231"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Barrier-OP04-095",
+        "reason": "Stampa della checklist PCC_BS2 confermata dalla scheda https://mugitcg.com/cards/op04-095-barrier e ricondotta all’edizione del listino ufficiale CardMarket."
+      },
+      "799683": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-TCG587228"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/The-Billion-fold-World-Trichiliocosm-OP06-038",
+        "reason": "Stampa della checklist PCC_BS2 confermata dalla scheda https://mugitcg.com/cards/op06-038-the-billion-fold-world-trichiliocosm e ricondotta all’edizione del listino ufficiale CardMarket."
+      },
+      "799684": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-TCG587224"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Boa-Hancock-ST03-013",
+        "reason": "Stampa della checklist PCC_BS2 confermata dalla scheda https://mugitcg.com/cards/st03-013-boa-hancock e ricondotta all’edizione del listino ufficiale CardMarket."
+      },
+      "799685": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-TCG587222"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/CaponeGangBege-ST02-004",
+        "reason": "Stampa della checklist PCC_BS2 confermata dalla scheda https://mugitcg.com/cards/st02-004-capone-gang-bege e ricondotta all’edizione del listino ufficiale CardMarket."
+      },
+      "799686": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-TCG587232"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/El-Thor-OP05-114",
+        "reason": "Stampa della checklist PCC_BS2 confermata dalla scheda https://mugitcg.com/cards/op05-114-el-thor e ricondotta all’edizione del listino ufficiale CardMarket."
+      },
+      "799687": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-TCG587227"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Fire-Fist-OP05-019",
+        "reason": "Stampa della checklist PCC_BS2 confermata dalla scheda https://mugitcg.com/cards/op05-019-fire-fist e ricondotta all’edizione del listino ufficiale CardMarket."
+      },
+      "799688": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-TCG587229"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Gum-Gum-Giant-Gavel-OP03-055",
+        "reason": "Stampa della checklist PCC_BS2 confermata dalla scheda https://mugitcg.com/cards/op03-055-gum-gum-giant-gavel e ricondotta all’edizione del listino ufficiale CardMarket."
+      },
+      "799689": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-TCG587225"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Hina-ST06-008",
+        "reason": "Stampa della checklist PCC_BS2 confermata dalla scheda https://mugitcg.com/cards/st06-008-hina e ricondotta all’edizione del listino ufficiale CardMarket."
+      },
+      "799690": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-TCG587221"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Karasu-OP05-005",
+        "reason": "Stampa della checklist PCC_BS2 confermata dalla scheda https://mugitcg.com/cards/op05-005-karasu e ricondotta all’edizione del listino ufficiale CardMarket."
+      },
+      "799691": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-TCG587226"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Kikunojo-OP06-104",
+        "reason": "Stampa della checklist PCC_BS2 confermata dalla scheda https://mugitcg.com/cards/op06-104-kikunojo e ricondotta all’edizione del listino ufficiale CardMarket."
+      },
+      "799692": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-TCG587230"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Onigashima-Island-ST04-017",
+        "reason": "Stampa della checklist PCC_BS2 confermata dalla scheda https://mugitcg.com/cards/st04-017-onigashima-island e ricondotta all’edizione del listino ufficiale CardMarket."
+      },
+      "799693": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-TCG587223"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/XDrake-OP01-114",
+        "reason": "Stampa della checklist PCC_BS2 confermata dalla scheda https://mugitcg.com/cards/op01-114-x-drake e ricondotta all’edizione del listino ufficiale CardMarket."
+      },
+      "813728": {
+        "idExpansion": 5510,
+        "cardIds": [
+          "op-complete-ja-ST04-017_p1"
+        ],
+        "languages": [
+          "ja"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Onigashima-Island-ST04-017-V1",
+        "reason": "Stampa della checklist PCC_BS2 confermata dalla scheda https://mugitcg.com/cards/st04-017-onigashima-island e ricondotta all’edizione del listino ufficiale CardMarket."
+      },
+      "813729": {
+        "idExpansion": 5510,
+        "cardIds": [
+          "op-complete-ja-OP06-104_p1"
+        ],
+        "languages": [
+          "ja"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Kikunojo-OP06-104-V1",
+        "reason": "Stampa della checklist PCC_BS2 confermata dalla scheda https://mugitcg.com/cards/op06-104-kikunojo e ricondotta all’edizione del listino ufficiale CardMarket."
+      },
+      "813730": {
+        "idExpansion": 5510,
+        "cardIds": [
+          "op-complete-ja-OP05-005_p1"
+        ],
+        "languages": [
+          "ja"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Karasu-OP05-005-V1",
+        "reason": "Stampa della checklist PCC_BS2 confermata dalla scheda https://mugitcg.com/cards/op05-005-karasu e ricondotta all’edizione del listino ufficiale CardMarket."
+      },
+      "813734": {
+        "idExpansion": 5510,
+        "cardIds": [
+          "op-complete-ja-ST06-008_p1"
+        ],
+        "languages": [
+          "ja"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Hina-ST06-008-V1",
+        "reason": "Stampa della checklist PCC_BS2 confermata dalla scheda https://mugitcg.com/cards/st06-008-hina e ricondotta all’edizione del listino ufficiale CardMarket."
+      },
+      "813736": {
+        "idExpansion": 5510,
+        "cardIds": [
+          "op-complete-ja-ST02-004_p2"
+        ],
+        "languages": [
+          "ja"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/CaponeGangBege-ST02-004-V1",
+        "reason": "Stampa della checklist PCC_BS2 confermata dalla scheda https://mugitcg.com/cards/st02-004-capone-gang-bege e ricondotta all’edizione del listino ufficiale CardMarket."
+      }
+    }
   },
   "PCC_BS3": {
     "editions": {
       "en": 5267,
       "ja": 6625
     },
-    "bindings": [],
+    "bindings": [
+      [
+        "op-OP04-032_p4",
+        "en",
+        823243,
+        1
+      ],
+      [
+        "op-TCG626667",
+        "en",
+        823243,
+        1
+      ],
+      [
+        "op-OP05-004_p2",
+        "en",
+        823245,
+        2
+      ],
+      [
+        "op-TCG626668",
+        "en",
+        823245,
+        2
+      ],
+      [
+        "op-OP06-016_p1",
+        "en",
+        823248,
+        1
+      ],
+      [
+        "op-TCG626669",
+        "en",
+        823248,
+        1
+      ],
+      [
+        "op-OP06-090_p1",
+        "en",
+        823244,
+        1
+      ],
+      [
+        "op-TCG626671",
+        "en",
+        823244,
+        1
+      ],
+      [
+        "op-complete-en-OP08-040_p1",
+        "en",
+        823242,
+        1
+      ],
+      [
+        "op-TCG626672",
+        "en",
+        823242,
+        1
+      ],
+      [
+        "op-complete-en-P-072",
+        "en",
+        823249,
+        1
+      ],
+      [
+        "op-TCG626673",
+        "en",
+        823249,
+        1
+      ],
+      [
+        "op-TCG626674",
+        "en",
+        823250,
+        1
+      ],
+      [
+        "op-complete-en-P-073_p1",
+        "en",
+        823250,
+        1
+      ],
+      [
+        "op-TCG626675",
+        "en",
+        823240,
+        1
+      ],
+      [
+        "op-complete-en-P-074_p1",
+        "en",
+        823240,
+        1
+      ],
+      [
+        "op-TCG627095",
+        "en",
+        823246,
+        1
+      ],
+      [
+        "op-complete-en-P-075_p1",
+        "en",
+        823246,
+        1
+      ],
+      [
+        "op-complete-en-ST04-002_p1",
+        "en",
+        823251,
+        1
+      ],
+      [
+        "op-TCG627239",
+        "en",
+        823251,
+        1
+      ],
+      [
+        "op-complete-en-ST05-002_p1",
+        "en",
+        823241,
+        1
+      ],
+      [
+        "op-TCG627320",
+        "en",
+        823241,
+        1
+      ],
+      [
+        "op-complete-en-ST13-012_p2",
+        "en",
+        823247,
+        1
+      ],
+      [
+        "op-TCG627456",
+        "en",
+        823247,
+        1
+      ]
+    ],
     "unlisted": [
-      {
-        "cardId": "op-OP04-032_p4",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-OP05-004_p2",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-OP06-016_p1",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-OP06-090_p1",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-complete-en-OP08-040_p1",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-complete-en-ST04-002_p1",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-complete-en-ST05-002_p1",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-complete-en-ST13-012_p2",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
       {
         "cardId": "op-complete-ja-OP04-032_p3",
         "language": "ja",
@@ -64905,28 +65408,8 @@
         "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
       },
       {
-        "cardId": "op-complete-en-P-072",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-TCG626673",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
         "cardId": "op-complete-ja-P-072_p1",
         "language": "ja",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-TCG626674",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-complete-en-P-073_p1",
-        "language": "en",
         "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
       },
       {
@@ -64935,361 +65418,1108 @@
         "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
       },
       {
-        "cardId": "op-TCG626675",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-complete-en-P-074_p1",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
         "cardId": "op-complete-ja-P-074_p1",
         "language": "ja",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-TCG627095",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-complete-en-P-075_p1",
-        "language": "en",
         "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
       },
       {
         "cardId": "op-complete-ja-P-075_p1",
         "language": "ja",
         "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-TCG626667",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-TCG626668",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-TCG626669",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-TCG626671",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-TCG626672",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-TCG627239",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-TCG627320",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-TCG627456",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
       }
-    ]
+    ],
+    "sharedProducts": {
+      "823240": {
+        "cardIds": [
+          "op-TCG626675",
+          "op-complete-en-P-074_p1"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos/PortgasDAce-P-074-V1",
+        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
+      },
+      "823241": {
+        "cardIds": [
+          "op-complete-en-ST05-002_p1",
+          "op-TCG627320"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Ain-ST05-002-V1",
+        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
+      },
+      "823242": {
+        "cardIds": [
+          "op-complete-en-OP08-040_p1",
+          "op-TCG626672"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Atmos-OP08-040-V1",
+        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
+      },
+      "823243": {
+        "cardIds": [
+          "op-OP04-032_p4",
+          "op-TCG626667"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Baby-5-OP04-032-V1",
+        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
+      },
+      "823244": {
+        "cardIds": [
+          "op-OP06-090_p1",
+          "op-TCG626671"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Dr-Hogback-OP06-090-V1",
+        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
+      },
+      "823245": {
+        "cardIds": [
+          "op-OP05-004_p2",
+          "op-TCG626668"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/EmporioIvankov-OP05-004-V2",
+        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
+      },
+      "823246": {
+        "cardIds": [
+          "op-TCG627095",
+          "op-complete-en-P-075_p1"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos/MonkeyDLuffy-P-075-V1",
+        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
+      },
+      "823247": {
+        "cardIds": [
+          "op-complete-en-ST13-012_p2",
+          "op-TCG627456"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Makino-ST13-012-V1",
+        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
+      },
+      "823248": {
+        "cardIds": [
+          "op-OP06-016_p1",
+          "op-TCG626669"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Raise-Max-OP06-016-V1",
+        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
+      },
+      "823249": {
+        "cardIds": [
+          "op-complete-en-P-072",
+          "op-TCG626673"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos/Ryuma-P-072-V1",
+        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
+      },
+      "823250": {
+        "cardIds": [
+          "op-TCG626674",
+          "op-complete-en-P-073_p1"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos/Sabo-P-073-V1",
+        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
+      },
+      "823251": {
+        "cardIds": [
+          "op-complete-en-ST04-002_p1",
+          "op-TCG627239"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Ulti-ST04-002-V1",
+        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
+      }
+    },
+    "externalProducts": {
+      "823240": {
+        "idExpansion": 5230,
+        "cardIds": [
+          "op-TCG626675",
+          "op-complete-en-P-074_p1"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos/PortgasDAce-P-074-V1",
+        "reason": "Stampa della checklist PCC_BS3 confermata dalla scheda https://mugitcg.com/cards/p-074-portgas-d-ace e ricondotta all’edizione del listino ufficiale CardMarket."
+      },
+      "823241": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-complete-en-ST05-002_p1",
+          "op-TCG627320"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Ain-ST05-002-V1",
+        "reason": "Stampa della checklist PCC_BS3 confermata dalla scheda https://mugitcg.com/cards/st05-002-ain e ricondotta all’edizione del listino ufficiale CardMarket."
+      },
+      "823242": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-complete-en-OP08-040_p1",
+          "op-TCG626672"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Atmos-OP08-040-V1",
+        "reason": "Stampa della checklist PCC_BS3 confermata dalla scheda https://mugitcg.com/cards/op08-040-atmos e ricondotta all’edizione del listino ufficiale CardMarket."
+      },
+      "823243": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-OP04-032_p4",
+          "op-TCG626667"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Baby-5-OP04-032-V1",
+        "reason": "Stampa della checklist PCC_BS3 confermata dalla scheda https://mugitcg.com/cards/op04-032-baby-5 e ricondotta all’edizione del listino ufficiale CardMarket."
+      },
+      "823244": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-OP06-090_p1",
+          "op-TCG626671"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Dr-Hogback-OP06-090-V1",
+        "reason": "Stampa della checklist PCC_BS3 confermata dalla scheda https://mugitcg.com/cards/op06-090-dr-hogback e ricondotta all’edizione del listino ufficiale CardMarket."
+      },
+      "823245": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-OP05-004_p2",
+          "op-TCG626668"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/EmporioIvankov-OP05-004-V2",
+        "reason": "Stampa della checklist PCC_BS3 confermata dalla scheda https://mugitcg.com/cards/op05-004-emporio-ivankov e ricondotta all’edizione del listino ufficiale CardMarket."
+      },
+      "823246": {
+        "idExpansion": 5230,
+        "cardIds": [
+          "op-TCG627095",
+          "op-complete-en-P-075_p1"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos/MonkeyDLuffy-P-075-V1",
+        "reason": "Stampa della checklist PCC_BS3 confermata dalla scheda https://mugitcg.com/cards/p-075-monkey-d-luffy e ricondotta all’edizione del listino ufficiale CardMarket."
+      },
+      "823247": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-complete-en-ST13-012_p2",
+          "op-TCG627456"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Makino-ST13-012-V1",
+        "reason": "Stampa della checklist PCC_BS3 confermata dalla scheda https://mugitcg.com/cards/st13-012-makino e ricondotta all’edizione del listino ufficiale CardMarket."
+      },
+      "823248": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-OP06-016_p1",
+          "op-TCG626669"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Raise-Max-OP06-016-V1",
+        "reason": "Stampa della checklist PCC_BS3 confermata dalla scheda https://mugitcg.com/cards/op06-016-raise-max e ricondotta all’edizione del listino ufficiale CardMarket."
+      },
+      "823249": {
+        "idExpansion": 5230,
+        "cardIds": [
+          "op-complete-en-P-072",
+          "op-TCG626673"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos/Ryuma-P-072-V1",
+        "reason": "Stampa della checklist PCC_BS3 confermata dalla scheda https://mugitcg.com/cards/p-072-ryuma e ricondotta all’edizione del listino ufficiale CardMarket."
+      },
+      "823250": {
+        "idExpansion": 5230,
+        "cardIds": [
+          "op-TCG626674",
+          "op-complete-en-P-073_p1"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos/Sabo-P-073-V1",
+        "reason": "Stampa della checklist PCC_BS3 confermata dalla scheda https://mugitcg.com/cards/p-073-sabo e ricondotta all’edizione del listino ufficiale CardMarket."
+      },
+      "823251": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-complete-en-ST04-002_p1",
+          "op-TCG627239"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Ulti-ST04-002-V1",
+        "reason": "Stampa della checklist PCC_BS3 confermata dalla scheda https://mugitcg.com/cards/st04-002-ulti e ricondotta all’edizione del listino ufficiale CardMarket."
+      }
+    }
   },
   "PCC_BS4": {
     "editions": {
       "en": 5267,
       "ja": 6625
     },
-    "bindings": [],
-    "unlisted": [
-      {
-        "cardId": "op-OP07-057_p1",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+    "bindings": [
+      [
+        "op-TCG649682",
+        "en",
+        850930,
+        1
+      ],
+      [
+        "op-complete-en-OP07-037_p1",
+        "en",
+        850925,
+        1
+      ],
+      [
+        "op-TCG649683",
+        "en",
+        850925,
+        1
+      ],
+      [
+        "op-complete-ja-OP07-037_p1",
+        "ja",
+        832195,
+        1
+      ],
+      [
+        "op-OP07-057_p1",
+        "en",
+        850927,
+        1
+      ],
+      [
+        "op-TCG649684",
+        "en",
+        850927,
+        1
+      ],
+      [
+        "op-complete-ja-OP07-057_p1",
+        "ja",
+        832196,
+        1
+      ],
+      [
+        "op-OP08-099_p2",
+        "en",
+        850922,
+        1
+      ],
+      [
+        "op-TCG649685",
+        "en",
+        850922,
+        1
+      ],
+      [
+        "op-complete-ja-OP08-099_p2",
+        "ja",
+        832197,
+        1
+      ],
+      [
+        "op-OP09-008_p1",
+        "en",
+        850919,
+        1
+      ],
+      [
+        "op-TCG649686",
+        "en",
+        850919,
+        1
+      ],
+      [
+        "op-complete-ja-OP09-008_p1",
+        "ja",
+        832198,
+        1
+      ],
+      [
+        "op-OP09-070_p1",
+        "en",
+        850926,
+        1
+      ],
+      [
+        "op-TCG649687",
+        "en",
+        850926,
+        1
+      ],
+      [
+        "op-complete-ja-OP09-070_p1",
+        "ja",
+        832199,
+        1
+      ],
+      [
+        "op-complete-en-OP09-077_p2",
+        "en",
+        850921,
+        1
+      ],
+      [
+        "op-TCG649688",
+        "en",
+        850921,
+        1
+      ],
+      [
+        "op-complete-ja-OP09-077_p2",
+        "ja",
+        832200,
+        1
+      ],
+      [
+        "op-complete-en-OP09-095_p1",
+        "en",
+        850923,
+        1
+      ],
+      [
+        "op-TCG649689",
+        "en",
+        850923,
+        1
+      ],
+      [
+        "op-complete-ja-OP09-095_p1",
+        "ja",
+        832201,
+        1
+      ],
+      [
+        "op-complete-en-OP09-117_p1",
+        "en",
+        850920,
+        1
+      ],
+      [
+        "op-TCG649690",
+        "en",
+        850920,
+        1
+      ],
+      [
+        "op-complete-ja-OP09-117_p1",
+        "ja",
+        832202,
+        1
+      ],
+      [
+        "op-OP10-028_p1",
+        "en",
+        850924,
+        1
+      ],
+      [
+        "op-TCG649691",
+        "en",
+        850924,
+        1
+      ],
+      [
+        "op-complete-ja-OP10-028_p1",
+        "ja",
+        832203,
+        1
+      ],
+      [
+        "op-OP10-049_p1",
+        "en",
+        850929,
+        1
+      ],
+      [
+        "op-TCG649692",
+        "en",
+        850929,
+        1
+      ],
+      [
+        "op-complete-ja-OP10-049_p1",
+        "ja",
+        832204,
+        1
+      ],
+      [
+        "op-OP10-092_p3",
+        "en",
+        850928,
+        1
+      ],
+      [
+        "op-TCG649693",
+        "en",
+        850928,
+        1
+      ],
+      [
+        "op-complete-ja-OP10-092_p1",
+        "ja",
+        832205,
+        1
+      ]
+    ],
+    "unlisted": [],
+    "externalProducts": {
+      "832195": {
+        "idExpansion": 5510,
+        "cardIds": [
+          "op-complete-ja-OP07-037_p1"
+        ],
+        "languages": [
+          "ja"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/More-Pizza-OP07-037",
+        "reason": "Stampa della checklist PCC_BS4 confermata dalla scheda https://mugitcg.com/cards/op07-037-more-pizza e ricondotta all’edizione del listino ufficiale CardMarket."
       },
-      {
-        "cardId": "op-OP08-099_p2",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      "832196": {
+        "idExpansion": 5510,
+        "cardIds": [
+          "op-complete-ja-OP07-057_p1"
+        ],
+        "languages": [
+          "ja"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Perfume-Femur-OP07-057",
+        "reason": "Stampa della checklist PCC_BS4 confermata dalla scheda https://mugitcg.com/cards/op07-057-perfume-femur e ricondotta all’edizione del listino ufficiale CardMarket."
       },
-      {
-        "cardId": "op-OP09-008_p1",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      "832197": {
+        "idExpansion": 5510,
+        "cardIds": [
+          "op-complete-ja-OP08-099_p2"
+        ],
+        "languages": [
+          "ja"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Kalgara-OP08-099",
+        "reason": "Stampa della checklist PCC_BS4 confermata dalla scheda https://mugitcg.com/cards/op08-099-kalgara e ricondotta all’edizione del listino ufficiale CardMarket."
       },
-      {
-        "cardId": "op-OP09-070_p1",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      "832198": {
+        "idExpansion": 5510,
+        "cardIds": [
+          "op-complete-ja-OP09-008_p1"
+        ],
+        "languages": [
+          "ja"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Building-Snake-OP09-008",
+        "reason": "Stampa della checklist PCC_BS4 confermata dalla scheda https://mugitcg.com/cards/op09-008-building-snake e ricondotta all’edizione del listino ufficiale CardMarket."
       },
-      {
-        "cardId": "op-OP10-028_p1",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      "832199": {
+        "idExpansion": 5510,
+        "cardIds": [
+          "op-complete-ja-OP09-070_p1"
+        ],
+        "languages": [
+          "ja"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Nami-OP09-070",
+        "reason": "Stampa della checklist PCC_BS4 confermata dalla scheda https://mugitcg.com/cards/op09-070-nami e ricondotta all’edizione del listino ufficiale CardMarket."
       },
-      {
-        "cardId": "op-OP10-049_p1",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      "832200": {
+        "idExpansion": 5510,
+        "cardIds": [
+          "op-complete-ja-OP09-077_p2"
+        ],
+        "languages": [
+          "ja"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Gum-Gum-Lightning-OP09-077",
+        "reason": "Stampa della checklist PCC_BS4 confermata dalla scheda https://mugitcg.com/cards/op09-077-gum-gum-lightning e ricondotta all’edizione del listino ufficiale CardMarket."
       },
-      {
-        "cardId": "op-OP10-092_p3",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      "832201": {
+        "idExpansion": 5510,
+        "cardIds": [
+          "op-complete-ja-OP09-095_p1"
+        ],
+        "languages": [
+          "ja"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Laffitte-OP09-095",
+        "reason": "Stampa della checklist PCC_BS4 confermata dalla scheda https://mugitcg.com/cards/op09-095-laffitte e ricondotta all’edizione del listino ufficiale CardMarket."
       },
-      {
-        "cardId": "op-complete-en-OP07-037_p1",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      "832202": {
+        "idExpansion": 5510,
+        "cardIds": [
+          "op-complete-ja-OP09-117_p1"
+        ],
+        "languages": [
+          "ja"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Dereshi-OP09-117",
+        "reason": "Stampa della checklist PCC_BS4 confermata dalla scheda https://mugitcg.com/cards/op09-117-dereshi e ricondotta all’edizione del listino ufficiale CardMarket."
       },
-      {
-        "cardId": "op-complete-en-OP09-077_p2",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      "832203": {
+        "idExpansion": 5510,
+        "cardIds": [
+          "op-complete-ja-OP10-028_p1"
+        ],
+        "languages": [
+          "ja"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Kouzuki-Momonosuke-OP10-028",
+        "reason": "Stampa della checklist PCC_BS4 confermata dalla scheda https://mugitcg.com/cards/op10-028-kouzuki-momonosuke e ricondotta all’edizione del listino ufficiale CardMarket."
       },
-      {
-        "cardId": "op-complete-en-OP09-095_p1",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      "832204": {
+        "idExpansion": 5510,
+        "cardIds": [
+          "op-complete-ja-OP10-049_p1"
+        ],
+        "languages": [
+          "ja"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Sabo-OP10-049",
+        "reason": "Stampa della checklist PCC_BS4 confermata dalla scheda https://mugitcg.com/cards/op10-049-sabo e ricondotta all’edizione del listino ufficiale CardMarket."
       },
-      {
-        "cardId": "op-complete-en-OP09-117_p1",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      "832205": {
+        "idExpansion": 5510,
+        "cardIds": [
+          "op-complete-ja-OP10-092_p1"
+        ],
+        "languages": [
+          "ja"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Perona-OP10-092",
+        "reason": "Stampa della checklist PCC_BS4 confermata dalla scheda https://mugitcg.com/cards/op10-092-perona e ricondotta all’edizione del listino ufficiale CardMarket."
       },
-      {
-        "cardId": "op-complete-ja-OP07-037_p1",
-        "language": "ja",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      "850919": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-OP09-008_p1",
+          "op-TCG649686"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Building-Snake-OP09-008-V1",
+        "reason": "Stampa della checklist PCC_BS4 confermata dalla scheda https://mugitcg.com/cards/op09-008-building-snake e ricondotta all’edizione del listino ufficiale CardMarket."
       },
-      {
-        "cardId": "op-complete-ja-OP07-057_p1",
-        "language": "ja",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      "850920": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-complete-en-OP09-117_p1",
+          "op-TCG649690"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Dereshi-OP09-117-V1",
+        "reason": "Stampa della checklist PCC_BS4 confermata dalla scheda https://mugitcg.com/cards/op09-117-dereshi e ricondotta all’edizione del listino ufficiale CardMarket."
       },
-      {
-        "cardId": "op-complete-ja-OP08-099_p2",
-        "language": "ja",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      "850921": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-complete-en-OP09-077_p2",
+          "op-TCG649688"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Gum-Gum-Lightning-OP09-077-V1",
+        "reason": "Stampa della checklist PCC_BS4 confermata dalla scheda https://mugitcg.com/cards/op09-077-gum-gum-lightning e ricondotta all’edizione del listino ufficiale CardMarket."
       },
-      {
-        "cardId": "op-complete-ja-OP09-008_p1",
-        "language": "ja",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      "850922": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-OP08-099_p2",
+          "op-TCG649685"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Kalgara-OP08-099-V1",
+        "reason": "Stampa della checklist PCC_BS4 confermata dalla scheda https://mugitcg.com/cards/op08-099-kalgara e ricondotta all’edizione del listino ufficiale CardMarket."
       },
-      {
-        "cardId": "op-complete-ja-OP09-070_p1",
-        "language": "ja",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      "850923": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-complete-en-OP09-095_p1",
+          "op-TCG649689"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Laffitte-OP09-095-V1",
+        "reason": "Stampa della checklist PCC_BS4 confermata dalla scheda https://mugitcg.com/cards/op09-095-laffitte e ricondotta all’edizione del listino ufficiale CardMarket."
       },
-      {
-        "cardId": "op-complete-ja-OP09-077_p2",
-        "language": "ja",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      "850924": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-OP10-028_p1",
+          "op-TCG649691"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Kouzuki-Momonosuke-OP10-028-V1",
+        "reason": "Stampa della checklist PCC_BS4 confermata dalla scheda https://mugitcg.com/cards/op10-028-kouzuki-momonosuke e ricondotta all’edizione del listino ufficiale CardMarket."
       },
-      {
-        "cardId": "op-complete-ja-OP09-095_p1",
-        "language": "ja",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      "850925": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-complete-en-OP07-037_p1",
+          "op-TCG649683"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/More-Pizza-OP07-037-V1",
+        "reason": "Stampa della checklist PCC_BS4 confermata dalla scheda https://mugitcg.com/cards/op07-037-more-pizza e ricondotta all’edizione del listino ufficiale CardMarket."
       },
-      {
-        "cardId": "op-complete-ja-OP09-117_p1",
-        "language": "ja",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      "850926": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-OP09-070_p1",
+          "op-TCG649687"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Nami-OP09-070-V1",
+        "reason": "Stampa della checklist PCC_BS4 confermata dalla scheda https://mugitcg.com/cards/op09-070-nami e ricondotta all’edizione del listino ufficiale CardMarket."
       },
-      {
-        "cardId": "op-complete-ja-OP10-028_p1",
-        "language": "ja",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      "850927": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-OP07-057_p1",
+          "op-TCG649684"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Perfume-Femur-OP07-057-V1",
+        "reason": "Stampa della checklist PCC_BS4 confermata dalla scheda https://mugitcg.com/cards/op07-057-perfume-femur e ricondotta all’edizione del listino ufficiale CardMarket."
       },
-      {
-        "cardId": "op-complete-ja-OP10-049_p1",
-        "language": "ja",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      "850928": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-OP10-092_p3",
+          "op-TCG649693"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Perona-OP10-092-V1",
+        "reason": "Stampa della checklist PCC_BS4 confermata dalla scheda https://mugitcg.com/cards/op10-092-perona e ricondotta all’edizione del listino ufficiale CardMarket."
       },
-      {
-        "cardId": "op-complete-ja-OP10-092_p1",
-        "language": "ja",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      "850929": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-OP10-049_p1",
+          "op-TCG649692"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Sabo-OP10-049-V1",
+        "reason": "Stampa della checklist PCC_BS4 confermata dalla scheda https://mugitcg.com/cards/op10-049-sabo e ricondotta all’edizione del listino ufficiale CardMarket."
       },
-      {
-        "cardId": "op-TCG649682",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-TCG649683",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-TCG649684",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-TCG649685",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-TCG649686",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-TCG649687",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-TCG649688",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-TCG649689",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-TCG649690",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-TCG649691",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-TCG649692",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-TCG649693",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
+      "850930": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-TCG649682"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Yamato-EB01-007-V1",
+        "reason": "Stampa della checklist PCC_BS4 confermata dalla scheda https://mugitcg.com/cards/eb01-007-yamato e ricondotta all’edizione del listino ufficiale CardMarket."
       }
-    ]
+    },
+    "sharedProducts": {
+      "850919": {
+        "cardIds": [
+          "op-OP09-008_p1",
+          "op-TCG649686"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Building-Snake-OP09-008-V1",
+        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
+      },
+      "850920": {
+        "cardIds": [
+          "op-complete-en-OP09-117_p1",
+          "op-TCG649690"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Dereshi-OP09-117-V1",
+        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
+      },
+      "850921": {
+        "cardIds": [
+          "op-complete-en-OP09-077_p2",
+          "op-TCG649688"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Gum-Gum-Lightning-OP09-077-V1",
+        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
+      },
+      "850922": {
+        "cardIds": [
+          "op-OP08-099_p2",
+          "op-TCG649685"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Kalgara-OP08-099-V1",
+        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
+      },
+      "850923": {
+        "cardIds": [
+          "op-complete-en-OP09-095_p1",
+          "op-TCG649689"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Laffitte-OP09-095-V1",
+        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
+      },
+      "850924": {
+        "cardIds": [
+          "op-OP10-028_p1",
+          "op-TCG649691"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Kouzuki-Momonosuke-OP10-028-V1",
+        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
+      },
+      "850925": {
+        "cardIds": [
+          "op-complete-en-OP07-037_p1",
+          "op-TCG649683"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/More-Pizza-OP07-037-V1",
+        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
+      },
+      "850926": {
+        "cardIds": [
+          "op-OP09-070_p1",
+          "op-TCG649687"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Nami-OP09-070-V1",
+        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
+      },
+      "850927": {
+        "cardIds": [
+          "op-OP07-057_p1",
+          "op-TCG649684"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Perfume-Femur-OP07-057-V1",
+        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
+      },
+      "850928": {
+        "cardIds": [
+          "op-OP10-092_p3",
+          "op-TCG649693"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Perona-OP10-092-V1",
+        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
+      },
+      "850929": {
+        "cardIds": [
+          "op-OP10-049_p1",
+          "op-TCG649692"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Sabo-OP10-049-V1",
+        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
+      }
+    }
   },
   "PCC_BS5": {
     "editions": {
       "en": 5267,
       "ja": 6625
     },
-    "bindings": [],
+    "bindings": [
+      [
+        "op-complete-en-EB02-041_p1",
+        "en",
+        874866,
+        1
+      ],
+      [
+        "op-TCG657833",
+        "en",
+        874866,
+        1
+      ],
+      [
+        "op-complete-ja-EB02-041_p1",
+        "ja",
+        867224,
+        1
+      ],
+      [
+        "op-complete-en-OP07-116_p2",
+        "en",
+        874869,
+        1
+      ],
+      [
+        "op-TCG657832",
+        "en",
+        874869,
+        1
+      ],
+      [
+        "op-complete-ja-OP07-116_p2",
+        "ja",
+        867226,
+        1
+      ],
+      [
+        "op-OP08-036_p1",
+        "en",
+        874870,
+        1
+      ],
+      [
+        "op-TCG657831",
+        "en",
+        874870,
+        1
+      ],
+      [
+        "op-complete-ja-OP08-036_p1",
+        "ja",
+        867227,
+        1
+      ],
+      [
+        "op-OP11-060_p1",
+        "en",
+        874871,
+        1
+      ],
+      [
+        "op-TCG657830",
+        "en",
+        874871,
+        1
+      ],
+      [
+        "op-complete-ja-OP11-060_p1",
+        "ja",
+        865610,
+        1
+      ],
+      [
+        "op-OP12-006_p1",
+        "en",
+        874867,
+        1
+      ],
+      [
+        "op-TCG657829",
+        "en",
+        874867,
+        1
+      ],
+      [
+        "op-complete-ja-OP12-006_p1",
+        "ja",
+        867229,
+        1
+      ],
+      [
+        "op-OP12-026_p1",
+        "en",
+        874872,
+        1
+      ],
+      [
+        "op-TCG657828",
+        "en",
+        874872,
+        1
+      ],
+      [
+        "op-complete-ja-OP12-026_p1",
+        "ja",
+        867230,
+        1
+      ],
+      [
+        "op-OP12-051_p1",
+        "en",
+        874873,
+        1
+      ],
+      [
+        "op-TCG657827",
+        "en",
+        874873,
+        1
+      ],
+      [
+        "op-complete-ja-OP12-051_p1",
+        "ja",
+        867231,
+        1
+      ],
+      [
+        "op-complete-en-OP12-098_p1",
+        "en",
+        874874,
+        1
+      ],
+      [
+        "op-TCG657826",
+        "en",
+        874874,
+        1
+      ],
+      [
+        "op-complete-ja-OP12-098_p1",
+        "ja",
+        867232,
+        1
+      ],
+      [
+        "op-OP13-063_p1",
+        "en",
+        874875,
+        1
+      ],
+      [
+        "op-TCG657824",
+        "en",
+        874875,
+        1
+      ],
+      [
+        "op-complete-ja-OP13-063_p1",
+        "ja",
+        867234,
+        1
+      ],
+      [
+        "op-OP13-086_p1",
+        "en",
+        874876,
+        1
+      ],
+      [
+        "op-TCG657823",
+        "en",
+        874876,
+        1
+      ],
+      [
+        "op-complete-ja-OP13-086_p1",
+        "ja",
+        866300,
+        1
+      ],
+      [
+        "op-complete-en-ST21-017_p1",
+        "en",
+        874877,
+        1
+      ],
+      [
+        "op-TCG657484",
+        "en",
+        874877,
+        1
+      ],
+      [
+        "op-complete-ja-ST21-017_p1",
+        "ja",
+        865646,
+        1
+      ]
+    ],
     "unlisted": [
-      {
-        "cardId": "op-OP08-036_p1",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-OP11-060_p1",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-OP12-006_p1",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-OP12-026_p1",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-OP12-051_p1",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
       {
         "cardId": "op-OP12-112_p1",
         "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-OP13-063_p1",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-OP13-086_p1",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-complete-en-EB02-041_p1",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-complete-en-OP07-116_p2",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-complete-en-OP12-098_p1",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-complete-en-ST21-017_p1",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-complete-ja-EB02-041_p1",
-        "language": "ja",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-complete-ja-OP07-116_p2",
-        "language": "ja",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-complete-ja-OP08-036_p1",
-        "language": "ja",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-complete-ja-OP11-060_p1",
-        "language": "ja",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-complete-ja-OP12-006_p1",
-        "language": "ja",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-complete-ja-OP12-026_p1",
-        "language": "ja",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-complete-ja-OP12-051_p1",
-        "language": "ja",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-complete-ja-OP12-098_p1",
-        "language": "ja",
         "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
       },
       {
@@ -65298,81 +66528,389 @@
         "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
       },
       {
-        "cardId": "op-complete-ja-OP13-063_p1",
-        "language": "ja",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-complete-ja-OP13-086_p1",
-        "language": "ja",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-complete-ja-ST21-017_p1",
-        "language": "ja",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-TCG657484",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-TCG657823",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-TCG657824",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
         "cardId": "op-TCG657825",
         "language": "en",
         "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-TCG657826",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-TCG657827",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-TCG657828",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-TCG657829",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-TCG657830",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-TCG657831",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-TCG657832",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-TCG657833",
-        "language": "en",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
       }
-    ]
+    ],
+    "sharedProducts": {
+      "874866": {
+        "cardIds": [
+          "op-complete-en-EB02-041_p1",
+          "op-TCG657833"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Merry-Go-EB02-041-V1",
+        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
+      },
+      "874867": {
+        "cardIds": [
+          "op-OP12-006_p1",
+          "op-TCG657829"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Shakuyaku-OP12-006-V1",
+        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
+      },
+      "874869": {
+        "cardIds": [
+          "op-complete-en-OP07-116_p2",
+          "op-TCG657832"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Blaze-Slice-OP07-116-V1",
+        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
+      },
+      "874870": {
+        "cardIds": [
+          "op-OP08-036_p1",
+          "op-TCG657831"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Electrical-Luna-OP08-036-V1",
+        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
+      },
+      "874871": {
+        "cardIds": [
+          "op-OP11-060_p1",
+          "op-TCG657830"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Lets-Crash-This-Wedding-OP11-060-V1",
+        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
+      },
+      "874872": {
+        "cardIds": [
+          "op-OP12-026_p1",
+          "op-TCG657828"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Kuina-OP12-026-V1",
+        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
+      },
+      "874873": {
+        "cardIds": [
+          "op-OP12-051_p1",
+          "op-TCG657827"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Hina-OP12-051-V1",
+        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
+      },
+      "874874": {
+        "cardIds": [
+          "op-complete-en-OP12-098_p1",
+          "op-TCG657826"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Hair-Removal-Fist-OP12-098-V1",
+        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
+      },
+      "874875": {
+        "cardIds": [
+          "op-OP13-063_p1",
+          "op-TCG657824"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Kouzuki-Oden-OP13-063-V1",
+        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
+      },
+      "874876": {
+        "cardIds": [
+          "op-OP13-086_p1",
+          "op-TCG657823"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Saint-Shalria-OP13-086-V1",
+        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
+      },
+      "874877": {
+        "cardIds": [
+          "op-complete-en-ST21-017_p1",
+          "op-TCG657484"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Gum-Gum-Mole-Pistol-ST21-017-V1",
+        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
+      }
+    },
+    "externalProducts": {
+      "865610": {
+        "idExpansion": 5510,
+        "cardIds": [
+          "op-complete-ja-OP11-060_p1"
+        ],
+        "languages": [
+          "ja"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Lets-Crash-This-Wedding-OP11-060",
+        "reason": "Stampa della checklist PCC_BS5 confermata dalla scheda https://mugitcg.com/cards/op11-060-let-s-crash-this-wedding e ricondotta all’edizione del listino ufficiale CardMarket."
+      },
+      "865646": {
+        "idExpansion": 5510,
+        "cardIds": [
+          "op-complete-ja-ST21-017_p1"
+        ],
+        "languages": [
+          "ja"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Gum-Gum-Mole-Pistol-ST21-017-V1",
+        "reason": "Stampa della checklist PCC_BS5 confermata dalla scheda https://mugitcg.com/cards/st21-017-gum-gum-mole-pistol e ricondotta all’edizione del listino ufficiale CardMarket."
+      },
+      "866300": {
+        "idExpansion": 5510,
+        "cardIds": [
+          "op-complete-ja-OP13-086_p1"
+        ],
+        "languages": [
+          "ja"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Saint-Shalria-OP13-086-V1",
+        "reason": "Stampa della checklist PCC_BS5 confermata dalla scheda https://mugitcg.com/cards/op13-086-saint-shalria e ricondotta all’edizione del listino ufficiale CardMarket."
+      },
+      "867224": {
+        "idExpansion": 5510,
+        "cardIds": [
+          "op-complete-ja-EB02-041_p1"
+        ],
+        "languages": [
+          "ja"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Merry-Go-EB02-041-V1",
+        "reason": "Stampa della checklist PCC_BS5 confermata dalla scheda https://mugitcg.com/cards/eb02-041-merry-go e ricondotta all’edizione del listino ufficiale CardMarket."
+      },
+      "867226": {
+        "idExpansion": 5510,
+        "cardIds": [
+          "op-complete-ja-OP07-116_p2"
+        ],
+        "languages": [
+          "ja"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Blaze-Slice-OP07-116-V1",
+        "reason": "Stampa della checklist PCC_BS5 confermata dalla scheda https://mugitcg.com/cards/op07-116-blaze-slice e ricondotta all’edizione del listino ufficiale CardMarket."
+      },
+      "867227": {
+        "idExpansion": 5510,
+        "cardIds": [
+          "op-complete-ja-OP08-036_p1"
+        ],
+        "languages": [
+          "ja"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Electrical-Luna-OP08-036-V1",
+        "reason": "Stampa della checklist PCC_BS5 confermata dalla scheda https://mugitcg.com/cards/op08-036-electrical-luna e ricondotta all’edizione del listino ufficiale CardMarket."
+      },
+      "867229": {
+        "idExpansion": 5510,
+        "cardIds": [
+          "op-complete-ja-OP12-006_p1"
+        ],
+        "languages": [
+          "ja"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Shakuyaku-OP12-006-V1",
+        "reason": "Stampa della checklist PCC_BS5 confermata dalla scheda https://mugitcg.com/cards/op12-006-shakuyaku e ricondotta all’edizione del listino ufficiale CardMarket."
+      },
+      "867230": {
+        "idExpansion": 5510,
+        "cardIds": [
+          "op-complete-ja-OP12-026_p1"
+        ],
+        "languages": [
+          "ja"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Kuina-OP12-026-V1",
+        "reason": "Stampa della checklist PCC_BS5 confermata dalla scheda https://mugitcg.com/cards/op12-026-kuina e ricondotta all’edizione del listino ufficiale CardMarket."
+      },
+      "867231": {
+        "idExpansion": 5510,
+        "cardIds": [
+          "op-complete-ja-OP12-051_p1"
+        ],
+        "languages": [
+          "ja"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Hina-OP12-051-V1",
+        "reason": "Stampa della checklist PCC_BS5 confermata dalla scheda https://mugitcg.com/cards/op12-051-hina e ricondotta all’edizione del listino ufficiale CardMarket."
+      },
+      "867232": {
+        "idExpansion": 5510,
+        "cardIds": [
+          "op-complete-ja-OP12-098_p1"
+        ],
+        "languages": [
+          "ja"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Hair-Removal-Fist-OP12-098-V1",
+        "reason": "Stampa della checklist PCC_BS5 confermata dalla scheda https://mugitcg.com/cards/op12-098-hair-removal-fist e ricondotta all’edizione del listino ufficiale CardMarket."
+      },
+      "867234": {
+        "idExpansion": 5510,
+        "cardIds": [
+          "op-complete-ja-OP13-063_p1"
+        ],
+        "languages": [
+          "ja"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Kouzuki-Oden-OP13-063-V1",
+        "reason": "Stampa della checklist PCC_BS5 confermata dalla scheda https://mugitcg.com/cards/op13-063-kouzuki-oden e ricondotta all’edizione del listino ufficiale CardMarket."
+      },
+      "874866": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-complete-en-EB02-041_p1",
+          "op-TCG657833"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Merry-Go-EB02-041-V1",
+        "reason": "Stampa della checklist PCC_BS5 confermata dalla scheda https://mugitcg.com/cards/eb02-041-merry-go e ricondotta all’edizione del listino ufficiale CardMarket."
+      },
+      "874867": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-OP12-006_p1",
+          "op-TCG657829"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Shakuyaku-OP12-006-V1",
+        "reason": "Stampa della checklist PCC_BS5 confermata dalla scheda https://mugitcg.com/cards/op12-006-shakuyaku e ricondotta all’edizione del listino ufficiale CardMarket."
+      },
+      "874869": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-complete-en-OP07-116_p2",
+          "op-TCG657832"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Blaze-Slice-OP07-116-V1",
+        "reason": "Stampa della checklist PCC_BS5 confermata dalla scheda https://mugitcg.com/cards/op07-116-blaze-slice e ricondotta all’edizione del listino ufficiale CardMarket."
+      },
+      "874870": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-OP08-036_p1",
+          "op-TCG657831"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Electrical-Luna-OP08-036-V1",
+        "reason": "Stampa della checklist PCC_BS5 confermata dalla scheda https://mugitcg.com/cards/op08-036-electrical-luna e ricondotta all’edizione del listino ufficiale CardMarket."
+      },
+      "874871": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-OP11-060_p1",
+          "op-TCG657830"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Lets-Crash-This-Wedding-OP11-060-V1",
+        "reason": "Stampa della checklist PCC_BS5 confermata dalla scheda https://mugitcg.com/cards/op11-060-let-s-crash-this-wedding e ricondotta all’edizione del listino ufficiale CardMarket."
+      },
+      "874872": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-OP12-026_p1",
+          "op-TCG657828"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Kuina-OP12-026-V1",
+        "reason": "Stampa della checklist PCC_BS5 confermata dalla scheda https://mugitcg.com/cards/op12-026-kuina e ricondotta all’edizione del listino ufficiale CardMarket."
+      },
+      "874873": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-OP12-051_p1",
+          "op-TCG657827"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Hina-OP12-051-V1",
+        "reason": "Stampa della checklist PCC_BS5 confermata dalla scheda https://mugitcg.com/cards/op12-051-hina e ricondotta all’edizione del listino ufficiale CardMarket."
+      },
+      "874874": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-complete-en-OP12-098_p1",
+          "op-TCG657826"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Hair-Removal-Fist-OP12-098-V1",
+        "reason": "Stampa della checklist PCC_BS5 confermata dalla scheda https://mugitcg.com/cards/op12-098-hair-removal-fist e ricondotta all’edizione del listino ufficiale CardMarket."
+      },
+      "874875": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-OP13-063_p1",
+          "op-TCG657824"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Kouzuki-Oden-OP13-063-V1",
+        "reason": "Stampa della checklist PCC_BS5 confermata dalla scheda https://mugitcg.com/cards/op13-063-kouzuki-oden e ricondotta all’edizione del listino ufficiale CardMarket."
+      },
+      "874876": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-OP13-086_p1",
+          "op-TCG657823"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Saint-Shalria-OP13-086-V1",
+        "reason": "Stampa della checklist PCC_BS5 confermata dalla scheda https://mugitcg.com/cards/op13-086-saint-shalria e ricondotta all’edizione del listino ufficiale CardMarket."
+      },
+      "874877": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-complete-en-ST21-017_p1",
+          "op-TCG657484"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Gum-Gum-Mole-Pistol-ST21-017-V1",
+        "reason": "Stampa della checklist PCC_BS5 confermata dalla scheda https://mugitcg.com/cards/st21-017-gum-gum-mole-pistol e ricondotta all’edizione del listino ufficiale CardMarket."
+      }
+    }
   },
   "PCC_BS6": {
     "editions": {

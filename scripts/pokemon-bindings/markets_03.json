@@ -29424,6 +29424,40 @@
           "source": "https://product-images.s3.cardmarket.com/51/FFI/371604/371604.jpg",
           "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
         }
+      },
+      {
+        "cardId": "pk-cc_furious-fists-13-v-crosshatch-holo-arena-cup-stamp",
+        "language": "en",
+        "idProduct": 449348,
+        "idExpansion": 1584,
+        "catalogName": "Combusken [Slash | Midair Strike]",
+        "printing": "product",
+        "number": "13",
+        "image": "cards/pokemon/FURIOUS_FISTS/013_CROSSHATCH_HOLO_ARENA_CUP_STAMP.webp",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1584",
+        "checkedAt": "2026-12-12",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/FFI/449348/449348.jpg",
+          "artDistance": 2,
+          "comparison": "Combusken 13/111 con logo Arena Cup visibile in basso a destra dell’illustrazione. Distinta dal timbro dei campionati statali."
+        }
+      },
+      {
+        "cardId": "pk-cc_furious-fists-13-v-crosshatch-holo-state-championships-stamp",
+        "language": "en",
+        "idProduct": 449343,
+        "idExpansion": 1584,
+        "catalogName": "Combusken [Slash | Midair Strike]",
+        "printing": "product",
+        "number": "13",
+        "image": "cards/pokemon/FURIOUS_FISTS/013_CROSSHATCH_HOLO_STATE_CHAMPIONSHIPS_STAMP.webp",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1584",
+        "checkedAt": "2026-12-12",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/FFI/449343/449343.jpg",
+          "artDistance": 18,
+          "comparison": "Combusken 13/111 con logo dei campionati statali visibile in basso a destra dell’illustrazione. Distinta dalla stampa Arena Cup."
+        }
       }
     ],
     "unlisted": [
@@ -29446,16 +29480,6 @@
         ]
       },
       {
-        "cardId": "pk-cc_furious-fists-13-v-crosshatch-holo-arena-cup-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          449348,
-          281677,
-          449343
-        ]
-      },
-      {
         "cardId": "pk-cc_furious-fists-13-v-crosshatch-holo-staff-arena-cup-stamp",
         "language": "en",
         "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
@@ -29473,16 +29497,6 @@
           281677,
           449343,
           449348
-        ]
-      },
-      {
-        "cardId": "pk-cc_furious-fists-13-v-crosshatch-holo-state-championships-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          281677,
-          449348,
-          449343
         ]
       },
       {
@@ -86131,20 +86145,26 @@
           "source": "https://product-images.s3.cardmarket.com/51/BUS/371622/371622.jpg",
           "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
         }
-      }
-    ],
-    "unlisted": [
+      },
       {
         "cardId": "pk-cc_burning-shadows-41-v-reverse-holo-3rd-place-league-challenge-stamp",
         "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          450208,
-          450203,
-          450213,
-          450218
-        ]
-      },
+        "idProduct": 450213,
+        "idExpansion": 1824,
+        "catalogName": "Raichu [Evoshock | Volt Tackle]",
+        "printing": "product",
+        "number": "41",
+        "image": "cards/pokemon/BURNING_SHADOWS/041_REVERSE_HOLO_3RD_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1824",
+        "checkedAt": "2026-12-12",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/BUS/450213/450213.jpg",
+          "artDistance": 6,
+          "comparison": "Raichu 41/147. Corrispondono il timbro 3rd Place in basso a sinistra e il logo League Challenge in basso a destra."
+        }
+      }
+    ],
+    "unlisted": [
       {
         "cardId": "pk-cc_burning-shadows-112a-v-reverse-holo-2nd-place-league-challenge-stamp",
         "language": "en",
@@ -96693,6 +96713,23 @@
           "source": "https://product-images.s3.cardmarket.com/51/UPR/449953/449953.jpg",
           "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
         }
+      },
+      {
+        "cardId": "pk-cc_ultra-prism-153a-v-reverse-holo-2nd-place-league-challenge-stamp",
+        "language": "en",
+        "idProduct": 449878,
+        "idExpansion": 2065,
+        "catalogName": "Lusamine",
+        "printing": "product",
+        "number": "153a",
+        "image": "cards/pokemon/ULTRA_PRISM/153A_REVERSE_HOLO_2ND_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2065",
+        "checkedAt": "2026-12-12",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/UPR/449878/449878.jpg",
+          "artDistance": 12,
+          "comparison": "Lusamine 153a/156. Corrispondono il timbro 2nd Place in basso a sinistra e il logo League Challenge in basso a destra."
+        }
       }
     ],
     "unlisted": [
@@ -96753,17 +96790,6 @@
           449158,
           316050,
           316075
-        ]
-      },
-      {
-        "cardId": "pk-cc_ultra-prism-153a-v-reverse-holo-2nd-place-league-challenge-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          449883,
-          449878,
-          448153,
-          449888
         ]
       }
     ],
