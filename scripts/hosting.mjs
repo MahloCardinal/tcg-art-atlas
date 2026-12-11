@@ -76,6 +76,10 @@ export function makePlan(previousTree,currentTree,previousFiles){
   for(const name of Object.keys(previousTree))if(!Object.hasOwn(currentTree,name))removed.push(name);
   return{files,changed,removed};
 }
+export function compatibleImageMigration(baseline,migrating,target){
+  return Object.keys(baseline).filter(name=>/^\/(cards|logos)\/.+\.webp$/.test(name)&&migrating[name]&&migrating[name]!==baseline[name])
+    .every(name=>!Object.hasOwn(target,name)||target[name]===migrating[name]);
+}
 export async function hostingApi(){
   const token=process.env.GOOGLE_OAUTH_ACCESS_TOKEN;
   if(!token){
@@ -144,23 +148,43 @@ async function changedBlob(oid,name,target){
 }
 export async function prepare(api,{target,readBlob=changedBlob,savePayload=async()=>{},materialize=async()=>{}}){
   const previous=await live(api,{statistics:true}),baseline=previous.labels?.github_commit;
-  if(previous.labels?.asset_migration_target)assert.equal(previous.labels.asset_migration_target,target,'Migrazione interrotta: rieseguire prima il workflow del commit '+previous.labels.asset_migration_target);
   assert.equal(previous.labels?.github_repository,REPOSITORY_ID,'Base incrementale assente: eseguire npm run hosting:inizializza');
   await ensureCommit(baseline);
   const previousTree=await treeAt(baseline),currentTree=await treeAt(target),previousFiles=await manifest(api,previous);
+  let migrationSource;
+  if(previous.labels?.asset_migration_target&&previous.labels.asset_migration_target!==target){
+    migrationSource=previous.labels.asset_migration_target;await ensureCommit(migrationSource);
+    assert.ok(compatibleImageMigration(previousTree,await treeAt(migrationSource),currentTree),'Migrazione interrotta: il nuovo commit modifica o ripristina scansioni del target precedente. Completare prima '+migrationSource);
+  }
   const plan=makePlan(previousTree,currentTree,previousFiles),payloads={},payloadPaths={};let changedBytes=0,prepared=0;
+  const scans = plan.changed.filter(name => name.startsWith('/cards/'));
+  const bulk = process.env.GITHUB_ACTIONS && readBlob === changedBlob && scans.length > 1000;
+  if (bulk) {
+    // Stream the immutable archive to tar. Keep only the changed card files on disk.
+    const prefix = 'tcg-art-atlas-' + sha(target);
+    await mkdir(path.dirname(planFile), {recursive:true});
+    const names = scans.map(name => prefix + '/public' + name);
+    await writeFile(path.join(root, '.firebase/archive-files'), names.join('\0') + '\0');
+    const url = 'https://codeload.github.com/' + REPOSITORY + '/tar.gz/' + target;
+    await execute('bash', ['-o', 'pipefail', '-c',
+      'curl --fail --silent --show-error --location "$1" | tar -xz --strip-components=1 --null -T .firebase/archive-files',
+      'archive', url], {cwd:root});
+  }
   await mapLimit(plan.changed,32,async name=>{
-    const bytes=await readBlob(currentTree[name],name,target);changedBytes+=bytes.length;
+    const extracted = bulk && name.startsWith('/cards/');
+    const bytes = extracted ? await readFile(path.join(root,'public',name.slice(1))) : await readBlob(currentTree[name],name,target);
+    if (extracted) assert.equal(blobHash(bytes),currentTree[name],'Scansione diversa dal commit: '+name);
+    changedBytes+=bytes.length;
     if(name.endsWith('.webp')){assert.equal(bytes.toString('ascii',0,4),'RIFF',name);assert.equal(bytes.toString('ascii',8,12),'WEBP',name);assert.equal(bytes.readUInt32LE(4)+8,bytes.length,name);}
     const compressed=await compress(bytes,{level:9}),digest=hash(compressed);plan.files[name]=digest;
     await savePayload(digest,compressed,name);payloads[digest]=compressed.length;
-    if(name.startsWith('/cards/')){await materialize(name,bytes);payloadPaths[digest]=name;}
+    if(name.startsWith('/cards/')){if(!extracted)await materialize(name,bytes);payloadPaths[digest]=name;}
     if(++prepared%1000===0)console.log(JSON.stringify({prepared,total:plan.changed.length}));
   });
   const configuration=JSON.parse((await blob((await git(['rev-parse',target+':firebase.json'])).toString().trim())).toString('utf8'));
   const config=servingConfig(configuration);
   const upperBytes=Number(previous.versionBytes)+changedBytes;
-  return{schemaVersion:1,repository:REPOSITORY,repositoryId:REPOSITORY_ID,site:SITE,target,baseline,previousVersion:previous.name,previousConfig:previous.config,config,...plan,payloads:Object.keys(payloads),payloadSizes:payloads,payloadPaths,stagedMigration:upperBytes>HOSTING_STORAGE_LIMIT,upperBytes};
+  return{schemaVersion:1,repository:REPOSITORY,repositoryId:REPOSITORY_ID,site:SITE,target,baseline,previousVersion:previous.name,previousConfig:previous.config,config,...plan,payloads:Object.keys(payloads),payloadSizes:payloads,payloadPaths,...(migrationSource?{migrationSource}:{}),stagedMigration:upperBytes>HOSTING_STORAGE_LIMIT,upperBytes};
 }
 export function validatePlan(plan){
   assert.equal(plan.schemaVersion,1);assert.equal(plan.repository,REPOSITORY);assert.equal(plan.repositoryId,REPOSITORY_ID);assert.equal(plan.site,SITE);sha(plan.target);sha(plan.baseline);
@@ -168,6 +192,7 @@ export function validatePlan(plan){
   for(const[name,digest]of Object.entries(plan.files)){if(!reserved.has(name))assert.equal(publishedPath('public'+name),name);assert.match(digest,/^[a-f0-9]{64}$/);}
   assert.ok(plan.files['/index.html']&&plan.files['/catalog.js']);
   assert.ok(Number.isFinite(plan.upperBytes)&&plan.upperBytes>0,'Dimensioni del piano non valide');
+  if(plan.migrationSource)sha(plan.migrationSource);
   if(plan.stagedMigration)assert.ok(plan.payloads.every(digest=>Number.isInteger(plan.payloadSizes?.[digest])&&plan.payloadSizes[digest]>0),'Migrazione senza dimensioni dei payload');
 }
 export async function publish(api,plan,{readPayload,verifyHead=async()=>{},verifyOnline=async()=>{},cleanup=async()=>{}}={}){
@@ -231,7 +256,7 @@ export async function publishSafely(api,plan,options={},limits={}){
   assert.ok(plan.payloads.every(digest=>Number.isInteger(plan.payloadSizes?.[digest])&&plan.payloadSizes[digest]>0),'Rigenerare il piano con le dimensioni dei payload prima della migrazione');
   let current=await live(api,{statistics:true});assert.equal(current.name,plan.previousVersion,'La release online è cambiata: rigenerare il piano');
   assert.equal(current.labels?.github_commit,plan.baseline,'Base della migrazione diversa dal commit verificato');
-  if(current.labels?.asset_migration_target)assert.equal(current.labels.asset_migration_target,plan.target,'Riprendere prima il commit della migrazione interrotta');
+  if(current.labels?.asset_migration_target)assert.ok([plan.target,plan.migrationSource].includes(current.labels.asset_migration_target),'Riprendere prima il commit della migrazione interrotta');
   let files=await manifest(api,current),releases=0,uploaded=0;
   for(;;){
     const remaining=plan.changed.filter(name=>files[name]!==plan.files[name]);

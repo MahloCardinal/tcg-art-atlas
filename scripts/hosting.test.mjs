@@ -111,3 +111,7 @@ test('Una release appena pubblicata può omettere le statistiche nel riepilogo d
 const{live,manifest}=await import('./hosting.mjs'),version={name:previous.slice(1)},api={async request(_method,route){if(route.endsWith('/channels/live'))return{release:{version}};if(route.endsWith('/files'))return{files:[{path:'/index.html',hash:h('a')},{path:'/catalog.js',hash:h('b')}]};return{...version,fileCount:'2',versionBytes:'200'};}};
 assert.equal((await live(api,{statistics:true})).versionBytes,'200');const files=await manifest(api,version);assert.equal(Object.keys(files).length,2);await assert.rejects(()=>manifest(api,{...version,fileCount:'3'}),/incompleto/);
 });
+
+test('Un fix successivo riprende la migrazione solo se conserva le stesse scansioni, senza accettare rollback',async()=>{
+const{compatibleImageMigration}=await import('./hosting.mjs'),base={'/index.html':oid('1'),'/cards/a.webp':oid('2'),'/cards/b.webp':oid('3')},migrating={...base,'/cards/a.webp':oid('4')},target={...migrating,'/index.html':oid('5'),'/cards/new.webp':oid('6')};assert.ok(compatibleImageMigration(base,migrating,target));assert.ok(!compatibleImageMigration(base,migrating,{...target,'/cards/a.webp':base['/cards/a.webp']}));const removed={...target};delete removed['/cards/a.webp'];assert.ok(compatibleImageMigration(base,migrating,removed),'Le rimozioni avvengono solo al passaggio atomico finale insieme al catalogo');
+});
