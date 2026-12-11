@@ -184,7 +184,8 @@ async function test(){
 
   const heartButtons=Array.from({length:3},(_,index)=>({dataset:{favorite:index===2?cards[1].id:cards[0].id},attributes:{},classes:new Set(),setAttribute(name,value){this.attributes[name]=value;},classList:{toggle(name,on){if(on)this.owner.classes.add(name);else this.owner.classes.delete(name);}}}));heartButtons.forEach(button=>button.classList.owner=button);
   const favoriteUI=createContext({...api,cardsById:by,indexFavorites:(...args)=>runInContext('indexFavorites',context)(...args),catalog,collection:{lists:[{favorites:[cards[0].id]}]},favoriteIndex:{ids:new Set()},state:{view:'catalog'},storageAvailable:true,persist(){},render(){throw Error('Saving a favorite must not rerender the catalog');},$$:()=>heartButtons,$:()=>({open:true}),favoriteIds:()=>favoriteUI.favoriteIndex.ids,toast(){}});
-  new Script(app.slice(app.indexOf('function refreshFavorites('),app.indexOf('function renderFavoriteChoices('))).runInContext(favoriteUI);
+  new Script(app.slice(app.indexOf('function ownedView('),app.indexOf('function activeList('))+
+    app.slice(app.indexOf('function refreshFavorites('),app.indexOf('function renderFavoriteChoices('))).runInContext(favoriteUI);
   runInContext(`refreshFavorites('Saved',[${JSON.stringify(cards[0].id)}])`,favoriteUI);assert.ok(heartButtons[0].classes.has('is-favorite'));assert.ok(heartButtons[1].classes.has('is-favorite'),'Update the popup and gallery hearts together');assert.equal(heartButtons[2].attributes['aria-pressed'],undefined,'Unrelated card buttons must remain untouched');
   favoriteUI.collection.lists[0].favorites=[];runInContext(`refreshFavorites('Removed',[${JSON.stringify(cards[0].id)}])`,favoriteUI);assert.equal(heartButtons[0].attributes['aria-pressed'],'false');assert.ok(!heartButtons[1].classes.has('is-favorite'));
   const nanahara=artists.find(artist=>artist.name==='Sie Nanahara');assert.ok(nanahara.games.pokemon>0&&nanahara.games.onepiece>0);

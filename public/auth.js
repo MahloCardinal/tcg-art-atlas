@@ -84,7 +84,13 @@ function bindGoogleAccount({menu, login, logout, name, status, onUser = () => {}
     catch (error) { message(authErrorMessage(error)); }
     finally { login.disabled = false; }
   });
-  logout.addEventListener('click', async () => {
+  const confirmation=logout.ownerDocument?.getElementById('logout-confirm');
+  if(confirmation){
+    logout.addEventListener('click',()=>{confirmation.hidden=!confirmation.hidden;});
+    confirmation.querySelector('#logout-no').onclick=()=>{confirmation.hidden=true;logout.focus();};
+  }
+  (confirmation?.querySelector('#logout-yes')||logout).addEventListener('click', async () => {
+    if(confirmation)confirmation.hidden=true;
     if (!client) return;
     logout.disabled = true;
     try { await client.signOut(); message(''); }

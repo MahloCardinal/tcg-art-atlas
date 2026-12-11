@@ -2,6 +2,17 @@
  * Excludes card data and user-written text. Add English translations here. */
 globalThis.TCG_TRANSLATIONS={
   "en": {
+    "Vuoi davvero effettuare il logout?": "Do you really want to log out?",
+    "Azioni carta": "Card actions",
+    "Aggiungi alla collezione": "Add to collection",
+    "Storico trend non disponibile": "Trend history unavailable",
+    "Spesa {spent} · Valore attuale {value} · Prezzo non disponibile per {count} carte": "Spent {spent} · Current value {value} · Price unavailable for {count} cards",
+    "Spesa {spent} · Valore attuale {value}": "Spent {spent} · Current value {value}",
+    "Rimuovi dalla collezione": "Remove from collection",
+    "La collezione è vuota": "Your collection is empty",
+    "Prezzo di acquisto (€)": "Purchase price (€)",
+    "Trend dell’ultimo mese": "Trend over the past month",
+    "Collezione aggiornata": "Collection updated",
     "Collezione": "Collection",
     "Prezzo di acquisto": "Purchase price",
     "Prezzo di acquisto non valido.": "Invalid purchase price.",

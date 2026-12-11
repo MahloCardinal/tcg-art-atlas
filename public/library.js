@@ -15,7 +15,9 @@ function mergeLibraries(base, local, remote) {
     }
     const personal=mine.kind==='collection'||other.kind==='collection',purchases={...other.purchases};
     if(personal)for(const id of favorites){if(mine.purchases?.[id]!==before?.purchases?.[id])purchases[id]=mine.purchases?.[id]??1;else purchases[id]??=1;}
-    return {...other,name:!before || mine.name !== before.name ? mine.name : other.name,favorites:[...favorites],notes,...(personal?{kind:'collection',purchases:Object.fromEntries([...favorites].map(id=>[id,purchases[id]??1]))}:{})};
+    const prints={...other.prints};
+    if(personal)for(const id of favorites){if(mine.prints?.[id] && JSON.stringify(mine.prints[id])!==JSON.stringify(before?.prints?.[id]))prints[id]=mine.prints[id];}
+    return {...other,...(personal?{prints}:{}),name:!before || mine.name !== before.name ? mine.name : other.name,favorites:[...favorites],notes,...(personal?{kind:'collection',purchases:Object.fromEntries([...favorites].map(id=>[id,purchases[id]??1]))}:{})};
   };
   const remoteIds = new Set(remote.lists.map(list => list.id));
   const added = local.lists.filter(list => (!original.has(list.id)||list.kind==='collection') && !remoteIds.has(list.id));
