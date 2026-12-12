@@ -79,7 +79,7 @@ h1 a { gap: 8px; color: inherit; text-decoration: none; }
 .game-options button { border: 0; width: 100%; min-height: 62px; border-radius: 7px; }
 .game-options button:hover { background: #ffffff08; }
 .game-options button[aria-pressed=true] { background: var(--accent-soft); box-shadow: inset 2px 0 var(--accent); }
-#reset-expansion-filters svg, #reset-filters svg, .view-tabs svg { width: 16px; height: 16px; }
+#reset-filters svg, .view-tabs svg { width: 16px; height: 16px; }
 .picker-chevron svg { transition: transform .22s var(--ease-out); }
 .game-options { animation: menu-reveal .2s var(--ease-out); }
 .icon-button { display: inline-flex; align-items: center; justify-content: center; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); }
@@ -165,7 +165,6 @@ select { width: 100%; appearance: none; background-image: url("data:image/svg+xm
 .directory-filter-fields { display: flex; align-items: flex-end; flex-wrap: wrap; gap: 12px; }
 .directory-filter-fields .search-filter { flex: 2 1 260px; }
 .directory-filter-fields .select-filter { flex: 1 1 180px; }
-.directory-reset { min-height: 42px; font-size: 13px; }
 .directory-count { margin: 0 0 20px; font-size: 13px; color: var(--muted); }
 .directory-empty { padding: 32px 0; color: var(--muted); }
 
@@ -433,7 +432,7 @@ dialog::backdrop { background: #090b12cf; backdrop-filter: blur(4px); animation:
 .filters { margin: 20px 28px 0; padding: 0; border: 0; border-radius: 0; background: 0 0; box-shadow: none; }
 #reset-filters.filter-reset, .filter-reset { width: auto; border: 1px solid #985e6d; background: transparent; box-shadow: none; color: #e0a7b3; font-weight: 550; }
 .filter-reset { height: 34px; padding: 6px 10px; font-size: 12px; }
-#reset-expansion-filters:hover:not(:disabled), #reset-filters.filter-reset:hover:not(:disabled), .filter-reset:hover:not(:disabled) { color: #edbdc8; background: var(--accent-soft); border-color: var(--accent); }
+#reset-filters.filter-reset:hover:not(:disabled), .filter-reset:hover:not(:disabled) { color: #edbdc8; background: var(--accent-soft); border-color: var(--accent); }
 #reset-filters>span:last-child { display: inline; }
 .filter-bar { gap: 12px; }
 .filter-bar .multi-filter, .filter-bar .select-filter { flex: 0 0 160px; }
@@ -481,7 +480,6 @@ dialog::backdrop { background: #090b12cf; backdrop-filter: blur(4px); animation:
 #expansion-filters .directory-filter-fields { flex-wrap: wrap; align-items: center; gap: 10px; }
 #expansion-filters .search-filter { flex: 0 1 220px; width: 220px; max-width: 100%; min-width: 0; }
 #expansion-filters .select-filter { flex: 0 1 260px; min-width: 165px; }
-#reset-expansion-filters { margin: 0; align-self: center; flex-shrink: 0; }
 .language-flags { display: flex; align-items: center; gap: 4px; flex-shrink: 0; }
 .language-flags button { display: grid; place-items: center; padding: 0; border: 1px solid transparent; }
 .language-flags button:hover { background: #ffffff08; }
@@ -505,7 +503,6 @@ dialog::backdrop { background: #090b12cf; backdrop-filter: blur(4px); animation:
   #expansion-filters .directory-filter-fields { display: flex; flex-direction: column; align-items: flex-start; gap: 18px; }
   #expansion-filters .search-filter, #expansion-filters .select-filter { flex: initial; min-width: 0; }
   #expansion-filters .language-flags { justify-content: center; }
-  #expansion-filters #reset-expansion-filters { align-self: flex-start; }
 }
 .multi-filter { --filter-color: var(--accent); }
 #rarity-filter, .filter-chip[data-remove-filter=rarities] { --filter-color: #8bd5a0; }
@@ -557,7 +554,7 @@ dialog::backdrop { background: #090b12cf; backdrop-filter: blur(4px); animation:
 }
 @media (max-width:360px) {
 }
-:is(#reset-filters,#reset-expansion-filters,#delete-list,#confirm-delete-list), :is(.primary-button,.secondary-button,.import-button) { min-height: var(--control-height); height: var(--control-height); padding: 6px 10px; font-size: 12px; }
+:is(#reset-filters,#delete-list,#confirm-delete-list), :is(.primary-button,.secondary-button,.import-button) { min-height: var(--control-height); height: var(--control-height); padding: 6px 10px; font-size: 12px; }
 #expansion-search, .search-input input, input:not([type=checkbox]):not([type=radio]):not([type=file]), select { height: var(--control-height); padding-top: 6px; padding-bottom: 6px; font-size: 12px; }
 .search-input input { padding-left: 34px; }
 .search-input>span { left: 10px; }

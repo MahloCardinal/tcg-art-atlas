@@ -36,6 +36,8 @@ test('Tooltip, etichette dei selettori e lingue delle immagini usano la traduzio
   assert.equal(api.t('N.D.'),'N/A');
   assert.equal(api.t('Holo · 1° edizione'),'Holo · 1st edition');
   assert.equal(api.t('Rimuovi filtro: Blue'),'Remove filter: Blue');
+  assert.equal(api.t('Karoo inserito in Preferiti'),'Karoo added to Preferiti');
+  assert.equal(api.t('Karoo rimosso dalla Collezione'),'Karoo removed from your Collection');
 });
 
 test('Le etichette composte ricopiate dai selettori tornano in italiano',()=>{

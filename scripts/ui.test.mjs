@@ -331,10 +331,9 @@ test('La prima apertura di ogni filtro posiziona solo il menu e conserva tutte l
   assert.equal(visible,false);
 });
 
-test('La collezione mobile conserva il prezzo nei centesimi e mantiene le modifiche in corso',()=>{
+test('La collezione conserva il prezzo nei centesimi e mantiene le modifiche in corso',()=>{
   const {document,context}=fixture();
   document.body.innerHTML='<div class="purchase-price-controls"><div><input></div><button data-confirm-price></button></div>';
-  context.mobileFilterMedia={matches:true};
   new Script(source.slice(source.indexOf('function syncPurchaseEditor('),source.indexOf("$('#gallery').addEventListener('keydown'"))).runInContext(context);
   const update=runInContext('updatePurchaseEditor',context), input=document.querySelector('input'), confirm=document.querySelector('button');
   update(input,2);
@@ -344,9 +343,8 @@ test('La collezione mobile conserva il prezzo nei centesimi e mantiene le modifi
   assert.equal(input.value,'12,50');assert.equal(confirm.disabled,false);
   update(input,12.5,true);
   assert.equal(input.value,'');assert.equal(input.placeholder,'12,50');assert.equal(confirm.disabled,true);
-  context.mobileFilterMedia.matches=false;
   update(input,12.5);
-  assert.equal(input.value,'12,5');assert.equal(input.placeholder,'');
+  assert.equal(input.value,'');assert.equal(input.placeholder,'12,50');
 });
 
 test('Tutti i mazzi ST e le loro lingue caricano il popup con un solo caricatore per immagine',async()=>{

@@ -136,7 +136,10 @@ function bindGoogleAccount({menu, login, logout, name, status, onUser = () => {}
         name.hidden = !user;
         login.hidden = !!user;
         logout.hidden = !user;
-        if(deleteButton) deleteButton.hidden=!user;
+        if(deleteButton) {
+          deleteButton.hidden=!user && !!deleteButton.closest('.mobile-dock');
+          deleteButton.disabled=!user;
+        }
         if (!user) showConfirmation(false);
         onUser(user, uid => client.favorites(uid, globalThis.TCG_LIBRARIES.validate));
       });

@@ -167,10 +167,6 @@ function restoredViewFilters(memory, view, game, selectedSets, illustrator = '')
   if (view === 'illustrator') Object.assign(restored,{artistCardQuery:''},memory.get(`illustrator:${game}:${illustratorKey(illustrator)}`));
   return restored;
 }
-function hasExpansionFilters(filters) {
-  const defaults = defaultExpansionFilters(filters.game);
-  return !!(activeSearchQuery(filters.expansionQuery) || filters.expansionLanguage !== defaults.expansionLanguage || filters.expansionCategory !== defaults.expansionCategory);
-}
 const validListName = name => typeof name === 'string' && !!name.trim() && /^[\p{L}\p{N} _.,-]{1,15}$/u.test(name);
 function cardExportCode(card) {
   return card.game === 'pokemon' ? (Object.hasOwn(card,'printedNumber') ? card.printedNumber || null : card.number || card.code) : card.code;
@@ -847,15 +843,26 @@ function assignFavoriteLists(library, cardId, listIds, price) {
   const id = cardId;
   return { ...library, lists: library.lists.map(list => {
     const exists = list.favorites.includes(id);
+    if (list.kind === 'collection' && !exists && selected.has(list.id) && (!Number.isFinite(price) || price < 0 || price > MAX_PURCHASE_PRICE)) throw Error('Prezzo di acquisto non valido.');
     const favorites = selected.has(list.id) ? exists ? list.favorites : [...list.favorites, id] : list.favorites.filter(value => value !== id);
     const purchases=list.kind==='collection'?Object.fromEntries(favorites.map(key=>[key,key===id?purchasePrice(price??list.purchases?.[key]??1):list.purchases?.[key]??1])):null;
     const prints = purchases ? Object.fromEntries(Object.entries(list.prints || {}).filter(([key])=>Object.hasOwn(purchases,key))) : null;
     return { ...list, favorites,...(purchases?{purchases,prints}:{}) };
   }) };
 }
-function saveFavoriteSelection(library, cardId, listIds, price=1) {
+function saveFavoriteSelection(library, cardId, listIds, price) {
   if (!cardId || !listIds.length || listIds.some(id=>!library.lists.some(list=>list.id===id))) throw new Error('Seleziona almeno una lista.');
   return assignFavoriteLists(library, cardId, listIds, price);
+}
+function listChangeMessages(name,lists,previous,next) {
+  const messages=[];
+  for (const list of lists) {
+    const was=previous.includes(list.id), is=next.includes(list.id);
+    if (was===is) continue;
+    if (list.kind==='collection') messages.push(`${name} ${is?'inserito nella Collezione':'rimosso dalla Collezione'}`);
+    else messages.push(`${name} ${is?'inserito in':'rimosso da'} ${list.name}`);
+  }
+  return messages;
 }
 function clearFavoriteList(library, listId) {
   if (!library.lists.some(list=>list.id===listId)) throw new Error('Lista non disponibile.');
@@ -1143,7 +1150,13 @@ function trendChart(data,id){
   return '<svg class="trend-chart" viewBox="0 0 412 148" role="img" aria-label="Trend dell’ultimo mese">'+marks+'<path d="'+path+'" stroke="white" fill="none" stroke-width="2"/></svg>';
 }
 function toast(message) {
-  $('#toast').textContent = message;
+  const messages = Array.isArray(message) ? message : [message];
+  if (!messages.length) return;
+  $('#toast').replaceChildren(...messages.map(text => {
+    const row=document.createElement('span');
+    row.textContent=text;
+    return row;
+  }));
   $('#toast').showPopover?.();
   $('#toast').classList.remove('visible');
   void $('#toast').offsetWidth;
@@ -1217,6 +1230,8 @@ let mobileCardsView='expansions', mobileListsView='favorites';
 function syncHeaderLayout() {
   const menu=$('#site-menu'), picker=$('#game-picker'), header=$('.app-header-inner'), deleteAccount=$('#delete-account');
   const mobile=mobileFilterMedia.matches;
+  deleteAccount.disabled=$('#google-logout').hidden;
+  deleteAccount.hidden=mobile && deleteAccount.disabled;
   headerLanguage.open=mobile;
   $('.mobile-dock').hidden=!mobile;
   if(mobile){
@@ -1399,7 +1414,6 @@ $('#mobile-filter-backdrop').addEventListener('click', () => setMobileFiltersOpe
 mobileFilterMedia.addEventListener('change', () => {
   setMobileFiltersOpen(false);
   syncCardSize();
-  for (const input of $$('#gallery [data-purchase-price]')) updatePurchaseEditor(input,parsePurchaseInput(input.dataset.savedPrice));
 });
 window.addEventListener('pageshow', () => {
   syncChoiceSelects();
@@ -1506,7 +1520,6 @@ function renderExpansions() {
   $$('[data-expansion-language]').forEach(button => button.setAttribute('aria-pressed', String(button.dataset.expansionLanguage === state.expansionLanguage)));
   $('#expansion-category').value = state.expansionCategory;
   syncChoiceSelects();
-  $('#reset-expansion-filters').disabled = !hasExpansionFilters(state);
   $('#expansions-empty').hidden = !!sets.length;
   const grid = $('#expansions-grid');
   if (grid.dataset.game !== state.game) {
@@ -1528,11 +1541,16 @@ function renderExpansions() {
 }
 function navigate(view, game = state.game, setId) {
   const route = view === 'home' ? 'home' : view === 'illustrator' ? `illustratore/${encodeURIComponent(state.illustrator)}/${game}` : `${view === 'expansions' ? 'espansioni' : view === 'illustrators' ? 'illustratori' : view === 'collection' ? 'collezione' : view === 'favorites' ? 'preferiti' : 'catalogo'}/${game}${setId ? '/' + encodeURIComponent(setId) : ''}`;
-  if (location.hash.slice(1) === route) readRoute(); else location.hash = route;
+  navigateHash('#'+route);
+}
+function navigateHash(hash) {
+  if (location.hash !== hash) window.history.pushState(null,'',hash);
+  if ($('#scan-dialog').open) $('#scan-dialog').close();
+  readRoute();
 }
 function showRouteLoading(){
   if(document.documentElement.dataset.appLoading)return;
-  render();
+  render(true);
   for(const id of ['filters','expansions-page','illustrators-page','cards-page'])$('#'+id).hidden=true;
   $('#route-loading').hidden=false;
   backTop.hidden=true;
@@ -1548,6 +1566,15 @@ function readRoute() {
   $('#site-menu').open = false;
   if ($('#image-dialog').open) $('#image-dialog').close();
   if ($('#card-dialog').open) $('#card-dialog').close();
+  closePreviewActions();
+  if (location.hash !== readRoute.hash) {
+    readRoute.hash=location.hash;
+    stopGalleryImages();
+    galleryObserver?.disconnect();
+    $('#gallery').replaceChildren();
+    $('#empty-state').hidden=true;
+    $('#gallery-more').hidden=true;
+  }
   const route = routeSelection(location.hash, state.game);
   state.view = route.view;
   state.game = route.game;
@@ -1605,11 +1632,9 @@ function syncHeaderGame() {
   $('#current-game-logo').src = new URL(`logos/${state.game}/${state.game}_logo.webp`, assetBase).href;
   $('#current-game-logo').alt = state.game === 'pokemon' ? 'Pokémon Trading Card Game' : 'One Piece Card Game';
 }
-function render() {
+function render(loading = false) {
   const home = state.view === 'home';
   document.documentElement.dataset.view = state.view;
-  const sectionName = collectionRoute() ? 'Collezione' : ({home:'Home',expansions:'Espansioni',catalog:'Catalogo',illustrator:'Illustratori',illustrators:'Illustratori',favorites:'Preferiti'})[state.view];
-  $('#footer-section').textContent=sectionName;
   $('#home-page').hidden = !home;
   $('.layout').hidden = home;
   $('.skip-link').href = home ? '#home-page' : '#gallery';
@@ -1625,6 +1650,7 @@ function render() {
   }
   syncMobileNavigation();
   syncHeaderGame();
+  if (loading) return;
   if (home) { stopGalleryImages(); stopExpansionImages(); galleryObserver?.disconnect(); backTop.hidden = true; syncMobileFilters(); warmHomeImages(); return; }
   clearTimeout(homeImagesTimer); stopHomeImages(); homeImagesStarted = false;
   if (!catalog || !collectionRoute() && cardGamesForView(state.view,state.game).some(game=>!catalogLoader.ready(game,state.view==='catalog'?{sets:state.sets}:undefined))) return;
@@ -1780,11 +1806,10 @@ function collectionRoute(){return state.view==='favorites' && location.hash.spli
 function ownedView(){return collectionRoute() && !!libraryStore?.scope?.uid;}
 const ownedFilters={game:'all',query:''};
 let ownedSize='medium';
-function usesMobileCollectionSize() { return mobileFilterMedia.matches && collectionRoute(); }
 function syncCardSize() {
-  const select = $('#card-size'), mobileCollection = usesMobileCollectionSize();
-  select.querySelector('option[value=small]').hidden = mobileCollection;
-  select.value = mobileCollection ? ownedSize : state.size;
+  const select = $('#card-size'), owned = collectionRoute();
+  select.querySelector('option[value=small]').hidden = owned;
+  select.value = owned ? ownedSize : state.size;
   $('#gallery').dataset.size = select.value;
   syncChoiceSelects();
 }
@@ -1921,8 +1946,7 @@ function toggleFavorite(id) {
   const target = state.view === 'favorites' && !ownedView() && memberships.includes(activeList().id) ? activeList().id : ordinaryLists().find(l=>l.id===collection.defaultListId)?.id;
   if (target) {
     const on = memberships.includes(target);
-    collection = assignFavoriteLists(collection, id, on ? memberships.filter(value => value !== target) : [...memberships, target]);
-    refreshFavorites(`${on ? 'Rimosso da' : 'Aggiunto a'} ${collection.lists.find(list => list.id === target).name}`, [id]);
+    saveCardMemberships(id,memberships,on ? memberships.filter(value => value !== target) : [...memberships,target]);
     return;
   }
   pendingFavoriteId = id;
@@ -1932,6 +1956,13 @@ function toggleFavorite(id) {
   $('#favorite-dialog').showModal();
   $('#favorite-dialog').scrollTop = 0;
   $('#favorite-list-choices').scrollTop = 0;
+}
+function saveCardMemberships(id,previous,next,purchase) {
+  const messages=listChangeMessages(cardsById.get(id).name,collection.lists,previous,next);
+  if (!messages.length) return;
+  collection=assignFavoriteLists(collection,id,next,purchase?.amount);
+  if (purchase) personalCollection().prints[id]={product:purchase.product,language:purchase.language};
+  refreshFavorites(messages,[id]);
 }
 function openListName(action) {
   if (libraryLoading) return;
@@ -2041,9 +2072,15 @@ function stepCard(delta) {
   filteredCardIndex = (filteredCardIndex + delta + filteredCardIds.length) % filteredCardIds.length;
   openCard(filteredCardIds[filteredCardIndex], 'step');
 }
+let openPreviewActions;
 function setCardActionsOpen(actions, open) {
   actions.classList.toggle('expanded',open);
   actions.querySelector('[data-actions]').setAttribute('aria-expanded',String(open));
+  if (open && actions.closest('.card-tile')) openPreviewActions=actions;
+  else if (!open && openPreviewActions===actions) openPreviewActions=undefined;
+}
+function closePreviewActions() {
+  if (openPreviewActions) setCardActionsOpen(openPreviewActions,false);
 }
 const collectionTooltip = $('#collection-tooltip');
 let collectionTooltipAnchor;
@@ -2066,7 +2103,10 @@ function showCollectionTooltip(button) {
   Object.assign(collectionTooltip.style,{left:`${left}px`,top:`${Math.max(8,top)}px`});
 }
 window.addEventListener('resize',hideCollectionTooltip);
-window.addEventListener('scroll',hideCollectionTooltip,true);
+window.addEventListener('scroll',() => {
+  closePreviewActions();
+  hideCollectionTooltip();
+}, {capture:true,passive:true});
 document.addEventListener('keydown',event=>{
   if(!collectionTooltipAnchor || event.key!=='Escape')return;
   event.preventDefault();
@@ -2099,8 +2139,7 @@ document.addEventListener('click', event => {
   if (artist) {
     event.preventDefault();
     const game = artist.closest('#card-dialog') ? cardsById.get(currentCardId)?.game || state.game : state.game;
-    const hash = `#illustratore/${encodeURIComponent(artist.dataset.illustrator)}/${game}`;
-    if (location.hash === hash) readRoute(); else location.hash = hash;
+    navigateHash(`#illustratore/${encodeURIComponent(artist.dataset.illustrator)}/${game}`);
     return;
   }
   const expansion = event.target.closest('a[data-open-set]');
@@ -2151,17 +2190,18 @@ document.addEventListener('click', event => {
   }
   if(guestOwned)return showCollectionTooltip(button);
   if(button.dataset.owned && !libraryLoading && libraryStore?.scope?.uid){
-    const id=button.dataset.owned,list=personalCollection();
+    const id=button.dataset.owned;
     if(isOwnedCard(id)) {
-      collection=assignFavoriteLists(collection,id,memberLists(id).filter(key=>key!==list.id));
-      refreshFavorites('Collezione aggiornata',[id]);
+      const previous=memberLists(id);
+      saveCardMemberships(id,previous,previous.filter(key=>key!==personalCollection().id));
       return;
     }
     const dialog=$('#purchase-dialog');
     Object.assign(dialog.dataset,{card:id,product:button.dataset.product,language:button.dataset.language,owner:libraryStore.scope.uid});
-    $('#owned-amount').value='1';
-    $('#owned-amount').dataset.validPrice='1';
-    dialog.showModal();$('#owned-amount').select();
+    $('#owned-amount').value='';
+    $('#owned-amount').dataset.validPrice='';
+    $('#owned-save').disabled=true;
+    dialog.showModal();
     return;
   }
   if (button.dataset.favorite) return toggleFavorite(button.dataset.favorite);
@@ -2223,7 +2263,6 @@ $('#expansion-languages').addEventListener('click', event => {
   state.expansionLanguage = button.dataset.expansionLanguage; renderExpansions();
 });
 $('#expansion-category').addEventListener('change', event => { state.expansionCategory = event.target.value; renderExpansions(); });
-$('#reset-expansion-filters').addEventListener('click', () => { if (!hasExpansionFilters(state)) return; Object.assign(state,defaultExpansionFilters(state.game)); renderExpansions(); });
 bindSearchInput($('#search'), state, 'query', renderCardResults, {delay:160,active:()=>state.view==='catalog'});
 bindSearchInput($('#owned-search'), ownedFilters, 'query', renderCardResults, {active:ownedView});
 $('#home-link').addEventListener('click', event => { event.preventDefault(); navigate('home'); });
@@ -2231,7 +2270,7 @@ $('.skip-link').addEventListener('click', event => { event.preventDefault(); con
 for (const [id, filterKey] of [['art-filter', 'art'], ['sort', 'sort'], ['card-size', 'size']]) {
   document.getElementById(id).addEventListener('change', event => {
     if (id === 'card-size') {
-      if (usesMobileCollectionSize()) ownedSize = event.target.value === 'large' ? 'large' : 'medium';
+      if (collectionRoute()) ownedSize = event.target.value === 'large' ? 'large' : 'medium';
       else state.size = event.target.value;
       syncCardSize();
       return;
@@ -2308,19 +2347,18 @@ $('#owned-purchase-form').addEventListener('submit',event=>{
   if(libraryLoading||owner!==libraryStore?.scope?.uid)return;
   let amount;
   try { amount=parsePurchaseInput($('#owned-amount').value); } catch(error) { toast(error.message); return; }
-  const list=personalCollection();
-  collection=assignFavoriteLists(collection,id,[...memberLists(id),list.id],amount);
-  personalCollection().prints[id]={product,language};
-  dialog.close();refreshFavorites('Collezione aggiornata',[id]);
+  const previous=memberLists(id);
+  dialog.close();
+  saveCardMemberships(id,previous,[...previous,personalCollection().id],{product,language,amount});
 });
 $('#favorite-form').addEventListener('submit', event => {
   event.preventDefault();
   if (libraryLoading) return;
   const selected = $$('#favorite-list-choices input:checked').map(input => input.value);
   if (!selected.length) return;
-  try { collection = assignFavoriteLists(collection,pendingFavoriteId,[...selected,...memberLists(pendingFavoriteId).filter(id=>collection.lists.find(l=>l.id===id)?.kind==='collection')]); } catch(error) { toast(error.message); return; }
+  const previous=memberLists(pendingFavoriteId);
   $('#favorite-dialog').close();
-  refreshFavorites('Preferiti aggiornati', [pendingFavoriteId]);
+  saveCardMemberships(pendingFavoriteId,previous,[...selected,...previous.filter(id=>id===personalCollection().id)]);
 });
 document.addEventListener('focusin',event=>{
   const input=event.target.closest('#owned-amount,[data-purchase-price]');
@@ -2332,6 +2370,10 @@ document.addEventListener('input',event=>{
   if(/^\d{0,6}(?:,\d{0,2})?$/.test(input.value)) input.dataset.validPrice=input.value;
   else input.value=input.dataset.validPrice || '';
   if(input.hasAttribute('data-purchase-price'))syncPurchaseEditor(input);
+  else {
+    try { parsePurchaseInput(input.value); $('#owned-save').disabled=false; }
+    catch { $('#owned-save').disabled=true; }
+  }
 });
 function syncPurchaseEditor(input) {
   const confirm=input.closest('.purchase-price-controls').querySelector('[data-confirm-price]');
@@ -2339,14 +2381,9 @@ function syncPurchaseEditor(input) {
   catch { confirm.disabled=true; }
 }
 function updatePurchaseEditor(input,amount,reset=false) {
-  const previous=input.dataset.savedPrice;
-  const saved=purchaseInputValue(amount);
-  const mobile=mobileFilterMedia.matches;
-  if (reset || previous===undefined || input.value===(input.placeholder ? '' : previous)) {
-    input.value=input.dataset.validPrice=mobile ? '' : saved;
-  }
-  input.dataset.savedPrice=saved;
-  input.placeholder=mobile ? amount.toFixed(2).replace('.',',') : '';
+  if (reset || input.dataset.savedPrice===undefined) input.value=input.dataset.validPrice='';
+  input.dataset.savedPrice=purchaseInputValue(amount);
+  input.placeholder=amount.toFixed(2).replace('.',',');
   syncPurchaseEditor(input);
 }
 $('#gallery').addEventListener('keydown',event=>{
