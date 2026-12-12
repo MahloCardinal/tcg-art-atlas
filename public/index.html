@@ -50,10 +50,10 @@
     <details id="site-language" class="locale-picker"><summary aria-label="Lingua del sito"><span class="locale-current" aria-hidden="true"><svg viewBox="0 0 60 40" aria-hidden="true"><path fill="#fff" d="M0 0h60v40H0z"/><path fill="#009246" d="M0 0h20v40H0z"/><path fill="#ce2b37" d="M40 0h20v40H40z"/></svg></span><svg class="locale-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m7 9 5 5 5-5"/></svg></summary><div class="locale-switch" role="group" aria-label="Lingua del sito"><button type="button" data-ui-language="it" title="Italiano" aria-label="Italiano" aria-pressed="true"><svg viewBox="0 0 60 40" aria-hidden="true"><path fill="#fff" d="M0 0h60v40H0z"/><path fill="#009246" d="M0 0h20v40H0z"/><path fill="#ce2b37" d="M40 0h20v40H40z"/></svg></button><button type="button" data-ui-language="en" title="English" aria-label="English" aria-pressed="false"><svg viewBox="0 0 60 40" aria-hidden="true"><path fill="#163878" d="M0 0h60v40H0z"/><path stroke="#fff" stroke-width="9" d="m0 0 60 40M0 40 60 0"/><path stroke="#cf243a" stroke-width="4" d="m0 0 60 40M0 40 60 0"/><path stroke="#fff" stroke-width="14" d="M30 0v40M0 20h60"/><path stroke="#cf243a" stroke-width="8" d="M30 0v40M0 20h60"/></svg></button></div></details>
   </div></header>
   <nav class="mobile-dock" aria-label="Navigazione principale" hidden>
-    <div id="mobile-game-slot"></div>
     <button id="mobile-cards" type="button"><span data-icon="cards"></span><span>Carte</span></button>
-    <button class="dock-scan" type="button" data-open-scan aria-haspopup="dialog"><span class="dock-scan-icon" data-icon="scan"></span><span>Scan</span></button>
     <button id="mobile-lists" type="button"><span data-icon="collection"></span><span>Liste</span></button>
+    <button class="dock-scan" type="button" data-open-scan aria-haspopup="dialog"><span class="dock-scan-icon" data-icon="scan"></span><span>Scan</span></button>
+    <div id="mobile-game-slot"></div>
     <details id="site-menu" class="site-menu"><summary class="menu-toggle" aria-label="Impostazioni account"><span data-icon="account"></span><span>Account</span></summary><div class="site-menu-panel">
       <div id="account-mobile-controls"><div id="account-language-row"><span>Lingua del sito</span></div></div>
       <div id="mobile-account-links" class="account-settings-links">
@@ -95,8 +95,8 @@
           <div><dt>Spesa</dt><dd id="owned-spent">…</dd></div>
           <div><dt>Valore attuale</dt><dd id="owned-value">…</dd><dd class="owned-valuation-note">Minimo CardMarket di oggi o degli ultimi 7 giorni. Se manca, si usa il trend.</dd><dd id="owned-missing" class="owned-valuation-note" hidden></dd></div>
         </dl><div class="illustrator-directory-controls">
-          <div class="search-filter"><label class="sr-only" for="owned-search">Cerca nella collezione</label><span class="search-input"><span data-icon="search"></span><input id="owned-search" type="search" placeholder="Nome, codice o illustratore…" autocomplete="off"/></span></div>
           <div class="illustrator-games" role="group" aria-label="Gioco"><button type="button" class="secondary-button active" data-owned-game="all" aria-pressed="true">Tutti i giochi</button><button type="button" class="secondary-button" data-owned-game="pokemon" aria-pressed="false">Pokémon</button><button type="button" class="secondary-button" data-owned-game="onepiece" aria-pressed="false">One Piece</button></div>
+          <div class="search-filter"><label class="sr-only" for="owned-search">Cerca nella collezione</label><span class="search-input"><span data-icon="search"></span><input id="owned-search" type="search" placeholder="Nome, codice o illustratore…" autocomplete="off"/></span></div>
         </div></section><div class="favorites-title-row"><h2>Organizza le tue liste</h2></div>
         <p id="library-status" role="status" hidden></p>
         <div class="list-toolbar">

@@ -294,10 +294,12 @@ test('Un solo checkbox mostra la propria etichetta, compresi colore e nome compl
 
 test('La prima apertura di ogni filtro posiziona solo il menu e conserva tutte le immagini della galleria',()=>{
   const {document,context}=fixture(),ids=['set-filter','category-filter','rarity-filter','type-filter'];
-  document.body.innerHTML='<header class="app-header"></header>'+ids.map(id=>`<details class="multi-filter" id="${id}"><summary><span class="filter-value">Ogni</span></summary><div class="filter-options"><input></div></details>`).join('')+'<div id="gallery"><article><img src="loaded.webp"></article></div>';
+  document.body.innerHTML='<header class="app-header"></header><section id="filters"><button id="mobile-filter-close"></button>'+ids.map(id=>`<details class="multi-filter" id="${id}"><summary><span class="filter-value">Ogni</span></summary><div class="filter-options"><input></div></details>`).join('')+'</section><div id="gallery"><article><img src="loaded.webp"></article></div>';
   const gallery=document.querySelector('#gallery'),tile=gallery.firstElementChild,image=tile.firstElementChild;
-  Object.assign(context,{$:(s,root=document)=>root.querySelector(s),$$:(s,root=document)=>[...root.querySelectorAll(s)],mobileFilterMedia:{matches:false},window:{innerHeight:900},closeChoicePanels(){},render(){throw Error('Non ridisegnare la pagina');},renderCardResults(){throw Error('Non ridisegnare le carte');}});
-  for(const node of document.querySelectorAll('.app-header,.multi-filter,.filter-value'))node.getBoundingClientRect=()=>({left:20,top:100,bottom:132,width:160});
+  Object.assign(context,{$:(s,root=document)=>root.querySelector(s),$$:(s,root=document)=>[...root.querySelectorAll(s)],mobileFilterMedia:{matches:false},window:{innerHeight:900},innerHeight:900,closeChoicePanels(){},render(){throw Error('Non ridisegnare la pagina');},renderCardResults(){throw Error('Non ridisegnare le carte');}});
+  for(const node of document.querySelectorAll('.multi-filter,.filter-value'))node.getBoundingClientRect=()=>({left:20,top:100,bottom:132,width:160});
+  document.querySelector('.app-header').getBoundingClientRect=()=>({bottom:40});
+  document.querySelector('#mobile-filter-close').getBoundingClientRect=()=>({left:145,top:50,bottom:90});
   for(const filter of document.querySelectorAll('.multi-filter'))Object.defineProperty(filter,'open',{get:()=>filter.hasAttribute('open'),set:open=>open?filter.setAttribute('open',''):filter.removeAttribute('open')});
   const menuHelpers=source.slice(source.indexOf('function dismissFilterPopover('),source.indexOf('function closeChoicePanels('));
   const filters=source.slice(source.indexOf('function closeFilterPanels('),source.indexOf("document.addEventListener('click', event => {\n  if (!event.target.closest('.multi-filter"));
@@ -310,6 +312,41 @@ test('La prima apertura di ogni filtro posiziona solo il menu e conserva tutte l
     assert.equal(document.querySelector('#gallery'),gallery);assert.equal(gallery.firstElementChild,tile);assert.equal(tile.firstElementChild,image);assert.equal(image.getAttribute('src'),'loaded.webp');assert.equal(image.className,'');
     assert.equal(document.querySelectorAll('.multi-filter[open]').length,1);
   }
+  const filter=document.querySelector('#set-filter'), panel=filter.querySelector('.filter-options');
+  let visible=false;
+  panel.matches=selector=>selector===':popover-open' && visible;
+  panel.showPopover=()=>{
+    assert.equal(panel.style.top,'auto');
+    assert.equal(panel.style.bottom,'805px');
+    assert.equal(panel.style.width,'119px','La tendina lascia libero il pulsante di chiusura');
+    visible=true;
+  };
+  panel.hidePopover=()=>{visible=false;};
+  filter.querySelector('summary').dispatchEvent(new document.defaultView.Event('click',{bubbles:true}));
+  assert.equal(panel.getAttribute('popover'),'manual','La tendina è nascosta prima del toggle nativo');
+  assert.equal(visible,false);
+  filter.open=true;filter.dispatchEvent(new document.defaultView.Event('toggle'));
+  assert.equal(visible,true);
+  filter.open=false;filter.dispatchEvent(new document.defaultView.Event('toggle'));
+  assert.equal(visible,false);
+});
+
+test('La collezione mobile conserva il prezzo nei centesimi e mantiene le modifiche in corso',()=>{
+  const {document,context}=fixture();
+  document.body.innerHTML='<div class="purchase-price-controls"><div><input></div><button data-confirm-price></button></div>';
+  context.mobileFilterMedia={matches:true};
+  new Script(source.slice(source.indexOf('function syncPurchaseEditor('),source.indexOf("$('#gallery').addEventListener('keydown'"))).runInContext(context);
+  const update=runInContext('updatePurchaseEditor',context), input=document.querySelector('input'), confirm=document.querySelector('button');
+  update(input,2);
+  assert.equal(input.value,'');assert.equal(input.placeholder,'2,00');assert.equal(confirm.disabled,true);
+  input.value='12,50';
+  update(input,2);
+  assert.equal(input.value,'12,50');assert.equal(confirm.disabled,false);
+  update(input,12.5,true);
+  assert.equal(input.value,'');assert.equal(input.placeholder,'12,50');assert.equal(confirm.disabled,true);
+  context.mobileFilterMedia.matches=false;
+  update(input,12.5);
+  assert.equal(input.value,'12,5');assert.equal(input.placeholder,'');
 });
 
 test('Tutti i mazzi ST e le loro lingue caricano il popup con un solo caricatore per immagine',async()=>{
@@ -363,7 +400,7 @@ test('I blocchi aggiungono 100 carte, conservano le precedenti e terminano senza
   const observers=[];class Observer{constructor(callback){this.callback=callback;observers.push(this);}observe(node){this.node=node;}disconnect(){this.node=null;}}
   const cards=Array.from({length:237},(_,i)=>({id:String(i),game:'onepiece',setId:'OP08',image:`${i}.webp`,imageLanguage:'en'}));
   Object.assign(context,api,{state:{view:'catalog',sets:[],size:'small'},catalog:{sets:[{game:'onepiece',id:'OP08'}]},results:cards,visibleCount:100,galleryObserver:undefined,IntersectionObserver:Observer,
-    $:selector=>document.querySelector(selector),tile:card=>`<article class="card-tile" data-id="${card.id}"><img src="${card.image}"></article>`,stopGalleryImages:()=>{},loadVisibleImages:()=>()=>{},syncFavoriteButtons:()=>{},syncChoiceSelects:()=>{},syncBackToTop:()=>{},gameName:x=>x,esc:x=>x});
+    $:selector=>document.querySelector(selector),tile:card=>`<article class="card-tile" data-id="${card.id}"><img src="${card.image}"></article>`,stopGalleryImages:()=>{},loadVisibleImages:()=>()=>{},syncFavoriteButtons:()=>{},syncCardSize:()=>{},syncBackToTop:()=>{},gameName:x=>x,esc:x=>x});
   new Script(source.slice(source.indexOf('function displayedPrint('),source.indexOf('function tile('))).runInContext(context);
   new Script(source.slice(source.indexOf('function appendCardBatch('),source.indexOf("$('#gallery-more').addEventListener"))).runInContext(context);
   runInContext('appendCardBatch(false)',context);const first=document.querySelector('.card-tile'),image=first.querySelector('img');assert.equal(document.querySelectorAll('.card-tile').length,100);

@@ -1149,7 +1149,7 @@ function toast(message) {
   void $('#toast').offsetWidth;
   $('#toast').classList.add('visible');
   clearTimeout(toastTimer);
-  toastTimer = setTimeout(() => { $('#toast').classList.remove('visible'); $('#toast').hidePopover?.(); }, 4500);
+  toastTimer = setTimeout(() => { $('#toast').classList.remove('visible'); $('#toast').hidePopover?.(); }, mobileFilterMedia.matches ? 3000 : 4500);
 }
 function persist() {
   try { if (libraryStore) libraryStore.save(collection); else localStorage.setItem(STORAGE_KEY, JSON.stringify(collection)); storageAvailable = true; }
@@ -1257,16 +1257,18 @@ function dismissFilterPopover(panel) {
   panel.removeAttribute('style');
 }
 function openSheetFilterPopover(panel, anchor) {
-  const {left, top, bottom, width} = anchor.getBoundingClientRect();
-  const below = innerHeight - bottom - 12;
+  const {left, top, width} = anchor.getBoundingClientRect();
   const above = top - Math.max(0, $('.app-header').getBoundingClientRect().bottom) - 12;
-  const upward = below < 170 && above > below;
+  const maxHeight = Math.max(40,Math.min(260,above));
+  const bottom = top - 5;
+  const close = $('#mobile-filter-close').getBoundingClientRect();
+  const menuWidth = bottom > close.top && bottom - maxHeight < close.bottom
+    ? Math.min(width, close.left - left - 6) : width;
   panel.setAttribute('popover','manual');
   Object.assign(panel.style,{
-    position:'fixed', left:`${left}px`, width:`${width}px`, maxWidth:`${width}px`,
-    top:upward ? 'auto' : `${bottom + 5}px`,
-    bottom:upward ? `${innerHeight - top + 5}px` : 'auto',
-    maxHeight:`${Math.max(40,Math.min(260,upward ? above : below))}px`
+    position:'fixed', left:`${left}px`, width:`${menuWidth}px`, maxWidth:`${menuWidth}px`,
+    top:'auto', bottom:`${innerHeight - bottom}px`,
+    maxHeight:`${maxHeight}px`
   });
   if (!panel.matches(':popover-open')) panel.showPopover();
 }
@@ -1286,9 +1288,10 @@ function syncChoiceSelects() {
     choice.trigger.setAttribute('aria-label', `${choice.label}: ${selected?.textContent || ''}`);
     choice.trigger.disabled = select.disabled;
     if (select.disabled) { dismissFilterPopover(choice.options); choice.options.hidden = true; choice.root.classList.remove('is-open'); choice.trigger.setAttribute('aria-expanded','false'); }
-    const signature = JSON.stringify([...select.options].map(option => [option.value, option.textContent, option.disabled]));
+    const options = [...select.options].filter(option => !option.hidden);
+    const signature = JSON.stringify(options.map(option => [option.value, option.textContent, option.disabled]));
     if (choice.signature !== signature) {
-      choice.options.innerHTML = [...select.options].map(option => `<button type="button" role="option" aria-selected="${option.selected}" data-choice-value="${esc(option.value)}" ${option.disabled ? 'disabled' : ''}>${esc(option.textContent)}</button>`).join('');
+      choice.options.innerHTML = options.map(option => `<button type="button" role="option" aria-selected="${option.selected}" data-choice-value="${esc(option.value)}" ${option.disabled ? 'disabled' : ''}>${esc(option.textContent)}</button>`).join('');
       choice.signature = signature;
     } else $$('[data-choice-value]',choice.options).forEach(option => option.setAttribute('aria-selected', String(option.dataset.choiceValue === select.value)));
   }
@@ -1305,7 +1308,7 @@ function openChoicePanel(choice) {
   const box = choice.trigger.getBoundingClientRect();
   const below = innerHeight - box.bottom - 12;
   const above = box.top - Math.max(0,$('.app-header').getBoundingClientRect().bottom) - 12;
-  const upward = below < 170 && above > below;
+  const upward = (mobileFilterMedia.matches && !!choice.root.closest('#filters')) || (below < 170 && above > below);
   Object.assign(choice.options.style,{top:upward ? 'auto' : 'calc(100% + 5px)',bottom:upward ? 'calc(100% + 5px)' : 'auto',maxHeight:`${Math.max(40,Math.min(260,upward ? above : below))}px`});
 }
 for (const id of ['sort','art-filter','expansion-category','card-size','favorite-list','default-favorite-list']) {
@@ -1393,7 +1396,11 @@ $('#mobile-filter-close').addEventListener('click', event => {
   $('#mobile-filter-toggle').focus({preventScroll:true});
 });
 $('#mobile-filter-backdrop').addEventListener('click', () => setMobileFiltersOpen(false));
-mobileFilterMedia.addEventListener('change', () => setMobileFiltersOpen(false));
+mobileFilterMedia.addEventListener('change', () => {
+  setMobileFiltersOpen(false);
+  syncCardSize();
+  for (const input of $$('#gallery [data-purchase-price]')) updatePurchaseEditor(input,parsePurchaseInput(input.dataset.savedPrice));
+});
 window.addEventListener('pageshow', () => {
   syncChoiceSelects();
 });
@@ -1406,18 +1413,21 @@ function closeFilterPanels(except) {
   closeChoicePanels();
 }
 function positionFilterPanel(filter) {
-  const anchor = $('.filter-value', filter).getBoundingClientRect();
+  const trigger = $('.filter-value', filter);
   const panel = $('.filter-options', filter);
   const mobile = mobileFilterMedia.matches;
-  if(mobile && filter.closest('#filters') && typeof panel.showPopover === 'function'){
-    if (filter.open) openSheetFilterPopover(panel,$('.filter-value',filter));
+  const inSheet = mobile && !!filter.closest('#filters');
+  if(inSheet && typeof panel.showPopover === 'function'){
+    if (filter.open) openSheetFilterPopover(panel,trigger);
+    else panel.setAttribute('popover','manual');
     return;
   }
+  const anchor = trigger.getBoundingClientRect();
   const filterBox = filter.getBoundingClientRect();
   const headerBottom = Math.max(0, $('.app-header').getBoundingClientRect().bottom);
   const below = window.innerHeight - anchor.bottom - 12;
   const above = anchor.top - headerBottom - 12;
-  const upward = below < 170 && above > below;
+  const upward = inSheet || (below < 170 && above > below);
   const maxHeight = Math.max(40, Math.min(260, upward ? above : below));
   Object.assign(panel.style, {
     position: mobile ? 'absolute' : 'fixed', width: `${anchor.width}px`, maxWidth: `${anchor.width}px`,
@@ -1587,7 +1597,7 @@ function tile(card) {
   const list = ownedView() ? activeList() : null;
   const {image,product}=displayedPrint(card,list?.prints?.[card.id]);
   const subtitle = card.category === 'DON!!' ? donProvenanceLabel(card,product,catalog.products) : [cardPrintCode(card), ...cardRarities(card).filter(rarity => rarity && rarity !== 'Unknown')].join(' · ');
-  const purchase = list ? `<div class="purchase-price"><label for="price-${esc(card.id)}">Prezzo di acquisto</label><div class="purchase-price-controls"><input id="price-${esc(card.id)}" type="text" inputmode="decimal" lang="it" maxlength="9" value="${purchaseInputValue(list.purchases[card.id]??1)}" data-purchase-price="${esc(card.id)}" aria-label="Prezzo di acquisto: ${esc(card.name)}"/><span class="purchase-currency">€</span><button type="button" class="icon-button" data-confirm-price aria-label="Conferma prezzo" title="Conferma prezzo" disabled>${icon('check')}</button></div></div>` : '';
+  const purchase = list ? `<div class="purchase-price"><label for="price-${esc(card.id)}">Prezzo di acquisto</label><div class="purchase-price-controls"><div class="purchase-price-field"><input id="price-${esc(card.id)}" type="text" inputmode="decimal" lang="it" maxlength="9" data-purchase-price="${esc(card.id)}" aria-label="Prezzo di acquisto: ${esc(card.name)}"/><span class="purchase-currency" aria-hidden="true">€</span></div><button type="button" class="icon-button" data-confirm-price aria-label="Conferma prezzo" title="Conferma prezzo" disabled>${icon('check')}</button></div></div>` : '';
   return `<article class="card-tile" data-card-game="${card.game}"><div class="card-art"><button class="art-open" data-open-card="${esc(card.id)}" aria-label="Apri ${esc(card.name)} — ${esc(card.code)} — ${esc(card.variantLabel)}"><img src="${image.image}" loading="lazy" alt="${esc(card.name)} — ${esc(card.variantLabel)}" width="${card.imageWidth}" height="${card.imageHeight}" decoding="async"/></button>${favoriteMarkup(card,false,product,image.language)}</div><div class="card-caption"><button class="card-name" data-open-card="${esc(card.id)}" title="${esc(card.name)}">${esc(card.name)}</button><p class="card-subtitle" title="${esc(subtitle)}">${esc(subtitle)}</p>${purchase}</div></article>`;
 }
 function syncHeaderGame() {
@@ -1724,16 +1734,9 @@ function appendCardBatch(extend = true) {
   stopGalleryImages();
   reconcileChildren($('#gallery'),items,item=>markupNode(tile(item.card)));
   syncFavoriteButtons($('#gallery'));
-  if(list)for(const input of $('#gallery').querySelectorAll('[data-purchase-price]')){
-    const value=purchaseInputValue(list.purchases[input.dataset.purchasePrice]??1);
-    if(!input.dataset.savedPrice || input.value===input.dataset.savedPrice) input.value=input.dataset.validPrice=value;
-    input.dataset.savedPrice=value;
-    syncPurchaseEditor(input);
-  }
+  if(list)for(const input of $('#gallery').querySelectorAll('[data-purchase-price]'))updatePurchaseEditor(input,list.purchases[input.dataset.purchasePrice]??1);
   for(const image of [...$('#gallery').querySelectorAll('img')].slice(0,12)){image.loading='eager';image.fetchPriority='high';}
-  $('#card-size').value = state.size;
-  $('#gallery').dataset.size = state.size;
-  syncChoiceSelects();
+  syncCardSize();
   stopGalleryImages = loadVisibleImages($('#gallery'));
   const more = visibleCount < results.length;
   $('#gallery-more').hidden = !more;
@@ -1776,6 +1779,15 @@ function resetFilters() {
 function collectionRoute(){return state.view==='favorites' && location.hash.split('/')[0]==='#collezione';}
 function ownedView(){return collectionRoute() && !!libraryStore?.scope?.uid;}
 const ownedFilters={game:'all',query:''};
+let ownedSize='medium';
+function usesMobileCollectionSize() { return mobileFilterMedia.matches && collectionRoute(); }
+function syncCardSize() {
+  const select = $('#card-size'), mobileCollection = usesMobileCollectionSize();
+  select.querySelector('option[value=small]').hidden = mobileCollection;
+  select.value = mobileCollection ? ownedSize : state.size;
+  $('#gallery').dataset.size = select.value;
+  syncChoiceSelects();
+}
 let ownedCardLocations;
 const unavailableOwnedCards=new Set();
 function filterOwnedCards(ids,cards,filters) {
@@ -2218,10 +2230,15 @@ $('#home-link').addEventListener('click', event => { event.preventDefault(); nav
 $('.skip-link').addEventListener('click', event => { event.preventDefault(); const target = state.view === 'home' ? $('#home-page') : $('#gallery'); target.focus({preventScroll:true}); target.scrollIntoView({block:'start'}); });
 for (const [id, filterKey] of [['art-filter', 'art'], ['sort', 'sort'], ['card-size', 'size']]) {
   document.getElementById(id).addEventListener('change', event => {
+    if (id === 'card-size') {
+      if (usesMobileCollectionSize()) ownedSize = event.target.value === 'large' ? 'large' : 'medium';
+      else state.size = event.target.value;
+      syncCardSize();
+      return;
+    }
     const key = id === 'sort' ? currentSortKey() : filterKey;
     if (state[key] === event.target.value) return;
     state[key] = event.target.value;
-    if (key === 'size') { $('#gallery').dataset.size = state.size; syncChoiceSelects(); return; }
     renderCardResults();
   });
 }
@@ -2317,9 +2334,20 @@ document.addEventListener('input',event=>{
   if(input.hasAttribute('data-purchase-price'))syncPurchaseEditor(input);
 });
 function syncPurchaseEditor(input) {
-  const confirm=input.parentElement.querySelector('[data-confirm-price]');
+  const confirm=input.closest('.purchase-price-controls').querySelector('[data-confirm-price]');
   try { confirm.disabled=parsePurchaseInput(input.value)===parsePurchaseInput(input.dataset.savedPrice); }
   catch { confirm.disabled=true; }
+}
+function updatePurchaseEditor(input,amount,reset=false) {
+  const previous=input.dataset.savedPrice;
+  const saved=purchaseInputValue(amount);
+  const mobile=mobileFilterMedia.matches;
+  if (reset || previous===undefined || input.value===(input.placeholder ? '' : previous)) {
+    input.value=input.dataset.validPrice=mobile ? '' : saved;
+  }
+  input.dataset.savedPrice=saved;
+  input.placeholder=mobile ? amount.toFixed(2).replace('.',',') : '';
+  syncPurchaseEditor(input);
 }
 $('#gallery').addEventListener('keydown',event=>{
   if(event.key==='Enter' && event.target.matches('[data-purchase-price]'))event.preventDefault();
@@ -2332,8 +2360,7 @@ $('#gallery').addEventListener('click',event=>{
   if(!Object.hasOwn(list.purchases,id))return;
   try {
     list.purchases[id]=parsePurchaseInput(input.value);
-    input.value=input.dataset.validPrice=input.dataset.savedPrice=purchaseInputValue(list.purchases[id]);
-    syncPurchaseEditor(input);
+    updatePurchaseEditor(input,list.purchases[id],true);
     persist();
     renderOwnedSummary();
   } catch(error) {

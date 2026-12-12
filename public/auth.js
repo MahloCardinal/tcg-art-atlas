@@ -111,8 +111,12 @@ function bindGoogleAccount({menu, login, logout, name, status, onUser = () => {}
     if (mobilePopover) {
       const height = confirmation.offsetHeight;
       const below = anchor.bottom + 8;
-      const top = below + height <= document.documentElement.clientHeight - 8 ? below : Math.max(8,anchor.top - height - 8);
-      confirmation.style.left = `${bounded - width / 2}px`;
+      const upward = below + height > document.documentElement.clientHeight - 8;
+      const top = upward ? Math.max(8,anchor.top - height - 8) : below;
+      const left = bounded - width / 2;
+      confirmation.toggleAttribute('data-upward',upward);
+      confirmation.style.setProperty('--logout-pointer-x',`${center - left}px`);
+      confirmation.style.left = `${left}px`;
       confirmation.style.top = `${top}px`;
       return;
     }
