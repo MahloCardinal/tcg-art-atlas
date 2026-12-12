@@ -101,11 +101,11 @@ test('Cambiare gioco mantiene la sezione e aggiorna catalogo, espansioni e illus
   const {context}=fixture(),change=runInContext('changeHeaderGame',context);
   for(const view of ['home','catalog','expansions','favorites','illustrators','illustrator']){
     const state={view,game:'pokemon',illustrator:'Akira Egawa',query:'Pikachu'},calls=[];
-    change(state,'onepiece',{navigate:(...args)=>calls.push(args),syncHeader:()=>calls.push('header')});
+    change(state,'onepiece',{navigate:(...args)=>calls.push(args),syncHeader:game=>calls.push(['header',game])});
     if(['catalog','expansions','illustrators','illustrator'].includes(view)){
-      assert.deepEqual(calls,[[view,'onepiece']]);assert.equal(state.game,'pokemon','La navigazione salva i filtri prima di cambiare gioco');
+      assert.deepEqual(calls,[['header','onepiece'],[view,'onepiece']]);assert.equal(state.game,'pokemon','La navigazione salva i filtri prima di cambiare gioco');
     }else{
-      assert.deepEqual(calls,['header']);assert.equal(state.game,'onepiece');
+      assert.deepEqual(calls,[['header','onepiece']]);assert.equal(state.game,'onepiece');
     }
     assert.equal(state.view,view);assert.equal(state.illustrator,'Akira Egawa');assert.equal(state.query,'Pikachu');
   }

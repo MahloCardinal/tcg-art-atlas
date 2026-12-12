@@ -366,6 +366,7 @@ html[data-app-loading=true] .app-loading::after,#route-loading::after{order:-1}
   .mobile-dock :is(.game-options,.site-menu-panel,.logout-confirm[data-upward][popover]) { --tip-edge:auto; --tip-fill-edge:auto; --tip-bottom:-7px; --tip-fill-bottom:-5px; --tip-angle:180deg; }
   .mobile-dock :is(.game-options,.site-menu-panel) { --tip-x:calc(100% - (100vw - 12px) / 10); }
   .mobile-dock #game-picker .game-options { --tip-fill:#1c2029; top:auto; bottom:calc(100% + 9px); right:0; left:auto; width:clamp(128px,38vw,180px); border:1.5px solid var(--menu-outline); }
+  .mobile-dock .game-options button { transition:none; }
   .mobile-dock .dock-scan-icon { display:grid; place-items:center; position:absolute; top:calc(-1 * var(--scan-rise)); width:44px; height:44px; border-radius:50%; color:#231d24; background:var(--accent); box-shadow:0 0 0 var(--scan-outline) var(--dock-surface); }
   .mobile-dock .dock-scan>span:last-child { padding-top:30px; }
   .mobile-dock .site-menu-panel { top:auto; bottom:calc(100% + 9px); right:0; width:min(260px,calc(100vw - 20px)); padding:0; }

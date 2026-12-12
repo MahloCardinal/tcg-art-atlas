@@ -130,9 +130,9 @@ function routeSelection(hash, currentGame = 'pokemon') {
 }
 function changeHeaderGame(state, game, {navigate, syncHeader}) {
   if (!['pokemon','onepiece'].includes(game)) return;
+  syncHeader(game);
   if (state.game !== game && ['catalog','expansions','illustrators','illustrator'].includes(state.view)) return navigate(state.view,game);
   state.game = game;
-  syncHeader();
 }
 function preloadHomeImages(urls, {createImage = () => new Image(), connection = globalThis.navigator?.connection, concurrency = 2} = {}) {
   let stopped = false, cursor = 0;
@@ -1627,10 +1627,16 @@ function tile(card) {
   const purchase = list ? `<div class="purchase-price"><label for="price-${esc(card.id)}">Prezzo di acquisto</label><div class="purchase-price-controls"><div class="purchase-price-field"><input id="price-${esc(card.id)}" type="text" inputmode="decimal" lang="it" maxlength="9" data-purchase-price="${esc(card.id)}" aria-label="Prezzo di acquisto: ${esc(card.name)}"/><span class="purchase-currency" aria-hidden="true">€</span></div><button type="button" class="icon-button" data-confirm-price aria-label="Conferma prezzo" title="Conferma prezzo" disabled>${icon('check')}</button></div></div>` : '';
   return `<article class="card-tile" data-card-game="${card.game}"><div class="card-art"><button class="art-open" data-open-card="${esc(card.id)}" aria-label="Apri ${esc(card.name)} — ${esc(card.code)} — ${esc(card.variantLabel)}"><img src="${image.image}" loading="lazy" alt="${esc(card.name)} — ${esc(card.variantLabel)}" width="${card.imageWidth}" height="${card.imageHeight}" decoding="async"/></button>${favoriteMarkup(card,false,product,image.language)}</div><div class="card-caption"><button class="card-name" data-open-card="${esc(card.id)}" title="${esc(card.name)}">${esc(card.name)}</button><p class="card-subtitle" title="${esc(subtitle)}">${esc(subtitle)}</p>${purchase}</div></article>`;
 }
-function syncHeaderGame() {
-  $$('[data-game]').forEach(button => { const active = button.dataset.game === state.game; button.classList.toggle('active', active); button.setAttribute('aria-pressed', active); });
-  $('#current-game-logo').src = new URL(`logos/${state.game}/${state.game}_logo.webp`, assetBase).href;
-  $('#current-game-logo').alt = state.game === 'pokemon' ? 'Pokémon Trading Card Game' : 'One Piece Card Game';
+function syncHeaderGame(game = state.game) {
+  $$('#game-picker [data-game]').forEach(button => {
+    const active = button.dataset.game === game;
+    button.classList.toggle('active', active);
+    button.setAttribute('aria-pressed', String(active));
+  });
+  const logo = $('#current-game-logo');
+  const source = new URL(`logos/${game}/${game}_logo.webp`, assetBase).href;
+  if (logo.src !== source) logo.src = source;
+  logo.alt = game === 'pokemon' ? 'Pokémon Trading Card Game' : 'One Piece Card Game';
 }
 function render(loading = false) {
   const home = state.view === 'home';
@@ -2164,8 +2170,9 @@ document.addEventListener('click', event => {
   if (button.dataset.view === 'collection' && !libraryStore?.scope?.uid) return showCollectionTooltip(button);
   if (button.dataset.view) return navigate(button.dataset.view);
   if (button.dataset.game) {
+    changeHeaderGame(state,button.dataset.game,{navigate,syncHeader:syncHeaderGame});
     $('#game-picker').open = false;
-    return changeHeaderGame(state,button.dataset.game,{navigate,syncHeader:syncHeaderGame});
+    return;
   }
   if (!catalog) return;
   if (libraryLoading && button.matches('[data-favorite],[data-new-list],#rename-list,#clear-list,#delete-list,#confirm-clear-list,#confirm-delete-list')) return;
