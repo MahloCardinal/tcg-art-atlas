@@ -54,6 +54,7 @@ globalThis.TCG_TRANSLATIONS={
     "Collezione aggiornata": "Collection updated",
     "Collezione": "Collection",
     "Prezzo di acquisto": "Purchase price",
+    "Conferma prezzo": "Confirm price",
     "Prezzo di acquisto non valido.": "Invalid purchase price.",
     "Caricamento": "Loading",
     "Immagini piccole": "Small images",

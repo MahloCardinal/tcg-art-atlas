@@ -90,13 +90,32 @@ function bindGoogleAccount({menu, login, logout, name, status, onUser = () => {}
   const deleteStatus=document?.getElementById('delete-account-status');
   const showConfirmation = open => {
     if (!confirmation) return;
-    confirmation.hidden = !open;
     logout.setAttribute('aria-expanded', String(open));
+    const mobilePopover = open && logout.closest('.mobile-dock') && typeof confirmation.showPopover === 'function';
+    if (!mobilePopover && confirmation.hasAttribute('popover')) {
+      confirmation.hidePopover();
+      confirmation.removeAttribute('popover');
+      confirmation.style.removeProperty('left');
+      confirmation.style.removeProperty('top');
+    }
+    confirmation.hidden = !open;
     if (!open) return;
+    if (mobilePopover && !confirmation.matches(':popover-open')) {
+      confirmation.setAttribute('popover','manual');
+      confirmation.showPopover();
+    }
     const anchor = logout.getBoundingClientRect();
     const width = confirmation.offsetWidth;
     const center = anchor.left + anchor.width / 2;
     const bounded = Math.min(document.documentElement.clientWidth - width / 2 - 8, Math.max(width / 2 + 8, center));
+    if (mobilePopover) {
+      const height = confirmation.offsetHeight;
+      const below = anchor.bottom + 8;
+      const top = below + height <= document.documentElement.clientHeight - 8 ? below : Math.max(8,anchor.top - height - 8);
+      confirmation.style.left = `${bounded - width / 2}px`;
+      confirmation.style.top = `${top}px`;
+      return;
+    }
     confirmation.style.setProperty('--logout-offset', `${bounded - center}px`);
   };
   const message = text => { status.textContent = text; status.hidden = !text; };

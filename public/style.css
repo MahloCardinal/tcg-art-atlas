@@ -170,18 +170,14 @@ select { width: 100%; appearance: none; background-image: url("data:image/svg+xm
 .directory-empty { padding: 32px 0; color: var(--muted); }
 
 /* Illustratori */
-.illustrator-directory-controls { display: flex; align-items: flex-end; flex-wrap: wrap; gap: 14px 20px; margin-bottom: 20px; }
-.illustrator-directory-controls .illustrator-search { flex: 0 1 220px; width: 220px; max-width: 100%; margin: 0; }
-.illustrator-directory-controls .illustrator-games { margin: 0; }
-.illustrator-game-controls { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; }
-.illustrator-game-controls .directory-count { margin: 0; white-space: nowrap; }
+.illustrator-directory-controls { display: flex; align-items: center; gap: 12px; margin-bottom: 20px; }
+.illustrator-directory-controls .illustrator-search { flex: 0 1 190px; width: 190px; min-width: 0; margin: 0; }
+.illustrator-directory-controls .directory-count { margin: 0; white-space: nowrap; }
 .illustrators-grid { display: grid; grid-template-columns: repeat(auto-fill,minmax(220px,1fr)); gap: 12px; }
 .illustrator-tile { display: flex; flex-direction: column; justify-content: space-between; gap: 18px; min-width: 0; text-align: left; color: var(--text); background: #262b36; border: 1px solid var(--line); border-radius: 12px; transition: border-color .18s,background-color .18s; }
 .illustrator-tile:hover { border-color: #d59aa970; background: #2c303c; }
 .illustrator-name { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; min-height: 2.8em; line-height: 1.4; overflow: hidden; font-weight: 600; overflow-wrap: anywhere; }
-.illustrator-pills { display: flex; flex-wrap: wrap; gap: 6px; }
 .illustrator-pill { display: inline-flex; align-items: center; gap: 5px; padding: 0; color: var(--muted); font-size: 11px; }
-.illustrator-pill+.illustrator-pill::before { content: "·"; margin-inline: 3px; color: #737c90; }
 .illustrator-pill strong { color: var(--text); font-weight: 550; font-variant-numeric: tabular-nums; }
 .illustrator-heading { margin: 4px 0 22px; padding-bottom: 18px; border-bottom: 1px solid var(--line); }
 .illustrator-heading h2 { font-size: 28px; letter-spacing: -.5px; margin-bottom: 18px; }
@@ -189,7 +185,6 @@ select { width: 100%; appearance: none; background-image: url("data:image/svg+xm
 .illustrator-games button { border-color: transparent; background: 0 0; min-height: 38px; }
 .illustrator-games button.active { background: #d59aa919; color: var(--accent); border-color: #d59aa935; box-shadow: inset 0 1px 0#d59aa90d; }
 .illustrator-games span { padding: 2px 6px; border-radius: 10px; background: #ffffff08; font-variant-numeric: tabular-nums; }
-.gallery-game-heading { grid-column: 1/-1; margin: 7px 0 0; font-size: 16px; color: var(--accent); }
 .catalog-tools { display: flex; align-items: center; justify-content: flex-end; gap: 14px; flex-wrap: wrap; margin-left: auto; }
 .page-controls { display: flex; align-items: center; white-space: nowrap; }
 .page-controls { gap: 8px; }
@@ -542,7 +537,6 @@ dialog::backdrop { background: #090b12cf; backdrop-filter: blur(4px); animation:
 /* Controlli condivisi e annotazioni */
 .picker-chevron { color: var(--accent); }
 .picker-chevron svg { width: 22px; height: 22px; stroke-width: 2.6; }
-.illustrator-directory-controls .illustrator-games { flex-wrap: nowrap; border: 0; background: 0 0; box-shadow: none; align-items: center; }
 .detail-heading { display: flex; align-items: flex-start; gap: 12px; }
 .detail-heading h2 { flex: 1; min-width: 0; }
 .detail-favorite { height: 36px; flex-shrink: 0; color: var(--accent); border-color: #d59aa955; background: 0 0; }
@@ -581,8 +575,6 @@ dialog::backdrop { background: #090b12cf; backdrop-filter: blur(4px); animation:
 .game-options button { padding: 0 6px; }
 .language-flags button { width: 36px; }
 .language-flags button svg { width: 24px; height: 16px; }
-.illustrator-directory-controls .illustrator-games { height: var(--control-height); padding: 0; }
-.illustrator-directory-controls .illustrator-games button { height: var(--control-height); min-height: var(--control-height); }
 .illustrator-name { font-size: 14px; }
 .observation-fields textarea { min-height: 52px; padding: 6px 10px; font-size: 12px; }
 .language-flags button, .observation-fields button { height: var(--control-height); }

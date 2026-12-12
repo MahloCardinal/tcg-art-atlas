@@ -125,11 +125,12 @@ const defaultExpansionFilters = game => ({expansionQuery:'',expansionLanguage:ga
 function routeSelection(hash, currentGame = 'pokemon') {
   const [name, game, rawSet = ''] = String(hash || '').replace(/^#/, '').split('/');
   const view = !name || name === 'home' ? 'home' : ({illustratore:'illustrator',illustratori:'illustrators',espansioni:'expansions',preferiti:'favorites',collezione:'favorites'})[name] || 'catalog';
-  return {view, game:view !== 'illustrator' && ['pokemon','onepiece'].includes(game) ? game : currentGame, rawIllustrator:view === 'illustrator' ? game || '' : '', rawSet};
+  const selectedGame=view === 'illustrator' ? rawSet : game;
+  return {view, game:['pokemon','onepiece'].includes(selectedGame) ? selectedGame : currentGame, rawIllustrator:view === 'illustrator' ? game || '' : '', rawSet:view === 'illustrator' ? '' : rawSet};
 }
 function changeHeaderGame(state, game, {navigate, syncHeader}) {
   if (!['pokemon','onepiece'].includes(game)) return;
-  if (state.game !== game && ['catalog','expansions'].includes(state.view)) return navigate(state.view,game);
+  if (state.game !== game && ['catalog','expansions','illustrators','illustrator'].includes(state.view)) return navigate(state.view,game);
   state.game = game;
   syncHeader();
 }
@@ -154,7 +155,7 @@ function imageAssetURL(image, base, revision) {
   return url.href;
 }
 function rememberViewFilters(memory, state) {
-  if (state.view === 'illustrator') { memory.set(`illustrator:${illustratorKey(state.illustrator)}`, {artistGame:state.artistGame,artistCardQuery:state.artistCardQuery,sort:state.sort}); return; }
+  if (state.view === 'illustrator') { memory.set(`illustrator:${state.game}:${illustratorKey(state.illustrator)}`, {artistCardQuery:state.artistCardQuery,sort:state.sort}); return; }
   const defaults = state.view === 'catalog' ? defaultCatalogFilters(state.game) : state.view === 'expansions' ? defaultExpansionFilters(state.game) : null;
   if (defaults) memory.set(`${state.view}:${state.game}`, Object.fromEntries(Object.keys(defaults).map(key => [key, Array.isArray(state[key]) ? [...state[key]] : state[key]])));
 }
@@ -163,7 +164,7 @@ function restoredViewFilters(memory, view, game, selectedSets, illustrator = '')
   const restored = {...defaults, ...memory.get(`${view}:${game}`)};
   if (view === 'catalog' && selectedSets !== undefined && selectedSets.join('|') !== restored.sets.join('|')) Object.assign(restored, {sets:selectedSets, ...(selectedSets.includes('onepiece:DOUBLE_PACKS') ? {art:'all'} : {}), sort:defaultCatalogSort(game,selectedSets)});
   if (view === 'illustrator' || view === 'favorites') restored.art = 'all';
-  if (view === 'illustrator') Object.assign(restored,{artistGame:'all',artistCardQuery:''},memory.get(`illustrator:${illustratorKey(illustrator)}`));
+  if (view === 'illustrator') Object.assign(restored,{artistCardQuery:''},memory.get(`illustrator:${game}:${illustratorKey(illustrator)}`));
   return restored;
 }
 function hasExpansionFilters(filters) {
@@ -944,7 +945,7 @@ function loadVisibleImages(root, {Observer = globalThis.IntersectionObserver, co
 }
 
 function cardGamesForView(view, game) {
-  return ['home','expansions'].includes(view) ? [] : view === 'catalog' ? [game] : ['pokemon','onepiece'];
+  return ['home','expansions'].includes(view) ? [] : view === 'favorites' ? ['pokemon','onepiece'] : [game];
 }
 function createCatalogLoader(metadata, loadFile, transform = card => card) {
   const files = metadata.cardFiles || [], chunks = new Map(), requests = new Map();
@@ -1009,7 +1010,9 @@ const shapes = {
   collection: '<rect x="3" y="6" width="18" height="14" rx="2"/><path d="M6 3h12M3 10h18m-11 4h4"/>',
   account: '<circle cx="12" cy="8" r="3.3"/><path d="M5 21v-2a7 7 0 0 1 14 0v2"/>',
   scan: '<path d="M8 4H4v4m12-4h4v4M4 16v4h4m12-4v4h-4M7 12h10"/>',
-  filter: '<path d="M4 7h16M7 12h10m-7 5h4"/><circle cx="8" cy="7" r="1.6" fill="var(--filter-icon-fill,var(--surface))"/><circle cx="15" cy="12" r="1.6" fill="var(--filter-icon-fill,var(--surface))"/>',
+  filter: '<path d="M4 8h16M4 16h16"/><circle cx="9" cy="8" r="2" fill="var(--filter-icon-fill,var(--surface))"/><circle cx="15" cy="16" r="2" fill="var(--filter-icon-fill,var(--surface))"/>',
+  check: '<path d="m5 12 4 4L19 6"/>',
+  trash: '<path d="M4 7h16M9 7V4h6v3m3 0-1 13H7L6 7m4 4v5m4-5v5"/>',
   more: '<circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/>',
   plus: '<path d="M12 5v14M5 12h14"/>',
   euro: '<path d="M18 5.75a6 6 0 0 0-4-1.5c-4 0-6.75 3.25-6.75 7.75s2.75 7.75 6.75 7.75a6 6 0 0 0 4-1.5M6 10h9.5M6 14H15"/>',
@@ -1030,7 +1033,7 @@ const icon = name => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
 $$('[data-icon]').forEach(el => { el.innerHTML = icon(el.dataset.icon); });
 
 const initialRoute = routeSelection(location.hash);
-const state = { game: initialRoute.game, view: initialRoute.view, illustrator: '', artistGame: 'all', artistCardQuery: '', artistQuery: '', artistFilter: 'pokemon', ...defaultExpansionFilters(initialRoute.game), ...defaultCatalogFilters(initialRoute.game), favoriteSort:'recent', ownedSort:'recent', size: window.matchMedia('(max-width: 700px)').matches ? 'small' : 'medium' };
+const state = { game: initialRoute.game, view: initialRoute.view, illustrator: '', artistCardQuery: '', artistQuery: '', ...defaultExpansionFilters(initialRoute.game), ...defaultCatalogFilters(initialRoute.game), favoriteSort:'recent', ownedSort:'recent', size: window.matchMedia('(max-width: 700px)').matches ? 'small' : 'medium' };
 const viewFilterMemory = new Map();
 let catalog;
 let catalogRequest, catalogIdleTimer;
@@ -1175,7 +1178,7 @@ function populateFilters() {
   $('#search').value = state.query;
 }
 function syncSortOptions() {
-  const game = state.view === 'catalog' ? state.game : 'all';
+  const game = ['catalog','illustrator'].includes(state.view) ? state.game : 'all';
   const select = $('#sort'), key = currentSortKey();
   if (select.dataset.game !== game) {
     select.innerHTML = catalogSortOptions(game).map(([value,label])=>`<option value="${value}">${label}</option>`).join('');
@@ -1247,11 +1250,32 @@ syncHeaderLayout();
 mobileFilterMedia.addEventListener('change', syncHeaderLayout);
 let mobileFiltersOpen = false;
 const choiceSelects = new Map();
+function dismissFilterPopover(panel) {
+  if (!panel.hasAttribute('popover')) return;
+  panel.hidePopover();
+  panel.removeAttribute('popover');
+  panel.removeAttribute('style');
+}
+function openSheetFilterPopover(panel, anchor) {
+  const {left, top, bottom, width} = anchor.getBoundingClientRect();
+  const below = innerHeight - bottom - 12;
+  const above = top - Math.max(0, $('.app-header').getBoundingClientRect().bottom) - 12;
+  const upward = below < 170 && above > below;
+  panel.setAttribute('popover','manual');
+  Object.assign(panel.style,{
+    position:'fixed', left:`${left}px`, width:`${width}px`, maxWidth:`${width}px`,
+    top:upward ? 'auto' : `${bottom + 5}px`,
+    bottom:upward ? `${innerHeight - top + 5}px` : 'auto',
+    maxHeight:`${Math.max(40,Math.min(260,upward ? above : below))}px`
+  });
+  if (!panel.matches(':popover-open')) panel.showPopover();
+}
 function closeChoicePanels(except) {
   for (const choice of choiceSelects.values()) {
     if (choice.root === except) continue;
     choice.root.classList.remove('is-open');
     choice.trigger.setAttribute('aria-expanded','false');
+    dismissFilterPopover(choice.options);
     choice.options.hidden = true;
   }
 }
@@ -1261,7 +1285,7 @@ function syncChoiceSelects() {
     if (choice.trigger.textContent !== (selected?.textContent || '')) choice.trigger.textContent = selected?.textContent || '';
     choice.trigger.setAttribute('aria-label', `${choice.label}: ${selected?.textContent || ''}`);
     choice.trigger.disabled = select.disabled;
-    if (select.disabled) { choice.options.hidden = true; choice.root.classList.remove('is-open'); choice.trigger.setAttribute('aria-expanded','false'); }
+    if (select.disabled) { dismissFilterPopover(choice.options); choice.options.hidden = true; choice.root.classList.remove('is-open'); choice.trigger.setAttribute('aria-expanded','false'); }
     const signature = JSON.stringify([...select.options].map(option => [option.value, option.textContent, option.disabled]));
     if (choice.signature !== signature) {
       choice.options.innerHTML = [...select.options].map(option => `<button type="button" role="option" aria-selected="${option.selected}" data-choice-value="${esc(option.value)}" ${option.disabled ? 'disabled' : ''}>${esc(option.textContent)}</button>`).join('');
@@ -1274,8 +1298,8 @@ function openChoicePanel(choice) {
   choice.root.classList.add('is-open');
   choice.trigger.setAttribute('aria-expanded','true');
   choice.options.hidden = false;
-  if(mobileFilterMedia.matches && choice.root.closest('#filters')){
-    choice.options.removeAttribute('style');
+  if(mobileFilterMedia.matches && choice.root.closest('#filters') && typeof choice.options.showPopover === 'function'){
+    openSheetFilterPopover(choice.options,choice.trigger);
     return;
   }
   const box = choice.trigger.getBoundingClientRect();
@@ -1374,15 +1398,19 @@ window.addEventListener('pageshow', () => {
   syncChoiceSelects();
 });
 function closeFilterPanels(except) {
-  $$('.multi-filter[open]').forEach(panel => { if (panel !== except) panel.open = false; });
+  $$('.multi-filter[open]').forEach(filter => {
+    if (filter === except) return;
+    dismissFilterPopover($('.filter-options',filter));
+    filter.open = false;
+  });
   closeChoicePanels();
 }
 function positionFilterPanel(filter) {
   const anchor = $('.filter-value', filter).getBoundingClientRect();
   const panel = $('.filter-options', filter);
   const mobile = mobileFilterMedia.matches;
-  if(mobile && filter.closest('#filters')){
-    panel.removeAttribute('style');
+  if(mobile && filter.closest('#filters') && typeof panel.showPopover === 'function'){
+    if (filter.open) openSheetFilterPopover(panel,$('.filter-value',filter));
     return;
   }
   const filterBox = filter.getBoundingClientRect();
@@ -1404,7 +1432,7 @@ $$('.multi-filter').forEach(filter => {
     if (!filter.open && event.target.closest('summary')) positionFilterPanel(filter);
   });
   filter.addEventListener('toggle', () => {
-    if (!filter.open) return;
+    if (!filter.open) { dismissFilterPopover($('.filter-options',filter)); return; }
     closeFilterPanels(filter);
     positionFilterPanel(filter);
   });
@@ -1440,11 +1468,10 @@ function expansionArtwork(set) {
 }
 function renderIllustrators() {
   if (!illustratorIndex.length) illustratorIndex=indexIllustrators(catalog.cards);
-  const artists = filterIllustrators(illustratorIndex, state.artistQuery, state.artistFilter);
+  const artists = filterIllustrators(illustratorIndex, state.artistQuery, state.game);
   if ($('#illustrator-search').value !== state.artistQuery) $('#illustrator-search').value = state.artistQuery;
-  $$('[data-illustrator-game]').forEach(button => { const active = button.dataset.illustratorGame === state.artistFilter; button.classList.toggle('active', active); button.setAttribute('aria-pressed', String(active)); });
   $('#illustrators-count').textContent = `${artists.length} ${artists.length === 1 ? 'illustratore' : 'illustratori'}`;
-  $('#illustrators-grid').innerHTML = artists.map(artist => `<button class="illustrator-tile" data-illustrator="${esc(artist.name)}" title="${esc(artist.name)}"><span class="illustrator-name">${esc(artist.name)}</span><span class="illustrator-pills">${['pokemon','onepiece'].filter(game => artist.games[game]).map(game => `<span class="illustrator-pill"><strong>${artist.games[game]}</strong> ${gameName(game)}</span>`).join('')}</span></button>`).join('');
+  $('#illustrators-grid').innerHTML = artists.map(artist => `<button class="illustrator-tile" data-illustrator="${esc(artist.name)}" title="${esc(artist.name)}"><span class="illustrator-name">${esc(artist.name)}</span><span class="illustrator-pill"><strong>${artist.games[state.game]}</strong> ${gameName(state.game)}</span></button>`).join('');
   $('#illustrators-empty').hidden = !!artists.length;
 }
 function expansionDatesMarkup(set) {
@@ -1490,7 +1517,7 @@ function renderExpansions() {
   syncBackToTop();
 }
 function navigate(view, game = state.game, setId) {
-  const route = view === 'home' ? 'home' : `${view === 'expansions' ? 'espansioni' : view === 'illustrators' ? 'illustratori' : view === 'collection' ? 'collezione' : view === 'favorites' ? 'preferiti' : 'catalogo'}/${game}${setId ? '/' + encodeURIComponent(setId) : ''}`;
+  const route = view === 'home' ? 'home' : view === 'illustrator' ? `illustratore/${encodeURIComponent(state.illustrator)}/${game}` : `${view === 'expansions' ? 'espansioni' : view === 'illustrators' ? 'illustratori' : view === 'collection' ? 'collezione' : view === 'favorites' ? 'preferiti' : 'catalogo'}/${game}${setId ? '/' + encodeURIComponent(setId) : ''}`;
   if (location.hash.slice(1) === route) readRoute(); else location.hash = route;
 }
 function showRouteLoading(){
@@ -1560,7 +1587,7 @@ function tile(card) {
   const list = ownedView() ? activeList() : null;
   const {image,product}=displayedPrint(card,list?.prints?.[card.id]);
   const subtitle = card.category === 'DON!!' ? donProvenanceLabel(card,product,catalog.products) : [cardPrintCode(card), ...cardRarities(card).filter(rarity => rarity && rarity !== 'Unknown')].join(' · ');
-  const purchase = list ? `<label class="purchase-price">Prezzo di acquisto <span><input type="text" inputmode="decimal" lang="it" maxlength="9" value="${purchaseInputValue(list.purchases[card.id]??1)}" data-purchase-price="${esc(card.id)}" aria-label="Prezzo di acquisto: ${esc(card.name)}"/> €</span></label>` : '';
+  const purchase = list ? `<div class="purchase-price"><label for="price-${esc(card.id)}">Prezzo di acquisto</label><div class="purchase-price-controls"><input id="price-${esc(card.id)}" type="text" inputmode="decimal" lang="it" maxlength="9" value="${purchaseInputValue(list.purchases[card.id]??1)}" data-purchase-price="${esc(card.id)}" aria-label="Prezzo di acquisto: ${esc(card.name)}"/><span class="purchase-currency">€</span><button type="button" class="icon-button" data-confirm-price aria-label="Conferma prezzo" title="Conferma prezzo" disabled>${icon('check')}</button></div></div>` : '';
   return `<article class="card-tile" data-card-game="${card.game}"><div class="card-art"><button class="art-open" data-open-card="${esc(card.id)}" aria-label="Apri ${esc(card.name)} — ${esc(card.code)} — ${esc(card.variantLabel)}"><img src="${image.image}" loading="lazy" alt="${esc(card.name)} — ${esc(card.variantLabel)}" width="${card.imageWidth}" height="${card.imageHeight}" decoding="async"/></button>${favoriteMarkup(card,false,product,image.language)}</div><div class="card-caption"><button class="card-name" data-open-card="${esc(card.id)}" title="${esc(card.name)}">${esc(card.name)}</button><p class="card-subtitle" title="${esc(subtitle)}">${esc(subtitle)}</p>${purchase}</div></article>`;
 }
 function syncHeaderGame() {
@@ -1622,12 +1649,11 @@ function renderCardResults() {
   }
   const view = state.view;
   const artist = state.view === 'illustrator', favorites = state.view === 'favorites';
-  if (artist && !illustratorIndex.length) illustratorIndex=indexIllustrators(catalog.cards);
   galleryObserver?.disconnect();
   visibleCount = 100;
   stopGalleryImages();
   const expansionNames = artist ? artistExpansionNames : null;
-  const filters = favorites ? {game:'all',art:'all',sort:collectionRoute()?state.ownedSort:state.favoriteSort,onlyFavorites:true} : artist ? {game:state.artistGame,art:'all',sort:state.sort,illustrator:state.illustrator,query:state.artistCardQuery,searchExpansions:true,expansionNames} : {...state};
+  const filters = favorites ? {game:'all',art:'all',sort:collectionRoute()?state.ownedSort:state.favoriteSort,onlyFavorites:true} : artist ? {game:state.game,art:'all',sort:state.sort,illustrator:state.illustrator,query:state.artistCardQuery,searchExpansions:true,expansionNames} : {...state};
   const commit = cards => {
   if (!cards || request !== renderCardResults.version || state.view !== view) return;
   results = cards;
@@ -1637,10 +1663,6 @@ function renderCardResults() {
   if (artist) {
     $('#illustrator-title').textContent = state.illustrator || 'Illustratore';
     if ($('#artist-card-search').value !== state.artistCardQuery) $('#artist-card-search').value = state.artistCardQuery;
-    const author = illustratorIndex.find(artist=>illustratorKey(artist.name)===illustratorKey(state.illustrator));
-    const games = ['all', ...['pokemon','onepiece'].filter(game=>author?.games[game])];
-    reconcileChildren($('#illustrator-games'), games.map(game=>({key:game})), item => markupNode(`<button class="secondary-button" data-artist-game="${item.key}">${item.key === 'all' ? 'Tutti i giochi' : gameName(item.key)}</button>`));
-    $$('[data-artist-game]').forEach(button => { const active = state.artistGame === button.dataset.artistGame; button.classList.toggle('active',active); button.setAttribute('aria-pressed',String(active)); });
   }
   appendCardBatch(false);
   $('#empty-state').hidden = !!results.length;
@@ -1693,19 +1715,20 @@ function renderCardResults() {
 }
 function appendCardBatch(extend = true) {
   if (extend) visibleCount = Math.min(results.length,visibleCount + 100);
-  const byGame = state.view === 'illustrator' && state.artistGame === 'all' && numberSort(state.sort);
   const list = state.view === 'favorites' && ownedView() ? activeList() : null;
   const batch = results.slice(0,visibleCount);
-  const items = batch.flatMap((card,index)=>{
+  const items = batch.map(card=>{
     const {image,product}=displayedPrint(card,list?.prints?.[card.id]);
-    return [...(byGame && (index===0 || batch[index-1].game!==card.game) ? [{key:`heading:${card.game}`,game:card.game}] : []),{key:`${card.id}:${product}:${image.image}:${list?'collection':''}`,card}];
+    return {key:`${card.id}:${product}:${image.image}:${list?'collection':''}`,card};
   });
   stopGalleryImages();
-  reconcileChildren($('#gallery'),items,item=>markupNode(item.card ? tile(item.card) : `<h3 class="gallery-game-heading">${esc(gameName(item.game))}</h3>`));
+  reconcileChildren($('#gallery'),items,item=>markupNode(tile(item.card)));
   syncFavoriteButtons($('#gallery'));
   if(list)for(const input of $('#gallery').querySelectorAll('[data-purchase-price]')){
     const value=purchaseInputValue(list.purchases[input.dataset.purchasePrice]??1);
-    if(document.activeElement!==input&&input.value!==value)input.value=value;
+    if(!input.dataset.savedPrice || input.value===input.dataset.savedPrice) input.value=input.dataset.validPrice=value;
+    input.dataset.savedPrice=value;
+    syncPurchaseEditor(input);
   }
   for(const image of [...$('#gallery').querySelectorAll('img')].slice(0,12)){image.loading='eager';image.fetchPriority='high';}
   $('#card-size').value = state.size;
@@ -2063,8 +2086,8 @@ document.addEventListener('click', event => {
   const artist = event.target.closest('[data-illustrator]');
   if (artist) {
     event.preventDefault();
-    if (artist.closest('#card-dialog')) state.game = cardsById.get(currentCardId)?.game || state.game;
-    const hash = `#illustratore/${encodeURIComponent(artist.dataset.illustrator)}`;
+    const game = artist.closest('#card-dialog') ? cardsById.get(currentCardId)?.game || state.game : state.game;
+    const hash = `#illustratore/${encodeURIComponent(artist.dataset.illustrator)}/${game}`;
     if (location.hash === hash) readRoute(); else location.hash = hash;
     return;
   }
@@ -2133,8 +2156,6 @@ document.addEventListener('click', event => {
   if (button.dataset.imageLanguage) return selectPopupLanguage(button.dataset.imageLanguage);
   if (button.dataset.variant) return openCard(button.dataset.variant, 'variant', button.dataset.variantSet);
   if (button.dataset.openCard) return openCard(button.dataset.openCard);
-  if (button.dataset.illustratorGame) { state.artistFilter = button.dataset.illustratorGame; renderIllustrators(); return; }
-  if (button.dataset.artistGame && state.artistGame !== button.dataset.artistGame) { state.artistGame = button.dataset.artistGame; renderCardResults(); return; }
   if (button.dataset.step) return stepCard(Number(button.dataset.step));
   if (button.id === 'reset-filters' || button.dataset.action === 'reset') return resetFilters();
   if (button.hasAttribute('data-new-list')) return openListName('create');
@@ -2293,19 +2314,29 @@ document.addEventListener('input',event=>{
   if(!input || event.isComposing)return;
   if(/^\d{0,6}(?:,\d{0,2})?$/.test(input.value)) input.dataset.validPrice=input.value;
   else input.value=input.dataset.validPrice || '';
+  if(input.hasAttribute('data-purchase-price'))syncPurchaseEditor(input);
 });
-$('#gallery').addEventListener('change',event=>{
-  const input=event.target.closest('[data-purchase-price]');
-  if(!input||!ownedView())return;
+function syncPurchaseEditor(input) {
+  const confirm=input.parentElement.querySelector('[data-confirm-price]');
+  try { confirm.disabled=parsePurchaseInput(input.value)===parsePurchaseInput(input.dataset.savedPrice); }
+  catch { confirm.disabled=true; }
+}
+$('#gallery').addEventListener('keydown',event=>{
+  if(event.key==='Enter' && event.target.matches('[data-purchase-price]'))event.preventDefault();
+});
+$('#gallery').addEventListener('click',event=>{
+  const confirm=event.target.closest('[data-confirm-price]');
+  if(!confirm || confirm.disabled || !ownedView() || libraryLoading)return;
+  const input=confirm.parentElement.querySelector('[data-purchase-price]');
   const list=activeList(),id=input.dataset.purchasePrice;
   if(!Object.hasOwn(list.purchases,id))return;
   try {
     list.purchases[id]=parsePurchaseInput(input.value);
-    input.value=input.dataset.validPrice=purchaseInputValue(list.purchases[id]);
+    input.value=input.dataset.validPrice=input.dataset.savedPrice=purchaseInputValue(list.purchases[id]);
+    syncPurchaseEditor(input);
     persist();
     renderOwnedSummary();
   } catch(error) {
-    input.value=input.dataset.validPrice=purchaseInputValue(list.purchases[id]);
     toast(error.message);
   }
 });

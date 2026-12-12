@@ -93,19 +93,21 @@ test('La home è la destinazione iniziale e i collegamenti diretti conservano gi
   assert.equal(route('').view,'home');assert.equal(route('#home','onepiece').view,'home');assert.equal(route('#home','onepiece').game,'onepiece');
   assert.equal(route('#catalogo/onepiece').view,'catalog');assert.equal(route('#catalogo/onepiece').game,'onepiece');
   assert.equal(route('#espansioni/pokemon').view,'expansions');assert.equal(route('#illustratore/REND').rawIllustrator,'REND');
+  assert.equal(route('#illustratore/REND/onepiece','pokemon').game,'onepiece');
+  assert.equal(route('#illustratore/REND','onepiece').game,'onepiece');
 });
 
-test('Cambiare gioco mantiene la sezione e aggiorna i contenuti soltanto nei cataloghi e nelle espansioni',()=>{
+test('Cambiare gioco mantiene la sezione e aggiorna catalogo, espansioni e illustratori',()=>{
   const {context}=fixture(),change=runInContext('changeHeaderGame',context);
   for(const view of ['home','catalog','expansions','favorites','illustrators','illustrator']){
-    const state={view,game:'pokemon',illustrator:'Akira Egawa',artistGame:'all',artistFilter:'pokemon',query:'Pikachu'},calls=[];
+    const state={view,game:'pokemon',illustrator:'Akira Egawa',query:'Pikachu'},calls=[];
     change(state,'onepiece',{navigate:(...args)=>calls.push(args),syncHeader:()=>calls.push('header')});
-    if(['catalog','expansions'].includes(view)){
+    if(['catalog','expansions','illustrators','illustrator'].includes(view)){
       assert.deepEqual(calls,[[view,'onepiece']]);assert.equal(state.game,'pokemon','La navigazione salva i filtri prima di cambiare gioco');
     }else{
       assert.deepEqual(calls,['header']);assert.equal(state.game,'onepiece');
     }
-    assert.equal(state.view,view);assert.equal(state.illustrator,'Akira Egawa');assert.equal(state.artistGame,'all');assert.equal(state.artistFilter,'pokemon');assert.equal(state.query,'Pikachu');
+    assert.equal(state.view,view);assert.equal(state.illustrator,'Akira Egawa');assert.equal(state.query,'Pikachu');
   }
   const state={view:'catalog',game:'pokemon'};
   change(state,'pokemon',{navigate:()=>assert.fail('Nessuna navigazione selezionando il gioco già attivo'),syncHeader(){}});
@@ -297,7 +299,9 @@ test('La prima apertura di ogni filtro posiziona solo il menu e conserva tutte l
   Object.assign(context,{$:(s,root=document)=>root.querySelector(s),$$:(s,root=document)=>[...root.querySelectorAll(s)],mobileFilterMedia:{matches:false},window:{innerHeight:900},closeChoicePanels(){},render(){throw Error('Non ridisegnare la pagina');},renderCardResults(){throw Error('Non ridisegnare le carte');}});
   for(const node of document.querySelectorAll('.app-header,.multi-filter,.filter-value'))node.getBoundingClientRect=()=>({left:20,top:100,bottom:132,width:160});
   for(const filter of document.querySelectorAll('.multi-filter'))Object.defineProperty(filter,'open',{get:()=>filter.hasAttribute('open'),set:open=>open?filter.setAttribute('open',''):filter.removeAttribute('open')});
-  new Script(source.slice(source.indexOf('function closeFilterPanels('),source.indexOf("document.addEventListener('click', event => {\n  if (!event.target.closest('.multi-filter"))).runInContext(context);
+  const menuHelpers=source.slice(source.indexOf('function dismissFilterPopover('),source.indexOf('function closeChoicePanels('));
+  const filters=source.slice(source.indexOf('function closeFilterPanels('),source.indexOf("document.addEventListener('click', event => {\n  if (!event.target.closest('.multi-filter"));
+  new Script(menuHelpers+filters).runInContext(context);
   for(const mobile of [false,true])for(const id of ids){
     context.mobileFilterMedia.matches=mobile;const filter=document.getElementById(id);filter.open=false;
     filter.querySelector('summary').dispatchEvent(new document.defaultView.Event('click',{bubbles:true}));
