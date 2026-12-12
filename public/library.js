@@ -121,7 +121,7 @@ class AccountLibraries {
       scope.adapter = await connect();
       if (this.scope !== scope) return;
       scope.stop = scope.adapter.watch(remote => {
-        if (this.scope !== scope) return;
+        if (this.scope !== scope || scope.deleting) return;
         if (scope.writing) { scope.refresh = true; return; }
         this.receive(scope,remote);
       },error => this.failed(scope,error));
@@ -144,7 +144,7 @@ class AccountLibraries {
   }
   save(value) {
     const scope = this.scope;
-    if (!scope || !scope.ready) throw new Error('Attendi il caricamento delle liste dell’account.');
+    if (!scope || !scope.ready || scope.deleting) throw new Error('Attendi il caricamento delle liste dell’account.');
     scope.value = this.validate(value); scope.pending = !!scope.uid;
     this.cache(scope);
     if (scope.uid) this.flush(scope);
@@ -156,8 +156,24 @@ class AccountLibraries {
     this.scope = null;
     return this.switchAccount(scope.uid,scope.connect);
   }
+  async deleteAccount(uid,deleteLists,deleteIdentity) {
+    const scope=this.scope;
+    if (scope?.uid!==uid || !scope.ready || scope.writing || scope.deleting) throw new Error('Attendi la sincronizzazione delle liste e riprova.');
+    scope.deleting=true;
+    try {
+      await deleteLists();
+      scope.pending=false;
+      scope.value=scope.base=this.empty();
+      try {
+        this.storage.removeItem(this.key(uid));
+        this.storage.removeItem(this.key(uid)+'.sync');
+      } catch {}
+      if(this.scope===scope)this.onChange(scope.value,{uid,loading:false});
+      await deleteIdentity();
+    } finally { scope.deleting=false; }
+  }
   async flush(scope = this.scope) {
-    if (!scope?.uid || !scope.adapter || scope.writing || !scope.ready || !scope.pending || this.scope !== scope) return;
+    if (!scope?.uid || !scope.adapter || scope.writing || scope.deleting || !scope.ready || !scope.pending || this.scope !== scope) return;
     scope.writing = true;
     try {
       while (scope.pending && this.scope === scope) {

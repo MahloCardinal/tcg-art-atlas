@@ -2,7 +2,7 @@ const STORAGE_KEY = 'tcg-art-atlas.collection.v1';
 const LEGACY_STORAGE_KEYS = ['tcg-art-collector.collection.v1', 'clist.collection.v1'];
 const emptyCollection = () => ({ schemaVersion: 1, favorites: [], notes: {} });
 function cardmarketQuote(data, card, productId, language) {
-  const entry = (!data?.game || data.game === card.game) ? data?.entries?.find(entry => entry.cardId === card.id && entry.productId === productId && entry.language === language) : undefined;
+  const entry = !data?.game || data.game === card.game ? priceEntry(data,card.id,productId,language) : undefined;
   const marketLanguage = {en:1,ja:7}[language];
   const game = card.game === 'pokemon' ? 'Pokemon' : 'OnePiece';
   const savedLink = card.marketLinks?.[language];
@@ -12,8 +12,11 @@ function cardmarketQuote(data, card, productId, language) {
     return {price:'N.D.',hasTrend:false,metric:null,matched:!!directLink,date:data?.createdAt?.slice(0,10)||'',url:directLink || `https://www.cardmarket.com/en/${game}/Products/Search?searchString=${encodeURIComponent(search)}${marketLanguage ? '&language='+marketLanguage : ''}`};
   }
   const hasTrend = Number.isFinite(entry.trend) && entry.trend > 0;
-  const metric = ['trend','low','avg1','avg7','avg30','avg'].find(field => Number.isFinite(entry[field]) && entry[field] > 0) || null;
+  const metric = marketPriceMetric(entry);
   return {idProduct:entry.idProduct,price:metric ? new Intl.NumberFormat('it-IT', {style:'currency', currency:'EUR'}).format(entry[metric]) : 'N.D.', hasTrend, metric, matched:true, sourceName:entry.sourceName || '', date:data.createdAt?.slice(0,10) || '', url:directLink || `https://www.cardmarket.com/${game}/Products?idProduct=${entry.idProduct}&language=${marketLanguage}`};
+}
+function marketPriceMetric(entry) {
+  return entry && ['trend','low','avg1','avg7','avg30','avg'].find(field => Number.isFinite(entry[field]) && entry[field] > 0) || null;
 }
 const priceIndexes = new WeakMap();
 function priceEntry(guide,cardId,product,language){
@@ -43,7 +46,17 @@ function loadCardmarketPrices(game = 'onepiece') {
 
 const collectionList = () => ({id:'collection',name:'Collezione',kind:'collection',favorites:[],notes:{},prints:{},purchases:{}});
 const emptyLibrary = () => ({ schemaVersion: 2, listOrder: 'newest-first', lists: [{ id: 'preferiti', name: 'Preferiti', favorites: [], notes: {} },collectionList()], defaultListId: null });
-function purchasePrice(value=1){const amount=Number(value);if(!Number.isFinite(amount)||amount<0||amount>1000000)throw Error('Prezzo di acquisto non valido.');return Math.round(amount*100)/100;}
+const MAX_PURCHASE_PRICE = 999999.99;
+function purchasePrice(value=1){
+  const amount=Number(value);
+  if(!Number.isFinite(amount)||amount<0||amount>1000000)throw Error('Prezzo di acquisto non valido.');
+  return Math.min(MAX_PURCHASE_PRICE,Math.round(amount*100)/100);
+}
+function parsePurchaseInput(value) {
+  if (!/^\d{1,6}(?:,\d{1,2})?$/.test(value)) throw Error('Prezzo di acquisto non valido.');
+  return Number(value.replace(',','.'));
+}
+const purchaseInputValue = amount => String(amount).replace('.',',');
 const normalize = (text) => String(text).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 const activeSearchQuery = value => {
   const query = normalize(value || '').trim().replace(/\s+/g,' ');
@@ -87,7 +100,21 @@ function hasCatalogFilters(filters) {
   return !!(activeSearchQuery(filters.query) || ['sets','categories','rarities','traits'].some(key=>filters[key]?.length) || (filters.game === 'onepiece' && filters.art && filters.art !== 'all'));
 }
 function catalogSortOptions(game) {
-  return [['recent','Uscita più recente'],['oldest','Uscita meno recente'],...(game === 'onepiece' ? [['index','Numero crescente'],['index-desc','Numero decrescente']] : []),['name','Nome A–Z'],['name-desc','Nome Z–A']];
+  return [['recent','Uscita più recente'],['oldest','Uscita meno recente'],...(game !== 'pokemon' ? [['index','Numero crescente'],['index-desc','Numero decrescente']] : []),['name','Nome A–Z'],['name-desc','Nome Z–A'],['price-desc','Più costose'],['price','Meno costose']];
+}
+const numberSort = sort => sort === 'index' || sort === 'index-desc';
+const priceSort = sort => sort === 'price' || sort === 'price-desc';
+function sortByMarketPrice(cards, sort, priceOf) {
+  return cards.map(card=>({card,price:priceOf(card)})).sort((a,b)=>{
+    if (!a.price || !b.price) return Number(!a.price)-Number(!b.price);
+    return sort === 'price' ? a.price-b.price : b.price-a.price;
+  }).map(item=>item.card);
+}
+function orderByCardNumber(a,b,sort) {
+  if (a.game !== b.game) return Number(a.game === 'onepiece')-Number(b.game === 'onepiece');
+  if (a.game === 'pokemon') return sort === 'index' ? (a.releaseDate || '').localeCompare(b.releaseDate || '') : (b.releaseDate || '').localeCompare(a.releaseDate || '');
+  const comparison = a.code.localeCompare(b.code,'en',{numeric:true});
+  return (sort === 'index' ? comparison : -comparison) || Number(a.isAlternative === true)-Number(b.isAlternative === true);
 }
 function filterDefaultLabel(key, game) {
   return {sets:'Ogni espansione',categories:'Ogni tipo',rarities:'Ogni rarità',traits:game === 'pokemon' ? 'Ogni tipo' : 'Ogni colore'}[key];
@@ -127,7 +154,7 @@ function imageAssetURL(image, base, revision) {
   return url.href;
 }
 function rememberViewFilters(memory, state) {
-  if (state.view === 'illustrator') { memory.set(`illustrator:${illustratorKey(state.illustrator)}`, {artistGame:state.artistGame,artistCardQuery:state.artistCardQuery}); return; }
+  if (state.view === 'illustrator') { memory.set(`illustrator:${illustratorKey(state.illustrator)}`, {artistGame:state.artistGame,artistCardQuery:state.artistCardQuery,sort:state.sort}); return; }
   const defaults = state.view === 'catalog' ? defaultCatalogFilters(state.game) : state.view === 'expansions' ? defaultExpansionFilters(state.game) : null;
   if (defaults) memory.set(`${state.view}:${state.game}`, Object.fromEntries(Object.keys(defaults).map(key => [key, Array.isArray(state[key]) ? [...state[key]] : state[key]])));
 }
@@ -201,7 +228,7 @@ function bindOutsideMenuDismiss(menu, root, letClickThrough = () => false) {
   const block = event => { event.preventDefault(); event.stopImmediatePropagation(); };
   root.addEventListener('pointerdown', event => {
     consumeClick = false;
-    if (!menu.open || menu.contains(event.target) || letClickThrough()) return;
+    if (!menu.open || menu.contains(event.target) || letClickThrough(event)) return;
     pointer = event.pointerId;
     consumeClick = true;
     block(event);
@@ -215,7 +242,7 @@ function bindOutsideMenuDismiss(menu, root, letClickThrough = () => false) {
   root.addEventListener('pointercancel', () => { pointer = undefined; consumeClick = false; }, true);
   root.addEventListener('click', event => {
     if (!consumeClick && (!menu.open || menu.contains(event.target))) return;
-    if (!consumeClick && letClickThrough()) { menu.open = false; return; }
+    if (!consumeClick && letClickThrough(event)) { menu.open = false; return; }
     consumeClick = false;
     block(event);
     menu.open = false;
@@ -279,13 +306,7 @@ function orderedFilterCards(cards, filters) {
   const key = JSON.stringify([filters.game,filters.sort,filters.game === 'onepiece' && filters.sets?.length === 1]);
   if (cache.has(key)) return cache.get(key);
   const result = cards.filter(card=>filters.game === 'all' || card.game === filters.game);
-  if (filters.sort === 'index' && filters.game === 'onepiece' && filters.sets?.length === 1) {
-    result.sort((a, b) => a.code.localeCompare(b.code, 'en', {numeric:true}) || Number(a.game === 'onepiece' && a.isAlternative) - Number(b.game === 'onepiece' && b.isAlternative));
-  }
-  if (filters.sort === 'index-desc') result.sort((a, b) => {
-    const number = card => String(card.game === 'onepiece' ? card.code : card.printedNumber || card.number || card.code);
-    return number(b).localeCompare(number(a), 'en', {numeric:true}) || b.code.localeCompare(a.code, 'en', {numeric:true}) || Number(a.game === 'onepiece' && a.isAlternative) - Number(b.game === 'onepiece' && b.isAlternative);
-  });
+  if (numberSort(filters.sort)) result.sort((a,b)=>orderByCardNumber(a,b,filters.sort));
   if (filters.sort === 'name-desc') result.sort((a, b) => b.name.localeCompare(a.name, 'it') || a.id.localeCompare(b.id));
   if (filters.sort === 'name') result.sort((a, b) => a.name.localeCompare(b.name, 'it') || a.id.localeCompare(b.id));
   if (filters.sort === 'recent') result.sort((a, b) => (b.releaseDate || '').localeCompare(a.releaseDate || ''));
@@ -827,7 +848,8 @@ function assignFavoriteLists(library, cardId, listIds, price) {
     const exists = list.favorites.includes(id);
     const favorites = selected.has(list.id) ? exists ? list.favorites : [...list.favorites, id] : list.favorites.filter(value => value !== id);
     const purchases=list.kind==='collection'?Object.fromEntries(favorites.map(key=>[key,key===id?purchasePrice(price??list.purchases?.[key]??1):list.purchases?.[key]??1])):null;
-    return { ...list, favorites,...(purchases?{purchases}:{}) };
+    const prints = purchases ? Object.fromEntries(Object.entries(list.prints || {}).filter(([key])=>Object.hasOwn(purchases,key))) : null;
+    return { ...list, favorites,...(purchases?{purchases,prints}:{}) };
   }) };
 }
 function saveFavoriteSelection(library, cardId, listIds, price=1) {
@@ -985,7 +1007,12 @@ const shapes = {
   layers: '<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>',
   heart: '<path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0l-1 1-1-1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"/>',
   collection: '<rect x="3" y="6" width="18" height="14" rx="2"/><path d="M6 3h12M3 10h18m-11 4h4"/>',
-  euro: '<path d="M19 5a6.1 6.1 0 0 0-4.1-1.6C10.8 3.4 8 7.1 8 12s2.8 8.6 6.9 8.6A6.1 6.1 0 0 0 19 19M5 10h10M5 14h9"/>',
+  account: '<circle cx="12" cy="8" r="3.3"/><path d="M5 21v-2a7 7 0 0 1 14 0v2"/>',
+  scan: '<path d="M8 4H4v4m12-4h4v4M4 16v4h4m12-4v4h-4M7 12h10"/>',
+  filter: '<path d="M4 7h16M7 12h10m-7 5h4"/><circle cx="8" cy="7" r="1.6" fill="var(--filter-icon-fill,var(--surface))"/><circle cx="15" cy="12" r="1.6" fill="var(--filter-icon-fill,var(--surface))"/>',
+  more: '<circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/>',
+  plus: '<path d="M12 5v14M5 12h14"/>',
+  euro: '<path d="M18 5.75a6 6 0 0 0-4-1.5c-4 0-6.75 3.25-6.75 7.75s2.75 7.75 6.75 7.75a6 6 0 0 0 4-1.5M6 10h9.5M6 14H15"/>',
   download: '<path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/>',
   upload: '<path d="M12 16V4m-5 5 5-5 5 5M4 16v5h16v-5"/>',
   close: '<path d="m6 6 12 12M6 18 18 6"/>',
@@ -1003,7 +1030,7 @@ const icon = name => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor"
 $$('[data-icon]').forEach(el => { el.innerHTML = icon(el.dataset.icon); });
 
 const initialRoute = routeSelection(location.hash);
-const state = { game: initialRoute.game, view: initialRoute.view, illustrator: '', artistGame: 'all', artistCardQuery: '', artistQuery: '', artistFilter: 'pokemon', ...defaultExpansionFilters(initialRoute.game), ...defaultCatalogFilters(initialRoute.game), size: window.matchMedia('(max-width: 700px)').matches ? 'small' : 'medium' };
+const state = { game: initialRoute.game, view: initialRoute.view, illustrator: '', artistGame: 'all', artistCardQuery: '', artistQuery: '', artistFilter: 'pokemon', ...defaultExpansionFilters(initialRoute.game), ...defaultCatalogFilters(initialRoute.game), favoriteSort:'recent', ownedSort:'recent', size: window.matchMedia('(max-width: 700px)').matches ? 'small' : 'medium' };
 const viewFilterMemory = new Map();
 let catalog;
 let catalogRequest, catalogIdleTimer;
@@ -1045,7 +1072,8 @@ function positionBackTop(clientX) {
   const gap = parseFloat(getComputedStyle(backTop).getPropertyValue('--back-top-gap')) || 22;
   const box = area.getBoundingClientRect();
   const bounds = state.view !== 'expansions' && $('#gallery-more').hidden ? {...box, left:box.left, right:box.right, top:box.top, bottom:$('#cards-page').getBoundingClientRect().bottom + parseFloat(getComputedStyle($('.catalog')).paddingBottom)} : box;
-  const placement = backToTopPlacement(bounds, backTop.offsetWidth, backTop.offsetHeight, innerWidth, innerHeight, backTopPosition, clientX, gap);
+  const dockHeight = $('.mobile-dock').offsetHeight;
+  const placement = backToTopPlacement(bounds, backTop.offsetWidth, backTop.offsetHeight, innerWidth, innerHeight-dockHeight, backTopPosition, clientX, gap);
   if (!placement) { backTop.hidden = true; return; }
   backTopPosition = placement.fraction;
   backTop.style.left = `${placement.x}px`;
@@ -1144,11 +1172,20 @@ function populateFilters() {
   syncFilters();
   $('#art-filter').closest('label').hidden = state.game === 'pokemon';
   $('#art-filter').value = state.art;
-  const sortOptions = catalogSortOptions(state.game);
-  if (!sortOptions.some(([value]) => value === state.sort)) state.sort = defaultCatalogSort(state.game, state.sets);
-  $('#sort').innerHTML = sortOptions.map(([value, label]) => `<option value="${value}">${label}</option>`).join('');
-  $('#sort').value = state.sort;
   $('#search').value = state.query;
+}
+function syncSortOptions() {
+  const game = state.view === 'catalog' ? state.game : 'all';
+  const select = $('#sort'), key = currentSortKey();
+  if (select.dataset.game !== game) {
+    select.innerHTML = catalogSortOptions(game).map(([value,label])=>`<option value="${value}">${label}</option>`).join('');
+    select.dataset.game = game;
+  }
+  if (![...select.options].some(option=>option.value===state[key])) state[key] = 'recent';
+  select.value=state[key];
+}
+function currentSortKey() {
+  return collectionRoute() ? 'ownedSort' : state.view === 'favorites' ? 'favoriteSort' : 'sort';
 }
 function syncFilters() {
   for (const [id, key] of [['set-filter', 'sets'], ['category-filter', 'categories'], ['rarity-filter', 'rarities'], ['type-filter', 'traits']]) {
@@ -1173,15 +1210,37 @@ function positionCatalogSearch(){
 desktopFilters.addEventListener('change',positionCatalogSearch);
 positionCatalogSearch();
 const headerNavigation = $('.view-tabs'), headerAccount = $('.account-menu'), headerLanguage = $('#site-language');
+let mobileCardsView='expansions', mobileListsView='favorites';
 function syncHeaderLayout() {
-  const menu = $('#site-menu');
-  headerLanguage.open = mobileFilterMedia.matches;
-  if (mobileFilterMedia.matches) $('.site-menu-panel').append(headerAccount, headerNavigation, headerLanguage);
+  const menu=$('#site-menu'), picker=$('#game-picker'), header=$('.app-header-inner'), deleteAccount=$('#delete-account');
+  const mobile=mobileFilterMedia.matches;
+  headerLanguage.open=mobile;
+  $('.mobile-dock').hidden=!mobile;
+  if(mobile){
+    $('#mobile-game-slot').append(picker);
+    $('#account-mobile-controls').prepend(headerAccount);
+    $('#account-language-row').append(headerLanguage);
+    $('#mobile-account-links').append(deleteAccount);
+  }
   else {
-    $('.app-header-inner').insertBefore(headerNavigation, menu);
-    $('.app-header-inner').insertBefore(headerAccount, menu);
-    $('.app-header-inner').insertBefore(headerLanguage, menu);
+    header.insertBefore(picker,headerNavigation);
+    header.append(headerAccount,headerLanguage);
+    $('#desktop-account-actions').append(deleteAccount);
     menu.open = false;
+  }
+  syncMobileNavigation();
+}
+function syncMobileNavigation() {
+  const cardView=state.view==='illustrator'?'illustrators':state.view;
+  const cards=['catalog','expansions','illustrators'].includes(cardView), lists=state.view==='favorites';
+  const owned=lists && location.hash.split('/')[0]==='#collezione';
+  if(cards) mobileCardsView=cardView;
+  if(lists) mobileListsView=owned?'collection':'favorites';
+  $('#mobile-card-tabs').hidden=!mobileFilterMedia.matches || !cards;
+  $('#mobile-list-tabs').hidden=!mobileFilterMedia.matches || !lists;
+  for(const [id,active] of [['mobile-cards',cards],['mobile-lists',lists]]) {
+    const button=document.getElementById(id);
+    if(active)button.setAttribute('aria-current','page');else button.removeAttribute('aria-current');
   }
 }
 syncHeaderLayout();
@@ -1215,6 +1274,10 @@ function openChoicePanel(choice) {
   choice.root.classList.add('is-open');
   choice.trigger.setAttribute('aria-expanded','true');
   choice.options.hidden = false;
+  if(mobileFilterMedia.matches && choice.root.closest('#filters')){
+    choice.options.removeAttribute('style');
+    return;
+  }
   const box = choice.trigger.getBoundingClientRect();
   const below = innerHeight - box.bottom - 12;
   const above = box.top - Math.max(0,$('.app-header').getBoundingClientRect().bottom) - 12;
@@ -1225,7 +1288,7 @@ for (const id of ['sort','art-filter','expansion-category','card-size','favorite
   const select = document.getElementById(id);
   const label = select.getAttribute('aria-label') || select.labels[0]?.querySelector('span')?.textContent || 'Opzioni';
   const root = document.createElement('div');
-  const always = ['favorite-list','default-favorite-list'].includes(id);
+  const always = ['sort','card-size','favorite-list','default-favorite-list'].includes(id);
   root.className = 'choice-select' + (always ? ' choice-always' : ''); root.dataset.select = id;
   root.innerHTML = `<button type="button" class="choice-trigger" aria-haspopup="listbox" aria-expanded="false" aria-controls="choice-${id}-options"></button><div id="choice-${id}-options" class="choice-options filter-options" role="listbox" aria-label="${esc(label)}" hidden></div>`;
   select.classList.add(always ? 'choice-native-always' : 'mobile-native-select'); select.after(root);
@@ -1318,6 +1381,10 @@ function positionFilterPanel(filter) {
   const anchor = $('.filter-value', filter).getBoundingClientRect();
   const panel = $('.filter-options', filter);
   const mobile = mobileFilterMedia.matches;
+  if(mobile && filter.closest('#filters')){
+    panel.removeAttribute('style');
+    return;
+  }
   const filterBox = filter.getBoundingClientRect();
   const headerBottom = Math.max(0, $('.app-header').getBoundingClientRect().bottom);
   const below = window.innerHeight - anchor.bottom - 12;
@@ -1344,17 +1411,18 @@ $$('.multi-filter').forEach(filter => {
 });
 document.addEventListener('click', event => {
   if (!event.target.closest('.multi-filter, .choice-select')) closeFilterPanels();
+  if (!event.target.closest('#list-options')) $('#list-options').open=false;
   if (!event.target.closest('.game-picker')) $('#game-picker').open = false;
   if (!mobileFilterMedia.matches && !event.target.closest('.locale-picker')) headerLanguage.open = false;
   if (!event.target.closest('.site-menu')) $('#site-menu').open = false;
 });
 $('#site-menu').addEventListener('toggle', () => {
   const open = $('#site-menu').open;
-  $('#site-menu summary').setAttribute('aria-label', open ? 'Chiudi menu' : 'Apri menu');
+  $('#site-menu summary').setAttribute('aria-label', open ? 'Chiudi impostazioni account' : 'Impostazioni account');
   if (open) { $('#game-picker').open = false; setMobileFiltersOpen(false); }
   else syncMobileFilters();
 });
-bindOutsideMenuDismiss($('#site-menu'), document, () => !$('#logout-confirm').hidden);
+bindOutsideMenuDismiss($('#site-menu'), document, event => !$('#logout-confirm').hidden || !!event.target.closest('.mobile-dock'));
 window.addEventListener('resize', () => { closeFilterPanels(); syncMobileFilters(); });
 window.addEventListener('scroll', event => {
   if (!(event.target instanceof Element) || !event.target.closest('.filter-options')) closeFilterPanels();
@@ -1438,6 +1506,7 @@ function readRoute() {
   if (routeReady) rememberViewFilters(viewFilterMemory, state);
   setMobileFiltersOpen(false);
   closeFilterPanels();
+  $('#list-options').open=false;
   $('#game-picker').open = false;
   $('#site-menu').open = false;
   if ($('#image-dialog').open) $('#image-dialog').close();
@@ -1472,19 +1541,27 @@ function readRoute() {
   window.scrollTo({ top: 0 });
 }
 function favoriteMarkup(card, detail = false, product=card.setId,language=card.imageLanguage) {
-  const on = ownedView() ? ordinaryLists().some(list=>list.favorites.includes(card.id)) : favoriteIds().has(card.id);
+  const on = isFavoriteCard(card.id);
   const remove = state.view === 'favorites' && !ownedView() && on;
   const label = remove ? `Rimuovi da ${activeList().name}` : on ? 'Gestisci liste' : 'Aggiungi ai preferiti';
   const heart = `<button class="${detail ? 'detail-favorite icon-button' : 'favorite-button'} ${on ? 'is-favorite' : ''}" data-favorite="${esc(card.id)}" ${libraryLoading ? 'disabled' : ''} aria-label="${esc(label)}: ${esc(card.name)} — ${esc(card.code)} — ${esc(card.variantLabel)}" aria-pressed="${on}">${icon('heart')}</button>`;
-  if(!window.matchMedia('(min-width:701px)').matches)return heart;
-  const actions=`<span class="card-actions"><button data-actions="${esc(card.id)}" aria-label="Azioni carta" aria-expanded="false">+</button>${heart}<button data-owned="${esc(card.id)}" data-product="${esc(product)}" data-language="${esc(language)}" aria-label="Aggiungi alla collezione" ${libraryStore?.scope?.uid&&!libraryLoading?'':'disabled'}>${icon('euro')}</button></span>`;
+  const owned = isOwnedCard(card.id);
+  const actions=`<span class="card-actions"><button type="button" data-actions="${esc(card.id)}" aria-label="Azioni carta" aria-expanded="false">+</button>${heart}<button type="button" data-owned="${esc(card.id)}" data-product="${esc(product)}" data-language="${esc(language)}" aria-label="${owned?'Rimuovi dalla collezione':'Aggiungi alla collezione'}" aria-pressed="${owned}" ${libraryLoading?'disabled':''}>${icon('euro')}</button></span>`;
   return detail ? `<span class="detail-action-slot">${actions}</span>` : actions;
 }
+function displayedPrint(card,saved) {
+  const displaySet=cardDisplaySet(card,state.sets,catalog.sets).id;
+  const product=saved?.product || card.productVersions?.find(print=>print.setId===displaySet || print.productId===displaySet)?.productId || displaySet;
+  const images=cardProductImages(card,product);
+  const image=images.find(image=>image.language===(saved?.language || card.imageLanguage)) || images[0];
+  return {product,language:image.language,image};
+}
 function tile(card) {
-  const images = cardProductImages(card, cardDisplaySet(card, state.sets, catalog.sets).id);
-  const image = images.find(image => image.language === card.imageLanguage) || images[0];
-  const subtitle = card.category === 'DON!!' ? donProvenanceLabel(card,cardDisplaySet(card,state.sets,catalog.sets).id,catalog.products) : [cardPrintCode(card), ...cardRarities(card).filter(rarity => rarity && rarity !== 'Unknown')].join(' · ');
-  return `<article class="card-tile" data-card-game="${card.game}"><div class="card-art"><button class="art-open" data-open-card="${esc(card.id)}" aria-label="Apri ${esc(card.name)} — ${esc(card.code)} — ${esc(card.variantLabel)}"><img src="${image.image}" loading="lazy" alt="${esc(card.name)} — ${esc(card.variantLabel)}" width="${card.imageWidth}" height="${card.imageHeight}" decoding="async"/></button>${favoriteMarkup(card,false,cardDisplaySet(card,state.sets,catalog.sets).id,image.language)}</div><div class="card-caption"><button class="card-name" data-open-card="${esc(card.id)}" title="${esc(card.name)}">${esc(card.name)}</button><p class="card-subtitle" title="${esc(subtitle)}">${esc(subtitle)}</p>${state.view==='favorites'&&activeList().kind==='collection'?`<label class="purchase-price">Prezzo di acquisto <span><input type="number" min="0" max="1000000" step="0.01" value="${activeList().purchases?.[card.id]??1}" data-purchase-price="${esc(card.id)}" aria-label="Prezzo di acquisto: ${esc(card.name)}"/> €</span></label><button class="secondary-button" data-remove-owned="${esc(card.id)}">Rimuovi dalla collezione</button>`:''}</div></article>`;
+  const list = ownedView() ? activeList() : null;
+  const {image,product}=displayedPrint(card,list?.prints?.[card.id]);
+  const subtitle = card.category === 'DON!!' ? donProvenanceLabel(card,product,catalog.products) : [cardPrintCode(card), ...cardRarities(card).filter(rarity => rarity && rarity !== 'Unknown')].join(' · ');
+  const purchase = list ? `<label class="purchase-price">Prezzo di acquisto <span><input type="text" inputmode="decimal" lang="it" maxlength="9" value="${purchaseInputValue(list.purchases[card.id]??1)}" data-purchase-price="${esc(card.id)}" aria-label="Prezzo di acquisto: ${esc(card.name)}"/> €</span></label>` : '';
+  return `<article class="card-tile" data-card-game="${card.game}"><div class="card-art"><button class="art-open" data-open-card="${esc(card.id)}" aria-label="Apri ${esc(card.name)} — ${esc(card.code)} — ${esc(card.variantLabel)}"><img src="${image.image}" loading="lazy" alt="${esc(card.name)} — ${esc(card.variantLabel)}" width="${card.imageWidth}" height="${card.imageHeight}" decoding="async"/></button>${favoriteMarkup(card,false,product,image.language)}</div><div class="card-caption"><button class="card-name" data-open-card="${esc(card.id)}" title="${esc(card.name)}">${esc(card.name)}</button><p class="card-subtitle" title="${esc(subtitle)}">${esc(subtitle)}</p>${purchase}</div></article>`;
 }
 function syncHeaderGame() {
   $$('[data-game]').forEach(button => { const active = button.dataset.game === state.game; button.classList.toggle('active', active); button.setAttribute('aria-pressed', active); });
@@ -1494,6 +1571,8 @@ function syncHeaderGame() {
 function render() {
   const home = state.view === 'home';
   document.documentElement.dataset.view = state.view;
+  const sectionName = collectionRoute() ? 'Collezione' : ({home:'Home',expansions:'Espansioni',catalog:'Catalogo',illustrator:'Illustratori',illustrators:'Illustratori',favorites:'Preferiti'})[state.view];
+  $('#footer-section').textContent=sectionName;
   $('#home-page').hidden = !home;
   $('.layout').hidden = home;
   $('.skip-link').href = home ? '#home-page' : '#gallery';
@@ -1501,16 +1580,20 @@ function render() {
   $('#home-link').href = '#home';
   $('#home-link').setAttribute('aria-label', 'TCG Art Atlas — Homepage');
   $$('[data-view]').forEach(button => { const active = button.dataset.view === state.view || (state.view === 'illustrator' && button.dataset.view === 'illustrators'); button.classList.toggle('active', active); if (active) button.setAttribute('aria-current','page'); else button.removeAttribute('aria-current'); });
-  if(pendingAccount) $('[data-view="collection"]').hidden=!pendingAccount.uid;
   if(ownedView()){for(const button of document.querySelectorAll('.view-tabs [data-view]')){button.classList.toggle('active',button.dataset.view==='collection');if(button.dataset.view==='collection')button.setAttribute('aria-current','page');else button.removeAttribute('aria-current');}}
+  for (const button of $$('#mobile-list-tabs [data-view]')) {
+    const active=state.view==='favorites' && (button.dataset.view==='collection')===collectionRoute();
+    button.classList.toggle('active',active);
+    if(active)button.setAttribute('aria-current','page');else button.removeAttribute('aria-current');
+  }
+  syncMobileNavigation();
   syncHeaderGame();
   if (home) { stopGalleryImages(); stopExpansionImages(); galleryObserver?.disconnect(); backTop.hidden = true; syncMobileFilters(); warmHomeImages(); return; }
   clearTimeout(homeImagesTimer); stopHomeImages(); homeImagesStarted = false;
   if (!catalog || !collectionRoute() && cardGamesForView(state.view,state.game).some(game=>!catalogLoader.ready(game,state.view==='catalog'?{sets:state.sets}:undefined))) return;
   if (['expansions','illustrators'].includes(state.view)) { stopGalleryImages(); galleryObserver?.disconnect(); }
   if (state.view !== 'expansions') stopExpansionImages();
-  favoriteIndex = state.view === 'favorites' ? indexFavorites(catalog.cards, activeList().favorites) :
-    indexFavorites(catalog.cards, ordinaryLists().flatMap(list => list.favorites));
+  syncLibraryIndexes();
   const expansions = state.view === 'expansions';
   const artist = state.view === 'illustrator';
   const directory = state.view === 'illustrators';
@@ -1520,7 +1603,6 @@ function render() {
   $('#cards-page').hidden = expansions || directory;
   $('#filters').hidden = expansions || artist || directory || favorites;
   $('#catalog-search').hidden = state.view !== 'catalog';
-  $('.sort-filter').hidden=state.view!=='catalog';
   $('.layout').classList.toggle('show-expansions', expansions || artist || directory || favorites);
   $('.app-header').classList.toggle('directory-header', expansions || artist || directory || favorites);
   syncMobileFilters();
@@ -1529,6 +1611,7 @@ function render() {
   if (state.view === 'favorites') renderFavoriteLists();
   if (directory) { renderIllustrators(); syncBackToTop(); return; }
   if (expansions) { renderExpansions(); syncBackToTop(); return; }
+  syncSortOptions();
   renderCardResults();
 }
 function renderCardResults() {
@@ -1544,14 +1627,13 @@ function renderCardResults() {
   visibleCount = 100;
   stopGalleryImages();
   const expansionNames = artist ? artistExpansionNames : null;
-  const filters = favorites ? {game:'all',art:'all',sort:'index',onlyFavorites:true} : artist ? {game:state.artistGame,art:'all',sort:state.sort,illustrator:state.illustrator,query:state.artistCardQuery,searchExpansions:true,expansionNames} : {...state};
+  const filters = favorites ? {game:'all',art:'all',sort:collectionRoute()?state.ownedSort:state.favoriteSort,onlyFavorites:true} : artist ? {game:state.artistGame,art:'all',sort:state.sort,illustrator:state.illustrator,query:state.artistCardQuery,searchExpansions:true,expansionNames} : {...state};
   const commit = cards => {
   if (!cards || request !== renderCardResults.version || state.view !== view) return;
   results = cards;
   $('#gallery').removeAttribute('aria-busy');
   $('#gallery').inert = false;
   delete document.documentElement.dataset.appLoading;
-  if (artist && state.artistGame === 'all') results.sort((a, b) => Number(a.game === 'onepiece') - Number(b.game === 'onepiece'));
   if (artist) {
     $('#illustrator-title').textContent = state.illustrator || 'Illustratore';
     if ($('#artist-card-search').value !== state.artistCardQuery) $('#artist-card-search').value = state.artistCardQuery;
@@ -1570,10 +1652,27 @@ function renderCardResults() {
   if (artist || favorites) $('#filter-chips').hidden = true;
   syncBackToTop();
   };
+  const drawResults = cards => {
+    if (!priceSort(filters.sort) || !cards.length) return commit(cards);
+    if (request !== renderCardResults.version || state.view !== view) return;
+    $('#gallery').setAttribute('aria-busy','true');
+    const savedPrints = ownedView() ? activeList().prints : null;
+    const guides = [...new Set(cards.map(card=>card.game))].map(async game=>[game,await loadCardmarketPrices(game).catch(()=>null)]);
+    Promise.all(guides).then(entries=>{
+      if (request !== renderCardResults.version || state.view !== view) return;
+      const byGame = new Map(entries);
+      commit(sortByMarketPrice(cards,filters.sort,card=>{
+        const {product,language} = displayedPrint(card,savedPrints?.[card.id]);
+        const price = priceEntry(byGame.get(card.game),card.id,product,language);
+        const metric = marketPriceMetric(price);
+        return metric ? price[metric] : null;
+      }));
+    });
+  };
   if (collectionRoute()) {
     if (!ownedView() || libraryLoading) { commit([]); $('#empty-state').hidden=true; return; }
     const list=activeList();
-    const draw=()=>commit(filterOwnedCards(list.favorites, cardsById, ownedFilters));
+    const draw=()=>drawResults(orderedFilterCards(filterOwnedCards(list.favorites,cardsById,ownedFilters),{game:ownedFilters.game,sort:filters.sort}));
     const missing=list.favorites.filter(id=>!cardsById.has(id)&&!unavailableOwnedCards.has(id));
     if (!missing.length) draw();
     else {
@@ -1586,26 +1685,26 @@ function renderCardResults() {
     }
     return;
   }
-  const fallback = () => { if (request === renderCardResults.version && state.view === view) commit(visibleCardResults(filterCards(catalog.cards,filters,favoriteIds()),filters.art)); };
+  const fallback = () => { if (request === renderCardResults.version && state.view === view) drawResults(visibleCardResults(filterCards(catalog.cards,filters,favoriteIds()),filters.art)); };
   if (typeof filterEngine !== 'undefined' && filterEngine) {
     $('#gallery').setAttribute('aria-busy','true');$('#gallery').inert=true;
-    filterEngine.search(filters,favoriteIds()).then(ids=>{if(ids)commit(ids.map(id=>cardsById.get(id)).filter(Boolean));}).catch(()=>{filterEngine?.close();filterEngine=null;fallback();});
+    filterEngine.search(filters,favoriteIds()).then(ids=>{if(ids)drawResults(ids.map(id=>cardsById.get(id)).filter(Boolean));}).catch(()=>{filterEngine?.close();filterEngine=null;fallback();});
   } else fallback();
 }
 function appendCardBatch(extend = true) {
   if (extend) visibleCount = Math.min(results.length,visibleCount + 100);
-  const artist = state.view === 'illustrator', batch = results.slice(0,visibleCount);
+  const byGame = state.view === 'illustrator' && state.artistGame === 'all' && numberSort(state.sort);
+  const list = state.view === 'favorites' && ownedView() ? activeList() : null;
+  const batch = results.slice(0,visibleCount);
   const items = batch.flatMap((card,index)=>{
-    const images = cardProductImages(card,cardDisplaySet(card,state.sets,catalog.sets).id);
-    const image = images.find(image=>image.language===card.imageLanguage) || images[0];
-    return [...(artist && (index===0 || batch[index-1].game!==card.game) ? [{key:`heading:${card.game}`,game:card.game}] : []),{key:`${card.id}:${image.image}:${state.view==='favorites'&&activeList().kind==='collection'?'collection':''}`,card}];
+    const {image,product}=displayedPrint(card,list?.prints?.[card.id]);
+    return [...(byGame && (index===0 || batch[index-1].game!==card.game) ? [{key:`heading:${card.game}`,game:card.game}] : []),{key:`${card.id}:${product}:${image.image}:${list?'collection':''}`,card}];
   });
   stopGalleryImages();
   reconcileChildren($('#gallery'),items,item=>markupNode(item.card ? tile(item.card) : `<h3 class="gallery-game-heading">${esc(gameName(item.game))}</h3>`));
   syncFavoriteButtons($('#gallery'));
-  for(const button of document.querySelectorAll('#gallery [data-owned]'))button.disabled=libraryLoading||!libraryStore?.scope?.uid;
-  if(state.view==='favorites'&&activeList().kind==='collection')for(const input of $('#gallery').querySelectorAll('[data-purchase-price]')){
-    const value=String(activeList().purchases?.[input.dataset.purchasePrice]??1);
+  if(list)for(const input of $('#gallery').querySelectorAll('[data-purchase-price]')){
+    const value=purchaseInputValue(list.purchases[input.dataset.purchasePrice]??1);
     if(document.activeElement!==input&&input.value!==value)input.value=value;
   }
   for(const image of [...$('#gallery').querySelectorAll('img')].slice(0,12)){image.loading='eager';image.fetchPriority='high';}
@@ -1673,22 +1772,33 @@ async function requestOwnedCards(ids) {
   for (const id of ids) if (!cardsById.has(id)) unavailableOwnedCards.add(id);
 }
 function ordinaryLists(){return collection.lists.filter(l=>l.kind!=='collection');}
+function personalCollection(){return collection.lists.find(l=>l.kind==='collection');}
 function activeList() {
-  if(ownedView())return collection.lists.find(l=>l.kind==='collection');
+  if(ownedView())return personalCollection();
   return ordinaryLists().find(list => list.id === activeListId) || ordinaryLists()[0];
 }
+let ownedIds = new Set();
+function syncLibraryIndexes() {
+  const ids = state.view === 'favorites' && !ownedView() ? activeList().favorites : ordinaryLists().flatMap(list=>list.favorites);
+  favoriteIndex = indexFavorites(catalog.cards,ids);
+  ownedIds = new Set(libraryStore?.scope?.uid ? personalCollection().favorites : []);
+}
+const isFavoriteCard = id => favoriteIds().has(id);
+const isOwnedCard = id => ownedIds.has(id);
 function memberLists(id) {
   return collection.lists.filter(list => list.favorites.some(value => value === id)).map(list => list.id);
 }
 async function renderOwnedSummary(){
-  const list=activeList(), panel=$('#owned-summary p'), generation=panel.generation=(panel.generation||0)+1;
-  const ids=list.favorites, euro=n=>new Intl.NumberFormat('it-IT',{style:'currency',currency:'EUR'}).format(n);
+  const list=activeList(), panel=$('#owned-summary'), generation=panel.generation=(panel.generation||0)+1;
+  const ids=list.favorites, euro=n=>new Intl.NumberFormat(globalThis.TCG_I18N?.locale || 'it-IT',{style:'currency',currency:'EUR'}).format(n);
   const spent=ids.reduce((sum,id)=>sum+(list.purchases[id]??1),0);
-  panel.textContent='Spesa '+euro(spent)+' · Valore attuale …';
+  $('#owned-spent').textContent=euro(spent);
+  $('#owned-value').textContent='…';
+  $('#owned-missing').hidden=true;
   const games=[...new Set(ids.map(id=>cardsById.get(id)?.game).filter(Boolean))];
   const guides=new Map(await Promise.all(games.map(async game=>[game,await pricesWithHistory(game).catch(()=>null)])));
   let value=0, missing=0;
-  const today=new Date().toISOString().slice(0,10), day=Date.parse(today);
+  const today=new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Rome'}), day=Date.parse(today);
   const guideDates=new Map([...guides].map(([game,guide])=>[game,{
     age:(day-Date.parse(guide?.createdAt?.slice(0,10)))/86400000,
     history:Object.entries(guide?.history||{}).filter(([date])=>{
@@ -1710,7 +1820,10 @@ async function renderOwnedSummary(){
     const amount=(guideAge===0 && entry?.low)||(lows.length?Math.min(...lows):0)||entry?.trend;
     if(amount>0)value+=amount;else missing++;
   }
-  if(panel.generation===generation)panel.textContent='Spesa '+euro(spent)+' · Valore attuale '+(missing && missing===ids.length?'N.D.':euro(value))+(missing?' · Prezzo non disponibile per '+missing+' carte':'');
+  if(panel.generation!==generation || !ownedView()) return;
+  $('#owned-value').textContent=missing && missing===ids.length?'N.D.':euro(value);
+  $('#owned-missing').textContent=missing===1?'Prezzo non disponibile per 1 carta':`Prezzo non disponibile per ${missing} carte`;
+  $('#owned-missing').hidden=!missing;
 }
 function renderFavoriteLists() {
   $('#owned-summary').hidden=!ownedView();
@@ -1725,6 +1838,7 @@ function renderFavoriteLists() {
   $('#favorite-list').value = activeListId;
   $('#default-favorite-list').value = collection.defaultListId || activeListId;
   $('#auto-save-list').checked = !!collection.defaultListId;
+  $('.favorite-preference').classList.toggle('has-auto-save',!!collection.defaultListId);
   for (const control of $$('#favorites-heading button, #favorites-heading input, #favorites-heading select')) control.disabled = libraryLoading;
   $('#delete-list').disabled = libraryLoading || ordinaryLists().length === 1 || activeList().kind==='collection';
   $('#rename-list').disabled = libraryLoading || activeList().kind==='collection';
@@ -1733,10 +1847,11 @@ function renderFavoriteLists() {
 function refreshFavorites(message, changedIds) {
   persist();
   if (!changedIds || state.view === 'favorites') render();
-  else favoriteIndex = indexFavorites(catalog.cards, ordinaryLists().flatMap(list => list.favorites));
+  else syncLibraryIndexes();
   const changed = changedIds && new Set(changedIds);
   const buttons = changed ? $$('[data-favorite]') : $('#card-dialog').open ? [$('.detail-favorite')] : [];
   syncFavoriteButtons(null, buttons, changed);
+  syncOwnedButtons(document,changed);
   if (storageAvailable && message) toast(message);
 }
 function syncFavoriteButtons(root, buttons = $$('[data-favorite]', root), changed) {
@@ -1744,11 +1859,21 @@ function syncFavoriteButtons(root, buttons = $$('[data-favorite]', root), change
     if (changed && !changed.has(button.dataset.favorite)) continue;
     const card = cardsById.get(button.dataset.favorite);
     if (!card) continue;
-    const on = favoriteIds().has(card.id);
+    const on = isFavoriteCard(card.id);
     const label = state.view === 'favorites' && !ownedView() && on ? `Rimuovi da ${activeList().name}` : on ? 'Gestisci liste' : 'Aggiungi ai preferiti';
     button.classList.toggle('is-favorite', on);
     button.setAttribute('aria-pressed', String(on));
     button.setAttribute('aria-label', `${label}: ${card.name} — ${card.code} — ${card.variantLabel}`);
+  }
+  if(root)syncOwnedButtons(root,changed);
+}
+function syncOwnedButtons(root,changed) {
+  for (const button of $$('[data-owned]',root)) {
+    if (changed && !changed.has(button.dataset.owned)) continue;
+    const owned = isOwnedCard(button.dataset.owned);
+    button.disabled=libraryLoading;
+    button.setAttribute('aria-pressed',String(owned));
+    button.setAttribute('aria-label',owned?'Rimuovi dalla collezione':'Aggiungi alla collezione');
   }
 }
 function renderFavoriteChoices(selected = memberLists(pendingFavoriteId)) {
@@ -1769,8 +1894,6 @@ function toggleFavorite(id) {
   const card = cardsById.get(id);
   $('#favorite-card-label').textContent = `${card.name} · ${cardPrintCode(card)}`;
   renderFavoriteChoices();
-  $('#purchase-price').value = collection.lists.find(l=>l.kind==='collection')?.purchases?.[id]??1;
-  syncPurchaseChoice();
   $('#favorite-dialog').showModal();
   $('#favorite-dialog').scrollTop = 0;
   $('#favorite-list-choices').scrollTop = 0;
@@ -1786,6 +1909,9 @@ function openListName(action) {
   $('#list-name').focus();
 }
 function openCard(id, mode = 'card', productSetId, preferredLanguage) {
+  const saved = ['card','step'].includes(mode) && state.view==='favorites' && ownedView() ? activeList().prints?.[id] : null;
+  productSetId ||= saved?.product;
+  preferredLanguage ||= saved?.language;
   let card = catalog.cards.find(card => card.id === id);
   if (!card) return;
   const selection={group:cardArtworkKey(card)};
@@ -1804,8 +1930,8 @@ function openCard(id, mode = 'card', productSetId, preferredLanguage) {
   const hadVariantFocus = !!document.activeElement.closest('.variant-list');
   const hadLanguageFocus = !!document.activeElement.closest('.language-switch');
   dialog.dataset.cardGame = card.game;
-  if (mode === 'card') {
-    filteredCardIds = results.map(card => card.id);
+  if (mode === 'card' || mode === 'scan') {
+    filteredCardIds = mode==='scan' ? [id] : results.map(card => card.id);
     filteredCardIndex = Math.max(0, filteredCardIds.indexOf(id));
   }
   dialog.classList.toggle('instant-version', mode === 'variant' || mode === 'language');
@@ -1884,12 +2010,42 @@ function setCardActionsOpen(actions, open) {
   actions.classList.toggle('expanded',open);
   actions.querySelector('[data-actions]').setAttribute('aria-expanded',String(open));
 }
+const collectionTooltip = $('#collection-tooltip');
+let collectionTooltipAnchor;
+function hideCollectionTooltip() {
+  if (!collectionTooltipAnchor) return;
+  collectionTooltipAnchor.removeAttribute('aria-describedby');
+  collectionTooltipAnchor=undefined;
+  collectionTooltip.hidePopover?.();
+  collectionTooltip.hidden=true;
+}
+function showCollectionTooltip(button) {
+  hideCollectionTooltip();
+  collectionTooltipAnchor=button;
+  button.setAttribute('aria-describedby',collectionTooltip.id);
+  collectionTooltip.hidden=false;
+  collectionTooltip.showPopover?.();
+  const rect=button.getBoundingClientRect(),width=collectionTooltip.offsetWidth,height=collectionTooltip.offsetHeight;
+  const left=Math.max(8,Math.min(innerWidth-width-8,rect.left+(rect.width-width)/2));
+  const top=rect.bottom+8+height<=innerHeight ? rect.bottom+8 : rect.top-height-8;
+  Object.assign(collectionTooltip.style,{left:`${left}px`,top:`${Math.max(8,top)}px`});
+}
+window.addEventListener('resize',hideCollectionTooltip);
+window.addEventListener('scroll',hideCollectionTooltip,true);
+document.addEventListener('keydown',event=>{
+  if(!collectionTooltipAnchor || event.key!=='Escape')return;
+  event.preventDefault();
+  event.stopImmediatePropagation();
+  hideCollectionTooltip();
+},true);
 document.addEventListener('click', event => {
   const clickedActions = event.target.closest('.card-actions');
   const actionButton = event.target.closest('[data-owned],[data-favorite]');
+  const guestOwned = actionButton?.hasAttribute('data-owned') && !libraryStore?.scope?.uid;
+  if (collectionTooltipAnchor && !collectionTooltipAnchor.contains(event.target)) hideCollectionTooltip();
   for(const actions of $$('.card-actions.expanded')) {
-    if(actions===clickedActions && actionButton) $('[data-actions]',actions).focus({preventScroll:true});
-    if(actions!==clickedActions || actionButton) setCardActionsOpen(actions,false);
+    if(actions===clickedActions && actionButton && !guestOwned) $('[data-actions]',actions).focus({preventScroll:true});
+    if(actions!==clickedActions || actionButton && !guestOwned) setCardActionsOpen(actions,false);
   }
   if (event.target.closest('[data-reload-catalog]')) { location.reload(); return; }
   const enlarge = event.target.closest('[data-enlarge-image]');
@@ -1928,6 +2084,10 @@ document.addEventListener('click', event => {
   const button = event.target.closest('button');
   if (!button) return;
   if (button.dataset.close) return document.getElementById(button.dataset.close).close();
+  if (button.closest('#list-options')) $('#list-options').open=false;
+  if (button.id==='mobile-cards') return navigate(mobileCardsView);
+  if (button.id==='mobile-lists') return navigate(libraryStore?.scope?.uid ? mobileListsView : 'favorites');
+  if (button.dataset.view === 'collection' && !libraryStore?.scope?.uid) return showCollectionTooltip(button);
   if (button.dataset.view) return navigate(button.dataset.view);
   if (button.dataset.game) {
     $('#game-picker').open = false;
@@ -1954,12 +2114,18 @@ document.addEventListener('click', event => {
     renderCardResults();
     return;
   }
-  if(button.dataset.removeOwned && ownedView() && !libraryLoading){const id=button.dataset.removeOwned;collection=assignFavoriteLists(collection,id,memberLists(id).filter(key=>key!==activeList().id));refreshFavorites('Collezione aggiornata',[id]);return;}
+  if(guestOwned)return showCollectionTooltip(button);
   if(button.dataset.owned && !libraryLoading && libraryStore?.scope?.uid){
-    const id=button.dataset.owned,list=collection.lists.find(l=>l.kind==='collection');
+    const id=button.dataset.owned,list=personalCollection();
+    if(isOwnedCard(id)) {
+      collection=assignFavoriteLists(collection,id,memberLists(id).filter(key=>key!==list.id));
+      refreshFavorites('Collezione aggiornata',[id]);
+      return;
+    }
     const dialog=$('#purchase-dialog');
     Object.assign(dialog.dataset,{card:id,product:button.dataset.product,language:button.dataset.language,owner:libraryStore.scope.uid});
-    $('#owned-amount').value=String(list.purchases[id]??1);
+    $('#owned-amount').value='1';
+    $('#owned-amount').dataset.validPrice='1';
     dialog.showModal();$('#owned-amount').select();
     return;
   }
@@ -2029,8 +2195,9 @@ bindSearchInput($('#search'), state, 'query', renderCardResults, {delay:160,acti
 bindSearchInput($('#owned-search'), ownedFilters, 'query', renderCardResults, {active:ownedView});
 $('#home-link').addEventListener('click', event => { event.preventDefault(); navigate('home'); });
 $('.skip-link').addEventListener('click', event => { event.preventDefault(); const target = state.view === 'home' ? $('#home-page') : $('#gallery'); target.focus({preventScroll:true}); target.scrollIntoView({block:'start'}); });
-for (const [id, key] of [['art-filter', 'art'], ['sort', 'sort'], ['card-size', 'size']]) {
+for (const [id, filterKey] of [['art-filter', 'art'], ['sort', 'sort'], ['card-size', 'size']]) {
   document.getElementById(id).addEventListener('change', event => {
+    const key = id === 'sort' ? currentSortKey() : filterKey;
     if (state[key] === event.target.value) return;
     state[key] = event.target.value;
     if (key === 'size') { $('#gallery').dataset.size = state.size; syncChoiceSelects(); return; }
@@ -2090,6 +2257,7 @@ $('#favorite-list').addEventListener('change', event => {
 $('#auto-save-list').addEventListener('change', event => {
   if (libraryLoading) return;
   collection.defaultListId = event.target.checked ? $('#default-favorite-list').value : null;
+  $('.favorite-preference').classList.toggle('has-auto-save',event.target.checked);
   persist();
 });
 $('#default-favorite-list').addEventListener('change', event => {
@@ -2100,10 +2268,11 @@ $('#owned-purchase-form').addEventListener('submit',event=>{
   event.preventDefault();
   const dialog=$('#purchase-dialog'),{card:id,product,language,owner}=dialog.dataset;
   if(libraryLoading||owner!==libraryStore?.scope?.uid)return;
-  const list=collection.lists.find(l=>l.kind==='collection');
-  collection=assignFavoriteLists(collection,id,[...memberLists(id),list.id],purchasePrice($('#owned-amount').value));
-  const owned=collection.lists.find(l=>l.kind==='collection');
-  owned.prints={...owned.prints,[id]:{product,language}};
+  let amount;
+  try { amount=parsePurchaseInput($('#owned-amount').value); } catch(error) { toast(error.message); return; }
+  const list=personalCollection();
+  collection=assignFavoriteLists(collection,id,[...memberLists(id),list.id],amount);
+  personalCollection().prints[id]={product,language};
   dialog.close();refreshFavorites('Collezione aggiornata',[id]);
 });
 $('#favorite-form').addEventListener('submit', event => {
@@ -2115,10 +2284,32 @@ $('#favorite-form').addEventListener('submit', event => {
   $('#favorite-dialog').close();
   refreshFavorites('Preferiti aggiornati', [pendingFavoriteId]);
 });
-function syncPurchaseChoice(){const personal=collection.lists.find(l=>l.kind==='collection');$('#purchase-price-row').hidden=!$$('#favorite-list-choices input:checked').some(input=>input.value===personal?.id);}
-$('#gallery').addEventListener('change',event=>{const input=event.target.closest('[data-purchase-price]');if(!input||activeList().kind!=='collection')return;try{activeList().purchases[input.dataset.purchasePrice]=purchasePrice(input.value);persist();renderOwnedSummary();}catch(error){input.value=activeList().purchases[input.dataset.purchasePrice]??1;toast(error.message);}});
+document.addEventListener('focusin',event=>{
+  const input=event.target.closest('#owned-amount,[data-purchase-price]');
+  if(input)input.dataset.validPrice=input.value;
+});
+document.addEventListener('input',event=>{
+  const input=event.target.closest('#owned-amount,[data-purchase-price]');
+  if(!input || event.isComposing)return;
+  if(/^\d{0,6}(?:,\d{0,2})?$/.test(input.value)) input.dataset.validPrice=input.value;
+  else input.value=input.dataset.validPrice || '';
+});
+$('#gallery').addEventListener('change',event=>{
+  const input=event.target.closest('[data-purchase-price]');
+  if(!input||!ownedView())return;
+  const list=activeList(),id=input.dataset.purchasePrice;
+  if(!Object.hasOwn(list.purchases,id))return;
+  try {
+    list.purchases[id]=parsePurchaseInput(input.value);
+    input.value=input.dataset.validPrice=purchaseInputValue(list.purchases[id]);
+    persist();
+    renderOwnedSummary();
+  } catch(error) {
+    input.value=input.dataset.validPrice=purchaseInputValue(list.purchases[id]);
+    toast(error.message);
+  }
+});
 $('#favorite-list-choices').addEventListener('change', () => {
-  syncPurchaseChoice();
   $('#favorite-form button[type="submit"]').disabled = !$('#favorite-list-choices input:checked');
 });
 $('#list-name-form').addEventListener('submit', event => {
@@ -2141,6 +2332,7 @@ $('#list-name-form').addEventListener('submit', event => {
   refreshFavorites(current ? 'Lista rinominata' : 'Lista creata');
 });
 $('#import-list').addEventListener('change', async event => {
+  $('#list-options').open=false;
   const file = event.target.files[0]; if (!file || !catalog || libraryLoading) return;
   const accountScope = libraryStore?.scope;
   const targetId = activeList().id;
@@ -2160,7 +2352,7 @@ $('#image-dialog').addEventListener('click', event => {
   event.currentTarget.close();
 });
 $$('dialog').forEach(dialog => {
-  dialog.addEventListener('click', event => { if (event.target === dialog) { const r = dialog.getBoundingClientRect(); if (event.clientX < r.left || event.clientX > r.right || event.clientY < r.top || event.clientY > r.bottom) dialog.close(); } });
+  dialog.addEventListener('click', event => { if (event.target === dialog && !dialog.hasAttribute('aria-busy')) { const r = dialog.getBoundingClientRect(); if (event.clientX < r.left || event.clientX > r.right || event.clientY < r.top || event.clientY > r.bottom) dialog.close(); } });
 });
 document.addEventListener('keydown', event => {
   if ($$('dialog[open]').some(dialog => dialog.id !== 'card-dialog')) return;
@@ -2179,6 +2371,7 @@ document.addEventListener('keydown', event => {
     if (mobileFiltersOpen) { setMobileFiltersOpen(false); $('#mobile-filter-toggle').focus({preventScroll:true}); return; }
     const openFilter = $('.multi-filter[open]');
     if (openFilter) { closeFilterPanels(); $('summary', openFilter).focus(); }
+    else if ($('#list-options').open) { $('#list-options').open=false; $('#list-options summary').focus({preventScroll:true}); }
     else if ($('#site-menu').open) { $('#site-menu').open = false; $('#site-menu summary').focus({preventScroll:true}); }
     else if ($('#game-picker').open) $('#game-picker').open = false;
   }
@@ -2196,15 +2389,32 @@ window.addEventListener('storage', event => {
 });
 window.addEventListener('tcg-account-changed', event => {
   pendingAccount = event.detail;
-  $('[data-view="collection"]').hidden=!pendingAccount.uid;
-  try { if(pendingAccount.uid)localStorage.setItem('tcg.header.signedIn','1');else localStorage.removeItem('tcg.header.signedIn'); } catch {}
+  hideCollectionTooltip();
   if (!libraryStore || libraryStore.scope?.uid === event.detail.uid) return;
   for (const id of ['purchase-dialog','favorite-dialog','list-name-dialog','clear-list-dialog','delete-list-dialog']) if ($('#'+id).open) $('#'+id).close();
   if(!event.detail.uid && location.hash.startsWith('#collezione/'))navigate('favorites');
   libraryStore.switchAccount(event.detail.uid,() => event.detail.connect(event.detail.uid));
 });
 window.addEventListener('online', () => libraryStore?.retry());
-window.addEventListener('hashchange', () => { if (location.hash !== '#gallery') readRoute(); });
+globalThis.TCG_SCAN_CATALOG = {
+  game:()=>state.game,
+  async load(game){
+    if(!await requestCatalog()) throw new Error('Catalogo non disponibile');
+    await requestCards([game],undefined,false);
+    return catalog.cards.filter(card=>card.game===game);
+  },
+  number:cardExportCode,
+  open:card=>openCard(card.id,'scan',card.productVersions?.[0]?.productId || card.setId,card.imageLanguage),
+};
+globalThis.TCG_PURGE_LIBRARY = (...args) => {
+  if(!libraryStore) throw new Error('Attendi la sincronizzazione delle liste e riprova.');
+  return libraryStore.deleteAccount(...args);
+};
+window.addEventListener('hashchange', () => {
+  if(location.hash==='#gallery')return;
+  if($('#scan-dialog').open)$('#scan-dialog').close();
+  readRoute();
+});
 function warmHomeImages() {
   if (!catalog || homeImagesStarted || document.hidden) return;
   homeImagesStarted = true;
@@ -2281,7 +2491,7 @@ function initialize() {
       onChange(value,{loading}) {
         const changed = JSON.stringify(collection) !== JSON.stringify(value) || libraryLoading !== loading;
         collection = validateLibrary(value); libraryLoading = loading;
-        if (routeReady && (changed || $('[data-view="collection"]').hidden===!!libraryStore?.scope?.uid)) { render(); if ($('#card-dialog').open) openCard(currentCardId,'refresh'); }
+        if (routeReady && changed) { render(); if ($('#card-dialog').open) openCard(currentCardId,'refresh'); }
       },
       onStatus(message) { $('#library-status').textContent = message; $('#library-status').hidden = !message; },
     });

@@ -6,6 +6,30 @@ import {createContext,Script,runInContext} from 'node:vm';
 import {parseHTML} from 'linkedom';
 
 const source=await readFile(new URL('../public/app.js',import.meta.url),'utf8');
+
+test('Firebase Auth usa l’origine Hosting e il redirect nella web app installata',async()=>{
+  const context=createContext({});
+  new Script(await readFile(new URL('../public/auth.js',import.meta.url),'utf8')).runInContext(context);
+  const environment=runInContext('googleAuthEnvironment',context);
+  const web={protocol:'https:',hostname:'tcg-art-atlas.web.app'};
+  assert.equal(environment(web,{matches:true},{}).domain,web.hostname);
+  assert.equal(environment(web,{matches:true},{}).redirect,true);
+  assert.equal(environment(web,{matches:false},{standalone:true}).redirect,true);
+  assert.equal(environment(web,{matches:false},{}).redirect,false);
+  assert.equal(environment({protocol:'https:',hostname:'elsewhere.invalid'},{matches:true},{}).redirect,false);
+});
+
+test('Scan usa codici e nomi per distinguere le stampe, conservando le alternative',async()=>{
+  const context=createContext({});
+  new Script(await readFile(new URL('../public/scan.js',import.meta.url),'utf8')).runInContext(context);
+  const {scanCodes,scanMatches}=runInContext('({scanCodes,scanMatches})',context);
+  assert.deepEqual(Array.from(scanCodes('Roronoa Zoro OP18 – 017','onepiece')),['OP18-17']);
+  assert.deepEqual(Array.from(scanCodes('S/R BR p-100m @','onepiece',true)),['P-100']);
+  assert.deepEqual(Array.from(scanCodes('p-:ooma @\np-r00m @','onepiece',true)),['P-100']);
+  const cards=[{name:'Charmander',number:'004/102'},{name:'Pikachu',number:'004/102'},{name:'Pikachu',number:'060/198'}];
+  assert.deepEqual(Array.from(scanMatches(cards,'Pikachu 004 / 102','pokemon',c=>c.number,true),c=>c.name),['Pikachu','Charmander','Pikachu']);
+  assert.equal(scanMatches(cards,'060/198','pokemon',c=>c.number,false)[0],cards[2]);
+});
 function fixture(){
   const context=createContext({Intl,URL});new Script(source).runInContext(context);
   const {document}=parseHTML('<html><body></body></html>');context.document=document;
@@ -31,6 +55,21 @@ test('I crediti condivisi hanno sezioni individuali e Pikachu Project riunisce g
   assert.equal(filter(cards,{game:'all',illustrator:'2009 Pikachu Project'}).length,2);
   assert.equal(credits(cards[1].illustrator)[0],'2009 Pikachu Project','Il credito della singola carta conserva l’anno');
   assert.equal(filter(cards,{game:'all',onlyFavorites:true},['shared','separate']).length,2,'Le liste includono entrambi i giochi');
+});
+
+test('In un catalogo misto il numero usa la data per Pokémon e i prezzi mancanti vanno in fondo',()=>{
+  const {context}=fixture();
+  const {options,ordered,byPrice}=runInContext('({options:catalogSortOptions,ordered:orderedFilterCards,byPrice:sortByMarketPrice})',context);
+  const recent={game:'pokemon',id:'pk-recent',releaseDate:'2024-01-01'},old={game:'pokemon',id:'pk-old',releaseDate:'2019-01-01'};
+  const one={game:'onepiece',id:'op-1',code:'OP01-001'},two={game:'onepiece',id:'op-2',code:'OP01-002'};
+  const cards=[two,recent,one,old],ids=cards=>Array.from(cards,card=>card.id);
+  assert.ok(!options('pokemon').some(([value])=>value==='index'));
+  assert.ok(options('pokemon').some(([value])=>value==='price'));
+  assert.deepEqual(ids(ordered(cards,{game:'all',sort:'index'})),[old.id,recent.id,one.id,two.id]);
+  assert.deepEqual(ids(ordered(cards,{game:'all',sort:'index-desc'})),[recent.id,old.id,two.id,one.id]);
+  const price=card=>({[one.id]:2,[recent.id]:17,[old.id]:4})[card.id];
+  assert.deepEqual(ids(byPrice(cards,'price',price)),[one.id,old.id,recent.id,two.id]);
+  assert.deepEqual(ids(byPrice(cards,'price-desc',price)),[recent.id,old.id,one.id,two.id]);
 });
 
 test('La pagina preferiti mostra entrambi i giochi e distingue una lista vuota',()=>{
@@ -321,6 +360,7 @@ test('I blocchi aggiungono 100 carte, conservano le precedenti e terminano senza
   const cards=Array.from({length:237},(_,i)=>({id:String(i),game:'onepiece',setId:'OP08',image:`${i}.webp`,imageLanguage:'en'}));
   Object.assign(context,api,{state:{view:'catalog',sets:[],size:'small'},catalog:{sets:[{game:'onepiece',id:'OP08'}]},results:cards,visibleCount:100,galleryObserver:undefined,IntersectionObserver:Observer,
     $:selector=>document.querySelector(selector),tile:card=>`<article class="card-tile" data-id="${card.id}"><img src="${card.image}"></article>`,stopGalleryImages:()=>{},loadVisibleImages:()=>()=>{},syncFavoriteButtons:()=>{},syncChoiceSelects:()=>{},syncBackToTop:()=>{},gameName:x=>x,esc:x=>x});
+  new Script(source.slice(source.indexOf('function displayedPrint('),source.indexOf('function tile('))).runInContext(context);
   new Script(source.slice(source.indexOf('function appendCardBatch('),source.indexOf("$('#gallery-more').addEventListener"))).runInContext(context);
   runInContext('appendCardBatch(false)',context);const first=document.querySelector('.card-tile'),image=first.querySelector('img');assert.equal(document.querySelectorAll('.card-tile').length,100);
   observers.at(-1).callback([{isIntersecting:true}]);assert.equal(document.querySelectorAll('.card-tile').length,200);assert.equal(document.querySelector('.card-tile'),first);assert.equal(first.querySelector('img'),image);

@@ -1,11 +1,22 @@
 const FIREBASE_CONFIG = {"apiKey":"AIzaSyD2YqsXlDdyWAt0R9zXWs8QHN1GTsVZRWA","authDomain":"tcg-art-atlas.firebaseapp.com","projectId":"tcg-art-atlas","appId":"1:1042950505907:web:2a6d337f35480b152ef7c6"};
 const FIREBASE_SDK = '13.4.0';
+const hostingDomains = ['tcg-art-atlas.web.app','tcg-art-atlas.firebaseapp.com'];
+
+function googleAuthEnvironment(location, media, navigator) {
+  const hosted = location.protocol === 'https:' && hostingDomains.includes(location.hostname);
+  return {domain: hosted ? location.hostname : FIREBASE_CONFIG.authDomain,
+    redirect: hosted && (media.matches || navigator.standalone === true)};
+}
 
 function authErrorMessage(error) {
   const messages = {
     'auth/popup-closed-by-user': '',
     'auth/cancelled-popup-request': '',
     'auth/popup-blocked': 'Consenti la finestra di accesso e riprova.',
+    'auth/missing-initial-state': 'La sessione di accesso non è stata ritrovata. Riapri il sito in Safari o Chrome e riprova.',
+    'auth/web-storage-unsupported': 'Il browser non consente di salvare la sessione. Riapri il sito in Safari o Chrome e riprova.',
+    'auth/user-mismatch': 'Seleziona lo stesso account Google già connesso.',
+    'auth/requires-recent-login': 'Conferma di nuovo la tua identità con Google.',
     'auth/network-request-failed': 'Connessione non disponibile. Riprova tra poco.',
     'auth/unauthorized-domain': 'Per accedere con Google usa la versione online del sito.',
     'auth/operation-not-supported-in-this-environment': 'Per accedere con Google usa la versione online del sito.',
@@ -20,15 +31,40 @@ async function loadGoogleAuth() {
     import(`${base}/firebase-app.js`),
     import(`${base}/firebase-auth.js`),
   ]);
-  const config = FIREBASE_CONFIG;
+  const environment = googleAuthEnvironment(location, matchMedia('(display-mode: standalone)'), navigator);
+  const config = {...FIREBASE_CONFIG,authDomain:environment.domain};
   const auth = sdk.getAuth(app.getApps()[0] || app.initializeApp(config));
   const provider = new sdk.GoogleAuthProvider();
   provider.setCustomParameters({prompt:'select_account'});
   let anonymousSignIn;
   return {
     observe: callback => sdk.onAuthStateChanged(auth, callback),
-    signIn: () => sdk.signInWithPopup(auth, provider),
+    redirectResult: () => sdk.getRedirectResult(auth),
+    signIn: () => environment.redirect ? sdk.signInWithRedirect(auth, provider) : sdk.signInWithPopup(auth, provider),
     signOut: () => sdk.signOut(auth),
+    async deleteAccount(purgeLibrary) {
+      const user=auth.currentUser;
+      if (!user || user.isAnonymous) throw new Error('Effettua il login per eliminare l’account.');
+      const {authTime}=await sdk.getIdTokenResult(user);
+      if (!(Date.now()-Date.parse(authTime)<4*60_000)) {
+        if (environment.redirect) {
+          await sdk.reauthenticateWithRedirect(user,provider);
+          return false;
+        }
+        await sdk.reauthenticateWithPopup(user,provider);
+      }
+      if (auth.currentUser?.uid!==user.uid) throw Object.assign(new Error('Account cambiato'),{code:'auth/user-mismatch'});
+      const store=await import(`${base}/firebase-firestore.js`);
+      const db=store.getFirestore(auth.app);
+      await purgeLibrary(user.uid,async () => {
+        const snapshot=await store.getDocsFromServer(store.collection(db,'users',user.uid,'favorites'));
+        if(snapshot.empty)return;
+        const batch=store.writeBatch(db);
+        for(const entry of snapshot.docs) batch.delete(entry.ref);
+        await batch.commit();
+      },() => sdk.deleteUser(user));
+      return true;
+    },
     async favorites(uid, validate) {
       const store = await import(`${base}/firebase-firestore.js`);
       return globalThis.TCG_LIBRARIES.firestoreLibraryAdapter(store,store.getFirestore(auth.app),uid,validate);
@@ -45,10 +81,13 @@ async function loadGoogleAuth() {
   };
 }
 
-function bindGoogleAccount({menu, login, logout, name, status, onUser = () => {}}, load = loadGoogleAuth) {
+function bindGoogleAccount({menu, login, logout, name, status, onUser = () => {}, purgeLibrary}, load = loadGoogleAuth) {
   let client, preparation;
   const document = logout.ownerDocument;
   const confirmation = document?.getElementById('logout-confirm');
+  const deleteButton=document?.getElementById('delete-account');
+  const deleteDialog=document?.getElementById('delete-account-dialog');
+  const deleteStatus=document?.getElementById('delete-account-status');
   const showConfirmation = open => {
     if (!confirmation) return;
     confirmation.hidden = !open;
@@ -74,11 +113,19 @@ function bindGoogleAccount({menu, login, logout, name, status, onUser = () => {}
         name.hidden = !user;
         login.hidden = !!user;
         logout.hidden = !user;
+        if(deleteButton) deleteButton.hidden=!user;
         if (!user) showConfirmation(false);
         onUser(user, uid => client.favorites(uid, globalThis.TCG_LIBRARIES.validate));
       });
       login.disabled = false;
       message('');
+      client.redirectResult?.().then(result=>{
+        if(result?.operationType==='reauthenticate' && deleteDialog) {
+          menu.open=false;
+          deleteStatus.textContent='';
+          deleteDialog.showModal();
+        }
+      }).catch(error=>{if(menu.offsetWidth)menu.open=true;message(authErrorMessage(error));});
     }).catch(error => {
       preparation = null;
       console.warn('Firebase Auth:', error.code || error.name, error.message);
@@ -127,6 +174,35 @@ function bindGoogleAccount({menu, login, logout, name, status, onUser = () => {}
     catch (error) { message(authErrorMessage(error)); }
     finally { logout.disabled = false; }
   });
+  deleteButton?.addEventListener('click',()=>{
+    menu.open=false;
+    deleteStatus.textContent='';
+    deleteDialog.showModal();
+  });
+  deleteDialog?.addEventListener('submit',async event=>{
+    event.preventDefault();
+    const form=event.target;
+    const controls=form.querySelectorAll('button');
+    if(!client || controls[0].disabled)return;
+    for(const control of controls)control.disabled=true;
+    deleteDialog.setAttribute('aria-busy','true');
+    deleteStatus.textContent='Eliminazione in corso…';
+    try {
+      if(await client.deleteAccount(purgeLibrary)){
+        deleteDialog.close();
+        if(menu.offsetWidth)menu.open=true;
+        message('Account eliminato.');
+      }
+    }catch(error){
+      deleteStatus.textContent=error.code ? authErrorMessage(error)||'Eliminazione annullata.' : error.message||'Eliminazione non riuscita. Riprova.';
+    }finally{
+      deleteDialog.removeAttribute('aria-busy');
+      for(const control of controls)control.disabled=false;
+    }
+  });
+  deleteDialog?.addEventListener('cancel',event=>{
+    if(deleteDialog.hasAttribute('aria-busy'))event.preventDefault();
+  });
   return {
     async submitObservation(entry) {
       await prepare();
@@ -138,5 +214,5 @@ function bindGoogleAccount({menu, login, logout, name, status, onUser = () => {}
 
 if (typeof document !== 'undefined') {
   const byId = id => document.getElementById(id);
-  globalThis.TCG_ACCOUNT=bindGoogleAccount({menu:byId('site-menu'),login:byId('google-login'),logout:byId('google-logout'),name:byId('account-name'),status:byId('auth-status'),onUser:(user,connect) => window.dispatchEvent(new CustomEvent('tcg-account-changed',{detail:{uid:user?.uid || null,connect}}))});
+  globalThis.TCG_ACCOUNT=bindGoogleAccount({menu:byId('site-menu'),login:byId('google-login'),logout:byId('google-logout'),name:byId('account-name'),status:byId('auth-status'),purgeLibrary:(...args)=>globalThis.TCG_PURGE_LIBRARY(...args),onUser:(user,connect) => window.dispatchEvent(new CustomEvent('tcg-account-changed',{detail:{uid:user?.uid || null,connect}}))});
 }

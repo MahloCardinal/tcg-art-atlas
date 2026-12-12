@@ -78,6 +78,10 @@ Serve Node >=20. Il sito statico non ha dipendenze da installare; per i test ese
 
 La destinazione è [tcg-art-atlas.web.app](https://tcg-art-atlas.web.app), progetto Firebase `tcg-art-atlas`. Il contenuto statico può essere aperto anche con `public/index.html`; account e osservazioni richiedono un’origine supportata da Firebase e connessione. Il server locale non scrive più note in un documento locale.
 
+Su entrambi i domini Hosting, `public/auth.js` usa il dominio della pagina come `authDomain`. Conserva autorizzati in Firebase Authentication i due domini e nel client OAuth Google i relativi URL `/__/auth/handler`. Nella web app installata il login usa il redirect. Nel browser normale usa il popup. Dopo un deploy, verifica il ritorno dal login su un iPhone con l’app aperta dalla schermata Home.
+
+Scan è in `public/scan.js`. Carica su richiesta Tesseract WASM 0.11.0 e il modello `eng` di tessdata_fast 4.1.0, entrambi serviti da `public/scan/` con licenze incluse. Le foto restano nel browser. La lettura usa i caratteri latini per i nomi e i codici di entrambi i giochi, e riconosce le stampe attraverso il catalogo locale.
+
 Gli strumenti amministrativi possono usare una Firebase CLI temporanea impostando `TCG_FIREBASE_TOOLS_MODULE` al percorso del modulo `firebase-tools`, in alternativa all’installazione globale. Non salvare la sessione o i dati personali delle osservazioni nel repository.
 
 Un normale `git push origin main` attiva `.github/workflows/firebase.yml` se cambia il sito, la configurazione Hosting o i suoi strumenti. Il runner esegue un checkout parziale, senza scaricare `public/cards/`; legge l'albero Git e il manifesto della release Firebase. Recupera i byte delle sole immagini aggiunte o modificate; le immagini invariate conservano gli hash già presenti su Firebase, mentre quelle eliminate non entrano nella nuova versione. Le rinomine vengono gestite come rimozione e aggiunta. Non dipende da una cache GitHub contenente tutte le immagini.
