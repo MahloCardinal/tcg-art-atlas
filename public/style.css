@@ -81,7 +81,7 @@ h1 a { gap: 8px; color: inherit; text-decoration: none; }
 .game-options button { display: flex; align-items: center; justify-content: center; }
 .game-options button { border: 0; width: 100%; min-height: 62px; border-radius: 7px; }
 .game-options button:hover { background: #ffffff08; }
-.game-options button[aria-pressed=true] { background: var(--accent-soft); box-shadow: inset 2px 0 var(--accent); }
+.game-options button[aria-pressed=true] { background: color-mix(in srgb, var(--accent) 16%, transparent); }
 #reset-filters svg, .view-tabs svg { width: 16px; height: 16px; }
 .picker-chevron svg { transition: transform .22s var(--ease-out); }
 .game-options { animation: menu-reveal .2s var(--ease-out); }
