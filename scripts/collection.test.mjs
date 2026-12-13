@@ -25,7 +25,7 @@ test('La stessa carta conserva prezzi e associazioni indipendenti in due Collezi
   const a=api(),library=a.emptyLibrary();
   library.lists.unshift({id:'japan',name:'Giappone',kind:'collection',favorites:[],notes:{},purchases:{},prints:{}});
   library.defaultCollectionId='japan';
-  library.preferences={game:'onepiece',language:'it',savedAt:5};
+  library.preferences={game:'onepiece',language:'fr',savedAt:5};
   const first=a.assignFavoriteLists(library,'card',['collection'],2.5,'collection');
   const second=a.assignFavoriteLists(first,'card',['collection','japan'],4.1,'japan');
   const saved=a.validateLibrary(second);
@@ -33,6 +33,7 @@ test('La stessa carta conserva prezzi e associazioni indipendenti in due Collezi
   assert.equal(saved.lists.find(list=>list.id==='japan').purchases.card,4.1);
   assert.equal(saved.defaultCollectionId,'japan');
   assert.equal(saved.preferences.game,'onepiece');
+  assert.equal(saved.preferences.language,'fr');
   const removed=a.assignFavoriteLists(saved,'card',['collection']);
   assert.equal(removed.lists.find(list=>list.id==='japan').purchases.card,undefined);
   assert.equal(removed.lists.find(list=>list.id==='collection').purchases.card,2.5);
@@ -56,6 +57,10 @@ assert.equal(merge(base,local,base).preferences.game,'onepiece');
 test('Il prezzo digitato accetta punto e virgola, fino a 999999,99',()=>{
   const a=api();
   assert.equal(a.parsePurchaseInput('0'),0);
+  assert.equal(a.parsePurchaseInput('',{optional:true}),0);
+  assert.throws(()=>a.parsePurchaseInput(',',{optional:true}));
+  const saved=a.saveFavoriteSelection(a.emptyLibrary(),'free',['collection'],a.parsePurchaseInput('',{optional:true}));
+  assert.equal(a.validateLibrary(saved).lists.find(l=>l.kind==='collection').purchases.free,0);
   assert.equal(a.parsePurchaseInput('1,5'),1.5);
   assert.equal(a.parsePurchaseInput('999999,99'),999999.99);
   assert.equal(a.parsePurchaseInput('1.20'),1.2);

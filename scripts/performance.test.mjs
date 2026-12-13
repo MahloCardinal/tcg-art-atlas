@@ -88,6 +88,7 @@ test('Il worker reale conserva artwork, lingue, ordini e filtri e scarta le rice
     const names=new Map([...catalog.sets,...catalog.products].map(p=>[p.game+':'+p.id,p.name]));engine.setCards(catalog.cards,catalog.illustratorAliases,names);
     const filters=[...['recent','oldest','name','name-desc'].map(sort=>({game:'pokemon',sort,art:'all'})),{game:'onepiece',sets:['onepiece:OP18'],sort:'index',art:'standard'},{game:'onepiece',sort:'index-desc',art:'alternative'},
       {game:'pokemon',query:'pikachu',traits:['Lightning']},{game:'all',illustrator:'Pikachu Project'},{game:'all',illustrator:'Akira Egawa',searchExpansions:true,query:'op18',expansionNames:names},
+      {game:'onepiece',sets:['onepiece:PRB01','onepiece:OP18'],sort:'name',art:'all'},
       {game:'onepiece',rarities:['SP CARD'],art:'standard'},{game:'all',art:'all',onlyFavorites:true}];
     const favorites=[catalog.cards.find(c=>c.game==='pokemon').id,catalog.cards.find(c=>c.game==='onepiece').id];
     for(const filter of filters)assert.deepEqual(await engine.search(filter,favorites),Array.from(visibleCardResults(filterCards(catalog.cards,filter,favorites),filter.art),c=>c.id),JSON.stringify(filter));

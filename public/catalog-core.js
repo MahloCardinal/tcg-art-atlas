@@ -108,6 +108,23 @@ function cardFilterData(card) {
   }
   return data;
 }
+// Preserve the first appearance of each artwork in the requested sort order.
+// DON!! share a code, so only group their finishes within the issuing product.
+function withDonLast(cards) {
+  const first=cards.findIndex(card=>card.game==='onepiece' && card.category==='DON!!');
+  if (first<0) return cards;
+  const playable=cards.slice(0,first), groups=new Map();
+  for (let i=first;i<cards.length;i++) {
+    const card=cards[i];
+    if (card.game!=='onepiece' || card.category!=='DON!!') { playable.push(card); continue; }
+    const product=card.productVersions?.[0]?.productId || card.productId || card.setId;
+    const key=JSON.stringify([card.setId,product,cardArtworkKey(card)]);
+    if (!groups.has(key)) groups.set(key,[]);
+    groups.get(key).push(card);
+  }
+  for (const group of groups.values()) playable.push(...group);
+  return playable;
+}
 function orderedFilterCards(cards, filters) {
   let cache = catalogFilterCache.get(cards);
   if (!cache) { cache = new Map(); catalogFilterCache.set(cards,cache); }
@@ -119,20 +136,18 @@ function orderedFilterCards(cards, filters) {
   if (filters.sort === 'name') result.sort((a, b) => a.name.localeCompare(b.name, 'it') || a.id.localeCompare(b.id));
   if (filters.sort === 'recent') result.sort((a, b) => (b.releaseDate || '').localeCompare(a.releaseDate || ''));
   if (filters.sort === 'oldest') result.sort((a, b) => (a.releaseDate || '').localeCompare(b.releaseDate || ''));
-  // Keep resource cards after playable cards, regardless of the selected sort.
-  result.sort((a, b) => Number(a.game === 'onepiece' && a.category === 'DON!!') - Number(b.game === 'onepiece' && b.category === 'DON!!'));
   if(filters.game==='onepiece'){
     const groups=new Map();
     for(const card of result){
-      const id=JSON.stringify([card.productId||card.setId,card.code,card.category==='DON!!'?card.id:'']);
+      const id=JSON.stringify([card.productId||card.setId,card.code]);
       if(!groups.has(id))groups.set(id,[]);
       groups.get(id).push(card);
     }
-    cache.set(key,Array.from(groups.values()).flat());
-    return cache.get(key);
+    cache.set(key,withDonLast(Array.from(groups.values()).flat()));
+  } else {
+    cache.set(key,filters.game==='all' ? withDonLast(result) : result);
   }
-  cache.set(key,result);
-  return result;
+  return cache.get(key);
 }
 function filterCards(cards, filters, favorites = []) {
   const query = activeSearchQuery(filters.query).split(' ').filter(Boolean);
@@ -140,7 +155,8 @@ function filterCards(cards, filters, favorites = []) {
   const selectedRarities = (filters.rarities ?? filters.rarity)?.map?.(value=>canonicalRarity(value,filters.game)) || canonicalRarity(filters.rarities ?? filters.rarity,filters.game);
   const selectedSets = filters.sets ?? filters.set;
   const artist = filters.illustrator && illustratorKey(illustratorSectionName(filters.illustrator));
-  const includeDon = filters.onlyFavorites || filters.illustrator || [].concat(filters.categories || []).includes('DON!!');
+  const hasSet = Array.isArray(selectedSets) ? selectedSets.length>0 : !!selectedSets && selectedSets!=='all';
+  const includeDon = hasSet || filters.onlyFavorites || filters.illustrator || [].concat(filters.categories || []).includes('DON!!');
   // Standard artwork is determined across products, before applying set filters.
   const standardCodes = filters.game !== 'pokemon' && filters.art === 'standard' ? new Set(cards.filter(card=>card.game === 'onepiece' && !card.isAlternative && matchesAny(selectedRarities,cardFilterData(card).rarities) && (card.category !== 'DON!!' || matchesAny(selectedSets,cardFilterData(card).sets))).map(cardArtworkKey)) : null;
   return orderedFilterCards(cards,filters).filter(card => {
@@ -419,7 +435,7 @@ function createCatalogLoader(metadata, loadFile, transform = card => card) {
 }
 function filterCardProjection(card) {
   const result = {};
-  for (const key of ['id','game','name','code','codes','number','numbers','printedNumber','illustrator','category','rarity','rarities','types','colors','isAlternative','artworkGroup','image','imageLanguage','releaseDate','setId','setIds']) if (Object.hasOwn(card,key)) result[key]=card[key];
+  for (const key of ['id','game','name','code','codes','number','numbers','printedNumber','illustrator','category','rarity','rarities','types','colors','isAlternative','artworkGroup','image','imageLanguage','releaseDate','productId','setId','setIds']) if (Object.hasOwn(card,key)) result[key]=card[key];
   if (card.imageVersions) result.imageVersions=card.imageVersions.map(({image,language})=>({image,language}));
   if (card.productVersions) result.productVersions=card.productVersions.map(({productId,setId,translationGroup})=>({productId,setId,translationGroup}));
   return result;

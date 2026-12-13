@@ -11,7 +11,8 @@ function purchasePrice(value=1){
   if(!Number.isFinite(amount)||amount<0||amount>1000000)throw Error('Prezzo di acquisto non valido.');
   return Math.min(MAX_PURCHASE_PRICE,Math.round(amount*100)/100);
 }
-function parsePurchaseInput(value) {
+function parsePurchaseInput(value, {optional=false}={}) {
+  if (optional && value==='') return 0;
   if (!/^\d{1,6}(?:[.,]\d{0,2})?$/.test(value)) throw Error('Prezzo di acquisto non valido.');
   return Number(value.replace(',','.'));
 }
@@ -101,7 +102,7 @@ function validateLibrary(value) {
   return { schemaVersion:2,listOrder:'newest-first',lists,
     defaultListId:lists.some(l=>l.kind!=='collection' && l.id===value.defaultListId) ? value.defaultListId : null,
     defaultCollectionId:lists.some(l=>l.kind==='collection' && l.id===value.defaultCollectionId) ? value.defaultCollectionId : null,
-    ...(['pokemon','onepiece'].includes(preferences?.game) && ['it','en'].includes(preferences?.language) ? {preferences:{game:preferences.game,language:preferences.language,savedAt:Number.isSafeInteger(preferences.savedAt) ? preferences.savedAt : 0}} : {})
+    ...(['pokemon','onepiece'].includes(preferences?.game) && ['it','en','fr'].includes(preferences?.language) ? {preferences:{game:preferences.game,language:preferences.language,savedAt:Number.isSafeInteger(preferences.savedAt) ? preferences.savedAt : 0}} : {})
   };
 }
 function importListContent(library, listId, value, cards = []) {
@@ -157,7 +158,7 @@ function loadCollection(storage) {
 
 function filterOwnedCards(ids,cards,filters) {
   const query=activeSearchQuery(filters.query).split(' ').filter(Boolean);
-  return ids.map(id=>cards.get(id)).filter(card=>card && (filters.game==='all'||card.game===filters.game) &&
+  return ids.map(id=>cards.get(id)).filter(card=>card &&
     (!query.length || query.every(word=>cardFilterData(card).text.includes(word))));
 }
 

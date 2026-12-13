@@ -9,6 +9,54 @@ function fixture(){
   const saved=new Map(),context=createContext({document,CustomEvent:window.CustomEvent,localStorage:{getItem:key=>saved.get(key),setItem:(key,value)=>saved.set(key,value)}});
   new Script(messages).runInContext(context);new Script(engine).runInContext(context);return{document,api:context.TCG_I18N,saved};
 }
+test('Il francese ha le stesse chiavi e gli stessi segnaposto della navigazione inglese',()=>{
+  const context=createContext({});
+  new Script(messages).runInContext(context);
+  const {en,fr}=context.TCG_TRANSLATIONS;
+  assert.deepEqual(Object.keys(fr).sort(),Object.keys(en).sort());
+  const tokens=text=>(text.match(/\{\w+\}/g)||[]).sort();
+  for(const [key,value] of Object.entries(fr)){
+    assert.ok(value.trim(),key);
+    assert.deepEqual(tokens(value),tokens(key),key);
+  }
+});
+test('La lingua salvata si applica al menu e allo Scan senza modificare le lingue delle carte',async()=>{
+  const html=await readFile(new URL('../public/index.html',import.meta.url),'utf8');
+  const {document,window}=parseHTML(html);
+  const saved=new Map([['tcg-art-atlas.ui-language','fr']]);
+  const context=createContext({document,CustomEvent:window.CustomEvent,localStorage:{getItem:k=>saved.get(k),setItem:(k,v)=>saved.set(k,v)}});
+  new Script(messages).runInContext(context);
+  new Script(engine).runInContext(context);
+  const api=context.TCG_I18N;
+  assert.equal(api.locale,'fr-FR');
+  assert.equal(document.querySelector('[data-ui-language=fr]').getAttribute('aria-pressed'),'true');
+  assert.equal(document.querySelector('[data-expansion-language=fr]'),null);
+  assert.equal(document.querySelector('[data-owned-game]'),null);
+  assert.equal(document.querySelector('#scan-manual'),null);
+  const dialog=document.querySelector('#scan-dialog');
+  dialog.showModal=()=>{dialog.open=true;};
+  context.TCG_SCAN_CATALOG={game:()=>'onepiece'};
+  new Script(await readFile(new URL('../public/scan.js',import.meta.url),'utf8')).runInContext(context);
+  document.querySelector('[data-open-scan]').click();
+  assert.ok(dialog.open);
+  assert.equal(document.querySelector('#scan-title').textContent,'Scanner une carte One Piece');
+  assert.equal(api.t('2 illustratori'),'2 illustrateurs');
+  assert.equal(api.t('Luffy inserito in Erba'),'Luffy ajouté à Erba');
+  const fragment=document.createElement('div');
+  fragment.innerHTML='<textarea placeholder="Osservazioni">Catalogo</textarea><span class="card-name">Fuoco</span><div class="choice-select" data-select="purchase-list"><button>Erba</button></div><p>Extensions spéciales</p>';
+  document.body.append(fragment);
+  api.apply(fragment);
+  assert.equal(fragment.querySelector('textarea').placeholder,'Remarques');
+  assert.equal(fragment.querySelector('textarea').textContent,'Catalogo');
+  assert.equal(fragment.querySelector('button').textContent,'Erba');
+  assert.equal(fragment.querySelector('span').textContent,'Fuoco');
+  api.setLanguage('en');
+  assert.equal(fragment.querySelector('p').textContent,'Special expansions');
+  api.setLanguage('it');
+  assert.equal(document.querySelector('#scan-title').textContent,'Scansiona una carta One Piece');
+  assert.equal(fragment.querySelector('p').textContent,'Espansioni speciali');
+  assert.equal(saved.get('tcg-art-atlas.ui-language'),'it');
+});
 test('La lingua aggiorna testi, attributi e messaggi dinamici senza cambiare carte o liste personali',()=>{
   const {document,api,saved}=fixture(),button=document.querySelector('#label');
   api.setLanguage('en');

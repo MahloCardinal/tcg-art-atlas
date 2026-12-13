@@ -182,10 +182,6 @@ select { width: 100%; appearance: none; background-image: url("data:image/svg+xm
 .illustrator-pill strong { color: var(--text); font-weight: 550; font-variant-numeric: tabular-nums; }
 .illustrator-heading { margin: 4px 0 22px; padding-bottom: 18px; border-bottom: 1px solid var(--line); }
 .illustrator-heading h2 { font-size: 28px; letter-spacing: -.5px; margin-bottom: 18px; }
-.illustrator-games { display: flex; flex-wrap: wrap; width: fit-content; gap: 4px; padding: 5px; border: 1px solid var(--line); background: var(--surface); }
-.illustrator-games button { border-color: transparent; background: 0 0; min-height: 38px; }
-.illustrator-games button.active { background: #d59aa919; color: var(--accent); border-color: #d59aa935; box-shadow: inset 0 1px 0#d59aa90d; }
-.illustrator-games span { padding: 2px 6px; border-radius: 10px; background: #ffffff08; font-variant-numeric: tabular-nums; }
 .catalog-tools { display: flex; align-items: center; justify-content: flex-end; gap: 14px; flex-wrap: wrap; margin-left: auto; }
 .page-controls { display: flex; align-items: center; gap: 8px; white-space: nowrap; }
 .page-controls>span { font-size: 14px; color: #d1d6e2; min-width: 48px; text-align: center; font-variant-numeric: tabular-nums; }

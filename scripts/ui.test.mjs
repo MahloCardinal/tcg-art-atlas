@@ -24,11 +24,11 @@ test('Scan usa codici e nomi per distinguere le stampe, conservando le alternati
   new Script(await readFile(new URL('../public/scan.js',import.meta.url),'utf8')).runInContext(context);
   const {scanCodes,scanMatches}=runInContext('({scanCodes,scanMatches})',context);
   assert.deepEqual(Array.from(scanCodes('Roronoa Zoro OP18 – 017','onepiece')),['OP18-17']);
-  assert.deepEqual(Array.from(scanCodes('S/R BR p-100m @','onepiece',true)),['P-100']);
-  assert.deepEqual(Array.from(scanCodes('p-:ooma @\np-r00m @','onepiece',true)),['P-100']);
+  assert.deepEqual(Array.from(scanCodes('S/R BR p-100m @','onepiece')),['P-100']);
+  assert.deepEqual(Array.from(scanCodes('p-:ooma @\np-r00m @','onepiece')),['P-100']);
   const cards=[{name:'Charmander',number:'004/102'},{name:'Pikachu',number:'004/102'},{name:'Pikachu',number:'060/198'}];
-  assert.deepEqual(Array.from(scanMatches(cards,'Pikachu 004 / 102','pokemon',c=>c.number,true),c=>c.name),['Pikachu','Charmander','Pikachu']);
-  assert.equal(scanMatches(cards,'060/198','pokemon',c=>c.number,false)[0],cards[2]);
+  assert.deepEqual(Array.from(scanMatches(cards,'Pikachu 004 / 102','pokemon',c=>c.number),c=>c.name),['Pikachu','Charmander','Pikachu']);
+  assert.equal(scanMatches(cards,'060/198','pokemon',c=>c.number)[0],cards[2]);
 });
 function fixture(){
   const context=createContext({Intl,URL});new Script(source).runInContext(context);
@@ -217,6 +217,38 @@ test('Gli artwork DON!! restano separati anche nel catalogo standard e nei filtr
   assert.ok(api.visibleCardResults(api.filterCards(cards,{game:'onepiece',art:'standard',categories:['DON!!'],sets:['onepiece:P']}),'standard').some(card=>card.id==='op-TCG482236'),'La finitura oro resta raggiungibile quando si filtra la sua provenienza');
 });
 
+test('Le espansioni terminano con i DON!! e affiancano i bordi dello stesso prodotto',async()=>{
+  const {context}=fixture(),catalog=await loadCatalog();
+  const {filterCards,visibleCardResults,withDonLast}=runInContext('({filterCards,visibleCardResults,withDonLast})',context);
+  const cards=catalog.cards.filter(c=>c.game==='onepiece');
+  const isDon=c=>c.category==='DON!!', dons=cards.filter(isDon);
+  const filters={game:'onepiece',art:'all',categories:[]};
+  for (const setId of new Set(dons.map(c=>c.setId))) {
+    const selected={...filters,sets:['onepiece:'+setId]};
+    const expected=dons.filter(c=>c.setId===setId);
+    for (const sort of ['recent','index-desc','name']) {
+      const results=visibleCardResults(filterCards(cards,{...selected,sort}),'all');
+      const tail=results.slice(results.findIndex(isDon));
+      assert.ok(tail.length && tail.every(c=>isDon(c) && c.setId===setId),setId);
+      assert.deepEqual(new Set(tail.map(c=>c.image)),new Set(expected.map(c=>c.image)),setId);
+      const seen=new Set();
+      for (const [i,card] of tail.entries()) {
+        if (seen.has(card.artworkGroup)) assert.equal(tail[i-1].artworkGroup,card.artworkGroup);
+        seen.add(card.artworkGroup);
+      }
+    }
+  }
+  const op18={...filters,sets:['onepiece:OP18']};
+  assert.equal(filterCards(cards,op18).filter(isDon).length,2);
+  assert.equal(filterCards(cards,{...op18,categories:['LEADER']}).filter(isDon).length,0);
+  assert.equal(filterCards(cards,{...op18,traits:['Red']}).filter(isDon).length,0);
+  assert.equal(filterCards(cards,{...op18,rarities:['R']}).filter(isDon).length,0);
+  const [plain,gold]=dons.filter(c=>c.setId==='OP18');
+  const different={...plain,setId:'OP17',productVersions:[{productId:'OP17'}]};
+  const normal=cards.find(c=>!isDon(c));
+  assert.deepEqual([...withDonLast([plain,different,normal,gold])],[normal,plain,gold,different]);
+});
+
 test('Ivankov riunisce le traduzioni senza confondere full art, cornici e ristampe',async()=>{
   const {context}=fixture(),catalog=await loadCatalog(),api=runInContext('({cardPopupVersions,selectPopupVersion,visibleCardResults})',context),cards=catalog.cards.filter(c=>c.game==='onepiece'&&c.code==='OP06-003');
   const versions=api.cardPopupVersions(cards,cards[0],catalog.sets,catalog.products);
@@ -329,6 +361,43 @@ test('La prima apertura di ogni filtro posiziona solo il menu e conserva tutte l
   assert.equal(visible,true);
   filter.open=false;filter.dispatchEvent(new document.defaultView.Event('toggle'));
   assert.equal(visible,false);
+});
+
+test('Il dialogo di acquisto consente di salvare senza spesa e usa un menu della larghezza del pulsante',async()=>{
+  const {context,document}=fixture();
+  const html=await readFile(new URL('../public/index.html',import.meta.url),'utf8');
+  document.body.innerHTML='<header class="app-header"></header>'+html.match(/<dialog id="purchase-dialog"[\s\S]*?<\/dialog>/)[0];
+  const $=s=>document.querySelector(s),select=$('#purchase-list'),input=$('#owned-amount'),form=$('#owned-purchase-form');
+  const list={id:'test',name:'Test',favorites:[]};
+  select.innerHTML='<option value="test" selected>Test</option>';
+  assert.equal(input.hasAttribute('required'),false);
+  const dialog=$('#purchase-dialog');
+  Object.assign(dialog.dataset,{owner:'user',card:'free',language:'en',product:'OP18'});
+  dialog.close=()=>{};
+  let saved;
+  Object.assign(context,{$,personalLists:()=>[list],memberLists:()=>[],libraryLoading:false,libraryStore:{scope:{uid:'user'}},
+    saveCardMemberships:(id,previous,next,purchase)=>{saved=purchase;},innerHeight:780,mobileFilterMedia:{matches:false},closeFilterPanels(){}});
+  const section=(start,end)=>source.slice(source.indexOf(start),source.indexOf(end,source.indexOf(start)));
+  new Script(section('function syncPurchaseDialog()', 'function openPurchaseDialog(')+
+    section("$('#purchase-list').addEventListener","$('#favorite-form').addEventListener")+
+    section('function openChoicePanel(choice)', 'for (const id of')).runInContext(context);
+  context.syncPurchaseDialog();
+  assert.equal($('#owned-save').disabled,false);
+  form.dispatchEvent(new document.defaultView.Event('submit'));
+  assert.equal(saved.amount,0);
+  assert.equal(saved.listId,'test');
+  input.value='1,001';context.syncPurchaseDialog();
+  assert.equal($('#owned-save').disabled,true);
+  const root=$('#purchase-list-field'),trigger=document.createElement('button'),options=document.createElement('div');
+  root.append(trigger,options);
+  trigger.getBoundingClientRect=()=>({left:35,width:281.5,top:282,bottom:318});
+  options.showPopover=()=>{};
+  for(const mobile of [false,true]){
+    context.mobileFilterMedia.matches=mobile;
+    context.openChoicePanel({root,trigger,options});
+    assert.equal(options.style.width,'281.5px');
+    assert.equal(options.style.left,'35px');
+  }
 });
 
 test('La collezione conserva il prezzo nei centesimi e mantiene le modifiche in corso',()=>{
