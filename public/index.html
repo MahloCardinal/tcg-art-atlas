@@ -30,6 +30,10 @@
   <script defer src="./i18n.js"></script>
   <script defer src="./review-notes.js"></script>
   <script defer src="./library.js"></script>
+  <script defer src="./catalog-core.js"></script>
+  <script defer src="./lists.js"></script>
+  <script defer src="./prices.js"></script>
+  <script defer src="./card-detail.js"></script>
   <script defer src="./app.js"></script>
   <script defer src="./auth.js"></script>
   <script defer src="./scan.js"></script>
@@ -47,7 +51,7 @@
         <button data-view="favorites"><span data-icon="heart"></span><span class="tab-label"><span>Preferiti</span><span class="tab-label-reserve" aria-hidden="true">Preferiti</span></span></button><button data-view="collection"><span data-icon="collection"></span><span class="tab-label"><span>Collezione</span><span class="tab-label-reserve" aria-hidden="true">Collezione</span></span></button>
       </nav>
     <section class="account-menu" aria-label="Account"><div class="account-identity"><p id="account-name" hidden></p><div class="logout-control"><button id="google-logout" class="secondary-button" type="button" aria-controls="logout-confirm" aria-expanded="false" hidden>Logout</button><div id="logout-confirm" class="logout-confirm" role="group" aria-labelledby="logout-prompt" hidden><p id="logout-prompt">Vuoi davvero effettuare il logout?</p><div class="logout-confirm-actions"><button id="logout-yes" type="button" class="primary-button">Sì</button><button id="logout-no" type="button" class="secondary-button">No</button></div></div></div></div><button id="google-login" class="secondary-button"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4285F4" d="M21.6 12.2c0-.7-.1-1.4-.2-2.1H12v4h5.4a4.6 4.6 0 0 1-2 3v2.5h3.2c1.9-1.8 3-4.3 3-7.4Z"/><path fill="#34A853" d="M12 22c2.7 0 5-.9 6.6-2.4l-3.2-2.5c-.9.6-2 1-3.4 1-2.6 0-4.8-1.8-5.6-4.2H3.1v2.6A10 10 0 0 0 12 22Z"/><path fill="#FBBC05" d="M6.4 13.9a6 6 0 0 1 0-3.8V7.5H3.1a10 10 0 0 0 0 9l3.3-2.6Z"/><path fill="#EA4335" d="M12 5.9c1.5 0 2.8.5 3.8 1.5l2.9-2.9A9.6 9.6 0 0 0 12 2a10 10 0 0 0-8.9 5.5l3.3 2.6A5.9 5.9 0 0 1 12 5.9Z"/></svg><span>Accedi con Google</span></button><p id="auth-status" role="status" hidden></p></section>
-    <details id="site-language" class="locale-picker"><summary aria-label="Lingua del sito"><span class="locale-current" aria-hidden="true"><svg viewBox="0 0 60 40" aria-hidden="true"><path fill="#fff" d="M0 0h60v40H0z"/><path fill="#009246" d="M0 0h20v40H0z"/><path fill="#ce2b37" d="M40 0h20v40H40z"/></svg></span><svg class="locale-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m7 9 5 5 5-5"/></svg></summary><div class="locale-switch" role="group" aria-label="Lingua del sito"><button type="button" data-ui-language="it" title="Italiano" aria-label="Italiano" aria-pressed="true"><svg viewBox="0 0 60 40" aria-hidden="true"><path fill="#fff" d="M0 0h60v40H0z"/><path fill="#009246" d="M0 0h20v40H0z"/><path fill="#ce2b37" d="M40 0h20v40H40z"/></svg></button><button type="button" data-ui-language="en" title="English" aria-label="English" aria-pressed="false"><svg viewBox="0 0 60 40" aria-hidden="true"><path fill="#163878" d="M0 0h60v40H0z"/><path stroke="#fff" stroke-width="9" d="m0 0 60 40M0 40 60 0"/><path stroke="#cf243a" stroke-width="4" d="m0 0 60 40M0 40 60 0"/><path stroke="#fff" stroke-width="14" d="M30 0v40M0 20h60"/><path stroke="#cf243a" stroke-width="8" d="M30 0v40M0 20h60"/></svg></button></div></details>
+    <details id="site-language" class="locale-picker"><summary aria-label="Lingua del sito"><span class="locale-current" aria-hidden="true"><svg viewBox="0 0 60 40" aria-hidden="true"><path fill="#fff" d="M0 0h60v40H0z"/><path fill="#009246" d="M0 0h20v40H0z"/><path fill="#ce2b37" d="M40 0h20v40H40z"/></svg></span><svg class="locale-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="m7 9 5 5 5-5"/></svg></summary><div class="locale-switch" role="group" aria-label="Lingua del sito"><button type="button" data-ui-language="en" title="English" aria-label="English" aria-pressed="true"><svg viewBox="0 0 60 40" aria-hidden="true"><path fill="#163878" d="M0 0h60v40H0z"/><path stroke="#fff" stroke-width="9" d="m0 0 60 40M0 40 60 0"/><path stroke="#cf243a" stroke-width="4" d="m0 0 60 40M0 40 60 0"/><path stroke="#fff" stroke-width="14" d="M30 0v40M0 20h60"/><path stroke="#cf243a" stroke-width="8" d="M30 0v40M0 20h60"/></svg></button><button type="button" data-ui-language="it" title="Italiano" aria-label="Italiano" aria-pressed="false"><svg viewBox="0 0 60 40" aria-hidden="true"><path fill="#fff" d="M0 0h60v40H0z"/><path fill="#009246" d="M0 0h20v40H0z"/><path fill="#ce2b37" d="M40 0h20v40H40z"/></svg></button></div></details>
   </div></header>
   <nav class="mobile-dock" aria-label="Navigazione principale" hidden>
     <button id="mobile-cards" type="button"><span data-icon="cards"></span><span>Carte</span></button>
@@ -90,17 +94,11 @@
       <section id="expansions-page" tabindex="-1" aria-labelledby="expansions-title"><h2 id="expansions-title" class="sr-only">Espansioni</h2><section id="expansion-filters" class="directory-filters" aria-label="Filtri delle espansioni"><div class="directory-filter-fields"><div id="expansion-languages" class="language-flags" role="group" aria-label="Lingua delle espansioni"><button data-expansion-language="all" aria-label="Tutte le lingue" aria-pressed="false" title="Tutte le lingue"><span data-icon="globe"></span></button><button data-expansion-language="en" aria-label="Inglese" aria-pressed="true" title="Inglese"><svg viewBox="0 0 60 40" aria-hidden="true"><path fill="#163878" d="M0 0h60v40H0z"/><path stroke="#fff" stroke-width="9" d="m0 0 60 40M0 40 60 0"/><path stroke="#cf243a" stroke-width="4" d="m0 0 60 40M0 40 60 0"/><path stroke="#fff" stroke-width="14" d="M30 0v40M0 20h60"/><path stroke="#cf243a" stroke-width="8" d="M30 0v40M0 20h60"/></svg></button><button data-expansion-language="ja" aria-label="Giapponese" aria-pressed="false" title="Giapponese"><svg viewBox="0 0 60 40" aria-hidden="true"><path fill="#fff" d="M0 0h60v40H0z"/><circle cx="30" cy="20" r="12" fill="#bc002d"/></svg></button></div><div class="search-filter"><label class="sr-only" for="expansion-search">Nome espansione</label><span class="search-input"><span data-icon="search"></span><input id="expansion-search" type="search" placeholder="Cerca un’espansione…" autocomplete="off"/></span></div><label class="select-filter" for="expansion-category"><span class="sr-only">Categoria</span><select id="expansion-category"><option value="expansion" selected>Espansioni normali</option><option value="all">Tutte le categorie</option></select></label></div></section><div id="expansions-grid" class="expansion-groups"></div><p id="expansions-empty" class="directory-empty" hidden>Nessuna espansione trovata.</p></section>
       <section id="illustrators-page" hidden aria-label="Illustratori"><div class="illustrator-directory-controls"><div class="search-filter illustrator-search"><label class="sr-only" for="illustrator-search">Nome illustratore</label><span class="search-input"><span data-icon="search"></span><input id="illustrator-search" type="search" placeholder="Cerca un illustratore…" autocomplete="off"/></span></div><p id="illustrators-count" class="directory-count" role="status" aria-live="polite"></p></div><div id="illustrators-grid" class="illustrators-grid"></div><p id="illustrators-empty" class="directory-empty" hidden>Nessun illustratore trovato.</p></section>
       <section id="cards-page" hidden>
-      <section id="favorites-heading" class="favorites-heading" aria-label="Liste preferite" hidden>
-        <section id="owned-summary" hidden><h2>Collezione</h2><dl class="owned-totals" aria-live="polite">
-          <div><dt>Spesa</dt><dd id="owned-spent">…</dd></div>
-          <div><dt>Valore attuale</dt><dd id="owned-value">…</dd><dd class="owned-valuation-note">Minimo CardMarket di oggi o degli ultimi 7 giorni. Se manca, si usa il trend.</dd><dd id="owned-missing" class="owned-valuation-note" hidden></dd></div>
-        </dl><div class="illustrator-directory-controls">
-          <div class="illustrator-games" role="group" aria-label="Gioco"><button type="button" class="secondary-button active" data-owned-game="all" aria-pressed="true">Tutti i giochi</button><button type="button" class="secondary-button" data-owned-game="pokemon" aria-pressed="false">Pokémon</button><button type="button" class="secondary-button" data-owned-game="onepiece" aria-pressed="false">One Piece</button></div>
-          <div class="search-filter"><label class="sr-only" for="owned-search">Cerca nella collezione</label><span class="search-input"><span data-icon="search"></span><input id="owned-search" type="search" placeholder="Nome, codice o illustratore…" autocomplete="off"/></span></div>
-        </div></section><div class="favorites-title-row"><h2>Organizza le tue liste</h2></div>
+      <section id="favorites-heading" class="favorites-heading" aria-labelledby="list-page-title" hidden>
+        <div class="favorites-title-row"><h2 id="list-page-title">Organizza i tuoi Preferiti</h2></div>
         <p id="library-status" role="status" hidden></p>
         <div class="list-toolbar">
-          <select id="favorite-list" aria-label="Lista preferiti"></select>
+          <select id="favorite-list" aria-label="Lista"></select>
           <details id="list-options" class="list-options">
             <summary aria-label="Opzioni della lista" title="Opzioni della lista"><span data-icon="more"></span></summary>
             <div class="list-options-panel">
@@ -116,6 +114,13 @@
           <button type="button" class="primary-button" data-new-list><span data-icon="plus"></span>Nuova lista</button>
         </div>
         <div class="favorites-settings"><div class="favorite-preference"><label class="auto-save-label"><input id="auto-save-list" type="checkbox"/><span>Inserisci automaticamente in:</span></label><select id="default-favorite-list" aria-label="Lista per il salvataggio automatico"></select></div></div>
+        <section id="owned-summary" hidden><dl class="owned-totals" aria-live="polite">
+          <div><dt>Spesa</dt><dd id="owned-spent">…</dd></div>
+          <div><dt>Valore attuale</dt><dd id="owned-value">…</dd><dd class="owned-valuation-note">Minimo CardMarket di oggi o degli ultimi 7 giorni. Se manca, si usa il trend.</dd><dd id="owned-missing" class="owned-valuation-note" hidden></dd></div>
+        </dl><div class="illustrator-directory-controls">
+          <div class="illustrator-games" role="group" aria-label="Gioco"><button type="button" class="secondary-button active" data-owned-game="all" aria-pressed="true">Tutti i giochi</button><button type="button" class="secondary-button" data-owned-game="pokemon" aria-pressed="false">Pokémon</button><button type="button" class="secondary-button" data-owned-game="onepiece" aria-pressed="false">One Piece</button></div>
+          <div class="search-filter"><label class="sr-only" for="owned-search">Cerca nella collezione</label><span class="search-input"><span data-icon="search"></span><input id="owned-search" type="search" placeholder="Nome, codice o illustratore…" autocomplete="off"/></span></div>
+        </div></section>
       </section>
       <header id="illustrator-heading" class="illustrator-heading" hidden><h2 id="illustrator-title"></h2><div class="illustrator-directory-controls"><div class="search-filter illustrator-search"><label class="sr-only" for="artist-card-search">Cerca carte per nome o espansione</label><span class="search-input"><span data-icon="search"></span><input id="artist-card-search" type="search" placeholder="Nome o espansione…" autocomplete="off"/></span></div></div></header>
       <div class="catalog-toolbar" tabindex="-1">
@@ -142,7 +147,14 @@
     <p id="favorite-card-label" class="secondary-text"></p>
     <form id="favorite-form"><fieldset class="favorite-choices"><legend class="sr-only">Scegli le liste della carta</legend><div id="favorite-list-choices"></div></fieldset><div class="dialog-actions"><button type="button" class="secondary-button" data-new-list>Nuova lista</button><button type="submit" class="primary-button" disabled>Salva</button></div></form>
   </dialog>
-  <dialog id="purchase-dialog" class="list-dialog" aria-labelledby="purchase-title"><div class="dialog-heading"><h2 id="purchase-title">Aggiungi alla collezione</h2><button class="icon-button" data-close="purchase-dialog" aria-label="Chiudi"><span data-icon="close"></span></button></div><form id="owned-purchase-form"><label for="owned-amount">Prezzo di acquisto (€)</label><div class="owned-purchase-controls"><input id="owned-amount" type="text" inputmode="decimal" lang="it" maxlength="9" required autofocus><button type="button" class="secondary-button" data-close="purchase-dialog">Annulla</button><button id="owned-save" type="submit" class="primary-button" disabled>Salva</button></div></form></dialog>
+  <dialog id="purchase-dialog" class="list-dialog" aria-labelledby="purchase-title">
+    <div class="dialog-heading"><h2 id="purchase-title">Aggiungi alla collezione</h2><button class="icon-button" data-close="purchase-dialog" aria-label="Chiudi"><span data-icon="close"></span></button></div>
+    <form id="owned-purchase-form">
+      <label id="purchase-list-field">Collezione<select id="purchase-list" required></select></label>
+      <label id="owned-price-field">Prezzo di acquisto (€)<input id="owned-amount" type="text" inputmode="decimal" lang="it" maxlength="9" required></label>
+      <div class="owned-purchase-controls"><button type="button" class="secondary-button" data-close="purchase-dialog">Annulla</button><button id="owned-save" type="submit" class="primary-button" disabled>Salva</button></div>
+    </form>
+  </dialog>
   <dialog id="delete-account-dialog" class="list-dialog" aria-labelledby="delete-account-title">
     <div class="dialog-heading"><h2 id="delete-account-title">Elimina account</h2></div>
     <p>Verranno eliminati l’account TCG Art Atlas, le liste sincronizzate e la Collezione. L’operazione è definitiva.</p>
@@ -175,7 +187,7 @@
   </dialog>
   <footer class="site-footer"><div class="footer-inner">
     <span>TCG Art Atlas</span>
-    <nav aria-label="Informazioni legali"><a href="./privacy.html">Privacy policy</a><a href="./termini.html">Termini d’uso</a><span id="desktop-account-actions"></span></nav>
+    <nav aria-label="Informazioni legali"><a href="./privacy.html">Privacy policy</a><a href="./termini.html">Termini d’uso</a></nav>
   </div></footer>
   <div id="toast" class="toast" popover="manual" role="status" aria-live="polite"></div>
   <div id="collection-tooltip" class="collection-tooltip" popover="manual" role="tooltip" aria-live="polite" hidden>Effettua il login per accedere alla tua Collezione</div>

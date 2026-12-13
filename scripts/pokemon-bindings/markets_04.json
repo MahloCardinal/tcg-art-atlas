@@ -102288,20 +102288,24 @@
           "source": "https://product-images.s3.cardmarket.com/51/LOT/371638/371638.jpg",
           "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
         }
-      }
-    ],
-    "unlisted": [
+      },
       {
         "cardId": "pk-cc_lost-thunder-172-v-reverse-holo-league-cup-stamp",
         "language": "en",
-        "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
-        "candidateProductIds": [
-          371659,
-          407379,
-          365808,
-          449478
-        ]
-      },
+        "idProduct": 407379,
+        "idExpansion": 2370,
+        "printing": "product",
+        "catalogName": "Electropower",
+        "number": "172",
+        "image": "cards/pokemon/LOST_THUNDER/172_REVERSE_HOLO_LEAGUE_CUP_STAMP.webp",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2370",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/LOT/407379/407379.jpg",
+          "comparison": "Stesso numero 172/214, artwork e timbro League Cup in basso a destra, senza la scritta STAFF. La fascia rossa è un avviso applicato alla foto Cardmarket."
+        }
+      }
+    ],
+    "unlisted": [
       {
         "cardId": "pk-cc_lost-thunder-172-v-reverse-holo-staff-league-cup-stamp",
         "language": "en",

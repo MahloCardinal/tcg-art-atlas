@@ -7,7 +7,8 @@ import path from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {parseHTML} from 'linkedom';
 import {loadCatalog,saveCatalog} from './catalog.mjs';
-const root=fileURLToPath(new URL('../',import.meta.url)),source=await readFile(new URL('../public/app.js',import.meta.url),'utf8');
+const root=fileURLToPath(new URL('../',import.meta.url));
+import {appSource as source} from './app-source.mjs';
 function api(){const context=createContext({Intl,URL,setTimeout,clearTimeout});new Script(source).runInContext(context);return{context,...runInContext('({createCatalogLoader,cardGamesForView,createCardFilterWorker,filterCards,visibleCardResults,bindSearchInput})',context)};}
 
 test('I blocchi conservano tutte le stampe, l’ordine e i metadati senza duplicare il catalogo',async()=>{
@@ -26,10 +27,49 @@ test('Le espansioni non richiedono carte; i download concorrenti e i retry riusa
   const {createCatalogLoader,cardGamesForView}=api(),files=[{key:'a',game:'pokemon',count:1},{key:'b',game:'onepiece',count:1}],calls=[];let fail=true;
   const loader=createCatalogLoader({cardFiles:files},async file=>{calls.push(file.key);if(file.key==='b'&&fail){fail=false;throw Error('offline');}return[{id:file.key,game:file.game}];});
   assert.deepEqual(Array.from(cardGamesForView('expansions','onepiece')),[]);assert.deepEqual(Array.from(cardGamesForView('catalog','onepiece')),['onepiece']);
-  assert.deepEqual(Array.from(cardGamesForView('favorites','pokemon')),['pokemon','onepiece']);
+  assert.deepEqual(Array.from(cardGamesForView('favorites','pokemon')),[]);
   const ownedSelection={keys:new Set(['a'])};
   await Promise.all([loader.load(['pokemon','onepiece'],ownedSelection),loader.load(['pokemon','onepiece'],ownedSelection)]);assert.deepEqual(calls,['a']);assert.equal(loader.ready('pokemon'),true);assert.equal(loader.ready('onepiece'),false);
-  await assert.rejects(loader.load(['onepiece']),/offline/);const cards=await loader.load(['onepiece']);assert.deepEqual(calls,['a','b','b']);assert.deepEqual(Array.from(cards,c=>c.id),['a','b']);
+  const first=await loader.load(['pokemon']);
+  assert.equal(first,await loader.load(['pokemon']));
+  await assert.rejects(loader.load(['onepiece']),/offline/);
+  const cards=await loader.load(['onepiece']);
+  assert.notEqual(first,cards);
+  assert.deepEqual(calls,['a','b','b']);assert.deepEqual(Array.from(cards,c=>c.id),['a','b']);
+});
+
+test('Preferiti e collezioni caricano solo i blocchi che contengono le stampe salvate',async()=>{
+  const {context}=api(),calls=[],cardsById=new Map(),unavailableListCards=new Set();
+  const catalogData={collectionIndex:{},cardFiles:[{key:'a'},{key:'b'},{key:'c'}]};
+  const rows=[['pk-1','pk-2'],['op-1'],['op-2']];
+  let indexReads=0;
+  Object.assign(context,{catalogData,cardsById,unavailableListCards,
+    loadCatalogFile:async()=>{indexReads++;return rows;},
+    requestCards:async(games,{keys},worker)=>{
+      assert.equal(worker,false);
+      calls.push([...keys]);
+      for(const [i,file] of catalogData.cardFiles.entries())if(keys.has(file.key))for(const id of rows[i])cardsById.set(id,{id});
+    }});
+  new Script('let listCardLocations;'+source.slice(source.indexOf('async function requestListCards('),source.indexOf('function ordinaryLists('))).runInContext(context);
+  await context.requestListCards(['pk-1','pk-2','op-2','unknown']);
+  await context.requestListCards(['op-1']);
+  assert.deepEqual(calls,[['a','c'],['b']]);
+  assert.equal(indexReads,1);
+  assert.deepEqual([...unavailableListCards],['unknown']);
+});
+
+test('Le varianti sono indicizzate una sola volta e includono i blocchi aggiunti',()=>{
+  const {context}=api(),variants=runInContext('cardVariants',context);
+  let reads=0;
+  const first={game:'onepiece',code:'OP01-001',id:'a'};
+  const cards=[first,{game:'onepiece',get code(){reads++;return 'OP01-002';},id:'b'}];
+  assert.deepEqual(Array.from(variants(cards,first),c=>c.id),['a']);
+  variants(cards,first).pop();
+  assert.equal(variants(cards,first).length,1);
+  assert.equal(reads,1);
+  const more=[...cards,{...first,id:'c',isAlternative:true}];
+  assert.deepEqual(Array.from(variants(more,first),c=>c.id),['a','c']);
+  assert.equal(reads,2);
 });
 
 test('Il worker reale conserva artwork, lingue, ordini e filtri e scarta le ricerche superate',async()=>{
@@ -37,8 +77,8 @@ test('Il worker reale conserva artwork, lingue, ordini e filtri e scarta le rice
   class BrowserWorker{
     constructor(){
       this.thread=new ThreadWorker(`const {parentPort,workerData}=require('node:worker_threads'),{readFileSync}=require('node:fs'),{createContext,Script}=require('node:vm');
-        const self={postMessage:data=>parentPort.postMessage(data)},context=createContext({self,URL,Intl,setTimeout,clearTimeout,importScripts:file=>{if(file!=='app.js')throw Error('Unexpected import');new Script(readFileSync(workerData.app,'utf8')).runInContext(context);}});
-        new Script(readFileSync(workerData.worker,'utf8')).runInContext(context);parentPort.on('message',data=>self.onmessage({data}));`,{eval:true,workerData:{app:path.join(root,'public/app.js'),worker:path.join(root,'public/filter-worker.js')}});
+        const self={postMessage:data=>parentPort.postMessage(data)},context=createContext({self,URL,Intl,setTimeout,clearTimeout,importScripts:file=>{if(file!=='catalog-core.js')throw Error('Unexpected import');new Script(readFileSync(workerData.core,'utf8')).runInContext(context);}});
+        new Script(readFileSync(workerData.worker,'utf8')).runInContext(context);parentPort.on('message',data=>self.onmessage({data}));`,{eval:true,workerData:{core:path.join(root,'public/catalog-core.js'),worker:path.join(root,'public/filter-worker.js')}});
       this.thread.on('message',data=>this.onmessage?.({data}));this.thread.on('error',error=>this.onerror?.(error));
     }
     postMessage(data){this.thread.postMessage(data);}terminate(){this.thread.terminate();}
@@ -62,7 +102,7 @@ test('Le ricerche attendono una pausa e una risposta tardiva non sovrascrive una
   const input=document.querySelector('input'),state={query:'',view:'catalog',game:'pokemon'},jobs=[];
   bindSearchInput(input,state,'query',()=>updates++,{delay:160,active:()=>state.view==='catalog'});
   for(const value of ['pi','pik','pika']){input.value=value;input.dispatchEvent(new document.defaultView.Event('input'));}assert.equal(updates,0);assert.equal(timers.size,1);[...timers.values()][0]();assert.equal(updates,1);
-  Object.assign(context,{document,state,catalog:{cards:[]},galleryObserver:undefined,stopGalleryImages:()=>{},favoriteIds:()=>new Set(),filterEngine:{search:()=>new Promise(resolve=>jobs.push(resolve))},cardsById:new Map([['new',{id:'new'}],['old',{id:'old'}]]),$:selector=>document.querySelector(selector),collectionRoute:()=>false,renderFilterChips:()=>{},syncBackToTop:()=>{}});
+  Object.assign(context,{document,state,catalog:{cards:[]},galleryObserver:undefined,stopGalleryImages:()=>{},filterEngine:{search:()=>new Promise(resolve=>jobs.push(resolve))},cardsById:new Map([['new',{id:'new'}],['old',{id:'old'}]]),$:selector=>document.querySelector(selector),collectionRoute:()=>false,renderFilterChips:()=>{},syncBackToTop:()=>{}});
   new Script(source.slice(source.indexOf('function renderCardResults('),source.indexOf('function appendCardBatch('))+`function appendCardBatch(){document.querySelector('#gallery').textContent=results.map(c=>c.id).join(',');}`).runInContext(context);
   runInContext('renderCardResults();renderCardResults()',context);jobs[1](['new']);await Promise.resolve();jobs[0](['old']);await Promise.resolve();assert.equal(document.querySelector('#gallery').textContent,'new');
   runInContext('renderCardResults()',context);state.view='expansions';jobs[2](['old']);await Promise.resolve();assert.equal(document.querySelector('#gallery').textContent,'new');

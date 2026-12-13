@@ -4066,6 +4066,12 @@
         "en",
         901284,
         2
+      ],
+      [
+        "op-CM901285",
+        "en",
+        901285,
+        1
       ]
     ],
     "unlisted": [],
@@ -4152,6 +4158,13 @@
         ],
         "reason": "Nami Top 64, bordo oro. La scansione CardMarket V.2 coincide con quella locale. La V.1 ha bordo argento.",
         "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Special-Tournaments-Promos/Nami-OP15-108-V2"
+      },
+      "901285": {
+        "idExpansion": 5262,
+        "cardIds": ["op-CM901285"],
+        "languages": ["en"],
+        "reason": "Nami OP15-108 con bordo argento. Scansione inglese STP/901285 confrontata con la V.2 dorata, senza assegnare un piazzamento non confermato.",
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Special-Tournaments-Promos/Nami-OP15-108-V1"
       }
     },
     "verificationNotes": [
@@ -25744,11 +25757,6 @@
       },
       {
         "cardId": "op-OP05-118_p3",
-        "language": "en",
-        "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP05."
-      },
-      {
-        "cardId": "op-OP05-119_p4",
         "language": "en",
         "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP05."
       },

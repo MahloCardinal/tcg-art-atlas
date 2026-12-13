@@ -33,17 +33,32 @@ export function auditPokemonMappings(catalog,productsData,markets=POKEMON_MARKET
   const bindingsByKey=new Map(pokemonBindings(markets).map(binding=>[
     binding.productId+':'+binding.cardId+':'+binding.language,binding
   ]));
+  // Index only the languages actually printed in each product.
+  const printsByProduct=new Map();
+  for(const card of catalog.cards){
+    if(card.game!=='pokemon')continue;
+    const images=views(card);
+    for(const product of card.productVersions||[]){
+      const editions=markets[product.productId]?.editions;
+      if(!editions)continue;
+      if(!printsByProduct.has(product.productId))printsByProduct.set(product.productId,new Map());
+      const prints=printsByProduct.get(product.productId);
+      for(const {language} of images){
+        if(editions[language]&&product.languages.includes(language))prints.set(card.id+':'+language,card.id);
+      }
+    }
+  }
   const seen=new Set(),usedProducts=new Map(),byProduct={};
   for(const [productId,market]of Object.entries(markets)){
     if(!Object.keys(market.editions||{}).length||Object.entries(market.editions).some(([language,ids])=>!['en','ja'].includes(language)||![].concat(ids).length||[].concat(ids).some(id=>!Number.isInteger(id)||id<=0))||!/^https:\/\/www\.cardmarket\.com\/en\/Pokemon\/Products\/Singles(?:\/|\?)/.test(market.source)||!/^\d{4}-\d{2}-\d{2}$/.test(market.checkedAt)||!market.referenceName)throw Error('Espansione Pokémon non documentata: '+productId);
-    const prints=catalog.cards.filter(card=>card.game==='pokemon').flatMap(card=>views(card).filter(view=>market.editions[view.language]&&card.productVersions?.some(product=>product.productId===productId&&product.languages.includes(view.language))).map(view=>({cardId:card.id,language:view.language})));
+    const prints=printsByProduct.get(productId)||new Map();
     const excluded=new Map((market.unlisted||[]).map(row=>[row.cardId+':'+row.language,row.reason]));
     if(excluded.size!==(market.unlisted||[]).length)throw Error('Esclusione Pokémon duplicata: '+productId);
     const bound=new Set();
     for(const binding of market.bindings){
       const card=cards.get(binding.cardId),key=binding.cardId+':'+productId+':'+binding.language;
       const edition=binding.idExpansion||editionsFor(market,binding.language)[0];
-      if(seen.has(key)||!Number.isInteger(binding.idProduct)||binding.idProduct<=0||!card||card.game!=='pokemon'||!prints.some(print=>print.cardId===card.id&&print.language===binding.language)||!['product','shadowless'].includes(binding.printing)||!editionsFor(market,binding.language).includes(edition))throw Error('Associazione Pokémon non valida o duplicata: '+key);
+      if(seen.has(key)||!Number.isInteger(binding.idProduct)||binding.idProduct<=0||!card||card.game!=='pokemon'||!prints.has(card.id+':'+binding.language)||!['product','shadowless'].includes(binding.printing)||!editionsFor(market,binding.language).includes(edition))throw Error('Associazione Pokémon non valida o duplicata: '+key);
       const nameAlias=binding.nameAlias,aliasValid=(binding.language==='ja'||binding.language==='en'&&nameAlias?.localNumber===printedNumber(card)&&binding.imageVerification?.comparison?.trim()&&new RegExp('^https://product-images\\.s3\\.cardmarket\\.com/51/(?:[A-Za-z0-9_-]|%2B)+/'+binding.idProduct+'/'+binding.idProduct+'\\.jpg$').test(binding.imageVerification.source))&&nameAlias?.localName===card.name&&nameAlias.marketName===binding.catalogName&&nameAlias.reason?.trim()&&pokemonSourceEvidence(binding.source,edition);
       if(binding.number!==printedNumber(card)||(pokemonNameKey(binding.catalogName)!==pokemonCardNameKey(card)&&!aliasValid)||!views(card).some(view=>view.language===binding.language&&view.image===binding.image))throw Error('Numero, nome o immagine Pokémon non confermati: '+key);
       const evidence=binding.imageVerification;
@@ -63,10 +78,9 @@ export function auditPokemonMappings(catalog,productsData,markets=POKEMON_MARKET
       seen.add(key);usedProducts.set(binding.idProduct,{...binding,idExpansion:edition,key:currentKey});bound.add(card.id+':'+binding.language);
       if(products){const product=products.get(binding.idProduct);if(!product||product.idCategory!==51||product.idExpansion!==edition||product.name!==binding.catalogName)throw Error('Il catalogo CardMarket non conferma la stampa Pokémon: '+key);}
     }
-    const missing=prints.filter(print=>!bound.has(print.cardId+':'+print.language));
-    for(const print of missing)if(!excluded.get(print.cardId+':'+print.language)?.trim())throw Error('Stampa Pokémon senza associazione o motivo: '+print.cardId+':'+productId+':'+print.language);
-    for(const [id,reason]of excluded)if(!reason?.trim()||!missing.some(print=>print.cardId+':'+print.language===id))throw Error('Esclusione Pokémon obsoleta: '+id);
-    byProduct[productId]={cards:new Set(prints.map(print=>print.cardId)).size,scans:prints.length,mapped:bound.size,unlisted:missing.length};
+    for(const id of prints.keys())if(!bound.has(id)&&!excluded.get(id)?.trim())throw Error('Stampa Pokémon senza associazione o motivo: '+id+' in '+productId);
+    for(const [id,reason]of excluded)if(!reason?.trim()||bound.has(id)||!prints.has(id))throw Error('Esclusione Pokémon obsoleta: '+id);
+    byProduct[productId]={cards:new Set(prints.values()).size,scans:prints.size,mapped:bound.size,unlisted:excluded.size};
   }
   return{products:Object.keys(markets).length,mapped:seen.size,byProduct};
 }
@@ -142,8 +156,8 @@ async function command(){
     const [products,prices]=directory?await Promise.all(['products','prices'].map(async name=>JSON.parse(await readFile(path.join(directory,'pokemon-'+name+'.json'),'utf8')))):await Promise.all([download(POKEMON_SOURCES.products),download(POKEMON_SOURCES.prices)]);
     const guide=buildPokemonGuide(catalog,products,prices);await writeFile(target,JSON.stringify(guide,null,2)+'\n');console.log(JSON.stringify({createdAt:guide.createdAt,...auditPokemonGuide(catalog,guide)},null,2));return;
   }
-  const guide=JSON.parse(await readFile(target,'utf8'));auditPokemonGuide(catalog,guide);
-  if(action==='audit')console.log(JSON.stringify(auditPokemonGuide(catalog,guide),null,2));
+  const guide=JSON.parse(await readFile(target,'utf8')),coverage=auditPokemonGuide(catalog,guide);
+  if(action==='audit')console.log(JSON.stringify(coverage,null,2));
   else if(action==='report'){const productId=process.argv[3];console.log(JSON.stringify({createdAt:guide.createdAt,entries:guide.entries.filter(entry=>!productId||entry.productId===productId)},null,2));}
   else throw Error('Usa refresh [--source-dir cartella], audit, report [prodotto] o prepare [cartella]');
 }

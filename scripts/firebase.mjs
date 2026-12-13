@@ -26,10 +26,16 @@ export async function readObservations(client,{all=false}={}){
 }
 export async function firebaseClient(urlPrefix,apiVersion='v1'){
   const require=createRequire(import.meta.url);
-  let globalModules;
-  try{globalModules=execFileSync(process.platform==='win32'?'npm.cmd':'npm',['root','--global'],{encoding:'utf8',shell:process.platform==='win32',stdio:['ignore','pipe','pipe']}).trim();}
-  catch{throw new Error('Serve Firebase CLI 15.36.0: npm install --global firebase-tools@15.36.0');}
-  const cli=process.env.TCG_FIREBASE_TOOLS_MODULE || path.join(globalModules,'firebase-tools');
+  let cli=process.env.TCG_FIREBASE_TOOLS_MODULE;
+  if(!cli){
+    const options={encoding:'utf8',stdio:['ignore','pipe','pipe']};
+    try{
+      const modules=process.platform==='win32'
+        ? execFileSync('cmd.exe',['/d','/c','npm root --global'],options)
+        : execFileSync('npm',['root','--global'],options);
+      cli=path.join(modules.trim(),'firebase-tools');
+    }catch{throw new Error('Serve Firebase CLI 15.36.0: npm install --global firebase-tools@15.36.0');}
+  }
   let auth,requireAuth,Client;
   try{
     auth=require(path.join(cli,'lib/auth.js'));

@@ -1,4 +1,4 @@
-importScripts('app.js');
+importScripts('catalog-core.js');
 let cards=[],names=new Map(),latest,timer;
 const cache=new Map();
 self.onmessage=({data})=>{

@@ -5,7 +5,7 @@ import {readFile} from 'node:fs/promises';
 import {createContext,Script,runInContext} from 'node:vm';
 import {parseHTML} from 'linkedom';
 
-const source=await readFile(new URL('../public/app.js',import.meta.url),'utf8');
+import {appSource as source} from './app-source.mjs';
 
 test('Firebase Auth usa l’origine Hosting e il redirect nella web app installata',async()=>{
   const context=createContext({});
@@ -77,7 +77,7 @@ test('La pagina preferiti mostra entrambi i giochi e distingue una lista vuota',
   document.body.innerHTML='<div id="gallery"></div><div id="empty-state"></div><div id="filter-chips"></div>';
   const cards=['pokemon','onepiece'].map((game,index)=>({id:String(index),game,name:game,code:String(index),image:game+'.webp',artworkGroup:game})),favorites=['0','1'];
   Object.assign(context,{catalog:{cards},state:{view:'favorites',game:'pokemon'},galleryObserver:undefined,visibleCount:0,results:[],
-    $:selector=>document.querySelector(selector),stopGalleryImages:()=>{},favoriteIds:()=>new Set(favorites),activeList:()=>({favorites}),collectionRoute:()=>false,ownedView:()=>false,renderFilterChips:()=>{},syncBackToTop:()=>{}});
+    $:selector=>document.querySelector(selector),stopGalleryImages:()=>{},cardsById:new Map(cards.map(card=>[card.id,card])),libraryLoading:false,unavailableListCards:new Set(),activeList:()=>({favorites}),collectionRoute:()=>false,ownedView:()=>false,renderFilterChips:()=>{},syncBackToTop:()=>{}});
   new Script(source.slice(source.indexOf('function renderCardResults('),source.indexOf('function appendCardBatch('))+`function appendCardBatch(){document.querySelector('#gallery').replaceChildren(...results.map(card=>{const node=document.createElement('article');node.dataset.game=card.game;return node;}));}`).runInContext(context);
   for(const game of ['pokemon','onepiece']){
     context.state.game=game;runInContext('renderCardResults()',context);
@@ -334,7 +334,6 @@ test('La prima apertura di ogni filtro posiziona solo il menu e conserva tutte l
 test('La collezione conserva il prezzo nei centesimi e mantiene le modifiche in corso',()=>{
   const {document,context}=fixture();
   document.body.innerHTML='<div class="purchase-price-controls"><div><input></div><button data-confirm-price></button></div>';
-  new Script(source.slice(source.indexOf('function syncPurchaseEditor('),source.indexOf("$('#gallery').addEventListener('keydown'"))).runInContext(context);
   const update=runInContext('updatePurchaseEditor',context), input=document.querySelector('input'), confirm=document.querySelector('button');
   update(input,2);
   assert.equal(input.value,'');assert.equal(input.placeholder,'2,00');assert.equal(confirm.disabled,true);
@@ -354,10 +353,12 @@ test('Tutti i mazzi ST e le loro lingue caricano il popup con un solo caricatore
   Object.defineProperty(document,'activeElement',{get:()=>document.body});
   const dialog=document.querySelector('dialog');dialog.showModal=()=>{dialog.open=true;};
   const observers=new Set();class Observer{constructor(callback){this.callback=callback;this.targets=new Set();observers.add(this);}observe(image){this.targets.add(image);}unobserve(image){this.targets.delete(image);}disconnect(){this.targets.clear();observers.delete(this);}}
-  Object.assign(context,{catalog,state:{sets:[]},results:[],visibleCount:0,currentCardId:undefined,currentCardSetId:undefined,currentCardProductId:undefined,filteredCardIds:[],filteredCardIndex:0,imageLanguages:new Map(),popupLanguage:undefined,
-    $:(s,root=document)=>root.querySelector(s),IntersectionObserver:Observer,stopDetailImage:()=>{},stopVariantImages:()=>{},renderCardmarketPrice:()=>{},esc:v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),icon:()=>'',numbersLabel:c=>c.code,languageName:l=>l,dateLabel:d=>d,shortDateLabel:d=>d,favoriteMarkup:()=>'',reviewDrafts:new Map()});
-  new Script(source.slice(source.indexOf('function openCard('),source.indexOf('function stepCard('))).runInContext(context);
-  const open=runInContext('openCard',context),products=catalog.products.filter(p=>p.game==='onepiece'&&/^ST\d{2}$/.test(p.id));
+  Object.assign(context,{catalog,cardsById:new Map(catalog.cards.map(card=>[card.id,card])),state:{sets:[]},results:[],
+    $:(s,root=document)=>root.querySelector(s),IntersectionObserver:Observer,renderCardmarketPrice:()=>{},esc:v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),icon:()=>'',numbersLabel:c=>c.code,languageName:l=>l,dateLabel:d=>d,shortDateLabel:d=>d,favoriteMarkup:()=>'',reviewDrafts:new Map()});
+  const {openCard:open}=runInContext('createCardDialog',context)({
+    ...context,getCatalog:()=>context,savedPrint:()=>null,onClose(){}
+  });
+  const products=catalog.products.filter(p=>p.game==='onepiece'&&/^ST\d{2}$/.test(p.id));
   let tested=0,withoutVariants=0;
   for(const product of products)for(const card of catalog.cards.filter(c=>c.game==='onepiece'&&c.productVersions.some(v=>v.productId===product.id)))for(const view of runInContext('cardProductImages',context)(card,product.id)){
     dialog.open=false;dialog.dispatchEvent(new document.defaultView.Event('close'));

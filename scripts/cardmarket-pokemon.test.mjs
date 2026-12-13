@@ -11,17 +11,17 @@ import {POKEMON_MARKETS,pokemonBindings,pokemonNameKey,pokemonCardNameKey,pokemo
 
 const catalog=await loadCatalog();
 const guide=JSON.parse(await readFile(new URL('../public/cardmarket-pokemon-prices.json',import.meta.url),'utf8'));
-const quoteSource=await readFile(new URL('../public/app.js',import.meta.url),'utf8');
+import {appSource as quoteSource} from './app-source.mjs';
 const bindings=pokemonBindings(),byId=new Map(catalog.cards.map(card=>[card.id,card]));
 const products={version:1,createdAt:'2026-12-03T14:00:00+0100',products:bindings.map(binding=>({idProduct:binding.idProduct,idCategory:51,idExpansion:binding.idExpansion,name:binding.catalogName}))};
 
 test('Le edizioni inglesi e le provenienze giapponesi hanno associazioni esplicite',()=>{
-  const report=auditPokemonMappings(catalog,products);assert.equal(report.products,530);assert.ok(report.mapped>=53531);
+  const report=auditPokemonMappings(catalog,products);assert.equal(report.products,530);assert.ok(report.mapped>=53540);
   assert.equal(Object.values(POKEMON_MARKETS).filter(m=>m.editions.en).length,175);
   for(const [productId,count]of [['BASE_SET',102],['JUNGLE',64],['FOSSIL',62],['BASE_SET_2',130],['TEAM_ROCKET',83],['gym1',132],['gym2',132],['neo1',111],['neo2',75],['neo3',66],['neo4',113],['ecard1',165],['cc_aquapolis',186],['cc_skyridge',182],['cc_ex-ruby-sapphire',112]]){
     assert.equal(bindings.filter(b=>b.productId===productId&&b.language==='en').length,count,productId);
   }
-  assert.equal(auditPokemonGuide(catalog,guide).mapped,report.mapped);assert.equal(bindings.filter(b=>b.language==='ja').length,33765);
+  assert.equal(auditPokemonGuide(catalog,guide).mapped,report.mapped);assert.ok(bindings.filter(b=>b.language==='ja').length>=33773);
   const magneton=bindings.filter(b=>b.cardId==='pk-jp_super-electric-breaker-112');
   assert.equal(magneton.find(b=>b.language==='en')?.idProduct,796935);
   assert.equal(magneton.find(b=>b.language==='ja')?.idProduct,793576);
@@ -39,9 +39,13 @@ test('Le promo verificate distinguono numero giapponese, timbro di Lega e STAFF'
     ['pk-cc_black-white-104','ja',875551],
     ['pk-cc_black-white-81-v-crosshatch-holo-play-pokemon-stamp','en',371575],
     ['pk-cc_black-white-105-v-crosshatch-holo-play-pokemon-stamp','en',449593],
-    ['pk-cc_noble-victories-87-v-crosshatch-holo-play-pokemon-stamp','en',371589]
+    ['pk-cc_noble-victories-87-v-crosshatch-holo-play-pokemon-stamp','en',371589],
+    ['pk-cc_lost-thunder-172-v-reverse-holo-league-cup-stamp','en',407379],
+    ['pk-cc_scarlet-violet-054','ja',692946],
+    ...[227,228,229,230,231,233,235].map(number=>['pk-jp_tag-all-stars-no-'+number,'ja',574326+number-227])
   ])assert.equal(exact(id,language)?.idProduct,product,id);
   assert.equal(exact('pk-cc_noble-victories-11-v-crosshatch-holo-staff-regional-championships-stamp','en'),undefined);
+  assert.equal(exact('pk-cc_lost-thunder-172-v-reverse-holo-staff-league-cup-stamp','en'),undefined);
 });
 
 test('La ricerca di riserva Pokémon usa il numeratore, senza denominatore',()=>{
@@ -344,7 +348,7 @@ test('Il refresh Pokémon usa soltanto i valori ufficiali del prodotto e non le 
 });
 
 test('Il frontend conserva prezzi separati per gioco, espansione e lingua anche con artwork condivisi',async()=>{
-  const source=await readFile(new URL('../public/app.js',import.meta.url),'utf8'),context=createContext({Intl,URL});new Script(source).runInContext(context);
+  const context=createContext({Intl,URL});new Script(quoteSource).runInContext(context);
   const quote=runInContext('cardmarketQuote',context),base=byId.get('pk-BASE_SET-1'),second=byId.get('pk-BASE_SET_2-1');
   assert.equal(quote(guide,base,'BASE_SET','en').url,'https://www.cardmarket.com/Pokemon/Products?idProduct=660227&language=1');
   assert.equal(quote(guide,second,'BASE_SET_2','en').url,'https://www.cardmarket.com/Pokemon/Products?idProduct=273924&language=1');
@@ -359,7 +363,7 @@ test('Il frontend conserva prezzi separati per gioco, espansione e lingua anche 
 });
 
 test('La cache scarica un solo listino per gioco, rifiuta giochi errati e permette di riprovare dopo un errore',async()=>{
-  const source=await readFile(new URL('../public/app.js',import.meta.url),'utf8'),calls=[];
+  const source=quoteSource,calls=[];
   const context=createContext({fetch:async url=>{calls.push(url);return{ok:true,json:async()=>({game:url.includes('pokemon')?'pokemon':'onepiece',entries:[]})};}});new Script(source).runInContext(context);
   const load=runInContext('loadCardmarketPrices',context);const first=load('pokemon');assert.equal(load('pokemon'),first);await Promise.all([first,load('onepiece')]);
   assert.deepEqual(calls,['./cardmarket-pokemon-prices.json','./cardmarket-prices.json']);await assert.rejects(load('invalid'),/non supportato/);

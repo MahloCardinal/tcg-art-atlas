@@ -7,7 +7,7 @@ import {gzipSync} from 'node:zlib';
 import {createHash} from 'node:crypto';
 import {loadCatalog} from './catalog.mjs';
 import {auditPokemonGuide} from './cardmarket-pokemon.mjs';
-import {curatedBindings} from './cardmarket.mjs';
+import {auditGuide} from './cardmarket.mjs';
 import {hostingApi,configureUploads,live,manifest,publish,samePriceBindings,SITE,REPOSITORY,REPOSITORY_ID} from './hosting.mjs';
 import {cleanupHostingVersions} from './firebase.mjs';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
@@ -34,8 +34,7 @@ export function pricePlan(previous,files,commit,guides){
 async function main(){
   const guides=await Promise.all(PRICE_FILES.map(file=>readFile(path.join(root,'public',file.slice(1)),'utf8').then(JSON.parse)));
   const catalog=await loadCatalog();auditPokemonGuide(catalog,guides[1]);
-  const expected=curatedBindings(),keys=new Map(guides[0].entries.map(e=>[e.cardId+':'+e.productId+':'+e.language,e.idProduct]));
-  if(keys.size!==expected.length||expected.some(e=>keys.get(e.cardId+':'+e.productId+':'+e.language)!==e.idProduct))throw Error('Listino One Piece diverso dagli abbinamenti');
+  auditGuide(catalog,guides[0]);
   if(!process.argv.includes('--apply')){console.log(JSON.stringify({files:PRICE_FILES,entries:guides.map(g=>g.entries.length),databasePermissionsRequired:false}));return;}
   const commit=execFileSync('git',['rev-parse','HEAD'],{encoding:'utf8'}).trim(),api=await hostingApi(),previous=await live(api,{statistics:true}),files=await manifest(api,previous);
   const baseline=await priceCommit(previous,commit,guides,async file=>{const response=await fetch('https://'+SITE+'.web.app'+file,{cache:'no-store',signal:AbortSignal.timeout(60000)});if(!response.ok)throw Error('Listino online non disponibile: '+response.status);return response.text();});

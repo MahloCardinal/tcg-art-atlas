@@ -2,10 +2,18 @@ import {loadCatalog} from './catalog.mjs';
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
-import {marketCode,marketEdition,marketSearches,candidateProducts,SET_MARKETS,curatedBindings,auditMappings,buildGuide,missingReport} from './cardmarket.mjs';
+import {marketCode,marketEdition,marketSearches,candidateProducts,SET_MARKETS,curatedBindings,auditMappings,auditGuide,buildGuide,missingReport} from './cardmarket.mjs';
 import {referenceIndex,primaryIndex,imageDistance,printingDistance} from './cardmarket-images.mjs';
 
 const catalog=await loadCatalog();
+
+test('Verifica e pubblicazione rifiutano righe duplicate o legate all’espansione errata',async()=>{
+  const guide=JSON.parse(await readFile(new URL('../public/cardmarket-prices.json',import.meta.url),'utf8'));
+  const [first]=guide.entries;
+  assert.throws(()=>auditGuide(catalog,{entries:[...guide.entries,first]}),/duplicato/);
+  first.idExpansion=-1;
+  assert.throws(()=>auditGuide(catalog,guide),/associazioni curate/);
+});
 
 test('Codici CardMarket: starter, ristampe, spazi e DON!! mantengono la loro identità',()=>{
   for(const [name,code] of [['Luffy (ST01-001)','ST01-001'],['Uta ( ST11-001)','ST11-001'],['Sanji (PRB02-001)','PRB02-001'],['Nami (EB05-018)','EB05-018'],['DON!! (PRB02 - Marco)','DON!!'],['Don!! (ST01)','DON!!']])assert.equal(marketCode({name}),code);
@@ -100,6 +108,8 @@ test('Le verifiche negative documentate restano distinte dai casi incerti e dall
   assert.equal(nami,undefined);
   const top64=curatedBindings().find(row=>row.cardId==='op-TCG710740'&&row.productId==='OP15'&&row.language==='en');
   assert.equal(top64?.idProduct,901284,'La stampa Top 64 con timbro oro corrisponde alla V.2');
+  const silver=curatedBindings().find(row=>row.cardId==='op-CM901285'&&row.productId==='OP15'&&row.language==='en');
+  assert.equal(silver?.idProduct,901285,'La stampa con bordo argento corrisponde alla V.1');
 });
 
 test('Le dieci Dash Pack OP14 e OP15 usano le promo CM, senza prezzi delle carte base',async()=>{

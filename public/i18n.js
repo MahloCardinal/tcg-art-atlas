@@ -14,7 +14,7 @@
     return{source,target,names,it:compile(source),en:compile(target)};
   });
   patterns.sort((a,b)=>b.source.replace(/\{\w+\}/g,'').length-a.source.replace(/\{\w+\}/g,'').length);
-  let language='it';
+  let language='en';
   function canonical(text){
     if(Object.hasOwn(dictionary,text))return text;
     if(reverse.has(text))return reverse.get(text);
@@ -84,9 +84,9 @@
     }
   }
   function start(){
-    try{language=root.localStorage?.getItem(KEY)==='en'?'en':'it';}catch{}
+    try{language=root.localStorage?.getItem(KEY)==='it'?'it':'en';}catch{}
     setLanguage(language,{persist:false});
-    root.document.addEventListener('click',event=>{const button=event.target.closest('[data-ui-language]');if(button){setLanguage(button.dataset.uiLanguage);const picker=button.closest('.locale-picker');if(picker&&!root.matchMedia?.('(max-width:700px)').matches)picker.open=false;}});
+    root.document.addEventListener('click',event=>{const button=event.target.closest('[data-ui-language]');if(button){setLanguage(button.dataset.uiLanguage);const picker=button.closest('.locale-picker');if(picker&&!picker.closest('.site-menu-panel')&&!root.matchMedia?.('(max-width:700px)').matches)picker.open=false;}});
     if(root.MutationObserver)new root.MutationObserver(changes=>{
       for(const change of changes){
         if(change.type==='childList')for(const node of change.addedNodes)apply(node);

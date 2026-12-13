@@ -44035,73 +44035,121 @@
           "artDistance": 22,
           "comparison": "Confronto visivo degli originali CM e locali: stessa illustrazione, numero giapponese stampato e rarità/finitura SR, HR, AR, SAR o promo. Distinte le altre illustrazioni e numerazioni omonime; non usati i soli punteggi per le reverse holo o le energie con finitura diversa."
         }
-      }
-    ],
-    "unlisted": [
+      },
       {
         "cardId": "pk-jp_tag-all-stars-no-227",
         "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          544571,
-          574326
-        ]
+        "idProduct": 574326,
+        "idExpansion": 3776,
+        "printing": "product",
+        "catalogName": "Grass Energy",
+        "number": "No. 227",
+        "image": "cards/pokemon/TAG_ALL_STARS_JP/NO_227_JAP.webp",
+        "sourceName": "Tag All Stars",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3776",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/sm12a/574326/574326.jpg",
+          "comparison": "Energia holo numerata 227/173 di Tag All Stars. La seconda stampa dello stesso tipo di energia, già associata nel catalogo, ha numero 202/173. Le scansioni della stampa 227/173 hanno riflessi diversi."
+        }
       },
       {
         "cardId": "pk-jp_tag-all-stars-no-228",
         "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          544576,
-          574327
-        ]
+        "idProduct": 574327,
+        "idExpansion": 3776,
+        "printing": "product",
+        "catalogName": "Fire Energy",
+        "number": "No. 228",
+        "image": "cards/pokemon/TAG_ALL_STARS_JP/NO_228_JAP.webp",
+        "sourceName": "Tag All Stars",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3776",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/sm12a/574327/574327.jpg",
+          "comparison": "Energia holo numerata 228/173 di Tag All Stars. La seconda stampa dello stesso tipo di energia, già associata nel catalogo, ha numero 203/173. Le scansioni della stampa 228/173 hanno riflessi diversi."
+        }
       },
       {
         "cardId": "pk-jp_tag-all-stars-no-229",
         "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          544581,
-          574328
-        ]
+        "idProduct": 574328,
+        "idExpansion": 3776,
+        "printing": "product",
+        "catalogName": "Water Energy",
+        "number": "No. 229",
+        "image": "cards/pokemon/TAG_ALL_STARS_JP/NO_229_JAP.webp",
+        "sourceName": "Tag All Stars",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3776",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/sm12a/574328/574328.jpg",
+          "comparison": "Energia holo numerata 229/173 di Tag All Stars. La seconda stampa dello stesso tipo di energia, già associata nel catalogo, ha numero 204/173. Le scansioni della stampa 229/173 hanno riflessi diversi."
+        }
       },
       {
         "cardId": "pk-jp_tag-all-stars-no-230",
         "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          544586,
-          574329
-        ]
+        "idProduct": 574329,
+        "idExpansion": 3776,
+        "printing": "product",
+        "catalogName": "Lightning Energy",
+        "number": "No. 230",
+        "image": "cards/pokemon/TAG_ALL_STARS_JP/NO_230_JAP.webp",
+        "sourceName": "Tag All Stars",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3776",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/sm12a/574329/574329.jpg",
+          "comparison": "Energia holo numerata 230/173 di Tag All Stars. La seconda stampa dello stesso tipo di energia, già associata nel catalogo, ha numero 205/173. Le scansioni della stampa 230/173 hanno riflessi diversi."
+        }
       },
       {
         "cardId": "pk-jp_tag-all-stars-no-231",
         "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          544591,
-          574330
-        ]
+        "idProduct": 574330,
+        "idExpansion": 3776,
+        "printing": "product",
+        "catalogName": "Psychic Energy",
+        "number": "No. 231",
+        "image": "cards/pokemon/TAG_ALL_STARS_JP/NO_231_JAP.webp",
+        "sourceName": "Tag All Stars",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3776",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/sm12a/574330/574330.jpg",
+          "comparison": "Energia holo numerata 231/173 di Tag All Stars. La seconda stampa dello stesso tipo di energia, già associata nel catalogo, ha numero 206/173. Le scansioni della stampa 231/173 hanno riflessi diversi."
+        }
       },
       {
         "cardId": "pk-jp_tag-all-stars-no-233",
         "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          544601,
-          574332
-        ]
+        "idProduct": 574332,
+        "idExpansion": 3776,
+        "printing": "product",
+        "catalogName": "Darkness Energy",
+        "number": "No. 233",
+        "image": "cards/pokemon/TAG_ALL_STARS_JP/NO_233_JAP.webp",
+        "sourceName": "Tag All Stars",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3776",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/sm12a/574332/574332.jpg",
+          "comparison": "Energia holo numerata 233/173 di Tag All Stars. La seconda stampa dello stesso tipo di energia, già associata nel catalogo, ha numero 208/173. Le scansioni della stampa 233/173 hanno riflessi diversi."
+        }
       },
       {
         "cardId": "pk-jp_tag-all-stars-no-235",
         "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          544611,
-          574334
-        ]
+        "idProduct": 574334,
+        "idExpansion": 3776,
+        "printing": "product",
+        "catalogName": "Fairy Energy",
+        "number": "No. 235",
+        "image": "cards/pokemon/TAG_ALL_STARS_JP/NO_235_JAP.webp",
+        "sourceName": "Tag All Stars",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3776",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/sm12a/574334/574334.jpg",
+          "comparison": "Energia holo numerata 235/173 di Tag All Stars. La seconda stampa dello stesso tipo di energia, già associata nel catalogo, ha numero 210/173. Le scansioni della stampa 235/173 hanno riflessi diversi."
+        }
       }
     ],
+    "unlisted": [],
     "japaneseSources": [
       {
         "idExpansion": 3776,

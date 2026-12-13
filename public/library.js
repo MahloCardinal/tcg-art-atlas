@@ -6,8 +6,9 @@ function mergeLibraries(base, local, remote) {
     const mine = edited.get(other.id), before = original.get(other.id);
     if (!mine) return other;
     const favorites = new Set(other.favorites);
-    for (const id of before?.favorites || []) if (!mine.favorites.includes(id)) favorites.delete(id);
-    for (const id of mine.favorites) if (!before?.favorites.includes(id)) favorites.add(id);
+    const originalIds = new Set(before?.favorites), localIds = new Set(mine.favorites);
+    for (const id of originalIds) if (!localIds.has(id)) favorites.delete(id);
+    for (const id of localIds) if (!originalIds.has(id)) favorites.add(id);
     const notes = {...other.notes};
     for (const key of new Set([...Object.keys(before?.notes || {}),...Object.keys(mine.notes)])) {
       if (mine.notes[key] === before?.notes[key]) continue;
@@ -20,11 +21,17 @@ function mergeLibraries(base, local, remote) {
     return {...other,...(personal?{prints}:{}),name:!before || mine.name !== before.name ? mine.name : other.name,favorites:[...favorites],notes,...(personal?{kind:'collection',purchases:Object.fromEntries([...favorites].map(id=>[id,purchases[id]??1]))}:{})};
   };
   const remoteIds = new Set(remote.lists.map(list => list.id));
-  const added = local.lists.filter(list => (!original.has(list.id)||list.kind==='collection') && !remoteIds.has(list.id));
-  const lists = [...added.filter(list=>list.kind!=='collection'),...remote.lists.filter(list => !deleted.has(list.id)).map(mergeList),...added.filter(list=>list.kind==='collection')];
+  const added = local.lists.filter(list => !original.has(list.id) && !remoteIds.has(list.id));
+  const lists = [...added,...remote.lists.filter(list => !deleted.has(list.id)).map(mergeList)];
   if (!lists.length) lists.push({id:'preferiti',name:'Preferiti',favorites:[],notes:{}});
   const preferred = local.defaultListId !== base.defaultListId ? local.defaultListId : remote.defaultListId;
-  return {schemaVersion:2,listOrder:'newest-first',lists,defaultListId:lists.some(list => list.id === preferred) ? preferred : null};
+  const preferredCollection = local.defaultCollectionId !== base.defaultCollectionId ? local.defaultCollectionId : remote.defaultCollectionId;
+  const updatedPreferences = (local.preferences?.savedAt || 0) > (base.preferences?.savedAt || 0);
+  const preferences = updatedPreferences && local.preferences.savedAt >= (remote.preferences?.savedAt || 0) ? local.preferences : remote.preferences;
+  return {schemaVersion:2,listOrder:'newest-first',lists,defaultListId:lists.some(list => list.kind!=='collection' && list.id===preferred) ? preferred : null,
+    defaultCollectionId:lists.some(list=>list.kind==='collection' && list.id===preferredCollection) ? preferredCollection : null,
+    ...(preferences ? {preferences} : {})
+  };
 }
 
 function libraryChunks(library) {
@@ -129,7 +136,7 @@ class AccountLibraries {
   }
   receive(scope,remote) {
     if (this.scope !== scope) return;
-    const server = remote || this.empty();
+    const server = remote ? this.validate(remote) : this.empty();
     scope.value = scope.pending ? this.validate(mergeLibraries(scope.base,scope.value,server)) : server;
     scope.base = server; scope.ready = true;
     this.cache(scope);

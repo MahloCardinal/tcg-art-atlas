@@ -81,7 +81,7 @@ async function loadGoogleAuth() {
   };
 }
 
-function bindGoogleAccount({menu, login, logout, name, status, onUser = () => {}, purgeLibrary}, load = loadGoogleAuth) {
+function bindGoogleAccount({menu, login, logout, name, status, onUser = () => {}, beforeSignOut = () => {}, purgeLibrary}, load = loadGoogleAuth) {
   let client, preparation;
   const document = logout.ownerDocument;
   const confirmation = document?.getElementById('logout-confirm');
@@ -91,8 +91,8 @@ function bindGoogleAccount({menu, login, logout, name, status, onUser = () => {}
   const showConfirmation = open => {
     if (!confirmation) return;
     logout.setAttribute('aria-expanded', String(open));
-    const mobilePopover = open && logout.closest('.mobile-dock') && typeof confirmation.showPopover === 'function';
-    if (!mobilePopover && confirmation.hasAttribute('popover')) {
+    const usePopover = open && logout.closest('.site-menu-panel') && typeof confirmation.showPopover === 'function';
+    if (!usePopover && confirmation.hasAttribute('popover')) {
       confirmation.hidePopover();
       confirmation.removeAttribute('popover');
       confirmation.style.removeProperty('left');
@@ -100,7 +100,7 @@ function bindGoogleAccount({menu, login, logout, name, status, onUser = () => {}
     }
     confirmation.hidden = !open;
     if (!open) return;
-    if (mobilePopover && !confirmation.matches(':popover-open')) {
+    if (usePopover && !confirmation.matches(':popover-open')) {
       confirmation.setAttribute('popover','manual');
       confirmation.showPopover();
     }
@@ -108,7 +108,7 @@ function bindGoogleAccount({menu, login, logout, name, status, onUser = () => {}
     const width = confirmation.offsetWidth;
     const center = anchor.left + anchor.width / 2;
     const bounded = Math.min(document.documentElement.clientWidth - width / 2 - 8, Math.max(width / 2 + 8, center));
-    if (mobilePopover) {
+    if (usePopover) {
       const height = confirmation.offsetHeight;
       const below = anchor.bottom + 8;
       const upward = below + height > document.documentElement.clientHeight - 8;
@@ -137,7 +137,7 @@ function bindGoogleAccount({menu, login, logout, name, status, onUser = () => {}
         login.hidden = !!user;
         logout.hidden = !user;
         if(deleteButton) {
-          deleteButton.hidden=!user && !!deleteButton.closest('.mobile-dock');
+          deleteButton.hidden=!user;
           deleteButton.disabled=!user;
         }
         if (!user) showConfirmation(false);
@@ -196,7 +196,7 @@ function bindGoogleAccount({menu, login, logout, name, status, onUser = () => {}
     showConfirmation(false);
     if (!client) return;
     logout.disabled = true;
-    try { await client.signOut(); message(''); }
+    try { beforeSignOut(); await client.signOut(); message(''); }
     catch (error) { message(authErrorMessage(error)); }
     finally { logout.disabled = false; }
   });
@@ -240,5 +240,5 @@ function bindGoogleAccount({menu, login, logout, name, status, onUser = () => {}
 
 if (typeof document !== 'undefined') {
   const byId = id => document.getElementById(id);
-  globalThis.TCG_ACCOUNT=bindGoogleAccount({menu:byId('site-menu'),login:byId('google-login'),logout:byId('google-logout'),name:byId('account-name'),status:byId('auth-status'),purgeLibrary:(...args)=>globalThis.TCG_PURGE_LIBRARY(...args),onUser:(user,connect) => window.dispatchEvent(new CustomEvent('tcg-account-changed',{detail:{uid:user?.uid || null,connect}}))});
+  globalThis.TCG_ACCOUNT=bindGoogleAccount({menu:byId('site-menu'),login:byId('google-login'),logout:byId('google-logout'),name:byId('account-name'),status:byId('auth-status'),beforeSignOut:()=>globalThis.TCG_BEFORE_SIGN_OUT?.(),purgeLibrary:(...args)=>globalThis.TCG_PURGE_LIBRARY(...args),onUser:(user,connect) => window.dispatchEvent(new CustomEvent('tcg-account-changed',{detail:{uid:user?.uid || null,connect}}))});
 }

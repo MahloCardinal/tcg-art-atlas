@@ -29464,19 +29464,27 @@
       {
         "cardId": "pk-cc_furious-fists-12-v-crosshatch-holo-city-championships-stamp",
         "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
+        "reason": "La scansione 449208 ha il timbro City Championships STAFF. Le offerte sulla stessa pagina includono anche stampe senza STAFF, quindi manca un prezzo isolato per la stampa esatta.",
         "candidateProductIds": [
           281676,
           449208
+        ],
+        "checkedAt": "2026-12-13",
+        "sources": [
+          "https://www.cardmarket.com/en/Pokemon/Products/Singles/Furious-Fists/Torchic-V2-FFI12"
         ]
       },
       {
         "cardId": "pk-cc_furious-fists-12-v-crosshatch-holo-staff-city-championships-stamp",
         "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
+        "reason": "La scansione 449208 ha il timbro City Championships STAFF. Le offerte sulla stessa pagina includono anche stampe senza STAFF, quindi manca un prezzo isolato per la stampa esatta.",
         "candidateProductIds": [
           281676,
           449208
+        ],
+        "checkedAt": "2026-12-13",
+        "sources": [
+          "https://www.cardmarket.com/en/Pokemon/Products/Singles/Furious-Fists/Torchic-V2-FFI12"
         ]
       },
       {
@@ -64253,19 +64261,27 @@
       {
         "cardId": "pk-cc_steam-siege-103-v-reverse-holo-league-cup-stamp",
         "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
+        "reason": "La scansione 449193 mostra il timbro League Cup STAFF. Il listino non distingue in modo verificabile STAFF dalla stampa League Cup senza STAFF.",
         "candidateProductIds": [
           291481,
           449193
+        ],
+        "checkedAt": "2026-12-13",
+        "sources": [
+          "https://www.cardmarket.com/en/Pokemon/Products/Singles/Steam-Siege/Ninja-Boy-V2-STS103"
         ]
       },
       {
         "cardId": "pk-cc_steam-siege-103-v-reverse-holo-staff-league-cup-stamp",
         "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
+        "reason": "La scansione 449193 mostra il timbro League Cup STAFF. Il listino non distingue in modo verificabile STAFF dalla stampa League Cup senza STAFF.",
         "candidateProductIds": [
           291481,
           449193
+        ],
+        "checkedAt": "2026-12-13",
+        "sources": [
+          "https://www.cardmarket.com/en/Pokemon/Products/Singles/Steam-Siege/Ninja-Boy-V2-STS103"
         ]
       },
       {
@@ -86168,12 +86184,16 @@
       {
         "cardId": "pk-cc_burning-shadows-112a-v-reverse-holo-2nd-place-league-challenge-stamp",
         "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
+        "reason": "Le foto dei prodotti 449243, 449248 e 449253 mostrano rispettivamente il 1°, il 3° e il 4° posto. Il timbro 2nd Place non è ancora confermato per il candidato residuo 371642.",
         "candidateProductIds": [
           449243,
           449248,
           449253,
           371642
+        ],
+        "checkedAt": "2026-12-13",
+        "sources": [
+          "https://www.cardmarket.com/en/Pokemon/Cards/Acerola/Versions"
         ]
       },
       {

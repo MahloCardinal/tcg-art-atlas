@@ -728,9 +728,24 @@ function exclusionReview(market,cardId,language){
 }
 
 export function auditMappings(catalog,productsData,productId='OP18'){
+  return auditProducts(catalog,productsData,[productId])[productId];
+}
+
+// Share indexes within a single run, never across revisions of the input catalog.
+export function auditProducts(catalog,productsData,productIds=Object.keys(SET_MARKETS)){
+  const cards=new Map(),byProduct=new Map(productIds.map(id=>[id,new Set()]));
+  for(const card of catalog.cards){
+    if(card.game!=='onepiece')continue;
+    cards.set(card.id,card);
+    for(const product of card.productVersions)byProduct.get(product.productId)?.add(card);
+  }
+  const products=productsData&&new Map(productsData.products.map(product=>[product.idProduct,product]));
+  return Object.fromEntries(productIds.map(id=>[id,auditProduct(id,cards,byProduct.get(id),products)]));
+}
+
+function auditProduct(productId,cards,productCards,products){
   const market=SET_MARKETS[productId];if(!market)throw Error('Espansione Cardmarket non configurata: '+productId);
   const exclusions=UNLISTED.filter(item=>item.productId===productId);
-  const cards=new Map(catalog.cards.map(card=>[card.id,card])),products=productsData&&new Map(productsData.products.map(product=>[product.idProduct,product]));
   const scopedCards=market.scopedCardIds&&new Set(market.scopedCardIds);
   if(scopedCards&&(!scopedCards.size||scopedCards.size!==market.scopedCardIds.length||[...scopedCards].some(id=>!cards.get(id)?.productVersions?.some(product=>product.productId===productId))))throw Error('Copertura Cardmarket parziale non valida: '+productId);
   const seen=new Set(),marketIds=new Map();
@@ -748,7 +763,7 @@ export function auditMappings(catalog,productsData,productId='OP18'){
     const edition=marketEdition(market,language,idProduct,id);
     if(products){const product=products.get(idProduct);if(!product||product.idCategory!==1621||product.idExpansion!==edition||marketCode(product,market)!==card.code)throw Error('Il catalogo Cardmarket non conferma prodotto/espansione/codice: '+key+' -> '+idProduct);}
   }
-  const prints=catalog.cards.filter(card=>card.game==='onepiece'&&(!scopedCards||scopedCards.has(card.id))&&card.productVersions.some(product=>product.productId===productId)).flatMap(card=>views(card).filter(view=>card.productVersions.some(product=>product.productId===productId&&product.languages.includes(view.language))&&(!scopedCards||card.imageLanguage===view.language)).map(view=>({cardId:card.id,productId,language:view.language})));
+  const prints=[...productCards].filter(card=>!scopedCards||scopedCards.has(card.id)).flatMap(card=>views(card).filter(view=>card.productVersions.some(product=>product.productId===productId&&product.languages.includes(view.language))&&(!scopedCards||card.imageLanguage===view.language)).map(view=>({cardId:card.id,productId,language:view.language})));
   const missing=prints.filter(print=>!seen.has(print.cardId+':'+productId+':'+print.language));
   for(const print of missing)if(!exclusions.some(item=>item.cardId===print.cardId&&item.language===print.language))throw Error('Nuova stampa senza associazione: '+JSON.stringify(print));
   for(const item of exclusions){if(!item.reason?.trim())throw Error('Esclusione senza motivazione: '+item.cardId);if(!missing.some(print=>print.cardId===item.cardId&&print.language===item.language))throw Error('Esclusione obsoleta: '+item.cardId);}
@@ -756,9 +771,21 @@ export function auditMappings(catalog,productsData,productId='OP18'){
   return{productId,cards:new Set(prints.map(print=>print.cardId)).size,scans:prints.length,mapped:seen.size,english:market.bindings.filter(item=>item[1]==='en').length,japanese:market.bindings.filter(item=>item[1]==='ja').length,unlisted:missing.map(print=>({...print,reason:exclusions.find(item=>item.cardId===print.cardId&&item.language===print.language).reason}))};
 }
 
-export function buildGuide(catalog,productsData,pricesData){
+export function auditGuide(catalog,guide){
+  const coverage=auditProducts(catalog),bindings=curatedBindings();
+  const entries=new Map(guide.entries.map(entry=>[entry.cardId+':'+entry.productId+':'+entry.language,entry]));
+  if(entries.size!==bindings.length||guide.entries.length!==entries.size)throw Error('Listino incompleto o duplicato');
+  for(const{cardId,productId,language,idProduct}of bindings){
+    const entry=entries.get(cardId+':'+productId+':'+language);
+    if(!entry||entry.idProduct!==idProduct||entry.idExpansion!==marketEdition(SET_MARKETS[productId],language,idProduct,cardId))throw Error('Listino diverso dalle associazioni curate: '+cardId);
+  }
+  return coverage;
+}
+
+export function buildGuide(catalog,productsData,pricesData,summary){
   if(productsData.version!==1||pricesData.version!==1||!Array.isArray(productsData.products)||!Array.isArray(pricesData.priceGuides)||!Number.isFinite(Date.parse(pricesData.createdAt)))throw Error('Formato del listino ufficiale non riconosciuto.');
-  for(const productId of Object.keys(SET_MARKETS))auditMappings(catalog,productsData,productId);
+  const coverage=auditProducts(catalog,productsData);
+  if(summary)summary.coverage=coverage;
   const prices=new Map(pricesData.priceGuides.map(price=>[price.idProduct,price]));
   return{schemaVersion:2,game:'onepiece',scope:Object.keys(SET_MARKETS).sort().join(','),currency:'EUR',metric:'trend-or-low',createdAt:pricesData.createdAt,catalogCreatedAt:productsData.createdAt,sources:SOURCES,entries:curatedBindings().map(({cardId,productId,language,idProduct})=>{
     const price=prices.get(idProduct),entry={cardId,productId,language,idProduct,idExpansion:marketEdition(SET_MARKETS[productId],language,idProduct,cardId),trend:positive(price?.trend)?price.trend:null};
@@ -779,7 +806,8 @@ export function missingReport(catalog,selection='families',guide){
     return ['ST','EB','PRB'].includes(selection)?id.startsWith(selection):id===selection;
   });
   if(!productIds.length)throw Error('Prodotto o famiglia non configurata: '+selection);
-  const entries=productIds.flatMap(productId=>auditMappings(catalog,undefined,productId).unlisted.map(item=>{
+  const coverage=auditProducts(catalog,undefined,productIds);
+  const entries=productIds.flatMap(productId=>coverage[productId].unlisted.map(item=>{
     const card=cards.get(item.cardId),market=SET_MARKETS[productId],details=market.unlisted?.find(row=>row.cardId===item.cardId&&row.language===item.language),review=exclusionReview(market,item.cardId,item.language);
     return{...item,...details,status:review?'no_product':details?.candidateProductIds?.length?'unverified':'unlisted',checkedAt:review?.checkedAt||details?.checkedAt,sources:[...new Set([...(review?.sources||[]),...(details?.sources||[])])],name:card.name,code:card.code,variantLabel:card.variantLabel,rarity:card.rarity,searches:marketSearches(card,market,item.language)};
   }));
@@ -807,14 +835,19 @@ async function command(){
     const index=process.argv.indexOf('--source-dir'),sourceDir=index>=0?process.argv[index+1]:null;
     if(index>=0&&!sourceDir)throw Error('Indica la cartella dei file ufficiali cm-products.json e cm-prices.json');
     const[products,prices]=sourceDir?await Promise.all(['products','prices'].map(async name=>JSON.parse(await readFile(path.join(sourceDir,'cm-'+name+'.json'),'utf8')))):await Promise.all([download(SOURCES.products),download(SOURCES.prices)]);
-    const guide=buildGuide(catalog,products,prices);
+    const summary={},guide=buildGuide(catalog,products,prices,summary);
     await writeFile(target,JSON.stringify(guide,null,2)+'\n');
-    console.log(JSON.stringify({createdAt:guide.createdAt,coverage:Object.fromEntries(Object.keys(SET_MARKETS).map(productId=>[productId,auditMappings(catalog,products,productId)])),prices:Object.fromEntries(Object.keys(SET_MARKETS).map(productId=>[productId,Object.fromEntries(['en','ja'].map(language=>{const report=languageReport(catalog,guide,language,productId);return[language,{associated:report.associated,withTrend:report.withTrend}];}))]))},null,2));
+    const totals={};
+    for(const id of Object.keys(SET_MARKETS))totals[id]={en:{associated:0,withTrend:0},ja:{associated:0,withTrend:0}};
+    for(const entry of guide.entries){
+      const count=totals[entry.productId][entry.language];
+      count.associated++;
+      if(positive(entry.trend))count.withTrend++;
+    }
+    console.log(JSON.stringify({createdAt:guide.createdAt,coverage:summary.coverage,prices:totals},null,2));
   }else if(action==='audit'){
-    const guide=JSON.parse(await readFile(target,'utf8')),coverage=Object.fromEntries(Object.keys(SET_MARKETS).map(productId=>[productId,auditMappings(catalog,undefined,productId)])),keys=new Set(guide.entries.map(entry=>entry.cardId+':'+entry.productId+':'+entry.language));
-    if(keys.size!==curatedBindings().length||guide.entries.length!==keys.size)throw Error('Listino incompleto o duplicato');
-    for(const{cardId,productId,language,idProduct}of curatedBindings()){const entry=guide.entries.find(entry=>entry.cardId===cardId&&entry.productId===productId&&entry.language===language);if(!entry||entry.idProduct!==idProduct||entry.idExpansion!==marketEdition(SET_MARKETS[productId],language,idProduct,cardId))throw Error('Listino diverso dalle associazioni curate: '+cardId);}
-    console.log(JSON.stringify(coverage,null,2));
+    const guide=JSON.parse(await readFile(target,'utf8'));
+    console.log(JSON.stringify(auditGuide(catalog,guide),null,2));
   }else if(action==='candidates'){
     const index=process.argv.indexOf('--source-dir'),sourceDir=index>=0?process.argv[index+1]:null,productId=process.argv[3]&&!process.argv[3].startsWith('--')?process.argv[3]:'OP18';
     const products=sourceDir?JSON.parse(await readFile(path.join(sourceDir,'cm-products.json'),'utf8')):await download(SOURCES.products);

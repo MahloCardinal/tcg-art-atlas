@@ -8836,10 +8836,14 @@
       {
         "cardId": "pk-cc_cosmic-eclipse-142-v-cosmos-holo-cosmic-eclipse-stamp",
         "language": "en",
-        "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
+        "reason": "La foto 408359 non ha il timbro Cosmic Eclipse sull’artwork. Manca una scheda verificata per questa stampa con timbro.",
         "candidateProductIds": [
           408359,
           450388
+        ],
+        "checkedAt": "2026-12-13",
+        "sources": [
+          "https://product-images.s3.cardmarket.com/51/CEC/408359/408359.jpg"
         ]
       }
     ],
@@ -109972,18 +109976,25 @@
           "source": "https://product-images.s3.cardmarket.com/51/sv1V/693158/693158.jpg",
           "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
         }
-      }
-    ],
-    "unlisted": [
+      },
       {
         "cardId": "pk-cc_scarlet-violet-054",
         "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          692946,
-          692947
-        ]
-      },
+        "idProduct": 692946,
+        "idExpansion": 5220,
+        "printing": "product",
+        "catalogName": "Quaquaval [Energy Carnival | Hydro Kick]",
+        "number": "54",
+        "image": "cards/pokemon/QUAXLY_MIMIKYU_EX_STARTER_SET_EX_JP/004_JAP.webp",
+        "sourceName": "Quaxly Mimikyu ex Starter Set ex",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5220",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/svAW/692946/692946.jpg",
+          "comparison": "Scansione giapponese svAW 004/023 con la finitura del mazzo. La seconda scheda (692947) riporta Holo Version sulla scansione."
+        }
+      }
+    ],
+    "unlisted": [
       {
         "cardId": "pk-cc_scarlet-violet-081-v-jumbo-redacted-print",
         "language": "en",

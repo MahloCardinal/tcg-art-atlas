@@ -396229,6 +396229,14 @@
       "avg30": 2.9
     },
     {
+      "cardId": "pk-cc_lost-thunder-172-v-reverse-holo-league-cup-stamp",
+      "productId": "cc_lost-thunder",
+      "language": "en",
+      "idProduct": 407379,
+      "idExpansion": 2370,
+      "trend": null
+    },
+    {
       "cardId": "pk-cc_team-up-1",
       "productId": "cc_team-up",
       "language": "en",
@@ -508595,6 +508603,20 @@
       "avg30": 2.17
     },
     {
+      "cardId": "pk-cc_scarlet-violet-054",
+      "productId": "cc_scarlet-violet",
+      "language": "ja",
+      "idProduct": 692946,
+      "idExpansion": 5220,
+      "sourceName": "Quaxly Mimikyu ex Starter Set ex",
+      "trend": 0.81,
+      "low": 0.39,
+      "avg": 0.5,
+      "avg1": 0.5,
+      "avg7": 1.33,
+      "avg30": 2.21
+    },
+    {
       "cardId": "pk-cc_paldea-evolved-001",
       "productId": "cc_paldea-evolved",
       "language": "en",
@@ -569278,6 +569300,76 @@
       "avg1": 349.99,
       "avg7": 274.12,
       "avg30": 184.83
+    },
+    {
+      "cardId": "pk-jp_tag-all-stars-no-227",
+      "productId": "jp_tag-all-stars",
+      "language": "ja",
+      "idProduct": 574326,
+      "idExpansion": 3776,
+      "sourceName": "Tag All Stars",
+      "trend": null,
+      "low": 0.06
+    },
+    {
+      "cardId": "pk-jp_tag-all-stars-no-228",
+      "productId": "jp_tag-all-stars",
+      "language": "ja",
+      "idProduct": 574327,
+      "idExpansion": 3776,
+      "sourceName": "Tag All Stars",
+      "trend": null,
+      "low": 0.04
+    },
+    {
+      "cardId": "pk-jp_tag-all-stars-no-229",
+      "productId": "jp_tag-all-stars",
+      "language": "ja",
+      "idProduct": 574328,
+      "idExpansion": 3776,
+      "sourceName": "Tag All Stars",
+      "trend": null,
+      "low": 0.04
+    },
+    {
+      "cardId": "pk-jp_tag-all-stars-no-230",
+      "productId": "jp_tag-all-stars",
+      "language": "ja",
+      "idProduct": 574329,
+      "idExpansion": 3776,
+      "sourceName": "Tag All Stars",
+      "trend": null,
+      "low": 0.05
+    },
+    {
+      "cardId": "pk-jp_tag-all-stars-no-231",
+      "productId": "jp_tag-all-stars",
+      "language": "ja",
+      "idProduct": 574330,
+      "idExpansion": 3776,
+      "sourceName": "Tag All Stars",
+      "trend": null,
+      "low": 0.03
+    },
+    {
+      "cardId": "pk-jp_tag-all-stars-no-233",
+      "productId": "jp_tag-all-stars",
+      "language": "ja",
+      "idProduct": 574332,
+      "idExpansion": 3776,
+      "sourceName": "Tag All Stars",
+      "trend": null,
+      "low": 0.1
+    },
+    {
+      "cardId": "pk-jp_tag-all-stars-no-235",
+      "productId": "jp_tag-all-stars",
+      "language": "ja",
+      "idProduct": 574334,
+      "idExpansion": 3776,
+      "sourceName": "Tag All Stars",
+      "trend": null,
+      "low": 0.29
     },
     {
       "cardId": "pk-jp_tag-team-gx-starter-sets-001",
