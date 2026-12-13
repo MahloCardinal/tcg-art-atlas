@@ -4,7 +4,8 @@ import {fileURLToPath} from 'node:url';
 import path from 'node:path';
 import {execFileSync} from 'node:child_process';
 import {gzipSync} from 'node:zlib';
-import {createHash} from 'node:crypto';
+import {createHash,randomUUID} from 'node:crypto';
+import {setTimeout as delay} from 'node:timers/promises';
 import {loadCatalog} from './catalog.mjs';
 import {auditPokemonGuide} from './cardmarket-pokemon.mjs';
 import {auditGuide} from './cardmarket.mjs';
@@ -24,12 +25,45 @@ export async function priceCommit(previous,commit,guides,readOnline){
 }
 export function pricePlan(previous,files,commit,guides){
   if(previous.labels?.github_commit!==commit||previous.labels?.github_repository!==REPOSITORY_ID)throw Error('Pubblicare prima il commit del sito: i prezzi devono usare gli abbinamenti online.');
-  const updated={...files},payloads=new Map(),changed=[];let bytes=0;
+  const updated={...files},payloads=new Map(),contentHashes=new Map(),changed=[];let bytes=0;
   for(let i=0;i<PRICE_FILES.length;i++){
     const raw=Buffer.from(JSON.stringify(guides[i])+'\n'),packed=gzipSync(raw,{level:9}),digest=createHash('sha256').update(packed).digest('hex');
+    contentHashes.set(PRICE_FILES[i],createHash('sha256').update(raw).digest('hex'));
     if(files[PRICE_FILES[i]]!==digest){updated[PRICE_FILES[i]]=digest;payloads.set(digest,packed);changed.push(PRICE_FILES[i]);bytes+=raw.length;}
   }
-  return {plan:{schemaVersion:1,repository:REPOSITORY,repositoryId:REPOSITORY_ID,site:SITE,target:commit,baseline:commit,previousVersion:previous.name,previousConfig:previous.config,config:previous.config,files:updated,changed,removed:[],payloads:[...payloads.keys()],upperBytes:Number(previous.versionBytes)+bytes},payloads};
+  return {plan:{schemaVersion:1,repository:REPOSITORY,repositoryId:REPOSITORY_ID,site:SITE,target:commit,baseline:commit,previousVersion:previous.name,previousConfig:previous.config,config:previous.config,files:updated,changed,removed:[],payloads:[...payloads.keys()],upperBytes:Number(previous.versionBytes)+bytes},payloads,contentHashes};
+}
+
+export async function verifyPublishedPrices(contentHashes,version,{
+  fetchFile=fetch,
+  retryDelays=[1500,3000,6000,12000],
+}={}) {
+  const verificationId=version.split('/').at(-1)+'-'+randomUUID();
+  for (const [file,expected] of contentHashes) {
+    let lastError;
+    for (const [attempt,wait] of [0,...retryDelays].entries()) {
+      if (wait) await delay(wait);
+      const url=new URL(file,`https://${SITE}.web.app`);
+      // Use a fresh cache key even if an edge still serves the previous release.
+      url.searchParams.set('verify',`${verificationId}-${attempt}`);
+      try {
+        const response=await fetchFile(url,{cache:'no-store',signal:AbortSignal.timeout(25000)});
+        if (!response.ok) {
+          await response.body?.cancel();
+          throw Error(`HTTP ${response.status}`);
+        }
+        const actual=createHash('sha256').update(Buffer.from(await response.arrayBuffer())).digest('hex');
+        if (actual===expected) {
+          lastError=undefined;
+          break;
+        }
+        lastError=Error(`SHA-256 ricevuto ${actual.slice(0,12)}, atteso ${expected.slice(0,12)}`);
+      } catch (error) {
+        lastError=error;
+      }
+    }
+    if (lastError) throw Error(`Verifica del listino ${file} sulla release ${version} fallita dopo ${retryDelays.length+1} tentativi: ${lastError.message}`,{cause:lastError});
+  }
 }
 async function main(){
   const guides=await Promise.all(PRICE_FILES.map(file=>readFile(path.join(root,'public',file.slice(1)),'utf8').then(JSON.parse)));
@@ -51,11 +85,14 @@ async function main(){
     const cutoff=Date.parse(guide.createdAt.slice(0,10))-32*86400000;
     guide.history=Object.fromEntries(Object.entries(history).filter(([date])=>Date.parse(date)>=cutoff));
   }
-  const {plan,payloads}=pricePlan(previous,files,baseline,guides);
+  const {plan,payloads,contentHashes}=pricePlan(previous,files,baseline,guides);
   await configureUploads(api);
-  const result=await publish(api,plan,{readPayload:digest=>payloads.get(digest),verifyOnline:async()=>{
-    for(let i=0;i<PRICE_FILES.length;i++){const response=await fetch('https://'+SITE+'.web.app'+PRICE_FILES[i],{cache:'no-store'});if(!response.ok||JSON.stringify(await response.json())!==JSON.stringify(guides[i]))throw Error('Listino pubblicato diverso: '+PRICE_FILES[i]);}
-  },cleanup:()=>cleanupHostingVersions(api.client)});
+  const result=await publish(api,plan,{
+    readPayload:digest=>payloads.get(digest),
+    verifyOnline:(_plan,version)=>verifyPublishedPrices(contentHashes,version),
+    cleanup:()=>cleanupHostingVersions(api.client),
+  });
+  if (result.skipped) await verifyPublishedPrices(contentHashes,previous.name);
   console.log(JSON.stringify(result));
 }
 if(process.argv[1]&&path.resolve(process.argv[1])===fileURLToPath(import.meta.url))main().catch(error=>{console.error(error.message);process.exitCode=1;});

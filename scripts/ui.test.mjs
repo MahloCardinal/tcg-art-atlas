@@ -36,13 +36,19 @@ function fixture(){
   return{context,document,api:runInContext('({markupNode,patchPopupContent,reconcileChildren,cardProductImages,cardDisplaySet,loadVisibleImages})',context)};
 }
 
-test('La ricerca ignora un solo carattere e gli spazi e non ridisegna risultati identici',()=>{
+test('La ricerca ignora gli spazi ripetuti e lo spazio finale completa una parola',()=>{
   const {context,document}=fixture(),bind=runInContext('bindSearchInput',context),active=runInContext('activeSearchQuery',context),input=document.createElement('input'),state={query:''};let redraws=0;
   bind(input,state,'query',()=>redraws++);
-  for(const [text,expected]of [[' a ',0],[' a b ',1],['ab',2],['AB ',2],['a',3],['  ',3],['pk',4]]){
+  for(const [text,expected]of [[' a ',0],[' a b ',1],['ab',2],['AB ',3],['  AB   ',3],['a',4],['  ',4],['pk',5]]){
     input.value=text;input.dispatchEvent(new document.defaultView.Event('input'));assert.equal(redraws,expected,text);assert.equal(state.query,text);
   }
-  assert.equal(active(' a '),'');assert.equal(active('  a b '),'a b');
+  assert.equal(active(' a '),'');assert.equal(active('  a b '),'a b ');
+  const filter=runInContext('filterCards',context);
+  const cards=['Mew','Ancient Mew','Mew-EX','Mewtwo','Smew'].map(name=>({id:name,name,game:'pokemon'}));
+  const names=query=>Array.from(filter(cards,{game:'pokemon',query}),card=>card.name).sort();
+  assert.deepEqual(names('Mew'),['Ancient Mew','Mew','Mew-EX','Mewtwo','Smew']);
+  assert.deepEqual(names('Mew '),['Ancient Mew','Mew','Mew-EX']);
+  assert.deepEqual(names('ancient mew '),['Ancient Mew']);
 });
 
 test('I crediti condivisi hanno sezioni individuali e Pikachu Project riunisce gli anni',()=>{
@@ -111,6 +117,18 @@ test('Cambiare gioco mantiene la sezione e aggiorna catalogo, espansioni e illus
   }
   const state={view:'catalog',game:'pokemon'};
   change(state,'pokemon',{navigate:()=>assert.fail('Nessuna navigazione selezionando il gioco già attivo'),syncHeader(){}});
+});
+
+test('All’avvio la rotta esplicita prevale sul gioco del dispositivo e le vecchie preferenze vengono recuperate',()=>{
+  const {context}=fixture();
+  const {savedDeviceGame,routeSelection,STORAGE_KEY,DEVICE_GAME_KEY}=runInContext('({savedDeviceGame,routeSelection,STORAGE_KEY,DEVICE_GAME_KEY})',context);
+  const key=STORAGE_KEY+'.preferences.';
+  const entries=new Map([[key+'a','{"game":"pokemon","savedAt":10}'],[key+'b','{"game":"onepiece","savedAt":20}'],[key+'c','corrotto']]);
+  const storage={getItem:name=>entries.get(name),key:index=>[...entries.keys()][index],get length(){return entries.size;}};
+  assert.equal(routeSelection('#home',savedDeviceGame(storage)).game,'onepiece');
+  assert.equal(routeSelection('#catalogo/pokemon/BASE_SET',savedDeviceGame(storage)).game,'pokemon');
+  entries.set(DEVICE_GAME_KEY,'pokemon');
+  assert.equal(routeSelection('#home',savedDeviceGame(storage)).game,'pokemon');
 });
 
 test('Aprire il menu mobile non nasconde Altri filtri e non modifica il suo contenitore',()=>{

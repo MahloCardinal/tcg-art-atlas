@@ -5,6 +5,25 @@ function popupLanguages(images) {
   const rank = language => language === 'en' ? 0 : language === 'ja' ? 1 : 2;
   return (choices.length ? choices : [...images]).sort((a,b)=>rank(a.language)-rank(b.language));
 }
+const cardLanguageFlags = {
+  en: '<path fill="#163878" d="M0 0h60v40H0z"/><path stroke="#fff" stroke-width="9" d="m0 0 60 40M0 40 60 0"/><path stroke="#cf243a" stroke-width="4" d="m0 0 60 40M0 40 60 0"/><path stroke="#fff" stroke-width="14" d="M30 0v40M0 20h60"/><path stroke="#cf243a" stroke-width="8" d="M30 0v40M0 20h60"/>',
+  ja: '<circle cx="30" cy="20" r="12" fill="#bc002d"/>',
+  it: '<path fill="#009246" d="M0 0h20v40H0z"/><path fill="#ce2b37" d="M40 0h20v40H40z"/>',
+  fr: '<path fill="#002654" d="M0 0h20v40H0z"/><path fill="#ed2939" d="M40 0h20v40H40z"/>',
+  de: '<path d="M0 0h60v14H0z"/><path fill="#d00" d="M0 14h60v13H0z"/><path fill="#ffce00" d="M0 27h60v13H0z"/>',
+  es: '<path fill="#aa151b" d="M0 0h60v40H0z"/><path fill="#f1bf00" d="M0 10h60v20H0z"/><path fill="#aa151b" d="M14 15h8v9l-4 3-4-3z"/>',
+  pt: '<path fill="#d00" d="M0 0h60v40H0z"/><path fill="#046a38" d="M0 0h24v40H0z"/><circle cx="24" cy="20" r="7" fill="#ffcc00"/><path fill="#d00" d="M20 15h8v8l-4 3-4-3z"/>',
+  ko: '<g transform="rotate(32 30 20)"><circle cx="30" cy="20" r="9" fill="#cd2e3a"/><path fill="#0047a0" d="M21 20a9 9 0 0 0 18 0 4.5 4.5 0 0 1-9 0 4.5 4.5 0 0 0-9 0"/><path stroke="#20232d" stroke-width="1.6" d="M14 14v12m3-12v12m-6-12v12m32-12v12m3-12v12m3-12v12"/></g>',
+  pl: '<path fill="#dc143c" d="M0 20h60v20H0z"/>',
+  nl: '<path fill="#ae1c28" d="M0 0h60v13H0z"/><path fill="#21468b" d="M0 27h60v13H0z"/>',
+  'zh-hant': '<path fill="#fe0000" d="M0 0h60v40H0z"/><path fill="#000095" d="M0 0h30v20H0z"/><circle fill="#fff" cx="15" cy="10" r="5"/>',
+};
+function cardLanguageFlag(language) {
+  const flag = cardLanguageFlags[language];
+  return flag
+    ? `<svg viewBox="0 0 60 40" aria-hidden="true"><path fill="#fff" d="M0 0h60v40H0z"/>${flag}</svg>`
+    : `<span aria-hidden="true">${/^[a-z]{2}$/.test(language) ? language.toUpperCase() : '—'}</span>`;
+}
 function pokemonPrintTypes(card) {
   const names = {holo:'Holo',reverse:'Reverse holo',firstEdition:'1° edizione',wPromo:'W Promo'};
   const values = [...new Set([...(card.printings || [card]).flatMap(print=>print.finishes || []), ...(card.editions || [])])].filter(value=>value && !['normal','standard','non_holo','non holo','non-holo'].includes(normalize(value)));
@@ -298,7 +317,7 @@ function createCardDialog({
       <div class="detail-info"><div class="detail-info-content">
         <header class="detail-heading">${favoriteMarkup(card,true,activeVersion.productId||card.setId,image.language)}<h2 id="detail-title">${esc(card.name)}</h2></header>
         <dl class="detail-facts">${facts.map(([name, value, markup], index) => `<div><dt>${esc(name)}</dt><dd>${markup ? factValue(value) : esc(factValue(value))}</dd></div>${index === 0 && card.category !== 'DON!!' ? `<div class="card-identity-row"><dt class="inline-facts"><span>${card.game === 'pokemon' ? 'Numero' : 'Codice'}</span><span>Rarità</span></dt><dd class="inline-facts"><span class="card-number">${esc(numbersLabel(card))}</span><span>${esc(factValue(cardRarities(card).join(' / ')))}</span></dd></div>` : ''}`).join('')}
-          <div class="language-row"><dt>Lingua</dt><dd>${versions.length > 1 ? `<div class="language-switch" role="group" aria-label="Lingua della carta">${versions.map(version => `<button type="button" data-image-language="${esc(version.language)}" aria-pressed="${version.language === image.language}">${esc(languageName(version.language))}</button>`).join('')}</div>` : `<span>${esc(languageName(image.language))}</span>`}</dd></div>
+          <div class="language-row"><dt>Lingua</dt><dd>${versions.length > 1 ? `<div class="language-switch" role="group" aria-label="Lingua della carta">${versions.map(version => `<button type="button" data-image-language="${esc(version.language)}" aria-pressed="${version.language === image.language}" aria-label="${esc(languageName(version.language))}" title="${esc(languageName(version.language))}">${cardLanguageFlag(version.language)}</button>`).join('')}</div>` : `<span>${esc(languageName(image.language))}</span>`}</dd></div>
           ${printTypes ? `<div class="print-types-row"><dt>Tipologie</dt><dd>${esc(printTypes)}</dd></div>` : ''}
           <div class="release-date-row"><dt>Uscita</dt><dd class="inline-facts release-date-values">${popupReleaseDateRows(displaySet,card).map(row => `<span>${row.region ? `<span class="region-code">${esc(row.region)}:</span> ` : ''}${row.date ? `<time datetime="${esc(row.date)}" title="${esc(dateLabel(row.date)+(card.releaseDateDayDefault ? " — giorno 1 convenzionale: la fonte indica solo il mese" : card.releaseDateSharedJapanese ? " — prima distribuzione giapponese" : ""))}">${shortDateLabel(row.date)}</time>` : 'N.D.'}</span>`).join('')}</dd></div>
           <div class="cardmarket-price-row"><dt>Prezzo (trend)</dt><dd class="cardmarket-price-value" aria-live="polite">${expansionReferences.map(() => '<span class="price-reference">N.D.</span>').join('')}</dd></div>
@@ -324,7 +343,7 @@ function createCardDialog({
     if (variantsChanged) { stopVariantImages(); stopVariantImages = loadVisibleImages($('.detail-variants',dialog)); }
   }
   $('#card-dialog').addEventListener('pointerdown',event=>{
-    if (event.target.closest('.variant-thumb')) event.preventDefault();
+    if (event.target.closest('.variant-thumb, .price-reference a')) event.preventDefault();
   });
   $('#card-dialog').addEventListener('close',()=>{
     imageLanguages.clear();

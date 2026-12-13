@@ -18,8 +18,27 @@ function routeSelection(hash, currentGame = 'pokemon') {
   const selectedGame=view === 'illustrator' ? rawSet : game;
   return {view, game:['pokemon','onepiece'].includes(selectedGame) ? selectedGame : currentGame, rawIllustrator:view === 'illustrator' ? game || '' : '', rawSet:view === 'illustrator' ? '' : rawSet};
 }
+const DEVICE_GAME_KEY = 'tcg-art-atlas.game';
+const validGame = game => game === 'pokemon' || game === 'onepiece';
+function savedDeviceGame(storage) {
+  const saved = storage.getItem(DEVICE_GAME_KEY);
+  if (validGame(saved)) return saved;
+
+  // Recover the last selection on devices that saved it only as an account preference.
+  let latest;
+  for (let index = 0; index < storage.length; index++) {
+    const key = storage.key(index);
+    if (!key?.startsWith(STORAGE_KEY+'.preferences.')) continue;
+    try {
+      const preference = JSON.parse(storage.getItem(key));
+      if (validGame(preference?.game) && Number.isFinite(preference.savedAt) &&
+          (!latest || preference.savedAt > latest.savedAt)) latest = preference;
+    } catch {}
+  }
+  return latest?.game;
+}
 function changeHeaderGame(state, game, {navigate, syncHeader}) {
-  if (!['pokemon','onepiece'].includes(game)) return;
+  if (!validGame(game)) return;
   syncHeader(game);
   if (state.game !== game && ['catalog','expansions','illustrators','illustrator'].includes(state.view)) return navigate(state.view,game);
   state.game = game;
@@ -227,8 +246,14 @@ const shapes = {
 const icon = name => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${shapes[name] || shapes.cards}</svg>`;
 $$('[data-icon]').forEach(el => { el.innerHTML = icon(el.dataset.icon); });
 
-const initialRoute = routeSelection(location.hash);
+let savedGame;
+try { savedGame = savedDeviceGame(localStorage); } catch {}
+const initialRoute = routeSelection(location.hash, savedGame);
 const state = { game: initialRoute.game, view: initialRoute.view, illustrator: '', artistCardQuery: '', artistQuery: '', ...defaultExpansionFilters(initialRoute.game), ...defaultCatalogFilters(initialRoute.game), favoriteSort:'recent', ownedSort:'recent', size: window.matchMedia('(max-width: 700px)').matches ? 'small' : 'medium' };
+function saveDeviceGame(game) {
+  if (savedGame === game) return;
+  try { localStorage.setItem(DEVICE_GAME_KEY,game); savedGame = game; } catch {}
+}
 const viewFilterMemory = new Map();
 let catalog;
 let catalogRequest, catalogIdleTimer;
@@ -370,9 +395,15 @@ function syncFilters() {
 const mobileFilterMedia = window.matchMedia('(max-width: 700px)');
 const desktopFilters=window.matchMedia('(min-width:701px)');
 function positionCatalogSearch(){
-  const controls=$('.catalog-search-controls'),row=$('.catalog-search-row'),chips=$('#filter-chips');
-  if(desktopFilters.matches) $('#filters').append(row,chips);
-  else { controls.prepend(row); $('.catalog-toolbar').append(chips); }
+  const controls=$('.catalog-search-controls'),row=$('.catalog-search-row'),chips=$('#filter-chips'),reset=$('#reset-filters');
+  if(desktopFilters.matches) {
+    $('#filters .filter-bar').append(reset);
+    $('#filters').append(row,chips);
+  } else {
+    row.append(reset);
+    controls.prepend(row);
+    $('.catalog-toolbar').append(chips);
+  }
 }
 desktopFilters.addEventListener('change',positionCatalogSearch);
 positionCatalogSearch();
@@ -408,6 +439,7 @@ function syncMobileNavigation() {
     if(active)button.setAttribute('aria-current','page');else button.removeAttribute('aria-current');
   }
 }
+syncHeaderGame();
 syncHeaderLayout();
 mobileFilterMedia.addEventListener('change', syncHeaderLayout);
 let mobileFiltersOpen = false;
@@ -463,6 +495,9 @@ function openChoicePanel(choice) {
   choice.root.classList.add('is-open');
   choice.trigger.setAttribute('aria-expanded','true');
   choice.options.hidden = false;
+  positionChoicePanel(choice);
+}
+function positionChoicePanel(choice) {
   if(mobileFilterMedia.matches && choice.root.closest('#filters') && typeof choice.options.showPopover === 'function'){
     openSheetFilterPopover(choice.options,choice.trigger);
     return;
@@ -474,13 +509,14 @@ function openChoicePanel(choice) {
   Object.assign(choice.options.style,{top:upward ? 'auto' : 'calc(100% + 5px)',bottom:upward ? 'calc(100% + 5px)' : 'auto',maxHeight:`${Math.max(40,Math.min(260,upward ? above : below))}px`});
   if (choice.root.closest('dialog') && typeof choice.options.showPopover === 'function') {
     // Let long menus extend outside the dialog without changing its size.
+    const opening = !choice.options.hasAttribute('popover');
     choice.options.setAttribute('popover','manual');
     Object.assign(choice.options.style,{
       left:box.left+'px', width:box.width+'px',
       top:upward ? 'auto' : (box.bottom+5)+'px',
       bottom:upward ? (innerHeight-box.top+5)+'px' : 'auto'
     });
-    choice.options.showPopover();
+    if (opening) choice.options.showPopover();
   }
 }
 for (const id of ['sort','art-filter','expansion-category','card-size','favorite-list','default-favorite-list','purchase-list']) {
@@ -625,6 +661,11 @@ $$('.multi-filter').forEach(filter => {
   });
 });
 document.addEventListener('click', event => {
+  const search = document.activeElement;
+  if (mobileFilterMedia.matches && search?.matches('input[type=search]') &&
+      event.target.closest('button:not(:disabled), summary, a[href]')) search.blur();
+}, true);
+document.addEventListener('click', event => {
   if (!event.target.closest('.multi-filter, .choice-select')) closeFilterPanels();
   if (!event.target.closest('#list-options')) $('#list-options').open=false;
   if (!event.target.closest('.game-picker')) $('#game-picker').open = false;
@@ -637,9 +678,21 @@ $('#site-menu').addEventListener('toggle', () => {
   else syncMobileFilters();
 });
 bindOutsideMenuDismiss($('#site-menu'), document, event => !$('#logout-confirm').hidden || !!event.target.closest('.mobile-dock'));
-window.addEventListener('resize', () => { closeFilterPanels(); syncMobileFilters(); });
+let filterPositionFrame;
+function scheduleFilterPosition() {
+  if (filterPositionFrame !== undefined) return;
+  if (!$('.multi-filter[open], .choice-select.is-open')) return;
+  filterPositionFrame = requestAnimationFrame(() => {
+    filterPositionFrame = undefined;
+    $$('.multi-filter[open]').forEach(positionFilterPanel);
+    for (const choice of choiceSelects.values()) {
+      if (choice.root.classList.contains('is-open')) positionChoicePanel(choice);
+    }
+  });
+}
+window.addEventListener('resize', () => { syncMobileFilters(); scheduleFilterPosition(); });
 window.addEventListener('scroll', event => {
-  if (!(event.target instanceof Element) || !event.target.closest('.filter-options')) closeFilterPanels();
+  if (!(event.target instanceof Element) || !event.target.closest('.filter-options')) scheduleFilterPosition();
 }, true);
 function syncBackToTop() {
   const expansions = state.view === 'expansions';
@@ -740,6 +793,8 @@ function readRoute() {
   const route = routeSelection(location.hash, state.game);
   state.view = route.view;
   state.game = route.game;
+  saveDeviceGame(state.game);
+  syncHeaderGame();
   if (collectionRoute() && pendingAccount && !pendingAccount.uid) { navigate('favorites'); return; }
   if (state.view === 'home') { delete document.documentElement.dataset.appLoading; render(); window.scrollTo({top:0}); return; }
   if (!catalog) { showRouteLoading(); requestCatalog(); return; }
@@ -799,6 +854,7 @@ function syncHeaderGame(game = state.game) {
   const source = new URL(`logos/${game}/${game}_logo.webp`, assetBase).href;
   if (logo.src !== source) logo.src = source;
   logo.alt = game === 'pokemon' ? 'Pokémon Trading Card Game' : 'One Piece Card Game';
+  $('#game-picker').dataset.ready = '';
 }
 function render(loading = false) {
   const home = state.view === 'home';
@@ -817,7 +873,6 @@ function render(loading = false) {
     if(active)button.setAttribute('aria-current','page');else button.removeAttribute('aria-current');
   }
   syncMobileNavigation();
-  syncHeaderGame();
   if (loading) return;
   if (home) { stopGalleryImages(); stopExpansionImages(); galleryObserver?.disconnect(); backTop.hidden = true; syncMobileFilters(); warmHomeImages(); return; }
   clearTimeout(homeImagesTimer); stopHomeImages(); homeImagesStarted = false;
@@ -1269,6 +1324,7 @@ document.addEventListener('click', event => {
   if (button.dataset.view) return navigate(button.dataset.view);
   if (button.dataset.game) {
     changeHeaderGame(state,button.dataset.game,{navigate,syncHeader:syncHeaderGame});
+    saveDeviceGame(state.game);
     rememberAccountPreferences();
     $('#game-picker').open = false;
     return;
@@ -1605,6 +1661,7 @@ function restoreAccountPreferences(uid,loading) {
   try {
     globalThis.TCG_I18N?.setLanguage(preferences.language);
     changeHeaderGame(state,preferences.game,{navigate,syncHeader:syncHeaderGame});
+    saveDeviceGame(state.game);
   } finally { restoringAccountPreferences=false; }
   if (preferences===local && libraryStore?.scope?.ready && JSON.stringify(local)!==JSON.stringify(remote)) {
     collection={...collection,preferences};

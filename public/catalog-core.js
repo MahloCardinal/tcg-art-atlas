@@ -2,9 +2,21 @@
 
 const normalize = (text) => String(text).normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
 const activeSearchQuery = value => {
-  const query = normalize(value || '').trim().replace(/\s+/g,' ');
-  return query.replace(/\s/g,'').length >= 2 ? query : '';
+  const query = normalize(value || '').trimStart().replace(/\s+/g,' ');
+  return query.replace(/ /g,'').length >= 2 ? query : '';
 };
+
+function searchMatcher(value) {
+  const query = activeSearchQuery(value);
+  if (!query) return null;
+  const terms = query.split(' ');
+  const prefix = terms.pop();
+  const words = terms.map(term => {
+    const literal = term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    return new RegExp(`(?:^|[^\\p{L}\\p{N}])${literal}(?![\\p{L}\\p{N}])`, 'u');
+  });
+  return text => (!prefix || text.includes(prefix)) && words.every(word => word.test(text));
+}
 
 const traitNames = { Grass: 'Erba', Fire: 'Fuoco', Water: 'Acqua', Lightning: 'Elettro', Psychic: 'Psico', Fighting: 'Lotta', Darkness: 'Buio', Metal: 'Acciaio', Dragon: 'Drago', Fairy: 'Folletto', Colorless: 'Incolore', Trainer: 'Addestramento', Stadium: 'Stadio', Energy: 'Energia', Extra: 'Extra', Unknown: 'Non indicato', Red: 'Rosso', Green: 'Verde', Blue: 'Blu', Purple: 'Viola', Black: 'Nero', Yellow: 'Giallo' };
 const categoryNames = { LEADER: 'Leader', CHARACTER: 'Personaggio', EVENT: 'Evento', STAGE: 'Stage', 'DON!!': 'DON!!' };
@@ -150,7 +162,7 @@ function orderedFilterCards(cards, filters) {
   return cache.get(key);
 }
 function filterCards(cards, filters, favorites = []) {
-  const query = activeSearchQuery(filters.query).split(' ').filter(Boolean);
+  const matchesSearch = searchMatcher(filters.query);
   const favoriteSet = favorites instanceof Set ? favorites : new Set(favorites);
   const selectedRarities = (filters.rarities ?? filters.rarity)?.map?.(value=>canonicalRarity(value,filters.game)) || canonicalRarity(filters.rarities ?? filters.rarity,filters.game);
   const selectedSets = filters.sets ?? filters.set;
@@ -164,12 +176,12 @@ function filterCards(cards, filters, favorites = []) {
     if (card.game === 'onepiece' && card.category === 'DON!!' && !includeDon) return false;
     if (artist && !data.artists.includes(artist) || !matchesAny(filters.categories,[card.category]) || !matchesAny(selectedSets,data.sets) || !matchesAny(selectedRarities,data.rarities) || !matchesAny(filters.traits,data.traits) || filters.onlyFavorites && !favoriteSet.has(card.id)) return false;
     if (card.game !== 'pokemon' && filters.art && filters.art !== 'all' && card.isAlternative !== (filters.art === 'alternative') && !(filters.art === 'standard' && !standardCodes.has(cardArtworkKey(card)))) return false;
-    if (!query.length) return true;
+    if (!matchesSearch) return true;
     if (filters.searchExpansions && data.expansionNames !== filters.expansionNames) {
       data.expansionNames = filters.expansionNames;
       data.expansionText = artistCardSearchText(card,filters.expansionNames);
     }
-    return query.every(word=>(filters.searchExpansions ? data.expansionText ?? artistCardSearchText(card,filters.expansionNames) : data.text).includes(word));
+    return matchesSearch(filters.searchExpansions ? data.expansionText ?? artistCardSearchText(card,filters.expansionNames) : data.text);
   });
 }
 
@@ -339,8 +351,8 @@ function catalogSetSelections(game, setId, sets, aliases = {}) {
   return sets.some(set => `${set.game}:${set.id}` === key) ? [key] : [];
 }
 function filterExpansionSets(sets, filters, categories = expansionCategoryMap(sets.filter(set => set.game === filters.game))) {
-  const words = activeSearchQuery(filters.query).split(' ').filter(Boolean);
-  return sets.filter(set => set.game === filters.game && words.every(word => normalize(`${set.name} ${set.id}`).includes(word)) &&
+  const matchesSearch = searchMatcher(filters.query);
+  return sets.filter(set => set.game === filters.game && (!matchesSearch || matchesSearch(normalize(`${set.name} ${set.id}`))) &&
     (!filters.language || filters.language === 'all' || (set.languages || [set.language]).includes(filters.language)) &&
     (!filters.category || filters.category === 'all' || categories.get(`${set.game}:${set.id}`) === filters.category));
 }
@@ -387,8 +399,10 @@ function indexIllustrators(cards) {
     .sort((a, b) => a.name.localeCompare(b.name, 'it', { sensitivity: 'base' }));
 }
 function filterIllustrators(artists, query, game = 'all') {
-  const words = illustratorKey(activeSearchQuery(query)).split(/\s+/).filter(Boolean);
-  return artists.filter(artist => (game === 'all' || artist.games[game] > 0) && words.every(word => normalize((artist.searchNames || [artist.name]).join(' ')).includes(word)));
+  const text = activeSearchQuery(query);
+  const term = illustratorKey(text);
+  const matchesSearch = searchMatcher(text.endsWith(' ') ? term+' ' : term);
+  return artists.filter(artist => (game === 'all' || artist.games[game] > 0) && (!matchesSearch || matchesSearch(normalize((artist.searchNames || [artist.name]).join(' ')))));
 }
 function groupExpansionSets(sets) {
   const groups = new Map();

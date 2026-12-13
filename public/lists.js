@@ -157,9 +157,8 @@ function loadCollection(storage) {
 }
 
 function filterOwnedCards(ids,cards,filters) {
-  const query=activeSearchQuery(filters.query).split(' ').filter(Boolean);
-  return ids.map(id=>cards.get(id)).filter(card=>card &&
-    (!query.length || query.every(word=>cardFilterData(card).text.includes(word))));
+  const matchesSearch=searchMatcher(filters.query);
+  return ids.map(id=>cards.get(id)).filter(card=>card && (!matchesSearch || matchesSearch(cardFilterData(card).text)));
 }
 
 function syncPurchaseEditor(input) {

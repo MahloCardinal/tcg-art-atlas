@@ -224,7 +224,7 @@ export async function publish(api,plan,{readPayload,verifyHead=async()=>{},verif
   assert.equal((await live(api)).name,expected,'Un altro deploy è intervenuto: nuova versione non pubblicata');
   await verifyHead();
   await api.request('POST',base+'/channels/live/releases',{message:'GitHub '+plan.target+' — incrementale'},{versionName:created.name});
-  await verifyOnline(plan);
+  await verifyOnline(plan,created.name);
   await cleanup();
   return{version:created.name,uploaded:required.size,reused:Object.keys(plan.files).length-plan.changed.length,changed:plan.changed.length,removed:plan.removed.length};
   }catch(error){

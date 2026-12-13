@@ -75,10 +75,12 @@ html[data-view=home] .home-page::before { content: ''; position: absolute; inset
 .expansion-reference a { -webkit-user-select: text; user-select: text; -webkit-user-drag: none; }
 .detail-facts .expansion-reference+.expansion-reference { margin-top: 5px; }
 
-.language-switch { display: inline-flex; align-items: center; vertical-align: middle; box-sizing: border-box; gap: 3px; padding: 3px; border: 1px solid var(--line); border-radius: 22px; background: var(--surface); }
-.language-switch button { display: inline-flex; align-items: center; justify-content: center; height: 20px; line-height: 1; box-sizing: border-box; padding: 0 9px; border: 0; border-radius: 18px; font: inherit; font-size: 12px; font-weight: 600; color: var(--muted); background: transparent; }
-.language-switch button[aria-pressed=true] { color: #24232b; background: var(--accent); padding-bottom: 2px;}
-.language-switch button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.language-switch { display:inline-flex; align-items:center; vertical-align:middle; gap:3px; padding:3px; border:1px solid var(--line); border-radius:6px; background:var(--surface); }
+.language-switch button { display:inline-grid; place-items:center; min-width:30px; height:20px; padding:0 4px; border:1px solid transparent; border-radius:3px; font-size:10px; color:var(--text); background:transparent; }
+.language-switch button svg { display:block; width:19px; height:13px; border-radius:2px; }
+.language-switch button[aria-pressed=false] svg { opacity:.62; }
+.language-switch button[aria-pressed=true] { border-color:var(--accent); background:#d59aa940; }
+.language-switch button:focus-visible { border-color:var(--text); outline:none; }
 .detail-variants { margin-top: 20px; }
 .detail-variants h3 { margin: 0 0 10px; font-size: 14px; }
 .detail-variants .variant-list { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 8px; overflow: visible; padding: 2px; }
@@ -107,6 +109,7 @@ html[data-view=home] .home-page::before { content: ''; position: absolute; inset
 .catalog-search-row { display: flex; align-items: center; gap: 7px; min-width: 0; }
 .catalog-search-row:has(>#catalog-search[hidden]) { display: none; }
 .catalog-search-row>#catalog-search { flex: 1 1 0; min-width: 0; width: 100%; max-width: 100%; }
+#game-picker:not([data-ready]) { visibility:hidden; }
 .catalog-toolbar>.filter-chips { margin: 0; align-content: start; }
 .catalog-search-controls>.catalog-tools { width: auto; margin-left: 0; justify-content: flex-start; }
 .catalog:has(#cards-page:not([hidden])) { padding-bottom: 76px; }
@@ -260,7 +263,7 @@ html[data-app-loading=true] .app-loading::after,#route-loading::after{order:-1}
 
 .display-controls { display:grid; grid-template-columns:minmax(0,136px) minmax(0,154px); width:min(100%,298px); gap:8px; }
 .display-controls .choice-trigger { padding-inline:9px 23px; background:var(--surface); color:var(--muted); }
-.display-controls .choice-trigger:hover, .display-controls .is-open .choice-trigger { color:var(--text); background:#d59aa910; }
+@media (hover:hover) { .display-controls .choice-trigger:hover { color:var(--text); background:#d59aa910; } }
 .display-controls .choice-trigger::after { right:10px; }
 @media (prefers-reduced-motion: reduce) {
   #route-loading::after { animation: none; }
@@ -278,6 +281,9 @@ html[data-app-loading=true] .app-loading::after,#route-loading::after{order:-1}
 .site-menu-panel { padding:0; border-color:var(--menu-outline); }
 .site-menu-panel .logout-confirm[popover] { --tip-x:var(--logout-pointer-x,50%); position:fixed; inset:auto; margin:0; transform:none; overflow:visible; }
 #card-dialog .detail-info-content, #card-dialog .variant-list { overflow-anchor:none; }
+.choice-trigger:is(:focus-visible,[aria-expanded=true]), #filters .choice-trigger:is(:focus-visible,[aria-expanded=true]) { border-color:var(--accent); outline:none; box-shadow:none; }
+.multi-filter summary:focus-visible { outline:none; }
+.multi-filter summary:focus-visible .filter-value, #filters .multi-filter[open] .filter-value, #filters .multi-filter summary:focus-visible .filter-value { border-color:var(--filter-color,var(--accent)); }
 @media (min-width:701px) {
   .app-header-inner>.site-menu { display:block; }
   .app-header-inner>.site-menu summary>span:last-child, #mobile-account-links a { display:none; }
@@ -349,6 +355,10 @@ html[data-app-loading=true] .app-loading::after,#route-loading::after{order:-1}
   .mobile-brand-symbol { display:block; position:absolute; left:0; border-radius:6px; outline:1px solid #d59aa94d; }
   .mobile-dock { --dock-surface:#171922; position:fixed; z-index:52; inset:auto 0 0; display:grid; grid-template-columns:repeat(5,minmax(0,1fr)); align-items:stretch; height:var(--dock-height); padding:0 6px env(safe-area-inset-bottom,0px); background:#171922f5; border-top:1px solid #ffffff20; backdrop-filter:blur(14px); }
   html:has(:is(#owned-amount,[data-purchase-price]):focus) .mobile-dock { visibility:hidden; pointer-events:none; }
+  html:has(#card-dialog:modal) { overflow:hidden; overscroll-behavior:none; }
+  body:has(#card-dialog:modal) .mobile-dock { visibility:hidden; }
+  #card-dialog { top:max(10px,env(safe-area-inset-top)); bottom:auto; height:calc(100svh - max(10px,env(safe-area-inset-top)) - max(10px,env(safe-area-inset-bottom))); max-height:none; }
+  #card-dialog .detail-image-frame { width:min(100%,330px,calc(38svh * 5 / 7)); }
   :is(#owned-amount,[data-purchase-price]) { font-size:16px; }
   .mobile-dock #game-picker, .mobile-dock #site-menu { height:100%; width:100%; margin:0; }
   .mobile-dock :is(#game-picker>summary,#site-menu>summary,#mobile-cards,#mobile-lists,.dock-scan) { position:relative; display:flex; flex-direction:column; justify-content:center; align-items:center; gap:4px; background:transparent; color:var(--muted); border:0; margin:0; padding:0; width:100%; height:100%; font-size:11px; font-weight:650; }
@@ -393,18 +403,21 @@ html[data-app-loading=true] .app-loading::after,#route-loading::after{order:-1}
   .catalog, .catalog:has(#cards-page:not([hidden])) { padding:14px 14px 32px; }
   .catalog-toolbar { gap:8px; margin-bottom:12px; scroll-margin-top:62px; }
   .display-controls { grid-template-columns:repeat(2,minmax(0,1fr)); width:100%; }
-  .catalog-search-row { --search-row-height:38px; }
+  .catalog-search-row { --search-row-height:38px; gap:5px; }
+  :is(#search,#expansion-search,#owned-search,#artist-card-search,#illustrator-search) { font-size:16px; }
+  input[type=search]::placeholder { font-size:12px; }
   .catalog-search-row .search-input input#search, .catalog-search-row>#mobile-filter-toggle { height:var(--search-row-height); min-height:var(--search-row-height); }
   .catalog-search-row>#mobile-filter-toggle { gap:5px; color:var(--accent); background:#2c2632; border-color:transparent; --filter-icon-fill:#2c2632; }
   .catalog-search-row>#mobile-filter-toggle svg { width:16px; height:16px; }
+  .catalog-search-row>#reset-filters { flex:none; width:var(--search-row-height); height:var(--search-row-height); align-self:center; padding:0; }
+  .catalog-search-row>#reset-filters>span:last-child { display:none; }
   .filter-chips { max-width:100%; flex-wrap:nowrap; overflow-x:auto; scrollbar-width:thin; }
   .filter-chip { flex:none; }
   #filters { inset:auto 0 0; width:100%; max-height:72dvh; padding:14px 16px max(16px,env(safe-area-inset-bottom,0px)); border:1px solid var(--menu-outline); border-radius:19px 19px 0 0; transform:none; opacity:0; transition:opacity .15s,visibility .15s; background:var(--surface); }
   #filters.mobile-drawer-open { opacity:1; transform:none; }
   #filters .mobile-filter-heading { position:relative; z-index:46; }
   #filters .filter-bar { grid-template-columns:repeat(2,minmax(0,1fr)); align-items:start; gap:10px 8px; }
-  #filters :is(#set-filter,#reset-filters) { grid-column:1/-1; }
-  #reset-filters { justify-self:start; }
+  #filters #set-filter { grid-column:1/-1; }
   #filters .filter-options[popover] { inset:auto; margin:0; color:var(--text); }
   #filters .filter-options { animation-name:mobile-overlay-fade; }
   @supports selector(:popover-open) {
