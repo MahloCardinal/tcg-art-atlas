@@ -176240,6 +176240,15 @@
             "comparison": "Confronto manuale della scansione originale CM con illustrazione, testo, cornice e simbolo/numero stampato. Per le promo inglesi verificato il timbro Play! Pokémon: non assegnare questa quotazione alle versioni STAFF, prerelease o senza timbro."
           },
           "marketNumber": "026"
+        },
+        "001_JAP.webp": {
+          "idProduct": 570988,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4350",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/ADV-P/570988/570988.jpg",
+            "comparison": "Confrontati il numero 001/ADV-P e la cornice della stampa. Esclusa la variante con bordo olografico. Controllo del 2026-12-13."
+          },
+          "marketNumber": "001"
         }
       },
       "imageSet": "ADV-P"
@@ -179147,6 +179156,94 @@
             "comparison": "Scansione originale CM confrontata con quella locale: illustrazione, numero e stampa; i timbri inglesi sono stati controllati separatamente."
           },
           "marketNumber": "291"
+        },
+        "NO_361_JAP.webp": {
+          "idProduct": 554217,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4159",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/XY-P/554217/554217.jpg",
+            "comparison": "Confrontati capopalestra, medaglia e timbro della promo giapponese di Hoenn. Controllo del 2026-12-13."
+          }
+        },
+        "NO_362_JAP.webp": {
+          "idProduct": 554221,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4159",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/XY-P/554221/554221.jpg",
+            "comparison": "Confrontati capopalestra, medaglia e timbro della promo giapponese di Hoenn. Controllo del 2026-12-13."
+          }
+        },
+        "NO_363_JAP.webp": {
+          "idProduct": 554223,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4159",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/XY-P/554223/554223.jpg",
+            "comparison": "Confrontati capopalestra, medaglia e timbro della promo giapponese di Hoenn. Controllo del 2026-12-13."
+          }
+        },
+        "NO_364_JAP.webp": {
+          "idProduct": 554228,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4159",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/XY-P/554228/554228.jpg",
+            "comparison": "Confrontati capopalestra, medaglia e timbro della promo giapponese di Hoenn. Controllo del 2026-12-13."
+          }
+        },
+        "NO_365_JAP.webp": {
+          "idProduct": 554231,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4159",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/XY-P/554231/554231.jpg",
+            "comparison": "Confrontati capopalestra, medaglia e timbro della promo giapponese di Hoenn. Controllo del 2026-12-13."
+          }
+        },
+        "NO_366_JAP.webp": {
+          "idProduct": 554233,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4159",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/XY-P/554233/554233.jpg",
+            "comparison": "Confrontati capopalestra, medaglia e timbro della promo giapponese di Hoenn. Controllo del 2026-12-13."
+          }
+        },
+        "NO_367_JAP.webp": {
+          "idProduct": 554235,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4159",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/XY-P/554235/554235.jpg",
+            "comparison": "Confrontati capopalestra, medaglia e timbro della promo giapponese di Hoenn. Controllo del 2026-12-13."
+          }
+        },
+        "NO_368_JAP.webp": {
+          "idProduct": 554238,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4159",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/XY-P/554238/554238.jpg",
+            "comparison": "Confrontati capopalestra, medaglia e timbro della promo giapponese di Hoenn. Controllo del 2026-12-13."
+          }
+        },
+        "XY_P_VICTORY_RING_GOLD_JAP.webp": {
+          "idProduct": 552484,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4159",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/XY-P/552484/552484.jpg",
+            "comparison": "Verificati colore del premio, piazzamento e Pokémon sullo sfondo. Controllo del 2026-12-13."
+          }
+        },
+        "XY_P_VICTORY_RING_SILVER_JAP.webp": {
+          "idProduct": 552489,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4159",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/XY-P/552489/552489.jpg",
+            "comparison": "Verificati colore del premio, piazzamento e Pokémon sullo sfondo. Controllo del 2026-12-13."
+          }
+        },
+        "XY_P_VICTORY_RING_BRONZE_JAP.webp": {
+          "idProduct": 552494,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4159",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/XY-P/552494/552494.jpg",
+            "comparison": "Verificati colore del premio, piazzamento e Pokémon sullo sfondo. Controllo del 2026-12-13."
+          }
         }
       },
       "imageSet": "XY-P"
@@ -180087,6 +180184,24 @@
             "comparison": "Illustrazione e testo confrontati con la scansione originale CM nella raccolta giapponese corrispondente."
           },
           "marketNumber": "241"
+        },
+        "210_JAP.webp": {
+          "idProduct": 469594,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3324",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/SM-P/469594/469594.jpg",
+            "comparison": "Confermati 210/SM-P, abito di Pikachu e timbro del Pokémon Center. Controllo del 2026-12-13."
+          },
+          "marketNumber": "210"
+        },
+        "401_JAP.webp": {
+          "idProduct": 471639,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3324",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/SM-P/471639/471639.jpg",
+            "comparison": "Confermati numero 401/SM-P e illustrazione del gruppo con i fuochi artificiali. Controllo del 2026-12-13."
+          },
+          "marketNumber": "401"
         }
       },
       "imageSet": "SM-P"
@@ -196813,6 +196928,95 @@
             "comparison": "Illustrazione e testo confrontati con la scansione originale CM nella raccolta giapponese corrispondente."
           },
           "marketNumber": "340"
+        },
+        "254_JAP.webp": {
+          "idProduct": 573615,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles/Sword-Shield-Promos/Celebratory-Fanfare-V1-S-P254",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/S-P/573615/573615.jpg",
+            "comparison": "Confermati illustrazione, numero 254/S-P e timbro Championship Series 2021. Controllo del 2026-12-13."
+          },
+          "marketNumber": "254"
+        },
+        "306_JAP.webp": {
+          "idProduct": 669627,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3214",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/S-P/669627/669627.jpg",
+            "comparison": "Confermati illustrazione, numero 306/S-P e timbro Championship Series 2022. Controllo del 2026-12-13."
+          },
+          "marketNumber": "306"
+        },
+        "133_JAP.webp": {
+          "idProduct": 525350,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3214",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/S-P/525350/525350.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 133/S-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "133"
+        },
+        "153_JAP.webp": {
+          "idProduct": 525445,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3214",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/S-P/525445/525445.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 153/S-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "153"
+        },
+        "252_JAP.webp": {
+          "idProduct": 605830,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3214",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/S-P/605830/605830.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 252/S-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "252"
+        },
+        "332_JAP.webp": {
+          "idProduct": 738960,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3214",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/S-P/738960/738960.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 332/S-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "332"
+        },
+        "334_JAP.webp": {
+          "idProduct": 738962,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3214",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/S-P/738962/738962.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 334/S-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "334"
+        },
+        "335_JAP.webp": {
+          "idProduct": 738963,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3214",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/S-P/738963/738963.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 335/S-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "335"
+        },
+        "336_JAP.webp": {
+          "idProduct": 738964,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3214",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/S-P/738964/738964.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 336/S-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "336"
+        },
+        "NO_361_JAP.webp": {
+          "idProduct": 562394,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3214",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/S-P/562394/562394.jpg",
+            "comparison": "Stessa illustrazione di Pikachu, Bulbasaur e Shinx con logo del canale e stessi attacchi. Controllo del 2026-12-13."
+          }
         }
       }
     },
@@ -197788,6 +197992,240 @@
             "comparison": "Illustrazione e testo confrontati con la scansione originale CM nella raccolta giapponese corrispondente."
           },
           "marketNumber": "206"
+        },
+        "110_JAP.webp": {
+          "idProduct": 724964,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5212",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/SV-P/724964/724964.jpg",
+            "comparison": "Confermati illustrazione, numero 110/SV-P e timbro Championship Series 2023. Controllo del 2026-12-13."
+          },
+          "marketNumber": "110"
+        },
+        "174_JAP.webp": {
+          "idProduct": 781842,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5212",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/SV-P/781842/781842.jpg",
+            "comparison": "Confermati illustrazione, numero 174/SV-P e timbro Championship Series 2024. Controllo del 2026-12-13."
+          },
+          "marketNumber": "174"
+        },
+        "037_JAP.webp": {
+          "idProduct": 695778,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5212",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/SV-P/695778/695778.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 037/SV-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "037"
+        },
+        "038_JAP.webp": {
+          "idProduct": 695779,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5212",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/SV-P/695779/695779.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 038/SV-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "038"
+        },
+        "039_JAP.webp": {
+          "idProduct": 695780,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5212",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/SV-P/695780/695780.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 039/SV-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "039"
+        },
+        "040_JAP.webp": {
+          "idProduct": 695781,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5212",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/SV-P/695781/695781.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 040/SV-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "040"
+        },
+        "041_JAP.webp": {
+          "idProduct": 695782,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5212",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/SV-P/695782/695782.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 041/SV-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "041"
+        },
+        "042_JAP.webp": {
+          "idProduct": 695783,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5212",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/SV-P/695783/695783.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 042/SV-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "042"
+        },
+        "043_JAP.webp": {
+          "idProduct": 695784,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5212",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/SV-P/695784/695784.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 043/SV-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "043"
+        },
+        "044_JAP.webp": {
+          "idProduct": 695785,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5212",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/SV-P/695785/695785.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 044/SV-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "044"
+        },
+        "101_JAP.webp": {
+          "idProduct": 731905,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5212",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/SV-P/731905/731905.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 101/SV-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "101"
+        },
+        "102_JAP.webp": {
+          "idProduct": 731906,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5212",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/SV-P/731906/731906.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 102/SV-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "102"
+        },
+        "103_JAP.webp": {
+          "idProduct": 731907,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5212",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/SV-P/731907/731907.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 103/SV-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "103"
+        },
+        "104_JAP.webp": {
+          "idProduct": 731908,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5212",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/SV-P/731908/731908.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 104/SV-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "104"
+        },
+        "105_JAP.webp": {
+          "idProduct": 731909,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5212",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/SV-P/731909/731909.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 105/SV-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "105"
+        },
+        "106_JAP.webp": {
+          "idProduct": 731910,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5212",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/SV-P/731910/731910.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 106/SV-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "106"
+        },
+        "107_JAP.webp": {
+          "idProduct": 731911,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5212",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/SV-P/731911/731911.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 107/SV-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "107"
+        },
+        "177_JAP.webp": {
+          "idProduct": 778403,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5212",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/SV-P/778403/778403.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 177/SV-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "177"
+        },
+        "178_JAP.webp": {
+          "idProduct": 778404,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5212",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/SV-P/778404/778404.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 178/SV-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "178"
+        },
+        "180_JAP.webp": {
+          "idProduct": 778406,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5212",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/SV-P/778406/778406.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 180/SV-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "180"
+        },
+        "203_JAP.webp": {
+          "idProduct": 807426,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5212",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/SV-P/807426/807426.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 203/SV-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "203"
+        },
+        "204_JAP.webp": {
+          "idProduct": 807427,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5212",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/SV-P/807427/807427.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 204/SV-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "204"
+        },
+        "205_JAP.webp": {
+          "idProduct": 807428,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5212",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/SV-P/807428/807428.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 205/SV-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "205"
+        },
+        "207_JAP.webp": {
+          "idProduct": 807430,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5212",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/SV-P/807430/807430.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 207/SV-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "207"
+        },
+        "208_JAP.webp": {
+          "idProduct": 807431,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5212",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/SV-P/807431/807431.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 208/SV-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "208"
+        },
+        "209_JAP.webp": {
+          "idProduct": 807432,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5212",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/SV-P/807432/807432.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 209/SV-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "209"
         }
       }
     },
@@ -228454,45 +228892,331 @@
             "artDistance": 2,
             "comparison": "Scansione originale CM riscontrata nella provenienza giapponese: illustrazione e stampa; escluse le alternative con altra immagine e le finiture non confermate."
           }
+        },
+        "009_JAP.webp": {
+          "idProduct": 839235,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6230",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/M-P/839235/839235.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 009/M-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "009"
+        },
+        "010_JAP.webp": {
+          "idProduct": 839246,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6230",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/M-P/839246/839246.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 010/M-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "010"
+        },
+        "011_JAP.webp": {
+          "idProduct": 839247,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6230",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/M-P/839247/839247.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 011/M-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "011"
+        },
+        "013_JAP.webp": {
+          "idProduct": 839250,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6230",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/M-P/839250/839250.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 013/M-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "013"
+        },
+        "014_JAP.webp": {
+          "idProduct": 839252,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6230",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/M-P/839252/839252.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 014/M-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "014"
+        },
+        "015_JAP.webp": {
+          "idProduct": 839253,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6230",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/M-P/839253/839253.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 015/M-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "015"
+        },
+        "016_JAP.webp": {
+          "idProduct": 839254,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6230",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/M-P/839254/839254.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 016/M-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "016"
+        },
+        "023_JAP.webp": {
+          "idProduct": 850492,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6230",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/M-P/850492/850492.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 023/M-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "023"
+        },
+        "024_JAP.webp": {
+          "idProduct": 850493,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6230",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/M-P/850493/850493.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 024/M-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "024"
+        },
+        "025_JAP.webp": {
+          "idProduct": 850494,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6230",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/M-P/850494/850494.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 025/M-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "025"
+        },
+        "026_JAP.webp": {
+          "idProduct": 850495,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6230",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/M-P/850495/850495.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 026/M-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "026"
+        },
+        "027_JAP.webp": {
+          "idProduct": 850496,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6230",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/M-P/850496/850496.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 027/M-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "027"
+        },
+        "028_JAP.webp": {
+          "idProduct": 850497,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6230",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/M-P/850497/850497.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 028/M-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "028"
+        },
+        "029_JAP.webp": {
+          "idProduct": 850498,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6230",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/M-P/850498/850498.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 029/M-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "029"
+        },
+        "030_JAP.webp": {
+          "idProduct": 850499,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6230",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/M-P/850499/850499.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 030/M-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "030"
+        },
+        "035_JAP.webp": {
+          "idProduct": 850500,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6230",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/M-P/850500/850500.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 035/M-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "035"
+        },
+        "036_JAP.webp": {
+          "idProduct": 850501,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6230",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/M-P/850501/850501.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 036/M-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "036"
+        },
+        "037_JAP.webp": {
+          "idProduct": 850502,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6230",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/M-P/850502/850502.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 037/M-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "037"
+        },
+        "039_JAP.webp": {
+          "idProduct": 850504,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6230",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/M-P/850504/850504.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 039/M-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "039"
+        },
+        "040_JAP.webp": {
+          "idProduct": 850505,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6230",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/M-P/850505/850505.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 040/M-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "040"
+        },
+        "041_JAP.webp": {
+          "idProduct": 850506,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6230",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/M-P/850506/850506.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 041/M-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "041"
+        },
+        "042_JAP.webp": {
+          "idProduct": 850507,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6230",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/M-P/850507/850507.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 042/M-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "042"
+        },
+        "087_JAP.webp": {
+          "idProduct": 878047,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6230",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/M-P/878047/878047.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 087/M-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "087"
+        },
+        "088_JAP.webp": {
+          "idProduct": 878048,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6230",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/M-P/878048/878048.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 088/M-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "088"
+        },
+        "089_JAP.webp": {
+          "idProduct": 878049,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6230",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/M-P/878049/878049.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 089/M-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "089"
+        },
+        "091_JAP.webp": {
+          "idProduct": 878051,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6230",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/M-P/878051/878051.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 091/M-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "091"
+        },
+        "092_JAP.webp": {
+          "idProduct": 878052,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6230",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/M-P/878052/878052.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 092/M-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "092"
+        },
+        "093_JAP.webp": {
+          "idProduct": 878053,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6230",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/M-P/878053/878053.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 093/M-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "093"
+        },
+        "094_JAP.webp": {
+          "idProduct": 878054,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6230",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/M-P/878054/878054.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 094/M-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "094"
+        },
+        "156_JAP.webp": {
+          "idProduct": 912735,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6230",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/M-P/912735/912735.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 156/M-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "156"
+        },
+        "157_JAP.webp": {
+          "idProduct": 912736,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6230",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/M-P/912736/912736.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 157/M-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "157"
+        },
+        "158_JAP.webp": {
+          "idProduct": 912737,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6230",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/M-P/912737/912737.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 158/M-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "158"
+        },
+        "160_JAP.webp": {
+          "idProduct": 912739,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6230",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/M-P/912739/912739.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 160/M-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "160"
+        },
+        "161_JAP.webp": {
+          "idProduct": 912740,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6230",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/M-P/912740/912740.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 161/M-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "161"
+        },
+        "162_JAP.webp": {
+          "idProduct": 912741,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6230",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/M-P/912741/912741.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 162/M-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "162"
+        },
+        "163_JAP.webp": {
+          "idProduct": 912742,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6230",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/M-P/912742/912742.jpg",
+            "comparison": "Energia promozionale giapponese. Confrontati il numero 163/M-P in basso a sinistra e la grafica della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "163"
         }
-      },
-      "imageIssues": {
-        "023_JAP.webp": "Finitura o numero da verificare: scansioni CM troppo simili oppure resa digitale diversa dalla stampa fisica. Non scegliere il prezzo dal solo punteggio visivo.",
-        "024_JAP.webp": "Finitura o numero da verificare: scansioni CM troppo simili oppure resa digitale diversa dalla stampa fisica. Non scegliere il prezzo dal solo punteggio visivo.",
-        "025_JAP.webp": "Finitura o numero da verificare: scansioni CM troppo simili oppure resa digitale diversa dalla stampa fisica. Non scegliere il prezzo dal solo punteggio visivo.",
-        "026_JAP.webp": "Finitura o numero da verificare: scansioni CM troppo simili oppure resa digitale diversa dalla stampa fisica. Non scegliere il prezzo dal solo punteggio visivo.",
-        "027_JAP.webp": "Finitura o numero da verificare: scansioni CM troppo simili oppure resa digitale diversa dalla stampa fisica. Non scegliere il prezzo dal solo punteggio visivo.",
-        "028_JAP.webp": "Finitura o numero da verificare: scansioni CM troppo simili oppure resa digitale diversa dalla stampa fisica. Non scegliere il prezzo dal solo punteggio visivo.",
-        "029_JAP.webp": "Finitura o numero da verificare: scansioni CM troppo simili oppure resa digitale diversa dalla stampa fisica. Non scegliere il prezzo dal solo punteggio visivo.",
-        "030_JAP.webp": "Finitura o numero da verificare: scansioni CM troppo simili oppure resa digitale diversa dalla stampa fisica. Non scegliere il prezzo dal solo punteggio visivo.",
-        "009_JAP.webp": "Finitura o numero da verificare: scansioni CM troppo simili oppure resa digitale diversa dalla stampa fisica. Non scegliere il prezzo dal solo punteggio visivo.",
-        "010_JAP.webp": "Finitura o numero da verificare: scansioni CM troppo simili oppure resa digitale diversa dalla stampa fisica. Non scegliere il prezzo dal solo punteggio visivo.",
-        "011_JAP.webp": "Finitura o numero da verificare: scansioni CM troppo simili oppure resa digitale diversa dalla stampa fisica. Non scegliere il prezzo dal solo punteggio visivo.",
-        "013_JAP.webp": "Finitura o numero da verificare: scansioni CM troppo simili oppure resa digitale diversa dalla stampa fisica. Non scegliere il prezzo dal solo punteggio visivo.",
-        "014_JAP.webp": "Finitura o numero da verificare: scansioni CM troppo simili oppure resa digitale diversa dalla stampa fisica. Non scegliere il prezzo dal solo punteggio visivo.",
-        "015_JAP.webp": "Finitura o numero da verificare: scansioni CM troppo simili oppure resa digitale diversa dalla stampa fisica. Non scegliere il prezzo dal solo punteggio visivo.",
-        "016_JAP.webp": "Finitura o numero da verificare: scansioni CM troppo simili oppure resa digitale diversa dalla stampa fisica. Non scegliere il prezzo dal solo punteggio visivo.",
-        "156_JAP.webp": "Finitura o numero da verificare: scansioni CM troppo simili oppure resa digitale diversa dalla stampa fisica. Non scegliere il prezzo dal solo punteggio visivo.",
-        "157_JAP.webp": "Finitura o numero da verificare: scansioni CM troppo simili oppure resa digitale diversa dalla stampa fisica. Non scegliere il prezzo dal solo punteggio visivo.",
-        "158_JAP.webp": "Finitura o numero da verificare: scansioni CM troppo simili oppure resa digitale diversa dalla stampa fisica. Non scegliere il prezzo dal solo punteggio visivo.",
-        "160_JAP.webp": "Finitura o numero da verificare: scansioni CM troppo simili oppure resa digitale diversa dalla stampa fisica. Non scegliere il prezzo dal solo punteggio visivo.",
-        "161_JAP.webp": "Finitura o numero da verificare: scansioni CM troppo simili oppure resa digitale diversa dalla stampa fisica. Non scegliere il prezzo dal solo punteggio visivo.",
-        "162_JAP.webp": "Finitura o numero da verificare: scansioni CM troppo simili oppure resa digitale diversa dalla stampa fisica. Non scegliere il prezzo dal solo punteggio visivo.",
-        "163_JAP.webp": "Finitura o numero da verificare: scansioni CM troppo simili oppure resa digitale diversa dalla stampa fisica. Non scegliere il prezzo dal solo punteggio visivo.",
-        "035_JAP.webp": "Finitura o numero da verificare: scansioni CM troppo simili oppure resa digitale diversa dalla stampa fisica. Non scegliere il prezzo dal solo punteggio visivo.",
-        "036_JAP.webp": "Finitura o numero da verificare: scansioni CM troppo simili oppure resa digitale diversa dalla stampa fisica. Non scegliere il prezzo dal solo punteggio visivo.",
-        "037_JAP.webp": "Finitura o numero da verificare: scansioni CM troppo simili oppure resa digitale diversa dalla stampa fisica. Non scegliere il prezzo dal solo punteggio visivo.",
-        "039_JAP.webp": "Finitura o numero da verificare: scansioni CM troppo simili oppure resa digitale diversa dalla stampa fisica. Non scegliere il prezzo dal solo punteggio visivo.",
-        "040_JAP.webp": "Finitura o numero da verificare: scansioni CM troppo simili oppure resa digitale diversa dalla stampa fisica. Non scegliere il prezzo dal solo punteggio visivo.",
-        "041_JAP.webp": "Finitura o numero da verificare: scansioni CM troppo simili oppure resa digitale diversa dalla stampa fisica. Non scegliere il prezzo dal solo punteggio visivo.",
-        "042_JAP.webp": "Finitura o numero da verificare: scansioni CM troppo simili oppure resa digitale diversa dalla stampa fisica. Non scegliere il prezzo dal solo punteggio visivo.",
-        "087_JAP.webp": "Finitura o numero da verificare: scansioni CM troppo simili oppure resa digitale diversa dalla stampa fisica. Non scegliere il prezzo dal solo punteggio visivo.",
-        "088_JAP.webp": "Finitura o numero da verificare: scansioni CM troppo simili oppure resa digitale diversa dalla stampa fisica. Non scegliere il prezzo dal solo punteggio visivo.",
-        "089_JAP.webp": "Finitura o numero da verificare: scansioni CM troppo simili oppure resa digitale diversa dalla stampa fisica. Non scegliere il prezzo dal solo punteggio visivo.",
-        "091_JAP.webp": "Finitura o numero da verificare: scansioni CM troppo simili oppure resa digitale diversa dalla stampa fisica. Non scegliere il prezzo dal solo punteggio visivo.",
-        "092_JAP.webp": "Finitura o numero da verificare: scansioni CM troppo simili oppure resa digitale diversa dalla stampa fisica. Non scegliere il prezzo dal solo punteggio visivo.",
-        "093_JAP.webp": "Finitura o numero da verificare: scansioni CM troppo simili oppure resa digitale diversa dalla stampa fisica. Non scegliere il prezzo dal solo punteggio visivo.",
-        "094_JAP.webp": "Finitura o numero da verificare: scansioni CM troppo simili oppure resa digitale diversa dalla stampa fisica. Non scegliere il prezzo dal solo punteggio visivo."
       }
     },
     "SPRIGATITO_MEOWSCARADA_EX_STARTER_SET_EX_JP": {
@@ -228932,6 +229656,416 @@
         }
       },
       "imageIssues": {}
+    },
+    "START_DECK_100_JP": {
+      "editions": [
+        {
+          "idExpansion": 4388,
+          "name": "Start Deck 100",
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4388"
+        }
+      ],
+      "imageSet": "sI100",
+      "checkedAt": "2026-12-13",
+      "inventoryVerification": {
+        "idProduct": 588129,
+        "source": "https://product-images.s3.cardmarket.com/51/sI100/588129/588129.jpg"
+      },
+      "products": {
+        "025_JAP.webp": {
+          "idProduct": 587735,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4388",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/sI100/587735/587735.jpg",
+            "comparison": "Start Deck 100, scansione giapponese 025/414. Confermati numero e illustrazione della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "025"
+        },
+        "045_JAP.webp": {
+          "idProduct": 587755,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4388",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/sI100/587755/587755.jpg",
+            "comparison": "Start Deck 100, scansione giapponese 045/414. Confermati numero e illustrazione della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "045"
+        },
+        "056_JAP.webp": {
+          "idProduct": 587766,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4388",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/sI100/587766/587766.jpg",
+            "comparison": "Start Deck 100, scansione giapponese 056/414. Confermati numero e illustrazione della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "056"
+        },
+        "058_JAP.webp": {
+          "idProduct": 587768,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4388",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/sI100/587768/587768.jpg",
+            "comparison": "Start Deck 100, scansione giapponese 058/414. Confermati numero e illustrazione della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "058"
+        },
+        "063_JAP.webp": {
+          "idProduct": 587773,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4388",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/sI100/587773/587773.jpg",
+            "comparison": "Start Deck 100, scansione giapponese 063/414. Confermati numero e illustrazione della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "063"
+        },
+        "080_JAP.webp": {
+          "idProduct": 587790,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4388",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/sI100/587790/587790.jpg",
+            "comparison": "Start Deck 100, scansione giapponese 080/414. Confermati numero e illustrazione della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "080"
+        },
+        "081_JAP.webp": {
+          "idProduct": 587791,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4388",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/sI100/587791/587791.jpg",
+            "comparison": "Start Deck 100, scansione giapponese 081/414. Confermati numero e illustrazione della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "081"
+        },
+        "085_JAP.webp": {
+          "idProduct": 587795,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4388",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/sI100/587795/587795.jpg",
+            "comparison": "Start Deck 100, scansione giapponese 085/414. Confermati numero e illustrazione della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "085"
+        },
+        "137_JAP.webp": {
+          "idProduct": 587847,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4388",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/sI100/587847/587847.jpg",
+            "comparison": "Start Deck 100, scansione giapponese 137/414. Confermati numero e illustrazione della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "137"
+        },
+        "167_JAP.webp": {
+          "idProduct": 587877,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4388",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/sI100/587877/587877.jpg",
+            "comparison": "Start Deck 100, scansione giapponese 167/414. Confermati numero e illustrazione della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "167"
+        },
+        "170_JAP.webp": {
+          "idProduct": 587880,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4388",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/sI100/587880/587880.jpg",
+            "comparison": "Start Deck 100, scansione giapponese 170/414. Confermati numero e illustrazione della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "170"
+        },
+        "174_JAP.webp": {
+          "idProduct": 587884,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4388",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/sI100/587884/587884.jpg",
+            "comparison": "Start Deck 100, scansione giapponese 174/414. Confermati numero e illustrazione della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "174"
+        },
+        "218_JAP.webp": {
+          "idProduct": 587928,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4388",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/sI100/587928/587928.jpg",
+            "comparison": "Start Deck 100, scansione giapponese 218/414. Confermati numero e illustrazione della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "218"
+        },
+        "222_JAP.webp": {
+          "idProduct": 587932,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4388",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/sI100/587932/587932.jpg",
+            "comparison": "Start Deck 100, scansione giapponese 222/414. Confermati numero e illustrazione della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "222"
+        },
+        "223_JAP.webp": {
+          "idProduct": 587933,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4388",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/sI100/587933/587933.jpg",
+            "comparison": "Start Deck 100, scansione giapponese 223/414. Confermati numero e illustrazione della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "223"
+        },
+        "224_JAP.webp": {
+          "idProduct": 587934,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4388",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/sI100/587934/587934.jpg",
+            "comparison": "Start Deck 100, scansione giapponese 224/414. Confermati numero e illustrazione della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "224"
+        },
+        "271_JAP.webp": {
+          "idProduct": 587981,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4388",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/sI100/587981/587981.jpg",
+            "comparison": "Start Deck 100, scansione giapponese 271/414. Confermati numero e illustrazione della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "271"
+        },
+        "272_JAP.webp": {
+          "idProduct": 587982,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4388",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/sI100/587982/587982.jpg",
+            "comparison": "Start Deck 100, scansione giapponese 272/414. Confermati numero e illustrazione della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "272"
+        },
+        "286_JAP.webp": {
+          "idProduct": 587996,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4388",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/sI100/587996/587996.jpg",
+            "comparison": "Start Deck 100, scansione giapponese 286/414. Confermati numero e illustrazione della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "286"
+        },
+        "287_JAP.webp": {
+          "idProduct": 587997,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4388",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/sI100/587997/587997.jpg",
+            "comparison": "Start Deck 100, scansione giapponese 287/414. Confermati numero e illustrazione della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "287"
+        },
+        "288_JAP.webp": {
+          "idProduct": 587998,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4388",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/sI100/587998/587998.jpg",
+            "comparison": "Start Deck 100, scansione giapponese 288/414. Confermati numero e illustrazione della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "288"
+        },
+        "290_JAP.webp": {
+          "idProduct": 588000,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4388",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/sI100/588000/588000.jpg",
+            "comparison": "Start Deck 100, scansione giapponese 290/414. Confermati numero e illustrazione della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "290"
+        },
+        "299_JAP.webp": {
+          "idProduct": 588009,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4388",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/sI100/588009/588009.jpg",
+            "comparison": "Start Deck 100, scansione giapponese 299/414. Confermati numero e illustrazione della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "299"
+        },
+        "300_JAP.webp": {
+          "idProduct": 588010,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4388",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/sI100/588010/588010.jpg",
+            "comparison": "Start Deck 100, scansione giapponese 300/414. Confermati numero e illustrazione della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "300"
+        },
+        "305_JAP.webp": {
+          "idProduct": 588015,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4388",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/sI100/588015/588015.jpg",
+            "comparison": "Start Deck 100, scansione giapponese 305/414. Confermati numero e illustrazione della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "305"
+        },
+        "313_JAP.webp": {
+          "idProduct": 588023,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4388",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/sI100/588023/588023.jpg",
+            "comparison": "Start Deck 100, scansione giapponese 313/414. Confermati numero e illustrazione della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "313"
+        },
+        "317_JAP.webp": {
+          "idProduct": 588027,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4388",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/sI100/588027/588027.jpg",
+            "comparison": "Start Deck 100, scansione giapponese 317/414. Confermati numero e illustrazione della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "317"
+        },
+        "318_JAP.webp": {
+          "idProduct": 588028,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4388",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/sI100/588028/588028.jpg",
+            "comparison": "Start Deck 100, scansione giapponese 318/414. Confermati numero e illustrazione della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "318"
+        },
+        "319_JAP.webp": {
+          "idProduct": 588029,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4388",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/sI100/588029/588029.jpg",
+            "comparison": "Start Deck 100, scansione giapponese 319/414. Confermati numero e illustrazione della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "319"
+        },
+        "357_JAP.webp": {
+          "idProduct": 588067,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4388",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/sI100/588067/588067.jpg",
+            "comparison": "Start Deck 100, scansione giapponese 357/414. Confermati numero e illustrazione della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "357"
+        },
+        "359_JAP.webp": {
+          "idProduct": 588069,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4388",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/sI100/588069/588069.jpg",
+            "comparison": "Start Deck 100, scansione giapponese 359/414. Confermati numero e illustrazione della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "359"
+        },
+        "399_JAP.webp": {
+          "idProduct": 588109,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4388",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/sI100/588109/588109.jpg",
+            "comparison": "Start Deck 100, scansione giapponese 399/414. Confermati numero e illustrazione della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "399"
+        },
+        "408_JAP.webp": {
+          "idProduct": 588118,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4388",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/sI100/588118/588118.jpg",
+            "comparison": "Start Deck 100, scansione giapponese 408/414. Confermati numero e illustrazione della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "408"
+        },
+        "388_JAP.webp": {
+          "idProduct": 588098,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4388",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/sI100/588098/588098.jpg",
+            "comparison": "Start Deck 100, scansione giapponese 388/414. Confermati numero e illustrazione della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "388"
+        },
+        "375_JAP.webp": {
+          "idProduct": 588085,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4388",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/sI100/588085/588085.jpg",
+            "comparison": "Start Deck 100, scansione giapponese 375/414. Confermati numero e illustrazione della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "375"
+        },
+        "415_JAP.webp": {
+          "idProduct": 588125,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4388",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/sI100/588125/588125.jpg",
+            "comparison": "Start Deck 100, scansione giapponese 415/414. Confermati numero e illustrazione della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "415"
+        },
+        "416_JAP.webp": {
+          "idProduct": 588126,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4388",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/sI100/588126/588126.jpg",
+            "comparison": "Start Deck 100, scansione giapponese 416/414. Confermati numero e illustrazione della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "416"
+        },
+        "417_JAP.webp": {
+          "idProduct": 588127,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4388",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/sI100/588127/588127.jpg",
+            "comparison": "Start Deck 100, scansione giapponese 417/414. Confermati numero e illustrazione della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "417"
+        },
+        "418_JAP.webp": {
+          "idProduct": 588128,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4388",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/sI100/588128/588128.jpg",
+            "comparison": "Start Deck 100, scansione giapponese 418/414. Confermati numero e illustrazione della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "418"
+        },
+        "419_JAP.webp": {
+          "idProduct": 588129,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4388",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/sI100/588129/588129.jpg",
+            "comparison": "Start Deck 100, scansione giapponese 419/414. Confermati numero e illustrazione della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "419"
+        },
+        "420_JAP.webp": {
+          "idProduct": 588130,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4388",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/sI100/588130/588130.jpg",
+            "comparison": "Start Deck 100, scansione giapponese 420/414. Confermati numero e illustrazione della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "420"
+        },
+        "421_JAP.webp": {
+          "idProduct": 588131,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4388",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/sI100/588131/588131.jpg",
+            "comparison": "Start Deck 100, scansione giapponese 421/414. Confermati numero e illustrazione della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "421"
+        },
+        "422_JAP.webp": {
+          "idProduct": 588132,
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4388",
+          "imageVerification": {
+            "source": "https://product-images.s3.cardmarket.com/51/sI100/588132/588132.jpg",
+            "comparison": "Start Deck 100, scansione giapponese 422/414. Confermati numero e illustrazione della stampa. Controllo del 2026-12-13."
+          },
+          "marketNumber": "422"
+        }
+      },
+      "imageIssues": {
+        "DAR_JAP.webp": "Energia senza numero con motivo circolare. Le scansioni di Start Deck 100 mostrano una scia diagonale o una cornice dorata. Verificare la stampa prima di assegnare il prezzo.",
+        "MET_JAP.webp": "Energia senza numero con motivo circolare. Le scansioni di Start Deck 100 mostrano una scia diagonale o una cornice dorata. Verificare la stampa prima di assegnare il prezzo.",
+        "PSY_JAP.webp": "Energia senza numero con motivo circolare. Le scansioni di Start Deck 100 mostrano una scia diagonale o una cornice dorata. Verificare la stampa prima di assegnare il prezzo.",
+        "WAT_JAP.webp": "Energia senza numero con motivo circolare. Le scansioni di Start Deck 100 mostrano una scia diagonale o una cornice dorata. Verificare la stampa prima di assegnare il prezzo."
+      }
     }
   },
   "marketFiles": [
@@ -228941,6 +230075,7 @@
     "pokemon-bindings/markets_04.json",
     "pokemon-bindings/markets_05.json",
     "pokemon-bindings/markets_06.json",
-    "pokemon-bindings/markets_07.json"
+    "pokemon-bindings/markets_07.json",
+    "pokemon-bindings/markets_08.json"
   ]
 }

@@ -72649,6 +72649,58 @@
           "source": "https://product-images.s3.cardmarket.com/51/SM-P/471054/471054.jpg",
           "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
         }
+      },
+      {
+        "cardId": "pk-jp_sun-moon-promos-210",
+        "idProduct": 469594,
+        "number": "210",
+        "catalogName": "Gentleman Pikachu [New Open | Pika Stick]",
+        "image": "cards/pokemon/SUN_MOON_PROMOS_JP/210_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "idExpansion": 3324,
+        "sourceName": "Sun & Moon Promos",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3324",
+        "sourceVerification": {
+          "matchedBy": "curated-product",
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3324"
+        },
+        "marketNumber": "210",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SM-P/469594/469594.jpg",
+          "comparison": "Confermati 210/SM-P, abito di Pikachu e timbro del Pokémon Center. Controllo del 2026-12-13."
+        },
+        "nameAlias": {
+          "localName": "Gentlemanly Pikachu",
+          "marketName": "Gentleman Pikachu [New Open | Pika Stick]",
+          "reason": "Confermati 210/SM-P, abito di Pikachu e timbro del Pokémon Center. Controllo del 2026-12-13."
+        }
+      },
+      {
+        "cardId": "pk-jp_sun-moon-promos-401",
+        "idProduct": 471639,
+        "number": "401",
+        "catalogName": "Friends in Alola",
+        "image": "cards/pokemon/SUN_MOON_PROMOS_JP/401_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "idExpansion": 3324,
+        "sourceName": "Sun & Moon Promos",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3324",
+        "sourceVerification": {
+          "matchedBy": "curated-product",
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3324"
+        },
+        "marketNumber": "401",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SM-P/471639/471639.jpg",
+          "comparison": "Confermati numero 401/SM-P e illustrazione del gruppo con i fuochi artificiali. Controllo del 2026-12-13."
+        },
+        "nameAlias": {
+          "localName": "Alola Friends",
+          "marketName": "Friends in Alola",
+          "reason": "Confermati numero 401/SM-P e illustrazione del gruppo con i fuochi artificiali. Controllo del 2026-12-13."
+        }
       }
     ],
     "unlisted": [
@@ -72710,16 +72762,6 @@
           469439,
           471059
         ]
-      },
-      {
-        "cardId": "pk-jp_sun-moon-promos-210",
-        "language": "ja",
-        "reason": "Nessuna scheda con questo nome nel catalogo ufficiale della raccolta CardMarket."
-      },
-      {
-        "cardId": "pk-jp_sun-moon-promos-401",
-        "language": "ja",
-        "reason": "Nessuna scheda con questo nome nel catalogo ufficiale della raccolta CardMarket."
       }
     ],
     "japaneseSources": [
@@ -75473,24 +75515,284 @@
           "source": "https://product-images.s3.cardmarket.com/51/XY-P/787853/787853.jpg",
           "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
         }
-      }
-    ],
-    "unlisted": [
+      },
       {
         "cardId": "pk-jp_xy-promos-xy-p-victory-ring-bronze",
+        "idProduct": 552494,
+        "number": "No. 311",
+        "catalogName": "Victory Ring",
+        "image": "cards/pokemon/XY_PROMOS_JP/XY_P_VICTORY_RING_BRONZE_JAP.webp",
+        "printing": "product",
         "language": "ja",
-        "reason": "Nessuna scheda con questo nome nel catalogo ufficiale della raccolta CardMarket."
+        "idExpansion": 4159,
+        "sourceName": "XY Promos",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4159",
+        "sourceVerification": {
+          "matchedBy": "curated-product",
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4159"
+        },
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/XY-P/552494/552494.jpg",
+          "comparison": "Verificati colore del premio, piazzamento e Pokémon sullo sfondo. Controllo del 2026-12-13."
+        },
+        "nameAlias": {
+          "localName": "Victory Ring (Bronze)",
+          "marketName": "Victory Ring",
+          "reason": "Verificati colore del premio, piazzamento e Pokémon sullo sfondo. Controllo del 2026-12-13."
+        }
       },
       {
         "cardId": "pk-jp_xy-promos-xy-p-victory-ring-gold",
+        "idProduct": 552484,
+        "number": "No. 313",
+        "catalogName": "Victory Ring",
+        "image": "cards/pokemon/XY_PROMOS_JP/XY_P_VICTORY_RING_GOLD_JAP.webp",
+        "printing": "product",
         "language": "ja",
-        "reason": "Nessuna scheda con questo nome nel catalogo ufficiale della raccolta CardMarket."
+        "idExpansion": 4159,
+        "sourceName": "XY Promos",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4159",
+        "sourceVerification": {
+          "matchedBy": "curated-product",
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4159"
+        },
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/XY-P/552484/552484.jpg",
+          "comparison": "Verificati colore del premio, piazzamento e Pokémon sullo sfondo. Controllo del 2026-12-13."
+        },
+        "nameAlias": {
+          "localName": "Victory Ring (Gold)",
+          "marketName": "Victory Ring",
+          "reason": "Verificati colore del premio, piazzamento e Pokémon sullo sfondo. Controllo del 2026-12-13."
+        }
       },
       {
         "cardId": "pk-jp_xy-promos-xy-p-victory-ring-silver",
+        "idProduct": 552489,
+        "number": "No. 312",
+        "catalogName": "Victory Ring",
+        "image": "cards/pokemon/XY_PROMOS_JP/XY_P_VICTORY_RING_SILVER_JAP.webp",
+        "printing": "product",
         "language": "ja",
-        "reason": "Nessuna scheda con questo nome nel catalogo ufficiale della raccolta CardMarket."
+        "idExpansion": 4159,
+        "sourceName": "XY Promos",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4159",
+        "sourceVerification": {
+          "matchedBy": "curated-product",
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4159"
+        },
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/XY-P/552489/552489.jpg",
+          "comparison": "Verificati colore del premio, piazzamento e Pokémon sullo sfondo. Controllo del 2026-12-13."
+        },
+        "nameAlias": {
+          "localName": "Victory Ring (Silver)",
+          "marketName": "Victory Ring",
+          "reason": "Verificati colore del premio, piazzamento e Pokémon sullo sfondo. Controllo del 2026-12-13."
+        }
       },
+      {
+        "cardId": "pk-jp_xy-promos-no-361",
+        "idProduct": 554217,
+        "number": "No. 361",
+        "catalogName": "Gym Badge",
+        "image": "cards/pokemon/XY_PROMOS_JP/NO_361_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "idExpansion": 4159,
+        "sourceName": "XY Promos",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4159",
+        "sourceVerification": {
+          "matchedBy": "curated-product",
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4159"
+        },
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/XY-P/554217/554217.jpg",
+          "comparison": "Confrontati capopalestra, medaglia e timbro della promo giapponese di Hoenn. Controllo del 2026-12-13."
+        },
+        "nameAlias": {
+          "localName": "Gym Badge (Roxanne)",
+          "marketName": "Gym Badge",
+          "reason": "Confrontati capopalestra, medaglia e timbro della promo giapponese di Hoenn. Controllo del 2026-12-13."
+        }
+      },
+      {
+        "cardId": "pk-jp_xy-promos-no-362",
+        "idProduct": 554221,
+        "number": "No. 362",
+        "catalogName": "Gym Badge",
+        "image": "cards/pokemon/XY_PROMOS_JP/NO_362_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "idExpansion": 4159,
+        "sourceName": "XY Promos",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4159",
+        "sourceVerification": {
+          "matchedBy": "curated-product",
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4159"
+        },
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/XY-P/554221/554221.jpg",
+          "comparison": "Confrontati capopalestra, medaglia e timbro della promo giapponese di Hoenn. Controllo del 2026-12-13."
+        },
+        "nameAlias": {
+          "localName": "Gym Badge (Brawly)",
+          "marketName": "Gym Badge",
+          "reason": "Confrontati capopalestra, medaglia e timbro della promo giapponese di Hoenn. Controllo del 2026-12-13."
+        }
+      },
+      {
+        "cardId": "pk-jp_xy-promos-no-363",
+        "idProduct": 554223,
+        "number": "No. 363",
+        "catalogName": "Gym Badge",
+        "image": "cards/pokemon/XY_PROMOS_JP/NO_363_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "idExpansion": 4159,
+        "sourceName": "XY Promos",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4159",
+        "sourceVerification": {
+          "matchedBy": "curated-product",
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4159"
+        },
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/XY-P/554223/554223.jpg",
+          "comparison": "Confrontati capopalestra, medaglia e timbro della promo giapponese di Hoenn. Controllo del 2026-12-13."
+        },
+        "nameAlias": {
+          "localName": "Gym Badge (Wattson)",
+          "marketName": "Gym Badge",
+          "reason": "Confrontati capopalestra, medaglia e timbro della promo giapponese di Hoenn. Controllo del 2026-12-13."
+        }
+      },
+      {
+        "cardId": "pk-jp_xy-promos-no-364",
+        "idProduct": 554228,
+        "number": "No. 364",
+        "catalogName": "Gym Badge",
+        "image": "cards/pokemon/XY_PROMOS_JP/NO_364_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "idExpansion": 4159,
+        "sourceName": "XY Promos",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4159",
+        "sourceVerification": {
+          "matchedBy": "curated-product",
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4159"
+        },
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/XY-P/554228/554228.jpg",
+          "comparison": "Confrontati capopalestra, medaglia e timbro della promo giapponese di Hoenn. Controllo del 2026-12-13."
+        },
+        "nameAlias": {
+          "localName": "Gym Badge (Flannery)",
+          "marketName": "Gym Badge",
+          "reason": "Confrontati capopalestra, medaglia e timbro della promo giapponese di Hoenn. Controllo del 2026-12-13."
+        }
+      },
+      {
+        "cardId": "pk-jp_xy-promos-no-365",
+        "idProduct": 554231,
+        "number": "No. 365",
+        "catalogName": "Gym Badge",
+        "image": "cards/pokemon/XY_PROMOS_JP/NO_365_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "idExpansion": 4159,
+        "sourceName": "XY Promos",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4159",
+        "sourceVerification": {
+          "matchedBy": "curated-product",
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4159"
+        },
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/XY-P/554231/554231.jpg",
+          "comparison": "Confrontati capopalestra, medaglia e timbro della promo giapponese di Hoenn. Controllo del 2026-12-13."
+        },
+        "nameAlias": {
+          "localName": "Gym Badge (Norman)",
+          "marketName": "Gym Badge",
+          "reason": "Confrontati capopalestra, medaglia e timbro della promo giapponese di Hoenn. Controllo del 2026-12-13."
+        }
+      },
+      {
+        "cardId": "pk-jp_xy-promos-no-366",
+        "idProduct": 554233,
+        "number": "No. 366",
+        "catalogName": "Gym Badge",
+        "image": "cards/pokemon/XY_PROMOS_JP/NO_366_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "idExpansion": 4159,
+        "sourceName": "XY Promos",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4159",
+        "sourceVerification": {
+          "matchedBy": "curated-product",
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4159"
+        },
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/XY-P/554233/554233.jpg",
+          "comparison": "Confrontati capopalestra, medaglia e timbro della promo giapponese di Hoenn. Controllo del 2026-12-13."
+        },
+        "nameAlias": {
+          "localName": "Gym Badge (Winona)",
+          "marketName": "Gym Badge",
+          "reason": "Confrontati capopalestra, medaglia e timbro della promo giapponese di Hoenn. Controllo del 2026-12-13."
+        }
+      },
+      {
+        "cardId": "pk-jp_xy-promos-no-367",
+        "idProduct": 554235,
+        "number": "No. 367",
+        "catalogName": "Gym Badge",
+        "image": "cards/pokemon/XY_PROMOS_JP/NO_367_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "idExpansion": 4159,
+        "sourceName": "XY Promos",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4159",
+        "sourceVerification": {
+          "matchedBy": "curated-product",
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4159"
+        },
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/XY-P/554235/554235.jpg",
+          "comparison": "Confrontati capopalestra, medaglia e timbro della promo giapponese di Hoenn. Controllo del 2026-12-13."
+        },
+        "nameAlias": {
+          "localName": "Gym Badge (Tate & Liza)",
+          "marketName": "Gym Badge",
+          "reason": "Confrontati capopalestra, medaglia e timbro della promo giapponese di Hoenn. Controllo del 2026-12-13."
+        }
+      },
+      {
+        "cardId": "pk-jp_xy-promos-no-368",
+        "idProduct": 554238,
+        "number": "No. 368",
+        "catalogName": "Gym Badge",
+        "image": "cards/pokemon/XY_PROMOS_JP/NO_368_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "idExpansion": 4159,
+        "sourceName": "XY Promos",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4159",
+        "sourceVerification": {
+          "matchedBy": "curated-product",
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4159"
+        },
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/XY-P/554238/554238.jpg",
+          "comparison": "Confrontati capopalestra, medaglia e timbro della promo giapponese di Hoenn. Controllo del 2026-12-13."
+        },
+        "nameAlias": {
+          "localName": "Gym Badge (Wallace)",
+          "marketName": "Gym Badge",
+          "reason": "Confrontati capopalestra, medaglia e timbro della promo giapponese di Hoenn. Controllo del 2026-12-13."
+        }
+      }
+    ],
+    "unlisted": [
       {
         "cardId": "pk-jp_xy-promos-no-321",
         "language": "ja",
@@ -75506,46 +75808,6 @@
       },
       {
         "cardId": "pk-jp_xy-promos-no-380",
-        "language": "ja",
-        "reason": "Nessuna scheda con questo nome nel catalogo ufficiale della raccolta CardMarket."
-      },
-      {
-        "cardId": "pk-jp_xy-promos-no-361",
-        "language": "ja",
-        "reason": "Nessuna scheda con questo nome nel catalogo ufficiale della raccolta CardMarket."
-      },
-      {
-        "cardId": "pk-jp_xy-promos-no-362",
-        "language": "ja",
-        "reason": "Nessuna scheda con questo nome nel catalogo ufficiale della raccolta CardMarket."
-      },
-      {
-        "cardId": "pk-jp_xy-promos-no-363",
-        "language": "ja",
-        "reason": "Nessuna scheda con questo nome nel catalogo ufficiale della raccolta CardMarket."
-      },
-      {
-        "cardId": "pk-jp_xy-promos-no-364",
-        "language": "ja",
-        "reason": "Nessuna scheda con questo nome nel catalogo ufficiale della raccolta CardMarket."
-      },
-      {
-        "cardId": "pk-jp_xy-promos-no-365",
-        "language": "ja",
-        "reason": "Nessuna scheda con questo nome nel catalogo ufficiale della raccolta CardMarket."
-      },
-      {
-        "cardId": "pk-jp_xy-promos-no-366",
-        "language": "ja",
-        "reason": "Nessuna scheda con questo nome nel catalogo ufficiale della raccolta CardMarket."
-      },
-      {
-        "cardId": "pk-jp_xy-promos-no-367",
-        "language": "ja",
-        "reason": "Nessuna scheda con questo nome nel catalogo ufficiale della raccolta CardMarket."
-      },
-      {
-        "cardId": "pk-jp_xy-promos-no-368",
         "language": "ja",
         "reason": "Nessuna scheda con questo nome nel catalogo ufficiale della raccolta CardMarket."
       }
@@ -86171,19 +86433,30 @@
           "matchedBy": "source-and-unique-name",
           "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4350"
         }
-      }
-    ],
-    "unlisted": [
+      },
       {
         "cardId": "pk-jp_adv-promos-001",
+        "idProduct": 570988,
+        "number": "1",
+        "catalogName": "Kyogre ex [Major Flood]",
+        "image": "cards/pokemon/ADV_PROMOS_JP/001_JAP.webp",
+        "printing": "product",
         "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          570988,
-          570998
-        ]
+        "idExpansion": 4350,
+        "sourceName": "ADV Promos",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4350",
+        "sourceVerification": {
+          "matchedBy": "curated-product",
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4350"
+        },
+        "marketNumber": "001",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ADV-P/570988/570988.jpg",
+          "comparison": "Confrontati il numero 001/ADV-P e la cornice della stampa. Esclusa la variante con bordo olografico. Controllo del 2026-12-13."
+        }
       }
     ],
+    "unlisted": [],
     "japaneseSources": [
       {
         "idExpansion": 4350,

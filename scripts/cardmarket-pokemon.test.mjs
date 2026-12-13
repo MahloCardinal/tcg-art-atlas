@@ -48,6 +48,19 @@ test('Le promo verificate distinguono numero giapponese, timbro di Lega e STAFF'
   assert.equal(exact('pk-cc_lost-thunder-172-v-reverse-holo-staff-league-cup-stamp','en'),undefined);
 });
 
+test('Celebratory Fanfare e le varianti di Start Deck 100 conservano le singole stampe giapponesi',()=>{
+  const promo=bindings.filter(b=>b.language==='ja'&&b.catalogName==='Celebratory Fanfare'&&[3214,5212].includes(b.idExpansion));
+  assert.deepEqual(Object.fromEntries(promo.map(b=>[byId.get(b.cardId).printedNumber,b.idProduct])),{
+    '254/S-P':573615,'306/S-P':669627,'110/SV-P':724964,'174/SV-P':781842
+  });
+  assert.ok(promo.every(b=>byId.get(b.cardId).name===b.catalogName));
+  const deck=bindings.filter(b=>b.productId==='cc_brilliant-stars'&&b.language==='ja'&&b.idExpansion===4388);
+  assert.equal(deck.length,43);
+  assert.equal(deck.find(b=>b.marketNumber==='174').idProduct,587884);
+  assert.equal(deck.find(b=>b.marketNumber==='416').idProduct,588126);
+  assert.ok(deck.every(b=>b.image.endsWith('/'+b.marketNumber+'_JAP.webp')));
+});
+
 test('La ricerca di riserva Pokémon usa il numeratore, senza denominatore',()=>{
   const context=createContext({Intl,URL});new Script(quoteSource).runInContext(context);
   const quote=runInContext('cardmarketQuote',context)({entries:[]},{game:'pokemon',id:'heracross',name:'Heracross',number:'11',printedNumber:'11/90'},'und','en');
@@ -241,8 +254,8 @@ test('Il report accorpa la stessa scansione mantenendo tutti gli ID e i link dei
   const rows=[{game:'pokemon',cardId:'a',productId:'en_set',language:'ja',name:'Carta',image:'cards/same.webp',status:'unverified',reason:'Più schede',candidateProductIds:[2,1]},
     {game:'pokemon',cardId:'b',productId:'ja_set',language:'ja',name:'Carta',image:'cards/same.webp',status:'unverified',reason:'Più schede',candidateProductIds:[1,2]},
     {game:'pokemon',cardId:'c',productId:'ja_set',language:'ja',name:'Carta',image:'cards/same.webp',status:'no_price',reason:'Senza prezzo',idProduct:2}];
-  const groups=groupReviewEntries(rows);assert.equal(groups.length,2);assert.equal(groups[0].references.length,2);
-  const html=reviewHtml({products:[]},rows);assert.equal((html.match(/<article /g)||[]).length,2);assert.match(html,/a · en_set · ja/);assert.match(html,/b · ja_set · ja/);assert.match(html,/idProduct=1&amp;language=7/);
+  const groups=groupReviewEntries(rows);assert.equal(groups.length,1);assert.equal(groups[0].references.length,2);
+  const html=reviewHtml({products:[]},rows);assert.equal((html.match(/<article /g)||[]).length,1);assert.match(html,/a · en_set · ja/);assert.match(html,/b · ja_set · ja/);assert.match(html,/idProduct=1&amp;language=7/);
 });
 
 test('La preparazione dei casi aperti usa solo i candidati registrati e la lingua richiesta',()=>{
@@ -257,7 +270,11 @@ test('Il documento locale distingue prodotti senza prezzo e associazioni ancora 
   const entries=pokemonMissing(catalog,{entries:[{cardId:base.id,productId:'BASE_SET',language:'en',idProduct:660227,trend:null}]},markets);
   assert.equal(entries.length,2);assert.equal(entries[0].status,'unlisted');assert.equal(entries[1].status,'no_price');
   const search=new URL(entries[0].search);assert.equal(search.searchParams.get('language'),'7');assert.equal(search.searchParams.get('searchString'),base.name);
-  const html=reviewHtml(catalog,entries);assert.match(html,/idProduct=660227&amp;language=1/);assert.match(html,/Ricerca CardMarket/);assert.match(html,/Prodotto associato, prezzo non disponibile/);
+  const html=reviewHtml(catalog,[...entries,{...entries[1],game:'onepiece',idProduct:123456}]);
+  assert.match(html,/Ricerca CardMarket/);
+  assert.match(html,/1 righe raggruppate · 1 riferimenti da risolvere/);
+  assert.equal((html.match(/1 senza quotazione/g)||[]).length,2);
+  assert.doesNotMatch(html,/no_price|idProduct=660227|idProduct=123456/);
   assert.match(reviewHtml(catalog,[{...entries[0],name:'<script>test</script>'}]),/&lt;script&gt;test&lt;\/script&gt;/);
   assert.ok(!html.includes('fetch('),'Il documento si apre offline senza scaricare dati del progetto');
 });
