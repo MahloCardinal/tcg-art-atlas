@@ -1,8 +1,9 @@
 function bindSearchInput(input, state, key, redraw, {delay = 0, active = () => true} = {}) {
+  input.maxLength = 200;
   let timer;
   input.addEventListener('input', event => {
     const previous = activeSearchQuery(state[key]);
-    state[key] = event.target.value;
+    state[key] = event.target.value.slice(0,200);
     if (activeSearchQuery(state[key]) !== previous) {
       if (timer !== undefined) clearTimeout(timer);
       const update = () => { if (active()) redraw(); };
@@ -706,17 +707,20 @@ function expansionArtwork(set) {
   return `<img src="${esc(set.image)}" loading="lazy" alt="${esc(set.name)}" width="720" height="400" decoding="async"/>`;
 }
 function renderIllustrators() {
+  const section = prepareSection();
   if (!illustratorIndex.length) illustratorIndex=indexIllustrators(catalog.cards);
   const artists = filterIllustrators(illustratorIndex, state.artistQuery, state.game);
   if ($('#illustrator-search').value !== state.artistQuery) $('#illustrator-search').value = state.artistQuery;
   $('#illustrators-count').textContent = `${artists.length} ${artists.length === 1 ? 'illustratore' : 'illustratori'}`;
   $('#illustrators-grid').innerHTML = artists.map(artist => `<button class="illustrator-tile" data-illustrator="${esc(artist.name)}" title="${esc(artist.name)}"><span class="illustrator-name">${esc(artist.name)}</span><span class="illustrator-pill"><strong>${artist.games[state.game]}</strong> ${gameName(state.game)}</span></button>`).join('');
   $('#illustrators-empty').hidden = !!artists.length;
+  section.restore();
 }
 function expansionDatesMarkup(set) {
   return releaseDateRows(set).map(row => `<span class="regional-date">${row.region ? `<span class="region-code">${esc(row.region)}:</span>` : ''}${row.date ? `<time datetime="${esc(row.date)}" title="${esc(dateLabel(row.date))}">${shortDateLabel(row.date, '2-digit')}</time>` : '<span>N.D.</span>'}</span>`).join('');
 }
 function renderExpansions() {
+  const section = prepareSection();
   stopExpansionImages();
   const pokemon = state.game === 'pokemon';
   const sets = filterExpansionSets(catalog.sets, { game: state.game, query: state.expansionQuery, language: pokemon ? state.expansionLanguage : 'all', category: state.expansionCategory }, expansionCategories)
@@ -752,6 +756,7 @@ function renderExpansions() {
   $$('.expansion-tile', grid).forEach(tile => { tile.hidden = !visible.has(decodeURIComponent(tile.hash.split('/').pop())); });
   $$('.expansion-group', grid).forEach(group => { group.hidden = !$$('.expansion-tile',group).some(tile => !tile.hidden); });
   stopExpansionImages = loadVisibleImages($('#expansions-grid'));
+  section.restore();
   syncBackToTop();
 }
 function navigate(view, game = state.game, setId) {
@@ -770,7 +775,59 @@ function showRouteLoading(){
   $('#route-loading').hidden=false;
   backTop.hidden=true;
 }
+const storageNotice = $('#storage-notice');
+function dismissStorageNotice() {
+  storageNotice.hidden = true;
+  try { sessionStorage.setItem('atlas.noticeClosed','1'); } catch {}
+}
+if (initialRoute.view === 'home') {
+  storageNotice.hidden = false;
+  try { storageNotice.hidden = sessionStorage.getItem('atlas.noticeClosed') === '1'; } catch {}
+}
+storageNotice.addEventListener('click', event => {
+  if (event.target.closest('button,a')) dismissStorageNotice();
+});
+window.addEventListener('pagehide', dismissStorageNotice);
+
+window.history.scrollRestoration = 'manual';
+const sectionPositions = new Map();
+let displayedSection;
+function saveSectionPosition() {
+  if (!displayedSection) return;
+  sectionPositions.set(displayedSection.key, {...displayedSection, top:window.scrollY, count:visibleCount});
+  displayedSection = null;
+}
+function prepareSection() {
+  saveSectionPosition();
+  const {view,game,illustrator,artistCardQuery,artistQuery,sort} = state;
+  let key = view + ':' + game;
+  let filters;
+  if (view === 'favorites') {
+    key = location.hash.split('/')[0] + ':' + activeList().id;
+    filters = collectionRoute() ? [state.ownedSort,ownedFilters] : state.favoriteSort;
+  } else if (view === 'illustrator') {
+    key += ':' + illustrator;
+    filters = [artistCardQuery,sort];
+  } else if (view === 'illustrators') {
+    filters = artistQuery;
+  } else {
+    const defaults = view === 'catalog' ? defaultCatalogFilters(game) : defaultExpansionFilters(game);
+    filters = Object.keys(defaults).map(name => state[name]);
+  }
+  const signature = JSON.stringify(filters);
+  const saved = sectionPositions.get(key);
+  if (saved?.signature !== signature) sectionPositions.delete(key);
+  const position = sectionPositions.get(key);
+  return {
+    count: position?.count || 100,
+    restore() {
+      displayedSection = {key,signature};
+      window.scrollTo({top:position?.top || 0,behavior:'instant'});
+    }
+  };
+}
 function readRoute() {
+  saveSectionPosition();
   $('#route-loading').hidden=true;
   renderCardResults.version = (renderCardResults.version || 0) + 1;
   if (routeReady) rememberViewFilters(viewFilterMemory, state);
@@ -792,6 +849,7 @@ function readRoute() {
   }
   const route = routeSelection(location.hash, state.game);
   state.view = route.view;
+  if (state.view !== 'home' && !storageNotice.hidden) dismissStorageNotice();
   state.game = route.game;
   saveDeviceGame(state.game);
   syncHeaderGame();
@@ -819,12 +877,11 @@ function readRoute() {
   if (state.view === 'catalog') populateFilters();
   render();
   if (!['catalog','favorites','illustrator'].includes(state.view)) delete document.documentElement.dataset.appLoading;
-  window.scrollTo({ top: 0 });
 }
 function favoriteMarkup(card, detail = false, product=card.setId,language=card.imageLanguage) {
   const on = isFavoriteCard(card.id);
   const remove = state.view === 'favorites' && !ownedView() && on;
-  const label = remove ? `Rimuovi da ${activeList().name}` : on ? 'Gestisci liste' : 'Aggiungi ai preferiti';
+  const label = remove ? `Rimuovi da ${listDisplayName(activeList())}` : on ? 'Gestisci liste' : 'Aggiungi ai preferiti';
   const heart = `<button class="${detail ? 'detail-favorite icon-button' : 'favorite-button'} ${on ? 'is-favorite' : ''}" data-favorite="${esc(card.id)}" ${libraryLoading ? 'disabled' : ''} aria-label="${esc(label)}: ${esc(card.name)} — ${esc(card.code)} — ${esc(card.variantLabel)}" aria-pressed="${on}">${icon('heart')}</button>`;
   const owned = isOwnedCard(card.id);
   const actions=`<span class="card-actions"><button type="button" data-actions="${esc(card.id)}" aria-label="Azioni carta" aria-expanded="false">+</button>${heart}<button type="button" data-owned="${esc(card.id)}" data-product="${esc(product)}" data-language="${esc(language)}" aria-label="${owned?'Rimuovi dalla collezione':'Aggiungi alla collezione'}" aria-pressed="${owned}" ${libraryLoading?'disabled':''}>${icon('euro')}</button></span>`;
@@ -906,10 +963,11 @@ function renderCardResults() {
     $('#gallery').setAttribute('aria-busy','true');
     requestCards([state.game],{sets:state.sets}).then(()=>{if(request===renderCardResults.version){populateFilters();renderCardResults();}}).catch(showCatalogError);return;
   }
+  const section = typeof prepareSection === 'function' ? prepareSection() : null;
   const view = state.view;
   const artist = state.view === 'illustrator', favorites = state.view === 'favorites';
   galleryObserver?.disconnect();
-  visibleCount = 100;
+  visibleCount = section?.count || 100;
   stopGalleryImages();
   const expansionNames = artist ? artistExpansionNames : null;
   const filters = favorites ? {game:'all',art:'all',sort:collectionRoute()?state.ownedSort:state.favoriteSort,onlyFavorites:true} : artist ? {game:state.game,art:'all',sort:state.sort,illustrator:state.illustrator,query:state.artistCardQuery,searchExpansions:true,expansionNames} : {...state};
@@ -924,6 +982,7 @@ function renderCardResults() {
     if ($('#artist-card-search').value !== state.artistCardQuery) $('#artist-card-search').value = state.artistCardQuery;
   }
   appendCardBatch(false);
+  section?.restore();
   $('#empty-state').hidden = !!results.length;
   if (!results.length && ownedView()) { $('#empty-state').textContent=activeList().favorites.length ? 'Nessuna carta corrisponde ai filtri.' : 'La collezione è vuota'; } else if (!results.length) {
     const emptyList = favorites && !activeList().favorites.length;
@@ -1103,7 +1162,7 @@ function renderFavoriteLists() {
   const lists=visibleLists(), owned=collectionRoute(), list=activeList(), loading=libraryLoading || (owned && !ownedView());
   $('#list-page-title').textContent=owned ? 'Organizza le tue Collezioni' : 'Organizza i tuoi Preferiti';
   selectList(list.id);
-  const options = lists.map(item => `<option value="${esc(item.id)}">${esc(item.name)} (${item.favorites.length})</option>`).join('');
+  const options = lists.map(item => `<option value="${esc(item.id)}">${esc(listDisplayName(item))} (${item.favorites.length})</option>`).join('');
   $('#favorite-list').innerHTML = $('#default-favorite-list').innerHTML = options;
   $('#favorite-list').value = list.id;
   $('#default-favorite-list').value = collection[defaultListKey()] || list.id;
@@ -1131,7 +1190,7 @@ function syncFavoriteButtons(root, buttons = $$('[data-favorite]', root), change
     const card = cardsById.get(button.dataset.favorite);
     if (!card) continue;
     const on = isFavoriteCard(card.id);
-    const label = state.view === 'favorites' && !ownedView() && on ? `Rimuovi da ${activeList().name}` : on ? 'Gestisci liste' : 'Aggiungi ai preferiti';
+    const label = state.view === 'favorites' && !ownedView() && on ? `Rimuovi da ${listDisplayName(activeList())}` : on ? 'Gestisci liste' : 'Aggiungi ai preferiti';
     button.classList.toggle('is-favorite', on);
     button.setAttribute('aria-pressed', String(on));
     button.setAttribute('aria-label', `${label}: ${card.name} — ${card.code} — ${card.variantLabel}`);
@@ -1148,7 +1207,7 @@ function syncOwnedButtons(root,changed) {
   }
 }
 function renderFavoriteChoices(selected = memberLists(pendingFavoriteId)) {
-  $('#favorite-list-choices').innerHTML = ordinaryLists().map(list => `<label class="check-option"><input type="checkbox" name="favorite-list-choice" value="${esc(list.id)}" ${selected.includes(list.id) ? 'checked' : ''}/><span>${esc(list.name)}</span></label>`).join('');
+  $('#favorite-list-choices').innerHTML = ordinaryLists().map(list => `<label class="check-option"><input type="checkbox" name="favorite-list-choice" value="${esc(list.id)}" ${selected.includes(list.id) ? 'checked' : ''}/><span>${esc(listDisplayName(list))}</span></label>`).join('');
   $('#favorite-form button[type="submit"]').disabled = !ordinaryLists().some(list=>selected.includes(list.id));
 }
 function toggleFavorite(id) {
@@ -1181,7 +1240,7 @@ function openListName(action) {
   pendingListKind = collectionRoute() && !$('#favorite-dialog').open ? 'collection' : 'favorites';
   $('#list-name-form button[type="submit"]').textContent = action === 'rename' ? 'Aggiorna nome' : 'Crea lista';
   $('#list-name-title').textContent = action === 'rename' ? 'Rinomina lista' : 'Nuova lista';
-  $('#list-name').value = action === 'rename' ? activeList().name : '';
+  $('#list-name').value = action === 'rename' ? listDisplayName(activeList()) : '';
   $('#list-name-error').textContent = '';
   $('#list-name-dialog').showModal();
   $('#list-name').focus();
@@ -1207,7 +1266,7 @@ function openPurchaseDialog(button) {
   }
   const dialog=$('#purchase-dialog'), select=$('#purchase-list');
   Object.assign(dialog.dataset,{card:id,product:button.dataset.product,language:button.dataset.language,owner:libraryStore.scope.uid});
-  select.innerHTML=personalLists().map(list=>`<option value="${esc(list.id)}">${esc(list.name)}</option>`).join('');
+  select.innerHTML=personalLists().map(list=>`<option value="${esc(list.id)}">${esc(listDisplayName(list))}</option>`).join('');
   select.value=target || personalLists()[0].id;
   $('#purchase-list-field').hidden=!!target;
   syncChoiceSelects();
@@ -1351,7 +1410,7 @@ document.addEventListener('click', event => {
   if (button.id === 'rename-list') return openListName('rename');
   if (button.id === 'clear-list' && (activeList().favorites.length || Object.keys(activeList().notes).length)) {
     pendingListAction = activeList().id;
-    $('#clear-list-message').textContent = `Vuoi davvero svuotare la lista '${activeList().name}'?`;
+    $('#clear-list-message').textContent = `Vuoi davvero svuotare la lista '${listDisplayName(activeList())}'?`;
     $('#clear-list-dialog').showModal();
     return;
   }
@@ -1362,7 +1421,7 @@ document.addEventListener('click', event => {
   }
   if (button.id === 'delete-list' && visibleLists().length > 1) {
     pendingListAction = activeList().id;
-    $('#delete-list-message').textContent = `Eliminare “${activeList().name}”? Le carte salvate nelle altre liste rimangono disponibili.`;
+    $('#delete-list-message').textContent = `Eliminare “${listDisplayName(activeList())}”? Le carte salvate nelle altre liste rimangono disponibili.`;
     $('#delete-list-dialog').showModal();
     return;
   }
@@ -1377,7 +1436,7 @@ document.addEventListener('click', event => {
   }
   if (button.id === 'export-list') {
     const blob = new Blob([JSON.stringify(portableList(activeList(),cardsById), null, 2)], { type: 'application/json' });
-    const url = URL.createObjectURL(blob); const a = document.createElement('a'); a.href = url; a.download = listExportFilename(activeList().name); a.click(); setTimeout(() => URL.revokeObjectURL(url), 1000); toast('Contenuto della lista esportato');
+    const url = URL.createObjectURL(blob); const a = document.createElement('a'); a.href = url; a.download = listExportFilename(listDisplayName(activeList())); a.click(); setTimeout(() => URL.revokeObjectURL(url), 1000); toast('Contenuto della lista esportato');
   }
 });
 bindSearchInput($('#artist-card-search'), state, 'artistCardQuery', renderCardResults, {delay:160,active:()=>state.view==='illustrator'});
@@ -1549,10 +1608,15 @@ $('#list-name-form').addEventListener('submit', event => {
   if (!validListName(name)) { $('#list-name-error').textContent = 'Usa da 1 a 15 lettere o numeri. Sono ammessi anche spazi e - _ . ,'; return; }
   const current = pendingListAction === 'rename' ? activeList() : null;
   const lists=pendingListKind==='collection' ? personalLists() : ordinaryLists();
-  if (lists.some(list => list.id !== current?.id && normalize(list.name) === normalize(name))) {
+  if (lists.some(list => list.id !== current?.id && normalize(listDisplayName(list)) === normalize(name))) {
     $('#list-name-error').textContent = 'Esiste già una lista con questo nome.'; return;
   }
-  if (current) current.name = name;
+  if (current) {
+    if (name !== listDisplayName(current)) {
+      current.name = name;
+      current.customName = true;
+    }
+  }
   else {
     const id = crypto.randomUUID();
     collection.lists.unshift(pendingListKind==='collection' ? collectionList(id,name) : {id,name,kind:'favorites',favorites:[],notes:{}});
@@ -1581,7 +1645,7 @@ $('#import-list').addEventListener('change', async event => {
     }
     if (libraryLoading || libraryStore?.scope !== accountScope) throw new Error('Account cambiato: seleziona di nuovo il file.');
     collection = importListContent(collection, targetId, incoming,cardsById);
-    refreshFavorites(`Contenuto importato in ${collection.lists.find(list => list.id === targetId).name}`);
+    refreshFavorites(`Contenuto importato in ${listDisplayName(collection.lists.find(list => list.id === targetId))}`);
   } catch (error) { toast(error instanceof SyntaxError ? 'JSON non valido.' : error.message); }
   event.target.value = '';
 });
@@ -1668,7 +1732,14 @@ function restoreAccountPreferences(uid,loading) {
     persist();
   }
 }
-document.addEventListener('tcg:language-change',rememberAccountPreferences);
+document.addEventListener('tcg:language-change', () => {
+  rememberAccountPreferences();
+  if (routeReady && state.view === 'favorites') {
+    renderFavoriteLists();
+    syncChoiceSelects();
+    syncFavoriteButtons($('#gallery'));
+  }
+});
 globalThis.TCG_BEFORE_SIGN_OUT = rememberAccountPreferences;
 window.addEventListener('online', () => libraryStore?.retry());
 globalThis.TCG_SCAN_CATALOG = {

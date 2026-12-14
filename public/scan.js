@@ -87,12 +87,23 @@ function bindScanner(document, catalog) {
       button.addEventListener('click',()=>catalog.open(card));
     }
   }
+  function updateScanTitle() {
+    const title = document.getElementById('scan-title');
+    const label = document.getElementById('scan-game');
+    const template = 'Scansiona una carta {game}';
+    const [before,after] = (globalThis.TCG_I18N?.t(template) || template).split('{game}');
+    label.textContent = game === 'pokemon' ? 'Pokémon' : 'One Piece';
+    title.replaceChildren(before,label,after);
+  }
+  document.addEventListener('tcg:language-change', () => {
+    if (dialog.open) updateScanTitle();
+  });
   for(const button of document.querySelectorAll('[data-open-scan]'))button.addEventListener('click',()=>{
     document.getElementById('site-menu').open=false;
     document.getElementById('game-picker').open=false;
     if(dialog.open)return;
     game=catalog.game();
-    document.getElementById('scan-game').textContent=game==='pokemon'?'Pokémon':'One Piece';
+    updateScanTitle();
     dialog.showModal();
   });
   dialog.addEventListener('close',reset);
@@ -104,6 +115,10 @@ function bindScanner(document, catalog) {
     worker=undefined;
     dispose(oldWorker);
     results.replaceChildren();
+    if(file.size > 25 * 1024 * 1024 || (file.type && !/^image\/(jpeg|png|webp|avif|heic|heif|bmp|gif)$/i.test(file.type))) {
+      status.textContent='Scegli una foto in formato compatibile fino a 25 MB.';
+      return;
+    }
     status.textContent='Lettura della foto…';
     try{
       const text=await recognizeCardImage(file,game,()=>{

@@ -16543,7 +16543,8 @@
         5257,
         5218,
         5217,
-        5219
+        5219,
+        5212
       ]
     },
     "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6209",
@@ -23433,6 +23434,24 @@
           "artDistance": 30,
           "comparison": "Confronto visivo delle scansioni originali: verificati artwork, numero e finitura anche quando il riflesso fotografico cambia il punteggio. Hype Rare distinta dalla Special Illustration; starter normale distinto dalla stampa holo."
         }
+      },
+      {
+        "cardId": "pk-cc_mega-evolution-base-set-123",
+        "idProduct": 807441,
+        "idExpansion": 5212,
+        "number": "123",
+        "catalogName": "Pokémon Center Lady",
+        "image": "cards/pokemon/SCARLET_VIOLET_PROMOS_JP/239_JAP.webp",
+        "language": "ja",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5212",
+        "sourceName": "Scarlet Violet Promos",
+        "marketNumber": "239",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SV-P/807441/807441.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto visivo CM: Pokémon Center Lady; verificati illustrazione e identificativi della stampa."
+        }
       }
     ],
     "unlisted": [
@@ -23533,15 +23552,6 @@
         ]
       },
       {
-        "cardId": "pk-cc_mega-evolution-base-set-123",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          807441,
-          838364
-        ]
-      },
-      {
         "cardId": "pk-cc_mega-evolution-base-set-125-v-reverse-holo-30th-anniversary-stamp",
         "language": "en",
         "reason": "Timbro, finitura, numerazione o formato non ancora confermati sulle scansioni originali CM.",
@@ -23632,6 +23642,11 @@
         "idExpansion": 5219,
         "name": "ex Starter Set Fuecoco & Ampharos ex",
         "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5219"
+      },
+      {
+        "idExpansion": 5212,
+        "name": "Scarlet Violet Promos",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5212"
       }
     ]
   },
@@ -121641,20 +121656,25 @@
           "source": "https://product-images.s3.cardmarket.com/51/SVP/832224/832224.jpg",
           "comparison": "Confronto manuale della scansione originale CM con quella locale: numero, illustrazione, formato normale e timbri corrispondenti. Escluse le schede Oversized, STAFF e gli artwork differenti presenti fra i candidati. Controllo 2026-12-10."
         }
+      },
+      {
+        "cardId": "pk-cc_sv-black-star-promos-014",
+        "idProduct": 692236,
+        "idExpansion": 5241,
+        "number": "14",
+        "catalogName": "Koraidon [Claw Slash | Rampaging Fang]",
+        "image": "cards/pokemon/SV_BLACK_STAR_PROMOS/014.webp",
+        "language": "en",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5241",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SVP/692236/692236.jpg",
+          "artDistance": 8,
+          "comparison": "Confronto visivo CM: Koraidon; verificati illustrazione e identificativi della stampa."
+        }
       }
     ],
     "unlisted": [
-      {
-        "cardId": "pk-cc_sv-black-star-promos-014",
-        "language": "en",
-        "reason": "Da verificare su CardMarket: numero, formato o finitura non confermati con sufficiente certezza.",
-        "candidateProductIds": [
-          692236,
-          692235,
-          761137,
-          760233
-        ]
-      },
       {
         "cardId": "pk-cc_sv-black-star-promos-no-500",
         "language": "en",
@@ -126209,19 +126229,25 @@
           "marketRarity": "Fixed",
           "marketNumber": ""
         }
-      }
-    ],
-    "unlisted": [
+      },
       {
         "cardId": "pk-cc_my-first-battle-charmander",
+        "idProduct": 741987,
+        "number": "charmander",
+        "catalogName": "Charmander [Scratch | Ember | MFB]",
+        "image": "cards/pokemon/MY_FIRST_BATTLE/CHARMANDER.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Da verificare su CardMarket: numero, formato o finitura non confermati con sufficiente certezza.",
-        "candidateProductIds": [
-          741987,
-          741988
-        ]
+        "idExpansion": 5526,
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5526",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/MFB/741987/741987.jpg",
+          "artDistance": 2,
+          "comparison": "Confronto visivo della scansione Cardmarket con la stampa locale per Charmander My First Battle. Confermati illustrazione e simbolo della variante."
+        }
       }
-    ]
+    ],
+    "unlisted": []
   },
   "cc_dragon-vault": {
     "referenceName": "Dragon Vault",

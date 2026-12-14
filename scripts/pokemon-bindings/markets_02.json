@@ -17143,14 +17143,41 @@
           "artDistance": 4,
           "comparison": "Illustrazione e testo confrontati con la scansione originale CM nella raccolta giapponese corrispondente."
         }
+      },
+      {
+        "cardId": "pk-cc_supreme-victors-5-v-crosshatch-holo-national-championships-stamp",
+        "idProduct": 449568,
+        "idExpansion": 1564,
+        "number": "5",
+        "catalogName": "Garchomp Lv.71 [Dragon Intimidation | Guard Claw | Speed Impact]",
+        "image": "cards/pokemon/SUPREME_VICTORS/005_CROSSHATCH_HOLO_NATIONAL_CHAMPIONSHIPS_STAMP.webp",
+        "language": "en",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1564",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SV/449568/449568.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto visivo CM: National Championships stamp; verificati illustrazione e identificativi della stampa."
+        }
+      },
+      {
+        "cardId": "pk-cc_supreme-victors-70-v-non-holo-prerelease",
+        "idProduct": 882910,
+        "idExpansion": 1564,
+        "number": "70",
+        "catalogName": "Milotic Lv.49 [Cleansing Ring | Scale Blow]",
+        "image": "cards/pokemon/SUPREME_VICTORS/070_NON_HOLO_PRERELEASE.webp",
+        "language": "en",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1564",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SV/882910/882910.jpg",
+          "artDistance": 0,
+          "comparison": "Confronto visivo CM: Prerelease stamp; verificati illustrazione e identificativi della stampa."
+        }
       }
     ],
     "unlisted": [
-      {
-        "cardId": "pk-cc_supreme-victors-5-v-crosshatch-holo-national-championships-stamp",
-        "language": "en",
-        "reason": "Variante speciale locale (National Championships stamp): il prodotto con questa stampa non è ancora confermato nella fonte CM; non utilizzare il prezzo della carta normale."
-      },
       {
         "cardId": "pk-cc_supreme-victors-5-v-crosshatch-holo-staff-national-championships-stamp",
         "language": "en",
@@ -17175,11 +17202,6 @@
         "cardId": "pk-cc_supreme-victors-60-v-crosshatch-holo-staff-regional-championships-stamp",
         "language": "en",
         "reason": "Variante speciale locale (Staff Regional Championships stamp): il prodotto con questa stampa non è ancora confermato nella fonte CM; non utilizzare il prezzo della carta normale."
-      },
-      {
-        "cardId": "pk-cc_supreme-victors-70-v-non-holo-prerelease",
-        "language": "en",
-        "reason": "Variante speciale locale (Prerelease stamp): il prodotto con questa stampa non è ancora confermato nella fonte CM; non utilizzare il prezzo della carta normale."
       },
       {
         "cardId": "pk-cc_supreme-victors-70-v-non-holo-staff-prerelease",
@@ -25163,6 +25185,22 @@
           "matchedBy": "source-and-unique-name",
           "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4274"
         }
+      },
+      {
+        "cardId": "pk-cc_heartgold-soulsilver-78-v-non-holo-pokemon-day-stamp",
+        "idProduct": 573477,
+        "idExpansion": 1566,
+        "number": "78",
+        "catalogName": "Pikachu [Tail Slap | Quick Attack]",
+        "image": "cards/pokemon/HEARTGOLD_SOULSILVER/078_NON_HOLO_POKEMON_DAY_STAMP.webp",
+        "language": "en",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1566",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/HS/573477/573477.jpg",
+          "artDistance": 10,
+          "comparison": "Confronto visivo CM: Pokémon day stamp; verificati illustrazione e identificativi della stampa."
+        }
       }
     ],
     "unlisted": [
@@ -25175,11 +25213,6 @@
         "cardId": "pk-cc_heartgold-soulsilver-28-v-non-holo-staff-prerelease",
         "language": "en",
         "reason": "Variante speciale locale (Staff Prerelease stamp): il prodotto con questa stampa non è ancora confermato nella fonte CM; non utilizzare il prezzo della carta normale."
-      },
-      {
-        "cardId": "pk-cc_heartgold-soulsilver-78-v-non-holo-pokemon-day-stamp",
-        "language": "en",
-        "reason": "Variante speciale locale (Pokémon day stamp): il prodotto con questa stampa non è ancora confermato nella fonte CM; non utilizzare il prezzo della carta normale."
       }
     ],
     "japaneseSources": [
@@ -28379,14 +28412,57 @@
           "matchedBy": "source-and-unique-name",
           "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4266"
         }
+      },
+      {
+        "cardId": "pk-cc_unleashed-7-v-crosshatch-holo-national-championships-stamp",
+        "idProduct": 450113,
+        "idExpansion": 1567,
+        "number": "7",
+        "catalogName": "Politoed [Leap Frog | Big Chorus]",
+        "image": "cards/pokemon/UNLEASHED/007_CROSSHATCH_HOLO_NATIONAL_CHAMPIONSHIPS_STAMP.webp",
+        "language": "en",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1567",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/UL/450113/450113.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto visivo CM: National Championships stamp; verificati illustrazione e identificativi della stampa."
+        }
+      },
+      {
+        "cardId": "pk-cc_unleashed-21-v-crosshatch-holo-regional-championships-stamp",
+        "idProduct": 450138,
+        "idExpansion": 1567,
+        "number": "21",
+        "catalogName": "Poliwrath [Steamroll | Dynamic Punch]",
+        "image": "cards/pokemon/UNLEASHED/021_CROSSHATCH_HOLO_REGIONAL_CHAMPIONSHIPS_STAMP.webp",
+        "language": "en",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1567",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/UL/450138/450138.jpg",
+          "artDistance": 2,
+          "comparison": "Confronto visivo CM: Regional Championships stamp; verificati illustrazione e identificativi della stampa."
+        }
+      },
+      {
+        "cardId": "pk-cc_unleashed-37-v-crosshatch-holo-state-championships-stamp",
+        "idProduct": 450133,
+        "idExpansion": 1567,
+        "number": "37",
+        "catalogName": "Poliwhirl [Hypnoblast | Light Punch]",
+        "image": "cards/pokemon/UNLEASHED/037_CROSSHATCH_HOLO_STATE_CHAMPIONSHIPS_STAMP.webp",
+        "language": "en",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1567",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/UL/450133/450133.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto visivo CM: State Championships stamp; verificati illustrazione e identificativi della stampa."
+        }
       }
     ],
     "unlisted": [
-      {
-        "cardId": "pk-cc_unleashed-7-v-crosshatch-holo-national-championships-stamp",
-        "language": "en",
-        "reason": "Variante speciale locale (National Championships stamp): il prodotto con questa stampa non è ancora confermato nella fonte CM; non utilizzare il prezzo della carta normale."
-      },
       {
         "cardId": "pk-cc_unleashed-7-v-crosshatch-holo-staff-national-championships-stamp",
         "language": "en",
@@ -28398,11 +28474,6 @@
         "reason": "Variante speciale locale (Staff Prerelease stamp): il prodotto con questa stampa non è ancora confermato nella fonte CM; non utilizzare il prezzo della carta normale."
       },
       {
-        "cardId": "pk-cc_unleashed-21-v-crosshatch-holo-regional-championships-stamp",
-        "language": "en",
-        "reason": "Variante speciale locale (Regional Championships stamp): il prodotto con questa stampa non è ancora confermato nella fonte CM; non utilizzare il prezzo della carta normale."
-      },
-      {
         "cardId": "pk-cc_unleashed-21-v-crosshatch-holo-staff-regional-championships-stamp",
         "language": "en",
         "reason": "Variante speciale locale (Staff Regional Championships stamp): il prodotto con questa stampa non è ancora confermato nella fonte CM; non utilizzare il prezzo della carta normale."
@@ -28411,11 +28482,6 @@
         "cardId": "pk-cc_unleashed-37-v-crosshatch-holo-staff-state-championships-stamp",
         "language": "en",
         "reason": "Variante speciale locale (Staff State Championships stamp): il prodotto con questa stampa non è ancora confermato nella fonte CM; non utilizzare il prezzo della carta normale."
-      },
-      {
-        "cardId": "pk-cc_unleashed-37-v-crosshatch-holo-state-championships-stamp",
-        "language": "en",
-        "reason": "Variante speciale locale (State Championships stamp): il prodotto con questa stampa non è ancora confermato nella fonte CM; non utilizzare il prezzo della carta normale."
       },
       {
         "cardId": "pk-cc_unleashed-43-v-non-holo-san-diego-comic-con-stamp",
@@ -94872,7 +94938,9 @@
         4206,
         4197,
         4188,
-        4192
+        4192,
+        4212,
+        4190
       ]
     },
     "imageSet": "BLW",
@@ -98731,6 +98799,40 @@
           "source": "https://product-images.s3.cardmarket.com/51/BLW/576682/576682.jpg",
           "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
         }
+      },
+      {
+        "cardId": "pk-cc_black-white-93",
+        "idProduct": 569837,
+        "idExpansion": 4212,
+        "number": "93",
+        "catalogName": "Energy Search",
+        "image": "cards/pokemon/COBALION_BATTLE_STRENGTH_DECK_JP/008_JAP.webp",
+        "language": "ja",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4212",
+        "sourceName": "Battle Strength Decks",
+        "marketNumber": "008",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/BK/569837/569837.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto visivo CM: Energy Search; verificati illustrazione e identificativi della stampa."
+        }
+      },
+      {
+        "cardId": "pk-cc_black-white-108",
+        "idProduct": 568032,
+        "idExpansion": 4190,
+        "number": "108",
+        "catalogName": "Lightning Energy",
+        "image": "cards/pokemon/BLACK_KYUREM_EX_BATTLE_STRENGTH_DECK_JP/LIGHTNING_ENERGY_JAP.webp",
+        "language": "ja",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4190",
+        "sourceName": "Black Kyurem ex Battle Strength Deck",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/BKB/568032/568032.jpg",
+          "comparison": "Confronto visivo CM: Lightning Energy; verificati illustrazione e identificativi della stampa."
+        }
       }
     ],
     "unlisted": [
@@ -98753,16 +98855,6 @@
         ]
       },
       {
-        "cardId": "pk-cc_black-white-93",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          569809,
-          569823,
-          569837
-        ]
-      },
-      {
         "cardId": "pk-cc_black-white-100",
         "language": "ja",
         "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
@@ -98782,11 +98874,6 @@
       },
       {
         "cardId": "pk-cc_black-white-106",
-        "language": "ja",
-        "reason": "Nessuna scheda con questo nome nel catalogo ufficiale della raccolta CardMarket."
-      },
-      {
-        "cardId": "pk-cc_black-white-108",
         "language": "ja",
         "reason": "Nessuna scheda con questo nome nel catalogo ufficiale della raccolta CardMarket."
       },
@@ -98848,6 +98935,16 @@
         "idExpansion": 4192,
         "name": "Team Plasma Powered Half Deck",
         "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4192"
+      },
+      {
+        "idExpansion": 4212,
+        "name": "Battle Strength Decks",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4212"
+      },
+      {
+        "idExpansion": 4190,
+        "name": "Black Kyurem ex Battle Strength Deck",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4190"
       }
     ]
   },
@@ -102012,6 +102109,24 @@
           "artDistance": 6,
           "comparison": "Confronto manuale della scansione originale CM con illustrazione, testo, cornice e simbolo/numero stampato. Per le promo inglesi verificato il timbro Play! Pokémon: non assegnare questa quotazione alle versioni STAFF, prerelease o senza timbro."
         }
+      },
+      {
+        "cardId": "pk-cc_emerging-powers-90",
+        "idProduct": 569843,
+        "idExpansion": 4212,
+        "number": "90",
+        "catalogName": "Bianca",
+        "image": "cards/pokemon/COBALION_BATTLE_STRENGTH_DECK_JP/014_JAP.webp",
+        "language": "ja",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4212",
+        "sourceName": "Battle Strength Decks",
+        "marketNumber": "014",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/BK/569843/569843.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto visivo CM: Bianca; verificati illustrazione e identificativi della stampa."
+        }
       }
     ],
     "unlisted": [
@@ -102029,16 +102144,6 @@
         "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
         "candidateProductIds": [
           280018
-        ]
-      },
-      {
-        "cardId": "pk-cc_emerging-powers-90",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          569815,
-          569829,
-          569843
         ]
       }
     ],

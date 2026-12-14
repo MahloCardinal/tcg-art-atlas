@@ -7,6 +7,24 @@ import {referenceIndex,primaryIndex,imageDistance,printingDistance} from './card
 
 const catalog=await loadCatalog();
 
+test('Le ristampe One Piece richiedono la scansione del prodotto e della regione corretti',()=>{
+  const market=SET_MARKETS.OP01;
+  const id='op-OP01-033_p4';
+  const proof=market.externalProducts[781003];
+  assert.equal(marketEdition(market,'ja',781003,id),5804);
+  for(const source of [proof.source.replace('PRB01-JP','PRB01'),proof.source.replaceAll('781003','781002')]){
+    const invalid={...market,externalProducts:{781003:{...proof,source}}};
+    assert.throws(()=>marketEdition(invalid,'ja',781003,id),/esterna non confermata/);
+  }
+  const volume=SET_MARKETS.PCC_BS6;
+  assert.equal(volume.unlisted.length,0);
+  for(const [language,product] of [['en',900753],['ja',894115]]){
+    const nami=volume.bindings.filter(([card,lang])=>card.includes('OP15-108')&&lang===language);
+    assert.ok(nami.length>=2);
+    assert.ok(nami.every(row=>row[2]===product));
+  }
+});
+
 test('Verifica e pubblicazione rifiutano righe duplicate o legate all’espansione errata',async()=>{
   const guide=JSON.parse(await readFile(new URL('../public/cardmarket-prices.json',import.meta.url),'utf8'));
   const [first]=guide.entries;

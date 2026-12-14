@@ -15702,29 +15702,89 @@
           "source": "https://product-images.s3.cardmarket.com/51/SSH/450623/450623.jpg",
           "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
         }
-      }
-    ],
-    "unlisted": [
+      },
       {
-        "cardId": "pk-cc_sword-shield-061-v-cosmos-holo-play-pokemon-stamp",
+        "cardId": "pk-cc_sword-shield-085-v-cosmos-holo-play-pokemon-stamp",
+        "idProduct": 895476,
+        "number": "85",
+        "catalogName": "Gengar [Life Shaker | Hypnoblast]",
+        "image": "cards/pokemon/SWORD_SHIELD/085_COSMOS_HOLO_PLAY_POKEMON_STAMP.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
-        "candidateProductIds": [
-          864547,
-          436439
-        ]
+        "idExpansion": 2921,
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2921",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSH/895476/895476.jpg",
+          "artDistance": 2,
+          "comparison": "Confronto visivo della scansione Cardmarket con la stampa locale per Play! Pokémon stamp. Confermati illustrazione e simbolo della variante."
+        }
       },
       {
         "cardId": "pk-cc_sword-shield-064-v-reverse-holo-1st-place-league-challenge-stamp",
+        "idProduct": 450593,
+        "number": "64",
+        "catalogName": "Frosmoth [Ice Dance | Aurora Beam]",
+        "image": "cards/pokemon/SWORD_SHIELD/064_REVERSE_HOLO_1ST_PLACE_LEAGUE_CHALLENGE_STAMP.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
-        "candidateProductIds": [
-          450593,
-          450608,
-          450598,
-          450603
-        ]
+        "idExpansion": 2921,
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2921",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSH/450593/450593.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto visivo della scansione Cardmarket con la stampa locale per League Challenge 1st Place stamp. Confermati illustrazione e simbolo della variante."
+        }
       },
+      {
+        "cardId": "pk-cc_sword-shield-061-v-cosmos-holo-play-pokemon-stamp",
+        "idProduct": 864547,
+        "number": "61",
+        "catalogName": "Drednaw [Vise Bite | Jaw Lock]",
+        "image": "cards/pokemon/SWORD_SHIELD/061_COSMOS_HOLO_PLAY_POKEMON_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "idExpansion": 2921,
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2921",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSH/864547/864547.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto visivo della scansione Cardmarket con la stampa locale per Play! Pokémon stamp. Confermati illustrazione e simbolo della variante."
+        }
+      },
+      {
+        "cardId": "pk-cc_sword-shield-178-v-reverse-holo-regional-championships-stamp",
+        "idProduct": 448168,
+        "number": "178",
+        "catalogName": "Professor's Research - Professor Magnolia",
+        "image": "cards/pokemon/SWORD_SHIELD/178_REVERSE_HOLO_REGIONAL_CHAMPIONSHIPS_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "idExpansion": 2921,
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2921",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSH/448168/448168.jpg",
+          "artDistance": 8,
+          "comparison": "Confronto visivo della scansione Cardmarket con la stampa locale per Regional Championships stamp. Timbro Regional Championships senza STAFF."
+        }
+      },
+      {
+        "cardId": "pk-cc_sword-shield-065-v-cosmos-holo-play-pokemon-stamp",
+        "idProduct": 742023,
+        "number": "65",
+        "catalogName": "Pikachu [Charge | Electro Ball]",
+        "image": "cards/pokemon/SWORD_SHIELD/065_COSMOS_HOLO_PLAY_POKEMON_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "idExpansion": 2921,
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2921",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSH/742023/742023.jpg",
+          "artDistance": 10,
+          "comparison": "Confronto visivo della scansione Cardmarket con la stampa locale per Play! Pokémon stamp. Confermati illustrazione e simbolo della variante."
+        }
+      }
+    ],
+    "unlisted": [
       {
         "cardId": "pk-cc_sword-shield-064-v-reverse-holo-2nd-place-league-challenge-stamp",
         "language": "en",
@@ -15759,25 +15819,6 @@
         ]
       },
       {
-        "cardId": "pk-cc_sword-shield-065-v-cosmos-holo-play-pokemon-stamp",
-        "language": "en",
-        "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
-        "candidateProductIds": [
-          742023,
-          742024,
-          436459
-        ]
-      },
-      {
-        "cardId": "pk-cc_sword-shield-085-v-cosmos-holo-play-pokemon-stamp",
-        "language": "en",
-        "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
-        "candidateProductIds": [
-          895476,
-          436549
-        ]
-      },
-      {
         "cardId": "pk-cc_sword-shield-119-v-cosmos-holo-prerelease",
         "language": "en",
         "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
@@ -15803,17 +15844,6 @@
           427236,
           687429,
           437119
-        ]
-      },
-      {
-        "cardId": "pk-cc_sword-shield-178-v-reverse-holo-regional-championships-stamp",
-        "language": "en",
-        "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
-        "candidateProductIds": [
-          448168,
-          436984,
-          701504,
-          433949
         ]
       },
       {
@@ -22485,19 +22515,73 @@
           "source": "https://product-images.s3.cardmarket.com/51/s1a/560589/560589.jpg",
           "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
         }
+      },
+      {
+        "cardId": "pk-cc_rebel-clash-087-v-cosmos-holo-play-pokemon-stamp",
+        "idProduct": 907242,
+        "number": "87",
+        "catalogName": "Alcremie [Decorate | Draining Kiss]",
+        "image": "cards/pokemon/REBEL_CLASH/087_COSMOS_HOLO_PLAY_POKEMON_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "idExpansion": 3143,
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3143",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/RCL/907242/907242.jpg",
+          "artDistance": 2,
+          "comparison": "Confronto visivo della scansione Cardmarket con la stampa locale per Play! Pokémon stamp. Confermati illustrazione e simbolo della variante."
+        }
+      },
+      {
+        "cardId": "pk-cc_rebel-clash-154-v-reverse-holo-regional-championships-stamp",
+        "idProduct": 653294,
+        "number": "154",
+        "catalogName": "Boss's Orders - Giovanni",
+        "image": "cards/pokemon/REBEL_CLASH/154_REVERSE_HOLO_REGIONAL_CHAMPIONSHIPS_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "idExpansion": 3143,
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3143",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/RCL/653294/653294.jpg",
+          "artDistance": 2,
+          "comparison": "Confronto visivo della scansione Cardmarket con la stampa locale per Regional Championships stamp. Timbro Regional Championships senza STAFF."
+        }
+      },
+      {
+        "cardId": "pk-cc_rebel-clash-022-v-holo-gamestop-stamp",
+        "idProduct": 550346,
+        "number": "22",
+        "catalogName": "Flapple [Apple Drop | Acid Spray]",
+        "image": "cards/pokemon/REBEL_CLASH/022_HOLO_GAMESTOP_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "idExpansion": 3143,
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3143",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/RCL/550346/550346.jpg",
+          "artDistance": 8,
+          "comparison": "Confronto visivo della scansione Cardmarket con la stampa locale per GameStop stamp. Confermati illustrazione e simbolo della variante."
+        }
+      },
+      {
+        "cardId": "pk-cc_rebel-clash-070-v-jumbo-rebel-clash-stamp",
+        "idProduct": 819399,
+        "idExpansion": 3143,
+        "number": "70",
+        "catalogName": "Toxtricity V [Poison Jab | Electric Riot]",
+        "image": "cards/pokemon/REBEL_CLASH/070_JUMBO_REBEL_CLASH_STAMP.webp",
+        "language": "en",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3143",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/RCL/819399/819399.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto visivo CM: Rebel clash stamp; verificati illustrazione e identificativi della stampa."
+        }
       }
     ],
     "unlisted": [
-      {
-        "cardId": "pk-cc_rebel-clash-022-v-holo-gamestop-stamp",
-        "language": "en",
-        "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
-        "candidateProductIds": [
-          550346,
-          456413,
-          569896
-        ]
-      },
       {
         "cardId": "pk-cc_rebel-clash-022-v-reverse-holo-league",
         "language": "en",
@@ -22506,25 +22590,6 @@
           456413,
           550346,
           569896
-        ]
-      },
-      {
-        "cardId": "pk-cc_rebel-clash-070-v-jumbo-rebel-clash-stamp",
-        "language": "en",
-        "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
-        "candidateProductIds": [
-          819399,
-          456468,
-          458283
-        ]
-      },
-      {
-        "cardId": "pk-cc_rebel-clash-087-v-cosmos-holo-play-pokemon-stamp",
-        "language": "en",
-        "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
-        "candidateProductIds": [
-          907242,
-          457853
         ]
       },
       {
@@ -22542,17 +22607,6 @@
         "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
         "candidateProductIds": [
           457948
-        ]
-      },
-      {
-        "cardId": "pk-cc_rebel-clash-154-v-reverse-holo-regional-championships-stamp",
-        "language": "en",
-        "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
-        "candidateProductIds": [
-          653294,
-          653295,
-          458163,
-          456578
         ]
       },
       {
@@ -28864,6 +28918,118 @@
           "source": "https://product-images.s3.cardmarket.com/51/S2A/463674/463674.jpg",
           "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
         }
+      },
+      {
+        "cardId": "pk-cc_darkness-ablaze-150-v-reverse-holo-thank-you-pokemon-league-stamp",
+        "idProduct": 845425,
+        "number": "150",
+        "catalogName": "Bunnelby [Mad Party]",
+        "image": "cards/pokemon/DARKNESS_ABLAZE/150_REVERSE_HOLO_THANK_YOU_POKEMON_LEAGUE_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "idExpansion": 3199,
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3199",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/DAA/845425/845425.jpg",
+          "artDistance": 2,
+          "comparison": "Confronto visivo della scansione Cardmarket con la stampa locale per Thank you Pokémon league stamp. Confermati illustrazione e simbolo della variante."
+        }
+      },
+      {
+        "cardId": "pk-cc_darkness-ablaze-078-v-reverse-holo-thank-you-pokemon-league-stamp",
+        "idProduct": 845419,
+        "number": "78",
+        "catalogName": "Dedenne [Mad Party]",
+        "image": "cards/pokemon/DARKNESS_ABLAZE/078_REVERSE_HOLO_THANK_YOU_POKEMON_LEAGUE_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "idExpansion": 3199,
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3199",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/DAA/845419/845419.jpg",
+          "artDistance": 2,
+          "comparison": "Confronto visivo della scansione Cardmarket con la stampa locale per Thank you Pokémon league stamp. Confermati illustrazione e simbolo della variante."
+        }
+      },
+      {
+        "cardId": "pk-cc_darkness-ablaze-036-v-reverse-holo-thank-you-pokemon-league-stamp",
+        "idProduct": 845413,
+        "number": "36",
+        "catalogName": "Galarian Mr. Rime [Shuffle Dance | Mad Party]",
+        "image": "cards/pokemon/DARKNESS_ABLAZE/036_REVERSE_HOLO_THANK_YOU_POKEMON_LEAGUE_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "idExpansion": 3199,
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3199",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/DAA/845413/845413.jpg",
+          "artDistance": 2,
+          "comparison": "Confronto visivo della scansione Cardmarket con la stampa locale per Thank you Pokémon league stamp. Confermati illustrazione e simbolo della variante."
+        }
+      },
+      {
+        "cardId": "pk-cc_darkness-ablaze-083-v-reverse-holo-thank-you-pokemon-league-stamp",
+        "idProduct": 845422,
+        "number": "83",
+        "catalogName": "Polteageist [Tea Break | Mad Party]",
+        "image": "cards/pokemon/DARKNESS_ABLAZE/083_REVERSE_HOLO_THANK_YOU_POKEMON_LEAGUE_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "idExpansion": 3199,
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3199",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/DAA/845422/845422.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto visivo della scansione Cardmarket con la stampa locale per Thank you Pokémon league stamp. Confermati illustrazione e simbolo della variante."
+        }
+      },
+      {
+        "cardId": "pk-cc_darkness-ablaze-116-v-jumbo-darkness-ablaze-stamp",
+        "idProduct": 547946,
+        "idExpansion": 3199,
+        "number": "116",
+        "catalogName": "Eternatus V [Power Accelerator | Dynamax Cannon]",
+        "image": "cards/pokemon/DARKNESS_ABLAZE/116_JUMBO_DARKNESS_ABLAZE_STAMP.webp",
+        "language": "en",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3199",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/DAA/547946/547946.jpg",
+          "artDistance": 8,
+          "comparison": "Confronto visivo CM: Darkness ablaze stamp; verificati illustrazione e identificativi della stampa."
+        }
+      },
+      {
+        "cardId": "pk-cc_darkness-ablaze-156-v-cosmos-holo-darkness-ablaze-stamp",
+        "idProduct": 547951,
+        "idExpansion": 3199,
+        "number": "156",
+        "catalogName": "Corviknight [Flying Taxi | Blasting Wind]",
+        "image": "cards/pokemon/DARKNESS_ABLAZE/156_COSMOS_HOLO_DARKNESS_ABLAZE_STAMP.webp",
+        "language": "en",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3199",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/DAA/547951/547951.jpg",
+          "artDistance": 8,
+          "comparison": "Confronto visivo CM: Darkness ablaze stamp; verificati illustrazione e identificativi della stampa."
+        }
+      },
+      {
+        "cardId": "pk-cc_darkness-ablaze-172-v-reverse-holo-thank-you-pokemon-league-stamp",
+        "idProduct": 715463,
+        "idExpansion": 3199,
+        "number": "172",
+        "catalogName": "Turbo Patch",
+        "image": "cards/pokemon/DARKNESS_ABLAZE/172_REVERSE_HOLO_THANK_YOU_POKEMON_LEAGUE_STAMP.webp",
+        "language": "en",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3199",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/DAA/715463/715463.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto visivo CM: Thank you Pokémon league stamp; verificati illustrazione e identificativi della stampa."
+        }
       }
     ],
     "unlisted": [
@@ -28886,76 +29052,12 @@
         ]
       },
       {
-        "cardId": "pk-cc_darkness-ablaze-036-v-reverse-holo-thank-you-pokemon-league-stamp",
-        "language": "en",
-        "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
-        "candidateProductIds": [
-          845413,
-          483054
-        ]
-      },
-      {
-        "cardId": "pk-cc_darkness-ablaze-078-v-reverse-holo-thank-you-pokemon-league-stamp",
-        "language": "en",
-        "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
-        "candidateProductIds": [
-          845419,
-          483269
-        ]
-      },
-      {
-        "cardId": "pk-cc_darkness-ablaze-083-v-reverse-holo-thank-you-pokemon-league-stamp",
-        "language": "en",
-        "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
-        "candidateProductIds": [
-          845422,
-          483294
-        ]
-      },
-      {
         "cardId": "pk-cc_darkness-ablaze-110-v-reverse-holo-thank-you-stamp",
         "language": "en",
         "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
         "candidateProductIds": [
           483429,
           547941
-        ]
-      },
-      {
-        "cardId": "pk-cc_darkness-ablaze-116-v-jumbo-darkness-ablaze-stamp",
-        "language": "en",
-        "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
-        "candidateProductIds": [
-          547946,
-          483459
-        ]
-      },
-      {
-        "cardId": "pk-cc_darkness-ablaze-150-v-reverse-holo-thank-you-pokemon-league-stamp",
-        "language": "en",
-        "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
-        "candidateProductIds": [
-          845425,
-          483629
-        ]
-      },
-      {
-        "cardId": "pk-cc_darkness-ablaze-156-v-cosmos-holo-darkness-ablaze-stamp",
-        "language": "en",
-        "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
-        "candidateProductIds": [
-          547951,
-          483659
-        ]
-      },
-      {
-        "cardId": "pk-cc_darkness-ablaze-172-v-reverse-holo-thank-you-pokemon-league-stamp",
-        "language": "en",
-        "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
-        "candidateProductIds": [
-          715463,
-          483739,
-          483889
         ]
       },
       {
@@ -35850,33 +35952,64 @@
           "source": "https://product-images.s3.cardmarket.com/51/s3a/481079/481079.jpg",
           "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
         }
-      }
-    ],
-    "unlisted": [
+      },
       {
         "cardId": "pk-cc_vivid-voltage-043-v-jumbo-vivid-voltage-stamp",
+        "idProduct": 670262,
+        "idExpansion": 3484,
+        "number": "43",
+        "catalogName": "Pikachu V [Charge | Thunderbolt]",
+        "image": "cards/pokemon/VIVID_VOLTAGE/043_JUMBO_VIVID_VOLTAGE_STAMP.webp",
         "language": "en",
-        "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
-        "candidateProductIds": [
-          670262,
-          511635,
-          512560
-        ]
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3484",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/VIV/670262/670262.jpg",
+          "artDistance": 10,
+          "comparison": "Confronto visivo CM: Vivid voltage stamp; verificati illustrazione e identificativi della stampa."
+        }
       },
       {
         "cardId": "pk-cc_vivid-voltage-131-v-cosmos-holo-vivid-voltage-stamp",
+        "idProduct": 547891,
+        "idExpansion": 3484,
+        "number": "131",
+        "catalogName": "Snorlax [Gormandize | Body Slam]",
+        "image": "cards/pokemon/VIVID_VOLTAGE/131_COSMOS_HOLO_VIVID_VOLTAGE_STAMP.webp",
         "language": "en",
-        "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
-        "candidateProductIds": [
-          512365,
-          547891
-        ]
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3484",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/VIV/547891/547891.jpg",
+          "artDistance": 10,
+          "comparison": "Confronto visivo CM: Vivid voltage stamp; verificati illustrazione e identificativi della stampa."
+        }
       },
       {
         "cardId": "pk-cc_vivid-voltage-150",
+        "idProduct": 499840,
+        "idExpansion": 3479,
+        "number": "150",
+        "catalogName": "Hero's Bath",
+        "image": "cards/pokemon/AMAZING_VOLT_TACKLE_JP/097_JAP.webp",
         "language": "ja",
-        "reason": "Nessuna scheda con questo nome nel catalogo ufficiale della raccolta CardMarket."
-      },
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3479",
+        "sourceName": "Amazing Volt Tackle",
+        "marketNumber": "097",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s4/499840/499840.jpg",
+          "comparison": "Confronto visivo CM: Circhester Bath; verificati illustrazione e identificativi della stampa."
+        },
+        "nameAlias": {
+          "localNumber": "150",
+          "localName": "Circhester Bath",
+          "marketName": "Hero's Bath",
+          "reason": "Confronto visivo CM: Circhester Bath; verificati illustrazione e identificativi della stampa."
+        }
+      }
+    ],
+    "unlisted": [
       {
         "cardId": "pk-cc_vivid-voltage-153-v-reverse-holo-professor-program-stamp",
         "language": "en",
@@ -44219,21 +44352,25 @@
           "source": "https://product-images.s3.cardmarket.com/51/s5R/538748/538748.jpg",
           "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
         }
-      }
-    ],
-    "unlisted": [
+      },
       {
         "cardId": "pk-cc_battle-styles-082-v-cosmos-holo-gamestop-stamp",
+        "idProduct": 569897,
+        "number": "82",
+        "catalogName": "Sandaconda [Big Sand Cannon | Skull Bash]",
+        "image": "cards/pokemon/BATTLE_STYLES/082_COSMOS_HOLO_GAMESTOP_STAMP.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
-        "candidateProductIds": [
-          545521,
-          569897,
-          883789,
-          569898
-        ]
+        "idExpansion": 3675,
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3675",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/BST/569897/569897.jpg",
+          "artDistance": 18,
+          "comparison": "Confronto visivo della scansione Cardmarket con la stampa locale per GameStop stamp. Confermati illustrazione e simbolo della variante."
+        }
       }
     ],
+    "unlisted": [],
     "japaneseSources": [
       {
         "idExpansion": 3697,
@@ -59389,19 +59526,25 @@
           "source": "https://product-images.s3.cardmarket.com/51/s7R/572086/572086.jpg",
           "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
         }
-      }
-    ],
-    "unlisted": [
+      },
       {
         "cardId": "pk-cc_evolving-skies-049-v-reverse-holo-league",
+        "idProduct": 751840,
+        "number": "49",
+        "catalogName": "Pikachu [Energize | Electro Ball]",
+        "image": "cards/pokemon/EVOLVING_SKIES/049_REVERSE_HOLO_LEAGUE.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
-        "candidateProductIds": [
-          751840,
-          574073
-        ]
+        "idExpansion": 4328,
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4328",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/EVS/751840/751840.jpg",
+          "artDistance": 8,
+          "comparison": "Confronto visivo della scansione Cardmarket con la stampa locale per Pokémon League stamp. Confermati illustrazione e simbolo della variante."
+        }
       }
     ],
+    "unlisted": [],
     "japaneseSources": [
       {
         "idExpansion": 4239,
@@ -68621,7 +68764,10 @@
   "cc_brilliant-stars": {
     "referenceName": "Brilliant Stars",
     "editions": {
-      "en": 4434,
+      "en": [
+        4434,
+        6697
+      ],
       "ja": [
         4440,
         4390,
@@ -75779,6 +75925,174 @@
           "source": "https://product-images.s3.cardmarket.com/51/sI100/588132/588132.jpg",
           "comparison": "Start Deck 100, scansione giapponese 422/414. Confermati numero e illustrazione della stampa. Controllo del 2026-12-13."
         }
+      },
+      {
+        "cardId": "pk-cc_brilliant-stars-darkness-energy-2022-unnumbered",
+        "idProduct": 609094,
+        "idExpansion": 6697,
+        "number": "darkness-energy-2022-unnumbered",
+        "catalogName": "Darkness Energy",
+        "image": "cards/pokemon/BRILLIANT_STARS/DARKNESS_ENERGY_2022_UNNUMBERED.webp",
+        "language": "en",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6697",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/UEN/609094/609094.jpg",
+          "comparison": "Energia base senza numero: tipo, simbolo e sfondo della scansione CM Unnumbered Energies corrispondono alla grafica locale 2022."
+        },
+        "nameAlias": {
+          "localNumber": "darkness-energy-2022-unnumbered",
+          "localName": "Darkness Energy (2022 Unnumbered)",
+          "marketName": "Darkness Energy",
+          "reason": "Energia base senza numero: tipo, simbolo e sfondo della scansione CM Unnumbered Energies corrispondono alla grafica locale 2022."
+        }
+      },
+      {
+        "cardId": "pk-cc_brilliant-stars-fighting-energy-2022-unnumbered",
+        "idProduct": 609092,
+        "idExpansion": 6697,
+        "number": "fighting-energy-2022-unnumbered",
+        "catalogName": "Fighting Energy",
+        "image": "cards/pokemon/BRILLIANT_STARS/FIGHTING_ENERGY_2022_UNNUMBERED.webp",
+        "language": "en",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6697",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/UEN/609092/609092.jpg",
+          "comparison": "Energia base senza numero: tipo, simbolo e sfondo della scansione CM Unnumbered Energies corrispondono alla grafica locale 2022."
+        },
+        "nameAlias": {
+          "localNumber": "fighting-energy-2022-unnumbered",
+          "localName": "Fighting Energy (2022 Unnumbered)",
+          "marketName": "Fighting Energy",
+          "reason": "Energia base senza numero: tipo, simbolo e sfondo della scansione CM Unnumbered Energies corrispondono alla grafica locale 2022."
+        }
+      },
+      {
+        "cardId": "pk-cc_brilliant-stars-fire-energy-2022-unnumbered",
+        "idProduct": 609089,
+        "idExpansion": 6697,
+        "number": "fire-energy-2022-unnumbered",
+        "catalogName": "Fire Energy",
+        "image": "cards/pokemon/BRILLIANT_STARS/FIRE_ENERGY_2022_UNNUMBERED.webp",
+        "language": "en",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6697",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/UEN/609089/609089.jpg",
+          "comparison": "Energia base senza numero: tipo, simbolo e sfondo della scansione CM Unnumbered Energies corrispondono alla grafica locale 2022."
+        },
+        "nameAlias": {
+          "localNumber": "fire-energy-2022-unnumbered",
+          "localName": "Fire Energy (2022 Unnumbered)",
+          "marketName": "Fire Energy",
+          "reason": "Energia base senza numero: tipo, simbolo e sfondo della scansione CM Unnumbered Energies corrispondono alla grafica locale 2022."
+        }
+      },
+      {
+        "cardId": "pk-cc_brilliant-stars-grass-energy-2022-unnumbered",
+        "idProduct": 609088,
+        "idExpansion": 6697,
+        "number": "grass-energy-2022-unnumbered",
+        "catalogName": "Grass Energy",
+        "image": "cards/pokemon/BRILLIANT_STARS/GRASS_ENERGY_2022_UNNUMBERED.webp",
+        "language": "en",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6697",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/UEN/609088/609088.jpg",
+          "comparison": "Energia base senza numero: tipo, simbolo e sfondo della scansione CM Unnumbered Energies corrispondono alla grafica locale 2022."
+        },
+        "nameAlias": {
+          "localNumber": "grass-energy-2022-unnumbered",
+          "localName": "Grass Energy (2022 Unnumbered)",
+          "marketName": "Grass Energy",
+          "reason": "Energia base senza numero: tipo, simbolo e sfondo della scansione CM Unnumbered Energies corrispondono alla grafica locale 2022."
+        }
+      },
+      {
+        "cardId": "pk-cc_brilliant-stars-lightning-energy-2022-unnumbered",
+        "idProduct": 609091,
+        "idExpansion": 6697,
+        "number": "lightning-energy-2022-unnumbered",
+        "catalogName": "Lightning Energy",
+        "image": "cards/pokemon/BRILLIANT_STARS/LIGHTNING_ENERGY_2022_UNNUMBERED.webp",
+        "language": "en",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6697",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/UEN/609091/609091.jpg",
+          "comparison": "Energia base senza numero: tipo, simbolo e sfondo della scansione CM Unnumbered Energies corrispondono alla grafica locale 2022."
+        },
+        "nameAlias": {
+          "localNumber": "lightning-energy-2022-unnumbered",
+          "localName": "Lightning Energy (2022 Unnumbered)",
+          "marketName": "Lightning Energy",
+          "reason": "Energia base senza numero: tipo, simbolo e sfondo della scansione CM Unnumbered Energies corrispondono alla grafica locale 2022."
+        }
+      },
+      {
+        "cardId": "pk-cc_brilliant-stars-metal-energy-2022-unnumbered",
+        "idProduct": 609095,
+        "idExpansion": 6697,
+        "number": "metal-energy-2022-unnumbered",
+        "catalogName": "Metal Energy",
+        "image": "cards/pokemon/BRILLIANT_STARS/METAL_ENERGY_2022_UNNUMBERED.webp",
+        "language": "en",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6697",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/UEN/609095/609095.jpg",
+          "comparison": "Energia base senza numero: tipo, simbolo e sfondo della scansione CM Unnumbered Energies corrispondono alla grafica locale 2022."
+        },
+        "nameAlias": {
+          "localNumber": "metal-energy-2022-unnumbered",
+          "localName": "Metal Energy (2022 Unnumbered)",
+          "marketName": "Metal Energy",
+          "reason": "Energia base senza numero: tipo, simbolo e sfondo della scansione CM Unnumbered Energies corrispondono alla grafica locale 2022."
+        }
+      },
+      {
+        "cardId": "pk-cc_brilliant-stars-psychic-energy-2022-unnumbered",
+        "idProduct": 609093,
+        "idExpansion": 6697,
+        "number": "psychic-energy-2022-unnumbered",
+        "catalogName": "Psychic Energy",
+        "image": "cards/pokemon/BRILLIANT_STARS/PSYCHIC_ENERGY_2022_UNNUMBERED.webp",
+        "language": "en",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6697",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/UEN/609093/609093.jpg",
+          "comparison": "Energia base senza numero: tipo, simbolo e sfondo della scansione CM Unnumbered Energies corrispondono alla grafica locale 2022."
+        },
+        "nameAlias": {
+          "localNumber": "psychic-energy-2022-unnumbered",
+          "localName": "Psychic Energy (2022 Unnumbered)",
+          "marketName": "Psychic Energy",
+          "reason": "Energia base senza numero: tipo, simbolo e sfondo della scansione CM Unnumbered Energies corrispondono alla grafica locale 2022."
+        }
+      },
+      {
+        "cardId": "pk-cc_brilliant-stars-water-energy-2022-unnumbered",
+        "idProduct": 609090,
+        "idExpansion": 6697,
+        "number": "water-energy-2022-unnumbered",
+        "catalogName": "Water Energy",
+        "image": "cards/pokemon/BRILLIANT_STARS/WATER_ENERGY_2022_UNNUMBERED.webp",
+        "language": "en",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6697",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/UEN/609090/609090.jpg",
+          "comparison": "Energia base senza numero: tipo, simbolo e sfondo della scansione CM Unnumbered Energies corrispondono alla grafica locale 2022."
+        },
+        "nameAlias": {
+          "localNumber": "water-energy-2022-unnumbered",
+          "localName": "Water Energy (2022 Unnumbered)",
+          "marketName": "Water Energy",
+          "reason": "Energia base senza numero: tipo, simbolo e sfondo della scansione CM Unnumbered Energies corrispondono alla grafica locale 2022."
+        }
       }
     ],
     "unlisted": [
@@ -75858,54 +76172,6 @@
           608696,
           608732
         ]
-      },
-      {
-        "cardId": "pk-cc_brilliant-stars-darkness-energy-2022-unnumbered",
-        "language": "en",
-        "reason": "Energia senza numero: cercare la raccolta CM specifica per anno.",
-        "candidateProductIds": []
-      },
-      {
-        "cardId": "pk-cc_brilliant-stars-fighting-energy-2022-unnumbered",
-        "language": "en",
-        "reason": "Energia senza numero: cercare la raccolta CM specifica per anno.",
-        "candidateProductIds": []
-      },
-      {
-        "cardId": "pk-cc_brilliant-stars-fire-energy-2022-unnumbered",
-        "language": "en",
-        "reason": "Energia senza numero: cercare la raccolta CM specifica per anno.",
-        "candidateProductIds": []
-      },
-      {
-        "cardId": "pk-cc_brilliant-stars-grass-energy-2022-unnumbered",
-        "language": "en",
-        "reason": "Energia senza numero: cercare la raccolta CM specifica per anno.",
-        "candidateProductIds": []
-      },
-      {
-        "cardId": "pk-cc_brilliant-stars-lightning-energy-2022-unnumbered",
-        "language": "en",
-        "reason": "Energia senza numero: cercare la raccolta CM specifica per anno.",
-        "candidateProductIds": []
-      },
-      {
-        "cardId": "pk-cc_brilliant-stars-metal-energy-2022-unnumbered",
-        "language": "en",
-        "reason": "Energia senza numero: cercare la raccolta CM specifica per anno.",
-        "candidateProductIds": []
-      },
-      {
-        "cardId": "pk-cc_brilliant-stars-psychic-energy-2022-unnumbered",
-        "language": "en",
-        "reason": "Energia senza numero: cercare la raccolta CM specifica per anno.",
-        "candidateProductIds": []
-      },
-      {
-        "cardId": "pk-cc_brilliant-stars-water-energy-2022-unnumbered",
-        "language": "en",
-        "reason": "Energia senza numero: cercare la raccolta CM specifica per anno.",
-        "candidateProductIds": []
       }
     ],
     "japaneseSources": [
@@ -83888,6 +84154,63 @@
           "source": "https://product-images.s3.cardmarket.com/51/s10D/651317/651317.jpg",
           "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
         }
+      },
+      {
+        "cardId": "pk-cc_astral-radiance-084-v-jumbo-astral-radiance-stamp",
+        "idProduct": 664803,
+        "idExpansion": 4979,
+        "number": "84",
+        "catalogName": "Hisuian Decidueye VSTAR [Somersault Feathers | Star of Fortune]",
+        "image": "cards/pokemon/ASTRAL_RADIANCE/084_JUMBO_ASTRAL_RADIANCE_STAMP.webp",
+        "language": "en",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4979",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASR/664803/664803.jpg",
+          "artDistance": 20,
+          "comparison": "Confronto visivo CM: Astral radiance stamp; verificati illustrazione e identificativi della stampa."
+        }
+      },
+      {
+        "cardId": "pk-cc_astral-radiance-120",
+        "idProduct": 609823,
+        "idExpansion": 4441,
+        "number": "120",
+        "catalogName": "Hoothoot [Stand Sentry | Flap]",
+        "image": "cards/pokemon/BATTLE_REGION_JP/055_JAP.webp",
+        "language": "ja",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4441",
+        "sourceName": "Battle Region",
+        "marketNumber": "055",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s9a/609823/609823.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto visivo CM: Hoothoot; verificati illustrazione e identificativi della stampa."
+        }
+      },
+      {
+        "cardId": "pk-cc_astral-radiance-153",
+        "idProduct": 609830,
+        "idExpansion": 4441,
+        "number": "153",
+        "catalogName": "Honey",
+        "image": "cards/pokemon/BATTLE_REGION_JP/062_JAP.webp",
+        "language": "ja",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4441",
+        "sourceName": "Battle Region",
+        "marketNumber": "062",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s9a/609830/609830.jpg",
+          "comparison": "Confronto visivo CM: Sweet Honey; verificati illustrazione e identificativi della stampa."
+        },
+        "nameAlias": {
+          "localNumber": "153",
+          "localName": "Sweet Honey",
+          "marketName": "Honey",
+          "reason": "Confronto visivo CM: Sweet Honey; verificati illustrazione e identificativi della stampa."
+        }
       }
     ],
     "unlisted": [
@@ -83898,25 +84221,6 @@
         "candidateProductIds": [
           658603,
           660427
-        ]
-      },
-      {
-        "cardId": "pk-cc_astral-radiance-084-v-jumbo-astral-radiance-stamp",
-        "language": "en",
-        "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
-        "candidateProductIds": [
-          658696,
-          664803,
-          658856
-        ]
-      },
-      {
-        "cardId": "pk-cc_astral-radiance-120",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          609823,
-          609841
         ]
       },
       {
@@ -83961,11 +84265,6 @@
           658849,
           658867
         ]
-      },
-      {
-        "cardId": "pk-cc_astral-radiance-153",
-        "language": "ja",
-        "reason": "Nessuna scheda con questo nome nel catalogo ufficiale della raccolta CardMarket."
       }
     ],
     "japaneseSources": [
@@ -91954,29 +92253,79 @@
           "source": "https://product-images.s3.cardmarket.com/51/s11/668237/668237.jpg",
           "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
         }
-      }
-    ],
-    "unlisted": [
-      {
-        "cardId": "pk-cc_lost-origin-005",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          656181,
-          657051
-        ]
       },
       {
         "cardId": "pk-cc_lost-origin-076-v-holo-gamestop-stamp",
+        "idProduct": 742040,
+        "number": "76",
+        "catalogName": "Hisuian Zoroark [Doom Curse | Call Back]",
+        "image": "cards/pokemon/LOST_ORIGIN/076_HOLO_GAMESTOP_STAMP.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
-        "candidateProductIds": [
-          742040,
-          670814,
-          674366,
-          884418
-        ]
+        "idExpansion": 5093,
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5093",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/LOR/742040/742040.jpg",
+          "artDistance": 2,
+          "comparison": "Confronto visivo della scansione Cardmarket con la stampa locale per GameStop stamp. Confermati illustrazione e simbolo della variante."
+        }
       },
+      {
+        "cardId": "pk-cc_lost-origin-005",
+        "idProduct": 656181,
+        "idExpansion": 5048,
+        "number": "5",
+        "catalogName": "Parasect [Lethargy Spores | X-Scissor]",
+        "image": "cards/pokemon/DARK_PHANTASMA_JP/002_JAP.webp",
+        "language": "ja",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5048",
+        "sourceName": "Dark Phantasma",
+        "marketNumber": "002",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s10a/656181/656181.jpg",
+          "artDistance": 10,
+          "comparison": "Confronto visivo CM: Parasect; verificati illustrazione e identificativi della stampa."
+        }
+      },
+      {
+        "cardId": "pk-cc_lost-origin-117",
+        "idProduct": 656363,
+        "idExpansion": 5048,
+        "number": "117",
+        "catalogName": "Spiritomb [Cursed Message | Chain of Spirits]",
+        "image": "cards/pokemon/DARK_PHANTASMA_JP/047_JAP.webp",
+        "language": "ja",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5048",
+        "sourceName": "Dark Phantasma",
+        "marketNumber": "047",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s10a/656363/656363.jpg",
+          "artDistance": 8,
+          "comparison": "Confronto visivo CM: Spiritomb; verificati illustrazione e identificativi della stampa."
+        }
+      },
+      {
+        "cardId": "pk-cc_lost-origin-154",
+        "idProduct": 656390,
+        "idExpansion": 5048,
+        "number": "154",
+        "catalogName": "Box of Disaster",
+        "image": "cards/pokemon/DARK_PHANTASMA_JP/066_JAP.webp",
+        "language": "ja",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5048",
+        "sourceName": "Dark Phantasma",
+        "marketNumber": "066",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s10a/656390/656390.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto visivo CM: Box of Disaster; verificati illustrazione e identificativi della stampa."
+        }
+      }
+    ],
+    "unlisted": [
       {
         "cardId": "pk-cc_lost-origin-076-v-holo-lost-origin-stamp",
         "language": "en",
@@ -91986,24 +92335,6 @@
           670814,
           742040,
           884418
-        ]
-      },
-      {
-        "cardId": "pk-cc_lost-origin-117",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          656363,
-          657055
-        ]
-      },
-      {
-        "cardId": "pk-cc_lost-origin-154",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          656390,
-          657078
         ]
       },
       {
@@ -99927,31 +100258,41 @@
           "source": "https://product-images.s3.cardmarket.com/51/s12/680850/680850.jpg",
           "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
         }
-      }
-    ],
-    "unlisted": [
+      },
       {
         "cardId": "pk-cc_silver-tempest-131-v-holo-ebgames-stamp",
+        "idProduct": 884419,
+        "number": "131",
+        "catalogName": "Dragonite [Dragon Claw | Energy Hurricane]",
+        "image": "cards/pokemon/SILVER_TEMPEST/131_HOLO_EBGAMES_STAMP.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
-        "candidateProductIds": [
-          884419,
-          742041,
-          696138,
-          682178
-        ]
+        "idExpansion": 5142,
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5142",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SIT/884419/884419.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto visivo della scansione Cardmarket con la stampa locale per EB Games stamp. Confermati illustrazione e simbolo della variante."
+        }
       },
       {
         "cardId": "pk-cc_silver-tempest-131-v-holo-gamestop-stamp",
+        "idProduct": 742041,
+        "number": "131",
+        "catalogName": "Dragonite [Dragon Claw | Energy Hurricane]",
+        "image": "cards/pokemon/SILVER_TEMPEST/131_HOLO_GAMESTOP_STAMP.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
-        "candidateProductIds": [
-          742041,
-          682178,
-          884419,
-          696138
-        ]
-      },
+        "idExpansion": 5142,
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5142",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SIT/742041/742041.jpg",
+          "artDistance": 8,
+          "comparison": "Confronto visivo della scansione Cardmarket con la stampa locale per GameStop stamp. Confermati illustrazione e simbolo della variante."
+        }
+      }
+    ],
+    "unlisted": [
       {
         "cardId": "pk-cc_silver-tempest-131-v-holo-silver-tempest-stamp",
         "language": "en",
@@ -110686,6 +111027,86 @@
           "source": "https://product-images.s3.cardmarket.com/51/svAW/692946/692946.jpg",
           "comparison": "Scansione giapponese svAW 004/023 con la finitura del mazzo. La seconda scheda (692947) riporta Holo Version sulla scansione."
         }
+      },
+      {
+        "cardId": "pk-cc_scarlet-violet-155-v-reverse-holo-pokemon-center-stamp",
+        "idProduct": 692087,
+        "number": "155",
+        "catalogName": "Lechonk [Collect | Tackle]",
+        "image": "cards/pokemon/SCARLET_VIOLET/155_REVERSE_HOLO_POKEMON_CENTER_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "idExpansion": 5223,
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5223",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SVI/692087/692087.jpg",
+          "artDistance": 2,
+          "comparison": "Confronto visivo della scansione Cardmarket con la stampa locale per Pokémon Center stamp. Confermati illustrazione e simbolo della variante."
+        }
+      },
+      {
+        "cardId": "pk-cc_scarlet-violet-154-v-reverse-holo-scarlet-violet-stamp",
+        "idProduct": 703414,
+        "number": "154",
+        "catalogName": "Lechonk [Repelling Odor | Stampede]",
+        "image": "cards/pokemon/SCARLET_VIOLET/154_REVERSE_HOLO_SCARLET_VIOLET_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "idExpansion": 5223,
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5223",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SVI/703414/703414.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto visivo della scansione Cardmarket con la stampa locale per Scarlet violet stamp. Confermati illustrazione e simbolo della variante."
+        }
+      },
+      {
+        "cardId": "pk-cc_scarlet-violet-154-v-reverse-holo-gamestop-stamp",
+        "idProduct": 703199,
+        "number": "154",
+        "catalogName": "Lechonk [Repelling Odor | Stampede]",
+        "image": "cards/pokemon/SCARLET_VIOLET/154_REVERSE_HOLO_GAMESTOP_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "idExpansion": 5223,
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5223",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SVI/703199/703199.jpg",
+          "artDistance": 12,
+          "comparison": "Confronto visivo della scansione Cardmarket con la stampa locale per GameStop stamp. Confermati illustrazione e simbolo della variante."
+        }
+      },
+      {
+        "cardId": "pk-cc_scarlet-violet-114-v-cosmos-holo-scarlet-violet-stamp",
+        "idProduct": 845426,
+        "idExpansion": 5223,
+        "number": "114",
+        "catalogName": "Lucario [Avenging Knuckle | Accelerating Stab]",
+        "image": "cards/pokemon/SCARLET_VIOLET/114_COSMOS_HOLO_SCARLET_VIOLET_STAMP.webp",
+        "language": "en",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5223",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SVI/845426/845426.jpg",
+          "artDistance": 12,
+          "comparison": "Confronto visivo CM: Scarlet violet stamp; verificati illustrazione e identificativi della stampa."
+        }
+      },
+      {
+        "cardId": "pk-cc_scarlet-violet-125-v-jumbo-scarlet-violet-stamp",
+        "idProduct": 703594,
+        "idExpansion": 5223,
+        "number": "125",
+        "catalogName": "Koraidon ex [Dino Cry | Wild Impact]",
+        "image": "cards/pokemon/SCARLET_VIOLET/125_JUMBO_SCARLET_VIOLET_STAMP.webp",
+        "language": "en",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5223",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SVI/703594/703594.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto visivo CM: Scarlet violet stamp; verificati illustrazione e identificativi della stampa."
+        }
       }
     ],
     "unlisted": [
@@ -110701,15 +111122,6 @@
         ]
       },
       {
-        "cardId": "pk-cc_scarlet-violet-114-v-cosmos-holo-scarlet-violet-stamp",
-        "language": "en",
-        "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
-        "candidateProductIds": [
-          845426,
-          702410
-        ]
-      },
-      {
         "cardId": "pk-cc_scarlet-violet-125-v-jumbo-redacted-print",
         "language": "en",
         "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
@@ -110721,17 +111133,6 @@
         ]
       },
       {
-        "cardId": "pk-cc_scarlet-violet-125-v-jumbo-scarlet-violet-stamp",
-        "language": "en",
-        "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
-        "candidateProductIds": [
-          703594,
-          689767,
-          690999,
-          702550
-        ]
-      },
-      {
         "cardId": "pk-cc_scarlet-violet-154-v-reverse-holo-ebgames-stamp",
         "language": "en",
         "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
@@ -110740,39 +111141,6 @@
           721846,
           703414,
           703199
-        ]
-      },
-      {
-        "cardId": "pk-cc_scarlet-violet-154-v-reverse-holo-gamestop-stamp",
-        "language": "en",
-        "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
-        "candidateProductIds": [
-          702450,
-          721846,
-          703414,
-          703199
-        ]
-      },
-      {
-        "cardId": "pk-cc_scarlet-violet-154-v-reverse-holo-scarlet-violet-stamp",
-        "language": "en",
-        "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
-        "candidateProductIds": [
-          703414,
-          721846,
-          702450,
-          742042
-        ]
-      },
-      {
-        "cardId": "pk-cc_scarlet-violet-155-v-reverse-holo-pokemon-center-stamp",
-        "language": "en",
-        "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
-        "candidateProductIds": [
-          692087,
-          702451,
-          703414,
-          702450
         ]
       },
       {
@@ -120059,40 +120427,57 @@
           "source": "https://product-images.s3.cardmarket.com/51/sv2P/707652/707652.jpg",
           "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
         }
-      }
-    ],
-    "unlisted": [
-      {
-        "cardId": "pk-cc_paldea-evolved-012-v-non-holo-pokemon-horizons-stamp",
-        "language": "en",
-        "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
-        "candidateProductIds": [
-          794945,
-          715484,
-          715486,
-          715485
-        ]
-      },
-      {
-        "cardId": "pk-cc_paldea-evolved-061-v-jumbo-paldea-evolved-stamp",
-        "language": "en",
-        "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
-        "candidateProductIds": [
-          715536,
-          746573,
-          785462,
-          715736
-        ]
       },
       {
         "cardId": "pk-cc_paldea-evolved-062-v-non-holo-rain-city-showcase-stamp",
+        "idProduct": 793388,
+        "number": "62",
+        "catalogName": "Pikachu [Growl | Pika Bolt]",
+        "image": "cards/pokemon/PALDEA_EVOLVED/062_NON_HOLO_RAIN_CITY_SHOWCASE_STAMP.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
-        "candidateProductIds": [
-          793388,
-          715537
-        ]
+        "idExpansion": 5318,
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5318",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PAL/793388/793388.jpg",
+          "artDistance": 0,
+          "comparison": "Confronto visivo della scansione Cardmarket con la stampa locale per Rain city showcase stamp. Confermati illustrazione e simbolo della variante."
+        }
       },
+      {
+        "cardId": "pk-cc_paldea-evolved-012-v-non-holo-pokemon-horizons-stamp",
+        "idProduct": 794945,
+        "number": "12",
+        "catalogName": "Sprigatito [Gather Sunlight | Seed Bomb]",
+        "image": "cards/pokemon/PALDEA_EVOLVED/012_NON_HOLO_POKEMON_HORIZONS_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "idExpansion": 5318,
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5318",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PAL/794945/794945.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto visivo della scansione Cardmarket con la stampa locale per Pokémon horizons stamp. Confermati illustrazione e simbolo della variante."
+        }
+      },
+      {
+        "cardId": "pk-cc_paldea-evolved-061-v-jumbo-paldea-evolved-stamp",
+        "idProduct": 746573,
+        "idExpansion": 5318,
+        "number": "61",
+        "catalogName": "Chien-Pao ex [Shivery Chill | Hail Blade]",
+        "image": "cards/pokemon/PALDEA_EVOLVED/061_JUMBO_PALDEA_EVOLVED_STAMP.webp",
+        "language": "en",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5318",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PAL/746573/746573.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto visivo CM: Paldea evolved stamp; verificati illustrazione e identificativi della stampa."
+        }
+      }
+    ],
+    "unlisted": [
       {
         "cardId": "pk-cc_paldea-evolved-066-v-reverse-holo-professor-program-stamp",
         "language": "en",
@@ -127405,52 +127790,73 @@
           "source": "https://product-images.s3.cardmarket.com/51/sv3/724980/724980.jpg",
           "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
         }
-      }
-    ],
-    "unlisted": [
+      },
       {
         "cardId": "pk-cc_obsidian-flames-086-v-reverse-holo-obsidian-flames-stamp",
+        "idProduct": 727069,
+        "number": "86",
+        "catalogName": "Espeon [Psychic Assault | Psy Bolt]",
+        "image": "cards/pokemon/OBSIDIAN_FLAMES/086_REVERSE_HOLO_OBSIDIAN_FLAMES_STAMP.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
-        "candidateProductIds": [
-          727069,
-          725166,
-          804328
-        ]
-      },
-      {
-        "cardId": "pk-cc_obsidian-flames-125-v-jumbo-obsidian-flames-stamp",
-        "language": "en",
-        "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
-        "candidateProductIds": [
-          725205,
-          749033,
-          725308,
-          725303
-        ]
-      },
-      {
-        "cardId": "pk-cc_obsidian-flames-130-v-reverse-holo-ebgames-stamp",
-        "language": "en",
-        "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
-        "candidateProductIds": [
-          725210,
-          727070,
-          727071,
-          742043
-        ]
+        "idExpansion": 5385,
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5385",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/OBF/727069/727069.jpg",
+          "artDistance": 2,
+          "comparison": "Confronto visivo della scansione Cardmarket con la stampa locale per Obsidian flames stamp. Confermati illustrazione e simbolo della variante."
+        }
       },
       {
         "cardId": "pk-cc_obsidian-flames-130-v-reverse-holo-gamestop-stamp",
+        "idProduct": 727070,
+        "number": "130",
+        "catalogName": "Umbreon [Feint Attack | Pitch-Black Blade]",
+        "image": "cards/pokemon/OBSIDIAN_FLAMES/130_REVERSE_HOLO_GAMESTOP_STAMP.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
-        "candidateProductIds": [
-          725210,
-          727070,
-          727071,
-          742043
-        ]
+        "idExpansion": 5385,
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5385",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/OBF/727070/727070.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto visivo della scansione Cardmarket con la stampa locale per GameStop stamp. Rivenditore indicato nella didascalia della scansione CM."
+        }
       },
+      {
+        "cardId": "pk-cc_obsidian-flames-130-v-reverse-holo-ebgames-stamp",
+        "idProduct": 727071,
+        "number": "130",
+        "catalogName": "Umbreon [Feint Attack | Pitch-Black Blade]",
+        "image": "cards/pokemon/OBSIDIAN_FLAMES/130_REVERSE_HOLO_EBGAMES_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "idExpansion": 5385,
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5385",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/OBF/727071/727071.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto visivo della scansione Cardmarket con la stampa locale per EB Games stamp. Rivenditore indicato nella didascalia della scansione CM."
+        }
+      },
+      {
+        "cardId": "pk-cc_obsidian-flames-125-v-jumbo-obsidian-flames-stamp",
+        "idProduct": 749033,
+        "idExpansion": 5385,
+        "number": "125",
+        "catalogName": "Charizard ex [Infernal Reign | Burning Darkness]",
+        "image": "cards/pokemon/OBSIDIAN_FLAMES/125_JUMBO_OBSIDIAN_FLAMES_STAMP.webp",
+        "language": "en",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5385",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/OBF/749033/749033.jpg",
+          "artDistance": 10,
+          "comparison": "Confronto visivo CM: Obsidian flames stamp; verificati illustrazione e identificativi della stampa."
+        }
+      }
+    ],
+    "unlisted": [
       {
         "cardId": "pk-cc_obsidian-flames-130-v-reverse-holo-obsidian-flames-stamp",
         "language": "en",
@@ -131810,15 +132216,33 @@
           "artDistance": 18,
           "comparison": "Confronto visivo degli originali CM e locali: stessa illustrazione, numero giapponese stampato e rarità/finitura SR, HR, AR, SAR o promo. Distinte le altre illustrazioni e numerazioni omonime; non usati i soli punteggi per le reverse holo o le energie con finitura diversa."
         }
-      }
-    ],
-    "unlisted": [
+      },
       {
         "cardId": "pk-jp_amazing-volt-tackle-097",
+        "idProduct": 499840,
+        "idExpansion": 3479,
+        "number": "97",
+        "catalogName": "Hero's Bath",
+        "image": "cards/pokemon/AMAZING_VOLT_TACKLE_JP/097_JAP.webp",
         "language": "ja",
-        "reason": "Nessuna scheda con questo nome nel catalogo ufficiale della raccolta CardMarket."
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3479",
+        "sourceName": "Amazing Volt Tackle",
+        "marketNumber": "097",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s4/499840/499840.jpg",
+          "comparison": "Confronto visivo CM: Circhester Bath; verificati illustrazione e identificativi della stampa."
+        },
+        "nameAlias": {
+          "localNumber": "97",
+          "localName": "Circhester Bath",
+          "marketName": "Hero's Bath",
+          "reason": "Confronto visivo CM: Circhester Bath; verificati illustrazione e identificativi della stampa."
+        },
+        "sameScanAs": "cc_vivid-voltage:pk-cc_vivid-voltage-150:ja"
       }
     ],
+    "unlisted": [],
     "japaneseSources": [
       {
         "idExpansion": 3479,
@@ -133535,24 +133959,52 @@
           "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
         },
         "sameScanAs": "cc_astral-radiance:pk-cc_astral-radiance-195:ja"
-      }
-    ],
-    "unlisted": [
+      },
       {
         "cardId": "pk-jp_battle-region-055",
+        "idProduct": 609823,
+        "idExpansion": 4441,
+        "number": "55",
+        "catalogName": "Hoothoot [Stand Sentry | Flap]",
+        "image": "cards/pokemon/BATTLE_REGION_JP/055_JAP.webp",
         "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          609823,
-          609841
-        ]
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4441",
+        "sourceName": "Battle Region",
+        "marketNumber": "055",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s9a/609823/609823.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto visivo CM: Hoothoot; verificati illustrazione e identificativi della stampa."
+        },
+        "sameScanAs": "cc_astral-radiance:pk-cc_astral-radiance-120:ja"
       },
       {
         "cardId": "pk-jp_battle-region-062",
+        "idProduct": 609830,
+        "idExpansion": 4441,
+        "number": "62",
+        "catalogName": "Honey",
+        "image": "cards/pokemon/BATTLE_REGION_JP/062_JAP.webp",
         "language": "ja",
-        "reason": "Nessuna scheda con questo nome nel catalogo ufficiale della raccolta CardMarket."
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4441",
+        "sourceName": "Battle Region",
+        "marketNumber": "062",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s9a/609830/609830.jpg",
+          "comparison": "Confronto visivo CM: Sweet Honey; verificati illustrazione e identificativi della stampa."
+        },
+        "nameAlias": {
+          "localNumber": "62",
+          "localName": "Sweet Honey",
+          "marketName": "Honey",
+          "reason": "Confronto visivo CM: Sweet Honey; verificati illustrazione e identificativi della stampa."
+        },
+        "sameScanAs": "cc_astral-radiance:pk-cc_astral-radiance-153:ja"
       }
     ],
+    "unlisted": [],
     "japaneseSources": [
       {
         "idExpansion": 4441,
@@ -136736,30 +137188,45 @@
           "artDistance": 12,
           "comparison": "Illustrazione e testo confrontati con la scansione originale CM nella raccolta giapponese corrispondente."
         }
-      }
-    ],
-    "unlisted": [
+      },
       {
         "cardId": "pk-jp_champion-road-078",
+        "idProduct": 559228,
+        "idExpansion": 3886,
+        "number": "78",
+        "catalogName": "Articuno GX [Legendary Ascent | Ice Wing | Cold Crush GX]",
+        "image": "cards/pokemon/CHAMPION_ROAD_JP/078_JAP.webp",
         "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          559164,
-          559217,
-          559228
-        ]
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3886",
+        "sourceName": "Champion Road",
+        "marketNumber": "078",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/sm6b/559228/559228.jpg",
+          "comparison": "Confronto visivo CM: Articuno-GX; verificati illustrazione e identificativi della stampa."
+        },
+        "sameScanAs": "cc_celestial-storm:pk-cc_celestial-storm-171:ja"
       },
       {
         "cardId": "pk-jp_champion-road-080",
+        "idProduct": 559230,
+        "idExpansion": 3886,
+        "number": "80",
+        "catalogName": "Mr. Mime GX [Magic Evens | Breakdown | Life Trick GX]",
+        "image": "cards/pokemon/CHAMPION_ROAD_JP/080_JAP.webp",
         "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          559175,
-          559219,
-          559230
-        ]
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3886",
+        "sourceName": "Champion Road",
+        "marketNumber": "080",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/sm6b/559230/559230.jpg",
+          "comparison": "Confronto visivo CM: Mr. Mime-GX; verificati illustrazione e identificativi della stampa."
+        },
+        "sameScanAs": "cc_celestial-storm:pk-cc_celestial-storm-173:ja"
       }
     ],
+    "unlisted": [],
     "japaneseSources": [
       {
         "idExpansion": 3886,
@@ -141595,37 +142062,66 @@
           "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
         },
         "sameScanAs": "cc_lost-origin:pk-cc_lost-origin-198:ja"
-      }
-    ],
-    "unlisted": [
+      },
       {
         "cardId": "pk-jp_dark-phantasma-002",
+        "idProduct": 656181,
+        "idExpansion": 5048,
+        "number": "2",
+        "catalogName": "Parasect [Lethargy Spores | X-Scissor]",
+        "image": "cards/pokemon/DARK_PHANTASMA_JP/002_JAP.webp",
         "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          656181,
-          657051
-        ]
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5048",
+        "sourceName": "Dark Phantasma",
+        "marketNumber": "002",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s10a/656181/656181.jpg",
+          "artDistance": 10,
+          "comparison": "Confronto visivo CM: Parasect; verificati illustrazione e identificativi della stampa."
+        },
+        "sameScanAs": "cc_lost-origin:pk-cc_lost-origin-005:ja"
       },
       {
         "cardId": "pk-jp_dark-phantasma-047",
+        "idProduct": 656363,
+        "idExpansion": 5048,
+        "number": "47",
+        "catalogName": "Spiritomb [Cursed Message | Chain of Spirits]",
+        "image": "cards/pokemon/DARK_PHANTASMA_JP/047_JAP.webp",
         "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          656363,
-          657055
-        ]
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5048",
+        "sourceName": "Dark Phantasma",
+        "marketNumber": "047",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s10a/656363/656363.jpg",
+          "artDistance": 8,
+          "comparison": "Confronto visivo CM: Spiritomb; verificati illustrazione e identificativi della stampa."
+        },
+        "sameScanAs": "cc_lost-origin:pk-cc_lost-origin-117:ja"
       },
       {
         "cardId": "pk-jp_dark-phantasma-066",
+        "idProduct": 656390,
+        "idExpansion": 5048,
+        "number": "66",
+        "catalogName": "Box of Disaster",
+        "image": "cards/pokemon/DARK_PHANTASMA_JP/066_JAP.webp",
         "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          656390,
-          657078
-        ]
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5048",
+        "sourceName": "Dark Phantasma",
+        "marketNumber": "066",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s10a/656390/656390.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto visivo CM: Box of Disaster; verificati illustrazione e identificativi della stampa."
+        },
+        "sameScanAs": "cc_lost-origin:pk-cc_lost-origin-154:ja"
       }
     ],
+    "unlisted": [],
     "japaneseSources": [
       {
         "idExpansion": 5048,

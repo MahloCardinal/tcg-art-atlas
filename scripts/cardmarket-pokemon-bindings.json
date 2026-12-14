@@ -177796,12 +177796,13 @@
     "BLACK_KYUREM_EX_BATTLE_STRENGTH_DECK_JP": {
       "editions": [
         {
-          "idExpansion": 4191,
+          "idExpansion": 4190,
           "name": "Black Kyurem ex Battle Strength Deck",
-          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4191"
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4190"
         }
       ],
-      "checkedAt": "2026-12-04"
+      "checkedAt": "2026-12-14",
+      "imageSet": "BKB"
     },
     "MEWTWO_VS_GENESECT_DECK_KIT_MEWTWO_JP": {
       "editions": [

@@ -31,6 +31,6 @@
     "cardmarket:da-verificare": "node scripts/cardmarket-review.mjs"
   },
   "devDependencies": {
-    "linkedom": "0.18.12"
+    "linkedom": "0.18.15"
   }
 }

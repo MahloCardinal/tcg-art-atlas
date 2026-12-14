@@ -1,6 +1,22 @@
 import{test}from'node:test';import assert from'node:assert/strict';import{createContext,Script,runInContext}from'node:vm';import{readFile}from'node:fs/promises';
 import {appSource as source} from './app-source.mjs';
 const library=await readFile(new URL('../public/library.js',import.meta.url),'utf8');
+test('Le liste iniziali seguono la lingua finché il nome non viene personalizzato',()=>{
+  const context=createContext({Intl,URL});
+  new Script(source).runInContext(context);
+  const api=runInContext('({emptyLibrary,validateLibrary,listDisplayName})',context);
+  const guest=api.emptyLibrary();
+  const account=api.emptyLibrary();
+  context.TCG_I18N={t:name=>name==='Preferiti'?'Favourites':'Collection'};
+  assert.equal(api.listDisplayName(guest.lists[0]),'Favourites');
+  assert.equal(api.listDisplayName(account.lists[1]),'Collection');
+  guest.lists[0].customName=true;
+  const saved=api.validateLibrary(JSON.parse(JSON.stringify(guest)));
+  context.TCG_I18N.t=name=>name==='Preferiti'?'Favoris':'Collection';
+  assert.equal(api.listDisplayName(saved.lists[0]),'Preferiti');
+  assert.equal(api.listDisplayName(account.lists[0]),'Favoris');
+  assert.equal(api.listDisplayName({id:'collection',name:'Album'}),'Album');
+});
 function api(){let context=createContext({Intl,URL});new Script(source).runInContext(context);return runInContext('({emptyLibrary,validateLibrary,assignFavoriteLists,saveFavoriteSelection,listChangeMessages,clearFavoriteList,portableList,importListContent,parsePurchaseInput,purchaseInputValue})',context);}
 test('Collezione migra le liste senza perdere i contenuti e registra prezzi validati e portabili',()=>{
 const a=api(),old={schemaVersion:2,listOrder:'newest-first',lists:[{id:'one',name:'Personale',favorites:['a'],notes:{a:'x'}}],defaultListId:'one'},migrated=a.validateLibrary(old),personal=migrated.lists.find(l=>l.kind==='collection');

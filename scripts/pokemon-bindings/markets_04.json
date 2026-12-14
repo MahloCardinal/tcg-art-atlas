@@ -66798,15 +66798,32 @@
           "matchedBy": "source-and-unique-name",
           "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4196"
         }
-      }
-    ],
-    "unlisted": [
+      },
       {
         "cardId": "pk-jp_national-beginning-set-37",
+        "idProduct": 568935,
+        "idExpansion": 4196,
+        "number": "37",
+        "catalogName": "Fire Energy",
+        "image": "cards/pokemon/NATIONAL_BEGINNING_SET_JP/037_JAP.webp",
         "language": "ja",
-        "reason": "Nessuna scheda con questo nome nel catalogo ufficiale della raccolta CardMarket."
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4196",
+        "sourceName": "National Beginning Set",
+        "marketNumber": "037",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/HSZ/568935/568935.jpg",
+          "comparison": "Confronto visivo CM: Basic Fire Energy; verificati illustrazione e identificativi della stampa."
+        },
+        "nameAlias": {
+          "localNumber": "37",
+          "localName": "Basic Fire Energy",
+          "marketName": "Fire Energy",
+          "reason": "Confronto visivo CM: Basic Fire Energy; verificati illustrazione e identificativi della stampa."
+        }
       }
     ],
+    "unlisted": [],
     "japaneseSources": [
       {
         "idExpansion": 4196,
@@ -72701,44 +72718,27 @@
           "marketName": "Friends in Alola",
           "reason": "Confermati numero 401/SM-P e illustrazione del gruppo con i fuochi artificiali. Controllo del 2026-12-13."
         }
+      },
+      {
+        "cardId": "pk-jp_sun-moon-promos-061",
+        "idProduct": 468674,
+        "idExpansion": 3324,
+        "number": "61",
+        "catalogName": "Pikachu [Thunderbolt]",
+        "image": "cards/pokemon/SUN_MOON_PROMOS_JP/061_JAP.webp",
+        "language": "ja",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3324",
+        "sourceName": "Sun & Moon Promos",
+        "marketNumber": "061",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SM-P/468674/468674.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto visivo CM: Pikachu; verificati illustrazione e identificativi della stampa."
+        }
       }
     ],
     "unlisted": [
-      {
-        "cardId": "pk-jp_sun-moon-promos-061",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          468369,
-          468374,
-          468589,
-          468674,
-          468714,
-          468929,
-          468964,
-          469364,
-          469414,
-          469539,
-          469544,
-          469579,
-          469629,
-          469679,
-          469694,
-          469719,
-          469804,
-          469869,
-          469939,
-          469999,
-          470014,
-          470094,
-          471469,
-          471479,
-          471514,
-          471519,
-          471634,
-          742025
-        ]
-      },
       {
         "cardId": "pk-jp_sun-moon-promos-147",
         "language": "ja",
@@ -85699,6 +85699,44 @@
           "artDistance": 18,
           "comparison": "Confronto visivo degli originali CM e locali: stessa illustrazione, numero giapponese stampato e rarità/finitura SR, HR, AR, SAR o promo. Distinte le altre illustrazioni e numerazioni omonime; non usati i soli punteggi per le reverse holo o le energie con finitura diversa."
         }
+      },
+      {
+        "cardId": "pk-jp_miscellaneous-promos-ancient-mew",
+        "idProduct": 765790,
+        "idExpansion": 4170,
+        "number": "ancient-mew",
+        "catalogName": "Ancient Mew [Psyche]",
+        "image": "cards/pokemon/MISCELLANEOUS_PROMOS_JP/ANCIENT_MEW_JAP.webp",
+        "language": "ja",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4170",
+        "sourceName": "Unnumbered Promos",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/UNP/765790/765790.jpg",
+          "comparison": "Ancient Mew 1999, errore Nintedo nella riga del copyright sulla scansione locale, come indicato nella didascalia CM."
+        }
+      },
+      {
+        "cardId": "pk-jp_miscellaneous-promos-team-gr-s-mewtwo",
+        "idProduct": 571923,
+        "idExpansion": 4170,
+        "number": "team-gr-s-mewtwo",
+        "catalogName": "Great Rocket's Mewtwo [Dark Wave | Dark Amplification]",
+        "image": "cards/pokemon/MISCELLANEOUS_PROMOS_JP/TEAM_GR_S_MEWTWO_JAP.webp",
+        "language": "ja",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4170",
+        "sourceName": "Unnumbered Promos",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/UNP/571923/571923.jpg",
+          "comparison": "Confronto visivo CM: Team GR's Mewtwo; verificati illustrazione e identificativi della stampa."
+        },
+        "nameAlias": {
+          "localNumber": "team-gr-s-mewtwo",
+          "localName": "Team GR's Mewtwo",
+          "marketName": "Great Rocket's Mewtwo [Dark Wave | Dark Amplification]",
+          "reason": "Confronto visivo CM: Team GR's Mewtwo; verificati illustrazione e identificativi della stampa."
+        }
       }
     ],
     "unlisted": [
@@ -85721,18 +85759,6 @@
         "cardId": "pk-jp_miscellaneous-promos-no-3-trainer-4fc40c",
         "language": "ja",
         "reason": "Nessuna scheda con questo nome nel catalogo ufficiale della raccolta CardMarket."
-      },
-      {
-        "cardId": "pk-jp_miscellaneous-promos-ancient-mew",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          654102,
-          765790,
-          765791,
-          765792,
-          765794
-        ]
       },
       {
         "cardId": "pk-jp_miscellaneous-promos-no-1-trainer-77e9e0",
@@ -85866,11 +85892,6 @@
       },
       {
         "cardId": "pk-jp_miscellaneous-promos-no-3-trainer-ff04b2",
-        "language": "ja",
-        "reason": "Nessuna scheda con questo nome nel catalogo ufficiale della raccolta CardMarket."
-      },
-      {
-        "cardId": "pk-jp_miscellaneous-promos-team-gr-s-mewtwo",
         "language": "ja",
         "reason": "Nessuna scheda con questo nome nel catalogo ufficiale della raccolta CardMarket."
       },
@@ -86302,40 +86323,141 @@
           "artDistance": 14,
           "comparison": "Illustrazione e testo confrontati con la scansione originale CM nella raccolta giapponese corrispondente."
         }
-      }
-    ],
-    "unlisted": [
+      },
       {
         "cardId": "pk-jp_corocoro-comics-no-001-bulbasaur-snap",
+        "idProduct": 557918,
+        "idExpansion": 4170,
+        "number": "No. 001",
+        "catalogName": "Bulbasaur [Leech Seed]",
+        "image": "cards/pokemon/COROCORO_COMICS_JP/NO_001_JAP.webp",
         "language": "ja",
-        "reason": "Nessuna scheda con questo nome nel catalogo ufficiale della raccolta CardMarket."
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4170",
+        "sourceName": "Unnumbered Promos",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/UNP/557918/557918.jpg",
+          "comparison": "Confronto visivo CM: CoroCoro Comics; verificati illustrazione e identificativi della stampa."
+        },
+        "nameAlias": {
+          "localNumber": "No. 001",
+          "localName": "Bulbasaur (Snap)",
+          "marketName": "Bulbasaur [Leech Seed]",
+          "reason": "Confronto visivo CM: CoroCoro Comics; verificati illustrazione e identificativi della stampa."
+        }
       },
       {
         "cardId": "pk-jp_corocoro-comics-no-025-pikachu-snap",
+        "idProduct": 557927,
+        "idExpansion": 4170,
+        "number": "No. 025",
+        "catalogName": "Pikachu [Gnaw | Thunder Jolt]",
+        "image": "cards/pokemon/COROCORO_COMICS_JP/NO_025_PIKACHU_SNAP_JAP.webp",
         "language": "ja",
-        "reason": "Nessuna scheda con questo nome nel catalogo ufficiale della raccolta CardMarket."
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4170",
+        "sourceName": "Unnumbered Promos",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/UNP/557927/557927.jpg",
+          "comparison": "Confronto visivo CM: Pikachu (Snap); verificati illustrazione e identificativi della stampa."
+        },
+        "nameAlias": {
+          "localNumber": "No. 025",
+          "localName": "Pikachu (Snap)",
+          "marketName": "Pikachu [Gnaw | Thunder Jolt]",
+          "reason": "Confronto visivo CM: Pikachu (Snap); verificati illustrazione e identificativi della stampa."
+        }
       },
       {
         "cardId": "pk-jp_corocoro-comics-no-060",
+        "idProduct": 557920,
+        "idExpansion": 4170,
+        "number": "No. 060",
+        "catalogName": "Poliwag [Water Gun]",
+        "image": "cards/pokemon/COROCORO_COMICS_JP/NO_060_JAP.webp",
         "language": "ja",
-        "reason": "Nessuna scheda con questo nome nel catalogo ufficiale della raccolta CardMarket."
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4170",
+        "sourceName": "Unnumbered Promos",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/UNP/557920/557920.jpg",
+          "comparison": "Confronto visivo CM: Poliwag (Snap); verificati illustrazione e identificativi della stampa."
+        },
+        "nameAlias": {
+          "localNumber": "No. 060",
+          "localName": "Poliwag (Snap)",
+          "marketName": "Poliwag [Water Gun]",
+          "reason": "Confronto visivo CM: Poliwag (Snap); verificati illustrazione e identificativi della stampa."
+        }
       },
       {
         "cardId": "pk-jp_corocoro-comics-no-129",
+        "idProduct": 557923,
+        "idExpansion": 4170,
+        "number": "No. 129",
+        "catalogName": "Magikarp [Tackle | Flail]",
+        "image": "cards/pokemon/COROCORO_COMICS_JP/NO_129_JAP.webp",
         "language": "ja",
-        "reason": "Nessuna scheda con questo nome nel catalogo ufficiale della raccolta CardMarket."
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4170",
+        "sourceName": "Unnumbered Promos",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/UNP/557923/557923.jpg",
+          "comparison": "Confronto visivo CM: Magikarp (Snap); verificati illustrazione e identificativi della stampa."
+        },
+        "nameAlias": {
+          "localNumber": "No. 129",
+          "localName": "Magikarp (Snap)",
+          "marketName": "Magikarp [Tackle | Flail]",
+          "reason": "Confronto visivo CM: Magikarp (Snap); verificati illustrazione e identificativi della stampa."
+        }
       },
       {
         "cardId": "pk-jp_corocoro-comics-no-130",
+        "idProduct": 557925,
+        "idExpansion": 4170,
+        "number": "No. 130",
+        "catalogName": "Gyarados [Dragon Rage | Bubblebeam]",
+        "image": "cards/pokemon/COROCORO_COMICS_JP/NO_130_JAP.webp",
         "language": "ja",
-        "reason": "Nessuna scheda con questo nome nel catalogo ufficiale della raccolta CardMarket."
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4170",
+        "sourceName": "Unnumbered Promos",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/UNP/557925/557925.jpg",
+          "comparison": "Confronto visivo CM: Gyarados (Snap); verificati illustrazione e identificativi della stampa."
+        },
+        "nameAlias": {
+          "localNumber": "No. 130",
+          "localName": "Gyarados (Snap)",
+          "marketName": "Gyarados [Dragon Rage | Bubblebeam]",
+          "reason": "Confronto visivo CM: Gyarados (Snap); verificati illustrazione e identificativi della stampa."
+        }
       },
       {
         "cardId": "pk-jp_corocoro-comics-no-201",
+        "idProduct": 571915,
+        "idExpansion": 4170,
+        "number": "No. 201",
+        "catalogName": "Unown [R] [Reassure | Hidden Power]",
+        "image": "cards/pokemon/COROCORO_COMICS_JP/NO_201_JAP.webp",
         "language": "ja",
-        "reason": "Nessuna scheda con questo nome nel catalogo ufficiale della raccolta CardMarket."
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4170",
+        "sourceName": "Unnumbered Promos",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/UNP/571915/571915.jpg",
+          "comparison": "Confronto visivo CM: Unown; verificati illustrazione e identificativi della stampa."
+        },
+        "nameAlias": {
+          "localNumber": "No. 201",
+          "localName": "Unown",
+          "marketName": "Unown [R] [Reassure | Hidden Power]",
+          "reason": "Confronto visivo CM: Unown; verificati illustrazione e identificativi della stampa."
+        }
       }
     ],
+    "unlisted": [],
     "japaneseSources": [
       {
         "idExpansion": 4170,
@@ -102576,6 +102698,22 @@
           "source": "https://product-images.s3.cardmarket.com/51/LOT/407379/407379.jpg",
           "comparison": "Stesso numero 172/214, artwork e timbro League Cup in basso a destra, senza la scritta STAFF. La fascia rossa è un avviso applicato alla foto Cardmarket."
         }
+      },
+      {
+        "cardId": "pk-cc_lost-thunder-188-v-reverse-holo-staff-regional-championships-stamp",
+        "idProduct": 927059,
+        "number": "188",
+        "catalogName": "Professor Elm's Lecture",
+        "image": "cards/pokemon/LOST_THUNDER/188_REVERSE_HOLO_STAFF_REGIONAL_CHAMPIONSHIPS_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "idExpansion": 2370,
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2370",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/LOT/927059/927059.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto visivo della scansione Cardmarket con la stampa locale per Staff Regional Championships stamp. Confermati illustrazione e simbolo della variante."
+        }
       }
     ],
     "unlisted": [
@@ -102588,17 +102726,6 @@
           407379,
           365808,
           449478
-        ]
-      },
-      {
-        "cardId": "pk-cc_lost-thunder-188-v-reverse-holo-staff-regional-championships-stamp",
-        "language": "en",
-        "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
-        "candidateProductIds": [
-          451233,
-          927059,
-          365822,
-          426051
         ]
       },
       {
@@ -102664,7 +102791,10 @@
   "cc_team-up": {
     "referenceName": "Team Up",
     "editions": {
-      "en": 2407,
+      "en": [
+        2407,
+        6697
+      ],
       "ja": [
         3851,
         3856,
@@ -108821,176 +108951,416 @@
           "artDistance": 4,
           "comparison": "Illustrazione e testo confrontati con la scansione originale CM nella raccolta giapponese corrispondente."
         }
+      },
+      {
+        "cardId": "pk-cc_team-up-19-v-cosmos-holo-team-up-stamp",
+        "idProduct": 927486,
+        "idExpansion": 2407,
+        "number": "19",
+        "catalogName": "Moltres [Top Burner | Fire Spin]",
+        "image": "cards/pokemon/TEAM_UP/019_COSMOS_HOLO_TEAM_UP_STAMP.webp",
+        "language": "en",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2407",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/TEU/927486/927486.jpg",
+          "artDistance": 0,
+          "comparison": "Confronto visivo CM: Team up stamp; verificati illustrazione e identificativi della stampa."
+        }
+      },
+      {
+        "cardId": "pk-cc_team-up-82",
+        "idProduct": 550791,
+        "idExpansion": 3856,
+        "number": "82",
+        "catalogName": "Lycanroc GX [Twilight Eyes | Accelerock | Splintered Shard GX]",
+        "image": "cards/pokemon/GX_ULTRA_SHINY_JP/061_JAP.webp",
+        "language": "ja",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3856",
+        "sourceName": "GX Ultra Shiny",
+        "marketNumber": "061",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/sm8b/550791/550791.jpg",
+          "artDistance": 0,
+          "comparison": "Confronto visivo CM: Lycanroc-GX; verificati illustrazione e identificativi della stampa."
+        }
+      },
+      {
+        "cardId": "pk-cc_team-up-137",
+        "idProduct": 551186,
+        "idExpansion": 3856,
+        "number": "137",
+        "catalogName": "Dana",
+        "image": "cards/pokemon/GX_ULTRA_SHINY_JP/138_JAP.webp",
+        "language": "ja",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3856",
+        "sourceName": "GX Ultra Shiny",
+        "marketNumber": "138",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/sm8b/551186/551186.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto visivo CM: Dana; verificati illustrazione e identificativi della stampa."
+        }
+      },
+      {
+        "cardId": "pk-cc_team-up-141",
+        "idProduct": 551191,
+        "idExpansion": 3856,
+        "number": "141",
+        "catalogName": "Evelyn",
+        "image": "cards/pokemon/GX_ULTRA_SHINY_JP/139_JAP.webp",
+        "language": "ja",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3856",
+        "sourceName": "GX Ultra Shiny",
+        "marketNumber": "139",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/sm8b/551191/551191.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto visivo CM: Evelyn; verificati illustrazione e identificativi della stampa."
+        }
+      },
+      {
+        "cardId": "pk-cc_team-up-144",
+        "idProduct": 551166,
+        "idExpansion": 3856,
+        "number": "144",
+        "catalogName": "Ingo & Emmet",
+        "image": "cards/pokemon/GX_ULTRA_SHINY_JP/134_JAP.webp",
+        "language": "ja",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3856",
+        "sourceName": "GX Ultra Shiny",
+        "marketNumber": "134",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/sm8b/551166/551166.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto visivo CM: Ingo & Emmet; verificati illustrazione e identificativi della stampa."
+        }
+      },
+      {
+        "cardId": "pk-cc_team-up-149",
+        "idProduct": 551181,
+        "idExpansion": 3856,
+        "number": "149",
+        "catalogName": "Morgan",
+        "image": "cards/pokemon/GX_ULTRA_SHINY_JP/137_JAP.webp",
+        "language": "ja",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3856",
+        "sourceName": "GX Ultra Shiny",
+        "marketNumber": "137",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/sm8b/551181/551181.jpg",
+          "artDistance": 2,
+          "comparison": "Confronto visivo CM: Morgan; verificati illustrazione e identificativi della stampa."
+        }
+      },
+      {
+        "cardId": "pk-cc_team-up-151",
+        "idProduct": 551196,
+        "idExpansion": 3856,
+        "number": "151",
+        "catalogName": "Nita",
+        "image": "cards/pokemon/GX_ULTRA_SHINY_JP/140_JAP.webp",
+        "language": "ja",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3856",
+        "sourceName": "GX Ultra Shiny",
+        "marketNumber": "140",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/sm8b/551196/551196.jpg",
+          "artDistance": 2,
+          "comparison": "Confronto visivo CM: Nita; verificati illustrazione e identificativi della stampa."
+        }
+      },
+      {
+        "cardId": "pk-cc_team-up-173",
+        "idProduct": 551286,
+        "idExpansion": 3856,
+        "number": "173",
+        "catalogName": "Dana",
+        "image": "cards/pokemon/GX_ULTRA_SHINY_JP/158_JAP.webp",
+        "language": "ja",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3856",
+        "sourceName": "GX Ultra Shiny",
+        "marketNumber": "158",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/sm8b/551286/551286.jpg",
+          "artDistance": 8,
+          "comparison": "Confronto visivo CM: Dana; verificati illustrazione e identificativi della stampa."
+        }
+      },
+      {
+        "cardId": "pk-cc_team-up-175",
+        "idProduct": 551291,
+        "idExpansion": 3856,
+        "number": "175",
+        "catalogName": "Evelyn",
+        "image": "cards/pokemon/GX_ULTRA_SHINY_JP/159_JAP.webp",
+        "language": "ja",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3856",
+        "sourceName": "GX Ultra Shiny",
+        "marketNumber": "159",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/sm8b/551291/551291.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto visivo CM: Evelyn; verificati illustrazione e identificativi della stampa."
+        }
+      },
+      {
+        "cardId": "pk-cc_team-up-176",
+        "idProduct": 551271,
+        "idExpansion": 3856,
+        "number": "176",
+        "catalogName": "Ingo & Emmet",
+        "image": "cards/pokemon/GX_ULTRA_SHINY_JP/155_JAP.webp",
+        "language": "ja",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3856",
+        "sourceName": "GX Ultra Shiny",
+        "marketNumber": "155",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/sm8b/551271/551271.jpg",
+          "artDistance": 8,
+          "comparison": "Confronto visivo CM: Ingo & Emmet; verificati illustrazione e identificativi della stampa."
+        }
+      },
+      {
+        "cardId": "pk-cc_team-up-178",
+        "idProduct": 551281,
+        "idExpansion": 3856,
+        "number": "178",
+        "catalogName": "Morgan",
+        "image": "cards/pokemon/GX_ULTRA_SHINY_JP/157_JAP.webp",
+        "language": "ja",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3856",
+        "sourceName": "GX Ultra Shiny",
+        "marketNumber": "157",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/sm8b/551281/551281.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto visivo CM: Morgan; verificati illustrazione e identificativi della stampa."
+        }
+      },
+      {
+        "cardId": "pk-cc_team-up-180",
+        "idProduct": 551296,
+        "idExpansion": 3856,
+        "number": "180",
+        "catalogName": "Nita",
+        "image": "cards/pokemon/GX_ULTRA_SHINY_JP/160_JAP.webp",
+        "language": "ja",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3856",
+        "sourceName": "GX Ultra Shiny",
+        "marketNumber": "160",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/sm8b/551296/551296.jpg",
+          "artDistance": 8,
+          "comparison": "Confronto visivo CM: Nita; verificati illustrazione e identificativi della stampa."
+        }
+      },
+      {
+        "cardId": "pk-cc_team-up-darkness-energy-2019-unnumbered",
+        "idProduct": 370176,
+        "idExpansion": 6697,
+        "number": "darkness-energy-2019-unnumbered",
+        "catalogName": "Darkness Energy",
+        "image": "cards/pokemon/TEAM_UP/DARKNESS_ENERGY_2019_UNNUMBERED.webp",
+        "language": "en",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6697",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/UEN/370176/370176.jpg",
+          "comparison": "Energia base senza numero: tipo, simbolo e sfondo della scansione CM Unnumbered Energies corrispondono alla grafica locale 2019."
+        },
+        "nameAlias": {
+          "localNumber": "darkness-energy-2019-unnumbered",
+          "localName": "Darkness Energy (2019 Unnumbered)",
+          "marketName": "Darkness Energy",
+          "reason": "Energia base senza numero: tipo, simbolo e sfondo della scansione CM Unnumbered Energies corrispondono alla grafica locale 2019."
+        }
+      },
+      {
+        "cardId": "pk-cc_team-up-fairy-energy-2019-unnumbered",
+        "idProduct": 370177,
+        "idExpansion": 6697,
+        "number": "fairy-energy-2019-unnumbered",
+        "catalogName": "Fairy Energy",
+        "image": "cards/pokemon/TEAM_UP/FAIRY_ENERGY_2019_UNNUMBERED.webp",
+        "language": "en",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6697",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/UEN/370177/370177.jpg",
+          "comparison": "Energia base senza numero: tipo, simbolo e sfondo della scansione CM Unnumbered Energies corrispondono alla grafica locale 2019."
+        },
+        "nameAlias": {
+          "localNumber": "fairy-energy-2019-unnumbered",
+          "localName": "Fairy Energy (2019 Unnumbered)",
+          "marketName": "Fairy Energy",
+          "reason": "Energia base senza numero: tipo, simbolo e sfondo della scansione CM Unnumbered Energies corrispondono alla grafica locale 2019."
+        }
+      },
+      {
+        "cardId": "pk-cc_team-up-fighting-energy-2019-unnumbered",
+        "idProduct": 370178,
+        "idExpansion": 6697,
+        "number": "fighting-energy-2019-unnumbered",
+        "catalogName": "Fighting Energy",
+        "image": "cards/pokemon/TEAM_UP/FIGHTING_ENERGY_2019_UNNUMBERED.webp",
+        "language": "en",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6697",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/UEN/370178/370178.jpg",
+          "comparison": "Energia base senza numero: tipo, simbolo e sfondo della scansione CM Unnumbered Energies corrispondono alla grafica locale 2019."
+        },
+        "nameAlias": {
+          "localNumber": "fighting-energy-2019-unnumbered",
+          "localName": "Fighting Energy (2019 Unnumbered)",
+          "marketName": "Fighting Energy",
+          "reason": "Energia base senza numero: tipo, simbolo e sfondo della scansione CM Unnumbered Energies corrispondono alla grafica locale 2019."
+        }
+      },
+      {
+        "cardId": "pk-cc_team-up-fire-energy-2019-unnumbered",
+        "idProduct": 370179,
+        "idExpansion": 6697,
+        "number": "fire-energy-2019-unnumbered",
+        "catalogName": "Fire Energy",
+        "image": "cards/pokemon/TEAM_UP/FIRE_ENERGY_2019_UNNUMBERED.webp",
+        "language": "en",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6697",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/UEN/370179/370179.jpg",
+          "comparison": "Energia base senza numero: tipo, simbolo e sfondo della scansione CM Unnumbered Energies corrispondono alla grafica locale 2019."
+        },
+        "nameAlias": {
+          "localNumber": "fire-energy-2019-unnumbered",
+          "localName": "Fire Energy (2019 Unnumbered)",
+          "marketName": "Fire Energy",
+          "reason": "Energia base senza numero: tipo, simbolo e sfondo della scansione CM Unnumbered Energies corrispondono alla grafica locale 2019."
+        }
+      },
+      {
+        "cardId": "pk-cc_team-up-grass-energy-2019-unnumbered",
+        "idProduct": 370180,
+        "idExpansion": 6697,
+        "number": "grass-energy-2019-unnumbered",
+        "catalogName": "Grass Energy",
+        "image": "cards/pokemon/TEAM_UP/GRASS_ENERGY_2019_UNNUMBERED.webp",
+        "language": "en",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6697",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/UEN/370180/370180.jpg",
+          "comparison": "Energia base senza numero: tipo, simbolo e sfondo della scansione CM Unnumbered Energies corrispondono alla grafica locale 2019."
+        },
+        "nameAlias": {
+          "localNumber": "grass-energy-2019-unnumbered",
+          "localName": "Grass Energy (2019 Unnumbered)",
+          "marketName": "Grass Energy",
+          "reason": "Energia base senza numero: tipo, simbolo e sfondo della scansione CM Unnumbered Energies corrispondono alla grafica locale 2019."
+        }
+      },
+      {
+        "cardId": "pk-cc_team-up-lightning-energy-2019-unnumbered",
+        "idProduct": 370181,
+        "idExpansion": 6697,
+        "number": "lightning-energy-2019-unnumbered",
+        "catalogName": "Lightning Energy",
+        "image": "cards/pokemon/TEAM_UP/LIGHTNING_ENERGY_2019_UNNUMBERED.webp",
+        "language": "en",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6697",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/UEN/370181/370181.jpg",
+          "comparison": "Energia base senza numero: tipo, simbolo e sfondo della scansione CM Unnumbered Energies corrispondono alla grafica locale 2019."
+        },
+        "nameAlias": {
+          "localNumber": "lightning-energy-2019-unnumbered",
+          "localName": "Lightning Energy (2019 Unnumbered)",
+          "marketName": "Lightning Energy",
+          "reason": "Energia base senza numero: tipo, simbolo e sfondo della scansione CM Unnumbered Energies corrispondono alla grafica locale 2019."
+        }
+      },
+      {
+        "cardId": "pk-cc_team-up-metal-energy-2019-unnumbered",
+        "idProduct": 370182,
+        "idExpansion": 6697,
+        "number": "metal-energy-2019-unnumbered",
+        "catalogName": "Metal Energy",
+        "image": "cards/pokemon/TEAM_UP/METAL_ENERGY_2019_UNNUMBERED.webp",
+        "language": "en",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6697",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/UEN/370182/370182.jpg",
+          "comparison": "Energia base senza numero: tipo, simbolo e sfondo della scansione CM Unnumbered Energies corrispondono alla grafica locale 2019."
+        },
+        "nameAlias": {
+          "localNumber": "metal-energy-2019-unnumbered",
+          "localName": "Metal Energy (2019 Unnumbered)",
+          "marketName": "Metal Energy",
+          "reason": "Energia base senza numero: tipo, simbolo e sfondo della scansione CM Unnumbered Energies corrispondono alla grafica locale 2019."
+        }
+      },
+      {
+        "cardId": "pk-cc_team-up-psychic-energy-2019-unnumbered",
+        "idProduct": 370183,
+        "idExpansion": 6697,
+        "number": "psychic-energy-2019-unnumbered",
+        "catalogName": "Psychic Energy",
+        "image": "cards/pokemon/TEAM_UP/PSYCHIC_ENERGY_2019_UNNUMBERED.webp",
+        "language": "en",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6697",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/UEN/370183/370183.jpg",
+          "comparison": "Energia base senza numero: tipo, simbolo e sfondo della scansione CM Unnumbered Energies corrispondono alla grafica locale 2019."
+        },
+        "nameAlias": {
+          "localNumber": "psychic-energy-2019-unnumbered",
+          "localName": "Psychic Energy (2019 Unnumbered)",
+          "marketName": "Psychic Energy",
+          "reason": "Energia base senza numero: tipo, simbolo e sfondo della scansione CM Unnumbered Energies corrispondono alla grafica locale 2019."
+        }
+      },
+      {
+        "cardId": "pk-cc_team-up-water-energy-2019-unnumbered",
+        "idProduct": 370184,
+        "idExpansion": 6697,
+        "number": "water-energy-2019-unnumbered",
+        "catalogName": "Water Energy",
+        "image": "cards/pokemon/TEAM_UP/WATER_ENERGY_2019_UNNUMBERED.webp",
+        "language": "en",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6697",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/UEN/370184/370184.jpg",
+          "comparison": "Energia base senza numero: tipo, simbolo e sfondo della scansione CM Unnumbered Energies corrispondono alla grafica locale 2019."
+        },
+        "nameAlias": {
+          "localNumber": "water-energy-2019-unnumbered",
+          "localName": "Water Energy (2019 Unnumbered)",
+          "marketName": "Water Energy",
+          "reason": "Energia base senza numero: tipo, simbolo e sfondo della scansione CM Unnumbered Energies corrispondono alla grafica locale 2019."
+        }
       }
     ],
     "unlisted": [
       {
-        "cardId": "pk-cc_team-up-19-v-cosmos-holo-team-up-stamp",
-        "language": "en",
-        "reason": "Timbro o finitura non ancora confermati sulle scansioni CM.",
-        "candidateProductIds": [
-          368951
-        ]
-      },
-      {
-        "cardId": "pk-cc_team-up-82",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          550786,
-          550791,
-          551626,
-          551631
-        ]
-      },
-      {
         "cardId": "pk-cc_team-up-133",
         "language": "ja",
         "reason": "Provenienza CardMarket da associare."
-      },
-      {
-        "cardId": "pk-cc_team-up-137",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          551186,
-          551286
-        ]
-      },
-      {
-        "cardId": "pk-cc_team-up-141",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          551191,
-          551291
-        ]
-      },
-      {
-        "cardId": "pk-cc_team-up-144",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          551166,
-          551271
-        ]
-      },
-      {
-        "cardId": "pk-cc_team-up-149",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          551181,
-          551281
-        ]
-      },
-      {
-        "cardId": "pk-cc_team-up-151",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          551196,
-          551296
-        ]
-      },
-      {
-        "cardId": "pk-cc_team-up-173",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          551186,
-          551286
-        ]
-      },
-      {
-        "cardId": "pk-cc_team-up-175",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          551191,
-          551291
-        ]
-      },
-      {
-        "cardId": "pk-cc_team-up-176",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          551166,
-          551271
-        ]
-      },
-      {
-        "cardId": "pk-cc_team-up-178",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          551181,
-          551281
-        ]
-      },
-      {
-        "cardId": "pk-cc_team-up-180",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          551196,
-          551296
-        ]
-      },
-      {
-        "cardId": "pk-cc_team-up-darkness-energy-2019-unnumbered",
-        "language": "en",
-        "reason": "Energia senza numero: cercare la raccolta CM specifica per anno.",
-        "candidateProductIds": []
-      },
-      {
-        "cardId": "pk-cc_team-up-fairy-energy-2019-unnumbered",
-        "language": "en",
-        "reason": "Energia senza numero: cercare la raccolta CM specifica per anno.",
-        "candidateProductIds": []
-      },
-      {
-        "cardId": "pk-cc_team-up-fighting-energy-2019-unnumbered",
-        "language": "en",
-        "reason": "Energia senza numero: cercare la raccolta CM specifica per anno.",
-        "candidateProductIds": []
-      },
-      {
-        "cardId": "pk-cc_team-up-fire-energy-2019-unnumbered",
-        "language": "en",
-        "reason": "Energia senza numero: cercare la raccolta CM specifica per anno.",
-        "candidateProductIds": []
-      },
-      {
-        "cardId": "pk-cc_team-up-grass-energy-2019-unnumbered",
-        "language": "en",
-        "reason": "Energia senza numero: cercare la raccolta CM specifica per anno.",
-        "candidateProductIds": []
-      },
-      {
-        "cardId": "pk-cc_team-up-lightning-energy-2019-unnumbered",
-        "language": "en",
-        "reason": "Energia senza numero: cercare la raccolta CM specifica per anno.",
-        "candidateProductIds": []
-      },
-      {
-        "cardId": "pk-cc_team-up-metal-energy-2019-unnumbered",
-        "language": "en",
-        "reason": "Energia senza numero: cercare la raccolta CM specifica per anno.",
-        "candidateProductIds": []
-      },
-      {
-        "cardId": "pk-cc_team-up-psychic-energy-2019-unnumbered",
-        "language": "en",
-        "reason": "Energia senza numero: cercare la raccolta CM specifica per anno.",
-        "candidateProductIds": []
-      },
-      {
-        "cardId": "pk-cc_team-up-water-energy-2019-unnumbered",
-        "language": "en",
-        "reason": "Energia senza numero: cercare la raccolta CM specifica per anno.",
-        "candidateProductIds": []
       }
     ],
     "japaneseSources": [

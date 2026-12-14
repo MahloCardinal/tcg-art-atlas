@@ -11,7 +11,8 @@
         4189,
         4218,
         4192,
-        4196
+        4196,
+        4190
       ]
     },
     "imageSet": "PLS",
@@ -4383,54 +4384,162 @@
           "matchedBy": "source-and-unique-name",
           "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4218"
         }
-      }
-    ],
-    "unlisted": [
+      },
       {
         "cardId": "pk-cc_plasma-storm-24",
+        "idProduct": 568013,
+        "idExpansion": 4190,
+        "number": "24",
+        "catalogName": "Squirtle [Tackle]",
+        "image": "cards/pokemon/BLACK_KYUREM_EX_BATTLE_STRENGTH_DECK_JP/001_JAP.webp",
         "language": "ja",
-        "reason": "Nessuna scheda con questo nome nel catalogo ufficiale della raccolta CardMarket."
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4190",
+        "sourceName": "Black Kyurem ex Battle Strength Deck",
+        "marketNumber": "001",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/BKB/568013/568013.jpg",
+          "comparison": "Confronto visivo CM: Squirtle; verificati illustrazione e identificativi della stampa."
+        }
       },
       {
         "cardId": "pk-cc_plasma-storm-38",
+        "idProduct": 568014,
+        "idExpansion": 4190,
+        "number": "38",
+        "catalogName": "Frillish [Absorb]",
+        "image": "cards/pokemon/BLACK_KYUREM_EX_BATTLE_STRENGTH_DECK_JP/002_JAP.webp",
         "language": "ja",
-        "reason": "Nessuna scheda con questo nome nel catalogo ufficiale della raccolta CardMarket."
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4190",
+        "sourceName": "Black Kyurem ex Battle Strength Deck",
+        "marketNumber": "002",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/BKB/568014/568014.jpg",
+          "comparison": "Confronto visivo CM: Frillish; verificati illustrazione e identificativi della stampa."
+        }
       },
       {
         "cardId": "pk-cc_plasma-storm-39",
+        "idProduct": 568015,
+        "idExpansion": 4190,
+        "number": "39",
+        "catalogName": "Jellicent [Spiteful Spirit | Aqua Bullet]",
+        "image": "cards/pokemon/BLACK_KYUREM_EX_BATTLE_STRENGTH_DECK_JP/003_JAP.webp",
         "language": "ja",
-        "reason": "Nessuna scheda con questo nome nel catalogo ufficiale della raccolta CardMarket."
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4190",
+        "sourceName": "Black Kyurem ex Battle Strength Deck",
+        "marketNumber": "003",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/BKB/568015/568015.jpg",
+          "comparison": "Confronto visivo CM: Jellicent; verificati illustrazione e identificativi della stampa."
+        }
       },
       {
         "cardId": "pk-cc_plasma-storm-43",
+        "idProduct": 568016,
+        "idExpansion": 4190,
+        "number": "43",
+        "catalogName": "Magnemite [Electro Ball]",
+        "image": "cards/pokemon/BLACK_KYUREM_EX_BATTLE_STRENGTH_DECK_JP/004_JAP.webp",
         "language": "ja",
-        "reason": "Nessuna scheda con questo nome nel catalogo ufficiale della raccolta CardMarket."
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4190",
+        "sourceName": "Black Kyurem ex Battle Strength Deck",
+        "marketNumber": "004",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/BKB/568016/568016.jpg",
+          "comparison": "Confronto visivo CM: Magnemite; verificati illustrazione e identificativi della stampa."
+        }
       },
       {
         "cardId": "pk-cc_plasma-storm-45",
+        "idProduct": 568017,
+        "idExpansion": 4190,
+        "number": "45",
+        "catalogName": "Magneton [Knock Away]",
+        "image": "cards/pokemon/BLACK_KYUREM_EX_BATTLE_STRENGTH_DECK_JP/005_JAP.webp",
         "language": "ja",
-        "reason": "Nessuna scheda con questo nome nel catalogo ufficiale della raccolta CardMarket."
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4190",
+        "sourceName": "Black Kyurem ex Battle Strength Deck",
+        "marketNumber": "005",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/BKB/568017/568017.jpg",
+          "comparison": "Confronto visivo CM: Magneton; verificati illustrazione e identificativi della stampa."
+        }
       },
       {
         "cardId": "pk-cc_plasma-storm-47",
+        "idProduct": 568018,
+        "idExpansion": 4190,
+        "number": "47",
+        "catalogName": "Magnezone [Double Assist | Tumbling Attack]",
+        "image": "cards/pokemon/BLACK_KYUREM_EX_BATTLE_STRENGTH_DECK_JP/006_JAP.webp",
         "language": "ja",
-        "reason": "Nessuna scheda con questo nome nel catalogo ufficiale della raccolta CardMarket."
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4190",
+        "sourceName": "Black Kyurem ex Battle Strength Deck",
+        "marketNumber": "006",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/BKB/568018/568018.jpg",
+          "comparison": "Confronto visivo CM: Magnezone; verificati illustrazione e identificativi della stampa."
+        }
       },
       {
         "cardId": "pk-cc_plasma-storm-48",
+        "idProduct": 568019,
+        "idExpansion": 4190,
+        "number": "48",
+        "catalogName": "Zapdos EX [Agility | Powervolt]",
+        "image": "cards/pokemon/BLACK_KYUREM_EX_BATTLE_STRENGTH_DECK_JP/007_JAP.webp",
         "language": "ja",
-        "reason": "Nessuna scheda con questo nome nel catalogo ufficiale della raccolta CardMarket."
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4190",
+        "sourceName": "Black Kyurem ex Battle Strength Deck",
+        "marketNumber": "007",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/BKB/568019/568019.jpg",
+          "comparison": "Confronto visivo CM: Zapdos-EX; verificati illustrazione e identificativi della stampa."
+        }
       },
       {
         "cardId": "pk-cc_plasma-storm-95",
+        "idProduct": 568020,
+        "idExpansion": 4190,
+        "number": "95",
+        "catalogName": "Black Kyurem EX [Slash | Black Ballista]",
+        "image": "cards/pokemon/BLACK_KYUREM_EX_BATTLE_STRENGTH_DECK_JP/008_JAP.webp",
         "language": "ja",
-        "reason": "Nessuna scheda con questo nome nel catalogo ufficiale della raccolta CardMarket."
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4190",
+        "sourceName": "Black Kyurem ex Battle Strength Deck",
+        "marketNumber": "008",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/BKB/568020/568020.jpg",
+          "comparison": "Confronto visivo CM: Black Kyurem-EX; verificati illustrazione e identificativi della stampa."
+        }
       },
       {
         "cardId": "pk-cc_plasma-storm-115",
+        "idProduct": 568021,
+        "idExpansion": 4190,
+        "number": "115",
+        "catalogName": "Rufflet [Incessant Peck]",
+        "image": "cards/pokemon/BLACK_KYUREM_EX_BATTLE_STRENGTH_DECK_JP/009_JAP.webp",
         "language": "ja",
-        "reason": "Nessuna scheda con questo nome nel catalogo ufficiale della raccolta CardMarket."
-      },
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4190",
+        "sourceName": "Black Kyurem ex Battle Strength Deck",
+        "marketNumber": "009",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/BKB/568021/568021.jpg",
+          "comparison": "Confronto visivo CM: Rufflet; verificati illustrazione e identificativi della stampa."
+        }
+      }
+    ],
+    "unlisted": [
       {
         "cardId": "pk-cc_plasma-storm-123-v-crosshatch-holo-play-pokemon-stamp",
         "language": "en",
@@ -4484,6 +4593,11 @@
         "idExpansion": 4196,
         "name": "National Beginning Set",
         "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4196"
+      },
+      {
+        "idExpansion": 4190,
+        "name": "Black Kyurem ex Battle Strength Deck",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4190"
       }
     ]
   },
@@ -21853,7 +21967,8 @@
         4139,
         4144,
         4149,
-        4159
+        4159,
+        3984
       ]
     },
     "imageSet": "FLF",
@@ -25553,19 +25668,27 @@
           "source": "https://product-images.s3.cardmarket.com/51/FLF/371603/371603.jpg",
           "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
         }
-      }
-    ],
-    "unlisted": [
+      },
       {
         "cardId": "pk-cc_flashfire-88a",
+        "idProduct": 561990,
+        "idExpansion": 3984,
+        "number": "88a",
+        "catalogName": "Blacksmith",
+        "image": "cards/pokemon/THE_BEST_OF_XY_JP/182_JAP.webp",
         "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          561949,
-          561990
-        ]
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3984",
+        "sourceName": "the Best of XY",
+        "marketNumber": "182",
+        "sourceVerification": {
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3984",
+          "matchedBy": "curated-product",
+          "comparison": "The Best of XY 182/171: nome e posizione nella sequenza completa CM 561809-561996, verificati con https://bulbapedia.bulbagarden.net/wiki/The_Best_of_XY_(TCG)"
+        }
       }
     ],
+    "unlisted": [],
     "japaneseSources": [
       {
         "idExpansion": 4054,
@@ -25592,6 +25715,11 @@
         "idExpansion": 4159,
         "name": "XY Promos",
         "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4159"
+      },
+      {
+        "idExpansion": 3984,
+        "name": "the Best of XY",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3984"
       }
     ]
   },
@@ -25601,7 +25729,8 @@
       "en": 1584,
       "ja": [
         4049,
-        4159
+        4159,
+        3984
       ]
     },
     "imageSet": "FFI",
@@ -29458,24 +29587,63 @@
           "artDistance": 18,
           "comparison": "Combusken 13/111 con logo dei campionati statali visibile in basso a destra dell’illustrazione. Distinta dalla stampa Arena Cup."
         }
+      },
+      {
+        "cardId": "pk-cc_furious-fists-12-v-crosshatch-holo-staff-city-championships-stamp",
+        "idProduct": 449208,
+        "number": "12",
+        "catalogName": "Torchic [Quick Attack]",
+        "image": "cards/pokemon/FURIOUS_FISTS/012_CROSSHATCH_HOLO_STAFF_CITY_CHAMPIONSHIPS_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "idExpansion": 1584,
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1584",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/FFI/449208/449208.jpg",
+          "artDistance": 10,
+          "comparison": "Confronto visivo della scansione Cardmarket con la stampa locale per Staff city championships stamp. Confermati illustrazione e simbolo della variante."
+        }
+      },
+      {
+        "cardId": "pk-cc_furious-fists-55a",
+        "idProduct": 561984,
+        "idExpansion": 3984,
+        "number": "55a",
+        "catalogName": "MLucario EX [Rising Fist]",
+        "image": "cards/pokemon/THE_BEST_OF_XY_JP/176_JAP.webp",
+        "language": "ja",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3984",
+        "sourceName": "the Best of XY",
+        "marketNumber": "176",
+        "sourceVerification": {
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3984",
+          "matchedBy": "curated-product",
+          "comparison": "The Best of XY 176/171: nome e posizione nella sequenza completa CM 561809-561996, verificati con https://bulbapedia.bulbagarden.net/wiki/The_Best_of_XY_(TCG)"
+        }
+      },
+      {
+        "cardId": "pk-cc_furious-fists-60",
+        "idProduct": 552774,
+        "idExpansion": 4159,
+        "number": "60",
+        "catalogName": "Pancham [Comet Punch]",
+        "image": "cards/pokemon/XY_PROMOS_JP/015_JAP.webp",
+        "language": "ja",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4159",
+        "sourceName": "XY Promos",
+        "marketNumber": "015",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/XY-P/552774/552774.jpg",
+          "artDistance": 8,
+          "comparison": "Confronto visivo CM: Pancham; verificati illustrazione e identificativi della stampa."
+        }
       }
     ],
     "unlisted": [
       {
         "cardId": "pk-cc_furious-fists-12-v-crosshatch-holo-city-championships-stamp",
-        "language": "en",
-        "reason": "La scansione 449208 ha il timbro City Championships STAFF. Le offerte sulla stessa pagina includono anche stampe senza STAFF, quindi manca un prezzo isolato per la stampa esatta.",
-        "candidateProductIds": [
-          281676,
-          449208
-        ],
-        "checkedAt": "2026-12-13",
-        "sources": [
-          "https://www.cardmarket.com/en/Pokemon/Products/Singles/Furious-Fists/Torchic-V2-FFI12"
-        ]
-      },
-      {
-        "cardId": "pk-cc_furious-fists-12-v-crosshatch-holo-staff-city-championships-stamp",
         "language": "en",
         "reason": "La scansione 449208 ha il timbro City Championships STAFF. Le offerte sulla stessa pagina includono anche stampe senza STAFF, quindi manca un prezzo isolato per la stampa esatta.",
         "candidateProductIds": [
@@ -29506,24 +29674,6 @@
           449343,
           449348
         ]
-      },
-      {
-        "cardId": "pk-cc_furious-fists-55a",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          561871,
-          561984
-        ]
-      },
-      {
-        "cardId": "pk-cc_furious-fists-60",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          552774,
-          554013
-        ]
       }
     ],
     "japaneseSources": [
@@ -29537,6 +29687,11 @@
         "idExpansion": 4159,
         "name": "XY Promos",
         "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4159"
+      },
+      {
+        "idExpansion": 3984,
+        "name": "the Best of XY",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3984"
       }
     ]
   },
@@ -29547,7 +29702,8 @@
       "ja": [
         4044,
         4159,
-        4134
+        4134,
+        3984
       ]
     },
     "imageSet": "PHF",
@@ -33606,51 +33762,87 @@
           "source": "https://product-images.s3.cardmarket.com/51/PHF/449668/449668.jpg",
           "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
         }
-      }
-    ],
-    "unlisted": [
+      },
       {
         "cardId": "pk-cc_phantom-forces-24a",
+        "idProduct": 561982,
+        "idExpansion": 3984,
+        "number": "24a",
+        "catalogName": "MManectric EX [Turbo Bolt]",
+        "image": "cards/pokemon/THE_BEST_OF_XY_JP/174_JAP.webp",
         "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          561843,
-          561982
-        ]
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3984",
+        "sourceName": "the Best of XY",
+        "marketNumber": "174",
+        "sourceVerification": {
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3984",
+          "matchedBy": "curated-product",
+          "comparison": "The Best of XY 174/171: nome e posizione nella sequenza completa CM 561809-561996, verificati con https://bulbapedia.bulbagarden.net/wiki/The_Best_of_XY_(TCG)"
+        }
       },
       {
         "cardId": "pk-cc_phantom-forces-62",
+        "idProduct": 563943,
+        "idExpansion": 4134,
+        "number": "62",
+        "catalogName": "Dialga EX [Chrono Wind | Full Metal Impact]",
+        "image": "cards/pokemon/DIALGA_EX_AEGISLASH_EX_HYPER_METAL_CHAIN_DECK_JP/004_JAP.webp",
         "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          563943,
-          801880
-        ]
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4134",
+        "sourceName": "Dialga ex Aegislash ex Hyper Metal Chain Deck",
+        "marketNumber": "004",
+        "sourceVerification": {
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4134",
+          "matchedBy": "curated-product",
+          "comparison": "Dialga EX 004/018: carta 004 nella sequenza base CM e 019 fuori serie aggiunta separatamente. https://bulbapedia.bulbagarden.net/wiki/Hyper_Metal_Chain_Deck_(TCG)"
+        }
       },
       {
         "cardId": "pk-cc_phantom-forces-65a",
+        "idProduct": 561987,
+        "idExpansion": 3984,
+        "number": "65a",
+        "catalogName": "Aegislash EX [Mighty Shield | Slash Blast]",
+        "image": "cards/pokemon/THE_BEST_OF_XY_JP/179_JAP.webp",
         "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          561895,
-          561987
-        ]
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3984",
+        "sourceName": "the Best of XY",
+        "marketNumber": "179",
+        "sourceVerification": {
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3984",
+          "matchedBy": "curated-product",
+          "comparison": "The Best of XY 179/171: nome e posizione nella sequenza completa CM 561809-561996, verificati con https://bulbapedia.bulbagarden.net/wiki/The_Best_of_XY_(TCG)"
+        }
       },
+      {
+        "cardId": "pk-cc_phantom-forces-122",
+        "idProduct": 801880,
+        "idExpansion": 4134,
+        "number": "122",
+        "catalogName": "Dialga EX [Chrono Wind | Full Metal Impact]",
+        "image": "cards/pokemon/DIALGA_EX_AEGISLASH_EX_HYPER_METAL_CHAIN_DECK_JP/019_JAP.webp",
+        "language": "ja",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4134",
+        "sourceName": "Dialga ex Aegislash ex Hyper Metal Chain Deck",
+        "marketNumber": "019",
+        "sourceVerification": {
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4134",
+          "matchedBy": "curated-product",
+          "comparison": "Dialga EX 019/018: carta 004 nella sequenza base CM e 019 fuori serie aggiunta separatamente. https://bulbapedia.bulbagarden.net/wiki/Hyper_Metal_Chain_Deck_(TCG)"
+        }
+      }
+    ],
+    "unlisted": [
       {
         "cardId": "pk-cc_phantom-forces-95-v-sheen-holo-gamestop-stamp",
         "language": "en",
         "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
         "candidateProductIds": [
           281902
-        ]
-      },
-      {
-        "cardId": "pk-cc_phantom-forces-122",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          563943,
-          801880
         ]
       }
     ],
@@ -33670,6 +33862,11 @@
         "idExpansion": 4134,
         "name": "Dialga ex Aegislash ex Hyper Metal Chain Deck",
         "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4134"
+      },
+      {
+        "idExpansion": 3984,
+        "name": "the Best of XY",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3984"
       }
     ]
   },
@@ -39147,7 +39344,8 @@
       "ja": [
         4029,
         4119,
-        4159
+        4159,
+        3984
       ]
     },
     "imageSet": "ROS",
@@ -42805,19 +43003,27 @@
           "source": "https://product-images.s3.cardmarket.com/51/XY-P/553039/553039.jpg",
           "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
         }
-      }
-    ],
-    "unlisted": [
+      },
       {
         "cardId": "pk-cc_roaring-skies-77a",
+        "idProduct": 561996,
+        "idExpansion": 3984,
+        "number": "77a",
+        "catalogName": "Shaymin EX [Set Up | Sky Return]",
+        "image": "cards/pokemon/THE_BEST_OF_XY_JP/188_JAP.webp",
         "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          561914,
-          561996
-        ]
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3984",
+        "sourceName": "the Best of XY",
+        "marketNumber": "188",
+        "sourceVerification": {
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3984",
+          "matchedBy": "curated-product",
+          "comparison": "The Best of XY 188/171: nome e posizione nella sequenza completa CM 561809-561996, verificati con https://bulbapedia.bulbagarden.net/wiki/The_Best_of_XY_(TCG)"
+        }
       }
     ],
+    "unlisted": [],
     "japaneseSources": [
       {
         "idExpansion": 4029,
@@ -42834,6 +43040,11 @@
         "idExpansion": 4159,
         "name": "XY Promos",
         "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4159"
+      },
+      {
+        "idExpansion": 3984,
+        "name": "the Best of XY",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3984"
       }
     ]
   },
@@ -42844,7 +43055,8 @@
       "ja": [
         4024,
         4054,
-        4159
+        4159,
+        3984
       ]
     },
     "imageSet": "AOR",
@@ -46206,6 +46418,24 @@
           "source": "https://product-images.s3.cardmarket.com/51/AOR/448198/448198.jpg",
           "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
         }
+      },
+      {
+        "cardId": "pk-cc_ancient-origins-75a",
+        "idProduct": 561989,
+        "idExpansion": 3984,
+        "number": "75a",
+        "catalogName": "Hex Maniac",
+        "image": "cards/pokemon/THE_BEST_OF_XY_JP/181_JAP.webp",
+        "language": "ja",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3984",
+        "sourceName": "the Best of XY",
+        "marketNumber": "181",
+        "sourceVerification": {
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3984",
+          "matchedBy": "curated-product",
+          "comparison": "The Best of XY 181/171: nome e posizione nella sequenza completa CM 561809-561996, verificati con https://bulbapedia.bulbagarden.net/wiki/The_Best_of_XY_(TCG)"
+        }
       }
     ],
     "unlisted": [
@@ -46217,15 +46447,6 @@
           450563,
           284250,
           448198
-        ]
-      },
-      {
-        "cardId": "pk-cc_ancient-origins-75a",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          561948,
-          561989
         ]
       }
     ],
@@ -46246,6 +46467,11 @@
         "idExpansion": 4159,
         "name": "XY Promos",
         "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4159"
+      },
+      {
+        "idExpansion": 3984,
+        "name": "the Best of XY",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3984"
       }
     ]
   },
@@ -51799,7 +52025,8 @@
         4238,
         4099,
         4159,
-        4252
+        4252,
+        3984
       ]
     },
     "imageSet": "BKP",
@@ -55929,18 +56156,27 @@
           "source": "https://product-images.s3.cardmarket.com/51/BKP/449603/449603.jpg",
           "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
         }
+      },
+      {
+        "cardId": "pk-cc_breakpoint-98b",
+        "idProduct": 561992,
+        "idExpansion": 3984,
+        "number": "98b",
+        "catalogName": "Delinquent",
+        "image": "cards/pokemon/THE_BEST_OF_XY_JP/184_JAP.webp",
+        "language": "ja",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3984",
+        "sourceName": "the Best of XY",
+        "marketNumber": "184",
+        "sourceVerification": {
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3984",
+          "matchedBy": "curated-product",
+          "comparison": "The Best of XY 184/171: nome e posizione nella sequenza completa CM 561809-561996, verificati con https://bulbapedia.bulbagarden.net/wiki/The_Best_of_XY_(TCG)"
+        }
       }
     ],
     "unlisted": [
-      {
-        "cardId": "pk-cc_breakpoint-98b",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          561953,
-          561992
-        ]
-      },
       {
         "cardId": "pk-cc_breakpoint-100",
         "language": "ja",
@@ -56004,6 +56240,11 @@
         "idExpansion": 4252,
         "name": "Ultra Sun & Ultra Moon Deck Build Boxes",
         "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4252"
+      },
+      {
+        "idExpansion": 3984,
+        "name": "the Best of XY",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3984"
       }
     ]
   },
@@ -56015,7 +56256,8 @@
         4004,
         4079,
         4084,
-        4159
+        4159,
+        3984
       ]
     },
     "imageSet": "FCO",
@@ -60222,6 +60464,78 @@
           "source": "https://product-images.s3.cardmarket.com/51/FCO/371655/371655.jpg",
           "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
         }
+      },
+      {
+        "cardId": "pk-cc_fates-collide-43a",
+        "idProduct": 561983,
+        "idExpansion": 3984,
+        "number": "43a",
+        "catalogName": "Regirock EX [Regi Power | Bedrock Press]",
+        "image": "cards/pokemon/THE_BEST_OF_XY_JP/175_JAP.webp",
+        "language": "ja",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3984",
+        "sourceName": "the Best of XY",
+        "marketNumber": "175",
+        "sourceVerification": {
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3984",
+          "matchedBy": "curated-product",
+          "comparison": "The Best of XY 175/171: nome e posizione nella sequenza completa CM 561809-561996, verificati con https://bulbapedia.bulbagarden.net/wiki/The_Best_of_XY_(TCG)"
+        }
+      },
+      {
+        "cardId": "pk-cc_fates-collide-54a",
+        "idProduct": 561985,
+        "idExpansion": 3984,
+        "number": "54a",
+        "catalogName": "Zygarde EX [Land's Pulse | Cell Storm | Land's Wrath]",
+        "image": "cards/pokemon/THE_BEST_OF_XY_JP/177_JAP.webp",
+        "language": "ja",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3984",
+        "sourceName": "the Best of XY",
+        "marketNumber": "177",
+        "sourceVerification": {
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3984",
+          "matchedBy": "curated-product",
+          "comparison": "The Best of XY 177/171: nome e posizione nella sequenza completa CM 561809-561996, verificati con https://bulbapedia.bulbagarden.net/wiki/The_Best_of_XY_(TCG)"
+        }
+      },
+      {
+        "cardId": "pk-cc_fates-collide-105a",
+        "idProduct": 561988,
+        "idExpansion": 3984,
+        "number": "105a",
+        "catalogName": "N",
+        "image": "cards/pokemon/THE_BEST_OF_XY_JP/180_JAP.webp",
+        "language": "ja",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3984",
+        "sourceName": "the Best of XY",
+        "marketNumber": "180",
+        "sourceVerification": {
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3984",
+          "matchedBy": "curated-product",
+          "comparison": "The Best of XY 180/171: nome e posizione nella sequenza completa CM 561809-561996, verificati con https://bulbapedia.bulbagarden.net/wiki/The_Best_of_XY_(TCG)"
+        }
+      },
+      {
+        "cardId": "pk-cc_fates-collide-111a",
+        "idProduct": 561993,
+        "idExpansion": 3984,
+        "number": "111a",
+        "catalogName": "Shauna",
+        "image": "cards/pokemon/THE_BEST_OF_XY_JP/185_JAP.webp",
+        "language": "ja",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3984",
+        "sourceName": "the Best of XY",
+        "marketNumber": "185",
+        "sourceVerification": {
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3984",
+          "matchedBy": "curated-product",
+          "comparison": "The Best of XY 185/171: nome e posizione nella sequenza completa CM 561809-561996, verificati con https://bulbapedia.bulbagarden.net/wiki/The_Best_of_XY_(TCG)"
+        }
       }
     ],
     "unlisted": [
@@ -60232,42 +60546,6 @@
         "candidateProductIds": [
           289836,
           289837
-        ]
-      },
-      {
-        "cardId": "pk-cc_fates-collide-43a",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          561869,
-          561983
-        ]
-      },
-      {
-        "cardId": "pk-cc_fates-collide-54a",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          561877,
-          561985
-        ]
-      },
-      {
-        "cardId": "pk-cc_fates-collide-105a",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          561947,
-          561988
-        ]
-      },
-      {
-        "cardId": "pk-cc_fates-collide-111a",
-        "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          561954,
-          561993
         ]
       }
     ],
@@ -60292,6 +60570,11 @@
         "idExpansion": 4159,
         "name": "XY Promos",
         "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4159"
+      },
+      {
+        "idExpansion": 3984,
+        "name": "the Best of XY",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3984"
       }
     ]
   },
@@ -64255,24 +64538,27 @@
           "source": "https://product-images.s3.cardmarket.com/51/STS/451708/451708.jpg",
           "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
         }
+      },
+      {
+        "cardId": "pk-cc_steam-siege-103-v-reverse-holo-staff-league-cup-stamp",
+        "idProduct": 449193,
+        "number": "103",
+        "catalogName": "Ninja Boy",
+        "image": "cards/pokemon/STEAM_SIEGE/103_REVERSE_HOLO_STAFF_LEAGUE_CUP_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "idExpansion": 1716,
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1716",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/STS/449193/449193.jpg",
+          "artDistance": 12,
+          "comparison": "Confronto visivo della scansione Cardmarket con la stampa locale per Staff League Cup stamp. Confermati illustrazione e simbolo della variante."
+        }
       }
     ],
     "unlisted": [
       {
         "cardId": "pk-cc_steam-siege-103-v-reverse-holo-league-cup-stamp",
-        "language": "en",
-        "reason": "La scansione 449193 mostra il timbro League Cup STAFF. Il listino non distingue in modo verificabile STAFF dalla stampa League Cup senza STAFF.",
-        "candidateProductIds": [
-          291481,
-          449193
-        ],
-        "checkedAt": "2026-12-13",
-        "sources": [
-          "https://www.cardmarket.com/en/Pokemon/Products/Singles/Steam-Siege/Ninja-Boy-V2-STS103"
-        ]
-      },
-      {
-        "cardId": "pk-cc_steam-siege-103-v-reverse-holo-staff-league-cup-stamp",
         "language": "en",
         "reason": "La scansione 449193 mostra il timbro League Cup STAFF. Il listino non distingue in modo verificabile STAFF dalla stampa League Cup senza STAFF.",
         "candidateProductIds": [
@@ -68120,7 +68406,10 @@
   "cc_sun-moon": {
     "referenceName": "Sun & Moon",
     "editions": {
-      "en": 1745,
+      "en": [
+        1745,
+        6697
+      ],
       "ja": [
         3971,
         3966,
@@ -73862,6 +74151,141 @@
           "source": "https://product-images.s3.cardmarket.com/51/SUM/295352/295352.jpg",
           "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
         }
+      },
+      {
+        "cardId": "pk-cc_sun-moon-164",
+        "idProduct": 295672,
+        "idExpansion": 6697,
+        "number": "",
+        "catalogName": "Grass Energy",
+        "image": "cards/pokemon/SUN_MOON/164.webp",
+        "language": "en",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6697",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/UEN/295672/295672.jpg",
+          "comparison": "Energia base senza numero: tipo, simbolo e sfondo della scansione CM Unnumbered Energies corrispondono alla grafica locale 2017."
+        }
+      },
+      {
+        "cardId": "pk-cc_sun-moon-165",
+        "idProduct": 295671,
+        "idExpansion": 6697,
+        "number": "",
+        "catalogName": "Fire Energy",
+        "image": "cards/pokemon/SUN_MOON/165.webp",
+        "language": "en",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6697",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/UEN/295671/295671.jpg",
+          "comparison": "Energia base senza numero: tipo, simbolo e sfondo della scansione CM Unnumbered Energies corrispondono alla grafica locale 2017."
+        }
+      },
+      {
+        "cardId": "pk-cc_sun-moon-166",
+        "idProduct": 295676,
+        "idExpansion": 6697,
+        "number": "",
+        "catalogName": "Water Energy",
+        "image": "cards/pokemon/SUN_MOON/166.webp",
+        "language": "en",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6697",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/UEN/295676/295676.jpg",
+          "comparison": "Energia base senza numero: tipo, simbolo e sfondo della scansione CM Unnumbered Energies corrispondono alla grafica locale 2017."
+        }
+      },
+      {
+        "cardId": "pk-cc_sun-moon-167",
+        "idProduct": 295673,
+        "idExpansion": 6697,
+        "number": "",
+        "catalogName": "Lightning Energy",
+        "image": "cards/pokemon/SUN_MOON/167.webp",
+        "language": "en",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6697",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/UEN/295673/295673.jpg",
+          "comparison": "Energia base senza numero: tipo, simbolo e sfondo della scansione CM Unnumbered Energies corrispondono alla grafica locale 2017."
+        }
+      },
+      {
+        "cardId": "pk-cc_sun-moon-168",
+        "idProduct": 295675,
+        "idExpansion": 6697,
+        "number": "",
+        "catalogName": "Psychic Energy",
+        "image": "cards/pokemon/SUN_MOON/168.webp",
+        "language": "en",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6697",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/UEN/295675/295675.jpg",
+          "comparison": "Energia base senza numero: tipo, simbolo e sfondo della scansione CM Unnumbered Energies corrispondono alla grafica locale 2017."
+        }
+      },
+      {
+        "cardId": "pk-cc_sun-moon-169",
+        "idProduct": 295670,
+        "idExpansion": 6697,
+        "number": "",
+        "catalogName": "Fighting Energy",
+        "image": "cards/pokemon/SUN_MOON/169.webp",
+        "language": "en",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6697",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/UEN/295670/295670.jpg",
+          "comparison": "Energia base senza numero: tipo, simbolo e sfondo della scansione CM Unnumbered Energies corrispondono alla grafica locale 2017."
+        }
+      },
+      {
+        "cardId": "pk-cc_sun-moon-170",
+        "idProduct": 295668,
+        "idExpansion": 6697,
+        "number": "",
+        "catalogName": "Darkness Energy",
+        "image": "cards/pokemon/SUN_MOON/170.webp",
+        "language": "en",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6697",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/UEN/295668/295668.jpg",
+          "comparison": "Energia base senza numero: tipo, simbolo e sfondo della scansione CM Unnumbered Energies corrispondono alla grafica locale 2017."
+        }
+      },
+      {
+        "cardId": "pk-cc_sun-moon-171",
+        "idProduct": 295674,
+        "idExpansion": 6697,
+        "number": "",
+        "catalogName": "Metal Energy",
+        "image": "cards/pokemon/SUN_MOON/171.webp",
+        "language": "en",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6697",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/UEN/295674/295674.jpg",
+          "comparison": "Energia base senza numero: tipo, simbolo e sfondo della scansione CM Unnumbered Energies corrispondono alla grafica locale 2017."
+        }
+      },
+      {
+        "cardId": "pk-cc_sun-moon-172",
+        "idProduct": 295669,
+        "idExpansion": 6697,
+        "number": "",
+        "catalogName": "Fairy Energy",
+        "image": "cards/pokemon/SUN_MOON/172.webp",
+        "language": "en",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6697",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/UEN/295669/295669.jpg",
+          "comparison": "Energia base senza numero: tipo, simbolo e sfondo della scansione CM Unnumbered Energies corrispondono alla grafica locale 2017."
+        }
       }
     ],
     "unlisted": [
@@ -73933,64 +74357,6 @@
         "candidateProductIds": [
           448193
         ]
-      },
-      {
-        "cardId": "pk-cc_sun-moon-164",
-        "language": "en",
-        "reason": "Energia base locale senza numero: i prodotti trovati in questa espansione CM mostrano ristampe World Championships o finiture diverse. Verificare la raccolta delle energie 2017, senza assegnare quotazioni delle ristampe.",
-        "candidateProductIds": []
-      },
-      {
-        "cardId": "pk-cc_sun-moon-165",
-        "language": "en",
-        "reason": "Energia base locale senza numero: i prodotti trovati in questa espansione CM mostrano ristampe World Championships o finiture diverse. Verificare la raccolta delle energie 2017, senza assegnare quotazioni delle ristampe.",
-        "candidateProductIds": []
-      },
-      {
-        "cardId": "pk-cc_sun-moon-166",
-        "language": "en",
-        "reason": "Energia base locale senza numero: i prodotti trovati in questa espansione CM mostrano ristampe World Championships o finiture diverse. Verificare la raccolta delle energie 2017, senza assegnare quotazioni delle ristampe.",
-        "candidateProductIds": []
-      },
-      {
-        "cardId": "pk-cc_sun-moon-167",
-        "language": "en",
-        "reason": "Energia base locale senza numero: i prodotti trovati in questa espansione CM mostrano ristampe World Championships o finiture diverse. Verificare la raccolta delle energie 2017, senza assegnare quotazioni delle ristampe.",
-        "candidateProductIds": []
-      },
-      {
-        "cardId": "pk-cc_sun-moon-168",
-        "language": "en",
-        "reason": "Energia base locale senza numero: i prodotti trovati in questa espansione CM mostrano ristampe World Championships o finiture diverse. Verificare la raccolta delle energie 2017, senza assegnare quotazioni delle ristampe.",
-        "candidateProductIds": [
-          295475
-        ]
-      },
-      {
-        "cardId": "pk-cc_sun-moon-169",
-        "language": "en",
-        "reason": "Energia base locale senza numero: i prodotti trovati in questa espansione CM mostrano ristampe World Championships o finiture diverse. Verificare la raccolta delle energie 2017, senza assegnare quotazioni delle ristampe.",
-        "candidateProductIds": []
-      },
-      {
-        "cardId": "pk-cc_sun-moon-170",
-        "language": "en",
-        "reason": "Energia base locale senza numero: i prodotti trovati in questa espansione CM mostrano ristampe World Championships o finiture diverse. Verificare la raccolta delle energie 2017, senza assegnare quotazioni delle ristampe.",
-        "candidateProductIds": []
-      },
-      {
-        "cardId": "pk-cc_sun-moon-171",
-        "language": "en",
-        "reason": "Energia base locale senza numero: i prodotti trovati in questa espansione CM mostrano ristampe World Championships o finiture diverse. Verificare la raccolta delle energie 2017, senza assegnare quotazioni delle ristampe.",
-        "candidateProductIds": [
-          295476
-        ]
-      },
-      {
-        "cardId": "pk-cc_sun-moon-172",
-        "language": "en",
-        "reason": "Energia base locale senza numero: i prodotti trovati in questa espansione CM mostrano ristampe World Championships o finiture diverse. Verificare la raccolta delle energie 2017, senza assegnare quotazioni delle ristampe.",
-        "candidateProductIds": []
       }
     ],
     "japaneseSources": [
@@ -90610,6 +90976,22 @@
           "source": "https://product-images.s3.cardmarket.com/51/CIN/371625/371625.jpg",
           "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
         }
+      },
+      {
+        "cardId": "pk-cc_crimson-invasion-91-v-reverse-holo-staff-league-cup-stamp",
+        "idProduct": 371657,
+        "number": "91",
+        "catalogName": "Counter Catcher",
+        "image": "cards/pokemon/CRIMSON_INVASION/091_REVERSE_HOLO_STAFF_LEAGUE_CUP_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "idExpansion": 1843,
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1843",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/CIN/371657/371657.jpg",
+          "artDistance": 8,
+          "comparison": "Confronto visivo della scansione Cardmarket con la stampa locale per Staff League Cup stamp. Confermati illustrazione e simbolo della variante."
+        }
       }
     ],
     "unlisted": [
@@ -90623,17 +91005,6 @@
         "checkedAt": "2026-12-11",
         "sources": [
           "https://product-images.s3.cardmarket.com/51/CIN/708073/708073.jpg"
-        ]
-      },
-      {
-        "cardId": "pk-cc_crimson-invasion-91-v-reverse-holo-staff-league-cup-stamp",
-        "language": "en",
-        "reason": "Numero, finitura o timbro locale non ancora confermati per un prodotto inglese di questa edizione CM; non utilizzare il prezzo della stampa ordinaria o di una ristampa World Championships.",
-        "candidateProductIds": [
-          886342,
-          371657,
-          311938,
-          311967
         ]
       },
       {

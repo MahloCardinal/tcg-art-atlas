@@ -42,7 +42,7 @@
   <div class="app-loading" role="status" aria-live="polite"><img src="./logos/tcg_art_atlas_logo.webp?v=1abe6b89" alt="TCG Art Atlas" width="150" height="85" fetchpriority="high"/><span>Caricamento</span></div>
   <a class="skip-link" href="#home-page">Vai al contenuto</a>
   <header class="app-header directory-header"><div class="app-header-inner">
-    <h1><a id="home-link" href="#home" aria-label="TCG Art Atlas — Homepage"><img class="site-logo" src="./logos/tcg_art_atlas_logo.webp?v=1abe6b89" alt="TCG Art Atlas" width="92" height="52" /><span class="mobile-wordmark" aria-hidden="true">TCG ART ATLAS</span><img class="mobile-brand-symbol" src="./favicon.svg" alt="" width="26" height="26"/></a></h1>
+    <h1><a id="home-link" href="#home" aria-label="TCG Art Atlas — Homepage"><img class="site-logo" src="./logos/tcg_art_atlas_logo.webp?v=1abe6b89" alt="TCG Art Atlas" width="92" height="52" /><img class="mobile-brand-symbol" src="./favicon.svg" alt="" width="26" height="26"/></a><span class="mobile-wordmark" aria-hidden="true">TCG ART ATLAS</span></h1>
     <details class="game-picker" id="game-picker"><summary aria-label="Scegli gioco"><span class="game-logo"><img id="current-game-logo" alt="" width="112" height="40"/></span><span class="picker-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m7 9 5 5 5-5"/></svg></span><span class="dock-label">Gioco</span></summary><div class="game-options" role="group" aria-label="Gioco"><button data-game="pokemon" aria-pressed="false"><img src="./logos/pokemon/pokemon_logo.webp" alt="Pokémon Trading Card Game" width="112" height="40"/></button><button data-game="onepiece" aria-pressed="false"><img src="./logos/onepiece/onepiece_logo.webp" alt="One Piece Card Game" width="112" height="40"/></button></div></details>
     <nav class="view-tabs" aria-label="Sezioni">
         <button data-view="expansions"><span data-icon="layers"></span><span class="tab-label"><span>Espansioni</span><span class="tab-label-reserve" aria-hidden="true">Espansioni</span></span></button>
@@ -78,6 +78,11 @@
         <a href="#catalogo/onepiece" class="home-game" data-home-game="onepiece"><img src="./logos/onepiece/onepiece_logo.webp" alt="One Piece" width="132" height="48"/><span>Esplora il catalogo <span aria-hidden="true">↗</span></span></a>
       </nav>
     </div>
+    <aside id="storage-notice" hidden>
+      <img src="./cookie.webp" alt="" width="40" height="40"/>
+      <span>I biscotti ci piace soprattutto cucinarli, qua vengono usati solo gli strumenti tecnici per le funzionalità utente</span>
+      <button type="button" aria-label="Chiudi avviso">×</button>
+    </aside>
   </main>
   <div class="layout show-expansions"><div id="route-loading" role="status" hidden><img src="./logos/tcg_art_atlas_logo.webp?v=1abe6b89" alt="" width="118" height="67"/><span>Caricamento</span></div>
     <section id="filters" hidden class="filters" aria-label="Filtri catalogo"><div class="mobile-filter-heading"><strong>Filtri</strong><button id="mobile-filter-close" class="icon-button" aria-label="Chiudi filtri"><span data-icon="close"></span></button></div>
@@ -162,7 +167,7 @@
     <form><div class="dialog-actions"><button type="button" class="secondary-button" data-close="delete-account-dialog">Annulla</button><button type="submit" class="secondary-button filter-reset">Elimina account</button></div></form>
   </dialog>
   <dialog id="scan-dialog" class="list-dialog" aria-labelledby="scan-title">
-    <div class="dialog-heading"><h2 id="scan-title"><span>Scansiona una carta</span> <span id="scan-game" data-no-i18n></span></h2><button class="icon-button" data-close="scan-dialog" aria-label="Chiudi"><span data-icon="close"></span></button></div>
+    <div class="dialog-heading"><h2 id="scan-title" data-no-i18n><span id="scan-game"></span></h2><button class="icon-button" data-close="scan-dialog" aria-label="Chiudi"><span data-icon="close"></span></button></div>
     <p class="secondary-text">Fotografa la carta da vicino, includendo il codice. La foto viene elaborata sul dispositivo.</p>
     <div class="scan-sources">
       <label class="primary-button import-button scan-camera-button"><span data-icon="scan"></span>Scatta foto<input type="file" id="scan-camera" accept="image/*" capture="environment" aria-label="Scatta foto"/></label>

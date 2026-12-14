@@ -709,10 +709,19 @@ export function marketCode(product,market){
   return correction.code;
 }
 const views=card=>card.imageVersions?.length?card.imageVersions:[{image:card.image,language:card.imageLanguage}];
+// Product scans use distinct Cardmarket directories for each regional edition.
+const scanEditions={
+  5267:['en','PB-XX'],6625:['ja','PB-JP'],
+  5303:['en','UP'],5510:['ja','UP-JP'],5230:['en','P'],5511:['ja','P-JP'],
+  5805:['en','PRB01'],5804:['ja','PRB01-JP'],6242:['en','PRB02'],6233:['ja','PRB02-JP']
+};
 export function marketEdition(market,language,idProduct,cardId){
   const external=market.externalProducts?.[idProduct];
   if(!external)return market.editions[language];
-  if(!Number.isInteger(external.idExpansion)||external.idExpansion<=0||!external.cardIds?.includes(cardId)||!external.languages?.includes(language)||!external.reason?.trim()||!/^https:\/\/www\.cardmarket\.com\/[a-z]+\/OnePiece\/Products\/Singles\//.test(external.source||''))throw Error('Provenienza CM esterna non confermata: '+idProduct+':'+cardId+':'+language);
+  const [region,folder]=scanEditions[external.idExpansion]||[];
+  const scan=region===language && external.source===`https://product-images.s3.cardmarket.com/1621/${folder}/${idProduct}/${idProduct}.jpg`;
+  const detail=/^https:\/\/www\.cardmarket\.com\/[a-z]+\/OnePiece\/Products\/Singles\//.test(external.source||'');
+  if(!Number.isInteger(external.idExpansion)||external.idExpansion<=0||!external.cardIds?.includes(cardId)||!external.languages?.includes(language)||!external.reason?.trim()||!(detail||scan))throw Error('Provenienza CM esterna non confermata: '+idProduct+':'+cardId+':'+language);
   return external.idExpansion;
 }
 export function marketSearches(card,market,language){

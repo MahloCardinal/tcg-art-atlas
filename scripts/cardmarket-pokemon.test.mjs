@@ -403,5 +403,12 @@ test('Vending, numeri Intro Pack e full art giapponesi conservano la stampa veri
   assert.equal(lookup('pk-cc_unbroken-bonds-219').idProduct,558252);
   assert.equal(lookup('pk-cc_sv-black-star-promos-019','en').idProduct,715467);
   assert.equal(lookup('pk-cc_sv-black-star-promos-019','en').imageVerification.marketRarity,'Promo');
-  assert.ok(!lookup('pk-cc_sun-moon-171','en'),'L’energia senza numero e bordo dorato non usa la Secret Rare');
+  const metal=lookup('pk-cc_sun-moon-171','en');
+  assert.equal(metal.number,'');
+  assert.equal(metal.idExpansion,6697);
+  assert.equal(metal.idProduct,295674,'Metal Energy usa la stampa base senza numero del 2017');
+  assert.equal(lookup('pk-cc_team-up-grass-energy-2019-unnumbered','en').idProduct,370180);
+  assert.equal(lookup('pk-cc_brilliant-stars-grass-energy-2022-unnumbered','en').idProduct,609088);
+  assert.equal(lookup('pk-cc_plasma-storm-95').idProduct,568020);
+  assert.equal(lookup('pk-cc_plasma-storm-95').idExpansion,4190);
 });

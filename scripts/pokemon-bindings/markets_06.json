@@ -13950,15 +13950,32 @@
           "comparison": "Confronto visivo della scansione CardMarket con la carta locale: illustrazione, impaginazione, numero o timbro della stampa, 2026-12-11."
         },
         "sameScanAs": "cc_chilling-reign:pk-cc_chilling-reign-165:ja"
-      }
-    ],
-    "unlisted": [
+      },
       {
         "cardId": "pk-jp_jet-black-spirit-063",
+        "idProduct": 560851,
+        "idExpansion": 4172,
+        "number": "63",
+        "catalogName": "Rapid Strike Scroll of the Skies",
+        "image": "cards/pokemon/JET_BLACK_SPIRIT_JP/063_JAP.webp",
         "language": "ja",
-        "reason": "Nessuna scheda con questo nome nel catalogo ufficiale della raccolta CardMarket."
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4172",
+        "sourceName": "Jet Black Spirit",
+        "marketNumber": "063",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s6k/560851/560851.jpg",
+          "comparison": "Confronto visivo CM: Rapid Strike Scroll of Skies; verificati illustrazione e identificativi della stampa."
+        },
+        "nameAlias": {
+          "localNumber": "63",
+          "localName": "Rapid Strike Scroll of Skies",
+          "marketName": "Rapid Strike Scroll of the Skies",
+          "reason": "Confronto visivo CM: Rapid Strike Scroll of Skies; verificati illustrazione e identificativi della stampa."
+        }
       }
     ],
+    "unlisted": [],
     "japaneseSources": [
       {
         "idExpansion": 4172,
@@ -33357,29 +33374,45 @@
           "artDistance": 12,
           "comparison": "Confronto visivo degli originali CM e locali: stessa illustrazione, numero giapponese stampato e rarità/finitura SR, HR, AR, SAR o promo. Distinte le altre illustrazioni e numerazioni omonime; non usati i soli punteggi per le reverse holo o le energie con finitura diversa."
         }
-      }
-    ],
-    "unlisted": [
+      },
       {
         "cardId": "pk-jp_shield-069",
+        "idProduct": 467464,
+        "idExpansion": 3294,
+        "number": "69",
+        "catalogName": "Morpeko VMAX [Max Discharge]",
+        "image": "cards/pokemon/SHIELD_JP/069_JAP.webp",
         "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          467464,
-          467469
-        ]
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3294",
+        "sourceName": "Shield",
+        "marketNumber": "069",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s1H/467464/467464.jpg",
+          "comparison": "Confronto visivo CM: Morpeko VMAX; verificati illustrazione e identificativi della stampa."
+        },
+        "sameScanAs": "cc_sword-shield:pk-cc_sword-shield-204:ja"
       },
       {
         "cardId": "pk-jp_shield-072",
+        "idProduct": 467739,
+        "idExpansion": 3294,
+        "number": "72",
+        "catalogName": "Marnie",
+        "image": "cards/pokemon/SHIELD_JP/072_JAP.webp",
         "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          467739,
-          467744,
-          467749
-        ]
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3294",
+        "sourceName": "Shield",
+        "marketNumber": "072",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s1H/467739/467739.jpg",
+          "comparison": "Confronto visivo CM: Marnie; verificati illustrazione e identificativi della stampa."
+        },
+        "sameScanAs": "cc_sword-shield:pk-cc_sword-shield-208:ja"
       }
     ],
+    "unlisted": [],
     "japaneseSources": [
       {
         "idExpansion": 3294,
@@ -54140,29 +54173,45 @@
           "artDistance": 22,
           "comparison": "Confronto visivo degli originali CM e locali: stessa illustrazione, numero giapponese stampato e rarità/finitura SR, HR, AR, SAR o promo. Distinte le altre illustrazioni e numerazioni omonime; non usati i soli punteggi per le reverse holo o le energie con finitura diversa."
         }
-      }
-    ],
-    "unlisted": [
+      },
       {
         "cardId": "pk-jp_vmax-rising-080",
+        "idProduct": 466584,
+        "idExpansion": 3284,
+        "number": "80",
+        "catalogName": "Cinderace VMAX [Counter | Max Pyro Ball]",
+        "image": "cards/pokemon/VMAX_RISING_JP/080_JAP.webp",
         "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          466584,
-          466589
-        ]
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3284",
+        "sourceName": "VMAX Rising",
+        "marketNumber": "080",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s1a/466584/466584.jpg",
+          "comparison": "Confronto visivo CM: Cinderace VMAX; verificati illustrazione e identificativi della stampa."
+        },
+        "sameScanAs": "cc_rebel-clash:pk-cc_rebel-clash-194:ja"
       },
       {
         "cardId": "pk-jp_vmax-rising-082",
+        "idProduct": 560589,
+        "idExpansion": 3284,
+        "number": "82",
+        "catalogName": "Sonia",
+        "image": "cards/pokemon/VMAX_RISING_JP/082_JAP.webp",
         "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          466864,
-          466869,
-          560589
-        ]
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3284",
+        "sourceName": "VMAX Rising",
+        "marketNumber": "082",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/s1a/560589/560589.jpg",
+          "comparison": "Confronto visivo CM: Sonia; verificati illustrazione e identificativi della stampa."
+        },
+        "sameScanAs": "cc_rebel-clash:pk-cc_rebel-clash-203:ja"
       }
     ],
+    "unlisted": [],
     "japaneseSources": [
       {
         "idExpansion": 3284,
@@ -120521,95 +120570,159 @@
           "artDistance": 14,
           "comparison": "Scansione originale CM riscontrata nella provenienza giapponese: illustrazione e stampa; escluse le alternative con altra immagine e le finiture non confermate."
         }
-      }
-    ],
-    "unlisted": [
+      },
+      {
+        "cardId": "pk-cc_stellar-crown-111-v-cosmos-holo-stellar-crown-stamp",
+        "idProduct": 786551,
+        "number": "111",
+        "catalogName": "Raging Bolt [Thunderburst Storm | Dragon Headbutt]",
+        "image": "cards/pokemon/STELLAR_CROWN/111_COSMOS_HOLO_STELLAR_CROWN_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "idExpansion": 5802,
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5802",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SCR/786551/786551.jpg",
+          "artDistance": 6,
+          "comparison": "Confronto visivo della scansione Cardmarket con la stampa locale per Stellar Crown stamp. Confermati illustrazione e simbolo della variante."
+        }
+      },
       {
         "cardId": "pk-cc_stellar-crown-001-v-holo-stellar-crown-stamp",
+        "idProduct": 841261,
+        "number": "1",
+        "catalogName": "Venusaur ex [Tranquil Flower | Dangerous Toxwhip]",
+        "image": "cards/pokemon/STELLAR_CROWN/001_HOLO_STELLAR_CROWN_STAMP.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Timbro, finitura, numerazione o formato non ancora confermati sulle scansioni originali CM.",
-        "candidateProductIds": [
-          785852,
-          841261,
-          841262
-        ]
+        "idExpansion": 5802,
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5802",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SCR/841261/841261.jpg",
+          "artDistance": 10,
+          "comparison": "Confronto visivo della scansione Cardmarket con la stampa locale per Stellar Crown stamp. Confermati illustrazione e simbolo della variante."
+        }
+      },
+      {
+        "cardId": "pk-cc_stellar-crown-102-v-cosmos-holo-stellar-crown-stamp",
+        "idProduct": 841265,
+        "number": "102",
+        "catalogName": "Meltan [Stampede | Beam]",
+        "image": "cards/pokemon/STELLAR_CROWN/102_COSMOS_HOLO_STELLAR_CROWN_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "idExpansion": 5802,
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5802",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SCR/841265/841265.jpg",
+          "artDistance": 8,
+          "comparison": "Confronto visivo della scansione Cardmarket con la stampa locale per Stellar Crown stamp. Confermati illustrazione e simbolo della variante."
+        }
+      },
+      {
+        "cardId": "pk-cc_stellar-crown-107-v-cosmos-holo-gamestop-stamp",
+        "idProduct": 786544,
+        "number": "107",
+        "catalogName": "Archaludon [Metal Bridge | Iron Blaster]",
+        "image": "cards/pokemon/STELLAR_CROWN/107_COSMOS_HOLO_GAMESTOP_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "idExpansion": 5802,
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5802",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SCR/786544/786544.jpg",
+          "artDistance": 8,
+          "comparison": "Confronto visivo della scansione Cardmarket con la stampa locale per GameStop stamp. Confermati illustrazione e simbolo della variante."
+        }
+      },
+      {
+        "cardId": "pk-cc_stellar-crown-041-v-holo-stellar-crown-stamp",
+        "idProduct": 841269,
+        "number": "41",
+        "catalogName": "Greninja ex [Shifting Shuriken]",
+        "image": "cards/pokemon/STELLAR_CROWN/041_HOLO_STELLAR_CROWN_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "idExpansion": 5802,
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5802",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SCR/841269/841269.jpg",
+          "artDistance": 10,
+          "comparison": "Confronto visivo della scansione Cardmarket con la stampa locale per Stellar Crown stamp. Confermati illustrazione e simbolo della variante."
+        }
+      },
+      {
+        "cardId": "pk-cc_stellar-crown-107-v-cosmos-holo-ebgames-stamp",
+        "idProduct": 786546,
+        "number": "107",
+        "catalogName": "Archaludon [Metal Bridge | Iron Blaster]",
+        "image": "cards/pokemon/STELLAR_CROWN/107_COSMOS_HOLO_EBGAMES_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "idExpansion": 5802,
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5802",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SCR/786546/786546.jpg",
+          "artDistance": 10,
+          "comparison": "Confronto visivo della scansione Cardmarket con la stampa locale per EB Games stamp. Confermati illustrazione e simbolo della variante."
+        }
+      },
+      {
+        "cardId": "pk-cc_stellar-crown-105-v-holo-stellar-crown-stamp",
+        "idProduct": 841266,
+        "number": "105",
+        "catalogName": "Melmetal ex [Iron Swing]",
+        "image": "cards/pokemon/STELLAR_CROWN/105_HOLO_STELLAR_CROWN_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "idExpansion": 5802,
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5802",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SCR/841266/841266.jpg",
+          "artDistance": 12,
+          "comparison": "Confronto visivo della scansione Cardmarket con la stampa locale per Stellar Crown stamp. Confermati illustrazione e simbolo della variante."
+        }
       },
       {
         "cardId": "pk-cc_stellar-crown-022-v-cosmos-holo-stellar-crown-stamp",
+        "idProduct": 841263,
+        "idExpansion": 5802,
+        "number": "22",
+        "catalogName": "Reshiram [Heat Blast]",
+        "image": "cards/pokemon/STELLAR_CROWN/022_COSMOS_HOLO_STELLAR_CROWN_STAMP.webp",
         "language": "en",
-        "reason": "Timbro, finitura, numerazione o formato non ancora confermati sulle scansioni originali CM.",
-        "candidateProductIds": [
-          785875,
-          841263
-        ]
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5802",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SCR/841263/841263.jpg",
+          "artDistance": 12,
+          "comparison": "Confronto visivo CM: Stellar Crown stamp; verificati illustrazione e identificativi della stampa."
+        }
       },
       {
         "cardId": "pk-cc_stellar-crown-030-v-holo-stellar-crown-stamp",
+        "idProduct": 841264,
+        "idExpansion": 5802,
+        "number": "30",
+        "catalogName": "Blastoise ex [Solid Shell | Twin Cannons]",
+        "image": "cards/pokemon/STELLAR_CROWN/030_HOLO_STELLAR_CROWN_STAMP.webp",
         "language": "en",
-        "reason": "Timbro, finitura, numerazione o formato non ancora confermati sulle scansioni originali CM.",
-        "candidateProductIds": [
-          785883,
-          841264
-        ]
-      },
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5802",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SCR/841264/841264.jpg",
+          "artDistance": 16,
+          "comparison": "Confronto visivo CM: Stellar Crown stamp; verificati illustrazione e identificativi della stampa."
+        }
+      }
+    ],
+    "unlisted": [
       {
         "cardId": "pk-cc_stellar-crown-031-v-non-holo-seven-eleven-stamp",
         "language": "en",
         "reason": "Timbro, finitura, numerazione o formato non ancora confermati sulle scansioni originali CM.",
         "candidateProductIds": [
           785884
-        ]
-      },
-      {
-        "cardId": "pk-cc_stellar-crown-041-v-holo-stellar-crown-stamp",
-        "language": "en",
-        "reason": "Timbro, finitura, numerazione o formato non ancora confermati sulle scansioni originali CM.",
-        "candidateProductIds": [
-          785895,
-          841269,
-          841270
-        ]
-      },
-      {
-        "cardId": "pk-cc_stellar-crown-102-v-cosmos-holo-stellar-crown-stamp",
-        "language": "en",
-        "reason": "Timbro, finitura, numerazione o formato non ancora confermati sulle scansioni originali CM.",
-        "candidateProductIds": [
-          841265,
-          785956,
-          785957
-        ]
-      },
-      {
-        "cardId": "pk-cc_stellar-crown-105-v-holo-stellar-crown-stamp",
-        "language": "en",
-        "reason": "Timbro, finitura, numerazione o formato non ancora confermati sulle scansioni originali CM.",
-        "candidateProductIds": [
-          785959,
-          841266,
-          841267
-        ]
-      },
-      {
-        "cardId": "pk-cc_stellar-crown-107-v-cosmos-holo-ebgames-stamp",
-        "language": "en",
-        "reason": "Timbro, finitura, numerazione o formato non ancora confermati sulle scansioni originali CM.",
-        "candidateProductIds": [
-          789015,
-          786544,
-          786546,
-          785961
-        ]
-      },
-      {
-        "cardId": "pk-cc_stellar-crown-107-v-cosmos-holo-gamestop-stamp",
-        "language": "en",
-        "reason": "Timbro, finitura, numerazione o formato non ancora confermati sulle scansioni originali CM.",
-        "candidateProductIds": [
-          789015,
-          786544,
-          785961,
-          786546
         ]
       },
       {
@@ -120621,15 +120734,6 @@
           786544,
           786546,
           785961
-        ]
-      },
-      {
-        "cardId": "pk-cc_stellar-crown-111-v-cosmos-holo-stellar-crown-stamp",
-        "language": "en",
-        "reason": "Timbro, finitura, numerazione o formato non ancora confermati sulle scansioni originali CM.",
-        "candidateProductIds": [
-          786551,
-          785965
         ]
       },
       {
@@ -130051,6 +130155,70 @@
           "artDistance": 8,
           "comparison": "Scansione originale CM riscontrata nella provenienza giapponese: illustrazione e stampa; escluse le alternative con altra immagine e le finiture non confermate."
         }
+      },
+      {
+        "cardId": "pk-cc_surging-sparks-161-v-mirage-holo-pokemon-horizons-stamp",
+        "idProduct": 794534,
+        "number": "161",
+        "catalogName": "Terapagos [Prism Charge | Hard Tackle]",
+        "image": "cards/pokemon/SURGING_SPARKS/161_MIRAGE_HOLO_POKEMON_HORIZONS_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "idExpansion": 5879,
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/794534/794534.jpg",
+          "artDistance": 8,
+          "comparison": "Confronto visivo della scansione Cardmarket con la stampa locale per Pokémon horizons stamp. Confermati illustrazione e simbolo della variante."
+        }
+      },
+      {
+        "cardId": "pk-cc_surging-sparks-076-v-holo-surging-sparks-stamp",
+        "idProduct": 841273,
+        "number": "76",
+        "catalogName": "Latias ex [Skyliner | Eon Blade]",
+        "image": "cards/pokemon/SURGING_SPARKS/076_HOLO_SURGING_SPARKS_STAMP.webp",
+        "printing": "product",
+        "language": "en",
+        "idExpansion": 5879,
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/841273/841273.jpg",
+          "artDistance": 12,
+          "comparison": "Confronto visivo della scansione Cardmarket con la stampa locale per Surging sparks stamp. Confermati illustrazione e simbolo della variante."
+        }
+      },
+      {
+        "cardId": "pk-cc_surging-sparks-048-v-holo-surging-sparks-stamp",
+        "idProduct": 841271,
+        "idExpansion": 5879,
+        "number": "48",
+        "catalogName": "Black Kyurem ex [Ice Age | Black Frost]",
+        "image": "cards/pokemon/SURGING_SPARKS/048_HOLO_SURGING_SPARKS_STAMP.webp",
+        "language": "en",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/841271/841271.jpg",
+          "artDistance": 14,
+          "comparison": "Confronto visivo CM: Surging sparks stamp; verificati illustrazione e identificativi della stampa."
+        }
+      },
+      {
+        "cardId": "pk-cc_surging-sparks-130-v-holo-surging-sparks-stamp",
+        "idProduct": 841276,
+        "idExpansion": 5879,
+        "number": "130",
+        "catalogName": "Archaludon ex [Assemble Alloy | Metal Defender]",
+        "image": "cards/pokemon/SURGING_SPARKS/130_HOLO_SURGING_SPARKS_STAMP.webp",
+        "language": "en",
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5879",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SSP/841276/841276.jpg",
+          "artDistance": 14,
+          "comparison": "Confronto visivo CM: Surging sparks stamp; verificati illustrazione e identificativi della stampa."
+        }
       }
     ],
     "unlisted": [
@@ -130064,17 +130232,6 @@
         ]
       },
       {
-        "cardId": "pk-cc_surging-sparks-048-v-holo-surging-sparks-stamp",
-        "language": "en",
-        "reason": "Timbro, finitura, numerazione o formato non ancora confermati sulle scansioni originali CM.",
-        "candidateProductIds": [
-          794314,
-          841271,
-          841272,
-          794591
-        ]
-      },
-      {
         "cardId": "pk-cc_surging-sparks-050-v-reverse-holo-pokemon-horizons-stamp",
         "language": "en",
         "reason": "Timbro, finitura, numerazione o formato non ancora confermati sulle scansioni originali CM.",
@@ -130084,43 +130241,12 @@
         ]
       },
       {
-        "cardId": "pk-cc_surging-sparks-076-v-holo-surging-sparks-stamp",
-        "language": "en",
-        "reason": "Timbro, finitura, numerazione o formato non ancora confermati sulle scansioni originali CM.",
-        "candidateProductIds": [
-          841273,
-          841274,
-          794373,
-          794612
-        ]
-      },
-      {
         "cardId": "pk-cc_surging-sparks-129-v-cosmos-holo-surging-sparks-stamp",
         "language": "en",
         "reason": "Timbro, finitura, numerazione o formato non ancora confermati sulle scansioni originali CM.",
         "candidateProductIds": [
           841275,
           794502
-        ]
-      },
-      {
-        "cardId": "pk-cc_surging-sparks-130-v-holo-surging-sparks-stamp",
-        "language": "en",
-        "reason": "Timbro, finitura, numerazione o formato non ancora confermati sulle scansioni originali CM.",
-        "candidateProductIds": [
-          841276,
-          794503,
-          841277,
-          794614
-        ]
-      },
-      {
-        "cardId": "pk-cc_surging-sparks-161-v-mirage-holo-pokemon-horizons-stamp",
-        "language": "en",
-        "reason": "Timbro, finitura, numerazione o formato non ancora confermati sulle scansioni originali CM.",
-        "candidateProductIds": [
-          794948,
-          794534
         ]
       },
       {

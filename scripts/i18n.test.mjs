@@ -51,6 +51,8 @@ test('La lingua salvata si applica al menu e allo Scan senza modificare le lingu
   assert.equal(fragment.querySelector('button').textContent,'Erba');
   assert.equal(fragment.querySelector('span').textContent,'Fuoco');
   api.setLanguage('en');
+  assert.equal(document.querySelector('#scan-title').textContent,'Scan a One Piece card');
+  assert.equal(document.querySelector('#scan-game').textContent,'One Piece');
   assert.equal(fragment.querySelector('p').textContent,'Special expansions');
   api.setLanguage('it');
   assert.equal(document.querySelector('#scan-title').textContent,'Scansiona una carta One Piece');

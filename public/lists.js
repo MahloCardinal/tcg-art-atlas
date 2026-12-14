@@ -5,6 +5,11 @@ const LEGACY_STORAGE_KEYS = ['tcg-art-collector.collection.v1', 'clist.collectio
 
 const collectionList = (id='collection', name='Collezione') => ({id,name,kind:'collection',favorites:[],notes:{},prints:{},purchases:{}});
 const emptyLibrary = () => ({ schemaVersion: 2, listOrder: 'newest-first', lists: [{ id: 'preferiti', name: 'Preferiti', favorites: [], notes: {} },collectionList()], defaultListId: null, defaultCollectionId:null });
+function listDisplayName(list) {
+  const standard = list.id === 'preferiti' ? 'Preferiti' : list.id === 'collection' ? 'Collezione' : null;
+  if (list.customName || list.name !== standard) return list.name;
+  return globalThis.TCG_I18N?.t(standard) || standard;
+}
 const MAX_PURCHASE_PRICE = 999999.99;
 function purchasePrice(value=1){
   const amount=Number(value);
@@ -27,7 +32,7 @@ function listExportFilename(name) {
 function portableList(list, cards) {
   const byId = Array.isArray(cards) ? new Map(cards.map(card=>[card.id,card])) : cards;
   const ids = [...new Set(list.favorites)];
-  return { name:list.name, cards:ids.map(id=>{
+  return { name:listDisplayName(list), cards:ids.map(id=>{
     const entry={code:byId.has(id) ? cardExportCode(byId.get(id)) : null,variant:id};
     if (list.kind !== 'collection') return entry;
     const print=list.prints?.[id];
@@ -93,7 +98,7 @@ function validateLibrary(value) {
     ids.add(list.id);
     const content = validateCollection({ schemaVersion: 1, favorites: list.favorites, notes: list.notes });
     const personal=list.kind==='collection'||list.id==='collection'||(!list.kind && normalize(list.name)==='collezione');
-    return { id: list.id, name: list.name.trim(), favorites: content.favorites, notes: content.notes,...(personal?{kind:'collection',prints:Object.fromEntries(content.favorites.filter(id=>typeof list.prints?.[id]?.product==='string' && typeof list.prints[id].language==='string').map(id=>[id,{product:list.prints[id].product,language:list.prints[id].language}])),purchases:Object.fromEntries(content.favorites.map(id=>[id,purchasePrice(list.purchases?.[id]??1)]))}:{kind:'favorites'}) };
+    return { id: list.id, name: list.name.trim(), ...(list.customName === true ? {customName:true} : {}), favorites: content.favorites, notes: content.notes,...(personal?{kind:'collection',prints:Object.fromEntries(content.favorites.filter(id=>typeof list.prints?.[id]?.product==='string' && typeof list.prints[id].language==='string').map(id=>[id,{product:list.prints[id].product,language:list.prints[id].language}])),purchases:Object.fromEntries(content.favorites.map(id=>[id,purchasePrice(list.purchases?.[id]??1)]))}:{kind:'favorites'}) };
   });
   if (value.listOrder !== 'newest-first') lists.reverse();
   if(!lists.some(list=>list.kind!=='collection'))lists.unshift({id:ids.has('preferiti')?'preferiti-1':'preferiti',name:'Preferiti',favorites:[],notes:{}});
@@ -140,8 +145,8 @@ function listChangeMessages(name,lists,previous,next) {
   for (const list of lists) {
     const was=previous.includes(list.id), is=next.includes(list.id);
     if (was===is) continue;
-    if (list.kind==='collection' && list.name==='Collezione') messages.push(`${name} ${is?'inserito nella Collezione':'rimosso dalla Collezione'}`);
-    else messages.push(`${name} ${is?'inserito in':'rimosso da'} ${list.name}`);
+    if (list.kind==='collection' && !list.customName && list.name==='Collezione') messages.push(`${name} ${is?'inserito nella Collezione':'rimosso dalla Collezione'}`);
+    else messages.push(`${name} ${is?'inserito in':'rimosso da'} ${listDisplayName(list)}`);
   }
   return messages;
 }
