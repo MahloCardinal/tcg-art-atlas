@@ -29030,27 +29030,45 @@
           "artDistance": 6,
           "comparison": "Confronto visivo CM: Thank you Pokémon league stamp; verificati illustrazione e identificativi della stampa."
         }
-      }
-    ],
-    "unlisted": [
+      },
       {
         "cardId": "pk-cc_darkness-ablaze-019",
+        "idProduct": 523935,
+        "idExpansion": 3595,
+        "number": "19",
+        "catalogName": "Charizard V [Claw Slash | Fire Spin]",
+        "image": "cards/pokemon/CHARIZARD_VMAX_STARTER_SET_JP/001_P983F5397_JAP.webp",
         "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          523935,
-          524040
-        ]
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3595",
+        "sourceName": "Charizard VMAX Starter Set",
+        "marketNumber": "001",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/sC/523935/523935.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto visivo CM: Charizard V; verificati illustrazione e identificativi della stampa."
+        }
       },
       {
         "cardId": "pk-cc_darkness-ablaze-020",
+        "idProduct": 523940,
+        "idExpansion": 3595,
+        "number": "20",
+        "catalogName": "Charizard VMAX [Claw Slash | G-Max Wildfire]",
+        "image": "cards/pokemon/CHARIZARD_VMAX_STARTER_SET_JP/002_JAP.webp",
         "language": "ja",
-        "reason": "Più schede nella raccolta CardMarket: scegliere la versione.",
-        "candidateProductIds": [
-          523940,
-          524045
-        ]
-      },
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3595",
+        "sourceName": "Charizard VMAX Starter Set",
+        "marketNumber": "002",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/sC/523940/523940.jpg",
+          "artDistance": 4,
+          "comparison": "Confronto visivo CM: Charizard VMAX; verificati illustrazione e identificativi della stampa."
+        }
+      }
+    ],
+    "unlisted": [
       {
         "cardId": "pk-cc_darkness-ablaze-110-v-reverse-holo-thank-you-stamp",
         "language": "en",
@@ -29100,6 +29118,11 @@
         "idExpansion": 3580,
         "name": "Shiny Star V",
         "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3580"
+      },
+      {
+        "idExpansion": 3595,
+        "name": "Charizard VMAX Starter Set",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3595"
       }
     ]
   },

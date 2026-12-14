@@ -353,7 +353,7 @@ dialog::backdrop { background: #090b12cf; backdrop-filter: blur(4px); animation:
 .image-dialog:not([open]) { display: none; }
 .image-dialog>img { width: auto; height: auto; max-width: 100%; max-height: 100%; min-height: 0; object-fit: contain; border-radius: var(--card-radius); }
 .image-close { right: max(14px,env(safe-area-inset-right)); top: max(14px,env(safe-area-inset-top)); width: 44px; height: 44px; }
-:is(.detail-close,.image-close).icon-button { position:absolute; z-index:4; margin:0; padding:0; border-radius:5px; background:#191d29ed; border:1px solid #9ba2b5; color:white; }
+:is(.detail-close,.image-close).icon-button { position:absolute; z-index:4; margin:0; padding:0; border-radius:5px; background:#a52639; border:1px solid #ff99a4; color:white; box-shadow:0 2px 6px #0005; }
 :is(.detail-close,.image-close).icon-button svg { width:22px; height:22px; }
 @starting-style  {
   .image-dialog[open] { transform: none; }
@@ -401,7 +401,9 @@ dialog::backdrop { background: #090b12cf; backdrop-filter: blur(4px); animation:
   .card-name { font-size: 14px; }
   .favorite-button { width: 32px; height: 32px; top: 8px; right: 8px; }
   .card-dialog { --detail-top: 20px; width: calc(100% - 20px); height: calc(100dvh - 20px); max-height: calc(100dvh - 20px); }
-  .detail-body { grid-template-columns: minmax(0,1fr); grid-template-rows: auto minmax(0,1fr); }
+  .detail-body { position:relative; grid-template-columns: minmax(0,1fr); grid-template-rows: auto minmax(0,1fr); }
+  .detail-close.icon-button { grid-row:2; top:3px; right:3px; width:23px; height:23px; }
+  .detail-close.icon-button svg { width:16px; height:16px; }
   .detail-art { padding: var(--detail-top) 20px 12px; flex-direction: column; align-items: center; gap: 8px; }
   .detail-image-frame { width: min(100%,330px,calc(38dvh*5/7)); }
   .detail-image-actions { display: none; }

@@ -311,8 +311,8 @@ function createCardDialog({
       return `<button data-render-key="${esc(entry.previewKey)}" class="variant-thumb ${other.versionKey === activeVersion.versionKey ? 'selected' : ''}" data-variant="${esc(other.id)}" data-variant-set="${esc(other.productId || other.setId)}" title="${esc(other.variantLabel)}" aria-label="${esc(other.variantLabel)} — ${esc(cardPrintCode(other))}" aria-pressed="${other.versionKey === activeVersion.versionKey}"><img data-src="${esc(other.image)}" alt="" decoding="async"/><span>${esc(other.variantLabel)}</span></button>`;
     }).join('');
     const markup = `
-      <button class="detail-close icon-button" data-close="card-dialog" aria-label="Chiudi carta">${icon('close')}</button>
       <div class="detail-body">
+      <button class="detail-close icon-button" data-close="card-dialog" aria-label="Chiudi carta">${icon('close')}</button>
       <div class="detail-art"><div class="detail-image-frame"><button class="detail-image-open" data-enlarge-image aria-label="Schermo intero: ${esc(card.name)}"><img id="detail-image" fetchpriority="high" decoding="async" data-src="${esc(image.image)}" width="${image.width || card.imageWidth}" height="${image.height || card.imageHeight}" alt="${esc(card.name)} — ${esc(card.code)} — ${esc(languageName(image.language))}"/></button><div class="detail-image-actions"><button class="detail-fullscreen" data-enlarge-image>${icon('expand')}Schermo intero</button><a class="detail-new-tab" data-image-tab href="${esc(image.image)}" target="_blank" rel="noopener">Immagine in una nuova scheda${icon('external')}</a></div></div><p class="detail-image-hint">Tocca l’immagine per ingrandirla</p></div>
       <div class="detail-info"><div class="detail-info-content">
         <header class="detail-heading">${favoriteMarkup(card,true,activeVersion.productId||card.setId,image.language)}<h2 id="detail-title">${esc(card.name)}</h2></header>

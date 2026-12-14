@@ -777,17 +777,33 @@ function showRouteLoading(){
 }
 const storageNotice = $('#storage-notice');
 function dismissStorageNotice() {
+  noticeObserver.disconnect();
+  storageNotice.hidePopover?.();
   storageNotice.hidden = true;
   try { sessionStorage.setItem('atlas.noticeClosed','1'); } catch {}
 }
-if (initialRoute.view === 'home') {
-  storageNotice.hidden = false;
-  try { storageNotice.hidden = sessionStorage.getItem('atlas.noticeClosed') === '1'; } catch {}
+// Keep the close button interactive even when a native modal makes the page inert.
+const noticeModals = [];
+const noticeObserver = new MutationObserver(syncStorageNotice);
+function syncStorageNotice(changes = []) {
+  for (const {type,target} of changes) {
+    if (type !== 'attributes') continue;
+    const index = noticeModals.indexOf(target);
+    if (index >= 0) noticeModals.splice(index,1);
+    if (target.open) noticeModals.push(target);
+  }
+  const parent = noticeModals.at(-1) || document.body;
+  if (storageNotice.parentElement !== parent) parent.append(storageNotice);
+  if (storageNotice.showPopover && !storageNotice.matches(':popover-open')) storageNotice.showPopover();
 }
-storageNotice.addEventListener('click', event => {
-  if (event.target.closest('button,a')) dismissStorageNotice();
-});
-window.addEventListener('pagehide', dismissStorageNotice);
+storageNotice.hidden = false;
+try { storageNotice.hidden = sessionStorage.getItem('atlas.noticeClosed') === '1'; } catch {}
+if (!storageNotice.hidden) {
+  if (storageNotice.showPopover) storageNotice.popover = 'manual';
+  storageNotice.querySelector('button').addEventListener('click', dismissStorageNotice);
+  for (const dialog of $$('dialog')) noticeObserver.observe(dialog,{attributes:true,attributeFilter:['open'],childList:true});
+  syncStorageNotice();
+}
 
 window.history.scrollRestoration = 'manual';
 const sectionPositions = new Map();
@@ -849,7 +865,6 @@ function readRoute() {
   }
   const route = routeSelection(location.hash, state.game);
   state.view = route.view;
-  if (state.view !== 'home' && !storageNotice.hidden) dismissStorageNotice();
   state.game = route.game;
   saveDeviceGame(state.game);
   syncHeaderGame();
@@ -1650,7 +1665,7 @@ $('#import-list').addEventListener('change', async event => {
   event.target.value = '';
 });
 $('#image-dialog').addEventListener('click', event => {
-  if (mobileFilterMedia.matches) return;
+  if (event.target.closest('#storage-notice') || (mobileFilterMedia.matches && event.target === $('#fullscreen-image'))) return;
   event.preventDefault();
   event.stopPropagation();
   event.currentTarget.close();

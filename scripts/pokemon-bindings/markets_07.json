@@ -58066,22 +58066,25 @@
           "artDistance": 6,
           "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
         }
-      }
-    ],
-    "unlisted": [
+      },
       {
         "cardId": "pk-cc_hs-trainer-kit-gyarados-10",
+        "idProduct": 279133,
+        "idExpansion": 1629,
+        "number": "10",
+        "catalogName": "Water Energy",
+        "image": "cards/pokemon/HS_TRAINER_KIT_GYARADOS/010.webp",
         "language": "en",
-        "reason": "Timbro, finitura, numerazione o formato non ancora confermati sulle scansioni originali CM.",
-        "candidateProductIds": [
-          279105,
-          279136,
-          279142,
-          279133,
-          279149
-        ]
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1629",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/TK4/279133/279133.jpg",
+          "artDistance": 2,
+          "comparison": "Confronto visivo CM: Water Energy; verificati illustrazione e identificativi della stampa."
+        }
       }
-    ]
+    ],
+    "unlisted": []
   },
   "cc_hs-trainer-kit-raichu": {
     "referenceName": "HS trainer Kit (Raichu)",
@@ -121672,18 +121675,25 @@
           "artDistance": 8,
           "comparison": "Confronto visivo CM: Koraidon; verificati illustrazione e identificativi della stampa."
         }
-      }
-    ],
-    "unlisted": [
+      },
       {
         "cardId": "pk-cc_sv-black-star-promos-no-500",
+        "idProduct": 784943,
+        "idExpansion": 5241,
+        "number": "No. 500",
+        "catalogName": "Terapagos & Friends [A Grand Adventure with Friends]",
+        "image": "cards/pokemon/SV_BLACK_STAR_PROMOS/NO_500.webp",
         "language": "en",
-        "reason": "Da verificare su CardMarket: numero, formato o finitura non confermati con sufficiente certezza.",
-        "candidateProductIds": [
-          784943
-        ]
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5241",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SVP/784943/784943.jpg",
+          "artDistance": 4,
+          "comparison": "Promo inglese esclusivamente Jumbo, confronto visivo e verifica su https://bulbapedia.bulbagarden.net/wiki/Terapagos_%26_Friends_(SVP_Promo)"
+        }
       }
-    ]
+    ],
+    "unlisted": []
   },
   "cc_me-black-star-promos": {
     "referenceName": "ME Black Star Promos",
@@ -123432,18 +123442,25 @@
           "source": "https://product-images.s3.cardmarket.com/51/MEP/921291/921291.jpg",
           "comparison": "Confronto manuale della scansione originale CM con quella locale: numero, illustrazione, formato normale e timbri corrispondenti. Escluse le schede Oversized, STAFF e gli artwork differenti presenti fra i candidati. Controllo 2026-12-10."
         }
-      }
-    ],
-    "unlisted": [
+      },
       {
         "cardId": "pk-cc_me-black-star-promos-no-500",
+        "idProduct": 865392,
+        "idExpansion": 6232,
+        "number": "No. 500",
+        "catalogName": "Pikachu at the Museum [The Best Collection! | Thunderbolt]",
+        "image": "cards/pokemon/ME_BLACK_STAR_PROMOS/NO_500.webp",
         "language": "en",
-        "reason": "Da verificare su CardMarket: numero, formato o finitura non confermati con sufficiente certezza.",
-        "candidateProductIds": [
-          865392
-        ]
+        "printing": "product",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6232",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/MEP/865392/865392.jpg",
+          "artDistance": 2,
+          "comparison": "Promo inglese esclusivamente Jumbo, confronto visivo e verifica su https://bulbapedia.bulbagarden.net/wiki/Pikachu_at_the_Museum_(MEP_Promo)"
+        }
       }
-    ]
+    ],
+    "unlisted": []
   },
   "cc_generations": {
     "referenceName": "Generations",

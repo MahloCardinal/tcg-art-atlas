@@ -270,7 +270,8 @@ html[data-app-loading=true] .app-loading::after,#route-loading::after{order:-1}
   .card-actions { transition: none; }
 }
 
-#storage-notice:not([hidden]) { display:flex; align-items:center; gap:8px; margin:0 auto 14px; max-width:min(94%,540px); background:#171922ed; color:#eee; border:1px solid #ffffff30; border-radius:8px; padding:5px 6px 5px 14px; font-size:13px; line-height:1.45; }
+@media (min-width:701px) { .site-footer { background:#292d3b00; backdrop-filter:none; -webkit-backdrop-filter:none; } }
+#storage-notice:not([hidden]) { position:fixed; z-index:1000; inset:auto 0 64px; display:flex; align-items:center; gap:8px; margin:0 auto; width:min(94%,510px); background:#171922f5; color:#eee; border:1px solid #ffffff30; border-radius:8px; padding:5px 6px 5px 14px; font-size:12px; line-height:1.4; }
 #storage-notice img { flex:none; object-fit:contain; }
 #storage-notice button { flex:none; width:36px; height:36px; background:transparent; color:inherit; border:0; font-size:24px; cursor:pointer; }
 .home-page { flex-direction:column; justify-content:center; }
@@ -365,6 +366,7 @@ html[data-app-loading=true] .app-loading::after,#route-loading::after{order:-1}
   html:has(#card-dialog:modal) { overflow:hidden; overscroll-behavior:none; }
   body:has(#card-dialog:modal) .mobile-dock { visibility:hidden; }
   #card-dialog { top:max(10px,env(safe-area-inset-top)); bottom:auto; height:calc(100svh - max(10px,env(safe-area-inset-top)) - max(10px,env(safe-area-inset-bottom))); max-height:none; }
+  .detail-heading .detail-action-slot { align-self:flex-start; }
   #card-dialog .detail-image-frame { width:min(100%,330px,calc(38svh * 5 / 7)); }
   :is(#owned-amount,[data-purchase-price]) { font-size:16px; }
   .mobile-dock #game-picker, .mobile-dock #site-menu { height:100%; width:100%; margin:0; }
@@ -393,6 +395,7 @@ html[data-app-loading=true] .app-loading::after,#route-loading::after{order:-1}
   .mobile-subnav button { flex:1 1 0; min-width:0; min-height:40px; padding:5px 3px; color:var(--muted); font-weight:650; font-size:12px; background:transparent; border:0; border-bottom:2px solid transparent; border-radius:0; }
   .mobile-subnav button.active { color:var(--accent); border-bottom-color:var(--accent); }
   .site-footer { display:none; }
+  #storage-notice:not([hidden]) { bottom:calc(var(--dock-height) + var(--scan-rise) + 24px); font-size:11.5px; }
   .toast { bottom:calc(var(--dock-height) + var(--scan-rise) + var(--scan-outline) + 10px); }
   .toast.visible { animation-name:mobile-overlay-fade; }
   html[data-app-loading=true] :is(.mobile-dock,.mobile-subnav) { visibility:hidden; }

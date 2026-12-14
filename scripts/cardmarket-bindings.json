@@ -8638,6 +8638,36 @@
         "ja",
         845696,
         null
+      ],
+      [
+        "op-unverified-OP13-118AA1",
+        "en",
+        884457,
+        null
+      ],
+      [
+        "op-unverified-OP13-108AA1",
+        "en",
+        888106,
+        null
+      ],
+      [
+        "op-unverified-OP13-120AA1",
+        "en",
+        859005,
+        null
+      ],
+      [
+        "op-unverified-OP13-012AA1",
+        "en",
+        884621,
+        null
+      ],
+      [
+        "op-unverified-OP13-119AA1",
+        "en",
+        884458,
+        null
       ]
     ],
     "unlisted": [
@@ -8673,11 +8703,6 @@
       },
       {
         "cardId": "op-unverified-OP13-012AA",
-        "language": "und",
-        "reason": "Lingua della scansione non verificata nel catalogo locale"
-      },
-      {
-        "cardId": "op-unverified-OP13-012AA1",
         "language": "und",
         "reason": "Lingua della scansione non verificata nel catalogo locale"
       },
@@ -8722,27 +8747,7 @@
         "reason": "Lingua della scansione non verificata nel catalogo locale"
       },
       {
-        "cardId": "op-unverified-OP13-108AA1",
-        "language": "und",
-        "reason": "Lingua della scansione non verificata nel catalogo locale"
-      },
-      {
         "cardId": "op-unverified-OP13-113AA1",
-        "language": "und",
-        "reason": "Lingua della scansione non verificata nel catalogo locale"
-      },
-      {
-        "cardId": "op-unverified-OP13-118AA1",
-        "language": "und",
-        "reason": "Lingua della scansione non verificata nel catalogo locale"
-      },
-      {
-        "cardId": "op-unverified-OP13-119AA1",
-        "language": "und",
-        "reason": "Lingua della scansione non verificata nel catalogo locale"
-      },
-      {
-        "cardId": "op-unverified-OP13-120AA1",
         "language": "und",
         "reason": "Lingua della scansione non verificata nel catalogo locale"
       },
@@ -8909,7 +8914,64 @@
           "https://product-images.s3.cardmarket.com/1621/OP13/845696/845696.jpg"
         ]
       }
-    ]
+    ],
+    "externalProducts": {
+      "859005": {
+        "idExpansion": 5262,
+        "cardIds": [
+          "op-unverified-OP13-120AA1"
+        ],
+        "languages": [
+          "en"
+        ],
+        "reason": "Verifica visiva della stampa OP13-120 con scansione Cardmarket STP: lingua e illustrazione.",
+        "source": "https://product-images.s3.cardmarket.com/1621/STP/859005/859005.jpg"
+      },
+      "884457": {
+        "idExpansion": 5262,
+        "cardIds": [
+          "op-unverified-OP13-118AA1"
+        ],
+        "languages": [
+          "en"
+        ],
+        "reason": "Verifica visiva della stampa OP13-118 con scansione Cardmarket STP: lingua e illustrazione.",
+        "source": "https://product-images.s3.cardmarket.com/1621/STP/884457/884457.jpg"
+      },
+      "884458": {
+        "idExpansion": 5262,
+        "cardIds": [
+          "op-unverified-OP13-119AA1"
+        ],
+        "languages": [
+          "en"
+        ],
+        "reason": "Verifica visiva della stampa OP13-119 con scansione Cardmarket STP: lingua e illustrazione.",
+        "source": "https://product-images.s3.cardmarket.com/1621/STP/884458/884458.jpg"
+      },
+      "884621": {
+        "idExpansion": 5267,
+        "cardIds": [
+          "op-unverified-OP13-012AA1"
+        ],
+        "languages": [
+          "en"
+        ],
+        "reason": "Verifica visiva della stampa OP13-012 con scansione Cardmarket PB-XX: lingua e illustrazione.",
+        "source": "https://product-images.s3.cardmarket.com/1621/PB-XX/884621/884621.jpg"
+      },
+      "888106": {
+        "idExpansion": 5262,
+        "cardIds": [
+          "op-unverified-OP13-108AA1"
+        ],
+        "languages": [
+          "en"
+        ],
+        "reason": "Verifica visiva della stampa OP13-108 con scansione Cardmarket STP: lingua e illustrazione.",
+        "source": "https://product-images.s3.cardmarket.com/1621/STP/888106/888106.jpg"
+      }
+    }
   },
   "OP12": {
     "editions": {
@@ -10852,6 +10914,12 @@
         "en",
         866567,
         null
+      ],
+      [
+        "op-unverified-OP12-071AA",
+        "en",
+        916706,
+        null
       ]
     ],
     "unlisted": [
@@ -10924,11 +10992,6 @@
         "cardId": "op-OP12-062_p2",
         "language": "en",
         "reason": "Stampa di un prodotto evento/promo diverso dal booster; non usare il prezzo della stampa base"
-      },
-      {
-        "cardId": "op-unverified-OP12-071AA",
-        "language": "und",
-        "reason": "Lingua della scansione non verificata nel catalogo locale"
       },
       {
         "cardId": "op-unverified-OP12-071AA1",
@@ -11096,6 +11159,17 @@
         ],
         "source": "https://product-images.s3.cardmarket.com/1621/UP/880765/880765.jpg",
         "reason": "Scansione CM della stampa OP12-039 (Japanese 3rd ANNIVERSARY SET · Parallel): confronto con illustrazione, codice e lingua locali."
+      },
+      "916706": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-unverified-OP12-071AA"
+        ],
+        "languages": [
+          "en"
+        ],
+        "reason": "Verifica visiva della stampa OP12-071 con scansione Cardmarket UP: lingua e illustrazione.",
+        "source": "https://product-images.s3.cardmarket.com/1621/UP/916706/916706.jpg"
       }
     }
   },
@@ -15149,6 +15223,18 @@
         "en",
         852487,
         null
+      ],
+      [
+        "op-unverified-OP10-113AA",
+        "en",
+        854474,
+        null
+      ],
+      [
+        "op-unverified-OP10-111AA1",
+        "en",
+        854473,
+        null
       ]
     ],
     "unlisted": [
@@ -15198,17 +15284,7 @@
         "reason": "Lingua della scansione non verificata nel catalogo locale"
       },
       {
-        "cardId": "op-unverified-OP10-111AA1",
-        "language": "und",
-        "reason": "Lingua della scansione non verificata nel catalogo locale"
-      },
-      {
         "cardId": "op-unverified-OP10-111AA2",
-        "language": "und",
-        "reason": "Lingua della scansione non verificata nel catalogo locale"
-      },
-      {
-        "cardId": "op-unverified-OP10-113AA",
         "language": "und",
         "reason": "Lingua della scansione non verificata nel catalogo locale"
       }
@@ -15374,6 +15450,28 @@
         ],
         "source": "https://product-images.s3.cardmarket.com/1621/PRB02/852487/852487.jpg",
         "reason": "Scansione CM della stampa OP10-114 (ONE PIECE CARD THE BEST vol.2- [PRB-02] · Parallel): confronto con illustrazione, codice e lingua locali."
+      },
+      "854473": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-unverified-OP10-111AA1"
+        ],
+        "languages": [
+          "en"
+        ],
+        "reason": "Verifica visiva della stampa OP10-111 con scansione Cardmarket UP: lingua e illustrazione.",
+        "source": "https://product-images.s3.cardmarket.com/1621/UP/854473/854473.jpg"
+      },
+      "854474": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-unverified-OP10-113AA"
+        ],
+        "languages": [
+          "en"
+        ],
+        "reason": "Verifica visiva della stampa OP10-113 con scansione Cardmarket UP: lingua e illustrazione.",
+        "source": "https://product-images.s3.cardmarket.com/1621/UP/854474/854474.jpg"
       }
     }
   },
@@ -17486,6 +17584,18 @@
         "en",
         880743,
         null
+      ],
+      [
+        "op-unverified-OP09-099AA",
+        "en",
+        914111,
+        null
+      ],
+      [
+        "op-unverified-OP09-029AA",
+        "en",
+        828352,
+        null
       ]
     ],
     "unlisted": [
@@ -17553,11 +17663,6 @@
         "cardId": "op-OP09-027_p2",
         "language": "en",
         "reason": "Stampa di un prodotto evento/promo diverso dal booster; non usare il prezzo della stampa base"
-      },
-      {
-        "cardId": "op-unverified-OP09-029AA",
-        "language": "und",
-        "reason": "Lingua della scansione non verificata nel catalogo locale"
       },
       {
         "cardId": "op-unverified-OP09-033AA",
@@ -17636,11 +17741,6 @@
       },
       {
         "cardId": "op-unverified-OP09-086AA1",
-        "language": "und",
-        "reason": "Lingua della scansione non verificata nel catalogo locale"
-      },
-      {
-        "cardId": "op-unverified-OP09-099AA",
         "language": "und",
         "reason": "Lingua della scansione non verificata nel catalogo locale"
       },
@@ -17742,6 +17842,17 @@
       }
     ],
     "externalProducts": {
+      "828352": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-unverified-OP09-029AA"
+        ],
+        "languages": [
+          "en"
+        ],
+        "reason": "Verifica visiva della stampa OP09-029 con scansione Cardmarket UP: lingua e illustrazione.",
+        "source": "https://product-images.s3.cardmarket.com/1621/UP/828352/828352.jpg"
+      },
       "838977": {
         "idExpansion": 6233,
         "cardIds": [
@@ -17983,6 +18094,17 @@
         ],
         "source": "https://product-images.s3.cardmarket.com/1621/UP/880743/880743.jpg",
         "reason": "Scansione CM della stampa OP09-119 (Japanese 3rd ANNIVERSARY SET · Parallel): confronto con illustrazione, codice e lingua locali."
+      },
+      "914111": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-unverified-OP09-099AA"
+        ],
+        "languages": [
+          "en"
+        ],
+        "reason": "Verifica visiva della stampa OP09-099 con scansione Cardmarket UP: lingua e illustrazione.",
+        "source": "https://product-images.s3.cardmarket.com/1621/UP/914111/914111.jpg"
       }
     }
   },
@@ -22008,6 +22130,12 @@
         "en",
         880748,
         null
+      ],
+      [
+        "op-OP07-091_p1",
+        "en",
+        794713,
+        null
       ]
     ],
     "unlisted": [
@@ -22057,11 +22185,6 @@
         "reason": "Lingua della stampa non verificata."
       },
       {
-        "cardId": "op-OP07-091_p1",
-        "language": "en",
-        "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP07."
-      },
-      {
         "cardId": "op-OP07-100_p1",
         "language": "en",
         "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP07."
@@ -22102,6 +22225,17 @@
       "Stampe promozionali e ristampe riconoscibili dalle didascalie restano escluse dalla busta, anche se il catalogo locale la elenca fra i prodotti."
     ],
     "externalProducts": {
+      "794713": {
+        "idExpansion": 5262,
+        "cardIds": [
+          "op-OP07-091_p1"
+        ],
+        "languages": [
+          "en"
+        ],
+        "reason": "Verifica visiva della stampa OP07-091 con scansione Cardmarket STP: lingua e illustrazione.",
+        "source": "https://product-images.s3.cardmarket.com/1621/STP/794713/794713.jpg"
+      },
       "837224": {
         "idExpansion": 5303,
         "cardIds": [
@@ -24248,6 +24382,18 @@
         "en",
         842352,
         null
+      ],
+      [
+        "op-OP06-093_p3",
+        "en",
+        780214,
+        null
+      ],
+      [
+        "op-unverified-OP06-038AA",
+        "en",
+        799683,
+        null
       ]
     ],
     "unlisted": [
@@ -24278,11 +24424,6 @@
       },
       {
         "cardId": "op-unverified-OP06-025AA3",
-        "language": "und",
-        "reason": "Lingua della stampa non verificata."
-      },
-      {
-        "cardId": "op-unverified-OP06-038AA",
         "language": "und",
         "reason": "Lingua della stampa non verificata."
       },
@@ -24320,11 +24461,6 @@
         "cardId": "op-unverified-OP06-092AA1",
         "language": "und",
         "reason": "Lingua della stampa non verificata."
-      },
-      {
-        "cardId": "op-OP06-093_p3",
-        "language": "en",
-        "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP06."
       },
       {
         "cardId": "op-unverified-OP06-098AA",
@@ -24392,6 +24528,17 @@
       "Stampe promozionali e ristampe riconoscibili dalle didascalie restano escluse dalla busta, anche se il catalogo locale la elenca fra i prodotti."
     ],
     "externalProducts": {
+      "780214": {
+        "idExpansion": 5262,
+        "cardIds": [
+          "op-OP06-093_p3"
+        ],
+        "languages": [
+          "en"
+        ],
+        "reason": "Verifica visiva della stampa OP06-093 con scansione Cardmarket STP: lingua e illustrazione.",
+        "source": "https://product-images.s3.cardmarket.com/1621/STP/780214/780214.jpg"
+      },
       "799355": {
         "idExpansion": 5805,
         "cardIds": [
@@ -24556,6 +24703,17 @@
         ],
         "source": "https://product-images.s3.cardmarket.com/1621/PRB01/799390/799390.jpg",
         "reason": "Scansione CM della stampa OP06-110 (ONE PIECE CARD THE BEST- [PRB-01] · Parallel): confronto con illustrazione, codice e lingua locali."
+      },
+      "799683": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-unverified-OP06-038AA"
+        ],
+        "languages": [
+          "en"
+        ],
+        "reason": "Verifica visiva della stampa OP06-038 con scansione Cardmarket UP: lingua e illustrazione.",
+        "source": "https://product-images.s3.cardmarket.com/1621/UP/799683/799683.jpg"
       },
       "818060": {
         "idExpansion": 5805,
@@ -26654,16 +26812,29 @@
         "en",
         866566,
         null
+      ],
+      [
+        "op-unverified-OP05-005AA",
+        "en",
+        799690,
+        null
+      ],
+      [
+        "op-unverified-OP05-086AA1",
+        "en",
+        916708,
+        null
+      ],
+      [
+        "op-unverified-OP05-114AA",
+        "en",
+        799686,
+        null
       ]
     ],
     "unlisted": [
       {
         "cardId": "op-unverified-OP04-044AA1",
-        "language": "und",
-        "reason": "Lingua della stampa non verificata."
-      },
-      {
-        "cardId": "op-unverified-OP05-005AA",
         "language": "und",
         "reason": "Lingua della stampa non verificata."
       },
@@ -26713,11 +26884,6 @@
         "reason": "Lingua della stampa non verificata."
       },
       {
-        "cardId": "op-unverified-OP05-086AA1",
-        "language": "und",
-        "reason": "Lingua della stampa non verificata."
-      },
-      {
         "cardId": "op-OP05-091_p3",
         "language": "en",
         "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP05."
@@ -26741,11 +26907,6 @@
         "cardId": "op-OP05-106_p1",
         "language": "en",
         "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP05."
-      },
-      {
-        "cardId": "op-unverified-OP05-114AA",
-        "language": "und",
-        "reason": "Lingua della stampa non verificata."
       },
       {
         "cardId": "op-TCG530119",
@@ -26958,6 +27119,28 @@
         "source": "https://product-images.s3.cardmarket.com/1621/PRB01/799347/799347.jpg",
         "reason": "Scansione CM della stampa OP05-118 (ONE PIECE CARD THE BEST- [PRB-01] · Parallel): confronto con illustrazione, codice e lingua locali."
       },
+      "799686": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-unverified-OP05-114AA"
+        ],
+        "languages": [
+          "en"
+        ],
+        "reason": "Verifica visiva della stampa OP05-114 con scansione Cardmarket UP: lingua e illustrazione.",
+        "source": "https://product-images.s3.cardmarket.com/1621/UP/799686/799686.jpg"
+      },
+      "799690": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-unverified-OP05-005AA"
+        ],
+        "languages": [
+          "en"
+        ],
+        "reason": "Verifica visiva della stampa OP05-005 con scansione Cardmarket UP: lingua e illustrazione.",
+        "source": "https://product-images.s3.cardmarket.com/1621/UP/799690/799690.jpg"
+      },
       "848332": {
         "idExpansion": 5303,
         "cardIds": [
@@ -27012,6 +27195,17 @@
         ],
         "source": "https://product-images.s3.cardmarket.com/1621/UP/873873/873873.jpg",
         "reason": "Scansione CM della stampa OP05-006 (ONE PIECE HEROINES CAMPAIGN Dash Pack · Parallel): confronto con illustrazione, codice e lingua locali."
+      },
+      "916708": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-unverified-OP05-086AA1"
+        ],
+        "languages": [
+          "en"
+        ],
+        "reason": "Verifica visiva della stampa OP05-086 con scansione Cardmarket UP: lingua e illustrazione.",
+        "source": "https://product-images.s3.cardmarket.com/1621/UP/916708/916708.jpg"
       }
     }
   },
@@ -28950,6 +29144,18 @@
         "en",
         794887,
         null
+      ],
+      [
+        "op-unverified-OP04-112AA1",
+        "en",
+        787465,
+        null
+      ],
+      [
+        "op-unverified-OP04-095AA",
+        "en",
+        799682,
+        null
       ]
     ],
     "unlisted": [
@@ -28984,22 +29190,12 @@
         "reason": "Lingua della stampa non verificata."
       },
       {
-        "cardId": "op-unverified-OP04-095AA",
-        "language": "und",
-        "reason": "Lingua della stampa non verificata."
-      },
-      {
         "cardId": "op-OP04-096_r1",
         "language": "en",
         "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP04."
       },
       {
         "cardId": "op-unverified-OP04-100AA1",
-        "language": "und",
-        "reason": "Lingua della stampa non verificata."
-      },
-      {
-        "cardId": "op-unverified-OP04-112AA1",
         "language": "und",
         "reason": "Lingua della stampa non verificata."
       },
@@ -29097,6 +29293,17 @@
         ],
         "source": "https://product-images.s3.cardmarket.com/1621/PRB01-JP/781089/781089.jpg",
         "reason": "Scansione CM della stampa OP04-100 (ONE PIECE CARD THE BEST- [PRB-01] · Parallel): confronto con illustrazione, codice e lingua locali."
+      },
+      "787465": {
+        "idExpansion": 5262,
+        "cardIds": [
+          "op-unverified-OP04-112AA1"
+        ],
+        "languages": [
+          "en"
+        ],
+        "reason": "Verifica visiva della stampa OP04-112 con scansione Cardmarket STP: lingua e illustrazione.",
+        "source": "https://product-images.s3.cardmarket.com/1621/STP/787465/787465.jpg"
       },
       "794887": {
         "idExpansion": 5303,
@@ -29196,6 +29403,17 @@
         ],
         "source": "https://product-images.s3.cardmarket.com/1621/PRB01/799294/799294.jpg",
         "reason": "Scansione CM della stampa OP04-112 (ONE PIECE CARD THE BEST- [PRB-01] · Parallel): confronto con illustrazione, codice e lingua locali."
+      },
+      "799682": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-unverified-OP04-095AA"
+        ],
+        "languages": [
+          "en"
+        ],
+        "reason": "Verifica visiva della stampa OP04-095 con scansione Cardmarket UP: lingua e illustrazione.",
+        "source": "https://product-images.s3.cardmarket.com/1621/UP/799682/799682.jpg"
       },
       "818031": {
         "idExpansion": 5805,
@@ -31423,6 +31641,90 @@
         "en",
         786103,
         null
+      ],
+      [
+        "op-OP03-031AA",
+        "en",
+        729811,
+        null
+      ],
+      [
+        "op-OP03-102AA1",
+        "en",
+        729813,
+        null
+      ],
+      [
+        "op-OP03-026AA",
+        "en",
+        729833,
+        null
+      ],
+      [
+        "op-OP03-086AA1",
+        "en",
+        729839,
+        null
+      ],
+      [
+        "op-OP03-069AA",
+        "en",
+        729836,
+        null
+      ],
+      [
+        "op-OP03-112AA3",
+        "en",
+        773423,
+        null
+      ],
+      [
+        "op-OP03-089AA",
+        "en",
+        762640,
+        null
+      ],
+      [
+        "op-OP03-114AA1",
+        "en",
+        773424,
+        null
+      ],
+      [
+        "op-OP03-123AA1",
+        "en",
+        773425,
+        null
+      ],
+      [
+        "op-OP03-116AA3",
+        "en",
+        794716,
+        null
+      ],
+      [
+        "op-OP03-013AA2",
+        "en",
+        732276,
+        null
+      ],
+      [
+        "op-OP03-006AA",
+        "en",
+        737457,
+        null
+      ],
+      [
+        "op-OP03-032AA",
+        "en",
+        737458,
+        null
+      ],
+      [
+        "op-OP03-070AA",
+        "en",
+        737460,
+        null
       ]
     ],
     "unlisted": [
@@ -31430,11 +31732,6 @@
         "cardId": "op-OP03-001AA",
         "language": "ja",
         "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP03."
-      },
-      {
-        "cardId": "op-OP03-006AA",
-        "language": "und",
-        "reason": "Lingua della stampa non verificata."
       },
       {
         "cardId": "op-OP03-013AA1",
@@ -31447,32 +31744,12 @@
         "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP03."
       },
       {
-        "cardId": "op-OP03-013AA2",
-        "language": "und",
-        "reason": "Lingua della stampa non verificata."
-      },
-      {
-        "cardId": "op-OP03-026AA",
-        "language": "en",
-        "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP03."
-      },
-      {
         "cardId": "op-OP03-026AA",
         "language": "und",
         "reason": "Lingua della stampa non verificata."
       },
       {
         "cardId": "op-OP03-031AA",
-        "language": "en",
-        "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP03."
-      },
-      {
-        "cardId": "op-OP03-031AA",
-        "language": "und",
-        "reason": "Lingua della stampa non verificata."
-      },
-      {
-        "cardId": "op-OP03-032AA",
         "language": "und",
         "reason": "Lingua della stampa non verificata."
       },
@@ -31528,21 +31805,11 @@
       },
       {
         "cardId": "op-OP03-069AA",
-        "language": "en",
-        "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP03."
-      },
-      {
-        "cardId": "op-OP03-069AA",
         "language": "und",
         "reason": "Lingua della stampa non verificata."
       },
       {
         "cardId": "op-OP03-069AA1",
-        "language": "und",
-        "reason": "Lingua della stampa non verificata."
-      },
-      {
-        "cardId": "op-OP03-070AA",
         "language": "und",
         "reason": "Lingua della stampa non verificata."
       },
@@ -31553,11 +31820,6 @@
       },
       {
         "cardId": "op-OP03-086AA1",
-        "language": "en",
-        "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP03."
-      },
-      {
-        "cardId": "op-OP03-086AA1",
         "language": "und",
         "reason": "Lingua della stampa non verificata."
       },
@@ -31565,11 +31827,6 @@
         "cardId": "op-OP03-088AA",
         "language": "und",
         "reason": "Lingua della stampa non verificata."
-      },
-      {
-        "cardId": "op-OP03-089AA",
-        "language": "en",
-        "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP03."
       },
       {
         "cardId": "op-OP03-089AA",
@@ -31584,11 +31841,6 @@
       {
         "cardId": "op-OP03-102AA",
         "language": "ja",
-        "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP03."
-      },
-      {
-        "cardId": "op-OP03-102AA1",
-        "language": "en",
         "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP03."
       },
       {
@@ -31613,22 +31865,7 @@
       },
       {
         "cardId": "op-OP03-112AA3",
-        "language": "en",
-        "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP03."
-      },
-      {
-        "cardId": "op-OP03-112AA3",
         "language": "ja",
-        "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP03."
-      },
-      {
-        "cardId": "op-OP03-114AA1",
-        "language": "en",
-        "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP03."
-      },
-      {
-        "cardId": "op-OP03-116AA3",
-        "language": "en",
         "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP03."
       },
       {
@@ -31645,11 +31882,6 @@
         "cardId": "op-OP03-116AA4",
         "language": "und",
         "reason": "Lingua della stampa non verificata."
-      },
-      {
-        "cardId": "op-OP03-123AA1",
-        "language": "en",
-        "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP03."
       },
       {
         "cardId": "op-OP03-123AA1",
@@ -31720,6 +31952,105 @@
         ],
         "source": "https://product-images.s3.cardmarket.com/1621/UP/729802/729802.jpg",
         "reason": "Scansione CM della stampa OP03-013 (Japanese 1st Anniversary Set): confronto con illustrazione, codice e lingua locali."
+      },
+      "729811": {
+        "idExpansion": 5262,
+        "cardIds": [
+          "op-OP03-031AA"
+        ],
+        "languages": [
+          "en"
+        ],
+        "reason": "Verifica visiva della stampa OP03-031 con scansione Cardmarket STP: lingua e illustrazione.",
+        "source": "https://product-images.s3.cardmarket.com/1621/STP/729811/729811.jpg"
+      },
+      "729813": {
+        "idExpansion": 5262,
+        "cardIds": [
+          "op-OP03-102AA1"
+        ],
+        "languages": [
+          "en"
+        ],
+        "reason": "Verifica visiva della stampa OP03-102 con scansione Cardmarket STP: lingua e illustrazione.",
+        "source": "https://product-images.s3.cardmarket.com/1621/STP/729813/729813.jpg"
+      },
+      "729833": {
+        "idExpansion": 5262,
+        "cardIds": [
+          "op-OP03-026AA"
+        ],
+        "languages": [
+          "en"
+        ],
+        "reason": "Verifica visiva della stampa OP03-026 con scansione Cardmarket STP: lingua e illustrazione.",
+        "source": "https://product-images.s3.cardmarket.com/1621/STP/729833/729833.jpg"
+      },
+      "729836": {
+        "idExpansion": 5262,
+        "cardIds": [
+          "op-OP03-069AA"
+        ],
+        "languages": [
+          "en"
+        ],
+        "reason": "Verifica visiva della stampa OP03-069 con scansione Cardmarket STP: lingua e illustrazione.",
+        "source": "https://product-images.s3.cardmarket.com/1621/STP/729836/729836.jpg"
+      },
+      "729839": {
+        "idExpansion": 5262,
+        "cardIds": [
+          "op-OP03-086AA1"
+        ],
+        "languages": [
+          "en"
+        ],
+        "reason": "Verifica visiva della stampa OP03-086 con scansione Cardmarket STP: lingua e illustrazione.",
+        "source": "https://product-images.s3.cardmarket.com/1621/STP/729839/729839.jpg"
+      },
+      "732276": {
+        "idExpansion": 5262,
+        "cardIds": [
+          "op-OP03-013AA2"
+        ],
+        "languages": [
+          "en"
+        ],
+        "reason": "Verifica visiva della stampa OP03-013 con scansione Cardmarket STP: lingua e illustrazione.",
+        "source": "https://product-images.s3.cardmarket.com/1621/STP/732276/732276.jpg"
+      },
+      "737457": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-OP03-006AA"
+        ],
+        "languages": [
+          "en"
+        ],
+        "reason": "Verifica visiva della stampa OP03-006 con scansione Cardmarket UP: lingua e illustrazione.",
+        "source": "https://product-images.s3.cardmarket.com/1621/UP/737457/737457.jpg"
+      },
+      "737458": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-OP03-032AA"
+        ],
+        "languages": [
+          "en"
+        ],
+        "reason": "Verifica visiva della stampa OP03-032 con scansione Cardmarket UP: lingua e illustrazione.",
+        "source": "https://product-images.s3.cardmarket.com/1621/UP/737458/737458.jpg"
+      },
+      "737460": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-OP03-070AA"
+        ],
+        "languages": [
+          "en"
+        ],
+        "reason": "Verifica visiva della stampa OP03-070 con scansione Cardmarket UP: lingua e illustrazione.",
+        "source": "https://product-images.s3.cardmarket.com/1621/UP/737460/737460.jpg"
       },
       "749430": {
         "idExpansion": 5303,
@@ -31797,6 +32128,50 @@
         ],
         "source": "https://product-images.s3.cardmarket.com/1621/UP/754932/754932.jpg",
         "reason": "Scansione CM della stampa OP03-033 (CS 2024 Celebration Pack): confronto con illustrazione, codice e lingua locali."
+      },
+      "762640": {
+        "idExpansion": 5262,
+        "cardIds": [
+          "op-OP03-089AA"
+        ],
+        "languages": [
+          "en"
+        ],
+        "reason": "Verifica visiva della stampa OP03-089 con scansione Cardmarket STP: lingua e illustrazione.",
+        "source": "https://product-images.s3.cardmarket.com/1621/STP/762640/762640.jpg"
+      },
+      "773423": {
+        "idExpansion": 5262,
+        "cardIds": [
+          "op-OP03-112AA3"
+        ],
+        "languages": [
+          "en"
+        ],
+        "reason": "Verifica visiva della stampa OP03-112 con scansione Cardmarket STP: lingua e illustrazione.",
+        "source": "https://product-images.s3.cardmarket.com/1621/STP/773423/773423.jpg"
+      },
+      "773424": {
+        "idExpansion": 5262,
+        "cardIds": [
+          "op-OP03-114AA1"
+        ],
+        "languages": [
+          "en"
+        ],
+        "reason": "Verifica visiva della stampa OP03-114 con scansione Cardmarket STP: lingua e illustrazione.",
+        "source": "https://product-images.s3.cardmarket.com/1621/STP/773424/773424.jpg"
+      },
+      "773425": {
+        "idExpansion": 5262,
+        "cardIds": [
+          "op-OP03-123AA1"
+        ],
+        "languages": [
+          "en"
+        ],
+        "reason": "Verifica visiva della stampa OP03-123 con scansione Cardmarket STP: lingua e illustrazione.",
+        "source": "https://product-images.s3.cardmarket.com/1621/STP/773425/773425.jpg"
       },
       "781039": {
         "idExpansion": 5804,
@@ -31995,6 +32370,17 @@
         ],
         "source": "https://product-images.s3.cardmarket.com/1621/UP/786103/786103.jpg",
         "reason": "Scansione CM della stampa OP03-088 (Standard Battle Pack Vol. 6): confronto con illustrazione, codice e lingua locali."
+      },
+      "794716": {
+        "idExpansion": 5262,
+        "cardIds": [
+          "op-OP03-116AA3"
+        ],
+        "languages": [
+          "en"
+        ],
+        "reason": "Verifica visiva della stampa OP03-116 con scansione Cardmarket STP: lingua e illustrazione.",
+        "source": "https://product-images.s3.cardmarket.com/1621/STP/794716/794716.jpg"
       },
       "799237": {
         "idExpansion": 5805,
@@ -34312,6 +34698,48 @@
         "ja",
         750634,
         null
+      ],
+      [
+        "op-OP02-053AA",
+        "en",
+        729830,
+        null
+      ],
+      [
+        "op-OP02-008AA",
+        "en",
+        732274,
+        null
+      ],
+      [
+        "op-OP02-063AA",
+        "en",
+        794708,
+        null
+      ],
+      [
+        "op-OP02-001AA1",
+        "en",
+        754942,
+        null
+      ],
+      [
+        "op-OP02-004AA2",
+        "en",
+        732273,
+        null
+      ],
+      [
+        "op-OP02-096AA",
+        "en",
+        708381,
+        null
+      ],
+      [
+        "op-OP02-114AA",
+        "en",
+        708383,
+        null
       ]
     ],
     "unlisted": [
@@ -34321,11 +34749,6 @@
         "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP02."
       },
       {
-        "cardId": "op-OP02-001AA1",
-        "language": "und",
-        "reason": "Lingua della stampa non verificata."
-      },
-      {
         "cardId": "op-OP02-001AA2",
         "language": "en",
         "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP02."
@@ -34333,16 +34756,6 @@
       {
         "cardId": "op-OP02-004AA2",
         "language": "ja",
-        "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP02."
-      },
-      {
-        "cardId": "op-OP02-004AA2",
-        "language": "und",
-        "reason": "Lingua della stampa non verificata."
-      },
-      {
-        "cardId": "op-OP02-008AA",
-        "language": "en",
         "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP02."
       },
       {
@@ -34392,18 +34805,8 @@
       },
       {
         "cardId": "op-OP02-053AA",
-        "language": "en",
-        "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP02."
-      },
-      {
-        "cardId": "op-OP02-053AA",
         "language": "und",
         "reason": "Lingua della stampa non verificata."
-      },
-      {
-        "cardId": "op-OP02-063AA",
-        "language": "en",
-        "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP02."
       },
       {
         "cardId": "op-OP02-093AA1",
@@ -34414,11 +34817,6 @@
         "cardId": "op-OP02-096AA",
         "language": "ja",
         "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP02."
-      },
-      {
-        "cardId": "op-OP02-096AA",
-        "language": "und",
-        "reason": "Lingua della stampa non verificata."
       },
       {
         "cardId": "op-OP02-098AA",
@@ -34464,11 +34862,6 @@
         "cardId": "op-OP02-114AA",
         "language": "ja",
         "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP02."
-      },
-      {
-        "cardId": "op-OP02-114AA",
-        "language": "und",
-        "reason": "Lingua della stampa non verificata."
       },
       {
         "cardId": "op-OP02-120AA2",
@@ -34523,6 +34916,28 @@
         "source": "https://product-images.s3.cardmarket.com/1621/UP/696708/696708.jpg",
         "reason": "Scansione CM della stampa OP02-018 (Promotion Pack 2023): confronto con illustrazione, codice e lingua locali."
       },
+      "708381": {
+        "idExpansion": 5262,
+        "cardIds": [
+          "op-OP02-096AA"
+        ],
+        "languages": [
+          "en"
+        ],
+        "reason": "Verifica visiva della stampa OP02-096 con scansione Cardmarket STP: lingua e illustrazione.",
+        "source": "https://product-images.s3.cardmarket.com/1621/STP/708381/708381.jpg"
+      },
+      "708383": {
+        "idExpansion": 5262,
+        "cardIds": [
+          "op-OP02-114AA"
+        ],
+        "languages": [
+          "en"
+        ],
+        "reason": "Verifica visiva della stampa OP02-114 con scansione Cardmarket STP: lingua e illustrazione.",
+        "source": "https://product-images.s3.cardmarket.com/1621/STP/708383/708383.jpg"
+      },
       "708384": {
         "idExpansion": 5303,
         "cardIds": [
@@ -34544,6 +34959,39 @@
         ],
         "source": "https://product-images.s3.cardmarket.com/1621/UP/729801/729801.jpg",
         "reason": "Scansione CM della stampa OP02-015 (Japanese 1st Anniversary Set): confronto con illustrazione, codice e lingua locali."
+      },
+      "729830": {
+        "idExpansion": 5262,
+        "cardIds": [
+          "op-OP02-053AA"
+        ],
+        "languages": [
+          "en"
+        ],
+        "reason": "Verifica visiva della stampa OP02-053 con scansione Cardmarket STP: lingua e illustrazione.",
+        "source": "https://product-images.s3.cardmarket.com/1621/STP/729830/729830.jpg"
+      },
+      "732273": {
+        "idExpansion": 5262,
+        "cardIds": [
+          "op-OP02-004AA2"
+        ],
+        "languages": [
+          "en"
+        ],
+        "reason": "Verifica visiva della stampa OP02-004 con scansione Cardmarket STP: lingua e illustrazione.",
+        "source": "https://product-images.s3.cardmarket.com/1621/STP/732273/732273.jpg"
+      },
+      "732274": {
+        "idExpansion": 5262,
+        "cardIds": [
+          "op-OP02-008AA"
+        ],
+        "languages": [
+          "en"
+        ],
+        "reason": "Verifica visiva della stampa OP02-008 con scansione Cardmarket STP: lingua e illustrazione.",
+        "source": "https://product-images.s3.cardmarket.com/1621/STP/732274/732274.jpg"
       },
       "740384": {
         "idExpansion": 5303,
@@ -34577,6 +35025,17 @@
         ],
         "source": "https://product-images.s3.cardmarket.com/1621/UP-JP/750634/750634.jpg",
         "reason": "Scansione CM della stampa OP02-105 (Jump GIGA — Spring 2023): confronto con illustrazione, codice e lingua locali."
+      },
+      "754942": {
+        "idExpansion": 5267,
+        "cardIds": [
+          "op-OP02-001AA1"
+        ],
+        "languages": [
+          "en"
+        ],
+        "reason": "Verifica visiva della stampa OP02-001 con scansione Cardmarket PB-XX: lingua e illustrazione.",
+        "source": "https://product-images.s3.cardmarket.com/1621/PB-XX/754942/754942.jpg"
       },
       "764443": {
         "idExpansion": 5510,
@@ -34665,6 +35124,17 @@
         ],
         "source": "https://product-images.s3.cardmarket.com/1621/UP/794684/794684.jpg",
         "reason": "Scansione CM della stampa OP02-034 (Promotion Pack Vol. 5): confronto con illustrazione, codice e lingua locali."
+      },
+      "794708": {
+        "idExpansion": 5262,
+        "cardIds": [
+          "op-OP02-063AA"
+        ],
+        "languages": [
+          "en"
+        ],
+        "reason": "Verifica visiva della stampa OP02-063 con scansione Cardmarket STP: lingua e illustrazione.",
+        "source": "https://product-images.s3.cardmarket.com/1621/STP/794708/794708.jpg"
       },
       "799215": {
         "idExpansion": 5805,
@@ -37265,6 +37735,48 @@
         "ja",
         732336,
         null
+      ],
+      [
+        "op-OP01-006AA2",
+        "en",
+        729827,
+        null
+      ],
+      [
+        "op-OP01-084AA",
+        "en",
+        729809,
+        null
+      ],
+      [
+        "op-OP01-015AA",
+        "en",
+        794704,
+        null
+      ],
+      [
+        "op-OP01-052AA",
+        "en",
+        752011,
+        null
+      ],
+      [
+        "op-OP01-070AA1",
+        "en",
+        780213,
+        null
+      ],
+      [
+        "op-OP01-017AA2",
+        "en",
+        717498,
+        null
+      ],
+      [
+        "op-OP01-108AA",
+        "en",
+        717497,
+        null
       ]
     ],
     "unlisted": [
@@ -37310,11 +37822,6 @@
       },
       {
         "cardId": "op-OP01-006AA2",
-        "language": "en",
-        "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP01."
-      },
-      {
-        "cardId": "op-OP01-006AA2",
         "language": "und",
         "reason": "Lingua della stampa non verificata."
       },
@@ -37336,11 +37843,6 @@
       {
         "cardId": "op-OP01-014AA1",
         "language": "ja",
-        "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP01."
-      },
-      {
-        "cardId": "op-OP01-015AA",
-        "language": "en",
         "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP01."
       },
       {
@@ -37372,11 +37874,6 @@
         "cardId": "op-OP01-017AA2",
         "language": "ja",
         "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP01."
-      },
-      {
-        "cardId": "op-OP01-017AA2",
-        "language": "und",
-        "reason": "Lingua della stampa non verificata."
       },
       {
         "cardId": "op-OP01-017AA3",
@@ -37469,11 +37966,6 @@
         "reason": "Lingua della stampa non verificata."
       },
       {
-        "cardId": "op-OP01-052AA",
-        "language": "en",
-        "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP01."
-      },
-      {
         "cardId": "op-OP01-052AA2",
         "language": "en",
         "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP01."
@@ -37485,11 +37977,6 @@
       },
       {
         "cardId": "op-OP01-060AA1",
-        "language": "en",
-        "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP01."
-      },
-      {
-        "cardId": "op-OP01-070AA1",
         "language": "en",
         "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP01."
       },
@@ -37515,11 +38002,6 @@
       },
       {
         "cardId": "op-OP01-084AA",
-        "language": "en",
-        "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP01."
-      },
-      {
-        "cardId": "op-OP01-084AA",
         "language": "und",
         "reason": "Lingua della stampa non verificata."
       },
@@ -37530,11 +38012,6 @@
       },
       {
         "cardId": "op-OP01-094AA1",
-        "language": "und",
-        "reason": "Lingua della stampa non verificata."
-      },
-      {
-        "cardId": "op-OP01-108AA",
         "language": "und",
         "reason": "Lingua della stampa non verificata."
       },
@@ -37777,6 +38254,28 @@
         "source": "https://product-images.s3.cardmarket.com/1621/UP/708380/708380.jpg",
         "reason": "Scansione CM della stampa OP01-101 (Event Pack Vol. 2): confronto con illustrazione, codice e lingua locali."
       },
+      "717497": {
+        "idExpansion": 5262,
+        "cardIds": [
+          "op-OP01-108AA"
+        ],
+        "languages": [
+          "en"
+        ],
+        "reason": "Verifica visiva della stampa OP01-108 con scansione Cardmarket STP: lingua e illustrazione.",
+        "source": "https://product-images.s3.cardmarket.com/1621/STP/717497/717497.jpg"
+      },
+      "717498": {
+        "idExpansion": 5262,
+        "cardIds": [
+          "op-OP01-017AA2"
+        ],
+        "languages": [
+          "en"
+        ],
+        "reason": "Verifica visiva della stampa OP01-017 con scansione Cardmarket STP: lingua e illustrazione.",
+        "source": "https://product-images.s3.cardmarket.com/1621/STP/717498/717498.jpg"
+      },
       "717502": {
         "idExpansion": 5267,
         "cardIds": [
@@ -37831,6 +38330,28 @@
         ],
         "source": "https://product-images.s3.cardmarket.com/1621/UP/729803/729803.jpg",
         "reason": "Scansione CM della stampa OP01-006 (Japanese 1st Anniversary Set): confronto con illustrazione, codice e lingua locali."
+      },
+      "729809": {
+        "idExpansion": 5262,
+        "cardIds": [
+          "op-OP01-084AA"
+        ],
+        "languages": [
+          "en"
+        ],
+        "reason": "Verifica visiva della stampa OP01-084 con scansione Cardmarket STP: lingua e illustrazione.",
+        "source": "https://product-images.s3.cardmarket.com/1621/STP/729809/729809.jpg"
+      },
+      "729827": {
+        "idExpansion": 5262,
+        "cardIds": [
+          "op-OP01-006AA2"
+        ],
+        "languages": [
+          "en"
+        ],
+        "reason": "Verifica visiva della stampa OP01-006 con scansione Cardmarket STP: lingua e illustrazione.",
+        "source": "https://product-images.s3.cardmarket.com/1621/STP/729827/729827.jpg"
       },
       "732336": {
         "idExpansion": 5510,
@@ -37898,6 +38419,17 @@
         ],
         "source": "https://product-images.s3.cardmarket.com/1621/UP-JP/750622/750622.jpg",
         "reason": "Scansione CM della stampa OP01-016 (Jump GIGA — Spring 2023): confronto con illustrazione, codice e lingua locali."
+      },
+      "752011": {
+        "idExpansion": 5262,
+        "cardIds": [
+          "op-OP01-052AA"
+        ],
+        "languages": [
+          "en"
+        ],
+        "reason": "Verifica visiva della stampa OP01-052 con scansione Cardmarket STP: lingua e illustrazione.",
+        "source": "https://product-images.s3.cardmarket.com/1621/STP/752011/752011.jpg"
       },
       "763908": {
         "idExpansion": 5510,
@@ -38008,6 +38540,17 @@
         ],
         "source": "https://product-images.s3.cardmarket.com/1621/PB-XX/778619/778619.jpg",
         "reason": "Scansione CM della stampa OP01-004 (English Version 1st Anniversary Set): confronto con illustrazione, codice e lingua locali."
+      },
+      "780213": {
+        "idExpansion": 5262,
+        "cardIds": [
+          "op-OP01-070AA1"
+        ],
+        "languages": [
+          "en"
+        ],
+        "reason": "Verifica visiva della stampa OP01-070 con scansione Cardmarket STP: lingua e illustrazione.",
+        "source": "https://product-images.s3.cardmarket.com/1621/STP/780213/780213.jpg"
       },
       "780996": {
         "idExpansion": 5804,
@@ -38184,6 +38727,17 @@
         ],
         "source": "https://product-images.s3.cardmarket.com/1621/UP/786108/786108.jpg",
         "reason": "Scansione CM della stampa OP01-035 (Premium Card Collection — Bandai Card Games Fest. 23–24): confronto con illustrazione, codice e lingua locali."
+      },
+      "794704": {
+        "idExpansion": 5262,
+        "cardIds": [
+          "op-OP01-015AA"
+        ],
+        "languages": [
+          "en"
+        ],
+        "reason": "Verifica visiva della stampa OP01-015 con scansione Cardmarket STP: lingua e illustrazione.",
+        "source": "https://product-images.s3.cardmarket.com/1621/STP/794704/794704.jpg"
       },
       "799189": {
         "idExpansion": 5805,

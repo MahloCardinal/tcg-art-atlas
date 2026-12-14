@@ -442261,6 +442261,34 @@
       "low": 0.6
     },
     {
+      "cardId": "pk-cc_darkness-ablaze-019",
+      "productId": "cc_darkness-ablaze",
+      "language": "ja",
+      "idProduct": 523935,
+      "idExpansion": 3595,
+      "sourceName": "Charizard VMAX Starter Set",
+      "trend": 10.78,
+      "low": 3,
+      "avg": 16.71,
+      "avg1": 5.39,
+      "avg7": 15.02,
+      "avg30": 10.49
+    },
+    {
+      "cardId": "pk-cc_darkness-ablaze-020",
+      "productId": "cc_darkness-ablaze",
+      "language": "ja",
+      "idProduct": 523940,
+      "idExpansion": 3595,
+      "sourceName": "Charizard VMAX Starter Set",
+      "trend": 23.42,
+      "low": 9.99,
+      "avg": 17.8,
+      "avg1": 17.8,
+      "avg7": 33.08,
+      "avg30": 41.79
+    },
+    {
       "cardId": "pk-cc_champion-s-path-001",
       "productId": "cc_champion-s-path",
       "language": "en",
@@ -675533,6 +675561,19 @@
       "avg30": 7.83
     },
     {
+      "cardId": "pk-cc_hs-trainer-kit-gyarados-10",
+      "productId": "cc_hs-trainer-kit-gyarados",
+      "language": "en",
+      "idProduct": 279133,
+      "idExpansion": 1629,
+      "trend": 0.23,
+      "low": 0.02,
+      "avg": 0.17,
+      "avg1": 0.24,
+      "avg7": 0.25,
+      "avg30": 0.18
+    },
+    {
       "cardId": "pk-cc_hs-trainer-kit-raichu-1",
       "productId": "cc_hs-trainer-kit-raichu",
       "language": "en",
@@ -718328,6 +718369,19 @@
       "avg30": 70.29
     },
     {
+      "cardId": "pk-cc_sv-black-star-promos-no-500",
+      "productId": "cc_sv-black-star-promos",
+      "language": "en",
+      "idProduct": 784943,
+      "idExpansion": 5241,
+      "trend": 1.01,
+      "low": 0.25,
+      "avg": 1.51,
+      "avg1": 0.92,
+      "avg7": 0.89,
+      "avg30": 1.47
+    },
+    {
       "cardId": "pk-cc_me-black-star-promos-001",
       "productId": "cc_me-black-star-promos",
       "language": "en",
@@ -719691,6 +719745,19 @@
       "avg1": 10,
       "avg7": 9.84,
       "avg30": 9.04
+    },
+    {
+      "cardId": "pk-cc_me-black-star-promos-no-500",
+      "productId": "cc_me-black-star-promos",
+      "language": "en",
+      "idProduct": 865392,
+      "idExpansion": 6232,
+      "trend": 27.62,
+      "low": 19.99,
+      "avg": 24.77,
+      "avg1": 20,
+      "avg7": 29.81,
+      "avg30": 26.8
     },
     {
       "cardId": "pk-cc_generations-1",

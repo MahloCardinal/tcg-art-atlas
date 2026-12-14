@@ -711,6 +711,7 @@ export function marketCode(product,market){
 const views=card=>card.imageVersions?.length?card.imageVersions:[{image:card.image,language:card.imageLanguage}];
 // Product scans use distinct Cardmarket directories for each regional edition.
 const scanEditions={
+  5262:['en','STP'],
   5267:['en','PB-XX'],6625:['ja','PB-JP'],
   5303:['en','UP'],5510:['ja','UP-JP'],5230:['en','P'],5511:['ja','P-JP'],
   5805:['en','PRB01'],5804:['ja','PRB01-JP'],6242:['en','PRB02'],6233:['ja','PRB02-JP']

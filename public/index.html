@@ -78,18 +78,18 @@
         <a href="#catalogo/onepiece" class="home-game" data-home-game="onepiece"><img src="./logos/onepiece/onepiece_logo.webp" alt="One Piece" width="132" height="48"/><span>Esplora il catalogo <span aria-hidden="true">↗</span></span></a>
       </nav>
     </div>
-    <aside id="storage-notice" hidden>
-      <img src="./cookie.webp" alt="" width="40" height="40"/>
-      <span>I biscotti ci piace soprattutto cucinarli, qua vengono usati solo gli strumenti tecnici per le funzionalità utente</span>
-      <button type="button" aria-label="Chiudi avviso">×</button>
-    </aside>
   </main>
+  <aside id="storage-notice" hidden>
+    <img src="./cookie.webp" alt="" width="40" height="40"/>
+    <span>I biscotti ci piace soprattutto cucinarli, qua vengono usati solo gli strumenti tecnici per le funzionalità utente</span>
+    <button type="button" aria-label="Chiudi avviso">×</button>
+  </aside>
   <div class="layout show-expansions"><div id="route-loading" role="status" hidden><img src="./logos/tcg_art_atlas_logo.webp?v=1abe6b89" alt="" width="118" height="67"/><span>Caricamento</span></div>
     <section id="filters" hidden class="filters" aria-label="Filtri catalogo"><div class="mobile-filter-heading"><strong>Filtri</strong><button id="mobile-filter-close" class="icon-button" aria-label="Chiudi filtri"><span data-icon="close"></span></button></div>
       <div class="filter-bar">
         <details id="set-filter" class="multi-filter"><summary><span class="filter-label sr-only">Espansione</span><span class="filter-value">Ogni espansione</span></summary><div class="filter-options" role="group" aria-label="Espansioni"></div></details>
-        <details id="category-filter" class="multi-filter" hidden><summary><span class="filter-label sr-only">Tipo</span><span class="filter-value">Ogni tipo</span></summary><div class="filter-options" role="group" aria-label="Tipi One Piece"></div></details>
         <details id="rarity-filter" class="multi-filter"><summary><span class="filter-label sr-only">Rarità</span><span class="filter-value">Ogni rarità</span></summary><div class="filter-options" role="group" aria-label="Rarità"></div></details>
+        <details id="category-filter" class="multi-filter" hidden><summary><span class="filter-label sr-only">Tipo</span><span class="filter-value">Ogni tipo</span></summary><div class="filter-options" role="group" aria-label="Tipi One Piece"></div></details>
         <details id="type-filter" class="multi-filter"><summary><span class="filter-label sr-only" id="type-filter-label">Tipo</span><span class="filter-value">Ogni tipo</span></summary><div class="filter-options" role="group" aria-label="Tipi"></div></details>
         <label class="select-filter" for="art-filter"><span class="sr-only">Artwork</span><select id="art-filter"><option value="all" selected>Ogni artwork</option><option value="standard">Artwork standard</option><option value="alternative">Artwork alternative</option></select></label>
         <button id="reset-filters" disabled class="secondary-button filter-reset" aria-label="Azzera filtri" title="Azzera filtri"><span data-icon="reset"></span><span>Azzera filtri</span></button>
