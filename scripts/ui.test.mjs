@@ -267,6 +267,43 @@ test('Le espansioni terminano con i DON!! e affiancano i bordi dello stesso prod
   assert.deepEqual([...withDonLast([plain,different,normal,gold])],[normal,plain,gold,different]);
 });
 
+test('Teach OP09-093 conserva le ristampe e unisce le promo regionali per lingua',async()=>{
+  const {context}=fixture(),catalog=await loadCatalog();
+  const api=runInContext('({catalogPrints,cardPopupVersions,visibleCardResults,selectPopupVersion})',context);
+  const products=new Map(catalog.products.map(p=>[p.game+':'+p.id,p]));
+  const cards=catalog.cards.filter(c=>c.code==='OP09-093').flatMap(c=>api.catalogPrints(c,products));
+  const versions=api.cardPopupVersions(cards,cards[0],catalog.sets,catalog.products);
+  assert.equal(api.visibleCardResults(cards,'all').length,8);
+  assert.equal(versions.length,8);
+  for(const v of versions)assert.deepEqual(Array.from(v.imageVersions,i=>i.language).sort(),['en','ja']);
+  for(const [en,ja] of [['op-TCG635478','op-complete-ja-OP09-093_p6'],['op-TCG646572','op-reference-081cd748c3f8']]){
+    const first=api.selectPopupVersion(versions,en),second=api.selectPopupVersion(versions,ja);
+    assert.equal(first.versionKey,second.versionKey);
+    assert.equal(second.id,ja);
+    assert.equal(second.productId,ja.endsWith('_p6')?'OTHER':'OP12');
+  }
+});
+
+test('Apoo distingue le espansioni, riusa la scansione e mantiene i prezzi per lingua',async()=>{
+  const {context}=fixture(),catalog=await loadCatalog();
+  const api=runInContext('({catalogPrints,cardPopupVersions,visibleCardResults,cardmarketQuote})',context);
+  const products=new Map(catalog.products.map(p=>[p.game+':'+p.id,p]));
+  const cards=catalog.cards.filter(c=>c.code==='EB01-015').flatMap(c=>api.catalogPrints(c,products));
+  const tiles=api.visibleCardResults(cards,'all');
+  const versions=api.cardPopupVersions(cards,cards[0],catalog.sets,catalog.products);
+  assert.equal(tiles.length,8);
+  assert.equal(versions.length,8);
+  const base=tiles.find(c=>c.setId==='EB01'),deck=tiles.find(c=>c.setId==='ST24');
+  assert.notEqual(base.id,deck.id);
+  assert.equal(base.image,deck.image);
+  const guide=JSON.parse(await readFile(new URL('../public/cardmarket-prices.json',import.meta.url),'utf8'));
+  assert.equal(api.cardmarketQuote(guide,deck,'ST24','ja').idProduct,850750);
+  assert.equal(api.cardmarketQuote(guide,base,'EB01','ja').idProduct,754154);
+  const regular=versions.filter(v=>['EB01','PRB02','ST24'].includes(v.productId));
+  assert.equal(regular.length,4);
+  for(const v of regular)assert.deepEqual(Array.from(v.imageVersions,i=>i.language).sort(),['en','ja']);
+});
+
 test('Ivankov riunisce le traduzioni senza confondere full art, cornici e ristampe',async()=>{
   const {context}=fixture(),catalog=await loadCatalog(),api=runInContext('({cardPopupVersions,selectPopupVersion,visibleCardResults})',context),cards=catalog.cards.filter(c=>c.game==='onepiece'&&c.code==='OP06-003');
   const versions=api.cardPopupVersions(cards,cards[0],catalog.sets,catalog.products);
@@ -310,8 +347,8 @@ test('Le raccolte One Piece mostrano le provenienze specifiche senza perdere ris
   const base={game:'onepiece',name:'Luffy',code:'P-001',setId:'OTHER',image:'same.webp',imageLanguage:'en',productVersions:[{productId:'OTHER',setId:'OTHER',languages:['en']}]};
   const cards=[{...base,id:'a',variantLabel:'Carte da prodotti speciali · Premium Card Collection -25th Edition-'},{...base,id:'b',variantLabel:'GIFT COLLECTION 2023 [GC-01]'}];
   const versions=api.cardPopupVersions(cards,cards[0],[product],[product]),refs=api.popupExpansionReferences(versions,versions[0],'en');
-  assert.equal(refs.length,2,'Uno stesso contenitore generico può avere più provenienze della stessa scansione');
-  assert.deepEqual(Array.from(refs,version=>api.popupExpansionLabel(version,product)),['Premium Card Collection -25th Edition-','GIFT COLLECTION 2023 [GC-01]']);
+  assert.equal(refs.length,1);assert.equal(versions.length,2);
+  assert.deepEqual(Array.from(versions,version=>api.popupExpansionLabel(version,product)),['Premium Card Collection -25th Edition-','GIFT COLLECTION 2023 [GC-01]']);
   assert.ok(refs.every(ref=>ref.productId==='OTHER'&&ref.setId==='OTHER'),'I link continuano ad aprire il set corretto');
   const campaign={...base,id:'c',setId:'P',variantLabel:'Carte da eventi o campagne · Championship 2026 [Winner]',productVersions:[{productId:'PROMO_JP',setId:'P',languages:['en']}]};
   const variant=api.cardPopupVersions([campaign],campaign,[event],[event])[0];assert.equal(api.popupExpansionLabel(variant,event),'Championship 2026 [Winner]');
@@ -451,16 +488,20 @@ test('Tutti i mazzi ST e le loro lingue caricano il popup con un solo caricatore
     dialog.open=false;dialog.dispatchEvent(new document.defaultView.Event('close'));
     open(card.id,'card',product.id,view.language);
     const main=dialog.querySelector('#detail-image');
-    assert.equal(main.dataset.src,view.image,card.id+':'+product.id+':'+view.language);
+    const group=card.productVersions.find(p=>p.productId===product.id).printGroup;
+    const expected=group ? catalog.cards.find(c=>c.id===group.slice(group.indexOf(':')+1)) : card;
+    const source=expected.imageVersions?.find(v=>v.language===view.language)?.image || expected.image;
+    assert.equal(dialog.querySelectorAll('.expansion-reference').length,1);
+    assert.equal(main.dataset.src,source,card.id+':'+product.id+':'+view.language);
     assert.equal([...observers].filter(o=>o.targets.has(main)).length,1,'Un solo caricatore deve gestire la principale: '+card.id);
     if(!dialog.querySelector('.detail-variants'))withoutVariants++;
     for(const observer of [...observers])observer.callback([...observer.targets].map(target=>({target,isIntersecting:true})));
     for(const image of dialog.querySelectorAll('img[src]')){assert.notEqual(image.getAttribute('src'),'undefined');image.dispatchEvent(new document.defaultView.Event('load'));}
-    assert.equal(main.getAttribute('src'),view.image);assert.equal(main.className,'');
+    assert.equal(main.getAttribute('src'),source);assert.equal(main.className,'');
     // A cached image retained by a language/refresh patch must remain visible.
     Object.defineProperties(main,{complete:{configurable:true,value:true},naturalWidth:{configurable:true,value:600}});
     open(card.id,'refresh',product.id,view.language);
-    assert.equal(dialog.querySelector('#detail-image'),main);assert.equal(main.className,'');assert.equal(main.getAttribute('src'),view.image);
+    assert.equal(dialog.querySelector('#detail-image'),main);assert.equal(main.className,'');assert.equal(main.getAttribute('src'),source);
     tested++;
   }
   assert.ok(products.length>=36);assert.ok(tested>=1300);assert.ok(withoutVariants>0);

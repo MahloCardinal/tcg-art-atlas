@@ -55,8 +55,8 @@ function cardProductImages(card, setId) {
 function mergePopupLanguages(versions) {
   const signatures = new Map();
   const signatureFor = version => JSON.stringify([
-    version.game === 'onepiece' ? version.productId || version.setId : null,
-    version.translationGroup || version.imageVersions.map(image=>`${image.language}:${image.image}`).sort(),
+    version.printGroup?.startsWith('regional:') ? null : version.productId || version.setId,
+    version.printGroup || version.translationGroup || version.imageVersions.map(image=>`${image.language}:${image.image}`).sort(),
   ]);
   for (const version of versions) {
     const signature = signatureFor(version);
@@ -70,13 +70,13 @@ function mergePopupLanguages(versions) {
     const peers = signatures.get(signature);
     const languages = new Set(peers.map(peer=>peer.imageLanguage));
     // Reciprocal scan pairs identify translations, not merely a shared illustration.
-    const exclusive = version.translationGroup || !versions.some(other=>(version.game !== 'onepiece' || other.productId === version.productId) && !peers.includes(other) && version.imageVersions.some(image=>image.image===other.image));
+    const exclusive = version.translationGroup || !versions.some(other=>other.productId === version.productId && !peers.includes(other) && version.imageVersions.some(image=>image.image===other.image));
     const uniquePrints = version.game === 'onepiece' || languages.size === peers.length && new Set(peers.map(peer=>peer.id)).size === peers.length;
-    const translations = languages.size > 1 && uniquePrints && exclusive && peers.every(peer=>peer.imageVersions.some(image=>image.language===peer.imageLanguage && image.image===peer.image));
+    const translations = version.printGroup || languages.size > 1 && uniquePrints && exclusive && peers.every(peer=>peer.imageVersions.some(image=>image.language===peer.imageLanguage && image.image===peer.image));
     const prints = translations ? peers : [version];
     prints.forEach(print=>handled.add(print));
-    const primary = prints.find(print=>print.imageLanguage==='en') || version;
-    const languagePrints = translations && primary.game==='onepiece' && primary.imageLanguage==='en'
+    const primary = prints.find(print=>print.imageLanguage==='en' && print.imageVersions.length>1) || prints.find(print=>print.imageLanguage==='en') || version;
+    const languagePrints = translations && !primary.printGroup?.startsWith('regional:') && primary.game==='onepiece' && primary.imageLanguage==='en'
       ? prints.map(print=>({...print,variantLabel:primary.variantLabel,provenanceLabel:primary.provenanceLabel}))
       : prints;
     combined.push({...primary, imageVersions:primary.imageVersions, languagePrints});
@@ -84,7 +84,7 @@ function mergePopupLanguages(versions) {
   return combined.map(version => ({...version, imageVersions:version.imageVersions.filter(image => {
     if (image.language === version.imageLanguage || version.languagePrints.length > 1) return true;
     // An unverified shared translation must not act as another version's image.
-    return !combined.some(other=>other!==version && other.languagePrints.some(print=>print.id!==version.id && (print.image===image.image || (print.image!==version.image && print.imageVersions.some(view=>view.language===image.language && view.image===image.image)))));
+    return !combined.some(other=>other!==version && other.productId===version.productId && other.languagePrints.some(print=>print.id!==version.id && (print.image===image.image || (print.image!==version.image && print.imageVersions.some(view=>view.language===image.language && view.image===image.image)))));
   })}));
 }
 function cardPopupVersions(cards, card, sets, productCatalog = []) {
@@ -104,51 +104,42 @@ function cardPopupVersions(cards, card, sets, productCatalog = []) {
       }
       const provenanceLabel = collectionProvenance(other, set);
       if (provenanceLabel) label = `${setFullLabel(set)} · ${provenanceLabel}`;
-      return { ...other, setId: product.setId, productId, product:set, provenanceLabel, translationGroup:product.translationGroup, versionKey: `${other.id}:${productId}`, variantLabel: label, imageVersions: images, image: image.image, imageLanguage:image.language };
+      return { ...other, setId: product.setId, productId, product:set, provenanceLabel, printGroup:product.printGroup, translationGroup:product.translationGroup, versionKey: `${other.id}:${productId}`, variantLabel: label, imageVersions: images, image: image.image, imageLanguage:image.language };
     });
   });
   const confirmed = new Map();
   for (const version of versions) {
-    if (!version.translationGroup) continue;
-    const group = confirmed.get(version.translationGroup) || [];
+    const key = version.printGroup || version.translationGroup;
+    if (!key) continue;
+    const group = confirmed.get(key) || [];
     group.push(version);
-    confirmed.set(version.translationGroup,group);
+    confirmed.set(key,group);
   }
   for (const group of confirmed.values()) {
     if (group.length < 2) continue;
-    const images = group.map(print=>print.imageVersions.find(view=>view.language===print.imageLanguage));
+    // Regional promos may have additional scans. Keep the actual print behind each flag.
+    if (group[0].printGroup?.startsWith('regional:')) {
+      const byLanguage = new Map();
+      for (const print of group) {
+        if (!byLanguage.has(print.imageLanguage) || print.imageWidth > byLanguage.get(print.imageLanguage).width) byLanguage.set(print.imageLanguage, print.imageVersions.find(view=>view.image===print.image));
+      }
+      for (const print of group) print.imageVersions = [...byLanguage.values()];
+      continue;
+    }
+    const images = group[0].translationGroup ? group.map(print=>print.imageVersions.find(view=>view.language===print.imageLanguage)) : [...new Map(group.slice().sort((a,b)=>a.imageVersions.length-b.imageVersions.length).flatMap(print=>print.imageVersions.map(view=>[view.language,view]))).values()];
     for (const version of group) version.imageVersions = images;
   }
   return mergePopupLanguages(versions);
 }
-function popupVariantPreviews(versions, activeVersion) {
-  const groups = [];
-  for (const version of versions) {
-    const images = version.imageVersions;
-    const group = version.game === 'onepiece' && groups.find(peers => peers[0].game === 'onepiece' &&
-      peers.some(peer => peer.imageVersions.some(image => images.some(other => other.language === image.language && other.image === image.image))) &&
-      peers.every(peer => peer.imageVersions.every(image => !images.some(other => other.language === image.language && other.image !== image.image))));
-    if (group) group.push(version); else groups.push([version]);
-  }
-  return groups.map(peers => ({...(peers.find(version => version.versionKey === activeVersion?.versionKey) ||
-    peers.reduce((best, version) => version.imageVersions.length > best.imageVersions.length ? version : best)),
-    previewKey:peers.map(version=>version.versionKey).sort().join('|')}));
+function popupVariantPreviews(versions) {
+  return versions.map(version=>({...version,previewKey:version.versionKey}));
 }
-function popupExpansionReferences(versions, activeVersion, language) {
-  if (activeVersion.game !== 'onepiece') return [activeVersion];
-  const image = activeVersion.imageVersions.find(image => image.language === language);
-  const references = new Map();
-  for (const version of versions.flatMap(version => version.languagePrints || [version])) {
-    if (version.code !== activeVersion.code || !version.imageVersions.some(view => view.language === language && view.image === image?.image)) continue;
-    const key = `${version.productId}:${version.provenanceLabel || ''}`;
-    const previous=references.get(key);
-    if (!previous || previous.imageLanguage !== language && version.imageLanguage === language) references.set(key, version);
-  }
-  return references.size ? [...references.values()] : [activeVersion];
+function popupExpansionReferences(versions, activeVersion) {
+  return [activeVersion];
 }
 function selectPopupVersion(versions, cardId, setId) {
   const prints = version=>version.languagePrints || [version];
-  const version = versions.find(version=>prints(version).some(print=>print.id===cardId && print.productId===setId)) || versions.find(version=>prints(version).some(print=>print.id===cardId && print.setId===setId)) || versions.find(version=>prints(version).some(print=>print.id===cardId));
+  const version = versions.find(version=>prints(version).some(print=>(print.id===cardId || print.id===cardId+'@'+setId) && print.productId===setId)) || versions.find(version=>prints(version).some(print=>print.id===cardId && print.setId===setId)) || versions.find(version=>prints(version).some(print=>print.id===cardId));
   if (!version) return undefined;
   const print = prints(version).find(print=>print.id===cardId && (print.productId===setId || print.setId===setId)) || prints(version).find(print=>print.id===cardId) || version;
   return {...version, ...print, versionKey:version.versionKey, imageVersions:version.imageVersions, languagePrints:version.languagePrints};
@@ -287,7 +278,7 @@ function createCardDialog({
     const versions = popupLanguages(activeVersion.imageVersions);
     if (preferredLanguage) popupLanguage = preferredLanguage;
     const image = versions.find(version => version.language === popupLanguage) || versions[0];
-    const translatedPrint = activeVersion.languagePrints?.find(print=>print.imageLanguage===image.language);
+    const translatedPrint = activeVersion.languagePrints?.find(print=>print.imageLanguage===image.language && print.image===image.image) || (activeVersion.printGroup ? variants.find(v=>v.versionKey===activeVersion.versionKey) : undefined);
     if (translatedPrint) {
       card = cardsById.get(translatedPrint.id);
       activeVersion = selectPopupVersion(variants,translatedPrint.id,translatedPrint.productId);
@@ -358,7 +349,7 @@ function createCardDialog({
     if (!card) return;
     const version = selectPopupVersion(cardPopupVersions(catalog.cards,card,catalog.sets,catalog.products),card.id,currentCardProductId);
     if (!version || !popupLanguages(version.imageVersions).some(image=>image.language===language)) return;
-    const print = version.languagePrints?.find(print=>print.imageLanguage===language) || version;
+    const print = version.languagePrints?.find(print=>print.imageLanguage===language && print.image===version.imageVersions.find(view=>view.language===language)?.image) || version;
     openCard(print.id,'language',print.productId,language);
   }
   function stepCard(delta) {

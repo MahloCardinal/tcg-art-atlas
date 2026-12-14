@@ -189,27 +189,52 @@ function cardArtworkKey(card) {
   const artwork = card.game === 'onepiece' && card.category === 'DON!!' ? card.artworkGroup || card.id : card.game === 'pokemon' && card.artworkGroup ? card.artworkGroup : card.code;
   return `${card.game}:${artwork}`;
 }
-// Verified Pokemon reprints share an illustration; each printed card keeps its own ID.
+// Expand references only after loading a chunk. A print reuses its source scans.
+function catalogPrints(card, products) {
+  if (!(card.productVersions?.length > 1)) return [card];
+  const primary = card.productVersions.find(p=>p.setId===card.setId && p.languages.includes(card.imageLanguage)) || card.productVersions[0];
+  const images = languageImages(card);
+  return card.productVersions.map(product => {
+    const views = images.filter(view=>product.languages.includes(view.language));
+    const image = views.find(view=>view.language===card.imageLanguage) || views[0];
+    const origin = products.get(card.game+':'+product.productId);
+    return {...card, id:product===primary ? card.id : card.id+'@'+product.productId,
+      productId:product.productId, productVersions:[product], setIds:[product.setId], setId:product.setId,
+      releaseDate:origin?.releaseDate || card.releaseDate, imageVersions:views,
+      image:image.image,imageLanguage:image.language,imageWidth:image.width||card.imageWidth,imageHeight:image.height||card.imageHeight,
+      variantLabel:product.setId===card.setId ? card.variantLabel : ''};
+  });
+}
+function printScope(card) {
+  return card.productVersions?.[0]?.productId || card.productId || card.setId;
+}
 function groupCardResults(cards) {
   const groups = new Map();
   for (const card of cards) {
-    const key = cardArtworkKey(card);
+    const key = cardArtworkKey(card)+':'+printScope(card);
     const previous = groups.get(key);
     if (!previous || (card.game === 'onepiece' && previous.isAlternative && !card.isAlternative)) groups.set(key, card);
   }
-  return [...groups.values()];
+  const regions = new Set();
+  return [...groups.values()].filter(card=>{
+    const group=card.productVersions?.[0]?.printGroup;
+    if (!group?.startsWith('regional:')) return true;
+    if (regions.has(group)) return false;
+    regions.add(group);
+    return true;
+  });
 }
 function visibleCardResults(cards, art = 'standard') {
   if (art === 'standard') return groupCardResults(cards);
   const translations = new Map(), translationKeys = new Map();
   for (const card of cards) {
-    const confirmed = card.productVersions?.find(product=>product.translationGroup)?.translationGroup;
+    const confirmed = card.productVersions?.[0]?.printGroup || card.productVersions?.[0]?.translationGroup;
     if (confirmed) {
       translationKeys.set(card.id,`confirmed:${card.game}:${confirmed}`);
       continue;
     }
     if (card.game !== 'onepiece' || !card.imageVersions || card.imageVersions.length < 2) continue;
-    const signature = JSON.stringify([card.code,(card.productVersions || []).map(product=>product.productId).sort(),card.imageVersions.map(image=>`${image.language}:${image.image}`).sort()]);
+    const signature = JSON.stringify([cardArtworkKey(card),printScope(card),card.imageVersions.map(image=>`${image.language}:${image.image}`).sort()]);
     if (!translations.has(signature)) translations.set(signature,[]);
     translations.get(signature).push(card);
   }
@@ -221,9 +246,12 @@ function visibleCardResults(cards, art = 'standard') {
   for (const card of cards) {
     // Shared scans and verified translations have one tile; popup editions remain intact.
     const translation = translationKeys.get(card.id);
-    const key = card.game === 'pokemon' ? cardArtworkKey(card) : translation || `onepiece:${card.code}:${card.image}`;
+    const origin = printScope(card);
+    const key = translation || (card.game === 'pokemon' ? cardArtworkKey(card)+':'+origin : JSON.stringify([card.code,origin,card.image,card.printOrigin]));
     const previous = illustrations.get(key);
-    if (!previous || (translation && previous.imageLanguage !== 'en' && card.imageLanguage === 'en')) illustrations.set(key,card);
+    const preferEnglish = previous?.imageLanguage !== 'en' && card.imageLanguage === 'en';
+    const moreLanguages = previous?.imageLanguage===card.imageLanguage && (card.imageVersions?.length||1)>(previous?.imageVersions?.length||1);
+    if (!previous || translation && (preferEnglish || moreLanguages)) illustrations.set(key,card);
   }
   return [...illustrations.values()];
 }
@@ -428,7 +456,7 @@ function createCatalogLoader(metadata, loadFile, transform = card => card) {
       const {file,resolve,reject}=queue.shift();active++;
       Promise.resolve().then(()=>loadFile(file)).then(cards=>{
         if(!Array.isArray(cards)||cards.length!==file.count||cards.some(card=>card.game!==file.game))throw Error('Blocco catalogo non valido');
-        chunks.set(file.key,cards.map(transform));
+        chunks.set(file.key,cards.flatMap(card=>transform(card)));
         loadedCards=undefined;
       }).then(resolve,reject).finally(()=>{active--;pump();});
     }
@@ -449,9 +477,9 @@ function createCatalogLoader(metadata, loadFile, transform = card => card) {
 }
 function filterCardProjection(card) {
   const result = {};
-  for (const key of ['id','game','name','code','codes','number','numbers','printedNumber','illustrator','category','rarity','rarities','types','colors','isAlternative','artworkGroup','image','imageLanguage','releaseDate','productId','setId','setIds']) if (Object.hasOwn(card,key)) result[key]=card[key];
+  for (const key of ['id','game','name','code','codes','number','numbers','printedNumber','illustrator','category','rarity','rarities','types','colors','isAlternative','artworkGroup','image','imageLanguage','releaseDate','productId','setId','setIds','printOrigin']) if (Object.hasOwn(card,key)) result[key]=card[key];
   if (card.imageVersions) result.imageVersions=card.imageVersions.map(({image,language})=>({image,language}));
-  if (card.productVersions) result.productVersions=card.productVersions.map(({productId,setId,translationGroup})=>({productId,setId,translationGroup}));
+  if (card.productVersions) result.productVersions=card.productVersions.map(({productId,setId,translationGroup,printGroup})=>({productId,setId,translationGroup,printGroup}));
   return result;
 }
 function createCardFilterWorker(url, {Worker: WorkerClass = globalThis.Worker} = {}) {

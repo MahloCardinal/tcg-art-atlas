@@ -273,7 +273,9 @@ html[data-app-loading=true] .app-loading::after,#route-loading::after{order:-1}
 @media (min-width:701px) { .site-footer { background:#292d3b00; backdrop-filter:none; -webkit-backdrop-filter:none; } }
 #storage-notice:not([hidden]) { position:fixed; z-index:1000; inset:auto 0 64px; display:flex; align-items:center; gap:8px; margin:0 auto; width:min(94%,510px); background:#171922f5; color:#eee; border:1px solid #ffffff30; border-radius:8px; padding:5px 6px 5px 14px; font-size:12px; line-height:1.4; }
 #storage-notice img { flex:none; object-fit:contain; }
-#storage-notice button { flex:none; width:36px; height:36px; background:transparent; color:inherit; border:0; font-size:24px; cursor:pointer; }
+#storage-notice button { display:grid; place-items:center; flex:none; width:36px; height:36px; padding:0; background:transparent; color:inherit; border:0; cursor:pointer; }
+#storage-notice button span { display:flex; }
+#storage-notice button svg { width:20px; height:20px; }
 .home-page { flex-direction:column; justify-content:center; }
 .home-page .home-content { margin-block:auto; }
 .mobile-wordmark, .mobile-brand-symbol { display:none; }
@@ -406,10 +408,10 @@ html[data-app-loading=true] .app-loading::after,#route-loading::after{order:-1}
   .home-content { padding:clamp(72px,19vh,166px) 20px 36px; }
   .home-content h2 { max-width:14em; font-size:clamp(28px,8vw,42px); }
   .home-description { margin-top:14px; }
-  .home-games { display:grid; gap:9px; margin-top:24px; }
-  .home-game { flex-direction:row; align-items:center; min-height:62px; padding:8px 13px; gap:12px; }
-  .home-game img { width:94px; height:37px; flex:none; }
-  .home-game>span { gap:9px; font-size:12px; }
+  .home-games { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:9px; margin-top:24px; }
+  .home-game { min-width:0; padding:16px 10px; gap:14px; }
+  .home-game img { align-self:center; max-width:100%; }
+  .home-game>span { gap:4px; font-size:11px; align-items:center; }
 
   .catalog, .catalog:has(#cards-page:not([hidden])) { padding:14px 14px 32px; }
   .catalog-toolbar { gap:8px; margin-bottom:12px; scroll-margin-top:62px; }

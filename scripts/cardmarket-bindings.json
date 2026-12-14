@@ -10924,11 +10924,6 @@
     ],
     "unlisted": [
       {
-        "cardId": "op-unverified-OP09-093AA",
-        "language": "und",
-        "reason": "Lingua della scansione non verificata nel catalogo locale"
-      },
-      {
         "cardId": "op-unverified-OP12-006AA1",
         "language": "und",
         "reason": "Lingua della scansione non verificata nel catalogo locale"
@@ -45035,12 +45030,25 @@
         "en",
         816842,
         2
+      ],
+      [
+        "op-TCG615591",
+        "ja",
+        808777,
+        2
+      ],
+      [
+        "op-TCG615593",
+        "ja",
+        808779,
+        2
       ]
     ],
     "unlisted": [],
     "verificationNotes": [
       "Associazioni fissate per codice, prodotto, lingua e tipo di stampa; il refresh giornaliero non riassegna gli ID.",
-      "Le anteprime esterne possono confondere normale, foil, full art e alternate art. Non usare il prezzo o l’ordine numerico degli ID per scegliere una versione."
+      "Le anteprime esterne possono confondere normale, foil, full art e alternate art. Non usare il prezzo o l’ordine numerico degli ID per scegliere una versione.",
+      "ST21-014 e ST21-015 Parallel giapponesi: immagini Bandai ST21-014_p1 e ST21-015_p1, schede V2 confermate dalla raccolta Asia di Holotrends (808777, 808779)."
     ]
   },
   "ST22": {

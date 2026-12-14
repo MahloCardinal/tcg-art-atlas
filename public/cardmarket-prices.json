@@ -88676,6 +88676,32 @@
       "avg30": 17.18
     },
     {
+      "cardId": "op-TCG615591",
+      "productId": "ST21",
+      "language": "ja",
+      "idProduct": 808777,
+      "idExpansion": 5999,
+      "trend": 5.32,
+      "low": 20,
+      "avg": 29.99,
+      "avg1": 29.99,
+      "avg7": 25.63,
+      "avg30": 37.08
+    },
+    {
+      "cardId": "op-TCG615593",
+      "productId": "ST21",
+      "language": "ja",
+      "idProduct": 808779,
+      "idExpansion": 5999,
+      "trend": 41.92,
+      "low": 25,
+      "avg": 39.9,
+      "avg1": 39.9,
+      "avg7": 35.69,
+      "avg30": 28.62
+    },
+    {
       "cardId": "op-ST22-preview-ST22-001",
       "productId": "ST22",
       "language": "en",

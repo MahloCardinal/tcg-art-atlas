@@ -25,7 +25,7 @@ function priceEntry(guide,cardId,product,language){
     index=new Map(guide.entries.map(entry=>[JSON.stringify([entry.cardId,entry.productId,entry.language]),entry]));
     priceIndexes.set(guide,index);
   }
-  return index.get(JSON.stringify([cardId,product,language]));
+  return index.get(JSON.stringify([cardId?.split('@')[0],product,language]));
 }
 const cardmarketPricesRequests = new Map();
 function loadCardmarketPrices(game = 'onepiece') {
@@ -93,8 +93,7 @@ async function collectionValue(list, cardsById) {
   for(const id of ids){
     const card=cardsById.get(id),guide=guides.get(card?.game),lang=list.prints?.[id]?.language||card?.imageLanguage||card?.imageVersions?.[0]?.language;
     const savedProduct=list.prints?.[id]?.product;
-    const product=card?.productVersions?.length === 1
-      ? card.productVersions[0].productId : savedProduct || card?.productId || card?.setId;
+    const product=savedProduct || card?.productVersions?.[0]?.productId || card?.productId || card?.setId;
     const entry=card && priceEntry(guide,id,product,lang);
     if (!entry) { missing++; continue; }
     const {age:guideAge,history}=guideDates.get(card.game);

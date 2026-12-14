@@ -776,34 +776,13 @@ function showRouteLoading(){
   backTop.hidden=true;
 }
 const storageNotice = $('#storage-notice');
-function dismissStorageNotice() {
-  noticeObserver.disconnect();
-  storageNotice.hidePopover?.();
+let noticeClosed = false;
+try { noticeClosed = sessionStorage.getItem('atlas.noticeClosed') === '1'; } catch {}
+storageNotice.querySelector('button').addEventListener('click', () => {
+  noticeClosed = true;
   storageNotice.hidden = true;
   try { sessionStorage.setItem('atlas.noticeClosed','1'); } catch {}
-}
-// Keep the close button interactive even when a native modal makes the page inert.
-const noticeModals = [];
-const noticeObserver = new MutationObserver(syncStorageNotice);
-function syncStorageNotice(changes = []) {
-  for (const {type,target} of changes) {
-    if (type !== 'attributes') continue;
-    const index = noticeModals.indexOf(target);
-    if (index >= 0) noticeModals.splice(index,1);
-    if (target.open) noticeModals.push(target);
-  }
-  const parent = noticeModals.at(-1) || document.body;
-  if (storageNotice.parentElement !== parent) parent.append(storageNotice);
-  if (storageNotice.showPopover && !storageNotice.matches(':popover-open')) storageNotice.showPopover();
-}
-storageNotice.hidden = false;
-try { storageNotice.hidden = sessionStorage.getItem('atlas.noticeClosed') === '1'; } catch {}
-if (!storageNotice.hidden) {
-  if (storageNotice.showPopover) storageNotice.popover = 'manual';
-  storageNotice.querySelector('button').addEventListener('click', dismissStorageNotice);
-  for (const dialog of $$('dialog')) noticeObserver.observe(dialog,{attributes:true,attributeFilter:['open'],childList:true});
-  syncStorageNotice();
-}
+});
 
 window.history.scrollRestoration = 'manual';
 const sectionPositions = new Map();
@@ -905,7 +884,7 @@ function favoriteMarkup(card, detail = false, product=card.setId,language=card.i
 function displayedPrint(card,saved) {
   const displaySet=cardDisplaySet(card,state.sets,catalog.sets).id;
   const product=saved?.product || card.productVersions?.find(print=>print.setId===displaySet || print.productId===displaySet)?.productId || displaySet;
-  const images=cardProductImages(card,product);
+  const images=cardProductImages((saved?.product && cardsById.get(card.id+'@'+product)) || card,product);
   const image=images.find(image=>image.language===(saved?.language || card.imageLanguage)) || images[0];
   return {product,language:image.language,image};
 }
@@ -932,6 +911,7 @@ function render(loading = false) {
   const home = state.view === 'home';
   document.documentElement.dataset.view = state.view;
   $('#home-page').hidden = !home;
+  storageNotice.hidden = !home || noticeClosed;
   $('.layout').hidden = home;
   $('.skip-link').href = home ? '#home-page' : '#gallery';
   $('.skip-link').textContent = home ? 'Vai al contenuto' : 'Vai alle carte';
@@ -1131,7 +1111,7 @@ async function requestListCards(ids) {
     listCardLocations ??= loadCatalogFile(index).then(rows=>new Map(rows.flatMap((ids,position)=>ids.map(id=>[id,catalogData.cardFiles[position].key]))))
       .catch(error=>{listCardLocations=undefined;throw error;});
     const locations=await listCardLocations;
-    const keys=new Set(ids.map(id=>locations.get(id)).filter(Boolean));
+    const keys=new Set(ids.map(id=>locations.get(id.split('@')[0])).filter(Boolean));
     if (keys.size) await requestCards(['pokemon','onepiece'],{keys},false);
   } else await requestCards(['pokemon','onepiece'],undefined,false);
   for (const id of ids) if (!cardsById.has(id)) unavailableListCards.add(id);
@@ -1795,6 +1775,15 @@ function loadCatalogFile(file) {
     document.head.append(script);
   });
 }
+let productsById;
+function displayPrints(card) {
+  return catalogPrints(card,productsById).map(print=>{
+    const product=productsById.get(print.game+':'+printScope(print));
+    const display=displayCard(print);
+    if (product?.collection) display.printOrigin=collectionProvenance(print,product);
+    return display;
+  });
+}
 function displayCard(card) {
   return {...card,setName:setLabels.get(card.game+':'+card.setId),image:imageAssetURL(card.image,assetBase,card.imageRevision),imageVersions:card.imageVersions?.map(version=>({...version,image:imageAssetURL(version.image,assetBase,card.imageRevision)}))};
 }
@@ -1839,12 +1828,13 @@ function requestCatalog() {
 }
 function initialize() {
   try {
+    productsById=new Map(catalogData.products.map(product=>[product.game+':'+product.id,product]));
     const displaySets = catalogData.sets.map(set => ({ ...set, name: formatSetName(set.name, set.game) }));
     setLabels = setDisplayLabels(displaySets);
     setIllustratorAliases(catalogData.illustratorAliases);
     expansionCategories = new Map(['pokemon','onepiece'].flatMap(game => [...expansionCategoryMap(displaySets.filter(set => set.game === game))]));
-    catalog = {...catalogData,cards:catalogData.cards.map(displayCard),sets:displaySets.map(set=>({...set,image:set.image?new URL(set.image.replace(/^\//,''),assetBase).href:'',symbol:set.symbol?new URL(set.symbol,assetBase).href:''}))};
-    catalogLoader=createCatalogLoader(catalogData,loadCatalogFile,displayCard);
+    catalog = {...catalogData,cards:catalogData.cards.flatMap(displayPrints),sets:displaySets.map(set=>({...set,image:set.image?new URL(set.image.replace(/^\//,''),assetBase).href:'',symbol:set.symbol?new URL(set.symbol,assetBase).href:''}))};
+    catalogLoader=createCatalogLoader(catalogData,loadCatalogFile,displayPrints);
     artistExpansionNames=new Map([...setLabels,...catalog.products.map(product=>[product.game+':'+product.id,product.name])]);
     cardsById=new Map(catalog.cards.map(card=>[card.id,card]));
     try { const saved = loadCollection(localStorage); collection = saved.collection; if (saved.needsMigration) persist(); }
