@@ -4074,7 +4074,13 @@
         1
       ]
     ],
-    "unlisted": [],
+    "unlisted": [
+      {
+        "cardId": "op-optcg-don-card-don-op15",
+        "language": "en",
+        "reason": "DON!! a bordo oro verificato su OP.TCG, abbinamento specifico da verificare."
+      }
+    ],
     "sharedProducts": {},
     "reviewNotes": [
       "Codice ed edizione verificati nel Product Catalog CardMarket. Le tabelle sono curate: non riassegnare durante il refresh.",
@@ -24397,11 +24403,6 @@
         "reason": "Lingua della stampa non verificata."
       },
       {
-        "cardId": "op-unverified-OP06-022AA1",
-        "language": "und",
-        "reason": "Lingua della stampa non verificata."
-      },
-      {
         "cardId": "op-unverified-OP06-025AA1",
         "language": "und",
         "reason": "Lingua della stampa non verificata."
@@ -26844,11 +26845,6 @@
         "cardId": "op-unverified-OP05-077AA",
         "language": "und",
         "reason": "Lingua della stampa non verificata."
-      },
-      {
-        "cardId": "op-OP05-091_p3",
-        "language": "en",
-        "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP05."
       },
       {
         "cardId": "op-unverified-OP05-098AA1",
@@ -34812,6 +34808,11 @@
         "cardId": "op-OP02-120AA2",
         "language": "und",
         "reason": "Lingua della stampa non verificata."
+      },
+      {
+        "cardId": "op-optcg-op02-009-squard-p1",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
       }
     ],
     "sharedProducts": {
@@ -47270,7 +47271,18 @@
         1
       ]
     ],
-    "unlisted": [],
+    "unlisted": [
+      {
+        "cardId": "op-optcg-st29-004-sanji-alt",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
+      },
+      {
+        "cardId": "op-optcg-st29-014-roronoa-zoro-alt",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
+      }
+    ],
     "verificationNotes": [
       "Associazioni fissate per codice, prodotto, lingua e tipo di stampa; il refresh giornaliero non riassegna gli ID.",
       "Le anteprime esterne possono confondere normale, foil, full art e alternate art. Non usare il prezzo o l’ordine numerico degli ID per scegliere una versione."
@@ -47659,7 +47671,23 @@
         1
       ]
     ],
-    "unlisted": [],
+    "unlisted": [
+      {
+        "cardId": "op-optcg-st30-016-can-you-still-fight-luffy-of-course-alt",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
+      },
+      {
+        "cardId": "op-optcg-st30-017-and-you-get-yourself-in-big-trouble-alt",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
+      },
+      {
+        "cardId": "op-optcg-st30-015-the-name-of-this-era-is-whitebeard-alt",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
+      }
+    ],
     "verificationNotes": [
       "Associazioni fissate per codice, prodotto, lingua e tipo di stampa; il refresh giornaliero non riassegna gli ID.",
       "Le anteprime esterne possono confondere normale, foil, full art e alternate art. Non usare il prezzo o l’ordine numerico degli ID per scegliere una versione."
@@ -58939,6 +58967,246 @@
         "cardId": "op-complete-ja-OP06-118_r1",
         "language": "ja",
         "reason": "Controllate tutte le 12 schede CM del codice OP06-118: nessuna è attribuita a PRB01. Le Manga V.3 di OP06 sono prodotti di un’altra espansione; non attribuirne automaticamente il prezzo alla ristampa PRB01."
+      },
+      {
+        "cardId": "op-optcg-op03-060-kalifa-p2",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
+      },
+      {
+        "cardId": "op-optcg-op06-106-kouzuki-hiyori-p2",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
+      },
+      {
+        "cardId": "op-optcg-op01-041-kouzuki-momonosuke-p3",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
+      },
+      {
+        "cardId": "op-optcg-op01-016-nami-p8",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
+      },
+      {
+        "cardId": "op-optcg-op01-041-kouzuki-momonosuke-p2",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
+      },
+      {
+        "cardId": "op-optcg-op02-106-tsuru-p4",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
+      },
+      {
+        "cardId": "op-optcg-op03-060-kalifa-p1",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
+      },
+      {
+        "cardId": "op-optcg-op02-106-tsuru-p3",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
+      },
+      {
+        "cardId": "op-optcg-op03-113-charlotte-perospero-p2",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
+      },
+      {
+        "cardId": "op-optcg-op06-036-ryuma-p4",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
+      },
+      {
+        "cardId": "op-optcg-op03-003-izo-p3",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
+      },
+      {
+        "cardId": "op-optcg-op04-089-bartolomeo-p4",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
+      },
+      {
+        "cardId": "op-optcg-op01-006-otama-p2",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
+      },
+      {
+        "cardId": "op-optcg-op03-003-izo-p6",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
+      },
+      {
+        "cardId": "op-optcg-op05-082-shirahoshi-p2",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
+      },
+      {
+        "cardId": "op-optcg-op05-034-baby-5-p3",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
+      },
+      {
+        "cardId": "op-optcg-op02-018-marco-p3",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
+      },
+      {
+        "cardId": "op-optcg-op02-018-marco-p4",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
+      },
+      {
+        "cardId": "op-optcg-op06-065-vinsmoke-niji-p4",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
+      },
+      {
+        "cardId": "op-optcg-op03-089-brannew-p5",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
+      },
+      {
+        "cardId": "op-optcg-op06-067-vinsmoke-yonji-p4",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
+      },
+      {
+        "cardId": "op-optcg-op01-033-izo-p2",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
+      },
+      {
+        "cardId": "op-optcg-op03-110-charlotte-smoothie-p2",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
+      },
+      {
+        "cardId": "op-optcg-op05-015-belo-betty-p3",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
+      },
+      {
+        "cardId": "op-optcg-op01-033-izo-p4",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
+      },
+      {
+        "cardId": "op-optcg-op06-023-arlong-p1",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
+      },
+      {
+        "cardId": "op-optcg-op04-100-capone-gang-bege-p3",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
+      },
+      {
+        "cardId": "op-optcg-op03-110-charlotte-smoothie-p3",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
+      },
+      {
+        "cardId": "op-optcg-op06-060-vinsmoke-ichiji-p1",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
+      },
+      {
+        "cardId": "op-optcg-op05-105-satori-p2",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
+      },
+      {
+        "cardId": "op-optcg-st04-003-kaido-p3",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
+      },
+      {
+        "cardId": "op-optcg-op03-108-charlotte-cracker-p2",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
+      },
+      {
+        "cardId": "op-optcg-op01-051-eustass-captain-kid-p3",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
+      },
+      {
+        "cardId": "op-optcg-op02-089-judgment-of-hell-p1",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
+      },
+      {
+        "cardId": "op-optcg-op01-047-trafalgar-law-p3",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
+      },
+      {
+        "cardId": "op-optcg-op01-024-monkey-d-luffy-p2",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
+      },
+      {
+        "cardId": "op-optcg-op03-057-three-thousand-worlds-p1",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
+      },
+      {
+        "cardId": "op-optcg-op03-089-brannew-p3",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
+      },
+      {
+        "cardId": "op-optcg-op03-089-brannew-p4",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
+      },
+      {
+        "cardId": "op-optcg-op03-057-three-thousand-worlds-p3",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
+      },
+      {
+        "cardId": "op-optcg-op03-056-sanji-s-pilaf-r",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
+      },
+      {
+        "cardId": "op-optcg-op05-115-two-hundred-million-volts-amaru-r",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
+      },
+      {
+        "cardId": "op-optcg-op04-036-donquixote-family-r",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
+      },
+      {
+        "cardId": "op-optcg-op02-117-ice-age-r",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
+      },
+      {
+        "cardId": "op-optcg-op03-057-three-thousand-worlds-r",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
+      },
+      {
+        "cardId": "op-optcg-op04-056-gum-gum-red-roc-r",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
+      },
+      {
+        "cardId": "op-optcg-op05-057-hound-blaze-r",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
+      },
+      {
+        "cardId": "op-optcg-op02-089-judgment-of-hell-r",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
       }
     ],
     "sharedProducts": {
@@ -65929,7 +66197,48 @@
         null
       ]
     ],
-    "unlisted": [],
+    "unlisted": [
+      {
+        "cardId": "op-optcg-op06-047-charlotte-pudding-alt",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
+      },
+      {
+        "cardId": "op-optcg-st02-007-jewelry-bonney",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
+      },
+      {
+        "cardId": "op-optcg-p-075-monkey-d-luffy",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
+      },
+      {
+        "cardId": "op-optcg-p-073-sabo",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
+      },
+      {
+        "cardId": "op-optcg-p-074-portgas-d-ace",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
+      },
+      {
+        "cardId": "op-optcg-op04-096-corrida-coliseum-r1",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
+      },
+      {
+        "cardId": "op-optcg-st13-010-portgas-d-ace-r1",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
+      },
+      {
+        "cardId": "op-optcg-st13-014-monkey-d-luffy-r1",
+        "language": "en",
+        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
+      }
+    ],
     "sharedProducts": {
       "838691": {
         "cardIds": [
@@ -70590,7 +70899,8 @@
       "ja": 5510
     },
     "scopedCardIds": [
-      "op-complete-ja-OP05-036_p1"
+      "op-complete-ja-OP05-036_p1",
+      "op-TCG584366"
     ],
     "bindings": [
       [
@@ -70598,9 +70908,28 @@
         "ja",
         804878,
         1
+      ],
+      [
+        "op-TCG584366",
+        "en",
+        794718,
+        1
       ]
     ],
-    "unlisted": []
+    "unlisted": [],
+    "externalProducts": {
+      "794718": {
+        "idExpansion": 5262,
+        "cardIds": [
+          "op-TCG584366"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Special-Tournaments-Promos/Rebecca-OP05-091-V1",
+        "reason": "Rebecca OP05-091, premio Championship 2024 October Wave 3, Top 8."
+      }
+    }
   },
   "EVENT_PACK_3": {
     "editions": {
@@ -70732,5 +71061,499 @@
       ]
     ],
     "unlisted": []
+  },
+  "ST37": {
+    "editions": {},
+    "bindings": [],
+    "unlisted": [
+      {
+        "cardId": "op-optcg-st37-001-monkey-d-luffy",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st37-001-monkey-d-luffy-alt",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st37-002-usopp",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st37-002-usopp-alt",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st37-003-sanji",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st37-003-sanji-alt",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st37-004-tony-tony-chopper",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st37-004-tony-tony-chopper-alt",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st37-005-nami",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st37-005-nami-alt",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st37-006-portgas-d-ace",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st37-006-portgas-d-ace-alt",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st37-007-monkey-d-luffy",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st37-007-monkey-d-luffy-alt",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st37-008-roronoa-zoro",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st37-008-roronoa-zoro-alt",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st37-009-igaram",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st37-009-igaram-alt",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st37-010-koza",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st37-010-koza-alt",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st37-011-smoker",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st37-011-smoker-alt",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st37-012-chaka-pell",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st37-012-chaka-pell-alt",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st37-013-nefeltari-vivi-karoo",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st37-013-nefeltari-vivi-karoo-alt",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st37-014-eyelashes",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st37-014-eyelashes-alt",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st37-015-you-re-the-one-who-s-a-minnow",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st37-015-you-re-the-one-who-s-a-minnow-alt",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st37-016-you-still-don-t-get-it",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st37-016-you-still-don-t-get-it-alt",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st37-017-i-m-gonna-defeat-you",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st37-017-i-m-gonna-defeat-you-alt",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      }
+    ]
+  },
+  "ST38": {
+    "editions": {},
+    "bindings": [],
+    "unlisted": [
+      {
+        "cardId": "op-optcg-st38-001-mr-0-crocodile",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st38-001-mr-0-crocodile-alt",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st38-002-ms-wednesday",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st38-002-ms-wednesday-alt",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st38-003-ms-all-sunday",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st38-003-ms-all-sunday-alt",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st38-004-miss-goldenweek-marianne",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st38-004-miss-goldenweek-marianne-alt",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st38-005-miss-doublefinger-zala",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st38-005-miss-doublefinger-zala-alt",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st38-006-miss-valentine-mikita",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st38-006-miss-valentine-mikita-alt",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st38-007-miss-merrychristmas-drophy",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st38-007-miss-merrychristmas-drophy-alt",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st38-008-mr-0-crocodile",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st38-008-mr-0-crocodile-alt",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st38-009-mr-1-daz-bonez",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st38-009-mr-1-daz-bonez-alt",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st38-010-mr-2-bon-kurei-bentham",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st38-010-mr-2-bon-kurei-bentham-alt",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st38-011-mr-3-galdino",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st38-011-mr-3-galdino-alt",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st38-012-mr-4-babe",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st38-012-mr-4-babe-alt",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st38-013-mr-5-gem",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st38-013-mr-5-gem-alt",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st38-014-mr-9",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st38-014-mr-9-alt",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st38-015-don-t-be-so-full-of-yourself-fish-bait",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st38-015-don-t-be-so-full-of-yourself-fish-bait-alt",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st38-016-do-you-realize-who-i-am",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st38-016-do-you-realize-who-i-am-alt",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st38-017-i-ve-won-soon-the-poison-will-start-to-take-effect",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-st38-017-i-ve-won-soon-the-poison-will-start-to-take-effect-alt",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      }
+    ]
+  },
+  "EB06": {
+    "editions": {},
+    "bindings": [],
+    "unlisted": [
+      {
+        "cardId": "op-optcg-eb06-001-monkey-d-luffy",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-eb06-003-shanks",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-eb06-007-yasopp",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-eb06-008-lucky-roux",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-eb06-009-roronoa-zoro",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-eb06-013-alvida",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-eb06-016-kuro",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-eb06-017-makino",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-eb06-024-buggy",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-eb06-033-kaya-merry",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-eb06-037-smoker",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-eb06-042-usopp-s-pirate-crew",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-eb06-045-nami",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-eb06-052-ushiano",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-eb06-055-dracule-mihawk",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-eb06-058-monkey-d-dragon",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      }
+    ]
+  },
+  "PCC_BS7": {
+    "editions": {},
+    "bindings": [],
+    "unlisted": [
+      {
+        "cardId": "op-optcg-op16-011-vista-premium-card-collection-best-selection-vol7",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-op15-023-arlong-premium-card-collection-best-selection-vol7",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-op15-076-lightning-beast-kiten-premium-card-collection-best-selection-vol7",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-op15-040-viola-premium-card-collection-best-selection-vol7",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-op16-110-vasco-shot-premium-card-collection-best-selection-vol7",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-op16-027-jinbe-premium-card-collection-best-selection-vol7",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-op16-091-nami-premium-card-collection-best-selection-vol7",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-op16-096-yamato-premium-card-collection-best-selection-vol7",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-op15-067-shura-premium-card-collection-best-selection-vol7",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      },
+      {
+        "cardId": "op-optcg-op16-054-mr-1-daz-bonez-premium-card-collection-best-selection-vol7",
+        "language": "en",
+        "reason": "Anteprima OP.TCG senza prodotto Cardmarket specifico confermato."
+      }
+    ]
   }
 }

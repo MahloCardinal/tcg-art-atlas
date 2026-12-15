@@ -191,7 +191,7 @@ body:not(.legal-page) { min-height: 100svh; display: flex; flex-direction: colum
  html[data-view=home] .home-page::before, html[data-view=home] .home-page::after { content:none; }
  .layout{background:#292c35f5}
  .card-tile:hover .art-open img,.card-tile:has(:focus-visible) .art-open img,.expansion-tile:hover .expansion-art img,.expansion-tile:hover .expansion-product{transform:none;filter:none;transition:none}
- .card-tile:hover .card-art,.card-tile:has(:focus-visible) .card-art,.expansion-tile:hover{transform:none;position:relative;top:-2px;transition:none}
+ .expansion-tile:hover{transform:none;position:relative;top:-2px;transition:none}
  #filters{display:grid;grid-template-columns:minmax(210px,280px) minmax(0,1fr);gap:12px;padding:14px;background:#232631;border:1px solid #d59aa945;border-radius:10px}
  #filters[hidden]{display:none}
  #filters .filter-bar{grid-column:1/-1}
@@ -230,7 +230,7 @@ body:not(.legal-page) { min-height: 100svh; display: flex; flex-direction: colum
 .card-actions>[data-actions][aria-expanded=false]::after{transform:translate(-50%,-50%) rotate(90deg)}
 .detail-facts>.cardmarket-price-row{display:grid;grid-template-columns:max-content minmax(0,1fr)}
 .cardmarket-price-value{display:contents}
-.cardmarket-price-value>.price-reference{grid-column:2;justify-self:end}
+.cardmarket-price-value>.price-reference{grid-column:2;justify-self:start}
 .cardmarket-price-value>.trend-chart{grid-column:1/-1;display:block;width:100%;height:auto;background:#1e2027;border-radius:4px;padding:4px}
 .trend-chart .gridline{stroke:#ffffff23;fill:none;stroke-width:1}
 .trend-chart text{fill:#c5c6cb;font:10px system-ui}
@@ -490,3 +490,35 @@ html[data-app-loading=true] .app-loading::after,#route-loading::after{order:-1}
   .purchase-price .purchase-currency { right:4px; font-size:13px; }
   .purchase-price [data-confirm-price] { width:26px; }
 }
+
+#compact-sets { display:block; margin:0 0 12px auto; font-size:13px; }
+#compact-sets[aria-pressed=true] { color:var(--accent); border-color:currentColor; background:#d59aa91a; }
+#expansions-grid.compact-sets .expansions-grid { grid-template-columns:repeat(auto-fill,minmax(min(100%,215px),1fr)); gap:8px; }
+.compact-sets .expansion-tile:not([hidden]) { display:flex; align-items:center; justify-content:center; min-height:46px; padding:9px; border-radius:8px; }
+.compact-sets .expansion-tile :is(.expansion-art,.expansion-meta,.set-symbol) { display:none; }
+.compact-sets .expansion-tile :is(.expansion-caption,.expansion-name,h4) { margin:0; padding:0; min-height:0; height:auto; text-align:center; line-height:1.35; }
+@media(max-width:700px){ #expansions-grid.compact-sets .expansions-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media(hover:hover) {
+  .gallery .card-tile:is(:hover,:has(:focus-visible)) { background-color:color-mix(in srgb,var(--tile-tint) 11%,var(--panel)); }
+  @media(prefers-reduced-motion:no-preference) {
+    .gallery .card-tile { transition:background-color .25s ease; }
+    .gallery .card-tile .card-art { transition:transform .28s cubic-bezier(.22,.7,.25,1); }
+    .gallery .card-tile:is(:hover,:has(:focus-visible)) .card-art { transform:translateY(-3px); }
+  }
+}
+
+#card-dialog .detail-navigation { margin:0; justify-content:flex-start; gap:6px; padding:8px 14px; border:0; border-bottom:1px solid var(--line); background:transparent; }
+#card-dialog .detail-navigation .icon-button { position:static; width:30px; height:30px; padding:6px; border-radius:6px; background:#ffffff0b; }
+#card-dialog .detail-navigation .icon-button:not(:disabled):hover { background:#ffffff20; }
+#card-dialog .detail-navigation .detail-close { margin-left:auto; background:#ab273a; color:white; }
+#card-dialog .detail-navigation .detail-close:not(:disabled):hover { background:#cf374c; }
+#card-dialog .detail-navigation .icon-button svg { width:16px; height:16px; }
+#card-dialog .detail-info-content { padding-top:12px; }
+#card-dialog .detail-heading { padding-right:0; }
+#card-dialog .detail-facts { margin:10px 0; font-size:13px; }
+#card-dialog .detail-facts>div { display:grid; grid-template-columns:minmax(85px,28%) minmax(0,1fr); min-height:30px; margin:0; padding:6px 0; gap:10px; align-items:baseline; border-bottom:1px solid #ffffff10; }
+#card-dialog .detail-facts dt { font-weight:500; text-align:left; }
+#card-dialog .detail-facts dd { font-weight:600; line-height:1.4; text-align:left; justify-content:flex-start; flex-wrap:wrap; }
+#card-dialog .detail-facts .expansion-reference a { color:var(--accent); text-align:left; }
+#card-dialog .detail-facts .language-row { align-items:center; }
+@media(max-width:700px){#card-dialog .detail-navigation { padding:5px 12px; } #card-dialog .detail-facts>div { padding:4px 0; }}

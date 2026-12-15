@@ -118,8 +118,11 @@ test('Blaze Slice ST28 corregge il codice CM e il DON prerelease mantiene la V.2
 });
 
 test('Le verifiche negative documentate restano distinte dai casi incerti e dalle quotazioni mancanti',()=>{
-  const report=missingReport(catalog,'families');assert.equal(report.byStatus.unlisted,0);assert.equal(report.byStatus.unverified,0);assert.equal(report.byStatus.no_product,94);
-  for(const entry of report.entries){assert.equal(entry.status,'no_product');assert.equal(entry.checkedAt,'2026-12-02');assert.ok(entry.sources.length);}
+  const report=missingReport(catalog,'families');assert.equal(report.byStatus.unlisted,145);assert.equal(report.byStatus.unverified,0);assert.equal(report.byStatus.no_product,94);
+  for(const entry of report.entries){
+    if(entry.status==='unlisted'){assert.ok(entry.cardId.startsWith('op-optcg-'));assert.ok(entry.reason);continue;}
+    assert.equal(entry.status,'no_product');assert.equal(entry.checkedAt,'2026-12-02');assert.ok(entry.sources.length);
+  }
   const review=SET_MARKETS.ST11.exclusionReviews[0],source=review.sources[0];
   try{review.sources=['https://example.com'];assert.throws(()=>missingReport(catalog,'ST11'),/non documentata/);}finally{review.sources=[source];}
   const nami=missingReport(catalog,'OP15').entries.find(row=>row.cardId==='op-TCG710740');

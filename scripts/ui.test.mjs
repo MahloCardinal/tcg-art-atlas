@@ -7,6 +7,18 @@ import {parseHTML} from 'linkedom';
 
 import {appSource as source} from './app-source.mjs';
 
+test('Removing all favorites preserves personal collections',()=>{
+  const {document,context}=fixture();
+  document.body.innerHTML='<form id="favorite-form"><div id="favorite-list-choices"></div></form><div id="favorite-dialog"></div>';
+  document.querySelector('#favorite-dialog').close=()=>{};
+  let saved;
+  Object.assign(context,{$:s=>document.querySelector(s),$$:s=>[...document.querySelectorAll(s)],libraryLoading:false,pendingFavoriteId:'card',memberLists:()=>['list','owned'],personalLists:()=>[{id:'owned'}],saveCardMemberships:(id,before,after)=>saved=Array.from(after)});
+  const start=source.indexOf("$('#favorite-form').addEventListener('submit'");
+  new Script(source.slice(start,source.indexOf("document.addEventListener('focusin',event=>{",start))).runInContext(context);
+  document.querySelector('#favorite-form').dispatchEvent(new document.defaultView.Event('submit',{cancelable:true}));
+  assert.deepEqual(saved,['owned']);
+});
+
 test('Firebase Auth usa l’origine Hosting e il redirect nella web app installata',async()=>{
   const context=createContext({});
   new Script(await readFile(new URL('../public/auth.js',import.meta.url),'utf8')).runInContext(context);
@@ -235,7 +247,7 @@ test('Gli artwork DON!! restano separati anche nel catalogo standard e nei filtr
   assert.notEqual(api.cardArtworkKey(byId.get('op-TCG434340')),api.cardArtworkKey(byId.get('op-don-549342')),'La stessa immagine in prodotti distinti non unisce i DON');
   const winner=api.cardPopupVersions(cards,byId.get('op-TCG483145'),catalog.sets,catalog.products);
   assert.deepEqual([...new Set(winner.map(card=>card.id))].sort(),['op-TCG483145','op-TCG483146']);
-  assert.ok(api.visibleCardResults(api.filterCards(cards,{game:'onepiece',art:'standard',categories:['DON!!'],sets:['onepiece:OTHER']}),'standard').some(card=>card.id==='op-TCG482236'),'La finitura oro resta raggiungibile quando si filtra la sua provenienza');
+  assert.ok(api.visibleCardResults(api.filterCards(cards,{game:'onepiece',art:'standard',categories:['DON!!'],sets:['onepiece:DON_CARDS']}),'standard').some(card=>card.id==='op-TCG482236'),'La finitura oro resta raggiungibile quando si filtra la sua provenienza');
 });
 
 test('Promo, Event Pack e Best Selection mantengono le stampe dei rispettivi prodotti',async()=>{
@@ -298,6 +310,21 @@ test('Le espansioni terminano con i DON!! e affiancano i bordi dello stesso prod
   const different={...plain,setId:'OP17',productVersions:[{productId:'OP17'}]};
   const normal=cards.find(c=>!isDon(c));
   assert.deepEqual([...withDonLast([plain,different,normal,gold])],[normal,plain,gold,different]);
+});
+
+test('Jungle e Fossil hanno scansioni distinte e Pidgeot mostra il numero della lingua scelta',async()=>{
+  const {context}=fixture(),catalog=await loadCatalog();
+  const {localizedPrint,cardPrintCode,printScope}=runInContext('({localizedPrint,cardPrintCode,printScope})',context);
+  for (const id of ['JUNGLE','FOSSIL']) {
+    const cards=catalog.cards.filter(c=>c.setId===id && c.imageLanguage==='en');
+    assert.equal(new Set(cards.map(c=>c.image)).size,cards.length);
+  }
+  const jp=catalog.cards.find(c=>c.id==='pk-jp-PMCG2-no-018');
+  const en=localizedPrint(catalog.cards,jp,jp.imageVersions.find(v=>v.language==='en'));
+  assert.equal(cardPrintCode(en),'#8/64');
+  assert.equal(printScope(en),'JUNGLE');
+  assert.equal(cardPrintCode(jp),'#No. 018');
+  assert.equal(en.marketLinks.en,'https://www.cardmarket.com/en/Pokemon/Products/Singles/Jungle/Pidgeot-V1-JU8');
 });
 
 test('Luffy P-080 Fest 24-25 ha un’unica variante con due lingue',async()=>{
@@ -386,17 +413,20 @@ test('I DON mostrano la provenienza e soltanto varianti di bordo visibili',async
 });
 
 test('Le raccolte One Piece mostrano le provenienze specifiche senza perdere ristampe e collegamenti ai set',()=>{
-  const {context}=fixture(),api=runInContext('({cardPopupVersions,popupExpansionReferences,popupExpansionLabel})',context);
+  const {context}=fixture(),api=runInContext('({cardPopupVersions,popupExpansionReferences,popupExpansionLabel,popupSource})',context);
   const product={id:'OTHER',setId:'OTHER',game:'onepiece',name:'Carte da prodotti speciali',collection:true};
   const event={id:'PROMO_JP',setId:'P',game:'onepiece',name:'Carte da eventi e campagne',collection:true};
   const base={game:'onepiece',name:'Luffy',code:'P-001',setId:'OTHER',image:'same.webp',imageLanguage:'en',productVersions:[{productId:'OTHER',setId:'OTHER',languages:['en']}]};
   const cards=[{...base,id:'a',variantLabel:'Carte da prodotti speciali · Premium Card Collection -25th Edition-'},{...base,id:'b',variantLabel:'GIFT COLLECTION 2023 [GC-01]'}];
   const versions=api.cardPopupVersions(cards,cards[0],[product],[product]),refs=api.popupExpansionReferences(versions,versions[0],'en');
   assert.equal(refs.length,1);assert.equal(versions.length,2);
-  assert.deepEqual(Array.from(versions,version=>api.popupExpansionLabel(version,product)),['Premium Card Collection -25th Edition-','GIFT COLLECTION 2023 [GC-01]']);
+  assert.ok(versions.every(version=>api.popupExpansionLabel(version,product)===product.name));
+  assert.deepEqual(Array.from(versions,version=>api.popupSource(version,version,product)),['Premium Card Collection -25th Edition-','GIFT COLLECTION 2023 [GC-01]']);
   assert.ok(refs.every(ref=>ref.productId==='OTHER'&&ref.setId==='OTHER'),'I link continuano ad aprire il set corretto');
   const campaign={...base,id:'c',setId:'P',variantLabel:'Carte da eventi o campagne · Championship 2026 [Winner]',productVersions:[{productId:'PROMO_JP',setId:'P',languages:['en']}]};
-  const variant=api.cardPopupVersions([campaign],campaign,[event],[event])[0];assert.equal(api.popupExpansionLabel(variant,event),'Championship 2026 [Winner]');
+  const variant=api.cardPopupVersions([campaign],campaign,[event],[event])[0];
+  assert.equal(api.popupExpansionLabel(variant,event),event.name);
+  assert.equal(api.popupSource(variant,campaign,event),'Championship 2026 [Winner]');
   const regular={id:'OP18',game:'onepiece',name:'The Dominance Of God'};
   assert.equal(api.popupExpansionLabel({product:regular},regular),'[OP18] The Dominance Of God');
 });
@@ -533,6 +563,10 @@ test('Tutti i mazzi ST e le loro lingue caricano il popup con un solo caricatore
     dialog.open=false;dialog.dispatchEvent(new document.defaultView.Event('close'));
     open(card.id,'card',product.id,view.language);
     const main=dialog.querySelector('#detail-image');
+    if(!tested){
+      assert.ok(dialog.querySelector('.detail-info > .detail-navigation > .detail-close'));
+      assert.ok(dialog.querySelector('.detail-info > .detail-navigation + .detail-info-content'));
+    }
     const group=card.productVersions.find(p=>p.productId===product.id).printGroup;
     const expected=group ? catalog.cards.find(c=>c.id===group.slice(group.indexOf(':')+1)) : card;
     const source=expected.imageVersions?.find(v=>v.language===view.language)?.image || expected.image;

@@ -2418,7 +2418,7 @@
         "idProduct": 273814,
         "number": "17",
         "catalogName": "Clefable [Metronome | Minimize]",
-        "image": "cards/pokemon/JUNGLE/001.webp",
+        "image": "cards/pokemon/JUNGLE/017.webp",
         "printing": "product",
         "language": "en"
       },
@@ -2427,7 +2427,7 @@
         "idProduct": 273815,
         "number": "18",
         "catalogName": "Electrode [Tackle | Chain Lightning]",
-        "image": "cards/pokemon/JUNGLE/002.webp",
+        "image": "cards/pokemon/JUNGLE/018.webp",
         "printing": "product",
         "language": "en"
       },
@@ -2436,7 +2436,7 @@
         "idProduct": 273816,
         "number": "19",
         "catalogName": "Flareon [Quick Attack | Flamethrower]",
-        "image": "cards/pokemon/JUNGLE/003.webp",
+        "image": "cards/pokemon/JUNGLE/019.webp",
         "printing": "product",
         "language": "en"
       },
@@ -2445,7 +2445,7 @@
         "idProduct": 273817,
         "number": "20",
         "catalogName": "Jolteon [Quick Attack | Pin Missile]",
-        "image": "cards/pokemon/JUNGLE/004.webp",
+        "image": "cards/pokemon/JUNGLE/020.webp",
         "printing": "product",
         "language": "en"
       },
@@ -2454,7 +2454,7 @@
         "idProduct": 273818,
         "number": "21",
         "catalogName": "Kangaskhan [Fetch | Comet Punch]",
-        "image": "cards/pokemon/JUNGLE/005.webp",
+        "image": "cards/pokemon/JUNGLE/021.webp",
         "printing": "product",
         "language": "en"
       },
@@ -2463,7 +2463,7 @@
         "idProduct": 273819,
         "number": "22",
         "catalogName": "Mr. Mime [Invisible Wall | Meditate]",
-        "image": "cards/pokemon/JUNGLE/006.webp",
+        "image": "cards/pokemon/JUNGLE/022.webp",
         "printing": "product",
         "language": "en"
       },
@@ -2472,7 +2472,7 @@
         "idProduct": 273820,
         "number": "23",
         "catalogName": "Nidoqueen [Boyfriends | Mega Punch]",
-        "image": "cards/pokemon/JUNGLE/007.webp",
+        "image": "cards/pokemon/JUNGLE/023.webp",
         "printing": "product",
         "language": "en"
       },
@@ -2481,7 +2481,7 @@
         "idProduct": 273821,
         "number": "24",
         "catalogName": "Pidgeot [Wing Attack | Hurricane]",
-        "image": "cards/pokemon/JUNGLE/008.webp",
+        "image": "cards/pokemon/JUNGLE/024.webp",
         "printing": "product",
         "language": "en"
       },
@@ -2490,7 +2490,7 @@
         "idProduct": 273822,
         "number": "25",
         "catalogName": "Pinsir [Irongrip | Guillotine]",
-        "image": "cards/pokemon/JUNGLE/009.webp",
+        "image": "cards/pokemon/JUNGLE/025.webp",
         "printing": "product",
         "language": "en"
       },
@@ -2499,7 +2499,7 @@
         "idProduct": 273823,
         "number": "26",
         "catalogName": "Scyther [Swords Dance | Slash]",
-        "image": "cards/pokemon/JUNGLE/010.webp",
+        "image": "cards/pokemon/JUNGLE/026.webp",
         "printing": "product",
         "language": "en"
       },
@@ -2508,7 +2508,7 @@
         "idProduct": 273824,
         "number": "27",
         "catalogName": "Snorlax [Thick Skinned | Body Slam]",
-        "image": "cards/pokemon/JUNGLE/011.webp",
+        "image": "cards/pokemon/JUNGLE/027.webp",
         "printing": "product",
         "language": "en"
       },
@@ -2517,7 +2517,7 @@
         "idProduct": 273825,
         "number": "28",
         "catalogName": "Vaporeon [Quick Attack | Water Gun]",
-        "image": "cards/pokemon/JUNGLE/012.webp",
+        "image": "cards/pokemon/JUNGLE/028.webp",
         "printing": "product",
         "language": "en"
       },
@@ -2526,7 +2526,7 @@
         "idProduct": 273826,
         "number": "29",
         "catalogName": "Venomoth [Shift | Venom Powder]",
-        "image": "cards/pokemon/JUNGLE/013.webp",
+        "image": "cards/pokemon/JUNGLE/029.webp",
         "printing": "product",
         "language": "en"
       },
@@ -2535,7 +2535,7 @@
         "idProduct": 273827,
         "number": "30",
         "catalogName": "Victreebel [Lure | Acid]",
-        "image": "cards/pokemon/JUNGLE/014.webp",
+        "image": "cards/pokemon/JUNGLE/030.webp",
         "printing": "product",
         "language": "en"
       },
@@ -2544,7 +2544,7 @@
         "idProduct": 273828,
         "number": "31",
         "catalogName": "Vileplume [Heal | Petal Dance]",
-        "image": "cards/pokemon/JUNGLE/015.webp",
+        "image": "cards/pokemon/JUNGLE/031.webp",
         "printing": "product",
         "language": "en"
       },
@@ -2553,7 +2553,7 @@
         "idProduct": 273829,
         "number": "32",
         "catalogName": "Wigglytuff [Lullaby | Do the Wave]",
-        "image": "cards/pokemon/JUNGLE/016.webp",
+        "image": "cards/pokemon/JUNGLE/032.webp",
         "printing": "product",
         "language": "en"
       },
@@ -3838,7 +3838,7 @@
         "idProduct": 273877,
         "number": "16",
         "catalogName": "Aerodactyl [Prehistoric Power | Wing Attack]",
-        "image": "cards/pokemon/FOSSIL/001.webp",
+        "image": "cards/pokemon/FOSSIL/016.webp",
         "printing": "product",
         "language": "en"
       },
@@ -3847,7 +3847,7 @@
         "idProduct": 273878,
         "number": "17",
         "catalogName": "Articuno [Freeze Dry | Blizzard]",
-        "image": "cards/pokemon/FOSSIL/002.webp",
+        "image": "cards/pokemon/FOSSIL/017.webp",
         "printing": "product",
         "language": "en"
       },
@@ -3856,7 +3856,7 @@
         "idProduct": 273879,
         "number": "18",
         "catalogName": "Ditto [Transform]",
-        "image": "cards/pokemon/FOSSIL/003.webp",
+        "image": "cards/pokemon/FOSSIL/018.webp",
         "printing": "product",
         "language": "en"
       },
@@ -3865,7 +3865,7 @@
         "idProduct": 273880,
         "number": "19",
         "catalogName": "Dragonite [Step In | Slam]",
-        "image": "cards/pokemon/FOSSIL/004.webp",
+        "image": "cards/pokemon/FOSSIL/019.webp",
         "printing": "product",
         "language": "en"
       },
@@ -3874,7 +3874,7 @@
         "idProduct": 273881,
         "number": "20",
         "catalogName": "Gengar [Curse | Dark Mind]",
-        "image": "cards/pokemon/FOSSIL/005.webp",
+        "image": "cards/pokemon/FOSSIL/020.webp",
         "printing": "product",
         "language": "en"
       },
@@ -3883,7 +3883,7 @@
         "idProduct": 273882,
         "number": "21",
         "catalogName": "Haunter [Transparency | Nightmare]",
-        "image": "cards/pokemon/FOSSIL/006.webp",
+        "image": "cards/pokemon/FOSSIL/021.webp",
         "printing": "product",
         "language": "en"
       },
@@ -3892,7 +3892,7 @@
         "idProduct": 273883,
         "number": "22",
         "catalogName": "Hitmonlee [Stretch Kick | High Jump Kick]",
-        "image": "cards/pokemon/FOSSIL/007.webp",
+        "image": "cards/pokemon/FOSSIL/022.webp",
         "printing": "product",
         "language": "en"
       },
@@ -3901,7 +3901,7 @@
         "idProduct": 273884,
         "number": "23",
         "catalogName": "Hypno [Prophecy | Dark Mind]",
-        "image": "cards/pokemon/FOSSIL/008.webp",
+        "image": "cards/pokemon/FOSSIL/023.webp",
         "printing": "product",
         "language": "en"
       },
@@ -3910,7 +3910,7 @@
         "idProduct": 273885,
         "number": "24",
         "catalogName": "Kabutops [Sharp Sickle | Absorb]",
-        "image": "cards/pokemon/FOSSIL/009.webp",
+        "image": "cards/pokemon/FOSSIL/024.webp",
         "printing": "product",
         "language": "en"
       },
@@ -3919,7 +3919,7 @@
         "idProduct": 273886,
         "number": "25",
         "catalogName": "Lapras [Water Gun | Confuse Ray]",
-        "image": "cards/pokemon/FOSSIL/010.webp",
+        "image": "cards/pokemon/FOSSIL/025.webp",
         "printing": "product",
         "language": "en"
       },
@@ -3928,7 +3928,7 @@
         "idProduct": 273887,
         "number": "26",
         "catalogName": "Magneton [Sonicboom | Selfdestruct]",
-        "image": "cards/pokemon/FOSSIL/011.webp",
+        "image": "cards/pokemon/FOSSIL/026.webp",
         "printing": "product",
         "language": "en"
       },
@@ -3937,7 +3937,7 @@
         "idProduct": 273888,
         "number": "27",
         "catalogName": "Moltres [Wildfire | Dive Bomb]",
-        "image": "cards/pokemon/FOSSIL/012.webp",
+        "image": "cards/pokemon/FOSSIL/027.webp",
         "printing": "product",
         "language": "en"
       },
@@ -3946,7 +3946,7 @@
         "idProduct": 273889,
         "number": "28",
         "catalogName": "Muk [Toxic Gas | Sludge]",
-        "image": "cards/pokemon/FOSSIL/013.webp",
+        "image": "cards/pokemon/FOSSIL/028.webp",
         "printing": "product",
         "language": "en"
       },
@@ -3955,7 +3955,7 @@
         "idProduct": 273890,
         "number": "29",
         "catalogName": "Raichu [Gigashock]",
-        "image": "cards/pokemon/FOSSIL/014.webp",
+        "image": "cards/pokemon/FOSSIL/029.webp",
         "printing": "product",
         "language": "en"
       },
@@ -3964,7 +3964,7 @@
         "idProduct": 273891,
         "number": "30",
         "catalogName": "Zapdos [Thunderstorm]",
-        "image": "cards/pokemon/FOSSIL/015.webp",
+        "image": "cards/pokemon/FOSSIL/030.webp",
         "printing": "product",
         "language": "en"
       },

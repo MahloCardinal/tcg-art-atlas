@@ -723,6 +723,10 @@ function renderIllustrators() {
 function expansionDatesMarkup(set) {
   return releaseDateRows(set).map(row => `<span class="regional-date">${row.region ? `<span class="region-code">${esc(row.region)}:</span>` : ''}${row.date ? `<time datetime="${esc(row.date)}" title="${esc(dateLabel(row.date))}">${shortDateLabel(row.date, '2-digit')}</time>` : '<span>N.D.</span>'}</span>`).join('');
 }
+$('#compact-sets').addEventListener('click', event => {
+  const compact = $('#expansions-grid').classList.toggle('compact-sets');
+  event.currentTarget.setAttribute('aria-pressed',String(compact));
+});
 function renderExpansions() {
   const section = prepareSection();
   stopExpansionImages();
@@ -907,7 +911,7 @@ function tile(card) {
   const {image,product}=displayedPrint(card,list?.prints?.[card.id]);
   const subtitle = previewCode(card,product);
   const purchase = list ? `<div class="purchase-price"><label for="price-${esc(card.id)}">Prezzo di acquisto</label><div class="purchase-price-controls"><div class="purchase-price-field"><input id="price-${esc(card.id)}" type="text" inputmode="decimal" lang="it" maxlength="9" data-purchase-price="${esc(card.id)}" aria-label="Prezzo di acquisto: ${esc(card.name)}"/><span class="purchase-currency" aria-hidden="true">€</span></div><button type="button" class="icon-button" data-confirm-price aria-label="Conferma prezzo" title="Conferma prezzo" disabled>${icon('check')}</button></div></div>` : '';
-  return `<article class="card-tile" data-card-game="${card.game}"><div class="card-art"><button class="art-open" data-open-card="${esc(card.id)}" aria-label="Apri ${esc(card.name)} — ${esc(card.code)} — ${esc(card.variantLabel)}"><img src="${image.image}" loading="lazy" alt="${esc(card.name)} — ${esc(card.variantLabel)}" width="${card.imageWidth}" height="${card.imageHeight}" decoding="async"/></button>${favoriteMarkup(card,false,product,image.language)}</div><div class="card-caption"><button class="card-name" data-open-card="${esc(card.id)}" title="${esc(card.name)}">${esc(card.name)}</button><p class="card-subtitle" title="${esc(subtitle)}">${esc(subtitle)}</p>${purchase}</div></article>`;
+  return `<article class="card-tile" style="--tile-tint:${traitColors[cardTraits(card)[0]] || traitColors.Unknown}" data-card-game="${card.game}"><div class="card-art"><button class="art-open" data-open-card="${esc(card.id)}" aria-label="Apri ${esc(card.name)} — ${esc(card.code)} — ${esc(card.variantLabel)}"><img src="${image.image}" loading="lazy" alt="${esc(card.name)} — ${esc(card.variantLabel)}" width="${card.imageWidth}" height="${card.imageHeight}" decoding="async"/></button>${favoriteMarkup(card,false,product,image.language)}</div><div class="card-caption"><button class="card-name" data-open-card="${esc(card.id)}" title="${esc(card.name)}">${esc(card.name)}</button><p class="card-subtitle" title="${esc(subtitle)}">${esc(subtitle)}</p>${purchase}</div></article>`;
 }
 function syncHeaderGame(game = state.game) {
   $$('#game-picker [data-game]').forEach(button => {
@@ -1217,7 +1221,6 @@ function syncOwnedButtons(root,changed) {
 }
 function renderFavoriteChoices(selected = memberLists(pendingFavoriteId)) {
   $('#favorite-list-choices').innerHTML = ordinaryLists().map(list => `<label class="check-option"><input type="checkbox" name="favorite-list-choice" value="${esc(list.id)}" ${selected.includes(list.id) ? 'checked' : ''}/><span>${esc(listDisplayName(list))}</span></label>`).join('');
-  $('#favorite-form button[type="submit"]').disabled = !ordinaryLists().some(list=>selected.includes(list.id));
 }
 function toggleFavorite(id) {
   if (libraryLoading) return;
@@ -1575,7 +1578,6 @@ $('#favorite-form').addEventListener('submit', event => {
   event.preventDefault();
   if (libraryLoading) return;
   const selected = $$('#favorite-list-choices input:checked').map(input => input.value);
-  if (!selected.length) return;
   const previous=memberLists(pendingFavoriteId);
   $('#favorite-dialog').close();
   saveCardMemberships(pendingFavoriteId,previous,[...selected,...personalLists().filter(list=>previous.includes(list.id)).map(list=>list.id)]);
@@ -1617,9 +1619,7 @@ $('#gallery').addEventListener('click',event=>{
     toast(error.message);
   }
 });
-$('#favorite-list-choices').addEventListener('change', () => {
-  $('#favorite-form button[type="submit"]').disabled = !$('#favorite-list-choices input:checked');
-});
+
 $('#list-name-form').addEventListener('submit', event => {
   event.preventDefault();
   if (libraryLoading) return;

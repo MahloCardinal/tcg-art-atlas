@@ -90,7 +90,7 @@ function cardSearchText(card) {
   // Pokémon source codes often contain an internal expansion slug, not a printed code.
   const numbers = [card.printedNumber, ...[card.number, ...(card.numbers || [])].filter(value=>/^[a-z]*\d+(?:[a-z]|\/\d+)?$/i.test(value))].filter(Boolean);
   const codes = card.game === 'pokemon' ? [cardExportCode(card)] : [card.code, ...(card.codes || [])];
-  return normalize([card.name, ...codes, ...numbers, card.illustrator].join(' '));
+  return normalize([card.name, ...codes, ...numbers, card.illustrator,card.seriesName,card.sourceLabel].join(' '));
 }
 function artistCardSearchText(card, names) {
   return normalize([card.name, ...(card.setIds || [card.setId]).map(id => names?.get(`${card.game}:${id}`) || ''),
@@ -366,11 +366,11 @@ const expansionCategoryNames = {
   'world-deck': 'Mazzi World Championships', 'trainer-kit': 'Trainer Kit',
   box: 'Collezioni e Box', promo: 'Carte promozionali e premi', collaboration: 'Collaborazioni', energy: 'Energie', other: 'Altro',
 };
-const onepieceExpansionCategoryNames = {expansion:'Espansioni classiche',extra:'Extra Booster',premium:'Premium Booster',deck:'Mazzi Starter',promo:'Promo',pcc:'Premium Card Collection',other:'Altri prodotti'};
+const onepieceExpansionCategoryNames = {expansion:'Espansioni classiche',extra:'Extra Booster',premium:'Premium Booster',deck:'Mazzi Starter',preRelease:'Pre-Release',best:'Best Selection',pcc:'Premium Card Collection',anniversary:'Anniversary Set',special:'Prodotti speciali',promo:'Promo',championship:'Championship e tornei',pack:'Pack',other:'Altri prodotti'};
 function expansionCategoryMap(sets) {
   const counts = new Map();
   for (const set of sets) counts.set(set.category || 'other', (counts.get(set.category || 'other') || 0) + 1);
-  return new Map(sets.map(set => [`${set.game}:${set.id}`, set.game === 'onepiece' ? ({'Espansioni classiche':'expansion','Extra Booster':'extra','Premium Booster':'premium','Mazzi Starter':'deck','Promo':'promo','Premium Card Collection':'pcc'}[set.group] || 'other') : (counts.get(set.category || 'other') || 0) > 2 ? set.category || 'other' : 'other']));
+  return new Map(sets.map(set => [`${set.game}:${set.id}`, set.game === 'onepiece' ? (Object.keys(onepieceExpansionCategoryNames).find(key=>onepieceExpansionCategoryNames[key]===set.group) || 'other') : (counts.get(set.category || 'other') || 0) > 2 ? set.category || 'other' : 'other']));
 }
 // A directory shortcut selects the real products; inventories remain separate.
 function expansionTiles(sets) {
@@ -490,7 +490,7 @@ function createCatalogLoader(metadata, loadFile, transform = card => card) {
 }
 function filterCardProjection(card) {
   const result = {};
-  for (const key of ['id','game','name','code','codes','number','numbers','printedNumber','illustrator','category','rarity','rarities','types','colors','isAlternative','artworkGroup','image','imageLanguage','releaseDate','productId','setId','setIds','printOrigin']) if (Object.hasOwn(card,key)) result[key]=card[key];
+  for (const key of ['id','game','name','code','codes','number','numbers','printedNumber','illustrator','category','rarity','rarities','types','colors','isAlternative','artworkGroup','image','imageLanguage','releaseDate','productId','setId','setIds','printOrigin','seriesName','sourceLabel']) if (Object.hasOwn(card,key)) result[key]=card[key];
   if (card.imageVersions) result.imageVersions=card.imageVersions.map(({image,language})=>({image,language}));
   if (card.productVersions) result.productVersions=card.productVersions.map(({productId,setId,translationGroup,printGroup})=>({productId,setId,translationGroup,printGroup}));
   return result;
