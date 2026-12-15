@@ -310,6 +310,19 @@ function createCardDialog({
     const localPrint = localizedPrint(catalog.cards,card,image);
     const priceReferences = localPrint === card ? expansionReferences : [{...localPrint,productId:printScope(localPrint)}];
     const source = popupSource(activeVersion,card,displaySet);
+    const languageOptions = versions.length > 1 ? versions.map(view=>{
+      const print = activeVersion.languagePrints?.find(p=>p.imageLanguage===view.language && p.image===view.image)
+        || localizedPrint(catalog.cards,card,view);
+      const product = print.product || (print.id===card.id ? displaySet :
+        catalog.sets.find(set=>set.game===print.game && set.id===print.setId));
+      const lang=view.language;
+      const date=print.releaseDates?.[lang] || product?.releaseDates?.[lang]
+        || (!print.releaseDates && (print.game==='pokemon' || product?.collection || product?.subgroup) && print.imageLanguage===lang && print.releaseDate)
+        || (!product?.releaseDates && product?.releaseDate);
+      const label=esc(languageName(lang));
+      const stamp=date ? `<time datetime="${esc(date)}">${shortDateLabel(date)}</time>` : 'N.D.';
+      return `<button type="button" data-image-language="${esc(lang)}" aria-pressed="${lang===image.language}" aria-label="${label}" title="${label}">${cardLanguageFlag(lang)}<span class="print-locale">${label}${stamp}</span></button>`;
+    }).join('') : '';
     const facts = [
       [card.game === 'onepiece' ? 'Serie' : 'Espansione', expansionReferences.map(reference => `<span class="expansion-reference"><a class="text-button" href="#catalogo/${card.game}/${encodeURIComponent(reference.setId)}" draggable="false" data-open-set="${esc(reference.setId)}" data-set-game="${card.game}">${esc(popupExpansionLabel(reference, displaySet))}</a></span>`).join(''), true],
       ...(source && source !== 'Standard' && source !== popupExpansionLabel(activeVersion,displaySet) ? [['Fonte',source,false]] : []),
@@ -332,7 +345,7 @@ function createCardDialog({
         <dl class="detail-facts">
           ${card.category !== 'DON!!' ? `<div class="card-identity-row"><dt>${card.game === 'pokemon' ? 'Numero' : 'Codice'}</dt><dd class="card-number">${esc(numbersLabel(localPrint))}</dd></div><div><dt>Rarità</dt><dd>${esc(factValue(cardRarities(card).join(' / ')))}</dd></div>` : ''}
           ${facts.map(([name,value,markup])=>`<div><dt>${esc(name)}</dt><dd>${markup ? factValue(value) : esc(factValue(value))}</dd></div>`).join('')}
-          <div class="language-row"><dt>Lingua</dt><dd>${versions.length > 1 ? `<div class="language-switch" role="group" aria-label="Lingua della carta">${versions.map(version => `<button type="button" data-image-language="${esc(version.language)}" aria-pressed="${version.language === image.language}" aria-label="${esc(languageName(version.language))}" title="${esc(languageName(version.language))}">${cardLanguageFlag(version.language)}</button>`).join('')}</div>` : `<span>${esc(languageName(image.language))}</span>`}</dd></div>
+          <div class="language-row"><dt>Lingua</dt><dd>${versions.length > 1 ? `<div class="language-switch" role="group" aria-label="Lingua della carta">${languageOptions}</div>` : `<span>${esc(languageName(image.language))}</span>`}</dd></div>
           ${printTypes ? `<div class="print-types-row"><dt>Tipologie</dt><dd>${esc(printTypes)}</dd></div>` : ''}
           <div class="release-date-row"><dt>Uscita</dt><dd class="inline-facts release-date-values">${popupReleaseDateRows(displaySet,card).map(row => `<span>${row.region ? `<span class="region-code">${esc(row.region)}:</span> ` : ''}${row.date ? `<time datetime="${esc(row.date)}" title="${esc(dateLabel(row.date)+(card.releaseDateDayDefault ? " — giorno 1 convenzionale: la fonte indica solo il mese" : card.releaseDateSharedJapanese ? " — prima distribuzione giapponese" : ""))}">${shortDateLabel(row.date)}</time>` : 'N.D.'}</span>`).join('')}</dd></div>
           <div class="cardmarket-price-row"><dt>Prezzo (trend)</dt><dd class="cardmarket-price-value" aria-live="polite">${expansionReferences.map(() => '<span class="price-reference">N.D.</span>').join('')}</dd></div>

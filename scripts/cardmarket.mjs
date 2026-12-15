@@ -168,6 +168,7 @@ export const OP18_BINDINGS=[
   ["op-OP18-118_p1","en",923814,2],
   ["op-OP18-119","en",923815,1],
   ["op-OP18-119_p1","en",923816,2],
+  ["op-optcg-op18-119-saint-shamrock-p1","en",923817,3],
   ["op-OP13-012_p1","en",923818,1],
   ["op-OP13-113_p2","en",923822,1],
   ["op-OP17-040_p2","en",923820,1],
@@ -518,6 +519,7 @@ export const OP17_BINDINGS=[
   ["op-don-712747","en",904163,1],
   ["op-don-712748","en",904161,1],
   ["op-don-712749","en",904350,1],
+  ["op-optcg-don-card-don-4","en",904167,2],
   ["op-don-712750","en",904165,1],
   ["op-P-084_p1","en",904155,1],
   ["op-P-107_p1","en",904156,1],
@@ -699,8 +701,6 @@ export const SET_MARKETS={OP18:{editions:EDITIONS,bindings:OP18_BINDINGS},OP17:{
 export const curatedBindings=()=>Object.entries(SET_MARKETS).flatMap(([productId,{bindings}])=>bindings.map(([cardId,language,idProduct,version])=>({cardId,productId,language,idProduct,version})));
 
 export const UNLISTED=[
-  {cardId:'op-optcg-op18-119-saint-shamrock-p1',productId:'OP18',language:'en',reason:'Saint Shamrock con bordo dorato, distinto dalla versione alternativa già quotata.'},
-  {cardId:'op-optcg-don-card-don-4',productId:'OP17',language:'en',reason:'Rocks con bordo dorato, abbinamento distinto da verificare.'},
   {cardId:'op-don-735288',productId:'OP18',language:'ja',reason:'Nessun prodotto DON OP18 nella relativa espansione asiatica del catalogo ufficiale.'},...Object.entries(additionalMarkets).flatMap(([productId,market])=>market.unlisted.map(row=>({...row,productId})))];
 
 const positive=value=>typeof value==='number'&&Number.isFinite(value)&&value>0;

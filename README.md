@@ -2,6 +2,16 @@
 
 Questo documento descrive struttura e comportamenti da preservare. È una guida aggiornabile, non una fonte completamente autoritativa: le direttive correnti dell’utente prevalgono. Correggerlo quando il progetto cambia; non aggiungere cronologie, resoconti di deploy o registri delle attività. Non creare `.agents`.
 
+## Da fare e ripresa su un altro PC
+
+Tenere qui le attività aperte, eliminandole quando sono risolte. I report di dettaglio restano separati. La cartella `temp` è sacrificabile.
+
+**Istruzione per l’assistente** — Prima di usare gli script di manutenzione, anche dopo un cambio di PC o un pull, verifica che siano disponibili Node 22.12 o successivo e le dipendenze necessarie. Se le dipendenze mancano o sono disallineate, esegui tu dalla radice del progetto `npm ci` per gli strumenti principali e `npm ci --prefix scripts/optcg` per quelli di One Piece, solo quando servono. Non chiedere all’utente di ricordare o eseguire questi comandi.
+
+- **Scansioni One Piece** — Cercare originali puliti per le 199 ricostruzioni ancora senza riferimento. Il conteggio aggiornato viene da `scripts/optcg/processed.json` (campo `reference` nullo). Rigenerare `temp/onepiece-aggiornamento.html` con `node scripts/optcg/report-final.mjs`. Vedere [strumenti e fonti](scripts/optcg/README.md). Verificare visivamente lingua, bordi, timbri e finitura prima di sostituire i file. Conservare SAMPLE in assenza di una scansione autentica pulita.
+- **Prezzi** — Proseguire dai casi aperti in `cardmarket-da-verificare.html`. Ricontrollare ST37, ST38 ed EB06 nei nuovi listini. Distinguere le associazioni mancanti dai prodotti già collegati senza quotazione.
+- **Osservazioni Firebase** — All’ultima lettura restavano due osservazioni Pokémon. Rileggere sempre Firestore prima di intervenire. **Dopo aver corretto e verificato ciascuna osservazione, cancellarla da Firestore** per evitare di riesaminarla. Eliminare solo i documenti risolti e invariati dalla lettura, poi verificare quelli rimasti.
+
 ## Struttura
 
 Il catalogo è statico e funziona interamente nel browser. Firebase Hosting pubblica soltanto `public/`; Firebase Authentication gestisce gli account e Firestore conserva liste, collezioni, preferenze dell’account e segnalazioni. Non trasferire carte, immagini o dati del catalogo nel database.

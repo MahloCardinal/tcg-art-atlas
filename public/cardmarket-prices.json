@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "game": "onepiece",
-  "scope": "EB01,EB02,EB03,EB04,EB05,EB06,EVENT_PACK_2,EVENT_PACK_3,EVENT_PACK_8,EVENT_PACK_CS_25_26,OP01,OP02,OP03,OP04,OP05,OP06,OP07,OP08,OP09,OP10,OP11,OP12,OP13,OP14,OP15,OP16,P,PCC_BS1,PCC_BS2,PCC_BS3,PCC_BS4,PCC_BS5,PCC_BS6,PCC_BS7,PRB01,PRB02,PROMO_JP,SD01,SPECIAL_TOURNAMENTS,ST01,ST01_PRE,ST02,ST02_PRE,ST03,ST03_PRE,ST04,ST04_PRE,ST05,ST06,ST07,ST08,ST09,ST10,ST11,ST12,ST13,ST14,ST15,ST16,ST17,ST18,ST19,ST20,ST21,ST22,ST23,ST24,ST25,ST26,ST27,ST28,ST29,ST30,ST31,ST32,ST33,ST34,ST35,ST36,ST37,ST38,TREASURE_3,TREASURE_4",
+  "scope": "EB01,EB02,EB03,EB04,EB05,EB06,EVENT_PACK_2,EVENT_PACK_3,EVENT_PACK_8,EVENT_PACK_CS_25_26,OP01,OP02,OP03,OP04,OP05,OP06,OP07,OP08,OP09,OP10,OP11,OP12,OP13,OP14,OP15,OP16,OP17,OP18,P,PCC_BS1,PCC_BS2,PCC_BS3,PCC_BS4,PCC_BS5,PCC_BS6,PCC_BS7,PRB01,PRB02,PROMO_JP,SD01,SPECIAL_TOURNAMENTS,ST01,ST01_PRE,ST02,ST02_PRE,ST03,ST03_PRE,ST04,ST04_PRE,ST05,ST06,ST07,ST08,ST09,ST10,ST11,ST12,ST13,ST14,ST15,ST16,ST17,ST18,ST19,ST20,ST21,ST22,ST23,ST24,ST25,ST26,ST27,ST28,ST29,ST30,ST31,ST32,ST33,ST34,ST35,ST36,ST37,ST38,TREASURE_3,TREASURE_4",
   "currency": "EUR",
   "metric": "trend-or-low",
   "createdAt": "2026-12-15T02:42:25+0100",
@@ -1986,6 +1986,19 @@
       "avg1": 36.49,
       "avg7": 37.48,
       "avg30": 42.06
+    },
+    {
+      "cardId": "op-optcg-op18-119-saint-shamrock-p1",
+      "productId": "OP18",
+      "language": "en",
+      "idProduct": 923817,
+      "idExpansion": 6772,
+      "trend": 534.37,
+      "low": 490,
+      "avg": 636.08,
+      "avg1": 499.5,
+      "avg7": 599.5,
+      "avg30": 587.06
     },
     {
       "cardId": "op-OP13-012_p1",
@@ -6119,6 +6132,19 @@
       "avg1": 1.28,
       "avg7": 1.16,
       "avg30": 1.21
+    },
+    {
+      "cardId": "op-optcg-don-card-don-4",
+      "productId": "OP17",
+      "language": "en",
+      "idProduct": 904167,
+      "idExpansion": 6492,
+      "trend": 22.55,
+      "low": 16.98,
+      "avg": 24.01,
+      "avg1": 17.99,
+      "avg7": 22.72,
+      "avg30": 23.22
     },
     {
       "cardId": "op-don-712750",
@@ -56404,19 +56430,6 @@
       "avg30": 84.13
     },
     {
-      "cardId": "op-OP06-101_p4",
-      "productId": "EVENT_PACK_CS_25_26",
-      "language": "en",
-      "idProduct": 842352,
-      "idExpansion": 5303,
-      "trend": 130.96,
-      "low": 119.99,
-      "avg": 161,
-      "avg1": 130,
-      "avg7": 162.5,
-      "avg30": 231.18
-    },
-    {
       "cardId": "op-OP06-093_p3",
       "productId": "OP06",
       "language": "en",
@@ -74239,19 +74252,6 @@
       "avg30": 4.82
     },
     {
-      "cardId": "op-OP02-106AA",
-      "productId": "EVENT_PACK_2",
-      "language": "en",
-      "idProduct": 708384,
-      "idExpansion": 5303,
-      "trend": 0.77,
-      "low": 0.39,
-      "avg": 1.04,
-      "avg1": 0.9,
-      "avg7": 0.9,
-      "avg30": 1.01
-    },
-    {
       "cardId": "op-OP02-015AA",
       "productId": "OP02",
       "language": "en",
@@ -79530,19 +79530,6 @@
       "avg30": 19.89
     },
     {
-      "cardId": "op-OP01-101AA",
-      "productId": "EVENT_PACK_2",
-      "language": "en",
-      "idProduct": 708380,
-      "idExpansion": 5303,
-      "trend": 1.64,
-      "low": 0.75,
-      "avg": 1.99,
-      "avg1": 1,
-      "avg7": 1.25,
-      "avg30": 1.82
-    },
-    {
       "cardId": "op-OP01-005AA1",
       "productId": "OP01",
       "language": "en",
@@ -79645,19 +79632,6 @@
       "avg1": 129.95,
       "avg7": 131.62,
       "avg30": 129.02
-    },
-    {
-      "cardId": "op-OP01-052AA",
-      "productId": "EVENT_PACK_2",
-      "language": "en",
-      "idProduct": 752011,
-      "idExpansion": 5262,
-      "trend": 30.67,
-      "low": 29,
-      "avg": 24.56,
-      "avg1": 30,
-      "avg7": 28.84,
-      "avg30": 13.01
     },
     {
       "cardId": "op-OP01-070AA1",
@@ -131040,19 +131014,6 @@
       "avg30": 0.46
     },
     {
-      "cardId": "op-complete-en-P-100",
-      "productId": "EVENT_PACK_8",
-      "language": "en",
-      "idProduct": 878021,
-      "idExpansion": 5230,
-      "trend": 4.12,
-      "low": 2.39,
-      "avg": 4.46,
-      "avg1": 3.59,
-      "avg7": 3.94,
-      "avg30": 4.29
-    },
-    {
       "cardId": "op-complete-ja-P-100",
       "productId": "P",
       "language": "ja",
@@ -131092,6 +131053,19 @@
       "avg30": 1.65
     },
     {
+      "cardId": "op-TCG584366",
+      "productId": "PROMO_JP",
+      "language": "en",
+      "idProduct": 794718,
+      "idExpansion": 5262,
+      "trend": 3800.83,
+      "low": 4500,
+      "avg": 5000,
+      "avg1": 5800,
+      "avg7": 2042.86,
+      "avg30": 1592.86
+    },
+    {
       "cardId": "op-TCG539174",
       "productId": "EVENT_PACK_3",
       "language": "en",
@@ -131105,17 +131079,69 @@
       "avg30": 2.49
     },
     {
-      "cardId": "op-TCG584366",
-      "productId": "PROMO_JP",
+      "cardId": "op-OP01-052AA",
+      "productId": "EVENT_PACK_2",
       "language": "en",
-      "idProduct": 794718,
+      "idProduct": 752011,
       "idExpansion": 5262,
-      "trend": 3800.83,
-      "low": 4500,
-      "avg": 5000,
-      "avg1": 5800,
-      "avg7": 2042.86,
-      "avg30": 1592.86
+      "trend": 30.67,
+      "low": 29,
+      "avg": 24.56,
+      "avg1": 30,
+      "avg7": 28.84,
+      "avg30": 13.01
+    },
+    {
+      "cardId": "op-OP01-101AA",
+      "productId": "EVENT_PACK_2",
+      "language": "en",
+      "idProduct": 708380,
+      "idExpansion": 5303,
+      "trend": 1.64,
+      "low": 0.75,
+      "avg": 1.99,
+      "avg1": 1,
+      "avg7": 1.25,
+      "avg30": 1.82
+    },
+    {
+      "cardId": "op-OP02-106AA",
+      "productId": "EVENT_PACK_2",
+      "language": "en",
+      "idProduct": 708384,
+      "idExpansion": 5303,
+      "trend": 0.77,
+      "low": 0.39,
+      "avg": 1.04,
+      "avg1": 0.9,
+      "avg7": 0.9,
+      "avg30": 1.01
+    },
+    {
+      "cardId": "op-OP06-101_p4",
+      "productId": "EVENT_PACK_CS_25_26",
+      "language": "en",
+      "idProduct": 842352,
+      "idExpansion": 5303,
+      "trend": 130.96,
+      "low": 119.99,
+      "avg": 161,
+      "avg1": 130,
+      "avg7": 162.5,
+      "avg30": 231.18
+    },
+    {
+      "cardId": "op-complete-en-P-100",
+      "productId": "EVENT_PACK_8",
+      "language": "en",
+      "idProduct": 878021,
+      "idExpansion": 5230,
+      "trend": 4.12,
+      "low": 2.39,
+      "avg": 4.46,
+      "avg1": 3.59,
+      "avg7": 3.94,
+      "avg30": 4.29
     }
   ]
 }
