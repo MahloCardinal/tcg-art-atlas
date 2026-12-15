@@ -56,7 +56,7 @@ function portableContent(value, cards) {
     if (!entry || typeof entry !== 'object' || (entry.code!==null && (typeof entry.code!=='string' || !entry.code || entry.code.length>200))) throw new Error('Codice carta non valido.');
     if (entry.variant !== undefined) {
       if (typeof entry.variant !== 'string' || !entry.variant || entry.variant.length>200) throw new Error('Variante non valida.');
-      const id=entry.variant,card=byId.get(id);
+      const id=currentPrintId(entry.variant),card=byId.get(id);
       if (card && entry.code!==null && ![card.code,...(card.codes || []),cardExportCode(card)].includes(entry.code)) throw new Error('Codice e variante non corrispondono.');
       return id;
     }
@@ -71,6 +71,177 @@ function portableContent(value, cards) {
   return {schemaVersion:1,favorites:[...new Set(favorites)],notes:{},purchases,prints};
 }
 
+// Older exports and Firestore lists can reference a second scan of the same print.
+const mergedPrintIds = new Map(Object.entries({
+  "op-TCG634529": "op-complete-en-P-081",
+  "op-TCG634530": "op-complete-en-P-081_p1",
+  "op-TCG649246": "op-complete-en-P-092_p1",
+  "op-TCG649247": "op-complete-en-P-092_p2",
+  "op-TCG671884": "op-complete-en-P-096_p1",
+  "op-TCG686458": "op-complete-en-P-115_p1",
+  "op-TCG697484": "op-complete-en-P-135_p1",
+  "op-TCG509460": "op-OP01-101AA",
+  "op-TCG509461": "op-OP02-106AA",
+  "op-TCG646739": "op-complete-en-P-091",
+  "op-TCG675735": "op-complete-en-P-097",
+  "op-OP06-022_p3@ST28": "op-OP06-022_p3",
+  "op-OP05-036@PRB02": "op-complete-ja-OP05-036_p2",
+  "op-TCG546673": "op-OP01-029AA",
+  "op-TCG546676": "op-OP01-057AA",
+  "op-OP01-114AA": "op-TCG587223",
+  "op-TCG546666": "op-OP02-005AA",
+  "op-TCG546669": "op-OP02-036AA1",
+  "op-TCG546667": "op-OP02-106AA2",
+  "op-TCG546674": "op-OP02-117AA",
+  "op-OP03-055AA": "op-TCG587229",
+  "op-TCG546677": "op-OP03-121AA",
+  "op-complete-ja-OP04-032_p3": "op-OP04-032_p4",
+  "op-TCG626667": "op-OP04-032_p4",
+  "op-complete-ja-OP04-105_p2": "op-OP04-105_p1",
+  "op-TCG546670": "op-OP04-105_p1",
+  "op-complete-ja-OP05-004_p1": "op-OP05-004_p2",
+  "op-TCG626668": "op-OP05-004_p2",
+  "op-complete-ja-OP06-016_p1": "op-OP06-016_p1",
+  "op-TCG626669": "op-OP06-016_p1",
+  "op-complete-ja-OP06-090_p1": "op-OP06-090_p1",
+  "op-TCG626671": "op-OP06-090_p1",
+  "op-complete-ja-OP07-057_p1": "op-OP07-057_p1",
+  "op-TCG649684": "op-OP07-057_p1",
+  "op-complete-ja-OP08-036_p1": "op-OP08-036_p1",
+  "op-TCG657831": "op-OP08-036_p1",
+  "op-complete-ja-OP08-099_p2": "op-OP08-099_p2",
+  "op-TCG649685": "op-OP08-099_p2",
+  "op-complete-ja-OP09-008_p1": "op-OP09-008_p1",
+  "op-TCG649686": "op-OP09-008_p1",
+  "op-complete-ja-OP09-070_p1": "op-OP09-070_p1",
+  "op-TCG649687": "op-OP09-070_p1",
+  "op-complete-ja-OP10-028_p1": "op-OP10-028_p1",
+  "op-TCG649691": "op-OP10-028_p1",
+  "op-complete-ja-OP10-049_p1": "op-OP10-049_p1",
+  "op-TCG649692": "op-OP10-049_p1",
+  "op-complete-ja-OP10-092_p1": "op-OP10-092_p3",
+  "op-TCG649693": "op-OP10-092_p3",
+  "op-complete-ja-OP11-060_p1": "op-OP11-060_p1",
+  "op-TCG657830": "op-OP11-060_p1",
+  "op-complete-ja-OP12-006_p1": "op-OP12-006_p1",
+  "op-TCG657829": "op-OP12-006_p1",
+  "op-complete-ja-OP12-026_p1": "op-OP12-026_p1",
+  "op-TCG657828": "op-OP12-026_p1",
+  "op-complete-ja-OP12-051_p1": "op-OP12-051_p1",
+  "op-TCG657827": "op-OP12-051_p1",
+  "op-complete-ja-OP12-112_p2": "op-OP12-112_p1",
+  "op-TCG657825": "op-OP12-112_p1",
+  "op-complete-ja-OP13-043_p1": "op-OP13-043_p1",
+  "op-TCG694878": "op-OP13-043_p1",
+  "op-complete-ja-OP13-063_p1": "op-OP13-063_p1",
+  "op-TCG657824": "op-OP13-063_p1",
+  "op-complete-ja-OP13-086_p1": "op-OP13-086_p1",
+  "op-TCG657823": "op-OP13-086_p1",
+  "op-complete-ja-EB02-041_p1": "op-complete-en-EB02-041_p1",
+  "op-TCG657833": "op-complete-en-EB02-041_p1",
+  "op-complete-ja-EB04-028_p1": "op-complete-en-EB04-028_p1",
+  "op-TCG694875": "op-complete-en-EB04-028_p1",
+  "op-complete-ja-OP07-037_p1": "op-complete-en-OP07-037_p1",
+  "op-TCG649683": "op-complete-en-OP07-037_p1",
+  "op-complete-ja-OP07-116_p2": "op-complete-en-OP07-116_p2",
+  "op-TCG657832": "op-complete-en-OP07-116_p2",
+  "op-complete-ja-OP08-040_p1": "op-complete-en-OP08-040_p1",
+  "op-TCG626672": "op-complete-en-OP08-040_p1",
+  "op-complete-ja-OP09-077_p2": "op-complete-en-OP09-077_p2",
+  "op-TCG649688": "op-complete-en-OP09-077_p2",
+  "op-complete-ja-OP09-095_p1": "op-complete-en-OP09-095_p1",
+  "op-TCG649689": "op-complete-en-OP09-095_p1",
+  "op-complete-ja-OP09-117_p1": "op-complete-en-OP09-117_p1",
+  "op-TCG649690": "op-complete-en-OP09-117_p1",
+  "op-complete-ja-OP10-108_p2": "op-complete-en-OP10-108_p2",
+  "op-TCG694876": "op-complete-en-OP10-108_p2",
+  "op-complete-ja-OP12-098_p1": "op-complete-en-OP12-098_p1",
+  "op-TCG657826": "op-complete-en-OP12-098_p1",
+  "op-complete-ja-OP13-037_p1": "op-complete-en-OP13-037_p2",
+  "op-TCG694877": "op-complete-en-OP13-037_p2",
+  "op-complete-ja-OP13-072_p1": "op-complete-en-OP13-072_p1",
+  "op-TCG694879": "op-complete-en-OP13-072_p1",
+  "op-complete-ja-OP13-092_p1": "op-complete-en-OP13-092_p1",
+  "op-TCG694880": "op-complete-en-OP13-092_p1",
+  "op-complete-ja-OP14-014_p1": "op-complete-en-OP14-014_p1",
+  "op-TCG694881": "op-complete-en-OP14-014_p1",
+  "op-complete-ja-OP14-037_p1": "op-complete-en-OP14-037_p1",
+  "op-TCG694882": "op-complete-en-OP14-037_p1",
+  "op-complete-ja-OP14-099_p1": "op-complete-en-OP14-099_p1",
+  "op-TCG694883": "op-complete-en-OP14-099_p1",
+  "op-complete-ja-OP15-075_p1": "op-complete-en-OP15-075_p1",
+  "op-TCG694884": "op-complete-en-OP15-075_p1",
+  "op-complete-ja-OP15-108_p1": "op-complete-en-OP15-108_p1",
+  "op-TCG694885": "op-complete-en-OP15-108_p1",
+  "op-complete-ja-ST03-012_p2": "op-complete-en-ST03-012_p1",
+  "op-TCG546672": "op-complete-en-ST03-012_p1",
+  "op-complete-ja-ST03-017_p2": "op-complete-en-ST03-017_p1",
+  "op-TCG546668": "op-complete-en-ST03-017_p1",
+  "op-complete-ja-ST04-002_p1": "op-complete-en-ST04-002_p1",
+  "op-TCG627239": "op-complete-en-ST04-002_p1",
+  "op-complete-ja-ST04-016_p2": "op-complete-en-ST04-016_p4",
+  "op-TCG546671": "op-complete-en-ST04-016_p4",
+  "op-complete-ja-ST05-002_p2": "op-complete-en-ST05-002_p1",
+  "op-TCG627320": "op-complete-en-ST05-002_p1",
+  "op-complete-ja-ST05-014_p3": "op-complete-en-ST05-014_p1",
+  "op-TCG546675": "op-complete-en-ST05-014_p1",
+  "op-complete-ja-ST13-012_p2": "op-complete-en-ST13-012_p2",
+  "op-TCG627456": "op-complete-en-ST13-012_p2",
+  "op-complete-ja-ST21-003_p3": "op-complete-en-ST21-003_p3",
+  "op-TCG694886": "op-complete-en-ST21-003_p3",
+  "op-complete-ja-ST21-017_p1": "op-complete-en-ST21-017_p1",
+  "op-TCG657484": "op-complete-en-ST21-017_p1",
+  "op-complete-ja-OP04-095_p1": "op-TCG587231",
+  "op-complete-ja-OP05-005_p1": "op-TCG587221",
+  "op-complete-ja-OP05-019_p1": "op-TCG587227",
+  "op-complete-ja-OP05-114_p1": "op-TCG587232",
+  "op-complete-ja-OP06-038_p1": "op-TCG587228",
+  "op-complete-ja-OP06-104_p1": "op-TCG587226",
+  "op-complete-ja-ST02-004_p2": "op-TCG587222",
+  "op-complete-ja-ST03-013_p1": "op-TCG587224",
+  "op-complete-ja-ST04-017_p1": "op-TCG587230",
+  "op-complete-ja-ST06-008_p1": "op-TCG587225",
+  "op-TCG626673": "op-complete-en-P-072",
+  "op-complete-ja-P-072_p1": "op-complete-en-P-072",
+  "op-complete-en-P-073_p1": "op-TCG626674",
+  "op-complete-ja-P-073_p1": "op-TCG626674",
+  "op-complete-en-P-074_p1": "op-TCG626675",
+  "op-complete-ja-P-074_p1": "op-TCG626675",
+  "op-complete-en-P-075_p1": "op-TCG627095",
+  "op-complete-ja-P-075_p1": "op-TCG627095",
+  "op-TCG564250": "op-complete-en-P-001_p6",
+  "op-TCG564255": "op-complete-en-P-030_p3",
+  "op-TCG546710": "op-complete-en-P-047_p1",
+  "op-TCG546717": "op-complete-en-P-048_p1",
+  "op-TCG546716": "op-complete-en-P-049_p1",
+  "op-TCG546719": "op-complete-en-P-050_p1",
+  "op-TCG546720": "op-complete-en-P-051_p1",
+  "op-TCG546713": "op-complete-en-P-052_p1",
+  "op-TCG546712": "op-complete-en-P-053_p4",
+  "op-TCG546715": "op-complete-en-P-055_p4",
+  "op-TCG546718": "op-complete-en-P-056_p1",
+  "op-TCG504471": "op-OP01-021AA3",
+  "op-TCG564259": "op-complete-en-ST04-011_p2",
+  "op-TCG717032": "op-complete-en-P-152",
+  "op-TCG717033": "op-complete-en-P-153",
+  "op-TCG717034": "op-complete-en-P-154",
+  "op-OP05-036_p1": "op-TCG539174",
+  "op-unverified-OP05-036AA1": "op-complete-ja-OP05-036_p1"
+}));
+const currentPrintId = id => mergedPrintIds.get(id) || id;
+function migratePrintFields(list) {
+  const migrate = fields => {
+    const result = {...fields};
+    for (const [id,value] of Object.entries(fields || {})) {
+      if (!mergedPrintIds.has(id)) continue;
+      result[currentPrintId(id)] ??= value;
+      delete result[id];
+    }
+    return result;
+  };
+  return {...list,prints:migrate(list.prints),purchases:migrate(list.purchases)};
+}
+
 function validateCollection(value, knownIds) {
   if (!value || value.schemaVersion !== 1 || !Array.isArray(value.favorites) || value.favorites.some(x => typeof x !== 'string') || !value.notes || typeof value.notes !== 'object' || Array.isArray(value.notes)) {
     throw new Error('Questo file non è un backup TCG Art Atlas valido.');
@@ -79,9 +250,10 @@ function validateCollection(value, knownIds) {
   const notes = {};
   for (const [id, note] of Object.entries(value.notes)) {
     if (typeof note !== 'string' || note.length > 5000) throw new Error('Il backup contiene note non valide (massimo 5.000 caratteri).');
-    if (!ids || ids.has(id)) notes[id] = note;
+    const key=currentPrintId(id);
+    if (!ids || ids.has(key)) notes[key] = note;
   }
-  return { schemaVersion: 1, favorites: [...new Set(value.favorites)].filter(id => !ids || ids.has(id)), notes };
+  return { schemaVersion: 1, favorites: [...new Set(value.favorites.map(currentPrintId))].filter(id => !ids || ids.has(id)), notes };
 }
 
 function validateLibrary(value) {
@@ -97,6 +269,7 @@ function validateLibrary(value) {
     if (!list || typeof list.id !== 'string' || !list.id || ids.has(list.id) || typeof list.name !== 'string' || !list.name.trim() || list.name.trim().length > 80) throw new Error('Lista preferiti non valida.');
     ids.add(list.id);
     const content = validateCollection({ schemaVersion: 1, favorites: list.favorites, notes: list.notes });
+    list=migratePrintFields(list);
     const personal=list.kind==='collection'||list.id==='collection'||(!list.kind && normalize(list.name)==='collezione');
     return { id: list.id, name: list.name.trim(), ...(list.customName === true ? {customName:true} : {}), favorites: content.favorites, notes: content.notes,...(personal?{kind:'collection',prints:Object.fromEntries(content.favorites.filter(id=>typeof list.prints?.[id]?.product==='string' && typeof list.prints[id].language==='string').map(id=>[id,{product:list.prints[id].product,language:list.prints[id].language}])),purchases:Object.fromEntries(content.favorites.map(id=>[id,purchasePrice(list.purchases?.[id]??1)]))}:{kind:'favorites'}) };
   });
@@ -163,7 +336,7 @@ function loadCollection(storage) {
 
 function filterOwnedCards(ids,cards,filters) {
   const matchesSearch=searchMatcher(filters.query);
-  return ids.map(id=>cards.get(id)).filter(card=>card && (!matchesSearch || matchesSearch(cardFilterData(card).text)));
+  return ids.map(id=>cards.get(id)).filter(card=>card && (!matchesSearch || matchesSearch(searchableCardText(card,filters.expansionNames))));
 }
 
 function syncPurchaseEditor(input) {

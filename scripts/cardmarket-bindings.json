@@ -24373,12 +24373,6 @@
         null
       ],
       [
-        "op-OP06-101_p4",
-        "en",
-        842352,
-        null
-      ],
-      [
         "op-OP06-093_p3",
         "en",
         780214,
@@ -24401,11 +24395,6 @@
         "cardId": "op-unverified-OP06-021AA1",
         "language": "und",
         "reason": "Lingua della stampa non verificata."
-      },
-      {
-        "cardId": "op-OP06-022_p3",
-        "language": "en",
-        "reason": "Stampa promozionale, ristampa o finitura di un altro prodotto: non usare il prezzo della busta OP06."
       },
       {
         "cardId": "op-unverified-OP06-022AA1",
@@ -24742,17 +24731,6 @@
         ],
         "source": "https://product-images.s3.cardmarket.com/1621/UP/842334/842334.jpg",
         "reason": "Scansione CM della stampa OP06-047 (CS 25-26 Celebration Pack · Parallel): confronto con illustrazione, codice e lingua locali."
-      },
-      "842352": {
-        "idExpansion": 5303,
-        "cardIds": [
-          "op-OP06-101_p4"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://product-images.s3.cardmarket.com/1621/UP/842352/842352.jpg",
-        "reason": "Scansione CM della stampa OP06-101 (CS 25-26 Event Pack · Parallel): confronto con illustrazione, codice e lingua locali."
       },
       "852367": {
         "idExpansion": 6242,
@@ -26785,12 +26763,6 @@
         null
       ],
       [
-        "op-OP05-036_p1",
-        "en",
-        762654,
-        null
-      ],
-      [
         "op-OP05-011_p1",
         "en",
         848332,
@@ -26835,11 +26807,6 @@
       },
       {
         "cardId": "op-unverified-OP05-019AA",
-        "language": "und",
-        "reason": "Lingua della stampa non verificata."
-      },
-      {
-        "cardId": "op-unverified-OP05-036AA1",
         "language": "und",
         "reason": "Lingua della stampa non verificata."
       },
@@ -26938,17 +26905,6 @@
       "Nami SP op-OP01-016AA8 EN747881/JA733268: confermata sulle scansioni ufficiali OP01-016_p4.png del set OP05 (https://en.onepiece-cardgame.com/cardlist/?series=569105 e https://www.onepiece-cardgame.com/cardlist/?series=550105). Gli indici di terze parti mostrano per errore una diversa Nami."
     ],
     "externalProducts": {
-      "762654": {
-        "idExpansion": 5303,
-        "cardIds": [
-          "op-OP05-036_p1"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://product-images.s3.cardmarket.com/1621/UP/762654/762654.jpg",
-        "reason": "Scansione CM della stampa OP05-036 (Event Pack Vol.3 · Parallel): confronto con illustrazione, codice e lingua locali."
-      },
       "776928": {
         "idExpansion": 5303,
         "cardIds": [
@@ -34671,12 +34627,6 @@
         null
       ],
       [
-        "op-OP02-106AA",
-        "en",
-        708384,
-        null
-      ],
-      [
         "op-OP02-015AA",
         "en",
         729801,
@@ -34932,17 +34882,6 @@
         ],
         "reason": "Verifica visiva della stampa OP02-114 con scansione Cardmarket STP: lingua e illustrazione.",
         "source": "https://product-images.s3.cardmarket.com/1621/STP/708383/708383.jpg"
-      },
-      "708384": {
-        "idExpansion": 5303,
-        "cardIds": [
-          "op-OP02-106AA"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://product-images.s3.cardmarket.com/1621/UP/708384/708384.jpg",
-        "reason": "Scansione CM della stampa OP02-106 (Event Pack Vol. 2): confronto con illustrazione, codice e lingua locali."
       },
       "729801": {
         "idExpansion": 5303,
@@ -37696,12 +37635,6 @@
         null
       ],
       [
-        "op-OP01-101AA",
-        "en",
-        708380,
-        null
-      ],
-      [
         "op-OP01-005AA1",
         "en",
         740394,
@@ -37747,12 +37680,6 @@
         "op-OP01-015AA",
         "en",
         794704,
-        null
-      ],
-      [
-        "op-OP01-052AA",
-        "en",
-        752011,
         null
       ],
       [
@@ -38238,17 +38165,6 @@
         "source": "https://product-images.s3.cardmarket.com/1621/UP/704112/704112.jpg",
         "reason": "Scansione CM della stampa OP01-035 (Standard Battle Pack Vol. 3): confronto con illustrazione, codice e lingua locali."
       },
-      "708380": {
-        "idExpansion": 5303,
-        "cardIds": [
-          "op-OP01-101AA"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://product-images.s3.cardmarket.com/1621/UP/708380/708380.jpg",
-        "reason": "Scansione CM della stampa OP01-101 (Event Pack Vol. 2): confronto con illustrazione, codice e lingua locali."
-      },
       "717497": {
         "idExpansion": 5262,
         "cardIds": [
@@ -38414,17 +38330,6 @@
         ],
         "source": "https://product-images.s3.cardmarket.com/1621/UP-JP/750622/750622.jpg",
         "reason": "Scansione CM della stampa OP01-016 (Jump GIGA — Spring 2023): confronto con illustrazione, codice e lingua locali."
-      },
-      "752011": {
-        "idExpansion": 5262,
-        "cardIds": [
-          "op-OP01-052AA"
-        ],
-        "languages": [
-          "en"
-        ],
-        "reason": "Verifica visiva della stampa OP01-052 con scansione Cardmarket STP: lingua e illustrazione.",
-        "source": "https://product-images.s3.cardmarket.com/1621/STP/752011/752011.jpg"
       },
       "763908": {
         "idExpansion": 5510,
@@ -61188,12 +61093,6 @@
         null
       ],
       [
-        "op-OP05-036",
-        "ja",
-        838753,
-        null
-      ],
-      [
         "op-OP05-037",
         "ja",
         838788,
@@ -66090,7 +65989,6 @@
       },
       "838753": {
         "cardIds": [
-          "op-OP05-036",
           "op-complete-en-OP05-036_p2",
           "op-complete-ja-OP05-036_p2"
         ],
@@ -68129,15 +68027,9 @@
         1
       ],
       [
-        "op-complete-ja-OP04-105_p2",
+        "op-OP04-105_p1",
         "ja",
         763456,
-        1
-      ],
-      [
-        "op-TCG546670",
-        "en",
-        768054,
         1
       ],
       [
@@ -68147,15 +68039,9 @@
         1
       ],
       [
-        "op-complete-ja-ST03-012_p2",
+        "op-complete-en-ST03-012_p1",
         "ja",
         764452,
-        1
-      ],
-      [
-        "op-TCG546672",
-        "en",
-        768059,
         1
       ],
       [
@@ -68165,15 +68051,9 @@
         1
       ],
       [
-        "op-complete-ja-ST03-017_p2",
+        "op-complete-en-ST03-017_p1",
         "ja",
         764453,
-        1
-      ],
-      [
-        "op-TCG546668",
-        "en",
-        768050,
         1
       ],
       [
@@ -68183,15 +68063,9 @@
         1
       ],
       [
-        "op-complete-ja-ST04-016_p2",
+        "op-complete-en-ST04-016_p4",
         "ja",
         764454,
-        1
-      ],
-      [
-        "op-TCG546671",
-        "en",
-        768040,
         1
       ],
       [
@@ -68201,25 +68075,13 @@
         1
       ],
       [
-        "op-complete-ja-ST05-014_p3",
+        "op-complete-en-ST05-014_p1",
         "ja",
         764455,
         1
       ],
       [
-        "op-TCG546675",
-        "en",
-        768057,
-        1
-      ],
-      [
         "op-OP01-029AA",
-        "en",
-        768038,
-        1
-      ],
-      [
-        "op-TCG546673",
         "en",
         768038,
         1
@@ -68231,19 +68093,7 @@
         1
       ],
       [
-        "op-TCG546676",
-        "en",
-        768069,
-        1
-      ],
-      [
         "op-OP02-005AA",
-        "en",
-        768042,
-        1
-      ],
-      [
-        "op-TCG546666",
         "en",
         768042,
         1
@@ -68255,19 +68105,7 @@
         1
       ],
       [
-        "op-TCG546669",
-        "en",
-        768045,
-        1
-      ],
-      [
         "op-OP02-106AA2",
-        "en",
-        768064,
-        2
-      ],
-      [
-        "op-TCG546667",
         "en",
         768064,
         2
@@ -68279,33 +68117,9 @@
         1
       ],
       [
-        "op-TCG546674",
-        "en",
-        768044,
-        1
-      ],
-      [
         "op-OP03-121AA",
         "en",
         768048,
-        1
-      ],
-      [
-        "op-TCG546677",
-        "en",
-        768048,
-        1
-      ],
-      [
-        "op-complete-ja-ST03-012_p2",
-        "en",
-        768059,
-        1
-      ],
-      [
-        "op-complete-en-ST03-012_p1",
-        "ja",
-        764452,
         1
       ],
       [
@@ -68356,7 +68170,7 @@
       "763456": {
         "idExpansion": 5510,
         "cardIds": [
-          "op-complete-ja-OP04-105_p2"
+          "op-OP04-105_p1"
         ],
         "languages": [
           "ja"
@@ -68444,7 +68258,6 @@
       "764452": {
         "idExpansion": 5510,
         "cardIds": [
-          "op-complete-ja-ST03-012_p2",
           "op-complete-en-ST03-012_p1"
         ],
         "languages": [
@@ -68456,7 +68269,7 @@
       "764453": {
         "idExpansion": 5510,
         "cardIds": [
-          "op-complete-ja-ST03-017_p2"
+          "op-complete-en-ST03-017_p1"
         ],
         "languages": [
           "ja"
@@ -68467,7 +68280,7 @@
       "764454": {
         "idExpansion": 5510,
         "cardIds": [
-          "op-complete-ja-ST04-016_p2"
+          "op-complete-en-ST04-016_p4"
         ],
         "languages": [
           "ja"
@@ -68478,7 +68291,7 @@
       "764455": {
         "idExpansion": 5510,
         "cardIds": [
-          "op-complete-ja-ST05-014_p3"
+          "op-complete-en-ST05-014_p1"
         ],
         "languages": [
           "ja"
@@ -68489,8 +68302,7 @@
       "768038": {
         "idExpansion": 5303,
         "cardIds": [
-          "op-OP01-029AA",
-          "op-TCG546673"
+          "op-OP01-029AA"
         ],
         "languages": [
           "en"
@@ -68501,8 +68313,7 @@
       "768040": {
         "idExpansion": 5303,
         "cardIds": [
-          "op-complete-en-ST04-016_p4",
-          "op-TCG546671"
+          "op-complete-en-ST04-016_p4"
         ],
         "languages": [
           "en"
@@ -68513,8 +68324,7 @@
       "768042": {
         "idExpansion": 5303,
         "cardIds": [
-          "op-OP02-005AA",
-          "op-TCG546666"
+          "op-OP02-005AA"
         ],
         "languages": [
           "en"
@@ -68525,8 +68335,7 @@
       "768044": {
         "idExpansion": 5303,
         "cardIds": [
-          "op-OP02-117AA",
-          "op-TCG546674"
+          "op-OP02-117AA"
         ],
         "languages": [
           "en"
@@ -68537,8 +68346,7 @@
       "768045": {
         "idExpansion": 5303,
         "cardIds": [
-          "op-OP02-036AA1",
-          "op-TCG546669"
+          "op-OP02-036AA1"
         ],
         "languages": [
           "en"
@@ -68549,8 +68357,7 @@
       "768048": {
         "idExpansion": 5303,
         "cardIds": [
-          "op-OP03-121AA",
-          "op-TCG546677"
+          "op-OP03-121AA"
         ],
         "languages": [
           "en"
@@ -68561,8 +68368,7 @@
       "768050": {
         "idExpansion": 5303,
         "cardIds": [
-          "op-complete-en-ST03-017_p1",
-          "op-TCG546668"
+          "op-complete-en-ST03-017_p1"
         ],
         "languages": [
           "en"
@@ -68573,8 +68379,7 @@
       "768054": {
         "idExpansion": 5303,
         "cardIds": [
-          "op-OP04-105_p1",
-          "op-TCG546670"
+          "op-OP04-105_p1"
         ],
         "languages": [
           "en"
@@ -68585,8 +68390,7 @@
       "768057": {
         "idExpansion": 5303,
         "cardIds": [
-          "op-complete-en-ST05-014_p1",
-          "op-TCG546675"
+          "op-complete-en-ST05-014_p1"
         ],
         "languages": [
           "en"
@@ -68597,9 +68401,7 @@
       "768059": {
         "idExpansion": 5303,
         "cardIds": [
-          "op-complete-en-ST03-012_p1",
-          "op-TCG546672",
-          "op-complete-ja-ST03-012_p2"
+          "op-complete-en-ST03-012_p1"
         ],
         "languages": [
           "en"
@@ -68610,8 +68412,7 @@
       "768064": {
         "idExpansion": 5303,
         "cardIds": [
-          "op-OP02-106AA2",
-          "op-TCG546667"
+          "op-OP02-106AA2"
         ],
         "languages": [
           "en"
@@ -68622,160 +68423,13 @@
       "768069": {
         "idExpansion": 5303,
         "cardIds": [
-          "op-OP01-057AA",
-          "op-TCG546676"
+          "op-OP01-057AA"
         ],
         "languages": [
           "en"
         ],
         "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Paradise-Waterfall-OP01-057",
         "reason": "Stampa della checklist PCC_BS1 confermata dalla scheda https://mugitcg.com/cards/op01-057-paradise-waterfall e ricondotta all’edizione del listino ufficiale CardMarket."
-      }
-    },
-    "sharedProducts": {
-      "764452": {
-        "cardIds": [
-          "op-complete-ja-ST03-012_p2",
-          "op-complete-en-ST03-012_p1"
-        ],
-        "languages": [
-          "ja"
-        ],
-        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos-Japanese/Pacifista-ST03-012",
-        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
-      },
-      "768038": {
-        "cardIds": [
-          "op-OP01-029AA",
-          "op-TCG546673"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Radical-Beam-OP01-029",
-        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
-      },
-      "768040": {
-        "cardIds": [
-          "op-complete-en-ST04-016_p4",
-          "op-TCG546671"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Blast-Breath-ST04-016",
-        "reason": "Stessa stampa Best Selection e stessa lingua. Differiscono la scansione e la filigrana SAMPLE."
-      },
-      "768042": {
-        "cardIds": [
-          "op-OP02-005AA",
-          "op-TCG546666"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/CurlyDadan-OP02-005",
-        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
-      },
-      "768044": {
-        "cardIds": [
-          "op-OP02-117AA",
-          "op-TCG546674"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Ice-Age-OP02-117",
-        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
-      },
-      "768045": {
-        "cardIds": [
-          "op-OP02-036AA1",
-          "op-TCG546669"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Nami-OP02-036",
-        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
-      },
-      "768048": {
-        "cardIds": [
-          "op-OP03-121AA",
-          "op-TCG546677"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Thunder-Bolt-OP03-121",
-        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
-      },
-      "768050": {
-        "cardIds": [
-          "op-complete-en-ST03-017_p1",
-          "op-TCG546668"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Love-Love-Mellow-ST03-017",
-        "reason": "Stessa stampa Best Selection e stessa lingua. Differiscono la scansione e la filigrana SAMPLE."
-      },
-      "768054": {
-        "cardIds": [
-          "op-OP04-105_p1",
-          "op-TCG546670"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Charlotte-Amande-OP04-105",
-        "reason": "Stessa stampa Best Selection e stessa lingua. Differiscono la scansione e la filigrana SAMPLE."
-      },
-      "768057": {
-        "cardIds": [
-          "op-complete-en-ST05-014_p1",
-          "op-TCG546675"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Buena-Festa-ST05-014",
-        "reason": "Stessa stampa Best Selection e stessa lingua. Differiscono la scansione e la filigrana SAMPLE."
-      },
-      "768059": {
-        "cardIds": [
-          "op-complete-en-ST03-012_p1",
-          "op-TCG546672",
-          "op-complete-ja-ST03-012_p2"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Pacifista-ST03-012",
-        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
-      },
-      "768064": {
-        "cardIds": [
-          "op-OP02-106AA2",
-          "op-TCG546667"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Tsuru-OP02-106-V2",
-        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
-      },
-      "768069": {
-        "cardIds": [
-          "op-OP01-057AA",
-          "op-TCG546676"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Paradise-Waterfall-OP01-057",
-        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
       }
     },
     "verificationNotes": [
@@ -68882,7 +68536,7 @@
         1
       ],
       [
-        "op-complete-ja-OP05-005_p1",
+        "op-TCG587221",
         "ja",
         813730,
         1
@@ -68912,7 +68566,7 @@
         1
       ],
       [
-        "op-complete-ja-OP06-104_p1",
+        "op-TCG587226",
         "ja",
         813729,
         1
@@ -68924,7 +68578,7 @@
         1
       ],
       [
-        "op-complete-ja-ST02-004_p2",
+        "op-TCG587222",
         "ja",
         813736,
         1
@@ -68942,7 +68596,7 @@
         1
       ],
       [
-        "op-complete-ja-ST04-017_p1",
+        "op-TCG587230",
         "ja",
         813728,
         1
@@ -68954,19 +68608,19 @@
         1
       ],
       [
-        "op-complete-ja-ST06-008_p1",
+        "op-TCG587225",
         "ja",
         813734,
         1
       ],
       [
-        "op-OP01-114AA",
+        "op-TCG587223",
         "ja",
         894428,
         null
       ],
       [
-        "op-complete-ja-ST03-013_p1",
+        "op-TCG587224",
         "ja",
         813722,
         null
@@ -68974,37 +68628,27 @@
     ],
     "unlisted": [
       {
-        "cardId": "op-OP01-114AA",
-        "language": "und",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-OP03-055AA",
+        "cardId": "op-TCG587229",
         "language": "ja",
         "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
       },
       {
-        "cardId": "op-OP03-055AA",
-        "language": "und",
-        "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
-      },
-      {
-        "cardId": "op-complete-ja-OP04-095_p1",
+        "cardId": "op-TCG587231",
         "language": "ja",
         "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
       },
       {
-        "cardId": "op-complete-ja-OP05-019_p1",
+        "cardId": "op-TCG587227",
         "language": "ja",
         "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
       },
       {
-        "cardId": "op-complete-ja-OP05-114_p1",
+        "cardId": "op-TCG587232",
         "language": "ja",
         "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
       },
       {
-        "cardId": "op-complete-ja-OP06-038_p1",
+        "cardId": "op-TCG587228",
         "language": "ja",
         "reason": "Associazione CardMarket da verificare per la stampa Best Selection di questo volume."
       }
@@ -69145,7 +68789,7 @@
       "813722": {
         "idExpansion": 5510,
         "cardIds": [
-          "op-complete-ja-ST03-013_p1"
+          "op-TCG587224"
         ],
         "languages": [
           "ja"
@@ -69156,7 +68800,7 @@
       "813728": {
         "idExpansion": 5510,
         "cardIds": [
-          "op-complete-ja-ST04-017_p1"
+          "op-TCG587230"
         ],
         "languages": [
           "ja"
@@ -69167,7 +68811,7 @@
       "813729": {
         "idExpansion": 5510,
         "cardIds": [
-          "op-complete-ja-OP06-104_p1"
+          "op-TCG587226"
         ],
         "languages": [
           "ja"
@@ -69178,7 +68822,7 @@
       "813730": {
         "idExpansion": 5510,
         "cardIds": [
-          "op-complete-ja-OP05-005_p1"
+          "op-TCG587221"
         ],
         "languages": [
           "ja"
@@ -69189,7 +68833,7 @@
       "813734": {
         "idExpansion": 5510,
         "cardIds": [
-          "op-complete-ja-ST06-008_p1"
+          "op-TCG587225"
         ],
         "languages": [
           "ja"
@@ -69200,7 +68844,7 @@
       "813736": {
         "idExpansion": 5510,
         "cardIds": [
-          "op-complete-ja-ST02-004_p2"
+          "op-TCG587222"
         ],
         "languages": [
           "ja"
@@ -69211,7 +68855,7 @@
       "894428": {
         "idExpansion": 5510,
         "cardIds": [
-          "op-OP01-114AA"
+          "op-TCG587223"
         ],
         "languages": [
           "ja"
@@ -69234,19 +68878,7 @@
         1
       ],
       [
-        "op-TCG626667",
-        "en",
-        823243,
-        1
-      ],
-      [
         "op-OP05-004_p2",
-        "en",
-        823245,
-        2
-      ],
-      [
-        "op-TCG626668",
         "en",
         823245,
         2
@@ -69258,19 +68890,7 @@
         1
       ],
       [
-        "op-TCG626669",
-        "en",
-        823248,
-        1
-      ],
-      [
         "op-OP06-090_p1",
-        "en",
-        823244,
-        1
-      ],
-      [
-        "op-TCG626671",
         "en",
         823244,
         1
@@ -69282,19 +68902,7 @@
         1
       ],
       [
-        "op-TCG626672",
-        "en",
-        823242,
-        1
-      ],
-      [
         "op-complete-en-P-072",
-        "en",
-        823249,
-        1
-      ],
-      [
-        "op-TCG626673",
         "en",
         823249,
         1
@@ -69306,19 +68914,7 @@
         1
       ],
       [
-        "op-complete-en-P-073_p1",
-        "en",
-        823250,
-        1
-      ],
-      [
         "op-TCG626675",
-        "en",
-        823240,
-        1
-      ],
-      [
-        "op-complete-en-P-074_p1",
         "en",
         823240,
         1
@@ -69330,19 +68926,7 @@
         1
       ],
       [
-        "op-complete-en-P-075_p1",
-        "en",
-        823246,
-        1
-      ],
-      [
         "op-complete-en-ST04-002_p1",
-        "en",
-        823251,
-        1
-      ],
-      [
-        "op-TCG627239",
         "en",
         823251,
         1
@@ -69354,236 +68938,90 @@
         1
       ],
       [
-        "op-TCG627320",
-        "en",
-        823241,
-        1
-      ],
-      [
         "op-complete-en-ST13-012_p2",
         "en",
         823247,
         1
       ],
       [
-        "op-TCG627456",
-        "en",
-        823247,
-        1
-      ],
-      [
-        "op-complete-ja-P-072_p1",
+        "op-complete-en-P-072",
         "ja",
         804825,
         null
       ],
       [
-        "op-complete-ja-P-075_p1",
+        "op-TCG627095",
         "ja",
         804389,
         null
       ],
       [
-        "op-complete-ja-P-073_p1",
+        "op-TCG626674",
         "ja",
         804385,
         null
       ],
       [
-        "op-complete-ja-P-074_p1",
+        "op-TCG626675",
         "ja",
         804387,
         null
       ],
       [
-        "op-complete-ja-OP06-090_p1",
+        "op-OP06-090_p1",
         "ja",
         870129,
         null
       ],
       [
-        "op-complete-ja-ST13-012_p2",
+        "op-complete-en-ST13-012_p2",
         "ja",
         870131,
         null
       ],
       [
-        "op-complete-ja-ST04-002_p1",
+        "op-complete-en-ST04-002_p1",
         "ja",
         870133,
         null
       ],
       [
-        "op-complete-ja-ST05-002_p2",
+        "op-complete-en-ST05-002_p1",
         "ja",
         870132,
         null
       ],
       [
-        "op-complete-ja-OP06-016_p1",
+        "op-OP06-016_p1",
         "ja",
         870128,
         null
       ],
       [
-        "op-complete-ja-OP05-004_p1",
+        "op-OP05-004_p2",
         "ja",
         870127,
         null
       ],
       [
-        "op-complete-ja-OP04-032_p3",
+        "op-OP04-032_p4",
         "ja",
         870126,
         null
       ],
       [
-        "op-complete-ja-OP08-040_p1",
+        "op-complete-en-OP08-040_p1",
         "ja",
         870130,
         null
       ]
     ],
     "unlisted": [],
-    "sharedProducts": {
-      "823240": {
-        "cardIds": [
-          "op-TCG626675",
-          "op-complete-en-P-074_p1"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos/PortgasDAce-P-074-V1",
-        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
-      },
-      "823241": {
-        "cardIds": [
-          "op-complete-en-ST05-002_p1",
-          "op-TCG627320"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Ain-ST05-002-V1",
-        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
-      },
-      "823242": {
-        "cardIds": [
-          "op-complete-en-OP08-040_p1",
-          "op-TCG626672"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Atmos-OP08-040-V1",
-        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
-      },
-      "823243": {
-        "cardIds": [
-          "op-OP04-032_p4",
-          "op-TCG626667"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Baby-5-OP04-032-V1",
-        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
-      },
-      "823244": {
-        "cardIds": [
-          "op-OP06-090_p1",
-          "op-TCG626671"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Dr-Hogback-OP06-090-V1",
-        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
-      },
-      "823245": {
-        "cardIds": [
-          "op-OP05-004_p2",
-          "op-TCG626668"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/EmporioIvankov-OP05-004-V2",
-        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
-      },
-      "823246": {
-        "cardIds": [
-          "op-TCG627095",
-          "op-complete-en-P-075_p1"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos/MonkeyDLuffy-P-075-V1",
-        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
-      },
-      "823247": {
-        "cardIds": [
-          "op-complete-en-ST13-012_p2",
-          "op-TCG627456"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Makino-ST13-012-V1",
-        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
-      },
-      "823248": {
-        "cardIds": [
-          "op-OP06-016_p1",
-          "op-TCG626669"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Raise-Max-OP06-016-V1",
-        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
-      },
-      "823249": {
-        "cardIds": [
-          "op-complete-en-P-072",
-          "op-TCG626673"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos/Ryuma-P-072-V1",
-        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
-      },
-      "823250": {
-        "cardIds": [
-          "op-TCG626674",
-          "op-complete-en-P-073_p1"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Promos/Sabo-P-073-V1",
-        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
-      },
-      "823251": {
-        "cardIds": [
-          "op-complete-en-ST04-002_p1",
-          "op-TCG627239"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Ulti-ST04-002-V1",
-        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
-      }
-    },
     "externalProducts": {
       "804385": {
         "idExpansion": 5511,
         "cardIds": [
-          "op-complete-ja-P-073_p1"
+          "op-TCG626674"
         ],
         "languages": [
           "ja"
@@ -69594,7 +69032,7 @@
       "804387": {
         "idExpansion": 5511,
         "cardIds": [
-          "op-complete-ja-P-074_p1"
+          "op-TCG626675"
         ],
         "languages": [
           "ja"
@@ -69605,7 +69043,7 @@
       "804389": {
         "idExpansion": 5511,
         "cardIds": [
-          "op-complete-ja-P-075_p1"
+          "op-TCG627095"
         ],
         "languages": [
           "ja"
@@ -69616,7 +69054,7 @@
       "804825": {
         "idExpansion": 5511,
         "cardIds": [
-          "op-complete-ja-P-072_p1"
+          "op-complete-en-P-072"
         ],
         "languages": [
           "ja"
@@ -69627,8 +69065,7 @@
       "823240": {
         "idExpansion": 5230,
         "cardIds": [
-          "op-TCG626675",
-          "op-complete-en-P-074_p1"
+          "op-TCG626675"
         ],
         "languages": [
           "en"
@@ -69639,8 +69076,7 @@
       "823241": {
         "idExpansion": 5303,
         "cardIds": [
-          "op-complete-en-ST05-002_p1",
-          "op-TCG627320"
+          "op-complete-en-ST05-002_p1"
         ],
         "languages": [
           "en"
@@ -69651,8 +69087,7 @@
       "823242": {
         "idExpansion": 5303,
         "cardIds": [
-          "op-complete-en-OP08-040_p1",
-          "op-TCG626672"
+          "op-complete-en-OP08-040_p1"
         ],
         "languages": [
           "en"
@@ -69663,8 +69098,7 @@
       "823243": {
         "idExpansion": 5303,
         "cardIds": [
-          "op-OP04-032_p4",
-          "op-TCG626667"
+          "op-OP04-032_p4"
         ],
         "languages": [
           "en"
@@ -69675,8 +69109,7 @@
       "823244": {
         "idExpansion": 5303,
         "cardIds": [
-          "op-OP06-090_p1",
-          "op-TCG626671"
+          "op-OP06-090_p1"
         ],
         "languages": [
           "en"
@@ -69687,8 +69120,7 @@
       "823245": {
         "idExpansion": 5303,
         "cardIds": [
-          "op-OP05-004_p2",
-          "op-TCG626668"
+          "op-OP05-004_p2"
         ],
         "languages": [
           "en"
@@ -69699,8 +69131,7 @@
       "823246": {
         "idExpansion": 5230,
         "cardIds": [
-          "op-TCG627095",
-          "op-complete-en-P-075_p1"
+          "op-TCG627095"
         ],
         "languages": [
           "en"
@@ -69711,8 +69142,7 @@
       "823247": {
         "idExpansion": 5303,
         "cardIds": [
-          "op-complete-en-ST13-012_p2",
-          "op-TCG627456"
+          "op-complete-en-ST13-012_p2"
         ],
         "languages": [
           "en"
@@ -69723,8 +69153,7 @@
       "823248": {
         "idExpansion": 5303,
         "cardIds": [
-          "op-OP06-016_p1",
-          "op-TCG626669"
+          "op-OP06-016_p1"
         ],
         "languages": [
           "en"
@@ -69735,8 +69164,7 @@
       "823249": {
         "idExpansion": 5230,
         "cardIds": [
-          "op-complete-en-P-072",
-          "op-TCG626673"
+          "op-complete-en-P-072"
         ],
         "languages": [
           "en"
@@ -69747,8 +69175,7 @@
       "823250": {
         "idExpansion": 5230,
         "cardIds": [
-          "op-TCG626674",
-          "op-complete-en-P-073_p1"
+          "op-TCG626674"
         ],
         "languages": [
           "en"
@@ -69759,8 +69186,7 @@
       "823251": {
         "idExpansion": 5303,
         "cardIds": [
-          "op-complete-en-ST04-002_p1",
-          "op-TCG627239"
+          "op-complete-en-ST04-002_p1"
         ],
         "languages": [
           "en"
@@ -69771,7 +69197,7 @@
       "870126": {
         "idExpansion": 5510,
         "cardIds": [
-          "op-complete-ja-OP04-032_p3"
+          "op-OP04-032_p4"
         ],
         "languages": [
           "ja"
@@ -69782,7 +69208,7 @@
       "870127": {
         "idExpansion": 5510,
         "cardIds": [
-          "op-complete-ja-OP05-004_p1"
+          "op-OP05-004_p2"
         ],
         "languages": [
           "ja"
@@ -69793,7 +69219,7 @@
       "870128": {
         "idExpansion": 5510,
         "cardIds": [
-          "op-complete-ja-OP06-016_p1"
+          "op-OP06-016_p1"
         ],
         "languages": [
           "ja"
@@ -69804,7 +69230,7 @@
       "870129": {
         "idExpansion": 5510,
         "cardIds": [
-          "op-complete-ja-OP06-090_p1"
+          "op-OP06-090_p1"
         ],
         "languages": [
           "ja"
@@ -69815,7 +69241,7 @@
       "870130": {
         "idExpansion": 5510,
         "cardIds": [
-          "op-complete-ja-OP08-040_p1"
+          "op-complete-en-OP08-040_p1"
         ],
         "languages": [
           "ja"
@@ -69826,7 +69252,7 @@
       "870131": {
         "idExpansion": 5510,
         "cardIds": [
-          "op-complete-ja-ST13-012_p2"
+          "op-complete-en-ST13-012_p2"
         ],
         "languages": [
           "ja"
@@ -69837,7 +69263,7 @@
       "870132": {
         "idExpansion": 5510,
         "cardIds": [
-          "op-complete-ja-ST05-002_p2"
+          "op-complete-en-ST05-002_p1"
         ],
         "languages": [
           "ja"
@@ -69848,7 +69274,7 @@
       "870133": {
         "idExpansion": 5510,
         "cardIds": [
-          "op-complete-ja-ST04-002_p1"
+          "op-complete-en-ST04-002_p1"
         ],
         "languages": [
           "ja"
@@ -69877,13 +69303,7 @@
         1
       ],
       [
-        "op-TCG649683",
-        "en",
-        850925,
-        1
-      ],
-      [
-        "op-complete-ja-OP07-037_p1",
+        "op-complete-en-OP07-037_p1",
         "ja",
         832195,
         1
@@ -69895,13 +69315,7 @@
         1
       ],
       [
-        "op-TCG649684",
-        "en",
-        850927,
-        1
-      ],
-      [
-        "op-complete-ja-OP07-057_p1",
+        "op-OP07-057_p1",
         "ja",
         832196,
         1
@@ -69913,13 +69327,7 @@
         1
       ],
       [
-        "op-TCG649685",
-        "en",
-        850922,
-        1
-      ],
-      [
-        "op-complete-ja-OP08-099_p2",
+        "op-OP08-099_p2",
         "ja",
         832197,
         1
@@ -69931,13 +69339,7 @@
         1
       ],
       [
-        "op-TCG649686",
-        "en",
-        850919,
-        1
-      ],
-      [
-        "op-complete-ja-OP09-008_p1",
+        "op-OP09-008_p1",
         "ja",
         832198,
         1
@@ -69949,13 +69351,7 @@
         1
       ],
       [
-        "op-TCG649687",
-        "en",
-        850926,
-        1
-      ],
-      [
-        "op-complete-ja-OP09-070_p1",
+        "op-OP09-070_p1",
         "ja",
         832199,
         1
@@ -69967,13 +69363,7 @@
         1
       ],
       [
-        "op-TCG649688",
-        "en",
-        850921,
-        1
-      ],
-      [
-        "op-complete-ja-OP09-077_p2",
+        "op-complete-en-OP09-077_p2",
         "ja",
         832200,
         1
@@ -69985,13 +69375,7 @@
         1
       ],
       [
-        "op-TCG649689",
-        "en",
-        850923,
-        1
-      ],
-      [
-        "op-complete-ja-OP09-095_p1",
+        "op-complete-en-OP09-095_p1",
         "ja",
         832201,
         1
@@ -70003,13 +69387,7 @@
         1
       ],
       [
-        "op-TCG649690",
-        "en",
-        850920,
-        1
-      ],
-      [
-        "op-complete-ja-OP09-117_p1",
+        "op-complete-en-OP09-117_p1",
         "ja",
         832202,
         1
@@ -70021,13 +69399,7 @@
         1
       ],
       [
-        "op-TCG649691",
-        "en",
-        850924,
-        1
-      ],
-      [
-        "op-complete-ja-OP10-028_p1",
+        "op-OP10-028_p1",
         "ja",
         832203,
         1
@@ -70039,13 +69411,7 @@
         1
       ],
       [
-        "op-TCG649692",
-        "en",
-        850929,
-        1
-      ],
-      [
-        "op-complete-ja-OP10-049_p1",
+        "op-OP10-049_p1",
         "ja",
         832204,
         1
@@ -70057,13 +69423,7 @@
         1
       ],
       [
-        "op-TCG649693",
-        "en",
-        850928,
-        1
-      ],
-      [
-        "op-complete-ja-OP10-092_p1",
+        "op-OP10-092_p3",
         "ja",
         832205,
         1
@@ -70074,7 +69434,7 @@
       "832195": {
         "idExpansion": 5510,
         "cardIds": [
-          "op-complete-ja-OP07-037_p1"
+          "op-complete-en-OP07-037_p1"
         ],
         "languages": [
           "ja"
@@ -70085,7 +69445,7 @@
       "832196": {
         "idExpansion": 5510,
         "cardIds": [
-          "op-complete-ja-OP07-057_p1"
+          "op-OP07-057_p1"
         ],
         "languages": [
           "ja"
@@ -70096,7 +69456,7 @@
       "832197": {
         "idExpansion": 5510,
         "cardIds": [
-          "op-complete-ja-OP08-099_p2"
+          "op-OP08-099_p2"
         ],
         "languages": [
           "ja"
@@ -70107,7 +69467,7 @@
       "832198": {
         "idExpansion": 5510,
         "cardIds": [
-          "op-complete-ja-OP09-008_p1"
+          "op-OP09-008_p1"
         ],
         "languages": [
           "ja"
@@ -70118,7 +69478,7 @@
       "832199": {
         "idExpansion": 5510,
         "cardIds": [
-          "op-complete-ja-OP09-070_p1"
+          "op-OP09-070_p1"
         ],
         "languages": [
           "ja"
@@ -70129,7 +69489,7 @@
       "832200": {
         "idExpansion": 5510,
         "cardIds": [
-          "op-complete-ja-OP09-077_p2"
+          "op-complete-en-OP09-077_p2"
         ],
         "languages": [
           "ja"
@@ -70140,7 +69500,7 @@
       "832201": {
         "idExpansion": 5510,
         "cardIds": [
-          "op-complete-ja-OP09-095_p1"
+          "op-complete-en-OP09-095_p1"
         ],
         "languages": [
           "ja"
@@ -70151,7 +69511,7 @@
       "832202": {
         "idExpansion": 5510,
         "cardIds": [
-          "op-complete-ja-OP09-117_p1"
+          "op-complete-en-OP09-117_p1"
         ],
         "languages": [
           "ja"
@@ -70162,7 +69522,7 @@
       "832203": {
         "idExpansion": 5510,
         "cardIds": [
-          "op-complete-ja-OP10-028_p1"
+          "op-OP10-028_p1"
         ],
         "languages": [
           "ja"
@@ -70173,7 +69533,7 @@
       "832204": {
         "idExpansion": 5510,
         "cardIds": [
-          "op-complete-ja-OP10-049_p1"
+          "op-OP10-049_p1"
         ],
         "languages": [
           "ja"
@@ -70184,7 +69544,7 @@
       "832205": {
         "idExpansion": 5510,
         "cardIds": [
-          "op-complete-ja-OP10-092_p1"
+          "op-OP10-092_p3"
         ],
         "languages": [
           "ja"
@@ -70195,8 +69555,7 @@
       "850919": {
         "idExpansion": 5303,
         "cardIds": [
-          "op-OP09-008_p1",
-          "op-TCG649686"
+          "op-OP09-008_p1"
         ],
         "languages": [
           "en"
@@ -70207,8 +69566,7 @@
       "850920": {
         "idExpansion": 5303,
         "cardIds": [
-          "op-complete-en-OP09-117_p1",
-          "op-TCG649690"
+          "op-complete-en-OP09-117_p1"
         ],
         "languages": [
           "en"
@@ -70219,8 +69577,7 @@
       "850921": {
         "idExpansion": 5303,
         "cardIds": [
-          "op-complete-en-OP09-077_p2",
-          "op-TCG649688"
+          "op-complete-en-OP09-077_p2"
         ],
         "languages": [
           "en"
@@ -70231,8 +69588,7 @@
       "850922": {
         "idExpansion": 5303,
         "cardIds": [
-          "op-OP08-099_p2",
-          "op-TCG649685"
+          "op-OP08-099_p2"
         ],
         "languages": [
           "en"
@@ -70243,8 +69599,7 @@
       "850923": {
         "idExpansion": 5303,
         "cardIds": [
-          "op-complete-en-OP09-095_p1",
-          "op-TCG649689"
+          "op-complete-en-OP09-095_p1"
         ],
         "languages": [
           "en"
@@ -70255,8 +69610,7 @@
       "850924": {
         "idExpansion": 5303,
         "cardIds": [
-          "op-OP10-028_p1",
-          "op-TCG649691"
+          "op-OP10-028_p1"
         ],
         "languages": [
           "en"
@@ -70267,8 +69621,7 @@
       "850925": {
         "idExpansion": 5303,
         "cardIds": [
-          "op-complete-en-OP07-037_p1",
-          "op-TCG649683"
+          "op-complete-en-OP07-037_p1"
         ],
         "languages": [
           "en"
@@ -70279,8 +69632,7 @@
       "850926": {
         "idExpansion": 5303,
         "cardIds": [
-          "op-OP09-070_p1",
-          "op-TCG649687"
+          "op-OP09-070_p1"
         ],
         "languages": [
           "en"
@@ -70291,8 +69643,7 @@
       "850927": {
         "idExpansion": 5303,
         "cardIds": [
-          "op-OP07-057_p1",
-          "op-TCG649684"
+          "op-OP07-057_p1"
         ],
         "languages": [
           "en"
@@ -70303,8 +69654,7 @@
       "850928": {
         "idExpansion": 5303,
         "cardIds": [
-          "op-OP10-092_p3",
-          "op-TCG649693"
+          "op-OP10-092_p3"
         ],
         "languages": [
           "en"
@@ -70315,8 +69665,7 @@
       "850929": {
         "idExpansion": 5303,
         "cardIds": [
-          "op-OP10-049_p1",
-          "op-TCG649692"
+          "op-OP10-049_p1"
         ],
         "languages": [
           "en"
@@ -70335,129 +69684,6 @@
         "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Yamato-EB01-007-V1",
         "reason": "Stampa della checklist PCC_BS4 confermata dalla scheda https://mugitcg.com/cards/eb01-007-yamato e ricondotta all’edizione del listino ufficiale CardMarket."
       }
-    },
-    "sharedProducts": {
-      "850919": {
-        "cardIds": [
-          "op-OP09-008_p1",
-          "op-TCG649686"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Building-Snake-OP09-008-V1",
-        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
-      },
-      "850920": {
-        "cardIds": [
-          "op-complete-en-OP09-117_p1",
-          "op-TCG649690"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Dereshi-OP09-117-V1",
-        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
-      },
-      "850921": {
-        "cardIds": [
-          "op-complete-en-OP09-077_p2",
-          "op-TCG649688"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Gum-Gum-Lightning-OP09-077-V1",
-        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
-      },
-      "850922": {
-        "cardIds": [
-          "op-OP08-099_p2",
-          "op-TCG649685"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Kalgara-OP08-099-V1",
-        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
-      },
-      "850923": {
-        "cardIds": [
-          "op-complete-en-OP09-095_p1",
-          "op-TCG649689"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Laffitte-OP09-095-V1",
-        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
-      },
-      "850924": {
-        "cardIds": [
-          "op-OP10-028_p1",
-          "op-TCG649691"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Kouzuki-Momonosuke-OP10-028-V1",
-        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
-      },
-      "850925": {
-        "cardIds": [
-          "op-complete-en-OP07-037_p1",
-          "op-TCG649683"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/More-Pizza-OP07-037-V1",
-        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
-      },
-      "850926": {
-        "cardIds": [
-          "op-OP09-070_p1",
-          "op-TCG649687"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Nami-OP09-070-V1",
-        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
-      },
-      "850927": {
-        "cardIds": [
-          "op-OP07-057_p1",
-          "op-TCG649684"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Perfume-Femur-OP07-057-V1",
-        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
-      },
-      "850928": {
-        "cardIds": [
-          "op-OP10-092_p3",
-          "op-TCG649693"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Perona-OP10-092-V1",
-        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
-      },
-      "850929": {
-        "cardIds": [
-          "op-OP10-049_p1",
-          "op-TCG649692"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Sabo-OP10-049-V1",
-        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
-      }
     }
   },
   "PCC_BS5": {
@@ -70473,13 +69699,7 @@
         1
       ],
       [
-        "op-TCG657833",
-        "en",
-        874866,
-        1
-      ],
-      [
-        "op-complete-ja-EB02-041_p1",
+        "op-complete-en-EB02-041_p1",
         "ja",
         867224,
         1
@@ -70491,13 +69711,7 @@
         1
       ],
       [
-        "op-TCG657832",
-        "en",
-        874869,
-        1
-      ],
-      [
-        "op-complete-ja-OP07-116_p2",
+        "op-complete-en-OP07-116_p2",
         "ja",
         867226,
         1
@@ -70509,13 +69723,7 @@
         1
       ],
       [
-        "op-TCG657831",
-        "en",
-        874870,
-        1
-      ],
-      [
-        "op-complete-ja-OP08-036_p1",
+        "op-OP08-036_p1",
         "ja",
         867227,
         1
@@ -70527,13 +69735,7 @@
         1
       ],
       [
-        "op-TCG657830",
-        "en",
-        874871,
-        1
-      ],
-      [
-        "op-complete-ja-OP11-060_p1",
+        "op-OP11-060_p1",
         "ja",
         865610,
         1
@@ -70545,13 +69747,7 @@
         1
       ],
       [
-        "op-TCG657829",
-        "en",
-        874867,
-        1
-      ],
-      [
-        "op-complete-ja-OP12-006_p1",
+        "op-OP12-006_p1",
         "ja",
         867229,
         1
@@ -70563,13 +69759,7 @@
         1
       ],
       [
-        "op-TCG657828",
-        "en",
-        874872,
-        1
-      ],
-      [
-        "op-complete-ja-OP12-026_p1",
+        "op-OP12-026_p1",
         "ja",
         867230,
         1
@@ -70581,13 +69771,7 @@
         1
       ],
       [
-        "op-TCG657827",
-        "en",
-        874873,
-        1
-      ],
-      [
-        "op-complete-ja-OP12-051_p1",
+        "op-OP12-051_p1",
         "ja",
         867231,
         1
@@ -70599,13 +69783,7 @@
         1
       ],
       [
-        "op-TCG657826",
-        "en",
-        874874,
-        1
-      ],
-      [
-        "op-complete-ja-OP12-098_p1",
+        "op-complete-en-OP12-098_p1",
         "ja",
         867232,
         1
@@ -70617,13 +69795,7 @@
         1
       ],
       [
-        "op-TCG657824",
-        "en",
-        874875,
-        1
-      ],
-      [
-        "op-complete-ja-OP13-063_p1",
+        "op-OP13-063_p1",
         "ja",
         867234,
         1
@@ -70635,13 +69807,7 @@
         1
       ],
       [
-        "op-TCG657823",
-        "en",
-        874876,
-        1
-      ],
-      [
-        "op-complete-ja-OP13-086_p1",
+        "op-OP13-086_p1",
         "ja",
         866300,
         1
@@ -70653,19 +69819,13 @@
         1
       ],
       [
-        "op-TCG657484",
-        "en",
-        874877,
-        1
-      ],
-      [
-        "op-complete-ja-ST21-017_p1",
+        "op-complete-en-ST21-017_p1",
         "ja",
         865646,
         1
       ],
       [
-        "op-complete-ja-OP12-112_p2",
+        "op-OP12-112_p1",
         "ja",
         867233,
         null
@@ -70675,154 +69835,14 @@
         "en",
         874868,
         null
-      ],
-      [
-        "op-TCG657825",
-        "en",
-        874868,
-        null
       ]
     ],
     "unlisted": [],
-    "sharedProducts": {
-      "874866": {
-        "cardIds": [
-          "op-complete-en-EB02-041_p1",
-          "op-TCG657833"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Merry-Go-EB02-041-V1",
-        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
-      },
-      "874867": {
-        "cardIds": [
-          "op-OP12-006_p1",
-          "op-TCG657829"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Shakuyaku-OP12-006-V1",
-        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
-      },
-      "874868": {
-        "cardIds": [
-          "op-OP12-112_p1",
-          "op-TCG657825"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://product-images.s3.cardmarket.com/1621/UP/874868/874868.jpg",
-        "reason": "Stessa stampa e lingua in più scansioni del catalogo. Scansione CM della stampa OP12-112 (Premium Card Collection -Best Selection Vol. 5-): confronto con illustrazione, codice e lingua locali."
-      },
-      "874869": {
-        "cardIds": [
-          "op-complete-en-OP07-116_p2",
-          "op-TCG657832"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Blaze-Slice-OP07-116-V1",
-        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
-      },
-      "874870": {
-        "cardIds": [
-          "op-OP08-036_p1",
-          "op-TCG657831"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Electrical-Luna-OP08-036-V1",
-        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
-      },
-      "874871": {
-        "cardIds": [
-          "op-OP11-060_p1",
-          "op-TCG657830"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Lets-Crash-This-Wedding-OP11-060-V1",
-        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
-      },
-      "874872": {
-        "cardIds": [
-          "op-OP12-026_p1",
-          "op-TCG657828"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Kuina-OP12-026-V1",
-        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
-      },
-      "874873": {
-        "cardIds": [
-          "op-OP12-051_p1",
-          "op-TCG657827"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Hina-OP12-051-V1",
-        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
-      },
-      "874874": {
-        "cardIds": [
-          "op-complete-en-OP12-098_p1",
-          "op-TCG657826"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Hair-Removal-Fist-OP12-098-V1",
-        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
-      },
-      "874875": {
-        "cardIds": [
-          "op-OP13-063_p1",
-          "op-TCG657824"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Kouzuki-Oden-OP13-063-V1",
-        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
-      },
-      "874876": {
-        "cardIds": [
-          "op-OP13-086_p1",
-          "op-TCG657823"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Saint-Shalria-OP13-086-V1",
-        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
-      },
-      "874877": {
-        "cardIds": [
-          "op-complete-en-ST21-017_p1",
-          "op-TCG657484"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Unnumbered-Promos/Gum-Gum-Mole-Pistol-ST21-017-V1",
-        "reason": "Stessa carta e lingua della checklist Best Selection. Il catalogo conserva scansioni diverse della stessa stampa e riferimenti alla stessa scansione."
-      }
-    },
     "externalProducts": {
       "865610": {
         "idExpansion": 5510,
         "cardIds": [
-          "op-complete-ja-OP11-060_p1"
+          "op-OP11-060_p1"
         ],
         "languages": [
           "ja"
@@ -70833,7 +69853,7 @@
       "865646": {
         "idExpansion": 5510,
         "cardIds": [
-          "op-complete-ja-ST21-017_p1"
+          "op-complete-en-ST21-017_p1"
         ],
         "languages": [
           "ja"
@@ -70844,7 +69864,7 @@
       "866300": {
         "idExpansion": 5510,
         "cardIds": [
-          "op-complete-ja-OP13-086_p1"
+          "op-OP13-086_p1"
         ],
         "languages": [
           "ja"
@@ -70855,7 +69875,7 @@
       "867224": {
         "idExpansion": 5510,
         "cardIds": [
-          "op-complete-ja-EB02-041_p1"
+          "op-complete-en-EB02-041_p1"
         ],
         "languages": [
           "ja"
@@ -70866,7 +69886,7 @@
       "867226": {
         "idExpansion": 5510,
         "cardIds": [
-          "op-complete-ja-OP07-116_p2"
+          "op-complete-en-OP07-116_p2"
         ],
         "languages": [
           "ja"
@@ -70877,7 +69897,7 @@
       "867227": {
         "idExpansion": 5510,
         "cardIds": [
-          "op-complete-ja-OP08-036_p1"
+          "op-OP08-036_p1"
         ],
         "languages": [
           "ja"
@@ -70888,7 +69908,7 @@
       "867229": {
         "idExpansion": 5510,
         "cardIds": [
-          "op-complete-ja-OP12-006_p1"
+          "op-OP12-006_p1"
         ],
         "languages": [
           "ja"
@@ -70899,7 +69919,7 @@
       "867230": {
         "idExpansion": 5510,
         "cardIds": [
-          "op-complete-ja-OP12-026_p1"
+          "op-OP12-026_p1"
         ],
         "languages": [
           "ja"
@@ -70910,7 +69930,7 @@
       "867231": {
         "idExpansion": 5510,
         "cardIds": [
-          "op-complete-ja-OP12-051_p1"
+          "op-OP12-051_p1"
         ],
         "languages": [
           "ja"
@@ -70921,7 +69941,7 @@
       "867232": {
         "idExpansion": 5510,
         "cardIds": [
-          "op-complete-ja-OP12-098_p1"
+          "op-complete-en-OP12-098_p1"
         ],
         "languages": [
           "ja"
@@ -70932,7 +69952,7 @@
       "867233": {
         "idExpansion": 5510,
         "cardIds": [
-          "op-complete-ja-OP12-112_p2"
+          "op-OP12-112_p1"
         ],
         "languages": [
           "ja"
@@ -70943,7 +69963,7 @@
       "867234": {
         "idExpansion": 5510,
         "cardIds": [
-          "op-complete-ja-OP13-063_p1"
+          "op-OP13-063_p1"
         ],
         "languages": [
           "ja"
@@ -70954,8 +69974,7 @@
       "874866": {
         "idExpansion": 5303,
         "cardIds": [
-          "op-complete-en-EB02-041_p1",
-          "op-TCG657833"
+          "op-complete-en-EB02-041_p1"
         ],
         "languages": [
           "en"
@@ -70966,8 +69985,7 @@
       "874867": {
         "idExpansion": 5303,
         "cardIds": [
-          "op-OP12-006_p1",
-          "op-TCG657829"
+          "op-OP12-006_p1"
         ],
         "languages": [
           "en"
@@ -70978,8 +69996,7 @@
       "874868": {
         "idExpansion": 5303,
         "cardIds": [
-          "op-OP12-112_p1",
-          "op-TCG657825"
+          "op-OP12-112_p1"
         ],
         "languages": [
           "en"
@@ -70990,8 +70007,7 @@
       "874869": {
         "idExpansion": 5303,
         "cardIds": [
-          "op-complete-en-OP07-116_p2",
-          "op-TCG657832"
+          "op-complete-en-OP07-116_p2"
         ],
         "languages": [
           "en"
@@ -71002,8 +70018,7 @@
       "874870": {
         "idExpansion": 5303,
         "cardIds": [
-          "op-OP08-036_p1",
-          "op-TCG657831"
+          "op-OP08-036_p1"
         ],
         "languages": [
           "en"
@@ -71014,8 +70029,7 @@
       "874871": {
         "idExpansion": 5303,
         "cardIds": [
-          "op-OP11-060_p1",
-          "op-TCG657830"
+          "op-OP11-060_p1"
         ],
         "languages": [
           "en"
@@ -71026,8 +70040,7 @@
       "874872": {
         "idExpansion": 5303,
         "cardIds": [
-          "op-OP12-026_p1",
-          "op-TCG657828"
+          "op-OP12-026_p1"
         ],
         "languages": [
           "en"
@@ -71038,8 +70051,7 @@
       "874873": {
         "idExpansion": 5303,
         "cardIds": [
-          "op-OP12-051_p1",
-          "op-TCG657827"
+          "op-OP12-051_p1"
         ],
         "languages": [
           "en"
@@ -71050,8 +70062,7 @@
       "874874": {
         "idExpansion": 5303,
         "cardIds": [
-          "op-complete-en-OP12-098_p1",
-          "op-TCG657826"
+          "op-complete-en-OP12-098_p1"
         ],
         "languages": [
           "en"
@@ -71062,8 +70073,7 @@
       "874875": {
         "idExpansion": 5303,
         "cardIds": [
-          "op-OP13-063_p1",
-          "op-TCG657824"
+          "op-OP13-063_p1"
         ],
         "languages": [
           "en"
@@ -71074,8 +70084,7 @@
       "874876": {
         "idExpansion": 5303,
         "cardIds": [
-          "op-OP13-086_p1",
-          "op-TCG657823"
+          "op-OP13-086_p1"
         ],
         "languages": [
           "en"
@@ -71086,8 +70095,7 @@
       "874877": {
         "idExpansion": 5303,
         "cardIds": [
-          "op-complete-en-ST21-017_p1",
-          "op-TCG657484"
+          "op-complete-en-ST21-017_p1"
         ],
         "languages": [
           "en"
@@ -71114,7 +70122,7 @@
         1
       ],
       [
-        "op-complete-ja-OP15-108_p1",
+        "op-complete-en-OP15-108_p1",
         "ja",
         894115,
         1
@@ -71198,12 +70206,6 @@
         1
       ],
       [
-        "op-complete-en-OP15-108_p1",
-        "ja",
-        894115,
-        1
-      ],
-      [
         "op-complete-en-ST21-003_p3",
         "en",
         900754,
@@ -71216,171 +70218,45 @@
         1
       ],
       [
-        "op-complete-ja-EB04-028_p1",
+        "op-complete-en-EB04-028_p1",
         "ja",
         894068,
         1
       ],
       [
-        "op-complete-ja-OP10-108_p2",
+        "op-complete-en-OP10-108_p2",
         "ja",
         894072,
         1
       ],
       [
-        "op-complete-ja-OP13-037_p1",
+        "op-complete-en-OP13-037_p2",
         "ja",
         894075,
         1
       ],
       [
-        "op-complete-ja-OP13-043_p1",
+        "op-OP13-043_p1",
         "ja",
         894076,
         1
       ],
       [
-        "op-complete-ja-OP13-072_p1",
-        "en",
-        900747,
-        1
-      ],
-      [
-        "op-complete-ja-OP13-072_p1",
-        "ja",
-        894077,
-        1
-      ],
-      [
-        "op-complete-ja-OP13-092_p1",
-        "en",
-        900748,
-        1
-      ],
-      [
-        "op-complete-ja-OP13-092_p1",
-        "ja",
-        894078,
-        1
-      ],
-      [
-        "op-complete-ja-OP14-014_p1",
+        "op-complete-en-OP14-014_p1",
         "ja",
         894089,
         1
       ],
       [
-        "op-complete-ja-OP14-037_p1",
+        "op-complete-en-OP14-037_p1",
         "ja",
         894102,
         1
       ],
       [
-        "op-complete-ja-OP14-099_p1",
-        "en",
-        900751,
-        1
-      ],
-      [
-        "op-complete-ja-OP14-099_p1",
-        "ja",
-        894108,
-        1
-      ],
-      [
-        "op-complete-ja-OP15-075_p1",
+        "op-complete-en-OP15-075_p1",
         "ja",
         894113,
-        1
-      ],
-      [
-        "op-complete-ja-OP15-108_p1",
-        "en",
-        900753,
-        1
-      ],
-      [
-        "op-complete-ja-ST21-003_p3",
-        "en",
-        900754,
-        1
-      ],
-      [
-        "op-complete-ja-ST21-003_p3",
-        "ja",
-        894116,
-        1
-      ],
-      [
-        "op-TCG694875",
-        "en",
-        900743,
-        1
-      ],
-      [
-        "op-TCG694876",
-        "en",
-        900744,
-        1
-      ],
-      [
-        "op-TCG694877",
-        "en",
-        900745,
-        1
-      ],
-      [
-        "op-TCG694878",
-        "en",
-        900746,
-        1
-      ],
-      [
-        "op-TCG694879",
-        "en",
-        900747,
-        1
-      ],
-      [
-        "op-TCG694880",
-        "en",
-        900748,
-        1
-      ],
-      [
-        "op-TCG694881",
-        "en",
-        900749,
-        1
-      ],
-      [
-        "op-TCG694882",
-        "en",
-        900750,
-        1
-      ],
-      [
-        "op-TCG694883",
-        "en",
-        900751,
-        1
-      ],
-      [
-        "op-TCG694884",
-        "en",
-        900752,
-        1
-      ],
-      [
-        "op-TCG694885",
-        "en",
-        900753,
-        1
-      ],
-      [
-        "op-TCG694886",
-        "en",
-        900754,
         1
       ]
     ],
@@ -71398,201 +70274,7 @@
         ],
         "checkedAt": "2026-12-11"
       }
-    ],
-    "sharedProducts": {
-      "894077": {
-        "cardIds": [
-          "op-complete-en-OP13-072_p1",
-          "op-complete-ja-OP13-072_p1"
-        ],
-        "languages": [
-          "ja"
-        ],
-        "source": "https://product-images.s3.cardmarket.com/1621/PB-JP/894077/894077.jpg",
-        "reason": "Stessa stampa e lingua in più scansioni del catalogo. Scansione CM della stampa OP13-072 (Premium Card Collection -Best Selection Vol. 6-): confronto con illustrazione, codice e lingua locali."
-      },
-      "894078": {
-        "cardIds": [
-          "op-complete-en-OP13-092_p1",
-          "op-complete-ja-OP13-092_p1"
-        ],
-        "languages": [
-          "ja"
-        ],
-        "source": "https://product-images.s3.cardmarket.com/1621/PB-JP/894078/894078.jpg",
-        "reason": "Stessa stampa e lingua in più scansioni del catalogo. Scansione CM della stampa OP13-092 (Premium Card Collection -Best Selection Vol. 6-): confronto con illustrazione, codice e lingua locali."
-      },
-      "894108": {
-        "cardIds": [
-          "op-complete-en-OP14-099_p1",
-          "op-complete-ja-OP14-099_p1"
-        ],
-        "languages": [
-          "ja"
-        ],
-        "source": "https://product-images.s3.cardmarket.com/1621/PB-JP/894108/894108.jpg",
-        "reason": "Stessa stampa e lingua in più scansioni del catalogo. Scansione CM della stampa OP14-099 (Premium Card Collection -Best Selection Vol. 6-): confronto con illustrazione, codice e lingua locali."
-      },
-      "894115": {
-        "cardIds": [
-          "op-complete-ja-OP15-108_p1",
-          "op-complete-en-OP15-108_p1"
-        ],
-        "languages": [
-          "ja"
-        ],
-        "source": "https://product-images.s3.cardmarket.com/1621/PB-JP/894115/894115.jpg",
-        "reason": "Stessa stampa e lingua in più scansioni del catalogo. Scansione CM della stampa OP15-108 (Premium Card Collection -Best Selection Vol. 6-): confronto con illustrazione, codice e lingua locali."
-      },
-      "894116": {
-        "cardIds": [
-          "op-complete-en-ST21-003_p3",
-          "op-complete-ja-ST21-003_p3"
-        ],
-        "languages": [
-          "ja"
-        ],
-        "source": "https://product-images.s3.cardmarket.com/1621/PB-JP/894116/894116.jpg",
-        "reason": "Stessa stampa e lingua in più scansioni del catalogo. Scansione CM della stampa ST21-003 (Premium Card Collection -Best Selection Vol. 6-): confronto con illustrazione, codice e lingua locali."
-      },
-      "900743": {
-        "cardIds": [
-          "op-complete-en-EB04-028_p1",
-          "op-TCG694875"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://product-images.s3.cardmarket.com/1621/PB-XX/900743/900743.jpg",
-        "reason": "Stessa stampa e lingua in più scansioni del catalogo. Scansione CM della stampa EB04-028 (Premium Card Collection -Best Selection Vol. 6-): confronto con illustrazione, codice e lingua locali."
-      },
-      "900744": {
-        "cardIds": [
-          "op-complete-en-OP10-108_p2",
-          "op-TCG694876"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://product-images.s3.cardmarket.com/1621/PB-XX/900744/900744.jpg",
-        "reason": "Stessa stampa e lingua in più scansioni del catalogo. Scansione CM della stampa OP10-108 (Premium Card Collection -Best Selection Vol. 6-): confronto con illustrazione, codice e lingua locali."
-      },
-      "900745": {
-        "cardIds": [
-          "op-complete-en-OP13-037_p2",
-          "op-TCG694877"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://product-images.s3.cardmarket.com/1621/PB-XX/900745/900745.jpg",
-        "reason": "Stessa stampa e lingua in più scansioni del catalogo. Scansione CM della stampa OP13-037 (Premium Card Collection -Best Selection Vol. 6-): confronto con illustrazione, codice e lingua locali."
-      },
-      "900746": {
-        "cardIds": [
-          "op-OP13-043_p1",
-          "op-TCG694878"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://product-images.s3.cardmarket.com/1621/PB-XX/900746/900746.jpg",
-        "reason": "Stessa stampa e lingua in più scansioni del catalogo. Scansione CM della stampa OP13-043 (Premium Card Collection -Best Selection Vol. 6-): confronto con illustrazione, codice e lingua locali."
-      },
-      "900747": {
-        "cardIds": [
-          "op-complete-en-OP13-072_p1",
-          "op-complete-ja-OP13-072_p1",
-          "op-TCG694879"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://product-images.s3.cardmarket.com/1621/PB-XX/900747/900747.jpg",
-        "reason": "Stessa stampa e lingua in più scansioni del catalogo. Scansione CM della stampa OP13-072 (Premium Card Collection -Best Selection Vol. 6-): confronto con illustrazione, codice e lingua locali."
-      },
-      "900748": {
-        "cardIds": [
-          "op-complete-en-OP13-092_p1",
-          "op-complete-ja-OP13-092_p1",
-          "op-TCG694880"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://product-images.s3.cardmarket.com/1621/PB-XX/900748/900748.jpg",
-        "reason": "Stessa stampa e lingua in più scansioni del catalogo. Scansione CM della stampa OP13-092 (Premium Card Collection -Best Selection Vol. 6-): confronto con illustrazione, codice e lingua locali."
-      },
-      "900749": {
-        "cardIds": [
-          "op-complete-en-OP14-014_p1",
-          "op-TCG694881"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://product-images.s3.cardmarket.com/1621/PB-XX/900749/900749.jpg",
-        "reason": "Stessa stampa e lingua in più scansioni del catalogo. Scansione CM della stampa OP14-014 (Premium Card Collection -Best Selection Vol. 6-): confronto con illustrazione, codice e lingua locali."
-      },
-      "900750": {
-        "cardIds": [
-          "op-complete-en-OP14-037_p1",
-          "op-TCG694882"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://product-images.s3.cardmarket.com/1621/PB-XX/900750/900750.jpg",
-        "reason": "Stessa stampa e lingua in più scansioni del catalogo. Scansione CM della stampa OP14-037 (Premium Card Collection -Best Selection Vol. 6-): confronto con illustrazione, codice e lingua locali."
-      },
-      "900751": {
-        "cardIds": [
-          "op-complete-en-OP14-099_p1",
-          "op-complete-ja-OP14-099_p1",
-          "op-TCG694883"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://product-images.s3.cardmarket.com/1621/PB-XX/900751/900751.jpg",
-        "reason": "Stessa stampa e lingua in più scansioni del catalogo. Scansione CM della stampa OP14-099 (Premium Card Collection -Best Selection Vol. 6-): confronto con illustrazione, codice e lingua locali."
-      },
-      "900752": {
-        "cardIds": [
-          "op-complete-en-OP15-075_p1",
-          "op-TCG694884"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://product-images.s3.cardmarket.com/1621/PB-XX/900752/900752.jpg",
-        "reason": "Stessa stampa e lingua in più scansioni del catalogo. Scansione CM della stampa OP15-075 (Premium Card Collection -Best Selection Vol. 6-): confronto con illustrazione, codice e lingua locali."
-      },
-      "900753": {
-        "cardIds": [
-          "op-complete-en-OP15-108_p1",
-          "op-complete-ja-OP15-108_p1",
-          "op-TCG694885"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://product-images.s3.cardmarket.com/1621/PB-XX/900753/900753.jpg",
-        "reason": "Stessa stampa e lingua in più scansioni del catalogo. Scansione CM della stampa OP15-108 (Premium Card Collection -Best Selection Vol. 6-): confronto con illustrazione, codice e lingua locali."
-      },
-      "900754": {
-        "cardIds": [
-          "op-complete-en-ST21-003_p3",
-          "op-complete-ja-ST21-003_p3",
-          "op-TCG694886"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://product-images.s3.cardmarket.com/1621/PB-XX/900754/900754.jpg",
-        "reason": "Stessa stampa e lingua in più scansioni del catalogo. Scansione CM della stampa ST21-003 (Premium Card Collection -Best Selection Vol. 6-): confronto con illustrazione, codice e lingua locali."
-      }
-    }
+    ]
   },
   "TREASURE_3": {
     "editions": {
@@ -71868,20 +70550,20 @@
       "ja": 5511
     },
     "scopedCardIds": [
-      "op-complete-en-P-100",
-      "op-complete-ja-P-100"
+      "op-complete-ja-P-100",
+      "op-TCG727895"
     ],
     "bindings": [
-      [
-        "op-complete-en-P-100",
-        "en",
-        878021,
-        1
-      ],
       [
         "op-complete-ja-P-100",
         "ja",
         845916,
+        1
+      ],
+      [
+        "op-TCG727895",
+        "en",
+        923865,
         1
       ]
     ],
@@ -71901,5 +70583,154 @@
         ]
       }
     ]
+  },
+  "PROMO_JP": {
+    "editions": {
+      "en": 5303,
+      "ja": 5510
+    },
+    "scopedCardIds": [
+      "op-complete-ja-OP05-036_p1"
+    ],
+    "bindings": [
+      [
+        "op-complete-ja-OP05-036_p1",
+        "ja",
+        804878,
+        1
+      ]
+    ],
+    "unlisted": []
+  },
+  "EVENT_PACK_3": {
+    "editions": {
+      "en": 5303,
+      "ja": 5510
+    },
+    "scopedCardIds": [
+      "op-TCG539174"
+    ],
+    "bindings": [
+      [
+        "op-TCG539174",
+        "en",
+        762654,
+        1
+      ]
+    ],
+    "unlisted": []
+  },
+  "EVENT_PACK_2": {
+    "editions": {
+      "en": 5303
+    },
+    "scopedCardIds": [
+      "op-OP01-052AA",
+      "op-OP01-101AA",
+      "op-OP02-106AA"
+    ],
+    "bindings": [
+      [
+        "op-OP01-052AA",
+        "en",
+        752011,
+        null
+      ],
+      [
+        "op-OP01-101AA",
+        "en",
+        708380,
+        null
+      ],
+      [
+        "op-OP02-106AA",
+        "en",
+        708384,
+        null
+      ]
+    ],
+    "unlisted": [],
+    "externalProducts": {
+      "708380": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-OP01-101AA"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://product-images.s3.cardmarket.com/1621/UP/708380/708380.jpg",
+        "reason": "Scansione CM della stampa OP01-101 (Event Pack Vol. 2): confronto con illustrazione, codice e lingua locali."
+      },
+      "708384": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-OP02-106AA"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://product-images.s3.cardmarket.com/1621/UP/708384/708384.jpg",
+        "reason": "Scansione CM della stampa OP02-106 (Event Pack Vol. 2): confronto con illustrazione, codice e lingua locali."
+      },
+      "752011": {
+        "idExpansion": 5262,
+        "cardIds": [
+          "op-OP01-052AA"
+        ],
+        "languages": [
+          "en"
+        ],
+        "reason": "Verifica visiva della stampa OP01-052 con scansione Cardmarket STP: lingua e illustrazione.",
+        "source": "https://product-images.s3.cardmarket.com/1621/STP/752011/752011.jpg"
+      }
+    }
+  },
+  "EVENT_PACK_CS_25_26": {
+    "editions": {
+      "en": 5303
+    },
+    "scopedCardIds": [
+      "op-OP06-101_p4"
+    ],
+    "bindings": [
+      [
+        "op-OP06-101_p4",
+        "en",
+        842352,
+        null
+      ]
+    ],
+    "unlisted": [],
+    "externalProducts": {
+      "842352": {
+        "idExpansion": 5303,
+        "cardIds": [
+          "op-OP06-101_p4"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://product-images.s3.cardmarket.com/1621/UP/842352/842352.jpg",
+        "reason": "Scansione CM della stampa OP06-101 (CS 25-26 Event Pack · Parallel): confronto con illustrazione, codice e lingua locali."
+      }
+    }
+  },
+  "EVENT_PACK_8": {
+    "editions": {
+      "en": 5230
+    },
+    "scopedCardIds": [
+      "op-complete-en-P-100"
+    ],
+    "bindings": [
+      [
+        "op-complete-en-P-100",
+        "en",
+        878021,
+        1
+      ]
+    ],
+    "unlisted": []
   }
 }

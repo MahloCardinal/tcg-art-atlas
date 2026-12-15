@@ -20,7 +20,7 @@ test('Le ristampe One Piece richiedono la scansione del prodotto e della regione
   assert.equal(volume.unlisted.length,0);
   for(const [language,product] of [['en',900753],['ja',894115]]){
     const nami=volume.bindings.filter(([card,lang])=>card.includes('OP15-108')&&lang===language);
-    assert.ok(nami.length>=2);
+    assert.equal(nami.length,1);
     assert.ok(nami.every(row=>row[2]===product));
   }
 });

@@ -73,7 +73,7 @@ function rememberViewFilters(memory, state) {
 function restoredViewFilters(memory, view, game, selectedSets, illustrator = '') {
   const defaults = view === 'expansions' ? defaultExpansionFilters(game) : defaultCatalogFilters(game);
   const restored = {...defaults, ...memory.get(`${view}:${game}`)};
-  if (view === 'catalog' && selectedSets !== undefined && selectedSets.join('|') !== restored.sets.join('|')) Object.assign(restored, {sets:selectedSets, ...(selectedSets.includes('onepiece:DOUBLE_PACKS') ? {art:'all'} : {}), sort:defaultCatalogSort(game,selectedSets)});
+  if (view === 'catalog' && selectedSets !== undefined) return {...defaults,sets:selectedSets,sort:defaultCatalogSort(game,selectedSets)};
   if (view === 'illustrator' || view === 'favorites') restored.art = 'all';
   if (view === 'illustrator') Object.assign(restored,{artistCardQuery:''},memory.get(`illustrator:${game}:${illustratorKey(illustrator)}`));
   return restored;
@@ -97,6 +97,17 @@ function artistCardSearchText(card, names) {
     ...(card.productVersions || []).map(product => names?.get(`${card.game}:${product.productId || product.setId}`) || '')].join(' '));
 }
 
+function searchableCardText(card, names, artistOnly = false) {
+  const data = cardFilterData(card);
+  if (!names) return artistOnly ? normalize(card.name) : data.text;
+  if (data.expansionNames !== names) {
+    data.expansionNames = names;
+    data.expansionText = artistCardSearchText(card,names);
+    data.fullText = data.text + ' ' + data.expansionText;
+  }
+  return artistOnly ? data.expansionText : data.fullText;
+}
+
 function orderedRarities(values, game) {
   const order = rarityOrders[game] || [];
   const rank = value => order.includes(value) ? order.indexOf(value) : order.length;
@@ -116,6 +127,7 @@ function cardFilterData(card) {
   let data = cardFilterCache.get(card);
   if (!data) {
     data = {text:cardSearchText(card),sets:(card.setIds || [card.setId]).map(set=>card.game+':'+set),rarities:cardRarities(card),traits:cardTraits(card),artists:illustratorSections(card.illustrator).map(illustratorKey)};
+    if (card.game==='onepiece' && ['EVENT_PACK','RELEASE_EVENT'].includes(card.setId)) data.sets.push('onepiece:'+printScope(card));
     cardFilterCache.set(card,data);
   }
   return data;
@@ -177,11 +189,7 @@ function filterCards(cards, filters, favorites = []) {
     if (artist && !data.artists.includes(artist) || !matchesAny(filters.categories,[card.category]) || !matchesAny(selectedSets,data.sets) || !matchesAny(selectedRarities,data.rarities) || !matchesAny(filters.traits,data.traits) || filters.onlyFavorites && !favoriteSet.has(card.id)) return false;
     if (card.game !== 'pokemon' && filters.art && filters.art !== 'all' && card.isAlternative !== (filters.art === 'alternative') && !(filters.art === 'standard' && !standardCodes.has(cardArtworkKey(card)))) return false;
     if (!matchesSearch) return true;
-    if (filters.searchExpansions && data.expansionNames !== filters.expansionNames) {
-      data.expansionNames = filters.expansionNames;
-      data.expansionText = artistCardSearchText(card,filters.expansionNames);
-    }
-    return matchesSearch(filters.searchExpansions ? data.expansionText ?? artistCardSearchText(card,filters.expansionNames) : data.text);
+    return matchesSearch(searchableCardText(card,filters.expansionNames,filters.searchExpansions));
   });
 }
 
@@ -358,11 +366,11 @@ const expansionCategoryNames = {
   'world-deck': 'Mazzi World Championships', 'trainer-kit': 'Trainer Kit',
   box: 'Collezioni e Box', promo: 'Carte promozionali e premi', collaboration: 'Collaborazioni', energy: 'Energie', other: 'Altro',
 };
-const onepieceExpansionCategoryNames = {expansion:'Espansioni classiche',extra:'Extra Booster',premium:'Premium Booster',deck:'Mazzi Starter',promo:'Promo',other:'Altri prodotti'};
+const onepieceExpansionCategoryNames = {expansion:'Espansioni classiche',extra:'Extra Booster',premium:'Premium Booster',deck:'Mazzi Starter',promo:'Promo',pcc:'Premium Card Collection',other:'Altri prodotti'};
 function expansionCategoryMap(sets) {
   const counts = new Map();
   for (const set of sets) counts.set(set.category || 'other', (counts.get(set.category || 'other') || 0) + 1);
-  return new Map(sets.map(set => [`${set.game}:${set.id}`, set.game === 'onepiece' ? ({'Espansioni classiche':'expansion','Extra Booster':'extra','Premium Booster':'premium','Mazzi Starter':'deck','Promo':'promo'}[set.group] || 'other') : (counts.get(set.category || 'other') || 0) > 2 ? set.category || 'other' : 'other']));
+  return new Map(sets.map(set => [`${set.game}:${set.id}`, set.game === 'onepiece' ? ({'Espansioni classiche':'expansion','Extra Booster':'extra','Premium Booster':'premium','Mazzi Starter':'deck','Promo':'promo','Premium Card Collection':'pcc'}[set.group] || 'other') : (counts.get(set.category || 'other') || 0) > 2 ? set.category || 'other' : 'other']));
 }
 // A directory shortcut selects the real products; inventories remain separate.
 function expansionTiles(sets) {
@@ -372,9 +380,14 @@ function expansionTiles(sets) {
   const lead = packs[0];
   return [...sets.filter(set => !packs.includes(set)), { ...lead, id: 'DOUBLE_PACKS', name: 'Double Pack Set', group: 'Altri prodotti', groupOrder: 6, setIds: packs.map(set => set.id) }];
 }
+// A pack link targets one product, while its parent is the only filter option.
+function catalogParentKey(key) {
+  return key.replace(/^onepiece:(EVENT_PACK|RELEASE_EVENT)_.+$/, 'onepiece:$1');
+}
 function catalogSetSelections(game, setId, sets, aliases = {}) {
   if (game === 'onepiece' && /^STARTER_DECKS_\d{4}$/.test(setId)) return sets.filter(set => set.game === game && /^ST\d+(?:_PRE)?$/.test(set.id) && set.releaseDate?.startsWith(setId.slice(-4))).map(set => `${game}:${set.id}`);
   if (game === 'onepiece' && setId === 'DOUBLE_PACKS' && !sets.some(set=>set.game===game && set.id===setId)) return sets.filter(set => set.game === game && /^DP\d+$/.test(set.id)).map(set => `${game}:${set.id}`);
+  if (game==='onepiece' && sets.some(s=>s.game===game && s.subgroups && Object.hasOwn(s.subgroups,setId))) return [game+':'+setId];
   const key = resolveAlias(`${game}:${setId}`, aliases);
   return sets.some(set => `${set.game}:${set.id}` === key) ? [key] : [];
 }
@@ -461,7 +474,7 @@ function createCatalogLoader(metadata, loadFile, transform = card => card) {
       }).then(resolve,reject).finally(()=>{active--;pump();});
     }
   };
-  const matches=(file,{sets=[],group,keys}={})=>keys ? keys.has(file.key) : group ? !file.groups||file.groups.includes(group) : !sets.length||!file.sets||sets.some(set=>set.startsWith(file.game+':')&&file.sets.includes(set.slice(file.game.length+1)));
+  const matches=(file,{sets=[],group,keys}={})=>keys ? keys.has(file.key) : group ? !file.groups||file.groups.includes(group) : !sets.length||!file.sets||sets.some(set=>set.startsWith(file.game+':')&&file.sets.includes(catalogParentKey(set).slice(file.game.length+1)));
   const ready = (game,selection) => !metadata.cardFiles || files.filter(file=>file.game===game&&matches(file,selection)).every(file=>chunks.has(file.key));
   return {ready, async load(games,selection) {
     const needed=files.filter(file=>games.includes(file.game)&&matches(file,selection));

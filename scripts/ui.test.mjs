@@ -142,7 +142,10 @@ test('Aprire il menu mobile non nasconde Altri filtri e non modifica il suo cont
   document.querySelector('#site-menu').open=true;runInContext('setMobileFiltersOpen(false)',context);
   assert.equal(toggle.hidden,false);assert.equal(toggle.parentNode,toolbar);assert.equal(toolbar.children.length,2);
   assert.equal(document.querySelector('#filters').inert,true);assert.equal(document.querySelector('#mobile-filter-backdrop').hidden,true);
+  let panelsClosed=false;
+  context.closeFilterPanels=()=>{panelsClosed=true;};
   document.querySelector('#site-menu').open=false;runInContext('setMobileFiltersOpen(true)',context);
+  assert.equal(panelsClosed,true);
   assert.equal(toggle.getAttribute('aria-expanded'),'true');assert.equal(document.querySelector('#filters').inert,false);
 });
 
@@ -232,7 +235,37 @@ test('Gli artwork DON!! restano separati anche nel catalogo standard e nei filtr
   assert.notEqual(api.cardArtworkKey(byId.get('op-TCG434340')),api.cardArtworkKey(byId.get('op-don-549342')),'La stessa immagine in prodotti distinti non unisce i DON');
   const winner=api.cardPopupVersions(cards,byId.get('op-TCG483145'),catalog.sets,catalog.products);
   assert.deepEqual([...new Set(winner.map(card=>card.id))].sort(),['op-TCG483145','op-TCG483146']);
-  assert.ok(api.visibleCardResults(api.filterCards(cards,{game:'onepiece',art:'standard',categories:['DON!!'],sets:['onepiece:P']}),'standard').some(card=>card.id==='op-TCG482236'),'La finitura oro resta raggiungibile quando si filtra la sua provenienza');
+  assert.ok(api.visibleCardResults(api.filterCards(cards,{game:'onepiece',art:'standard',categories:['DON!!'],sets:['onepiece:OTHER']}),'standard').some(card=>card.id==='op-TCG482236'),'La finitura oro resta raggiungibile quando si filtra la sua provenienza');
+});
+
+test('Promo, Event Pack e Best Selection mantengono le stampe dei rispettivi prodotti',async()=>{
+  const {cards,sets}=await loadCatalog();
+  const {context}=fixture();
+  const api=runInContext('({filterCards,catalogSetSelections})',context);
+  assert.ok(sets.every(set=>set.image));
+  const op=cards.filter(c=>c.game==='onepiece');
+  for(const set of sets.filter(s=>s.subgroups)){
+    const filter=id=>api.filterCards(op,{game:'onepiece',art:'all',sets:api.catalogSetSelections('onepiece',id,sets)});
+    const parent=filter(set.id);
+    let count=0;
+    for(const id of Object.keys(set.subgroups)){
+      const group=filter(id);
+      assert.ok(group.length && group.every(c=>c.productVersions[0].productId===id));
+      count+=group.length;
+    }
+    assert.equal(parent.length,count);
+  }
+  const promo=op.filter(c=>c.setIds.includes('P'));
+  assert.ok(promo.length && promo.every(c=>/^P-\d+$/.test(c.code)));
+  assert.equal(op.find(c=>c.id==='op-TCG539174').setId,'EVENT_PACK');
+  assert.equal(op.filter(c=>c.code==='P-115' && c.setId==='RELEASE_EVENT').length,2);
+  assert.ok(op.filter(c=>c.setId==='RELEASE_EVENT').every(c=>!c.variantLabel.includes('(')));
+  for(let n=1;n<=6;n++){
+    const volume=op.filter(c=>c.setId==='PCC_BS'+n);
+    assert.equal(volume.length,12);
+    assert.equal(new Set(volume.map(c=>c.code)).size,12);
+    assert.ok(volume.every(c=>c.imageVersions.some(v=>v.language==='en')));
+  }
 });
 
 test('Le espansioni terminano con i DON!! e affiancano i bordi dello stesso prodotto',async()=>{
@@ -265,6 +298,18 @@ test('Le espansioni terminano con i DON!! e affiancano i bordi dello stesso prod
   const different={...plain,setId:'OP17',productVersions:[{productId:'OP17'}]};
   const normal=cards.find(c=>!isDon(c));
   assert.deepEqual([...withDonLast([plain,different,normal,gold])],[normal,plain,gold,different]);
+});
+
+test('Luffy P-080 Fest 24-25 ha un’unica variante con due lingue',async()=>{
+  const {context}=fixture(),catalog=await loadCatalog();
+  const api=runInContext('({catalogPrints,cardPopupVersions,selectPopupVersion})',context);
+  const products=new Map(catalog.products.map(p=>[p.game+':'+p.id,p]));
+  const cards=catalog.cards.filter(c=>c.code==='P-080').flatMap(c=>api.catalogPrints(c,products));
+  const versions=api.cardPopupVersions(cards,cards[0],catalog.sets,catalog.products);
+  const en=api.selectPopupVersion(versions,'op-TCG580056'),ja=api.selectPopupVersion(versions,'op-complete-ja-P-080');
+  assert.equal(en.versionKey,ja.versionKey);
+  assert.equal(ja.id,'op-complete-ja-P-080');
+  assert.deepEqual(Array.from(en.imageVersions,i=>i.language).sort(),['en','ja']);
 });
 
 test('Teach OP09-093 conserva le ristampe e unisce le promo regionali per lingua',async()=>{

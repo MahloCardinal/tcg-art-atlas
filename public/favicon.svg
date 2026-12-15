@@ -3,6 +3,6 @@
   <rect width="157" height="157" rx="33" fill="url(#navy)"/>
   <g fill="#FED801">
     <circle cx="78.16" cy="78.05" r="53.61" fill="none" stroke="#FED801" stroke-width="9.73"/>
-    <path d="M78.2 4.2 L93.15 63.15 L152.2 78.2 L93.15 93.15 L78.2 152 L63.15 93.15 L4.2 78.2 L63.15 63.15 Z"/>
+    <path transform="translate(78.2 78.2) scale(.89) translate(-78.2 -78.2)" d="M78.2 4.2 L93.15 63.15 L152.2 78.2 L93.15 93.15 L78.2 152 L63.15 93.15 L4.2 78.2 L63.15 63.15 Z"/>
   </g>
 </svg>

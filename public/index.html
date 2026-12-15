@@ -18,9 +18,9 @@
     @keyframes boot-spin { to { transform: rotate(360deg); } }
     @media(prefers-reduced-motion:reduce) { .app-loading::after { animation: none; } }
   </style>
-  <link rel="icon" href="./favicon.svg?v=navy2" type="image/svg+xml" sizes="any" />
-  <link rel="manifest" href="./manifest.webmanifest?v=3" />
-  <link rel="apple-touch-icon" href="./logos/app_icon_512.png?v=3" sizes="512x512" />
+  <link rel="icon" href="./favicon.svg?v=navy3" type="image/svg+xml" sizes="any" />
+  <link rel="manifest" href="./manifest.webmanifest?v=4" />
+  <link rel="apple-touch-icon" href="./logos/app_icon_512.png?v=4" sizes="512x512" />
   <meta name="mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-title" content="TCG Art Atlas" />
@@ -42,11 +42,11 @@
   <div class="app-loading" role="status" aria-live="polite"><img src="./logos/tcg_art_atlas_logo.webp?v=1abe6b89" alt="TCG Art Atlas" width="150" height="85" fetchpriority="high"/><span>Caricamento</span></div>
   <a class="skip-link" href="#home-page">Vai al contenuto</a>
   <header class="app-header directory-header"><div class="app-header-inner">
-    <h1><a id="home-link" href="#home" aria-label="TCG Art Atlas — Homepage"><img class="site-logo" src="./logos/tcg_art_atlas_logo.webp?v=1abe6b89" alt="TCG Art Atlas" width="92" height="52" /><img class="mobile-brand-symbol" src="./favicon.svg" alt="" width="26" height="26"/></a><span class="mobile-wordmark" aria-hidden="true">TCG ART ATLAS</span></h1>
+    <h1><a id="home-link" href="#home" aria-label="TCG Art Atlas — Homepage"><img class="site-logo" src="./logos/tcg_art_atlas_logo.webp?v=1abe6b89" alt="TCG Art Atlas" width="92" height="52" /><img class="mobile-brand-symbol" src="./favicon.svg?v=navy3" alt="" width="26" height="26"/></a><span class="mobile-wordmark" aria-hidden="true">TCG ART ATLAS</span></h1>
     <details class="game-picker" id="game-picker"><summary aria-label="Scegli gioco"><span class="game-logo"><img id="current-game-logo" alt="" width="112" height="40"/></span><span class="picker-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m7 9 5 5 5-5"/></svg></span><span class="dock-label">Gioco</span></summary><div class="game-options" role="group" aria-label="Gioco"><button data-game="pokemon" aria-pressed="false"><img src="./logos/pokemon/pokemon_logo.webp" alt="Pokémon Trading Card Game" width="112" height="40"/></button><button data-game="onepiece" aria-pressed="false"><img src="./logos/onepiece/onepiece_logo.webp" alt="One Piece Card Game" width="112" height="40"/></button></div></details>
     <nav class="view-tabs" aria-label="Sezioni">
-        <button data-view="expansions"><span data-icon="layers"></span><span class="tab-label"><span>Espansioni</span><span class="tab-label-reserve" aria-hidden="true">Espansioni</span></span></button>
         <button data-view="catalog" class="active" aria-current="page"><span data-icon="cards"></span><span class="tab-label"><span>Catalogo</span><span class="tab-label-reserve" aria-hidden="true">Catalogo</span></span></button>
+        <button data-view="expansions"><span data-icon="layers"></span><span class="tab-label"><span>Espansioni</span><span class="tab-label-reserve" aria-hidden="true">Espansioni</span></span></button>
         <button data-view="illustrators"><span data-icon="artists"></span><span class="tab-label"><span>Illustratori</span><span class="tab-label-reserve" aria-hidden="true">Illustratori</span></span></button>
         <button data-view="favorites"><span data-icon="heart"></span><span class="tab-label"><span>Preferiti</span><span class="tab-label-reserve" aria-hidden="true">Preferiti</span></span></button><button data-view="collection"><span data-icon="collection"></span><span class="tab-label"><span>Collezione</span><span class="tab-label-reserve" aria-hidden="true">Collezione</span></span></button>
       </nav>
@@ -67,7 +67,7 @@
       </div>
     </div></div></details>
   </nav>
-  <nav id="mobile-card-tabs" class="mobile-subnav" aria-label="Carte" hidden><button type="button" data-view="expansions">Espansioni</button><button type="button" data-view="catalog">Catalogo</button><button type="button" data-view="illustrators">Illustratori</button></nav>
+  <nav id="mobile-card-tabs" class="mobile-subnav" aria-label="Carte" hidden><button type="button" data-view="catalog">Catalogo</button><button type="button" data-view="expansions">Espansioni</button><button type="button" data-view="illustrators">Illustratori</button></nav>
   <nav id="mobile-list-tabs" class="mobile-subnav" aria-label="Liste" hidden><button type="button" data-view="favorites">Preferiti</button><button type="button" data-view="collection">Collezione</button></nav>
   <main id="home-page" class="home-page" tabindex="-1" aria-labelledby="home-title">
     <div class="home-content">
@@ -149,7 +149,7 @@
   <dialog id="favorite-dialog" class="list-dialog" aria-labelledby="favorite-dialog-title">
     <div class="dialog-heading"><h2 id="favorite-dialog-title">Aggiungi ai preferiti</h2><button class="icon-button" data-close="favorite-dialog" aria-label="Chiudi scelta lista"><span data-icon="close"></span></button></div>
     <p id="favorite-card-label" class="secondary-text"></p>
-    <form id="favorite-form"><fieldset class="favorite-choices"><legend class="sr-only">Scegli le liste della carta</legend><div id="favorite-list-choices"></div></fieldset><div class="dialog-actions"><button type="button" class="secondary-button" data-new-list>Nuova lista</button><button type="submit" class="primary-button" disabled>Salva</button></div></form>
+    <form id="favorite-form"><fieldset class="favorite-choices"><legend class="sr-only">Scegli le liste della carta</legend><div id="favorite-list-choices"></div></fieldset><div class="dialog-actions"><button type="button" class="secondary-button" data-close="favorite-dialog">Annulla</button><button type="submit" class="primary-button" disabled>Salva</button></div></form>
   </dialog>
   <dialog id="purchase-dialog" class="list-dialog" aria-labelledby="purchase-title">
     <div class="dialog-heading"><h2 id="purchase-title">Aggiungi alla collezione</h2><button class="icon-button" data-close="purchase-dialog" aria-label="Chiudi"><span data-icon="close"></span></button></div>

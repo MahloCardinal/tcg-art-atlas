@@ -102,6 +102,7 @@ function cardPopupVersions(cards, card, sets, productCatalog = []) {
         const suffix=other.variantLabel && other.variantLabel!=='Standard' && !normalize(other.variantLabel).includes(normalize(set.name)) ? ' · '+other.variantLabel.replace(/Prima edizione/gi,'1° edizione') : '';
         label=other.game==='pokemon' ? `${set.name} · ${cardPrintCode(other)}${suffix}` : `${setFullLabel(set)}${suffix}`;
       }
+      if (set?.subgroup && other.variantLabel) label = other.variantLabel;
       const provenanceLabel = collectionProvenance(other, set);
       if (provenanceLabel) label = `${setFullLabel(set)} · ${provenanceLabel}`;
       return { ...other, setId: product.setId, productId, product:set, provenanceLabel, printGroup:product.printGroup, translationGroup:product.translationGroup, versionKey: `${other.id}:${productId}`, variantLabel: label, imageVersions: images, image: image.image, imageLanguage:image.language };
@@ -135,6 +136,7 @@ function popupVariantPreviews(versions) {
   return versions.map(version=>({...version,previewKey:version.versionKey}));
 }
 function popupExpansionReferences(versions, activeVersion) {
+  if (activeVersion.product?.subgroup) return [{...activeVersion, setId:activeVersion.productId}];
   return [activeVersion];
 }
 function selectPopupVersion(versions, cardId, setId) {
@@ -287,7 +289,7 @@ function createCardDialog({
     currentCardSetId = activeVersion.setId;
     currentCardProductId = activeVersion.productId;
     let displaySet = activeVersion.product || catalog.sets.find(set => set.game === card.game && set.id === currentCardSetId);
-    if (card.game === 'pokemon' && card.releaseDate && !displaySet.releaseDates) displaySet = {...displaySet,releaseDate:card.releaseDate};
+    if ((card.game === 'pokemon' || displaySet.subgroup) && card.releaseDate && !displaySet.releaseDates) displaySet = {...displaySet,releaseDate:card.releaseDate};
     imageLanguages.set(activeVersion.versionKey, image.language);
     const expansionReferences = popupExpansionReferences(variants, activeVersion, image.language);
     const facts = [
