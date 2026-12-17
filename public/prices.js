@@ -50,32 +50,98 @@ async function pricesWithHistory(game){
   guide.history=await guide.bootstrapHistory;
   return guide;
 }
-function trendChart(data,id,trend){
-  if(!id)return '';
-  const day=data.createdAt.slice(0,10),end=Date.parse(day);
-  const monthStart=new Date(end);
-  monthStart.setUTCDate(1);monthStart.setUTCMonth(monthStart.getUTCMonth()-1);
-  const lastDay=new Date(Date.UTC(monthStart.getUTCFullYear(),monthStart.getUTCMonth()+1,0)).getUTCDate();
-  monthStart.setUTCDate(Math.min(new Date(end).getUTCDate(),lastDay));
-  const values=[(end-monthStart.getTime())/86400000,21,14,7,0].map(offset=>{const date=new Date(end-offset*86400000).toISOString().slice(0,10);return {date,value:offset?data.history?.[date]?.[id]?.[0]:trend};});
-  const valid=values.filter(p=>p.value>0);
-  if(!valid.length)return '<small>Storico trend non disponibile</small>';
-  const prices=valid.map(p=>p.value), bottom=Math.min(...prices),top=Math.max(...prices);
-  const lo=bottom===top?Math.max(0,bottom-.02):bottom,hi=bottom===top?top+.02:top;
-  let marks='',path='';
-  for(let i=0;i<5;i++){
-    const x=62+i*84,y=12+i*22,amount=hi-(hi-lo)*i/4;
-    marks+='<path class="gridline" d="M62 '+y+'h336 M'+x+' 12v88"/><text x="56" y="'+(y+3)+'" text-anchor="end">'+amount.toFixed(2)+' €</text><text transform="translate('+x+' 109) rotate(-35)" text-anchor="end">'+values[i].date.split('-').reverse().join('.')+'</text>';
+function rateOn(rates,date){
+  // The ECB does not publish on weekends or TARGET holidays.
+  for(let offset=0;offset<=7;offset++){
+    const day=new Date(Date.parse(date)-offset*86400000).toISOString().slice(0,10);
+    if(Number.isFinite(rates[day])&&rates[day]>0)return {day,rate:rates[day]};
   }
-  let connected=false;
-  values.forEach(({date,value},i)=>{
-    if(!(value>0)){connected=false;return;}
-    const x=62+i*84,y=100-88*(value-lo)/(hi-lo);
-    path+=(connected?' L':' M')+x+' '+y;connected=true;
-    marks+='<circle cx="'+x+'" cy="'+y+'" r="3" fill="white"><title>'+date+' · '+value+' €</title></circle>';
-  });
-  return '<svg class="trend-chart" viewBox="0 0 412 148" role="img" aria-label="Trend dell’ultimo mese">'+marks+'<path d="'+path+'" stroke="white" fill="none" stroke-width="2"/></svg>';
 }
+function convertMarket(price,from,to,rates,date){
+  if(!(price>0))return null;
+  if(from===to)return price;
+  const fx=rateOn(rates,date);
+  return fx?(from==='USD'?price/fx.rate:price*fx.rate):null;
+}
+let chartCurrency='EUR';
+function trendChart(plot){
+  if(!plot?.isConnected||!plot.usdReady||!plot.cmReady)return;
+  const {guide,quote,usd,product,dual}=plot,fx=usd?.fx||{};
+  const date=[guide?.createdAt?.slice(0,10),product&&usd?.date].filter(Boolean).sort().at(-1)||usd?.date;
+  if(!date)return;
+  const day=i=>new Date(Date.parse(date)-i*86400000).toISOString().slice(0,10);
+  const items=Array.from({length:31},(_,i)=>{
+    const d=day(30-i);
+    const cm=d===quote?.date?quote.trend:guide?.history?.[d]?.[quote?.idProduct]?.[0];
+    const tcg=product&&(d===usd.date?product[1]:usd.history?.[d]?.[product[0]]);
+    return {d,cm,tcg};
+  });
+  const demo=globalThis.ATLAS_LOCAL?.active&&!items.some(r=>r.cm>0)&&items.filter(r=>r.tcg>0).length<2;
+  if(demo)items.forEach((r,i)=>{
+    r.cm=7+Math.sin(i/4)+i/14;
+    r.tcg=dual?10+Math.cos(i/3)+i/15:null;
+  });
+  const series=[['cm','Cardmarket','EUR','#ffafbb'],['tcg','TCGplayer','USD','#85d6ff']].filter(([key])=>items.some(row=>row[key]>0));
+  const select=plot.parentElement.querySelector('.chart-currency');
+
+  const canConvert=series.every(([key,,from])=>items.every(row=>!row[key]||rateOn(fx,row.d)));
+  const currency=canConvert?chartCurrency:series[0]?.[2]||'EUR';
+  for(const button of select.querySelectorAll('[data-currency]')){
+    button.setAttribute('aria-pressed',String(button.dataset.currency===currency));
+    button.disabled=!canConvert||!series.length;
+    button.onclick=()=>{chartCurrency=button.dataset.currency;trendChart(plot)};
+  }
+  plot.replaceChildren();
+  if(!series.length){plot.textContent='—';return}
+  const fmt=new Intl.NumberFormat(document.documentElement.lang||'it',{style:'currency',currency});
+  const legend=document.createElement('div');legend.className='chart-legend';
+  if(demo){
+    const tag=document.createElement('strong');
+    tag.textContent=({it:'Simulazione locale',fr:'Simulation locale'})[document.documentElement.lang]||'Local demo';
+    legend.append(tag);
+  }
+  const lines=series.map(([key,label,from,color])=>{
+    const values=items.map(row=>convertMarket(row[key],from,currency,fx,row.d));
+    if(values.some(v=>v!=null)){
+      const name=document.createElement('span');name.style.color=color;name.textContent=label;legend.append(name);
+    }
+    return {values,color,label,from};
+  });
+  plot.append(legend);
+  const prices=lines.flatMap(l=>l.values).filter(v=>v!=null);
+  const lo=Math.min(...prices),hi=Math.max(...prices),margin=Math.max(.02,(hi-lo)*.08);
+  const min=Math.max(0,lo-margin),max=hi+margin;
+  const ns='http://www.w3.org/2000/svg';
+  function svg(parent,type,attrs,text){
+    const node=document.createElementNS(ns,type);
+    for(const [k,v] of Object.entries(attrs))node.setAttribute(k,v);
+    if(text!=null)node.textContent=text;
+    parent.append(node);return node;
+  }
+  const chart=svg(plot,'svg',{class:'trend-chart',role:'img','aria-label':legend.innerText+' · '+currency});
+  for(let i=0;i<5;i++){
+    const y=8+i*22,x=i*25+'%';
+    svg(chart,'line',{class:'gridline',x1:0,x2:'100%',y1:y,y2:y});
+    svg(chart,'text',{x:-7,y:y+3,'text-anchor':'end'},fmt.format(max-(max-min)*i/4));
+    svg(chart,'text',{x,y:116,'text-anchor':'middle'},items[Math.round(i*7.5)].d.slice(5).split('-').reverse().join('/'));
+  }
+  for(const {values,color,label,from} of lines){
+    let prev;
+    values.forEach((value,i)=>{
+      if(value==null)return;
+      const x=i/30*100+'%',y=8+88*(max-value)/(max-min);
+      if(prev)svg(chart,'line',{x1:prev.x,y1:prev.y,x2:x,y2:y,stroke:color,'stroke-width':2,'stroke-dasharray':i-prev.i>1?'4 4':'none'});
+      prev={x,y,i};
+    });
+    values.forEach((value,i)=>{
+      if(value==null)return;
+      const d=items[i].d,fxInfo=from===currency?null:rateOn(fx,d);
+      const point=svg(chart,'circle',{cx:i/30*100+'%',cy:8+88*(max-value)/(max-min),r:3,fill:color});
+      svg(point,'title',{},label+' · '+d+' · '+fmt.format(value)+(fxInfo?' · BCE '+fxInfo.day+' · 1 EUR = '+fxInfo.rate+' USD':''));
+    });
+  }
+}
+
 
 async function collectionValue(list, cardsById) {
   const ids=list.favorites;

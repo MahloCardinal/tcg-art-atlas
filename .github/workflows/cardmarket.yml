@@ -1,4 +1,4 @@
-name: Aggiorna i prezzi CardMarket
+name: Aggiorna i prezzi CardMarket e TCGplayer
 
 on:
   schedule:

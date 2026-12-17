@@ -1,0 +1,2258 @@
+{
+  "3-Pronged Tail": {
+    "fr": "Queue à Trois Pointes",
+    "it": "Coda a tre punte"
+  },
+  "Aerial Maneuvers": {
+    "fr": "Manœuvres Aériennes",
+    "it": "Manovre aeree"
+  },
+  "Aeroblast": {
+    "it": "Aerocolpo"
+  },
+  "Air Cutter": {
+    "fr": "Tranch’Air",
+    "it": "Aerasoio"
+  },
+  "Allergic Pollen": {
+    "fr": "Pollen Allergène",
+    "it": "Polline allergenico"
+  },
+  "Ambush Bite": {
+    "fr": "Morsure Surprise",
+    "it": "Morso a sorpresa"
+  },
+  "Ancestral Memory": {
+    "fr": "Mémoire Ancestrale",
+    "it": "Memoria ancestrale"
+  },
+  "Ancient Wind": {
+    "fr": "Vent Antique",
+    "it": "Vento antico"
+  },
+  "Angry Horn": {
+    "fr": "Corne Furieuse",
+    "it": "Corno furioso"
+  },
+  "Antidote Jutsu": {
+    "fr": "Technique Antidote",
+    "it": "Tecnica antidoto"
+  },
+  "Antigravity": {
+    "fr": "Antigravité",
+    "it": "Antigravità"
+  },
+  "Antler Swipe": {
+    "fr": "Coup de Bois",
+    "it": "Colpo di palchi"
+  },
+  "Aqua Boomerang": {
+    "fr": "Boomerang Aquatique",
+    "it": "Acquaboomerang"
+  },
+  "Aqua Recover": {
+    "fr": "Récupération Aquatique",
+    "it": "Recupero acquatico"
+  },
+  "Aqua Trick": {
+    "fr": "Ruse Aquatique",
+    "it": "Trucco acquatico"
+  },
+  "Attract Current": {
+    "it": "Corrente attrattiva"
+  },
+  "Attract Energy": {
+    "fr": "Attraction d’Énergie",
+    "it": "Attrazione energetica"
+  },
+  "Aurora Veil": {
+    "fr": "Voile Aurore",
+    "it": "Velaurora"
+  },
+  "Baby Steps": {
+    "fr": "Premiers Pas",
+    "it": "Primi passi"
+  },
+  "Ballon Attack": {
+    "fr": "Attaque Ballon",
+    "it": "Attacco pallone"
+  },
+  "Barrage Impact": {
+    "fr": "Barrage d’Impacts",
+    "it": "Raffica d’urti"
+  },
+  "Baton Pass": {
+    "it": "Staffetta"
+  },
+  "Bellow": {
+    "fr": "Beuglement",
+    "it": "Muggito"
+  },
+  "Bench Guard": {
+    "fr": "Garde du Banc",
+    "it": "Difesa della panchina"
+  },
+  "Big Growth": {
+    "fr": "Grande Croissance",
+    "it": "Grande crescita"
+  },
+  "Black Beam": {
+    "fr": "Rayon Noir",
+    "it": "Raggio nero"
+  },
+  "Black Suction Cups": {
+    "fr": "Ventouses Noires",
+    "it": "Ventose nere"
+  },
+  "Blade Arms": {
+    "it": "Braccia a lama"
+  },
+  "Blocking Punch": {
+    "fr": "Poing Bloquant",
+    "it": "Pugno bloccante"
+  },
+  "Blue Fire": {
+    "fr": "Feu Bleu",
+    "it": "Fuoco blu"
+  },
+  "Bolt": {
+    "fr": "Éclair",
+    "it": "Folgore"
+  },
+  "Bonfire": {
+    "fr": "Feu de Joie",
+    "it": "Falò"
+  },
+  "Boosted Voltage": {
+    "fr": "Tension Amplifiée",
+    "it": "Voltaggio potenziato"
+  },
+  "Bounce Off": {
+    "fr": "Rebond",
+    "it": "Rimbalzo"
+  },
+  "Brave Fire": {
+    "it": "Fuoco audace"
+  },
+  "Brick Smash": {
+    "it": "Spaccamattoni"
+  },
+  "Brilliant Voice": {
+    "fr": "Voix Éclatante",
+    "it": "Voce brillante"
+  },
+  "Bubbles": {
+    "fr": "Bulles",
+    "it": "Bolle"
+  },
+  "Buffer": {
+    "fr": "Amortisseur",
+    "it": "Ammortizzatore"
+  },
+  "Bunny Hop": {
+    "fr": "Bond de Lapin",
+    "it": "Salto del coniglio"
+  },
+  "Burn Booster": {
+    "fr": "Amplificateur de Brûlure",
+    "it": "Potenziamento ardente"
+  },
+  "Burning Fire": {
+    "fr": "Feu Ardent",
+    "it": "Fuoco ardente"
+  },
+  "Burning Tail": {
+    "fr": "Queue Ardente",
+    "it": "Coda ardente"
+  },
+  "Call Will-o'-the-wisp": {
+    "fr": "Appel du Feu Follet",
+    "it": "Richiamo del fuocofatuo"
+  },
+  "Call for Friends": {
+    "it": "Chiama amici"
+  },
+  "Call of the Night": {
+    "fr": "Appel de la Nuit",
+    "it": "Richiamo della notte"
+  },
+  "Call the Boss": {
+    "fr": "Appel du Boss",
+    "it": "Chiama il capo"
+  },
+  "Careless Tackle": {
+    "it": "Azione incauta"
+  },
+  "Cat Fleas": {
+    "fr": "Puces de Chat",
+    "it": "Pulci di gatto"
+  },
+  "Cat Punch": {
+    "fr": "Coup de Patte",
+    "it": "Pugno felino"
+  },
+  "Chain Reaction": {
+    "fr": "Réaction en Chaîne",
+    "it": "Reazione a catena"
+  },
+  "Chakra Points": {
+    "fr": "Points de Chakra",
+    "it": "Punti chakra"
+  },
+  "Child's Punch": {
+    "fr": "Poing d’Enfant",
+    "it": "Pugno infantile"
+  },
+  "Clairvoyance": {
+    "fr": "Clairvoyance",
+    "it": "Chiaroveggenza"
+  },
+  "Claw Swipe": {
+    "it": "Artigliata"
+  },
+  "Clear Body": {
+    "it": "Corpochiaro"
+  },
+  "Cloak Evolution": {
+    "fr": "Évolution de Cape",
+    "it": "Evoluzione del manto"
+  },
+  "Cloak Headbutt": {
+    "fr": "Coup de Tête en Cape",
+    "it": "Testata col manto"
+  },
+  "Cloak Party": {
+    "fr": "Fête des Capes",
+    "it": "Festa dei manti"
+  },
+  "Cloak Scale": {
+    "fr": "Écaille de Cape",
+    "it": "Squama del manto"
+  },
+  "Cloak Shard": {
+    "fr": "Éclat de Cape",
+    "it": "Frammento di manto"
+  },
+  "Close Combat": {
+    "it": "Zuffa"
+  },
+  "Cloudy Sky": {
+    "fr": "Ciel Nuageux",
+    "it": "Cielo nuvoloso"
+  },
+  "Cold Crush": {
+    "fr": "Écrasement Glacial",
+    "it": "Schianto gelido"
+  },
+  "Collect Fire": {
+    "it": "Raccogli Fuoco"
+  },
+  "Color Coordination": {
+    "fr": "Harmonie des Couleurs",
+    "it": "Coordinazione cromatica"
+  },
+  "Competitiveness": {
+    "fr": "Esprit de Compétition",
+    "it": "Spirito competitivo"
+  },
+  "Compound Pain": {
+    "fr": "Douleur Cumulée",
+    "it": "Dolore cumulativo"
+  },
+  "Confusion Pulse": {
+    "fr": "Onde de Confusion",
+    "it": "Impulso confondente"
+  },
+  "Continuous Bite": {
+    "fr": "Morsures Continues",
+    "it": "Morsi continui"
+  },
+  "Continuous Charge": {
+    "fr": "Charge Continue",
+    "it": "Carica continua"
+  },
+  "Continuous Crush": {
+    "fr": "Écrasement Continu",
+    "it": "Schianto continuo"
+  },
+  "Conversion Star": {
+    "fr": "Star Conversion",
+    "it": "Astro Conversione"
+  },
+  "Convert Blow": {
+    "fr": "Coup de Conversion",
+    "it": "Colpo di conversione"
+  },
+  "Coordinated Shuriken": {
+    "fr": "Shuriken Coordonné",
+    "it": "Shuriken coordinato"
+  },
+  "Copy": {
+    "it": "Copia"
+  },
+  "Crosscounter": {
+    "fr": "Contre Croisé",
+    "it": "Contrattacco incrociato"
+  },
+  "Crushing Ice": {
+    "it": "Ghiaccio devastante"
+  },
+  "Crushing Lava": {
+    "fr": "Lave Dévastatrice",
+    "it": "Lava devastante"
+  },
+  "Crystal Beam": {
+    "fr": "Rayon de Cristal",
+    "it": "Raggio di cristallo"
+  },
+  "Curse": {
+    "it": "Maledizione"
+  },
+  "Damage Burn": {
+    "fr": "Brûlure de Dégâts",
+    "it": "Bruciatura da danni"
+  },
+  "Damage Roller": {
+    "fr": "Rouleau de Dégâts",
+    "it": "Rullo dei danni"
+  },
+  "Damage Shift": {
+    "fr": "Transfert de Dégâts",
+    "it": "Trasferimento danni"
+  },
+  "Damage Swap": {
+    "fr": "Échange de Dégâts",
+    "it": "Scambio danni"
+  },
+  "Dark Aid": {
+    "fr": "Aide Obscure",
+    "it": "Aiuto oscuro"
+  },
+  "Dark Condition": {
+    "fr": "État Obscur",
+    "it": "Condizione oscura"
+  },
+  "Dark Gaze": {
+    "fr": "Regard Obscur",
+    "it": "Sguardo oscuro"
+  },
+  "Dark Healer": {
+    "fr": "Guérisseur Obscur",
+    "it": "Guaritore oscuro"
+  },
+  "Dark Link": {
+    "fr": "Lien Obscur",
+    "it": "Legame oscuro"
+  },
+  "Dark Ring": {
+    "fr": "Anneau Obscur",
+    "it": "Anello oscuro"
+  },
+  "Dark Scale": {
+    "fr": "Écaille Obscure",
+    "it": "Squama oscura"
+  },
+  "Dark Seed": {
+    "fr": "Graine Obscure",
+    "it": "Seme oscuro"
+  },
+  "Dark Spell": {
+    "fr": "Sort Obscur",
+    "it": "Incantesimo oscuro"
+  },
+  "Dark Streak": {
+    "fr": "Traînée Obscure",
+    "it": "Scia oscura"
+  },
+  "Dark Wave": {
+    "fr": "Vague Obscure",
+    "it": "Onda oscura"
+  },
+  "Dark and Clear": {
+    "fr": "Sombre et Limpide",
+    "it": "Oscuro e limpido"
+  },
+  "Darkness Aura": {
+    "fr": "Aura des Ténèbres",
+    "it": "Aura delle tenebre"
+  },
+  "Darkness Grace": {
+    "fr": "Grâce des Ténèbres",
+    "it": "Grazia delle tenebre"
+  },
+  "Darkness Navigation": {
+    "fr": "Navigation Obscure",
+    "it": "Navigazione nell’oscurità"
+  },
+  "Darkness Shield": {
+    "fr": "Bouclier des Ténèbres",
+    "it": "Scudo delle tenebre"
+  },
+  "Darkness Veil": {
+    "fr": "Voile des Ténèbres",
+    "it": "Velo delle tenebre"
+  },
+  "Deafen": {
+    "it": "Assordamento"
+  },
+  "Decode": {
+    "fr": "Décodage",
+    "it": "Decodifica"
+  },
+  "Deep Growl": {
+    "it": "Ringhio profondo"
+  },
+  "Delta Search": {
+    "it": "Ricerca Delta"
+  },
+  "Destiny Bond": {
+    "fr": "Prélèvement Destin",
+    "it": "Destinobbligato"
+  },
+  "Destructive Fire": {
+    "fr": "Feu Destructeur",
+    "it": "Fuoco distruttivo"
+  },
+  "Detonate": {
+    "fr": "Détonation",
+    "it": "Detonazione"
+  },
+  "Dive Bomb": {
+    "it": "Picchiata"
+  },
+  "Diving Search": {
+    "fr": "Recherche Sous-Marine",
+    "it": "Ricerca subacquea"
+  },
+  "Double Cross": {
+    "fr": "Double Jeu",
+    "it": "Doppio gioco"
+  },
+  "Double Fall": {
+    "fr": "Double Chute",
+    "it": "Doppia caduta"
+  },
+  "Double Tack": {
+    "fr": "Double Charge",
+    "it": "Doppia carica"
+  },
+  "Dowsing Code": {
+    "fr": "Code de Détection",
+    "it": "Codice di ricerca"
+  },
+  "Dozing": {
+    "fr": "Somnolence",
+    "it": "Sonnellino"
+  },
+  "Dragon Bump": {
+    "fr": "Choc du Dragon",
+    "it": "Urto del drago"
+  },
+  "Dragon Fang": {
+    "it": "Zanna di drago"
+  },
+  "Dragon Stream": {
+    "it": "Corrente draconica"
+  },
+  "Dragon Veil": {
+    "fr": "Voile du Dragon",
+    "it": "Velo del drago"
+  },
+  "Dragon's Vengeance": {
+    "fr": "Vengeance du Dragon",
+    "it": "Vendetta del drago"
+  },
+  "Dragonbreath": {
+    "it": "Dragospiro"
+  },
+  "Drill Tackle": {
+    "fr": "Charge Foreuse",
+    "it": "Azione perforante"
+  },
+  "ESP": {
+    "fr": "Perception Extrasensorielle",
+    "it": "Percezione extrasensoriale"
+  },
+  "Earth Bomb": {
+    "fr": "Bombe Terrestre",
+    "it": "Bomba di terra"
+  },
+  "Earthdrill": {
+    "fr": "Foreuse Terrestre",
+    "it": "Trivella terrestre"
+  },
+  "Eeeeeeek": {
+    "it": "Iiiiiiih"
+  },
+  "Egg Bomb": {
+    "fr": "Bomb’Œuf",
+    "it": "Uovobomba"
+  },
+  "Eggsplosion": {
+    "fr": "Œuf Explosif",
+    "it": "Uovoesplosione"
+  },
+  "Electric Blast": {
+    "fr": "Explosion Électrique",
+    "it": "Scoppio elettrico"
+  },
+  "Electro Beam": {
+    "fr": "Rayon Électrique",
+    "it": "Elettroraggio"
+  },
+  "Electro Punch": {
+    "fr": "Poing Électrique",
+    "it": "Elettropugno"
+  },
+  "Empathic Healing": {
+    "fr": "Soin Empathique",
+    "it": "Cura empatica"
+  },
+  "Emperor's Strike": {
+    "fr": "Frappe de l’Empereur",
+    "it": "Colpo dell’imperatore"
+  },
+  "Endless Darkness": {
+    "fr": "Ténèbres Infinies",
+    "it": "Tenebre infinite"
+  },
+  "Energy Ball": {
+    "it": "Energipalla"
+  },
+  "Energy Bomb": {
+    "fr": "Bombe Énergie",
+    "it": "Bomba energetica"
+  },
+  "Energy Burn": {
+    "fr": "Combustion d’Énergie",
+    "it": "Bruciaenergia"
+  },
+  "Energy Charge": {
+    "fr": "Charge d’Énergie",
+    "it": "Carica energetica"
+  },
+  "Energy Control": {
+    "fr": "Contrôle de l’Énergie",
+    "it": "Controllo energetico"
+  },
+  "Energy Drain": {
+    "fr": "Drain d’Énergie",
+    "it": "Assorbimento energetico"
+  },
+  "Energy Heal": {
+    "fr": "Soin Énergétique",
+    "it": "Cura energetica"
+  },
+  "Energy Healing": {
+    "fr": "Guérison Énergétique",
+    "it": "Guarigione energetica"
+  },
+  "Energy Plant": {
+    "fr": "Centrale Énergétique",
+    "it": "Centrale energetica"
+  },
+  "Energy Recharge": {
+    "fr": "Recharge d’Énergie",
+    "it": "Ricarica energetica"
+  },
+  "Energy Splash": {
+    "fr": "Éclaboussure d’Énergie",
+    "it": "Spruzzo di energia"
+  },
+  "Energy Wheel": {
+    "it": "Ruota energetica"
+  },
+  "Entangle Tackle": {
+    "fr": "Charge Entravante",
+    "it": "Azione avvolgente"
+  },
+  "Entangling Thread": {
+    "fr": "Fil Entravant",
+    "it": "Filo avvolgente"
+  },
+  "Entrap": {
+    "fr": "Piège",
+    "it": "Intrappolamento"
+  },
+  "Eternal Light-GX": {
+    "fr": "Lumière Éternelle-GX",
+    "it": "Luce eterna-GX"
+  },
+  "Eternal Radiance": {
+    "fr": "Éclat Éternel",
+    "it": "Splendore eterno"
+  },
+  "Evil Eye": {
+    "fr": "Mauvais Œil",
+    "it": "Malocchio"
+  },
+  "Evolution Helper": {
+    "fr": "Aide à l’Évolution",
+    "it": "Aiuto evolutivo"
+  },
+  "Expand": {
+    "fr": "Expansion",
+    "it": "Espansione"
+  },
+  "Extend Fang": {
+    "fr": "Croc Extensible",
+    "it": "Zanna estensibile"
+  },
+  "Extra Ball": {
+    "it": "Palla extra"
+  },
+  "Extra Comet Punch": {
+    "it": "Cometapugno extra"
+  },
+  "Extra-tight": {
+    "fr": "Étreinte Extrême",
+    "it": "Stretta fortissima"
+  },
+  "Extreme Speed": {
+    "it": "Extrarapido"
+  },
+  "False Charity": {
+    "fr": "Fausse Charité",
+    "it": "Falsa carità"
+  },
+  "Fast-Acting Poison": {
+    "fr": "Poison Foudroyant",
+    "it": "Veleno ad azione rapida"
+  },
+  "Fasten Claw": {
+    "fr": "Griffe Serrée",
+    "it": "Artiglio serrato"
+  },
+  "Fastwave": {
+    "it": "Onda veloce"
+  },
+  "Feel the Way": {
+    "fr": "À Tâtons",
+    "it": "A tentoni"
+  },
+  "Fidget": {
+    "fr": "Agitation",
+    "it": "Irrequietezza"
+  },
+  "Fiery Dribbling": {
+    "fr": "Dribble Enflammé",
+    "it": "Dribbling infuocato"
+  },
+  "Fin Smack": {
+    "fr": "Coup de Nageoire",
+    "it": "Colpo di pinna"
+  },
+  "Final Burn": {
+    "it": "Rogo finale"
+  },
+  "Fire Dance": {
+    "it": "Danzadifuoco"
+  },
+  "Fire Formation": {
+    "fr": "Formation de Feu",
+    "it": "Formazione di fuoco"
+  },
+  "Fire Immunity": {
+    "fr": "Immunité au Feu",
+    "it": "Immunità al fuoco"
+  },
+  "Fire Payback": {
+    "fr": "Revanche Ardente",
+    "it": "Rivalsa infuocata"
+  },
+  "Fire Ring": {
+    "fr": "Anneau de Feu",
+    "it": "Anello di fuoco"
+  },
+  "Fire Slash": {
+    "it": "Taglio di fuoco"
+  },
+  "Fire Wall": {
+    "fr": "Mur de Feu",
+    "it": "Muro di fuoco"
+  },
+  "Fireworks": {
+    "fr": "Feu d’Artifice",
+    "it": "Fuochi d’artificio"
+  },
+  "First Aid": {
+    "fr": "Premiers Secours",
+    "it": "Pronto soccorso"
+  },
+  "Fissure": {
+    "fr": "Abîme",
+    "it": "Abisso"
+  },
+  "Flailing Flop": {
+    "fr": "Chute Désordonnée",
+    "it": "Tonfo scomposto"
+  },
+  "Flame": {
+    "fr": "Flamme",
+    "it": "Fiamma"
+  },
+  "Flame Ball": {
+    "it": "Palla di fuoco"
+  },
+  "Flame Pillar": {
+    "fr": "Pilier de Flammes",
+    "it": "Pilastro di fiamme"
+  },
+  "Flame Swirl": {
+    "fr": "Tourbillon de Flammes",
+    "it": "Vortice di fiamme"
+  },
+  "Flame Vapor": {
+    "fr": "Vapeur Ardente",
+    "it": "Vapore ardente"
+  },
+  "Flare Up": {
+    "fr": "Embrasement",
+    "it": "Fiammata"
+  },
+  "Flee": {
+    "fr": "Fuite",
+    "it": "Fuga"
+  },
+  "Flitter": {
+    "it": "Svolazzo"
+  },
+  "Floral Fragrance": {
+    "fr": "Parfum Floral",
+    "it": "Profumo floreale"
+  },
+  "Fluffy Wool": {
+    "fr": "Laine Douce",
+    "it": "Lana soffice"
+  },
+  "Flytrap": {
+    "fr": "Piège à Mouches",
+    "it": "Acchiappamosche"
+  },
+  "Focus": {
+    "fr": "Concentration",
+    "it": "Concentrazione"
+  },
+  "Foresight": {
+    "it": "Preveggenza"
+  },
+  "Fortitude": {
+    "fr": "Ténacité",
+    "it": "Tenacia"
+  },
+  "Fortunate Draw": {
+    "fr": "Pioche Chanceuse",
+    "it": "Pesca fortunata"
+  },
+  "Freeze Shock": {
+    "it": "Elettrogelo"
+  },
+  "Freeze Solid": {
+    "fr": "Gel Total",
+    "it": "Congelamento totale"
+  },
+  "Frenzy": {
+    "it": "Frenesia"
+  },
+  "Frostbite": {
+    "fr": "Engelure",
+    "it": "Assideramento"
+  },
+  "Froth": {
+    "fr": "Écume",
+    "it": "Schiuma"
+  },
+  "Frozen Current": {
+    "fr": "Courant Glacial",
+    "it": "Corrente gelida"
+  },
+  "Full Retaliation": {
+    "fr": "Riposte Totale",
+    "it": "Rappresaglia totale"
+  },
+  "Full Speed Charge": {
+    "fr": "Charge à Pleine Vitesse",
+    "it": "Carica a tutta velocità"
+  },
+  "Fury Punch": {
+    "fr": "Poing Furieux",
+    "it": "Pugno furioso"
+  },
+  "Gadget Bolt": {
+    "fr": "Éclair Gadget",
+    "it": "Fulmine gadget"
+  },
+  "Gaia Hammer": {
+    "it": "Martello di Gaia"
+  },
+  "Gaseous Form": {
+    "fr": "Forme Gazeuse",
+    "it": "Forma gassosa"
+  },
+  "Gather Energy": {
+    "fr": "Collecte d’Énergie",
+    "it": "Raccolta di energia"
+  },
+  "Gentle Song": {
+    "fr": "Chant Doux",
+    "it": "Canto delicato"
+  },
+  "Gentle Wrap": {
+    "it": "Avvolgimento delicato"
+  },
+  "Get Even": {
+    "fr": "Règlement de Comptes",
+    "it": "Resa dei conti"
+  },
+  "Giant Claw": {
+    "it": "Artiglio gigante"
+  },
+  "Giant Growth": {
+    "fr": "Croissance Géante",
+    "it": "Crescita gigantesca"
+  },
+  "Gift Exchange": {
+    "fr": "Échange de Cadeaux",
+    "it": "Scambio di doni"
+  },
+  "Gift of Spite": {
+    "fr": "Cadeau Malveillant",
+    "it": "Dono maligno"
+  },
+  "Gigashock": {
+    "fr": "Giga-Choc",
+    "it": "Gigashock"
+  },
+  "Glare and Peck": {
+    "fr": "Regard et Coup de Bec",
+    "it": "Sguardo e beccata"
+  },
+  "Gleam Eyes": {
+    "fr": "Yeux Étincelants",
+    "it": "Occhi scintillanti"
+  },
+  "Glinting Claw": {
+    "it": "Artiglio scintillante"
+  },
+  "Good Morning": {
+    "fr": "Bonjour",
+    "it": "Buongiorno"
+  },
+  "Good Neighbor": {
+    "fr": "Bon Voisin",
+    "it": "Buon vicino"
+  },
+  "Good Night": {
+    "fr": "Bonne Nuit",
+    "it": "Buonanotte"
+  },
+  "Grasping Vine": {
+    "fr": "Liane Agrippante",
+    "it": "Liana avvolgente"
+  },
+  "Green Blast": {
+    "it": "Esplosione verde"
+  },
+  "Green Breath": {
+    "fr": "Souffle Vert",
+    "it": "Soffio verde"
+  },
+  "Ground Frost": {
+    "fr": "Givre au Sol",
+    "it": "Brina al suolo"
+  },
+  "Group Attack": {
+    "fr": "Attaque de Groupe",
+    "it": "Attacco di gruppo"
+  },
+  "Guard": {
+    "fr": "Garde",
+    "it": "Guardia"
+  },
+  "Hard Bone": {
+    "fr": "Os Dur",
+    "it": "Osso duro"
+  },
+  "Hard Crush": {
+    "it": "Schianto violento"
+  },
+  "Hazard Star": {
+    "fr": "Star Danger",
+    "it": "Astro Pericolo"
+  },
+  "Healing Dance": {
+    "fr": "Danse Curative",
+    "it": "Danza curativa"
+  },
+  "Healing Dust": {
+    "fr": "Poudre Curative",
+    "it": "Polvere curativa"
+  },
+  "Healing Fire": {
+    "fr": "Feu Guérisseur",
+    "it": "Fuoco curativo"
+  },
+  "Healing Growth": {
+    "fr": "Croissance Curative",
+    "it": "Crescita curativa"
+  },
+  "Healing Light": {
+    "it": "Luce curativa"
+  },
+  "Healing Pollen": {
+    "fr": "Pollen Curatif",
+    "it": "Polline curativo"
+  },
+  "Healing Sound": {
+    "fr": "Son Guérisseur",
+    "it": "Suono curativo"
+  },
+  "Heat Metal": {
+    "fr": "Métal Brûlant",
+    "it": "Metallo rovente"
+  },
+  "Heavy Metal": {
+    "it": "Metallopesante"
+  },
+  "Hexed Mirror": {
+    "fr": "Miroir Maudit",
+    "it": "Specchio maledetto"
+  },
+  "Holy Flame": {
+    "fr": "Flamme Sacrée",
+    "it": "Fiamma sacra"
+  },
+  "Holy Shield": {
+    "fr": "Bouclier Sacré",
+    "it": "Scudo sacro"
+  },
+  "Hook Shot": {
+    "fr": "Tir en Crochet",
+    "it": "Tiro a uncino"
+  },
+  "Hop": {
+    "fr": "Bond",
+    "it": "Saltello"
+  },
+  "Horn Charge": {
+    "fr": "Charge Cornue",
+    "it": "Carica di corna"
+  },
+  "Horn Thrust": {
+    "fr": "Coup de Corne",
+    "it": "Affondo di corna"
+  },
+  "Horn Toss": {
+    "fr": "Projection Cornue",
+    "it": "Lancio con le corna"
+  },
+  "Horrid Pollen": {
+    "fr": "Pollen Horrible",
+    "it": "Polline orribile"
+  },
+  "Howl": {
+    "fr": "Grondement",
+    "it": "Gridodilotta"
+  },
+  "Howling Rampage": {
+    "fr": "Déchaînement Hurlant",
+    "it": "Furia ululante"
+  },
+  "Hydrocannon": {
+    "it": "Idrocannone"
+  },
+  "Hydrokinesis": {
+    "fr": "Hydrokinésie",
+    "it": "Idrocinesi"
+  },
+  "Hyper Needle": {
+    "fr": "Hyper-Aiguille",
+    "it": "Iperago"
+  },
+  "Hypnotic Stare": {
+    "fr": "Regard Hypnotique",
+    "it": "Sguardo ipnotico"
+  },
+  "Ice Burn": {
+    "it": "Vampagelida"
+  },
+  "Ice Cyclone": {
+    "fr": "Cyclone de Glace",
+    "it": "Ciclone di ghiaccio"
+  },
+  "Ice Throw": {
+    "fr": "Jet de Glace",
+    "it": "Lancio di ghiaccio"
+  },
+  "Ink Spurt": {
+    "fr": "Jet d’Encre",
+    "it": "Getto d’inchiostro"
+  },
+  "Inner Focus": {
+    "fr": "Attention",
+    "it": "Forza Interiore"
+  },
+  "Intimidate": {
+    "fr": "Intimidation",
+    "it": "Prepotenza"
+  },
+  "Intuition": {
+    "fr": "Intuition",
+    "it": "Intuito"
+  },
+  "Investigate": {
+    "fr": "Enquête",
+    "it": "Indagine"
+  },
+  "Invigorate": {
+    "fr": "Revitalisation",
+    "it": "Rinvigorimento"
+  },
+  "Ivy Star": {
+    "fr": "Star Lierre",
+    "it": "Astro Edera"
+  },
+  "Jellyfish Pod": {
+    "fr": "Banc de Méduses",
+    "it": "Banco di meduse"
+  },
+  "Jellyfish Poison": {
+    "fr": "Poison de Méduse",
+    "it": "Veleno di medusa"
+  },
+  "Jump Kick": {
+    "fr": "Pied Sauté",
+    "it": "Calciosalto"
+  },
+  "Jump Over": {
+    "fr": "Franchissement",
+    "it": "Scavalcamento"
+  },
+  "Justified": {
+    "it": "Giustizia"
+  },
+  "Juxtapose": {
+    "fr": "Juxtaposition",
+    "it": "Giustapposizione"
+  },
+  "Keystone Seal": {
+    "fr": "Sceau de la Clé de Voûte",
+    "it": "Sigillo della Roccianima"
+  },
+  "Knockout Gas": {
+    "fr": "Gaz Assommant",
+    "it": "Gas soporifero"
+  },
+  "Last Resort": {
+    "fr": "Dernier Recours",
+    "it": "Ultimascelta"
+  },
+  "Lazy Attack": {
+    "fr": "Attaque Paresseuse",
+    "it": "Attacco pigro"
+  },
+  "Leaf Refresh": {
+    "fr": "Regain Végétal",
+    "it": "Ristoro fogliare"
+  },
+  "Leaf Tornado": {
+    "it": "Vorticerba"
+  },
+  "Leap": {
+    "fr": "Saut",
+    "it": "Balzo"
+  },
+  "Leap Away": {
+    "fr": "Bond d’Esquive",
+    "it": "Balzo evasivo"
+  },
+  "Leek Rush": {
+    "fr": "Charge au Poireau",
+    "it": "Carica di porro"
+  },
+  "Legacy Star": {
+    "fr": "Star Héritage",
+    "it": "Astro Eredità"
+  },
+  "Level-Down": {
+    "fr": "Baisse de Niveau",
+    "it": "Calo di livello"
+  },
+  "Lick Wounds": {
+    "fr": "Léchage des Plaies",
+    "it": "Leccarsi le ferite"
+  },
+  "Lie Low": {
+    "fr": "Discrétion",
+    "it": "Profilo basso"
+  },
+  "Light Kick": {
+    "fr": "Coup de Pied Léger",
+    "it": "Calcio leggero"
+  },
+  "Lightning Bolt": {
+    "fr": "Éclair",
+    "it": "Fulmine"
+  },
+  "Lightning Rod": {
+    "fr": "Paratonnerre",
+    "it": "Parafulmine"
+  },
+  "Lightning Shot": {
+    "fr": "Tir Foudroyant",
+    "it": "Colpo fulmineo"
+  },
+  "Lightning Sphere": {
+    "fr": "Sphère Foudroyante",
+    "it": "Sfera di fulmini"
+  },
+  "Lightning Storm": {
+    "it": "Tempesta di fulmini"
+  },
+  "Limited Delivery": {
+    "fr": "Livraison Limitée",
+    "it": "Consegna limitata"
+  },
+  "Lolling About": {
+    "fr": "Farniente",
+    "it": "Oziare"
+  },
+  "Lonely Fang": {
+    "fr": "Croc Solitaire",
+    "it": "Zanna solitaria"
+  },
+  "Love Lariat": {
+    "fr": "Lasso d’Amour",
+    "it": "Braccioteso d’amore"
+  },
+  "Lucky Shot": {
+    "fr": "Tir Chanceux",
+    "it": "Colpo fortunato"
+  },
+  "Lunar Aura": {
+    "fr": "Aura Lunaire",
+    "it": "Aura lunare"
+  },
+  "Lunar Flight": {
+    "fr": "Vol Lunaire",
+    "it": "Volo lunare"
+  },
+  "Lunar Power": {
+    "fr": "Pouvoir Lunaire",
+    "it": "Potere lunare"
+  },
+  "Lunatic Sense": {
+    "fr": "Sens Lunatique",
+    "it": "Senso lunatico"
+  },
+  "Magic Darts": {
+    "fr": "Fléchettes Magiques",
+    "it": "Dardi magici"
+  },
+  "Magic Pollen": {
+    "fr": "Pollen Magique",
+    "it": "Polline magico"
+  },
+  "Magical Dance": {
+    "fr": "Danse Magique",
+    "it": "Danza magica"
+  },
+  "Magical Needle": {
+    "fr": "Aiguille Magique",
+    "it": "Ago magico"
+  },
+  "Magnetic Circle": {
+    "fr": "Cercle Magnétique",
+    "it": "Cerchio magnetico"
+  },
+  "Magnetic Lines": {
+    "it": "Linee magnetiche"
+  },
+  "Magnetic Pull": {
+    "fr": "Attraction Magnétique",
+    "it": "Attrazione magnetica"
+  },
+  "Magnetic Wave": {
+    "fr": "Onde Magnétique",
+    "it": "Onda magnetica"
+  },
+  "Major Flood": {
+    "fr": "Grande Inondation",
+    "it": "Grande inondazione"
+  },
+  "Manipulate": {
+    "fr": "Manipulation",
+    "it": "Manipolazione"
+  },
+  "Max Voltage": {
+    "fr": "Tension Maximale",
+    "it": "Voltaggio massimo"
+  },
+  "Mega Peck": {
+    "fr": "Méga-Bec",
+    "it": "Megabeccata"
+  },
+  "Mega Shock": {
+    "fr": "Méga-Choc",
+    "it": "Megashock"
+  },
+  "Mega Thrash": {
+    "fr": "Méga-Furie",
+    "it": "Megafuria"
+  },
+  "Mega Throw": {
+    "it": "Megalancio"
+  },
+  "Megahorn": {
+    "fr": "Mégacorne",
+    "it": "Megacorno"
+  },
+  "Mend": {
+    "it": "Riparazione"
+  },
+  "Metal Barrier": {
+    "fr": "Barrière Métallique",
+    "it": "Barriera metallica"
+  },
+  "Metal Charge": {
+    "it": "Carica metallica"
+  },
+  "Metal Tail": {
+    "fr": "Queue Métallique",
+    "it": "Coda metallica"
+  },
+  "Metallic Bolt": {
+    "fr": "Éclair Métallique",
+    "it": "Fulmine metallico"
+  },
+  "Methane Leak": {
+    "fr": "Fuite de Méthane",
+    "it": "Fuga di metano"
+  },
+  "Mini-Metronome": {
+    "fr": "Mini-Métronome",
+    "it": "Minimetronomo"
+  },
+  "Minimized": {
+    "fr": "Miniaturisé",
+    "it": "Rimpicciolito"
+  },
+  "Miracle Wing": {
+    "fr": "Aile Miraculeuse",
+    "it": "Ala miracolosa"
+  },
+  "Miraculous Comeback": {
+    "fr": "Retour Miraculeux",
+    "it": "Rimonta miracolosa"
+  },
+  "Mirage": {
+    "fr": "Mirage",
+    "it": "Miraggio"
+  },
+  "Mirror Coat": {
+    "it": "Specchiovelo"
+  },
+  "Mischief": {
+    "fr": "Espièglerie",
+    "it": "Dispetto"
+  },
+  "Moisture Star": {
+    "fr": "Star Humidité",
+    "it": "Astro Umidità"
+  },
+  "Moon Cleave Star": {
+    "fr": "Star Tranche Lunaire",
+    "it": "Astro Fendente Lunare"
+  },
+  "Moonwatching": {
+    "fr": "Observation de la Lune",
+    "it": "Osservazione lunare"
+  },
+  "Mountain Crush": {
+    "fr": "Brise-Montagne",
+    "it": "Frantumamontagne"
+  },
+  "Mud Spatter": {
+    "it": "Schizzo di fango"
+  },
+  "Mud Splash": {
+    "it": "Spruzzo di fango"
+  },
+  "Mysterious Evolution": {
+    "it": "Evoluzione misteriosa"
+  },
+  "Nasty Goo": {
+    "fr": "Glu Nocive",
+    "it": "Melma nociva"
+  },
+  "Natural Cure": {
+    "fr": "Médic Nature",
+    "it": "Alternacura"
+  },
+  "Natural Healing": {
+    "fr": "Guérison Naturelle",
+    "it": "Guarigione naturale"
+  },
+  "Needle Ball": {
+    "fr": "Boule d’Aiguilles",
+    "it": "Palla di aghi"
+  },
+  "Needle Rush": {
+    "fr": "Rafale d’Aiguilles",
+    "it": "Raffica di aghi"
+  },
+  "Needles": {
+    "fr": "Aiguilles",
+    "it": "Aghi"
+  },
+  "Negative Ion": {
+    "it": "Ione negativo"
+  },
+  "Nerve Poison": {
+    "fr": "Poison Paralysant",
+    "it": "Neuroveleno"
+  },
+  "Night Ambush": {
+    "fr": "Embuscade Nocturne",
+    "it": "Agguato notturno"
+  },
+  "Night Spear": {
+    "it": "Lancia notturna"
+  },
+  "Night Spirits": {
+    "fr": "Esprits Nocturnes",
+    "it": "Spiriti notturni"
+  },
+  "Nightime Stroll": {
+    "fr": "Promenade Nocturne",
+    "it": "Passeggiata notturna"
+  },
+  "Nonahex": {
+    "fr": "Neuf Maléfices",
+    "it": "Novemalefici"
+  },
+  "Obscuring Gas": {
+    "fr": "Gaz Obscurcissant",
+    "it": "Gas oscurante"
+  },
+  "Omniscient": {
+    "fr": "Omniscience",
+    "it": "Onnisciente"
+  },
+  "Oracle Arrow": {
+    "fr": "Flèche de l’Oracle",
+    "it": "Freccia dell’oracolo"
+  },
+  "Osmotic Pressure": {
+    "fr": "Pression Osmotique",
+    "it": "Pressione osmotica"
+  },
+  "Overflow": {
+    "fr": "Débordement",
+    "it": "Traboccamento"
+  },
+  "Overhead Toss": {
+    "fr": "Projection par-dessus la Tête",
+    "it": "Lancio sopra la testa"
+  },
+  "Overzealous": {
+    "it": "Eccesso di zelo"
+  },
+  "Pandemonium Blade": {
+    "fr": "Lame du Chaos",
+    "it": "Lama del pandemonio"
+  },
+  "Paradise Pollen": {
+    "fr": "Pollen Paradisiaque",
+    "it": "Polline paradisiaco"
+  },
+  "Pendulum Curse": {
+    "fr": "Malédiction du Pendule",
+    "it": "Maledizione del pendolo"
+  },
+  "Phantom Star": {
+    "fr": "Star Fantôme",
+    "it": "Astro Fantasma"
+  },
+  "Phoenix Flame": {
+    "fr": "Flamme du Phénix",
+    "it": "Fiamma della fenice"
+  },
+  "Photon Barrier": {
+    "it": "Barriera fotonica"
+  },
+  "Photosynthesis": {
+    "fr": "Photosynthèse",
+    "it": "Fotosintesi"
+  },
+  "Picnic Weather": {
+    "fr": "Temps de Pique-Nique",
+    "it": "Tempo da picnic"
+  },
+  "Pika-Portrait": {
+    "fr": "Pika-Portrait",
+    "it": "Pikaritratto"
+  },
+  "Pin Missle": {
+    "fr": "Dard-Nuée",
+    "it": "Missilspillo"
+  },
+  "Plasma Gale": {
+    "fr": "Tempête Plasma",
+    "it": "Bufera plasma"
+  },
+  "Play Dead": {
+    "fr": "Simulation de Mort",
+    "it": "Finta morte"
+  },
+  "Poison Antennae": {
+    "fr": "Antennes Toxiques",
+    "it": "Antenne velenose"
+  },
+  "Poison Flame": {
+    "fr": "Flamme Toxique",
+    "it": "Fiamma velenosa"
+  },
+  "Poison Needle Rush": {
+    "fr": "Rafale d’Aiguilles Toxiques",
+    "it": "Raffica di aghi velenosi"
+  },
+  "Poison Power": {
+    "fr": "Pouvoir Toxique",
+    "it": "Potere velenoso"
+  },
+  "Poison Pulse": {
+    "fr": "Onde Toxique",
+    "it": "Impulso velenoso"
+  },
+  "Poison Resistance": {
+    "it": "Resistenza al veleno"
+  },
+  "Poison Revenge": {
+    "fr": "Vengeance Toxique",
+    "it": "Vendetta velenosa"
+  },
+  "Poison Seed": {
+    "it": "Seme velenoso"
+  },
+  "Poison Spore": {
+    "fr": "Spore Toxique",
+    "it": "Spora velenosa"
+  },
+  "Poison Sting Tackle": {
+    "fr": "Charge Venimeuse",
+    "it": "Carica velenosa"
+  },
+  "Pollen Defense": {
+    "fr": "Défense de Pollen",
+    "it": "Difesa di polline"
+  },
+  "Positive Ion": {
+    "it": "Ione positivo"
+  },
+  "Powder Protection": {
+    "fr": "Protection Poudrée",
+    "it": "Protezione di polvere"
+  },
+  "Power Ball": {
+    "fr": "Boule de Puissance",
+    "it": "Sfera di potenza"
+  },
+  "Power Blow": {
+    "it": "Colpo potente"
+  },
+  "Pranks": {
+    "fr": "Farces",
+    "it": "Scherzi"
+  },
+  "Primal Aura": {
+    "fr": "Aura Primitive",
+    "it": "Aura primordiale"
+  },
+  "Primal Scythe": {
+    "fr": "Faux Primitive",
+    "it": "Falce primordiale"
+  },
+  "Primal Tentacles": {
+    "fr": "Tentacules Primitifs",
+    "it": "Tentacoli primordiali"
+  },
+  "Prismatic Body": {
+    "fr": "Corps Prismatique",
+    "it": "Corpo prismatico"
+  },
+  "Protective Flame": {
+    "fr": "Flamme Protectrice",
+    "it": "Fiamma protettiva"
+  },
+  "Psychic Fang": {
+    "fr": "Croc Psychique",
+    "it": "Zanna psichica"
+  },
+  "Psychic Pulse": {
+    "it": "Impulso psichico"
+  },
+  "Psychoflow": {
+    "fr": "Flux Psy",
+    "it": "Psicoflusso"
+  },
+  "Psylink": {
+    "fr": "Lien Psy",
+    "it": "Psicolegame"
+  },
+  "Psysplosion": {
+    "it": "Psicoesplosione"
+  },
+  "Pure Body": {
+    "it": "Corpo puro"
+  },
+  "Pure Power": {
+    "fr": "Force Pure",
+    "it": "Forzapura"
+  },
+  "Push Over": {
+    "it": "Spintone"
+  },
+  "Quick Change": {
+    "fr": "Changement Rapide",
+    "it": "Cambio rapido"
+  },
+  "Raging Charge": {
+    "fr": "Charge Furieuse",
+    "it": "Carica furiosa"
+  },
+  "Rain Dance": {
+    "fr": "Danse Pluie",
+    "it": "Pioggiadanza"
+  },
+  "Rainbow Burn": {
+    "fr": "Brûlure Arc-en-Ciel",
+    "it": "Fiammata arcobaleno"
+  },
+  "Rainbow Moves": {
+    "fr": "Capacités Arc-en-Ciel",
+    "it": "Mosse arcobaleno"
+  },
+  "Rainbow Powder": {
+    "fr": "Poudre Arc-en-Ciel",
+    "it": "Polvere arcobaleno"
+  },
+  "Random ESP": {
+    "fr": "Perception Aléatoire",
+    "it": "Percezione casuale"
+  },
+  "Rare Metal": {
+    "fr": "Métal Rare",
+    "it": "Metallo raro"
+  },
+  "Rebellion": {
+    "fr": "Rébellion",
+    "it": "Ribellione"
+  },
+  "Recharge": {
+    "it": "Ricarica"
+  },
+  "Reconstruction": {
+    "fr": "Reconstruction",
+    "it": "Ricostruzione"
+  },
+  "Recruit": {
+    "fr": "Recrutement",
+    "it": "Reclutamento"
+  },
+  "Relaxed Roll": {
+    "fr": "Roulade Détendue",
+    "it": "Rotolata rilassata"
+  },
+  "Relaxing Scent": {
+    "fr": "Parfum Apaisant",
+    "it": "Profumo rilassante"
+  },
+  "Relaxing Shower": {
+    "fr": "Douche Relaxante",
+    "it": "Doccia rilassante"
+  },
+  "Resonate": {
+    "fr": "Résonance",
+    "it": "Risonanza"
+  },
+  "Restless Sleep": {
+    "fr": "Sommeil Agité",
+    "it": "Sonno agitato"
+  },
+  "Retaliation": {
+    "fr": "Riposte",
+    "it": "Ritorsione"
+  },
+  "Return Attack": {
+    "fr": "Contre-Attaque",
+    "it": "Attacco di risposta"
+  },
+  "Revelation": {
+    "fr": "Révélation",
+    "it": "Rivelazione"
+  },
+  "Revive Fossil": {
+    "fr": "Réveil du Fossile",
+    "it": "Risveglio del fossile"
+  },
+  "Ripple Swell": {
+    "fr": "Vague Montante",
+    "it": "Onda crescente"
+  },
+  "Ripples": {
+    "fr": "Ondulations",
+    "it": "Increspature"
+  },
+  "Risky Attack": {
+    "fr": "Attaque Risquée",
+    "it": "Attacco rischioso"
+  },
+  "Roaring Flames": {
+    "fr": "Flammes Rugissantes",
+    "it": "Fiamme ruggenti"
+  },
+  "Rock Black": {
+    "fr": "Roche Noire",
+    "it": "Roccia nera"
+  },
+  "Rock Toss": {
+    "fr": "Lancer de Rochers",
+    "it": "Lancio di rocce"
+  },
+  "Rock Wall": {
+    "fr": "Mur de Roche",
+    "it": "Muro di roccia"
+  },
+  "Rocket Tackle": {
+    "it": "Azione razzo"
+  },
+  "Rotating Claws": {
+    "it": "Artigli rotanti"
+  },
+  "Round ‘n' Round": {
+    "fr": "Tourniquet",
+    "it": "Girotondo"
+  },
+  "Royal Garden": {
+    "fr": "Jardin Royal",
+    "it": "Giardino reale"
+  },
+  "Rushing Flames": {
+    "fr": "Flammes Impétueuses",
+    "it": "Fiamme impetuose"
+  },
+  "Sacred Wing": {
+    "fr": "Aile Sacrée",
+    "it": "Ala sacra"
+  },
+  "Sand Pit": {
+    "it": "Fossa di sabbia"
+  },
+  "Sand Trap": {
+    "fr": "Piège de Sable",
+    "it": "Trappola di sabbia"
+  },
+  "Sandstorm": {
+    "fr": "Tempête de Sable",
+    "it": "Terrempesta"
+  },
+  "Saturation": {
+    "fr": "Saturation",
+    "it": "Saturazione"
+  },
+  "Scatterbomb": {
+    "fr": "Bombe à Fragmentation",
+    "it": "Bomba a frammentazione"
+  },
+  "Scavenge": {
+    "it": "Recupero"
+  },
+  "Scorching Lava": {
+    "fr": "Lave Brûlante",
+    "it": "Lava rovente"
+  },
+  "Scorching Wing": {
+    "it": "Ala rovente"
+  },
+  "Scram": {
+    "fr": "Fuite Précipitée",
+    "it": "Fuga precipitosa"
+  },
+  "Scramble": {
+    "fr": "Bousculade",
+    "it": "Scompiglio"
+  },
+  "Screaming Headbutt": {
+    "fr": "Coup de Tête Hurlant",
+    "it": "Testata urlante"
+  },
+  "Sealing Scream": {
+    "fr": "Cri Scellant",
+    "it": "Urlo sigillante"
+  },
+  "Serve Trash": {
+    "fr": "Service de Défausse",
+    "it": "Servizio di scarti"
+  },
+  "Shadow Attack": {
+    "fr": "Attaque de l’Ombre",
+    "it": "Attacco ombra"
+  },
+  "Shadow Drain": {
+    "it": "Assorbimento d’ombra"
+  },
+  "Shadow Hand": {
+    "fr": "Main de l’Ombre",
+    "it": "Mano d’ombra"
+  },
+  "Shadow Images": {
+    "fr": "Images d’Ombre",
+    "it": "Immagini d’ombra"
+  },
+  "Shadow Skip": {
+    "fr": "Bond dans l’Ombre",
+    "it": "Salto nell’ombra"
+  },
+  "Shake": {
+    "fr": "Secousse",
+    "it": "Scossa"
+  },
+  "Shake and Gather": {
+    "fr": "Secousse et Collecte",
+    "it": "Scuoti e raccogli"
+  },
+  "Shapeshift": {
+    "fr": "Métamorphose",
+    "it": "Mutamento di forma"
+  },
+  "Sharp Beak": {
+    "it": "Beccaffilato"
+  },
+  "Sharp Leaf": {
+    "it": "Foglia affilata"
+  },
+  "Sharp Sickle": {
+    "it": "Falce affilata"
+  },
+  "Sharp Teeth": {
+    "fr": "Dents Acérées",
+    "it": "Denti affilati"
+  },
+  "Sharpshooter": {
+    "fr": "Tireur d’élite",
+    "it": "Tiratore scelto"
+  },
+  "Shell Rupture": {
+    "fr": "Bris de Carapace",
+    "it": "Rottura del guscio"
+  },
+  "Shield Star": {
+    "fr": "Bouclier Star",
+    "it": "Astroscudo"
+  },
+  "Shining Current": {
+    "fr": "Courant Lumineux",
+    "it": "Corrente luminosa"
+  },
+  "Shining Fang": {
+    "fr": "Croc Brillant",
+    "it": "Zanna lucente"
+  },
+  "Shining Horn": {
+    "it": "Corno lucente"
+  },
+  "Shock Blast": {
+    "fr": "Décharge Explosive",
+    "it": "Scoppio elettrico"
+  },
+  "Silver Wind": {
+    "it": "Ventargenteo"
+  },
+  "Sky Judgement": {
+    "fr": "Jugement Céleste",
+    "it": "Giudizio celeste"
+  },
+  "Sky Spear": {
+    "fr": "Lance Céleste",
+    "it": "Lancia celeste"
+  },
+  "Sleep Bubble": {
+    "fr": "Bulle Soporifique",
+    "it": "Bolla soporifera"
+  },
+  "Sleep Seed": {
+    "it": "Seme soporifero"
+  },
+  "Sleight of Hand": {
+    "fr": "Tour de Passe-Passe",
+    "it": "Gioco di prestigio"
+  },
+  "Slicing Wind": {
+    "fr": "Vent Tranchant",
+    "it": "Vento tagliente"
+  },
+  "Slippery Skin": {
+    "fr": "Peau Glissante",
+    "it": "Pelle scivolosa"
+  },
+  "Sludge Grip": {
+    "fr": "Emprise de Boue",
+    "it": "Presa di fango"
+  },
+  "Smack ‘n' Slack": {
+    "fr": "Frappe et Repos",
+    "it": "Colpisci e riposa"
+  },
+  "Smelly Gas": {
+    "fr": "Gaz Nauséabond",
+    "it": "Gas maleodorante"
+  },
+  "Snap Tail": {
+    "it": "Colpo di coda"
+  },
+  "Snapping Pincers": {
+    "fr": "Pinces Claquantes",
+    "it": "Chele a scatto"
+  },
+  "Snatch and Run": {
+    "fr": "Vol à la Tire",
+    "it": "Ruba e fuggi"
+  },
+  "Sniff Out": {
+    "it": "Fiuto"
+  },
+  "Snow Gift": {
+    "fr": "Cadeau de Neige",
+    "it": "Dono di neve"
+  },
+  "Soak Up": {
+    "fr": "Absorption",
+    "it": "Assorbimento"
+  },
+  "Sonic Distortion": {
+    "fr": "Distorsion Sonique",
+    "it": "Distorsione sonica"
+  },
+  "Sonic Scream": {
+    "fr": "Cri Sonique",
+    "it": "Urlo sonico"
+  },
+  "Sound Waves": {
+    "fr": "Ondes Sonores",
+    "it": "Onde sonore"
+  },
+  "Sparkle Motion": {
+    "fr": "Mouvement Étincelant",
+    "it": "Movimento scintillante"
+  },
+  "Spearhead": {
+    "it": "Avanguardia"
+  },
+  "Spectacular Save": {
+    "fr": "Sauvetage Spectaculaire",
+    "it": "Salvataggio spettacolare"
+  },
+  "Spin Ball": {
+    "fr": "Balle Tournoyante",
+    "it": "Palla rotante"
+  },
+  "Spin Tackle": {
+    "fr": "Charge Tournoyante",
+    "it": "Azione rotante"
+  },
+  "Spinning Blow": {
+    "fr": "Coup Tournoyant",
+    "it": "Colpo rotante"
+  },
+  "Spinning Head": {
+    "fr": "Tête Tournoyante",
+    "it": "Testa rotante"
+  },
+  "Spiny": {
+    "fr": "Épineux",
+    "it": "Spinoso"
+  },
+  "Spiral Dive": {
+    "fr": "Piqué en Spirale",
+    "it": "Picchiata a spirale"
+  },
+  "Splash About": {
+    "it": "Sguazzare"
+  },
+  "Spontaneous Explosion": {
+    "fr": "Explosion Spontanée",
+    "it": "Esplosione spontanea"
+  },
+  "Spook": {
+    "fr": "Frayeur",
+    "it": "Spavento"
+  },
+  "Sporadic Sponging": {
+    "fr": "Absorption Sporadique",
+    "it": "Assorbimento sporadico"
+  },
+  "Spread Poison": {
+    "fr": "Diffusion de Poison",
+    "it": "Spargiveleno"
+  },
+  "Sprial Drain": {
+    "fr": "Drain en Spirale",
+    "it": "Assorbimento a spirale"
+  },
+  "Spring Back": {
+    "it": "Rimbalzo"
+  },
+  "Squeeze": {
+    "it": "Strizzata"
+  },
+  "Squirt": {
+    "fr": "Jet",
+    "it": "Spruzzo"
+  },
+  "Star Abyss": {
+    "fr": "Abîme Star",
+    "it": "Astroabisso"
+  },
+  "Star Back": {
+    "fr": "Retour Star",
+    "it": "Astroritorno"
+  },
+  "Star Barrier": {
+    "fr": "Barrière Star",
+    "it": "Astrobarriera"
+  },
+  "Star Bloom": {
+    "fr": "Floraison Star",
+    "it": "Astrofioritura"
+  },
+  "Star Guardian": {
+    "fr": "Gardien Star",
+    "it": "Astroguardiano"
+  },
+  "Star Perfume": {
+    "fr": "Parfum Star",
+    "it": "Astroprofumo"
+  },
+  "Star Portal": {
+    "fr": "Portail Star",
+    "it": "Astroportale"
+  },
+  "Star of Fortune": {
+    "fr": "Étoile de la Chance",
+    "it": "Stella della fortuna"
+  },
+  "Steam Blast": {
+    "fr": "Explosion de Vapeur",
+    "it": "Scoppio di vapore"
+  },
+  "Stone Throw": {
+    "fr": "Jet-Pierres",
+    "it": "Sassata"
+  },
+  "Stored Power": {
+    "it": "Veicolaforza"
+  },
+  "Strange Barrier": {
+    "fr": "Barrière Étrange",
+    "it": "Strana barriera"
+  },
+  "Strange Scent": {
+    "fr": "Parfum Étrange",
+    "it": "Strano profumo"
+  },
+  "Strange Spiral": {
+    "fr": "Spirale Étrange",
+    "it": "Strana spirale"
+  },
+  "Streaming Mantle": {
+    "fr": "Manteau Ruisselant",
+    "it": "Manto fluente"
+  },
+  "Strength in Numbers": {
+    "fr": "L’Union fait la Force",
+    "it": "L’unione fa la forza"
+  },
+  "Stretch Vine": {
+    "it": "Liana estensibile"
+  },
+  "Strikes Back": {
+    "fr": "Riposte",
+    "it": "Contrattacco"
+  },
+  "Striking Kick": {
+    "fr": "Coup de Pied Percutant",
+    "it": "Calcio incisivo"
+  },
+  "Strumming Thunder": {
+    "fr": "Tonnerre Vibrant",
+    "it": "Tuono vibrante"
+  },
+  "Sudden Growth": {
+    "fr": "Croissance Soudaine",
+    "it": "Crescita improvvisa"
+  },
+  "Sudden Swipe": {
+    "fr": "Griffe Soudaine",
+    "it": "Graffio improvviso"
+  },
+  "Suggestion": {
+    "fr": "Suggestion",
+    "it": "Suggestione"
+  },
+  "Summon Storm": {
+    "fr": "Appel de la Tempête",
+    "it": "Evocatempesta"
+  },
+  "Summoning Star": {
+    "fr": "Invocation Star",
+    "it": "Astroevocazione"
+  },
+  "Sun-Drenched Tackle": {
+    "fr": "Charge Ensoleillée",
+    "it": "Azione assolata"
+  },
+  "Super Hypno Wave": {
+    "it": "Superonda ipnotica"
+  },
+  "Super Regeneration": {
+    "it": "Superrigenerazione"
+  },
+  "Super Removal": {
+    "fr": "Super Retrait",
+    "it": "Superrimozione"
+  },
+  "Surprise Slash": {
+    "fr": "Tranche Surprise",
+    "it": "Lacerazione a sorpresa"
+  },
+  "Synchronicity": {
+    "fr": "Synchronicité",
+    "it": "Sincronicità"
+  },
+  "Tag Play —": {
+    "fr": "Jeu en Équipe —",
+    "it": "Gioco di squadra —"
+  },
+  "Tail Code": {
+    "it": "Codice coda"
+  },
+  "Tail Crush": {
+    "fr": "Écrasement Caudal",
+    "it": "Codaschianto"
+  },
+  "Tail Fan": {
+    "fr": "Queue en Éventail",
+    "it": "Coda a ventaglio"
+  },
+  "Tail Punch": {
+    "fr": "Poing Caudal",
+    "it": "Pugno di coda"
+  },
+  "Tail Shake": {
+    "it": "Scodinzolata"
+  },
+  "Tail Strike": {
+    "fr": "Coup de Queue",
+    "it": "Colpo di coda"
+  },
+  "Tail Wrap": {
+    "fr": "Enroulement Caudal",
+    "it": "Avvolgicoda"
+  },
+  "Teary Eyes": {
+    "it": "Occhi lacrimosi"
+  },
+  "Teleport Blast": {
+    "it": "Esplosione teletrasporto"
+  },
+  "Tempt": {
+    "fr": "Tentation",
+    "it": "Tentazione"
+  },
+  "Tempting Eyes": {
+    "fr": "Regard Envoûtant",
+    "it": "Occhi ammalianti"
+  },
+  "Tenacious Defense": {
+    "fr": "Défense Tenace",
+    "it": "Difesa tenace"
+  },
+  "Tentacle Grip": {
+    "fr": "Prise Tentaculaire",
+    "it": "Presa tentacolare"
+  },
+  "Texture Magic": {
+    "fr": "Magie de la Texture",
+    "it": "Magia della trama"
+  },
+  "The Third Eye": {
+    "fr": "Troisième Œil",
+    "it": "Terzo occhio"
+  },
+  "Thick Shell": {
+    "fr": "Carapace Épaisse",
+    "it": "Guscio spesso"
+  },
+  "Thick Skin": {
+    "fr": "Peau Épaisse",
+    "it": "Pelle spessa"
+  },
+  "Thrash Tackle": {
+    "fr": "Charge Furieuse",
+    "it": "Azione furiosa"
+  },
+  "Thunder Flare": {
+    "fr": "Flamme Tonitruante",
+    "it": "Fiammata tonante"
+  },
+  "Thunder Slash": {
+    "fr": "Tranche Tonnerre",
+    "it": "Taglio tonante"
+  },
+  "Thundertackle": {
+    "fr": "Charge Tonnerre",
+    "it": "Azione tonante"
+  },
+  "Time Skip": {
+    "fr": "Saut Temporel",
+    "it": "Salto temporale"
+  },
+  "Time Wager": {
+    "fr": "Pari Temporel",
+    "it": "Scommessa temporale"
+  },
+  "Tiptoe Step": {
+    "fr": "Sur la Pointe des Pieds",
+    "it": "Passo in punta di piedi"
+  },
+  "Tongue Spring": {
+    "fr": "Langue à Ressort",
+    "it": "Lingua a molla"
+  },
+  "Tongue Stretch": {
+    "fr": "Langue Extensible",
+    "it": "Lingua estensibile"
+  },
+  "Top Accelerator": {
+    "fr": "Accélérateur Maximal",
+    "it": "Acceleratore massimo"
+  },
+  "Top Chop": {
+    "fr": "Tranche Verticale",
+    "it": "Colpo dall’alto"
+  },
+  "Toxic Gas": {
+    "fr": "Gaz Toxique",
+    "it": "Gas tossico"
+  },
+  "Tremor": {
+    "fr": "Secousse",
+    "it": "Tremore"
+  },
+  "Triple Cannon": {
+    "fr": "Triple Canon",
+    "it": "Triplo cannone"
+  },
+  "Tsunami": {
+    "it": "Tsunami"
+  },
+  "Tumble Down": {
+    "fr": "Dégringolade",
+    "it": "Ruzzolone"
+  },
+  "Twineedle": {
+    "fr": "Double-Dard",
+    "it": "Doppio Ago"
+  },
+  "Two Bump Bolt": {
+    "fr": "Double Décharge",
+    "it": "Doppia scarica"
+  },
+  "Unearth": {
+    "fr": "Exhumation",
+    "it": "Dissotterramento"
+  },
+  "Unwind": {
+    "fr": "Détente",
+    "it": "Relax"
+  },
+  "Vase Body": {
+    "fr": "Corps de Vase",
+    "it": "Corpo a vaso"
+  },
+  "Venom Spray": {
+    "fr": "Jet de Venin",
+    "it": "Spruzzo velenoso"
+  },
+  "Vile Smell": {
+    "fr": "Odeur Infecte",
+    "it": "Fetore"
+  },
+  "Warm Up": {
+    "fr": "Échauffement",
+    "it": "Riscaldamento"
+  },
+  "Warp Hole": {
+    "fr": "Faille Dimensionnelle",
+    "it": "Varco dimensionale"
+  },
+  "Water Ball": {
+    "fr": "Boule d’Eau",
+    "it": "Idrosfera"
+  },
+  "Water Cannon": {
+    "fr": "Canon à Eau",
+    "it": "Cannone ad acqua"
+  },
+  "Water Immunity": {
+    "fr": "Immunité à l’Eau",
+    "it": "Immunità all’acqua"
+  },
+  "Water Plant": {
+    "fr": "Plante Aquatique",
+    "it": "Pianta acquatica"
+  },
+  "Water Punch": {
+    "it": "Idropugno"
+  },
+  "Water Ring": {
+    "fr": "Anneau d’Eau",
+    "it": "Anello d’acqua"
+  },
+  "Water Spray": {
+    "fr": "Jet d’Eau",
+    "it": "Spruzzo d’acqua"
+  },
+  "Water of Evolution": {
+    "fr": "Eau d’Évolution",
+    "it": "Acqua evolutiva"
+  },
+  "Waterfall Blind": {
+    "fr": "Cascade Aveuglante",
+    "it": "Cascata accecante"
+  },
+  "White Flames": {
+    "fr": "Flammes Blanches",
+    "it": "Fiamme bianche"
+  },
+  "Wide Laser": {
+    "it": "Laser esteso"
+  },
+  "Wild Guard": {
+    "fr": "Garde Sauvage",
+    "it": "Guardia selvaggia"
+  },
+  "Willpower": {
+    "fr": "Force Mentale",
+    "it": "Forza di volontà"
+  },
+  "[Perform]": {
+    "fr": "[Spectacle]",
+    "it": "[Esibizione]"
+  },
+  "– Boost": {
+    "fr": "– Renfort",
+    "it": "– Potenziamento"
+  }
+}

@@ -1,0 +1,51 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {readFileSync} from 'node:fs';
+import {runInNewContext} from 'node:vm';
+import {parseHTML} from 'linkedom';
+import {appSource} from './app-source.mjs';
+import '../public/onepiece-game.js';
+
+const core=readFileSync(new URL('../public/catalog-core.js',import.meta.url),'utf8');
+test('Filtri di gioco inclusivi, doppio attributo, zero, Leader e blocco della stampa',()=>{
+ const game={rules:{
+  a:{type:'CHARACTER',cost:'0',power:'5 000',attribute:'Slash/Strike',counter:'+1000',block:'1'},
+  b:{type:'LEADER',cost:'4',power:5000},c:{type:'EVENT',cost:'2'}
+ },prints:{promo:'X'}};
+ const {matchesPlayFilters:matches,hasCatalogFilters:active}=runInNewContext(core+'\n;({matchesPlayFilters,hasCatalogFilters})',{ATLAS_GAME:game});
+ const card={code:'a',id:'promo'};
+ assert.ok(matches(card,{costs:['0','5'],powerMin:'5000',powerMax:'5000',attributes:['Strike'],counters:['1000'],blocks:['X']}));
+ assert.ok(matches(card,{attributes:['Wisdom','Slash']}));
+ assert.ok(!matches(card,{costs:['1','2']}));
+ assert.ok(!matches(card,{blocks:['1']}));
+ assert.ok(!matches({code:'b'},{costs:['0','5']}));
+ assert.ok(!matches({code:'c'},{powerMax:'0'}));
+ assert.ok(matches({code:'c'},{counters:['none']}));
+ assert.ok(active({game:'onepiece',powerMax:'0'}));
+});
+test('Salva si attiva solo se cambia almeno una spunta, anche togliendo l’ultima',()=>{
+ const {document}=parseHTML('<form id="favorite-form"><div id="favorite-list-choices"><input value="a"><input value="b"></div><button type="submit"></button></form>');
+ const previous=['collection'];
+ const sync=runInNewContext(appSource.slice(appSource.indexOf('function syncFavoriteSave()'),appSource.indexOf('function renderFavoriteChoices('))+'\nsyncFavoriteSave',{pendingFavoriteId:'card',memberLists:()=>previous,$:s=>document.querySelector(s),$$:s=>[...document.querySelectorAll(s)]});
+ const button=document.querySelector('button'),inputs=document.querySelectorAll('input');
+ inputs.forEach(input=>input.checked=false);
+ sync();assert.ok(button.disabled);
+ inputs[0].checked=true;sync();assert.ok(!button.disabled);
+ previous.push('a');sync();assert.ok(button.disabled);
+ inputs[0].checked=false;sync();assert.ok(!button.disabled);
+});
+test('Le parentesi degli attributi Bandai non vengono interpretate come tag HTML',()=>{
+ assert.match(ATLAS_GAME.rules['ST32-001'].text,/＜Slash＞/);
+ assert.match(ATLAS_GAME.rules['ST32-001'].fr[0],/＜Tranche＞/);
+});
+
+test('One Piece conserve les effets et déclenchements français',()=>{
+ for(const card of [...Object.values(ATLAS_GAME.rules),...Object.values(ATLAS_GAME.byCard)]){
+  for(const [i,key] of ['text','trigger'].entries()){
+   if(card[key] && card[key]!=='-')assert.ok(card.fr?.[i]?.trim() && card.fr[i]!=='~',card[key]);
+  }
+ }
+ const x=ATLAS_GAME.rules['OP11-020'];
+ assert.match(x.text,/\[Main\].*2000/);
+ assert.match(x.trigger,/4000/);
+});

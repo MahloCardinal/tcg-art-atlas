@@ -303,22 +303,31 @@ function returnToTop() {
 }
 bindBackToTop(backTop, {activate:returnToTop, position:positionBackTop, stopMomentum:()=>window.scrollTo({top:window.scrollY,behavior:'instant'})});
 window.addEventListener('resize', () => syncBackToTop());
-const languageName = code => ({ en: 'Inglese', ja: 'Giapponese', it: 'Italiano', de: 'Tedesco', fr: 'Francese', es: 'Spagnolo', pt: 'Portoghese', ko: 'Coreano', pl: 'Polacco', nl: 'Olandese', 'zh-hant': 'Cinese tradizionale', und: 'N.D.' }[code] || code.toUpperCase());
+const languageName = code => ({ en: 'Inglese', ja: 'Giapponese', it: 'Italiano', de: 'Tedesco', fr: 'Francese', es: 'Spagnolo', pt: 'Portoghese', ko: 'Coreano', pl: 'Polacco', nl: 'Olandese', 'zh-hant': 'Cinese tradizionale' }[code] || code.toUpperCase());
 const gameName = value => value === 'pokemon' ? 'Pokémon' : 'One Piece';
 const dateLabel = date => printedDateLabel(date);
 const shortDateLabel = (date, year = 'numeric') => printedDateLabel(date,true,year);
 async function renderCardmarketPrice(panel, references, language) {
   if (!panel) return;
+  const token=panel.priceRequest=Symbol();
   try {
     const data=await pricesWithHistory(references[0]?.game || 'onepiece');
-    if (!panel.isConnected) return;
+    if (!panel.isConnected||panel.priceRequest!==token) return;
     panel.innerHTML = references.map(reference => {
       const quote = cardmarketQuote(data, reference, reference.productId, language);
       const description = {trend:'Trend ufficiale aggregato del prodotto',low:'Prezzo minimo del prodotto (Trend non disponibile)',avg1:'Media di vendita di 1 giorno (Trend e minimo non disponibili)',avg7:'Media di vendita di 7 giorni (Trend e minimo non disponibili)',avg30:'Media di vendita di 30 giorni (Trend e minimo non disponibili)',avg:'Media di vendita generale (Trend e minimo non disponibili)'}[quote.metric] || (quote.matched ? 'Trend, minimo e medie non disponibili' : 'Cerca su CardMarket: stampa non ancora associata');
-      return `<span class="price-reference"><span>${esc(quote.price)}</span><a href="${esc(quote.url)}" target="_blank" rel="noopener noreferrer" aria-label="${quote.matched ? 'Apri' : 'Cerca'} su CardMarket: ${esc(quote.sourceName || reference.product?.name || reference.productId)} — ${esc(languageName(language))}" title="${esc(description)}${quote.sourceName ? '; '+esc(quote.sourceName) : ''}; listino del ${esc(shortDateLabel(quote.date))}; offerte filtrate per lingua, spedizione esclusa">${icon('external')}</a></span>${trendChart(data,quote.idProduct,quote.trend)}`;
+      const metric={trend:'Trend',low:'Low',avg1:'Avg 1',avg7:'Avg 7',avg30:'Avg 30',avg:'Avg'}[quote.metric]||'Trend';
+      const plot=panel.closest?.('.market-wrap')?.querySelector('.history-plot');
+      if(plot){Object.assign(plot,{guide:data,quote,cmReady:true});trendChart(plot)}
+      const shown=quote.price==='N.D.'?'—':quote.price;
+      const product=quote.sourceName || reference.product?.name || reference.productId;
+      return `<a class="price-reference" href="${esc(quote.url)}" target="_blank" rel="noopener noreferrer" aria-label="Cardmarket · ${esc(product)} · ${esc(languageName(language))} · ${esc(shown)}" title="${esc(description)} · ${esc(product)}"><span>${esc(shown)}</span> ↗</a><small>${metric} · ${quote.date?esc(shortDateLabel(quote.date)):'—'}</small>`;
     }).join('');
   } catch {
-    if (panel.isConnected) panel.innerHTML = references.map(reference=>{ const quote=cardmarketQuote(null,reference,reference.productId,language); return `<span class="price-reference"><span>N.D.</span><a href="${esc(quote.url)}" target="_blank" rel="noopener noreferrer" aria-label="Cerca su CardMarket" title="Listino non disponibile">${icon('external')}</a></span>`; }).join('');
+    if(panel.priceRequest!==token)return;
+    const plot=panel.closest?.('.market-wrap')?.querySelector('.history-plot');
+    if(plot){plot.cmReady=true;trendChart(plot)}
+    if (panel.isConnected) panel.innerHTML = references.map(reference=>{ const quote=cardmarketQuote(null,reference,reference.productId,language); return `<a class="price-reference" href="${esc(quote.url)}" target="_blank" rel="noopener noreferrer" title="Cerca su CardMarket"><span>—</span> ↗</a><small>Trend · —</small>`; }).join('');
   }
 }
 
@@ -350,8 +359,13 @@ function populateFilters() {
   const cards = catalog.cards.filter(card => card.game === state.game);
   const rarities = orderedRarities(cards.flatMap(cardRarities), state.game);
   const traits = orderedTraits(cards.flatMap(cardTraits),state.game);
+  $('#game-filters').hidden=state.game!=='onepiece';
   const checkbox = (key, value, label) => `<label class="check-option"${key === 'traits' && value !== 'all' ? ` data-trait="${esc(value)}" style="--trait-color:${traitColors[value] || traitColors.Unknown}"` : ''}><input type="checkbox" data-filter="${key}" value="${esc(value)}"/><span>${esc(label)}</span></label>`;
   for (const [id, key, options] of [
+    ['attributes-filter','attributes',[['Strike','Colpo'],['Slash','Taglio'],['Ranged','Distanza'],['Special','Speciale'],['Wisdom','Saggezza']]],
+    ['counters-filter','counters',[['none','Senza counter'],['1000','+1000'],['2000','+2000']]],
+    ['costs-filter','costs',Array.from({length:11},(_,n)=>[String(n),String(n)])],
+    ['blocks-filter','blocks',['1','2','3','4','5','X'].map(n=>[n,n]).concat([['none','Senza blocco']])],
     ['set-filter', 'sets', sets.map(set => [`${set.game}:${set.id}`, setFilterLabel(set, setLabels)])],
     ['category-filter', 'categories', Object.entries(categoryNames).filter(([value]) => cards.some(card => card.category === value))],
     ['rarity-filter', 'rarities', rarities.map(value => [value, state.game === 'onepiece' && onepieceRarityNames[value] ? `${onepieceRarityNames[value]} (${value})` : value])],
@@ -381,16 +395,23 @@ function currentSortKey() {
   return collectionRoute() ? 'ownedSort' : state.view === 'favorites' ? 'favoriteSort' : 'sort';
 }
 function syncFilters() {
-  for (const [id, key] of [['set-filter', 'sets'], ['category-filter', 'categories'], ['rarity-filter', 'rarities'], ['type-filter', 'traits']]) {
+  const extra=document.getElementById('game-filters');
+  if(extra)for(const input of extra.querySelectorAll('[data-range]')){
+    const value=state[input.dataset.range]??'';
+    if(input.value!==value)input.value=value;
+  }
+  for (const [id, key] of [...(extra?['attributes','counters','blocks','costs'].map(key=>[key+'-filter',key]):[]),['set-filter', 'sets'], ['category-filter', 'categories'], ['rarity-filter', 'rarities'], ['type-filter', 'traits']]) {
     const root = document.getElementById(id);
     const selected = key==='sets' ? state.sets.map(catalogParentKey) : state[key];
     $$('input', root).forEach(input => { input.checked = input.value === 'all' ? !selected.length : selected.includes(input.value); });
     const count = state[key].length;
-    const masculine = key === 'traits' || key === 'categories';
+    const masculine = !['sets','rarities'].includes(key);
     const suffix = masculine ? count === 1 ? 'o' : 'i' : count === 1 ? 'a' : 'e';
-    const nouns = {sets:['espansione','espansioni'],categories:['tipo','tipi'],rarities:['rarità','rarità'],traits:state.game==='pokemon'?['tipo','tipi']:['colore','colori']};
+    const nouns = {costs:['costo','costi'],attributes:['attributo','attributi'],blocks:['blocco','blocchi'],counters:['counter','counter'],sets:['espansione','espansioni'],categories:['tipo','tipi'],rarities:['rarità','rarità'],traits:state.game==='pokemon'?['tipo','tipi']:['colore','colori']};
     const selectedLabel = count === 1 ? $$('input',root).find(input => input.value === selected[0])?.closest('label')?.querySelector('span')?.textContent : null;
-    $('.filter-value', root).textContent = selectedLabel || (count ? `${count} ${nouns[key][count===1?0:1]} selezionat${suffix}` : filterDefaultLabel(key,state.game));
+    const display=selectedLabel && key==='costs'?'Costo '+selectedLabel:selectedLabel && selected[0]!=='none' && key==='blocks'?'Blocco '+selectedLabel:
+      selectedLabel && selected[0]!=='none' && key==='counters'?'Counter '+selectedLabel:selectedLabel;
+    $('.filter-value', root).textContent = display || (count ? `${count} ${nouns[key][count===1?0:1]} selezionat${suffix}` : filterDefaultLabel(key,state.game));
     root.classList.toggle('has-selection', count > 0);
   }
 }
@@ -970,6 +991,25 @@ function render(loading = false) {
   syncSortOptions();
   renderCardResults();
 }
+const searchScripts=new Map();
+function loadSearchScript(file) {
+  if(!searchScripts.has(file))searchScripts.set(file,new Promise((resolve,reject)=>{
+    const script=document.createElement('script');
+    script.src=new URL(file+'.js',assetBase).href;
+    script.onload=resolve;
+    script.onerror=()=>{searchScripts.delete(file);reject(new Error(file));};
+    document.head.append(script);
+  }));
+  return searchScripts.get(file);
+}
+async function prepareSearch(cards) {
+  const games=new Set(cards.map(c=>c?.game));
+  if(games.has('onepiece')&&!globalThis.ATLAS_GAME)await loadSearchScript('onepiece-game');
+  if(!games.has('pokemon'))return;
+  if(!globalThis.PK_INDEX)await loadSearchScript('pokemon-game');
+  const parts=new Set(cards.map(c=>globalThis.PK_INDEX[c?.id]?.[0]).filter(n=>n!=null&&!globalThis.PK_RULES?.[n]));
+  await Promise.all([...parts].map(n=>loadSearchScript('pokemon-game-'+n)));
+}
 function renderCardResults() {
   const request = renderCardResults.version = (renderCardResults.version || 0) + 1;
   if(typeof catalogLoader!=='undefined'&&state.view==='catalog'&&!catalogLoader.ready(state.game,{sets:state.sets})){
@@ -984,6 +1024,8 @@ function renderCardResults() {
   stopGalleryImages();
   const expansionNames = catalog.expansionNames;
   const filters = favorites ? {game:'all',art:'all',sort:collectionRoute()?state.ownedSort:state.favoriteSort,onlyFavorites:true} : artist ? {game:state.game,art:'all',sort:state.sort,illustrator:state.illustrator,query:state.artistCardQuery,searchExpansions:true,expansionNames} : {...state,expansionNames};
+  const effectLanguage=activeSearchQuery(favorites ? (collectionRoute()?ownedFilters.query:"") : filters.query) ? document.documentElement.lang.split('-')[0] : '';
+  if(effectLanguage)filters.effectLanguage=effectLanguage;
   const commit = cards => {
   if (!cards || request !== renderCardResults.version || state.view !== view) return;
   results = cards;
@@ -1027,9 +1069,13 @@ function renderCardResults() {
     const owned=collectionRoute();
     if ((owned && !ownedView()) || libraryLoading) { commit([]); $('#empty-state').hidden=true; return; }
     const list=activeList();
-    const draw=()=>{
+    const draw=async()=>{
       if (owned) {
-        const cards=filterOwnedCards(list.favorites,cardsById,{...ownedFilters,expansionNames});
+        if(effectLanguage){
+          await prepareSearch(list.favorites.map(id=>cardsById.get(id))).catch(console.warn);
+          if(request!==renderCardResults.version)return;
+        }
+        const cards=filterOwnedCards(list.favorites,cardsById,{...ownedFilters,expansionNames,effectLanguage});
         drawResults(orderedFilterCards(cards,{game:'all',sort:filters.sort}));
       } else {
         const cards=list.favorites.map(id=>cardsById.get(id)).filter(Boolean);
@@ -1051,7 +1097,7 @@ function renderCardResults() {
     }
     return;
   }
-  const fallback = () => { if (request === renderCardResults.version && state.view === view) drawResults(visibleCardResults(filterCards(catalog.cards,filters),filters.art)); };
+  const fallback = async () => { if(effectLanguage||hasPlayFilters(filters))await prepareSearch(catalog.cards.filter(c=>c.game===filters.game)).catch(console.warn); if (request === renderCardResults.version && state.view === view) drawResults(visibleCardResults(filterCards(catalog.cards,filters),filters.art)); };
   if (typeof filterEngine !== 'undefined' && filterEngine) {
     $('#gallery').setAttribute('aria-busy','true');$('#gallery').inert=true;
     filterEngine.search(filters).then(ids=>{if(ids)drawResults(ids.map(id=>cardsById.get(id)).filter(Boolean));}).catch(()=>{filterEngine?.close();filterEngine=null;fallback();});
@@ -1092,12 +1138,17 @@ $('#gallery-more').addEventListener('click',()=>appendCardBatch());
 function renderFilterChips() {
   const items = [];
   if (activeSearchQuery(state.query)) items.push(['query', '', `Ricerca: ${state.query.trim()}`]);
-  for (const [key, values] of [['sets', state.sets], ['categories', state.categories], ['rarities', state.rarities], ['traits', state.traits]]) {
+  for (const [key, values] of [['sets', state.sets], ['categories', state.categories], ['rarities', state.rarities], ['traits', state.traits],['attributes',state.attributes||[]],['costs',state.costs||[]],['blocks',state.blocks||[]],['counters',state.counters||[]]]) {
     for (const value of values) {
       const set = key === 'sets' ? catalog.sets.find(set => `${set.game}:${set.id}` === value) : null;
       const label = key === 'sets' ? set ? setFilterLabel(set, setLabels) : catalog.products.find(p=>p.game+':'+p.id===value)?.name || value : key === 'categories' ? categoryNames[value] || value : key === 'traits' ? traitNames[value] || value : value;
-      items.push([key, value, label]);
+      const option=Array.from(document.getElementById(key+'-filter')?.querySelectorAll('input')||[]).find(x=>x.value===value);
+      const text=option?.nextElementSibling?.textContent||label;
+      items.push([key,value,key==='costs'?'Costo '+value:key==='blocks'&&value!=='none'?'Blocco '+value:key==='counters'&&value!=='none'?'Counter '+text:text]);
     }
+  }
+  if(state.game==='onepiece')for(const [key,label] of Object.entries({powerMin:'Potenza ≥',powerMax:'Potenza ≤'})){
+    if(state[key]!=null&&state[key]!=='')items.push([key,'',label+' '+state[key]]);
   }
   if (state.game === 'onepiece' && state.art !== 'all') items.push(['art', '', state.art === 'standard' ? 'Artwork standard' : 'Artwork alternativi']);
   $('#reset-filters').disabled = !hasCatalogFilters(state);
@@ -1219,8 +1270,14 @@ function syncOwnedButtons(root,changed) {
     button.setAttribute('aria-label',owned?'Rimuovi dalla collezione':'Aggiungi alla collezione');
   }
 }
+function syncFavoriteSave(){
+  const previous=memberLists(pendingFavoriteId);
+  $('#favorite-form button[type=submit]').disabled=!$$('#favorite-list-choices input').some(input=>input.checked!==previous.includes(input.value));
+}
+$('#favorite-list-choices').addEventListener('change',syncFavoriteSave);
 function renderFavoriteChoices(selected = memberLists(pendingFavoriteId)) {
   $('#favorite-list-choices').innerHTML = ordinaryLists().map(list => `<label class="check-option"><input type="checkbox" name="favorite-list-choice" value="${esc(list.id)}" ${selected.includes(list.id) ? 'checked' : ''}/><span>${esc(listDisplayName(list))}</span></label>`).join('');
+  syncFavoriteSave();
 }
 function toggleFavorite(id) {
   if (libraryLoading) return;
@@ -1278,15 +1335,20 @@ function openPurchaseDialog(button) {
   }
   const dialog=$('#purchase-dialog'), select=$('#purchase-list');
   Object.assign(dialog.dataset,{card:id,product:button.dataset.product,language:button.dataset.language,owner:libraryStore.scope.uid});
-  select.innerHTML=personalLists().map(list=>`<option value="${esc(list.id)}">${esc(listDisplayName(list))}</option>`).join('');
-  select.value=target || personalLists()[0].id;
-  $('#purchase-list-field').hidden=!!target;
+  select.innerHTML='<option value="">Scegli una collezione</option>'+personalLists().map(list=>`<option value="${esc(list.id)}">${esc(listDisplayName(list))}</option>`).join('');
+  // A default collection is a suggestion, not a confirmed choice.
+  if(target){
+    const preferred=[...select.options].find(option=>option.value===target);
+    if(preferred)select.options[0].after(preferred);
+  }
+  select.value='';
+  $('#purchase-list-field').hidden=false;
   syncChoiceSelects();
   $('#owned-amount').value='';
   $('#owned-amount').dataset.validPrice='';
   syncPurchaseDialog();
   dialog.showModal();
-  (target ? $('#owned-amount') : choiceSelects.get(select).trigger).focus({preventScroll:true});
+  choiceSelects.get(select).trigger.focus({preventScroll:true});
 }
 const cardDialog = createCardDialog({
   getCatalog: () => ({catalog, cardsById, catalogLoader, results}),
@@ -1409,9 +1471,10 @@ document.addEventListener('click', event => {
   if (libraryLoading && button.matches('[data-favorite],[data-new-list],#rename-list,#clear-list,#delete-list,#confirm-clear-list,#confirm-delete-list')) return;
   if (button.dataset.removeFilter) {
     const key = button.dataset.removeFilter;
-    if (key === 'query') state.query = '';
+    if (['powerMin','powerMax'].includes(key)) state[key]='';
+    else if (key === 'query') state.query = '';
     else if (key === 'art') state.art = 'all';
-    else if (['sets', 'categories', 'rarities', 'traits'].includes(key)) state[key] = state[key].filter(value => value !== button.dataset.filterValue);
+    else if (['sets', 'categories', 'rarities', 'traits','attributes','counters','blocks','costs'].includes(key)) state[key] = state[key].filter(value => value !== button.dataset.filterValue);
     syncFilters(); $('#search').value = state.query; $('#art-filter').value = state.art; renderCardResults(); return;
   }
   if(button.dataset.actions){setCardActionsOpen(clickedActions,!clickedActions.classList.contains('expanded'));return;}
@@ -1504,11 +1567,17 @@ for (const [id, filterKey] of [['art-filter', 'art'], ['sort', 'sort'], ['card-s
     renderCardResults();
   });
 }
+$('#game-filters').addEventListener('input',event=>{
+  const input=event.target;
+  if(!input.dataset.range)return;
+  state[input.dataset.range]=input.value;
+  renderCardResults();
+});
 document.addEventListener('change', event => {
   const input = event.target;
   if (input.dataset.filter) {
     const key = input.dataset.filter;
-    if (!['sets', 'categories', 'rarities', 'traits'].includes(key)) return;
+    if (!['sets', 'categories', 'rarities', 'traits','attributes','counters','blocks','costs'].includes(key)) return;
     state[key] = input.value === 'all' ? [] : input.checked ? [...new Set([...state[key], input.value])] : state[key].filter(value => (key==='sets' ? catalogParentKey(value) : value) !== input.value);
     syncFilters(); renderCardResults();
   }
@@ -1533,8 +1602,11 @@ document.addEventListener('submit', async event => {
   submit.disabled=true;status.textContent='Invio…';
   try {
     const entry=globalThis.TCG_REVIEW_NOTES.createObservation(catalog,payload);
-    if (!globalThis.TCG_ACCOUNT) throw new Error('Accesso non disponibile. Riprova tra poco. Il testo resta disponibile.');
-    await globalThis.TCG_ACCOUNT.submitObservation(entry);
+    if(globalThis.ATLAS_LOCAL?.active)await globalThis.ATLAS_LOCAL.send(entry);
+    else {
+      if (!globalThis.TCG_ACCOUNT) throw new Error('Accesso non disponibile. Riprova tra poco. Il testo resta disponibile.');
+      await globalThis.TCG_ACCOUNT.submitObservation(entry);
+    }
     const unchanged=reviewDrafts.get(key)?.id===draft.id;
     if (unchanged) reviewDrafts.delete(key);
     const currentForm=$('.card-observation-form');
@@ -1579,6 +1651,7 @@ $('#favorite-form').addEventListener('submit', event => {
   if (libraryLoading) return;
   const selected = $$('#favorite-list-choices input:checked').map(input => input.value);
   const previous=memberLists(pendingFavoriteId);
+  if(event.target.querySelector('button[type=submit]')?.disabled)return;
   $('#favorite-dialog').close();
   saveCardMemberships(pendingFavoriteId,previous,[...selected,...personalLists().filter(list=>previous.includes(list.id)).map(list=>list.id)]);
 });
@@ -1753,6 +1826,7 @@ function restoreAccountPreferences(uid,loading) {
 }
 document.addEventListener('tcg:language-change', () => {
   rememberAccountPreferences();
+  if(routeReady && activeSearchQuery(({catalog:state.query,illustrator:state.artistCardQuery,favorites:ownedFilters.query})[state.view]))renderCardResults();
   if (routeReady && state.view === 'favorites') {
     renderFavoriteLists();
     syncChoiceSelects();

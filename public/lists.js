@@ -336,7 +336,7 @@ function loadCollection(storage) {
 
 function filterOwnedCards(ids,cards,filters) {
   const matchesSearch=searchMatcher(filters.query);
-  return ids.map(id=>cards.get(id)).filter(card=>card && (!matchesSearch || matchesSearch(searchableCardText(card,filters.expansionNames))));
+  return ids.map(id=>cards.get(id)).filter(card=>card && (!matchesSearch || matchesSearch(searchableCardText(card,filters.expansionNames,false,filters.effectLanguage))));
 }
 
 function syncPurchaseEditor(input) {

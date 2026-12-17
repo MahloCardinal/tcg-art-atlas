@@ -1,0 +1,3891 @@
+{
+  "ST01-001": [
+    "[Attiva: Principale] [Una volta per turno] Assegna a questo Leader o a 1 tuo Personaggio fino a 1 DON!! a riposo."
+  ],
+  "ST01-002": [
+    "[DON!! x2] [Quando attacca] In questa battaglia l’avversario non può attivare un Personaggio [Bloccante] con potenza 5000 o superiore.",
+    "Gioca questa carta."
+  ],
+  "ST01-004": [
+    "[DON!! x2] Questo Personaggio ottiene [Rapidità].\n(Questa carta può attaccare nel turno in cui viene giocata.)"
+  ],
+  "ST01-005": [
+    "[DON!! x1] [Quando attacca] Fino a 1 dei tuoi Leader o Personaggi diverso da questa carta ottiene +1000 di potenza per questo turno."
+  ],
+  "ST01-006": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)"
+  ],
+  "ST01-007": [
+    "[Attiva: Principale] [Una volta per turno] Assegna fino a 1 DON!! a riposo al tuo Leader o a 1 dei tuoi Personaggi."
+  ],
+  "ST01-011": [
+    "[All’ingresso] Assegna fino a 2 DON!! a riposo al tuo Leader o a 1 dei tuoi Personaggi."
+  ],
+  "ST01-012": [
+    "[Rapidità] (Questa carta può attaccare nel turno in cui viene giocata.)\n[DON!! x2] [Quando attacca] L’avversario non può attivare [Bloccante] in questa battaglia."
+  ],
+  "ST01-013": [
+    "[DON!! x1] Questo Personaggio ottiene +1000 di potenza."
+  ],
+  "ST01-014": [
+    "[Contromossa] Fino a 1 tuo Leader o Personaggio ottiene +3000 di potenza per questa battaglia.",
+    "Fino a un tuo Leader o Personaggio ottiene +1000 di potenza per questo turno."
+  ],
+  "ST01-015": [
+    "[Principale] Metti K.O. fino a 1 Personaggio avversario di potenza 6000 o inferiore.",
+    "Attiva l’effetto [Principale] di questa carta."
+  ],
+  "ST01-016": [
+    null,
+    "Metti K.O. fino a 1 Personaggio avversario con [Bloccante] di costo 3 o inferiore."
+  ],
+  "ST02-003": [
+    "[DON!! x1] Se hai almeno 3 Personaggi, questa carta ottiene +2000 di potenza."
+  ],
+  "ST02-004": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)"
+  ],
+  "ST02-005": [
+    "[All’ingresso] Metti K.O. fino a 1 Personaggio avversario a riposo di costo 3 o inferiore.",
+    "Gioca questa carta."
+  ],
+  "ST02-007": [
+    "[Attiva: Principale] ➀ (Puoi mettere a riposo il numero indicato di DON!! nella tua area dei costi.) Puoi mettere a riposo questo Personaggio: Guarda le prime 5 carte del tuo mazzo. Rivela fino a 1 carta di tipo {Supernovas} e aggiungila alla mano. Metti le altre in fondo al mazzo in qualsiasi ordine."
+  ],
+  "ST02-013": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)\n[DON!! x1] [Fine del tuo turno] Rendi attivo questo Personaggio."
+  ],
+  "ST02-015": [
+    null,
+    "Rendi attivi fino a 2 dei tuoi DON!!"
+  ],
+  "ST02-017": [
+    "[Principale] Metti a riposo fino a 1 Personaggio avversario.",
+    "Gioca dalla mano fino a 1 carta di tipo {Supernovas} di costo 2 o inferiore."
+  ],
+  "ST03-001": [
+    "[Attiva: Principale] [Una volta per turno] DON!! −4 (Puoi rimettere nel mazzo DON!! il numero indicato di DON!! dal tuo campo.): Fai tornare in mano al proprietario fino a 1 Personaggio di costo 5 o inferiore."
+  ],
+  "ST03-003": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)\n[DON!! x1] [Quando blocca] Metti fino a 1 Personaggio di costo 2 o inferiore in fondo al mazzo del proprietario."
+  ],
+  "ST03-005": [
+    "[DON!! x1] [Quando attacca] Pesca 2 carte e scarta 2 carte dalla mano."
+  ],
+  "ST03-008": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)"
+  ],
+  "ST03-009": [
+    "[All’ingresso] Fai tornare in mano al proprietario fino a 1 Personaggio di costo 7 o inferiore."
+  ],
+  "ST03-010": [
+    null,
+    "Gioca questa carta."
+  ],
+  "ST03-013": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)",
+    "Gioca questa carta."
+  ],
+  "ST03-014": [
+    "[All’ingresso] Fai tornare in mano al proprietario fino a 1 Personaggio di costo 3 o inferiore."
+  ],
+  "ST03-015": [
+    "[Principale] Fai tornare in mano al proprietario fino a 1 Personaggio di costo 7 o inferiore.",
+    "Attiva l’effetto [Principale] di questa carta."
+  ],
+  "ST03-016": [
+    "[Contromossa] Fai tornare in mano al proprietario fino a 1 Personaggio di costo 3 o inferiore.",
+    "Attiva l’effetto [Contromossa] di questa carta."
+  ],
+  "ST04-003": [
+    "[All’ingresso] DON!! −5 (Puoi rimettere nel mazzo DON!! il numero indicato di DON!! dal tuo campo.): Metti K.O. fino a 1 Personaggio avversario di costo 6 o inferiore. Questo Personaggio ottiene [Rapidità] per questo turno.\n(Questa carta può attaccare nel turno in cui viene giocata.)"
+  ],
+  "ST04-004": [
+    "[All’ingresso] DON!! −1 (Puoi rimettere nel mazzo DON!! il numero indicato di DON!! dal tuo campo.): Metti K.O. fino a 1 Personaggio avversario di costo 4 o inferiore."
+  ],
+  "ST04-005": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)\n[All’ingresso] DON!! −1 (Puoi rimettere nel mazzo DON!! il numero indicato di DON!! dal tuo campo.): Pesca 2 carte e scarta 1 carta dalla mano."
+  ],
+  "ST04-006": [
+    "[All’ingresso] DON!! −1 (Puoi rimettere nel mazzo DON!! il numero indicato di DON!! dal tuo campo.): Pesca 1 carta."
+  ],
+  "ST04-008": [
+    "[All’ingresso] Puoi scartare 1 carta dalla mano: Aggiungi fino a 1 DON!! dal tuo mazzo DON!! e mettilo in posizione attiva."
+  ],
+  "ST04-010": [
+    "[All’ingresso] DON!! −1 (Puoi rimettere nel mazzo DON!! il numero indicato di DON!! dal tuo campo.): Metti K.O. fino a 1 Personaggio avversario di costo 3 o inferiore.",
+    "Gioca questa carta."
+  ],
+  "ST04-011": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)"
+  ],
+  "ST04-014": [
+    null,
+    "Attiva l’effetto [Principale] di questa carta."
+  ],
+  "ST04-015": [
+    null,
+    "Aggiungi fino a 1 DON!! dal tuo mazzo DON!! e rendilo attivo."
+  ],
+  "ST04-016": [
+    "[Contromossa] DON!! −1 (Puoi rimettere nel mazzo DON!! il numero indicato di DON!! dal tuo campo.): Fino a 1 tuo Leader o Personaggio ottiene +4000 di potenza per questa battaglia."
+  ],
+  "ST04-017": [
+    "[Attiva: Principale] Puoi mettere a riposo questo Luogo: Se il tuo Leader è di tipo {Animal Kingdom Pirates}, aggiungi fino a 1 DON!! dal tuo mazzo DON!! e mettilo a riposo."
+  ],
+  "ST05-002": [
+    "[All’ingresso] Aggiungi fino a 1 DON!! dal tuo mazzo DON!! e mettilo a riposo."
+  ],
+  "ST05-003": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)"
+  ],
+  "ST05-004": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)\n[Quando blocca] DON!! −1 (Puoi rimettere nel mazzo DON!! il numero indicato di DON!! dal tuo campo.): Metti a riposo fino a 1 Personaggio avversario di costo 5 o inferiore."
+  ],
+  "ST05-006": [
+    "[Quando attacca] DON!! −2 (Puoi rimettere nel mazzo DON!! il numero indicato di DON!! dal tuo campo.): Pesca 2 carte."
+  ],
+  "ST05-009": [
+    null,
+    "Gioca questa carta."
+  ],
+  "ST05-014": [
+    "[All’ingresso] Guarda le prime 5 carte del tuo mazzo. Rivela fino a 1 carta di tipo {FILM} diversa da [Buena Festa] e aggiungila alla mano. Metti le altre in fondo al mazzo in qualsiasi ordine."
+  ],
+  "ST05-016": [
+    "[Principale] DON!! −2 (Puoi rimettere nel mazzo DON!! il numero indicato di DON!! dal tuo campo.): Metti K.O. fino a 1 Personaggio avversario di costo 5 o inferiore.",
+    "Aggiungi fino a 1 DON!! dal tuo mazzo DON!! e rendilo attivo."
+  ],
+  "ST05-017": [
+    null,
+    "Aggiungi fino a 1 DON!! dal tuo mazzo DON!! e rendilo attivo."
+  ],
+  "ST06-005": [
+    "[Quando attacca] Riduci di 4 il costo di massimo 1 Personaggio avversario per questo turno."
+  ],
+  "ST06-006": [
+    "[Attiva: Principale] Puoi mettere a riposo questo Personaggio: Riduci di 2 il costo di massimo 1 Personaggio avversario per questo turno."
+  ],
+  "ST06-007": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)"
+  ],
+  "ST06-008": [
+    "[All’ingresso] Riduci di 4 il costo di massimo 1 Personaggio avversario per questo turno."
+  ],
+  "ST06-010": [
+    "[All’ingresso] Riduci di 3 il costo di massimo 1 Personaggio avversario per questo turno."
+  ],
+  "ST06-014": [
+    null,
+    "Metti K.O. fino a 1 Personaggio avversario di costo 4 o inferiore."
+  ],
+  "ST06-015": [
+    null,
+    "L’avversario sceglie 1 carta dalla propria mano e la scarta."
+  ],
+  "ST06-016": [
+    "[Contromossa] Fino a 1 tuo Leader o Personaggio ottiene +2000 di potenza per questa battaglia.",
+    "Pesca 1 carta. Per questo turno nessuno dei tuoi Personaggi può essere messo K.O."
+  ],
+  "ST07-005": [
+    "[DON!! x1] [Quando attacca] Puoi aggiungere alla mano la prima o l’ultima delle tue carte Vita: Puoi mettere la prima carta del tuo mazzo in cima alle tue carte Vita."
+  ],
+  "ST07-007": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)",
+    "Gioca questa carta."
+  ],
+  "ST07-009": [
+    null,
+    "Puoi scartare 1 carta dalla mano: Gioca questa carta."
+  ],
+  "ST07-011": [
+    null,
+    "Gioca questa carta."
+  ],
+  "ST07-013": [
+    null,
+    "Gioca questa carta."
+  ],
+  "ST07-015": [
+    null,
+    "Attiva l’effetto [Principale] di questa carta."
+  ],
+  "ST07-016": [
+    null,
+    "Pesca 1 carta. Puoi guardare la prima carta Vita tua o dell’avversario e rimetterla in cima o in fondo alle stesse carte Vita."
+  ],
+  "ST08-004": [
+    "[Attiva: Principale] Puoi mettere a riposo questo Personaggio: Metti K.O. fino a 1 Personaggio avversario di costo 2 o inferiore."
+  ],
+  "ST08-006": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)\n[All’ingresso] Riduci di 4 il costo di massimo 1 Personaggio avversario per questo turno."
+  ],
+  "ST08-007": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)",
+    "Gioca questa carta."
+  ],
+  "ST08-008": [
+    "[All’ingresso] Riduci di 2 il costo di massimo 1 Personaggio avversario per questo turno."
+  ],
+  "ST08-014": [
+    "[Principale] Puoi aggiungere alla mano la prima delle tue carte Vita: Riduci di 7 il costo di massimo 1 Personaggio avversario per questo turno.",
+    "Riprendi in mano dagli scarti fino a 1 Personaggio nero di costo 2 o inferiore."
+  ],
+  "ST08-015": [
+    "[Principale] Metti K.O. fino a 1 Personaggio avversario di costo 2 o inferiore.",
+    "Pesca una carta."
+  ],
+  "ST09-002": [
+    null,
+    "Metti a riposo fino a 1 Personaggio avversario di costo 2 o inferiore e aggiungi questa carta alla mano."
+  ],
+  "ST09-005": [
+    "[DON!! x1] Questo Personaggio ottiene [Doppio attacco].\n(Questa carta infligge 2 danni.)\n[Al K.O.] Puoi scartare 2 carte dalla mano: Puoi mettere la prima carta del tuo mazzo in cima alle tue carte Vita."
+  ],
+  "ST09-007": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)\n[Quando blocca] Puoi aggiungere alla mano la prima o l’ultima delle tue carte Vita: Questo Personaggio ottiene +4000 di potenza per questa battaglia."
+  ],
+  "ST09-009": [
+    null,
+    "Metti K.O. fino a 1 Personaggio avversario di costo 1 o inferiore e aggiungi questa carta alla mano."
+  ],
+  "ST09-014": [
+    null,
+    "Puoi scartare 2 carte dalla mano: Puoi mettere la prima carta del tuo mazzo in cima alle tue carte Vita."
+  ],
+  "ST09-015": [
+    null,
+    "Pesca una carta."
+  ],
+  "OP01-016": [
+    "[All’ingresso] Guarda le prime 5 carte del tuo mazzo. Rivela fino a 1 carta di tipo {Straw Hat Crew} diversa da [Nami] e aggiungila alla mano. Metti le altre in fondo al mazzo in qualsiasi ordine."
+  ],
+  "OP01-025": [
+    "[Rapidità] (Questa carta può attaccare nel turno in cui viene giocata.)"
+  ],
+  "ST10-003": [
+    "[Durante il tuo turno] Se hai almeno 4 carte Vita, questo Leader perde 1000 di potenza.\n[Quando attacca] DON!! −1 (Puoi rimettere nel mazzo DON!! il numero indicato di DON!! dal tuo campo.): Questo Leader ottiene +2000 di potenza per questo turno."
+  ],
+  "ST10-005": [
+    "[DON!! x1] [Quando attacca] Riduci di 2000 la potenza di massimo 1 Personaggio avversario per questo turno."
+  ],
+  "ST10-009": [
+    "[All’ingresso] ➀ (Puoi mettere a riposo il numero indicato di DON!! nella tua area dei costi.): Aggiungi fino a 1 DON!! dal tuo mazzo DON!! e mettilo in posizione attiva."
+  ],
+  "ST10-016": [
+    "[Principale] Metti K.O. fino a 1 Personaggio avversario di potenza 7000 o inferiore.",
+    "Fino a 1 tuo Leader ottiene +1000 di potenza fino alla fine del tuo prossimo turno."
+  ],
+  "ST10-017": [
+    null,
+    "Aggiungi fino a 1 DON!! dal tuo mazzo DON!! e rendilo attivo."
+  ],
+  "OP02-034": [
+    "[DON!! x1] [Quando attacca] Metti a riposo fino a 1 Personaggio avversario di costo 2 o inferiore."
+  ],
+  "OP02-037": [
+    "[All’ingresso] Gioca dalla mano fino a 1 Personaggio di tipo {FILM} o {Straw Hat Crew} di costo 2 o inferiore."
+  ],
+  "OP02-040": [
+    "[All’ingresso] Gioca dalla mano fino a 1 Personaggio di tipo {FILM} o {Straw Hat Crew} di costo 3 o inferiore."
+  ],
+  "OP02-041": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)\n[All’ingresso] Gioca dalla mano fino a 1 Personaggio di tipo {FILM} o {Straw Hat Crew} di costo 4 o inferiore."
+  ],
+  "OP02-045": [
+    null,
+    "Metti a riposo fino a 1 Leader o Personaggio avversario di costo 5 o inferiore."
+  ],
+  "ST11-005": [
+    "[Principale] Rendi attivo fino a 1 dei tuoi Leader [Uta].",
+    "Fino a un tuo Leader o Personaggio ottiene +1000 di potenza per questo turno."
+  ],
+  "ST12-002": [
+    "[Attiva: Principale] Puoi mettere a riposo questo Personaggio: Metti a riposo fino a 1 Personaggio avversario di costo 4 o inferiore.",
+    "Gioca questa carta."
+  ],
+  "ST12-008": [
+    "[DON!! x1] [Quando attacca] Metti a riposo fino a 1 Personaggio avversario di costo 6 o inferiore."
+  ],
+  "ST12-012": [
+    "[Attiva: Principale] Fai tornare questo Personaggio in mano al proprietario."
+  ],
+  "ST12-014": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)\n[All’ingresso] Guarda le prime 3 carte del tuo mazzo e disponile in cima o in fondo al mazzo in qualsiasi ordine."
+  ],
+  "ST12-016": [
+    null,
+    "Attiva l’effetto [Principale] di questa carta."
+  ],
+  "ST13-013": [
+    "[All’ingresso] Guarda le prime 5 carte del tuo mazzo. Rivela fino a 1 carta di costo 5 o inferiore fra [Sabo], [Portgas.D.Ace] o [Monkey.D.Luffy] e aggiungila alla mano. Metti le altre in fondo al mazzo in qualsiasi ordine."
+  ],
+  "ST13-017": [
+    null,
+    "Puoi aggiungere alla mano la prima o l’ultima delle tue carte Vita: Metti fino a 1 carta dalla mano in cima alle tue carte Vita."
+  ],
+  "ST13-018": [
+    null,
+    "Puoi aggiungere alla mano la prima o l’ultima delle tue carte Vita: Metti fino a 1 carta dalla mano in cima alle tue carte Vita."
+  ],
+  "ST13-019": [
+    "[Principale] Guarda le prime 5 carte del tuo mazzo. Rivela fino a 1 carta di costo 5 o inferiore fra [Sabo], [Portgas.D.Ace] o [Monkey.D.Luffy] e aggiungila alla mano. Metti le altre in fondo al mazzo in qualsiasi ordine.",
+    "Attiva l’effetto [Principale] di questa carta."
+  ],
+  "ST14-014": [
+    null,
+    "Riprendi in mano dagli scarti fino a 1 tuo Personaggio di costo 2 o inferiore."
+  ],
+  "ST14-015": [
+    null,
+    "Se hai un Personaggio di costo 8 o superiore, metti K.O. fino a 1 Personaggio avversario di costo 5 o inferiore."
+  ],
+  "ST14-016": [
+    null,
+    "Metti K.O. fino a 1 Personaggio avversario di costo 3 o inferiore."
+  ],
+  "OP02-001": [
+    "[Fine del tuo turno] Aggiungi alla mano la prima delle tue carte Vita."
+  ],
+  "OP02-023": [
+    null,
+    "Fino a 1 tuo Leader ottiene +1000 di potenza per questo turno."
+  ],
+  "OP03-003": [
+    "[All’ingresso] Guarda le prime 5 carte del tuo mazzo. Rivela fino a 1 carta diversa da [Izo] il cui tipo include “Whitebeard Pirates” e aggiungila alla mano. Metti le altre in fondo al mazzo in qualsiasi ordine."
+  ],
+  "OP03-009": [
+    "[Attiva: Principale] [Una volta per turno] Assegna fino a 1 DON!! a riposo al tuo Leader o a 1 dei tuoi Personaggi."
+  ],
+  "OP03-010": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)"
+  ],
+  "ST15-002": [
+    "[All’ingresso] Assegna fino a 1 DON!! a riposo al tuo Leader o a 1 dei tuoi Personaggi.\n[Attiva: Principale] Puoi mettere a riposo questo Personaggio: Metti K.O. fino a 1 Personaggio avversario di potenza 5000 o inferiore."
+  ],
+  "ST15-004": [
+    "[All’ingresso] Se il tipo del tuo Leader include “Whitebeard Pirates”, riduci di 2000 la potenza di massimo 1 Personaggio avversario per questo turno. Poi aggiungi alla mano la prima carta delle tue Vite."
+  ],
+  "P-057": [
+    null,
+    "Attiva l’effetto [Principale] di questa carta."
+  ],
+  "P-058": [
+    null,
+    "Rendi attivi tutti i tuoi Personaggi di tipo {FILM}."
+  ],
+  "OP01-060": [
+    "[DON!! x2] [Quando attacca] Puoi mettere a riposo 1 DON!! nell’area dei costi: rivela la prima carta del tuo mazzo. Se è un Personaggio di tipo {The Seven Warlords of the Sea} di costo 4 o inferiore, puoi giocarlo a riposo."
+  ],
+  "OP01-073": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)\n[All’ingresso] Guarda le prime 5 carte del tuo mazzo e disponile in cima o in fondo al mazzo in qualsiasi ordine."
+  ],
+  "OP01-086": [
+    "[Contromossa] Fino a 1 tuo Leader o Personaggio ottiene +4000 di potenza per questa battaglia. Poi fai tornare in mano al proprietario fino a 1 Personaggio attivo di costo 3 o inferiore.",
+    "Fai tornare in mano al proprietario fino a 1 Personaggio di costo 4 o inferiore."
+  ],
+  "P-030": [
+    "[Al K.O.] Metti fino a 1 Personaggio di costo 3 o inferiore in fondo al mazzo del proprietario."
+  ],
+  "OP05-060": [
+    "[Attiva: Principale] [Una volta per turno] Puoi aggiungere alla mano la prima delle tue carte Vita: se hai in campo 0 DON!! oppure almeno 3 DON!!, aggiungi fino a 1 DON!! dal tuo mazzo DON!! e rendilo attivo."
+  ],
+  "OP05-067": [
+    "[Quando attacca] Se hai al massimo 3 carte Vita, aggiungi fino a 1 DON!! dal tuo mazzo DON!! e rendilo attivo."
+  ],
+  "OP05-076": [
+    null,
+    "Attiva l’effetto [Principale] di questa carta."
+  ],
+  "OP02-093": [
+    "[DON!! x1] [Attiva: Principale] [Una volta per turno] Riduci di 1 il costo di massimo 1 Personaggio avversario per questo turno. Poi, se c’è un Personaggio di costo 0, questo Leader ottiene +1000 di potenza per questo turno."
+  ],
+  "OP02-098": [
+    "[All’ingresso] Puoi scartare 1 carta dalla mano: Metti K.O. fino a 1 Personaggio avversario di costo 3 o inferiore."
+  ],
+  "OP02-106": [
+    "[All’ingresso] Riduci di 2 il costo di massimo 1 Personaggio avversario per questo turno."
+  ],
+  "OP02-108": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)"
+  ],
+  "OP02-113": [
+    null,
+    "Gioca questa carta."
+  ],
+  "OP02-117": [
+    "[Principale] Riduci di 5 il costo di massimo 1 Personaggio avversario per questo turno.",
+    "Metti K.O. fino a 1 Personaggio avversario di costo 3 o inferiore."
+  ],
+  "OP03-079": [
+    "[DON!! x1] Questo Personaggio non può essere messo K.O. in battaglia."
+  ],
+  "OP03-099": [
+    "[DON!! x1] [Quando attacca] Puoi guardare la prima carta Vita tua o dell’avversario e rimetterla in cima o in fondo alle stesse carte Vita. Poi questo Leader ottiene +1000 di potenza per questa battaglia."
+  ],
+  "OP03-107": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)"
+  ],
+  "OP03-110": [
+    "[Quando attacca] Puoi aggiungere alla mano la prima o l’ultima delle tue carte Vita: Questo Personaggio ottiene +2000 di potenza per questa battaglia.",
+    "Puoi scartare 1 carta dalla mano: Gioca questa carta."
+  ],
+  "OP03-115": [
+    "[All’ingresso] Puoi scartare dalla mano 1 carta con [Innesco]: Metti K.O. fino a 1 Personaggio avversario di costo 1 o inferiore."
+  ],
+  "OP03-118": [
+    "[Contromossa] Fino a 1 tuo Leader o Personaggio ottiene +5000 di potenza per questa battaglia.",
+    "Puoi scartare 2 carte dalla mano: Puoi mettere la prima carta del tuo mazzo in cima alle tue carte Vita."
+  ],
+  "OP03-121": [
+    null,
+    "Metti K.O. fino a 1 Personaggio avversario di costo 5 o inferiore."
+  ],
+  "ST20-002": [
+    null,
+    "Puoi scartare 1 carta dalla mano: Gioca questa carta."
+  ],
+  "ST20-003": [
+    null,
+    "Puoi guardare la prima carta Vita tua o dell’avversario e rimetterla in cima o in fondo alle stesse carte Vita. Poi aggiungi questa carta alla mano."
+  ],
+  "ST20-004": [
+    null,
+    "Metti a riposo fino a 1 Personaggio avversario di costo 3 o inferiore."
+  ],
+  "ST21-002": [
+    "[DON!! x2] [Durante il turno avversario] Questo Personaggio ottiene +2000 di potenza."
+  ],
+  "ST21-004": [
+    "[DON!! x2] [Al K.O.] Pesca 1 carta."
+  ],
+  "ST21-007": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)"
+  ],
+  "ST21-010": [
+    "[DON!! x2] [Quando attacca] Metti K.O. fino a 1 Personaggio avversario di potenza 4000 o inferiore."
+  ],
+  "ST21-012": [
+    "[Quando attacca] Assegna fino a 2 DON!! a riposo al tuo Leader o a 1 dei tuoi Personaggi."
+  ],
+  "ST21-014": [
+    "[Rapidità] (Questa carta può attaccare nel turno in cui viene giocata.)\n[Quando attacca] Assegna fino a 1 DON!! a riposo al tuo Leader o a 1 dei tuoi Personaggi."
+  ],
+  "ST21-016": [
+    null,
+    "Metti K.O. fino a 1 Personaggio avversario di potenza 4000 o inferiore."
+  ],
+  "ST21-017": [
+    null,
+    "Attiva l’effetto [Principale] di questa carta."
+  ],
+  "ST22-009": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)"
+  ],
+  "ST22-016": [
+    null,
+    "Pesca una carta."
+  ],
+  "ST22-017": [
+    null,
+    "Fai tornare in mano al proprietario fino a 1 Personaggio di costo 3 o inferiore."
+  ],
+  "OP09-001": [
+    "[Una volta per turno] Puoi attivare questo effetto quando l’avversario attacca. Riduci di 1000 la potenza di massimo 1 Leader o Personaggio avversario per questo turno."
+  ],
+  "OP09-010": [
+    "[All’ingresso] Gioca dalla mano fino a 1 [Monster].\n[DON!! x1] [Quando attacca] Questo Personaggio ottiene +2000 di potenza per questo turno."
+  ],
+  "OP09-011": [
+    "[Attiva: Principale] Puoi mettere a riposo questo Personaggio: Se il tuo Leader è di tipo {Red-Haired Pirates}, riduci di 2000 la potenza di massimo 1 Personaggio avversario per questo turno."
+  ],
+  "OP09-020": [
+    "[Principale] Guarda le prime 5 carte del tuo mazzo. Rivela fino a 1 carta di tipo {Red-Haired Pirates} diversa da [Come On!! We'll Fight You!!] e aggiungila alla mano. Metti le altre in fondo al mazzo in qualsiasi ordine.",
+    "Pesca una carta."
+  ],
+  "ST23-003": [
+    "[All’ingresso] Puoi scartare 1 carta dalla mano: Se il tuo Leader è di tipo {Red-Haired Pirates}, Metti K.O. fino a 1 Personaggio avversario con potenza base 4000 o inferiore."
+  ],
+  "ST23-005": [
+    "[Attiva: Principale] [Una volta per turno] Assegna fino a 1 DON!! a riposo al tuo Leader o a 1 dei tuoi Personaggi."
+  ],
+  "EB01-015": [
+    "[All’ingresso] Metti a riposo fino a 1 Personaggio avversario di costo 2 o inferiore."
+  ],
+  "OP07-019": [
+    "[Quando l’avversario attacca] [Una volta per turno] Puoi mettere a riposo 1 DON!! nell’area dei costi: metti a riposo fino a 1 Leader o Personaggio avversario."
+  ],
+  "OP07-021": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)\n[Fine del tuo turno] Rendi attivi fino a 1 dei tuoi DON!!"
+  ],
+  "OP07-036": [
+    null,
+    "Metti a riposo fino a 1 Personaggio avversario di costo 4 o inferiore."
+  ],
+  "OP07-037": [
+    "[Principale] Guarda le prime 5 carte del tuo mazzo. Rivela fino a 1 carta di tipo {Supernovas} diversa da [More Pizza!!] e aggiungila alla mano. Metti le altre in fondo al mazzo in qualsiasi ordine.",
+    "Pesca una carta."
+  ],
+  "ST24-002": [
+    "[All’ingresso] Guarda le prime 5 carte del tuo mazzo. Rivela fino a 1 carta di tipo {Supernovas} e aggiungila alla mano. Metti le altre in fondo al mazzo in qualsiasi ordine.\n[Quando l’avversario attacca] Puoi scartare questo Personaggio: Rendi attivi fino a 1 dei tuoi DON!!"
+  ],
+  "ST24-003": [
+    "[Fine del tuo turno] Rendi attivi fino a 1 dei tuoi DON!!"
+  ],
+  "OP09-042": [
+    "[Attiva: Principale] Puoi mettere a riposo 5 dei tuoi DON!! e scartare 1 carta dalla mano: gioca dalla mano fino a 1 Personaggio di tipo {Cross Guild}."
+  ],
+  "OP09-054": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)"
+  ],
+  "OP09-057": [
+    "[Principale] Guarda le prime 4 carte del tuo mazzo. Rivela fino a 1 carta di tipo {Cross Guild} e aggiungila alla mano. Metti le altre in fondo al mazzo in qualsiasi ordine.",
+    "Attiva l’effetto [Principale] di questa carta."
+  ],
+  "OP09-061": [
+    "[DON!! x1] Il costo di tutti i tuoi Personaggi aumenta di 1.\n[Durante il tuo turno] [Una volta per turno] Quando almeno 2 DON!! tornano dal tuo campo nel tuo mazzo DON!!, aggiungi fino a 1 DON!! da quel mazzo e rendilo attivo, poi aggiungine fino a 1 altro e mettilo a riposo."
+  ],
+  "OP09-077": [
+    "[Principale] DON!! −2 (Puoi rimettere nel mazzo DON!! il numero indicato di DON!! dal tuo campo.): Metti K.O. fino a 1 Personaggio avversario di potenza 6000 o inferiore.",
+    "Aggiungi fino a 1 DON!! dal tuo mazzo DON!! e rendilo attivo."
+  ],
+  "ST26-003": [
+    "[All’ingresso] DON!! −2 (Puoi rimettere nel mazzo DON!! il numero indicato di DON!! dal tuo campo.): Aggiungi fino a 1 DON!! dal tuo mazzo DON!! e mettilo in posizione attiva."
+  ],
+  "OP09-081": [
+    "I tuoi effetti [All’ingresso] sono annullati.\n[Attiva: Principale] Puoi scartare 1 carta dalla mano: annulla gli effetti [All’ingresso] dell’avversario fino alla fine del suo prossimo turno."
+  ],
+  "OP09-088": [
+    "[DON!! x1] [Quando attacca] Puoi scartare 2 carte dalla mano: Pesca 2 carte."
+  ],
+  "OP09-090": [
+    "[Attiva: Principale] Puoi mettere a riposo questo Personaggio: Se il tuo Leader è di tipo {Blackbeard Pirates}, Metti K.O. fino a 1 Personaggio avversario di costo 1 o inferiore.\n[Al K.O.] Pesca 1 carta."
+  ],
+  "OP09-091": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)"
+  ],
+  "ST27-003": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)\n[Al K.O.] Gioca a riposo dagli scarti fino a 1 Personaggio di tipo {Blackbeard Pirates} di costo 5 o inferiore."
+  ],
+  "OP06-022": [
+    "[Doppio attacco] (Questa carta infligge 2 danni.)\n[Attiva: Principale] [Una volta per turno] Se l’avversario ha al massimo 3 carte Vita, assegna fino a 2 DON!! a riposo a 1 tuo Personaggio."
+  ],
+  "OP06-100": [
+    "[DON!! x2] [Quando attacca] Puoi scartare 1 carta dalla mano: Metti K.O. fino a 1 Personaggio avversario di costo pari o inferiore al numero di carte Vita dell’avversario.",
+    "Se il tuo avversario ha al massimo 3 carte Vita, gioca questa carta."
+  ],
+  "OP06-103": [
+    null,
+    "Se il tuo avversario ha al massimo 3 carte Vita, gioca questa carta."
+  ],
+  "OP06-104": [
+    null,
+    "Se il tuo avversario ha al massimo 3 carte Vita, gioca questa carta."
+  ],
+  "OP06-109": [
+    null,
+    "Se il tuo avversario ha al massimo 3 carte Vita, gioca questa carta."
+  ],
+  "OP06-110": [
+    "[DON!! x2] Questo Personaggio può attaccare anche i Personaggi attivi dell’avversario.",
+    "Se il tuo avversario ha al massimo 3 carte Vita, gioca questa carta."
+  ],
+  "OP06-112": [
+    null,
+    "Se il tuo avversario ha al massimo 3 carte Vita, gioca questa carta."
+  ],
+  "OP07-116": [
+    null,
+    "Metti a riposo fino a 1 Personaggio avversario di costo 4 o inferiore."
+  ],
+  "ST28-003": [
+    null,
+    "Se il tuo Leader è di tipo {Land of Wano} e l’avversario ha al massimo 3 carte Vita, gioca questa carta."
+  ],
+  "ST29-003": [
+    null,
+    "Metti K.O. fino a 1 Personaggio avversario di costo 3 o inferiore."
+  ],
+  "ST29-004": [
+    "[All’ingresso] Guarda le prime 4 carte del tuo mazzo. Rivela fino a 1 carta di tipo {Straw Hat Crew} e aggiungila alla mano. Metti le altre in fondo al mazzo in qualsiasi ordine.",
+    "Puoi scartare 1 carta dalla mano: Gioca questa carta."
+  ],
+  "ST29-005": [
+    null,
+    "Se il tuo Leader è [Monkey.D.Luffy], gioca questa carta."
+  ],
+  "ST29-007": [
+    "[Al K.O.] Puoi aggiungere alla mano la prima o l’ultima delle tue carte Vita: Metti fino a 1 carta dalla mano in cima alle tue carte Vita.",
+    "Fino a 1 delle tue carte [Monkey.D.Luffy] ottiene +2000 di potenza per questo turno."
+  ],
+  "ST29-008": [
+    null,
+    "Se il tuo Leader è [Monkey.D.Luffy], gioca questa carta."
+  ],
+  "ST29-009": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)",
+    "Se il tuo Leader è [Monkey.D.Luffy], gioca questa carta."
+  ],
+  "ST29-011": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)"
+  ],
+  "ST29-012": [
+    null,
+    "Gioca questa carta."
+  ],
+  "ST29-013": [
+    null,
+    "Metti K.O. fino a 1 Personaggio avversario di costo pari o inferiore alla somma delle tue carte Vita e di quelle avversarie."
+  ],
+  "ST29-015": [
+    null,
+    "Pesca una carta."
+  ],
+  "ST29-017": [
+    null,
+    "Pesca 2 carte e scarta 1 carta dalla mano."
+  ],
+  "ST30-007": [
+    "[All’ingresso] Puoi mettere a riposo 1 dei tuoi DON!!: Questo Personaggio ottiene [Rapidità] per questo turno.\n(Questa carta può attaccare nel turno in cui viene giocata.)\n[Quando attacca] Riduci di 1000 la potenza di massimo 1 Personaggio avversario per questo turno."
+  ],
+  "ST30-015": [
+    null,
+    "Metti K.O. fino a 1 Personaggio avversario di potenza 6000 o inferiore."
+  ],
+  "ST30-017": [
+    null,
+    "Attiva l’effetto [Principale] di questa carta."
+  ],
+  "OP04-016": [
+    "[Contromossa] Puoi scartare 1 carta dalla mano: Fino a 1 tuo Leader o Personaggio ottiene +3000 di potenza per questa battaglia.",
+    "Riduci di 3000 la potenza di massimo 1 Leader o Personaggio avversario per questo turno."
+  ],
+  "OP13-021": [
+    null,
+    "Riduci di 2000 la potenza di massimo 1 Personaggio avversario per questo turno."
+  ],
+  "OP14-015": [
+    "[Rapidità] (Questa carta può attaccare nel turno in cui viene giocata.)\n[Quando attacca] Riduci di 1000 la potenza di massimo 1 Personaggio avversario per questo turno."
+  ],
+  "P-101": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)\n[All’ingresso] Assegna fino a 1 DON!! a riposo al tuo Leader."
+  ],
+  "OP12-020": [
+    "[DON!! x3] [Attiva: Principale] [Una volta per turno] Se questo Leader combatte contro un Personaggio avversario in questo turno, rendilo attivo. Poi, per questo turno, questo Leader non può attaccare Personaggi avversari con costo base 7 o inferiore."
+  ],
+  "OP12-039": [
+    "[Principale] Rendi attivo il tuo Leader [Roronoa Zoro].",
+    "Fino a un tuo Leader o Personaggio ottiene +1000 di potenza per questo turno."
+  ],
+  "EB04-028": [
+    null,
+    "Fai tornare in mano al proprietario fino a 1 Personaggio di costo 5 o inferiore."
+  ],
+  "OP12-040": [
+    "Quando un effetto di una tua carta di tipo {Navy} ti fa scartare carte dalla mano, pesca tante carte quante ne hai scartate."
+  ],
+  "OP12-050": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)"
+  ],
+  "OP12-057": [
+    "[Contromossa] Fino a 1 tuo Leader o Personaggio ottiene +4000 di potenza per questa battaglia. Poi scarta 1 carta dalla mano.",
+    "Puoi scartare 1 carta dalla mano: Pesca 1 carta."
+  ],
+  "ST33-001": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)\n[All’ingresso] Puoi scartare 1 carta dalla mano: Pesca 1 carta."
+  ],
+  "OP11-062": [
+    "[Quando attacca]/[Quando l’avversario attacca] [Una volta per turno] DON!! −1: guarda la prima carta del mazzo avversario. Poi questo Leader ottiene +1000 di potenza per questa battaglia."
+  ],
+  "OP11-079": [
+    null,
+    "Pesca una carta."
+  ],
+  "OP11-081": [
+    null,
+    "Aggiungi fino a 1 DON!! dal tuo mazzo DON!! e rendilo attivo."
+  ],
+  "ST34-003": [
+    "[All’ingresso] Guarda le prime 3 carte del tuo mazzo. Rivela fino a 1 carta di tipo {Big Mom Pirates} e aggiungila alla mano. Metti le altre in fondo al mazzo in qualsiasi ordine."
+  ],
+  "ST34-005": [
+    "[Quando attacca] DON!! −1: Metti K.O. fino a 1 Personaggio avversario con potenza base 2000 o inferiore."
+  ],
+  "OP12-098": [
+    null,
+    "Pesca 1 carta e scarta la prima carta del tuo mazzo."
+  ],
+  "OP13-004": [
+    "Se hai almeno 4 carte Vita, questo Leader perde 1000 di potenza.\n[DON!! x1] Se hai un Personaggio di costo 8 o superiore, il tuo Leader e tutti i tuoi Personaggi ottengono +1000 di potenza."
+  ],
+  "OP13-005": [
+    "[All’ingresso] Assegna fino a 1 DON!! a riposo al tuo Leader."
+  ],
+  "OP13-019": [
+    "[Principale] Puoi mettere a riposo 4 dei tuoi DON!!: Riduci di 3000 la potenza di massimo 1 Personaggio avversario per questo turno. Poi metti K.O. fino a 1 Personaggio avversario di potenza 3000 o inferiore.\n[Contromossa] Il tuo Leader ottiene +3000 di potenza per questa battaglia."
+  ],
+  "ST35-001": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)\n[All’ingresso] Metti K.O. fino a 1 Personaggio avversario con potenza base 2000 o inferiore."
+  ],
+  "ST35-002": [
+    "[All’ingresso] Riduci di 3000 la potenza di massimo 1 Personaggio avversario per questo turno."
+  ],
+  "OP10-099": [
+    "[Fine del tuo turno] Puoi girare a faccia in su la prima delle tue carte Vita: rendi attivo fino a 1 tuo Personaggio di tipo {Supernovas} di costo da 3 a 8. Quel Personaggio ottiene [Bloccante] fino alla fine del prossimo turno dell’avversario."
+  ],
+  "OP10-109": [
+    null,
+    "Pesca 2 carte e scarta 1 carta dalla mano."
+  ],
+  "OP10-111": [
+    "[All’ingresso] Guarda le prime 5 carte del tuo mazzo. Rivela fino a 1 carta di tipo {Supernovas} diversa da [Monkey.D.Luffy] e aggiungila alla mano. Metti le altre in fondo al mazzo in qualsiasi ordine."
+  ],
+  "OP12-113": [
+    null,
+    "Metti K.O. fino a 1 Personaggio avversario di costo 1 o inferiore e aggiungi questa carta alla mano."
+  ],
+  "OP13-116": [
+    null,
+    "Attiva l’effetto [Principale] di questa carta."
+  ],
+  "P-088": [
+    null,
+    "Se il tuo Leader è di tipo {Supernovas} e tu e il tuo avversario avete in totale al massimo 5 carte Vita, gioca questa carta."
+  ],
+  "ST36-001": [
+    "[Al K.O.] Puoi scartare 1 carta dalla mano: Puoi mettere la prima carta del tuo mazzo in cima alle tue carte Vita."
+  ],
+  "ST36-002": [
+    null,
+    "Se il tuo avversario ha al massimo 3 carte Vita, gioca questa carta."
+  ],
+  "ST36-003": [
+    null,
+    "Pesca 1 carta. La potenza base del tuo Leader di tipo {Supernovas} diventa 7000 per questo turno."
+  ],
+  "ST36-004": [
+    "[All’ingresso] Puoi scartare dalla mano 1 carta di tipo {Supernovas}: Pesca 2 carte."
+  ],
+  "ST37-002": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)\n[Al K.O.] Metti K.O. fino a 1 Personaggio avversario di potenza 2000 o inferiore."
+  ],
+  "ST37-003": [
+    "[All’ingresso] Se il tuo Leader è di tipo {Alabasta}, Metti K.O. fino a 1 Personaggio avversario con potenza base 4000 o inferiore."
+  ],
+  "ST37-005": [
+    "[Attiva: Principale] Puoi scartare questo Personaggio: Se il tuo Leader è di tipo {Alabasta}, riduci di 2000 la potenza di massimo 1 Personaggio avversario per questo turno."
+  ],
+  "ST37-006": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)\n[All’ingresso] Riduci di 3000 la potenza di massimo 1 Personaggio avversario per questo turno."
+  ],
+  "ST37-008": [
+    "[DON!! x1] Questo Personaggio ottiene +1000 di potenza."
+  ],
+  "ST37-010": [
+    "[All’ingresso] Pesca 1 carte e scarta 1 carta dalla mano.\n[Al K.O.] L’avversario scarta 1 carta dalla mano."
+  ],
+  "ST37-015": [
+    null,
+    "Scarta fino a 1 Personaggio avversario di potenza 5000 o inferiore."
+  ],
+  "ST37-016": [
+    "[Principale] Se il tuo Leader è di tipo {Alabasta}, Metti K.O. fino a 1 Personaggio avversario con potenza base 3000 o inferiore.\n[Contromossa] Il tuo Leader ottiene +3000 di potenza per questa battaglia."
+  ],
+  "ST37-017": [
+    null,
+    "Riduci di 3000 la potenza di massimo 1 Leader o Personaggio avversario per questo turno."
+  ],
+  "ST38-006": [
+    "[Al K.O.] Se il tipo del tuo Leader include “Baroque Works”, pesca 2 carte."
+  ],
+  "ST38-011": [
+    "[All’ingresso] Pesca 1 carte e scarta 1 carta dalla mano.\n[Al K.O.] Metti K.O. fino a 1 Personaggio avversario di costo 2 o inferiore."
+  ],
+  "ST38-017": [
+    null,
+    "Attiva l’effetto [Principale] di questa carta."
+  ],
+  "OP01-001": [
+    "[DON!! x1] [Tuo turno] Tutti i tuoi Personaggi ottengono +1000 di potenza."
+  ],
+  "OP01-002": [
+    "[Attiva: Principale] [Una volta per turno] Puoi mettere a riposo 2 DON!! nell’area dei costi: se hai 5 Personaggi, fai tornare 1 tuo Personaggio in mano al proprietario. Poi gioca dalla mano fino a 1 Personaggio di costo 5 o inferiore di colore diverso da quello tornato in mano."
+  ],
+  "OP01-003": [
+    "[Attiva: Principale] [Una volta per turno] Puoi mettere a riposo 4 DON!! nell’area dei costi: rendi attivo fino a 1 tuo Personaggio di tipo {Supernovas} o {Straw Hat Crew} di costo 5 o inferiore. Ottiene +1000 di potenza per questo turno."
+  ],
+  "OP01-004": [
+    "[DON!! x1] [Durante il tuo turno] [Una volta per turno] Pesca 1 carta quando l’avversario attiva un Evento."
+  ],
+  "OP01-005": [
+    "[All’ingresso] Riprendi in mano dagli scarti fino a 1 Personaggio rosso di costo 3 o inferiore, diverso da [Uta]."
+  ],
+  "OP01-006": [
+    "[All’ingresso] Riduci di 2000 la potenza di massimo 1 Personaggio avversario per questo turno."
+  ],
+  "OP01-007": [
+    "[Al K.O.] Metti K.O. fino a 1 Personaggio avversario di potenza 4000 o inferiore."
+  ],
+  "OP01-008": [
+    "[All’ingresso] Puoi aggiungere alla mano 1 carta dalla tua area Vita: Questo Personaggio ottiene [Rapidità] per questo turno. (Questa carta può attaccare nel turno in cui viene giocata.)"
+  ],
+  "OP01-009": [
+    "[Innesco] Gioca questa carta."
+  ],
+  "OP01-011": [
+    "[All’ingresso] Puoi mettere 1 carta dalla mano in fondo al mazzo: Pesca 1 carta."
+  ],
+  "OP01-013": [
+    "[Attiva: Principale] [Una volta per turno] Puoi aggiungere alla mano 1 carta dalla tua area Vita: Questo Personaggio ottiene +2000 di potenza per questo turno. Poi assegna a questo Personaggio fino a 2 DON!! a riposo."
+  ],
+  "OP01-014": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)\n[DON!! x1] [Quando blocca] Gioca dalla mano fino a 1 Personaggio rosso di costo 2 o inferiore."
+  ],
+  "OP01-015": [
+    "[DON!! x1] [Quando attacca] Puoi scartare 1 carta dalla mano: Riprendi in mano dagli scarti fino a 1 Personaggio di tipo {Straw Hat Crew} di costo 4 o inferiore, diverso da [Tony Tony.Chopper]."
+  ],
+  "OP01-017": [
+    "[DON!! x1] [Quando attacca] Metti K.O. fino a 1 Personaggio avversario di potenza 3000 o inferiore."
+  ],
+  "OP01-019": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)\n[DON!! x2] [Durante il turno avversario] Questo Personaggio ottiene +3000 di potenza."
+  ],
+  "OP01-020": [
+    "[Attiva: Principale] Puoi mettere a riposo questo Personaggio: Fino a 1 tuo Leader o Personaggio ottiene +2000 di potenza per questo turno."
+  ],
+  "OP01-021": [
+    "[DON!! x1] Questo Personaggio può attaccare anche i Personaggi attivi dell’avversario."
+  ],
+  "OP01-026": [
+    "[Contromossa] Fino a 1 tuo Leader o Personaggio ottiene +4000 di potenza per questa battaglia. Poi metti K.O. fino a 1 Personaggio avversario di potenza 4000 o inferiore.",
+    "Riduci di 10000 la potenza di massimo 1 Leader o Personaggio avversario per questo turno."
+  ],
+  "OP01-027": [
+    "[Principale] Riduci di 10000 la potenza di massimo 1 Personaggio avversario per questo turno."
+  ],
+  "OP01-028": [
+    "[Contromossa] Riduci di 2000 la potenza di massimo 1 Leader o Personaggio avversario per questo turno.",
+    "Attiva l’effetto [Contromossa] di questa carta."
+  ],
+  "OP01-029": [
+    null,
+    "Fino a un tuo Leader o Personaggio ottiene +1000 di potenza per questo turno."
+  ],
+  "OP01-030": [
+    null,
+    "Attiva l’effetto [Principale] di questa carta."
+  ],
+  "OP01-031": [
+    "[Attiva: Principale] [Una volta per turno] Puoi scartare dalla mano 1 carta di tipo {Land of Wano}: rendi attivi fino a 2 dei tuoi DON!!"
+  ],
+  "OP01-033": [
+    "[All’ingresso] Metti a riposo fino a 1 Personaggio avversario di costo 4 o inferiore."
+  ],
+  "OP01-034": [
+    "[DON!! x2] [Quando attacca] Rendi attivi fino a 1 dei tuoi DON!!"
+  ],
+  "OP01-035": [
+    "[DON!! x1] [Quando attacca] [Una volta per turno] Metti a riposo fino a 1 Personaggio avversario di costo 5 o inferiore."
+  ],
+  "OP01-037": [
+    null,
+    "Gioca questa carta."
+  ],
+  "OP01-048": [
+    "[All’ingresso] Metti a riposo fino a 1 Personaggio avversario di costo 3 o inferiore."
+  ],
+  "OP01-054": [
+    "[All’ingresso] Metti K.O. fino a 1 Personaggio avversario a riposo di costo 4 o inferiore."
+  ],
+  "OP01-055": [
+    "[Principale] Puoi mettere a riposo 2 dei tuoi Personaggi: Pesca 2 carte."
+  ],
+  "OP01-057": [
+    null,
+    "Metti K.O. fino a 1 Personaggio avversario a riposo di costo 4 o inferiore."
+  ],
+  "OP01-058": [
+    null,
+    "Metti a riposo fino a 1 Personaggio avversario."
+  ],
+  "OP01-061": [
+    "[DON!! x1] [Durante il tuo turno] [Una volta per turno] Quando un Personaggio avversario viene messo K.O., aggiungi fino a 1 DON!! dal tuo mazzo DON!! e rendilo attivo."
+  ],
+  "OP01-062": [
+    "[DON!! x1] Quando attivi un Evento, puoi pescare 1 carta se hai al massimo 4 carte in mano e in questo turno non hai ancora pescato grazie all’effetto di questo Leader."
+  ],
+  "OP01-070": [
+    "[All’ingresso] Metti fino a 1 Personaggio di costo 7 o inferiore in fondo al mazzo del proprietario."
+  ],
+  "OP01-071": [
+    "[All’ingresso] Metti fino a 1 Personaggio di costo 3 o inferiore in fondo al mazzo del proprietario.",
+    "Gioca questa carta."
+  ],
+  "OP01-077": [
+    "[All’ingresso] Guarda le prime 5 carte del tuo mazzo e disponile in cima o in fondo al mazzo in qualsiasi ordine."
+  ],
+  "OP01-080": [
+    "[Al K.O.] Pesca 1 carta."
+  ],
+  "OP01-082": [
+    null,
+    "Gioca questa carta."
+  ],
+  "OP01-087": [
+    "[Contromossa] Gioca dalla mano fino a 1 Personaggio di tipo {Baroque Works} di costo 3 o inferiore.",
+    "Attiva l’effetto [Contromossa] di questa carta."
+  ],
+  "OP01-088": [
+    null,
+    "Pesca 2 carte e scarta 1 carta dalla mano."
+  ],
+  "OP01-090": [
+    "[Principale] Guarda le prime 5 carte del tuo mazzo. Rivela fino a 1 carta di tipo {Baroque Works} diversa da [Baroque Works] e aggiungila alla mano. Metti le altre in fondo al mazzo in qualsiasi ordine."
+  ],
+  "OP01-091": [
+    "[Durante il tuo turno] Se hai 10 DON!! in campo, tutti i Personaggi avversari perdono 1000 di potenza."
+  ],
+  "OP01-097": [
+    "[All’ingresso] DON!! −1 (Puoi rimettere nel mazzo DON!! il numero indicato di DON!! dal tuo campo.): Questo Personaggio ottiene [Rapidità] per questo turno. Poi riduci di 2000 la potenza di massimo 1 Personaggio avversario per questo turno.\n(Questa carta può attaccare nel turno in cui viene giocata.)"
+  ],
+  "OP01-100": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)"
+  ],
+  "OP01-102": [
+    "[Quando attacca] DON!! −1 (Puoi rimettere il numero indicato di DON!! dal campo nel tuo mazzo DON!!.): L’avversario scarta 1 carta dalla mano."
+  ],
+  "OP01-104": [
+    null,
+    "Gioca questa carta."
+  ],
+  "OP01-106": [
+    "[All’ingresso] Aggiungi fino a 1 DON!! dal tuo mazzo DON!! e mettilo a riposo.",
+    "Gioca questa carta."
+  ],
+  "OP01-108": [
+    "[Al K.O.] DON!! −1 (Puoi rimettere nel mazzo DON!! il numero indicato di DON!! dal tuo campo.): Metti K.O. fino a 1 Personaggio avversario di costo 5 o inferiore."
+  ],
+  "OP01-111": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)\n[Quando blocca] DON!! −1 (Puoi rimettere nel mazzo DON!! il numero indicato di DON!! dal tuo campo.): Questo Personaggio ottiene +1000 di potenza per questo turno."
+  ],
+  "OP01-113": [
+    "[Al K.O.] Aggiungi fino a 1 DON!! dal tuo mazzo DON!! e mettilo a riposo."
+  ],
+  "OP01-114": [
+    "[All’ingresso] DON!! −1 (Puoi rimettere il numero indicato di DON!! dal campo nel tuo mazzo DON!!.): L’avversario scarta 1 carta dalla mano."
+  ],
+  "OP01-115": [
+    null,
+    "Attiva l’effetto [Principale] di questa carta."
+  ],
+  "OP01-116": [
+    null,
+    "Attiva l’effetto [Principale] di questa carta."
+  ],
+  "OP01-117": [
+    "[Principale] DON!! −1 (Puoi rimettere nel mazzo DON!! il numero indicato di DON!! dal tuo campo.): Metti a riposo fino a 1 Personaggio avversario di costo 6 o inferiore."
+  ],
+  "OP01-118": [
+    null,
+    "Aggiungi fino a 1 DON!! dal tuo mazzo DON!! e rendilo attivo."
+  ],
+  "OP01-119": [
+    null,
+    "Aggiungi fino a 1 DON!! dal tuo mazzo DON!! e rendilo attivo."
+  ],
+  "OP02-002": [
+    "[Durante il tuo turno] Quando assegni un DON!! a questo Leader o a uno dei tuoi Personaggi, riduci di 1 il costo di massimo 1 Personaggio avversario di costo 7 o inferiore per questo turno."
+  ],
+  "OP02-011": [
+    "[All’ingresso] Metti K.O. fino a 1 Personaggio avversario di potenza 3000 o inferiore."
+  ],
+  "OP02-012": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)"
+  ],
+  "OP02-014": [
+    "[DON!! x1] Questo Personaggio può attaccare anche i Personaggi attivi dell’avversario."
+  ],
+  "OP02-017": [
+    "[DON!! x2] [Quando attacca] Metti K.O. fino a 1 Personaggio avversario di potenza 2000 o inferiore."
+  ],
+  "OP02-021": [
+    "[Principale] Se il tipo del tuo Leader include “Whitebeard Pirates”, Metti K.O. fino a 1 Personaggio avversario di potenza 3000 o inferiore.",
+    "Riduci di 3000 la potenza di massimo 1 Leader o Personaggio avversario per questo turno."
+  ],
+  "OP02-022": [
+    null,
+    "Attiva l’effetto [Principale] di questa carta."
+  ],
+  "OP02-024": [
+    null,
+    "Gioca questa carta."
+  ],
+  "OP02-025": [
+    "[Attiva: Principale] [Una volta per turno] Se hai al massimo 1 Personaggio, la prossima volta che giochi dalla mano un Personaggio di tipo {Land of Wano} di costo 3 o superiore in questo turno, il suo costo si riduce di 1."
+  ],
+  "OP02-026": [
+    "[Una volta per turno] Quando giochi dalla mano un Personaggio senza effetti di base, se hai al massimo 3 Personaggi, rendi attivi fino a 2 dei tuoi DON!!"
+  ],
+  "OP02-029": [
+    "[Fine del tuo turno] Rendi attivi fino a 1 dei tuoi DON!!"
+  ],
+  "OP02-038": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)"
+  ],
+  "OP02-046": [
+    "[Principale] Metti K.O. fino a 1 Personaggio avversario a riposo di costo 4 o inferiore.",
+    "Gioca dalla mano fino a 1 Personaggio di costo 4 o inferiore senza effetti di base."
+  ],
+  "OP02-047": [
+    "[Principale] Metti a riposo fino a 1 Personaggio avversario di costo 4 o inferiore.",
+    "Metti K.O. fino a 1 Personaggio avversario a riposo di costo 3 o inferiore."
+  ],
+  "OP02-049": [
+    "[Fine del tuo turno] Se non hai carte in mano, pesca 2 carte."
+  ],
+  "OP02-065": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)\n[Fine del tuo turno] Puoi scartare 1 carta dalla mano: Rendi attivo questo Personaggio."
+  ],
+  "OP02-066": [
+    null,
+    "Pesca 2 carte."
+  ],
+  "OP02-067": [
+    "[Principale] Fai tornare in mano al proprietario fino a 1 Personaggio di costo 4 o inferiore.",
+    "Attiva l’effetto [Principale] di questa carta."
+  ],
+  "OP02-068": [
+    "[Contromossa] Puoi scartare 1 carta dalla mano: Fino a 1 tuo Leader o Personaggio ottiene +3000 di potenza per questa battaglia.",
+    "Fai tornare in mano al proprietario fino a 1 Personaggio di costo 2 o inferiore."
+  ],
+  "OP02-069": [
+    null,
+    "Fai tornare in mano al proprietario fino a 1 Personaggio di costo 7 o inferiore."
+  ],
+  "OP02-071": [
+    "[Durante il tuo turno] [Una volta per turno] Quando un DON!! in campo torna nel tuo mazzo DON!!, questo Leader ottiene +1000 di potenza per questo turno."
+  ],
+  "OP02-072": [
+    "[Quando attacca] DON!! −4 (Puoi rimettere 4 DON!! dal tuo campo nel mazzo DON!!): metti K.O. fino a 1 Personaggio avversario di costo 3 o inferiore. Poi questo Leader ottiene +1000 di potenza per questo turno."
+  ],
+  "OP02-075": [
+    null,
+    "DON!! −1 (Puoi rimettere nel mazzo DON!! il numero indicato di DON!! dal tuo campo.): Gioca questa carta."
+  ],
+  "OP02-076": [
+    "[All’ingresso] DON!! −1 (Puoi rimettere nel mazzo DON!! il numero indicato di DON!! dal tuo campo.): Metti K.O. fino a 1 Personaggio avversario di costo 1 o inferiore."
+  ],
+  "OP02-079": [
+    "[All’ingresso] DON!! −1 (Puoi rimettere nel mazzo DON!! il numero indicato di DON!! dal tuo campo.): Metti a riposo fino a 1 Personaggio avversario di costo 4 o inferiore."
+  ],
+  "OP02-081": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)"
+  ],
+  "OP02-082": [
+    "[Attiva: Principale] DON!! −8 (Puoi rimettere nel mazzo DON!! il numero indicato di DON!! dal tuo campo.): Questo Personaggio ottiene +792000 di potenza per questo turno."
+  ],
+  "OP02-086": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)\n[Al K.O.] Se il tuo Leader è di tipo {Impel Down}, aggiungi fino a 1 DON!! dal tuo mazzo DON!! e mettilo a riposo."
+  ],
+  "OP02-087": [
+    "[Doppio attacco] (Questa carta infligge 2 danni.)\n[Al K.O.] Se il tuo Leader è di tipo {Impel Down}, aggiungi fino a 1 DON!! dal tuo mazzo DON!! e mettilo a riposo."
+  ],
+  "OP02-089": [
+    "[Contromossa] DON!! −1 (Puoi rimettere il numero indicato di DON!! dal campo nel tuo mazzo DON!!.): Riduci di 3000 la potenza di massimo 2 carte in totale fra Leader e Personaggi avversari per questo turno.",
+    "Se il tuo avversario ha almeno 6 DON!! in campo, il tuo avversario rimette 1 DON!! dal suo campo nel proprio mazzo DON!!"
+  ],
+  "OP02-090": [
+    "[Principale] DON!! −1 (Puoi rimettere nel mazzo DON!! il numero indicato di DON!! dal tuo campo.): Riduci di 3000 la potenza di massimo 1 Personaggio avversario per questo turno.",
+    "Se il tuo avversario ha almeno 6 DON!! in campo, il tuo avversario rimette 1 DON!! dal suo campo nel proprio mazzo DON!!"
+  ],
+  "OP02-091": [
+    "[Principale] Aggiungi fino a 1 DON!! dal tuo mazzo DON!! e mettilo in posizione attiva.",
+    "Se il tuo avversario ha almeno 6 DON!! in campo, il tuo avversario rimette 1 DON!! dal suo campo nel proprio mazzo DON!!"
+  ],
+  "OP02-096": [
+    "[All’ingresso] Pesca 1 carta.\n[Quando attacca] Riduci di 4 il costo di massimo 1 Personaggio avversario per questo turno."
+  ],
+  "OP02-099": [
+    "[All’ingresso] Puoi scartare 1 carta dalla mano: Metti K.O. fino a 1 Personaggio avversario di costo 5 o inferiore."
+  ],
+  "OP02-103": [
+    "[DON!! x1] [Quando attacca] Riduci di 2 il costo di massimo 1 Personaggio avversario per questo turno."
+  ],
+  "OP02-104": [
+    null,
+    "Gioca questa carta."
+  ],
+  "OP02-105": [
+    "[DON!! x1] [Quando attacca] Riduci di 3 il costo di massimo 1 Personaggio avversario per questo turno."
+  ],
+  "OP02-118": [
+    null,
+    "Metti K.O. fino a 1 Luogo avversario di costo 3 o inferiore."
+  ],
+  "OP02-119": [
+    "[Principale] Metti K.O. fino a 1 Personaggio avversario di costo 1 o inferiore.",
+    "Pesca 2 carte e scarta 1 carta dalla mano."
+  ],
+  "OP03-001": [
+    "Quando questo Leader attacca o viene attaccato, puoi scartare dalla mano un numero qualsiasi di carte Evento o Luogo. Per ogni carta scartata, questo Leader ottiene +1000 di potenza per questa battaglia."
+  ],
+  "OP03-011": [
+    "[DON!! x1] [Quando attacca] Riduci di 2000 la potenza di massimo 1 Personaggio avversario per questo turno."
+  ],
+  "OP03-016": [
+    null,
+    "Metti K.O. fino a 1 Personaggio avversario di potenza 6000 o inferiore."
+  ],
+  "OP03-017": [
+    null,
+    "Attiva l’effetto [Principale] di questa carta."
+  ],
+  "OP03-018": [
+    null,
+    "Metti K.O. fino a 1 Personaggio avversario di potenza 5000 o inferiore."
+  ],
+  "OP03-019": [
+    "[Principale] Il tuo Leader ottiene +4000 di potenza per questo turno.",
+    "Riduci di 10000 la potenza di massimo 1 Leader o Personaggio avversario per questo turno."
+  ],
+  "OP03-021": [
+    "[Attiva: Principale] Puoi mettere a riposo 3 DON!! nell’area dei costi e 2 tuoi Personaggi di tipo {East Blue}: rendi attivo questo Leader e metti a riposo fino a 1 Personaggio avversario di costo 5 o inferiore."
+  ],
+  "OP03-022": [
+    "[DON!! x2] [Quando attacca] Puoi mettere a riposo 1 DON!! nell’area dei costi: gioca dalla mano fino a 1 Personaggio di costo 4 o inferiore con [Innesco]."
+  ],
+  "OP03-026": [
+    null,
+    "Gioca questa carta."
+  ],
+  "OP03-029": [
+    "[All’ingresso] Metti K.O. fino a 1 Personaggio avversario a riposo di costo 4 o inferiore.",
+    "Gioca questa carta."
+  ],
+  "OP03-030": [
+    null,
+    "Gioca questa carta."
+  ],
+  "OP03-031": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)"
+  ],
+  "OP03-033": [
+    null,
+    "Se il tuo Leader è di tipo {East Blue}, gioca questa carta."
+  ],
+  "OP03-034": [
+    "[All’ingresso] Metti K.O. fino a 1 Personaggio avversario a riposo di costo 2 o inferiore."
+  ],
+  "OP03-036": [
+    null,
+    "Metti K.O. fino a 1 Personaggio avversario a riposo di costo 3 o inferiore."
+  ],
+  "OP03-037": [
+    null,
+    "Gioca dalla mano fino a 1 Personaggio di costo 4 o inferiore con [Innesco]."
+  ],
+  "OP03-038": [
+    null,
+    "Metti a riposo fino a 1 Personaggio avversario di costo 5 o inferiore."
+  ],
+  "OP03-039": [
+    null,
+    "Metti a riposo fino a 1 Personaggio avversario di costo 4 o inferiore."
+  ],
+  "OP03-040": [
+    "Quando il tuo mazzo si esaurisce, vinci la partita invece di perderla come previsto dal regolamento.\n[DON!! x1] Quando l’attacco di questo Leader infligge danni alla Vita dell’avversario, puoi scartare la prima carta del tuo mazzo."
+  ],
+  "OP03-044": [
+    "[All’ingresso] Pesca 2 carte e scarta 2 carte dalla mano."
+  ],
+  "OP03-054": [
+    null,
+    "Pesca 1 carta. Puoi scartare la prima carta del tuo mazzo."
+  ],
+  "OP03-055": [
+    null,
+    "Fai tornare in mano al proprietario fino a 1 Personaggio di costo 4 o inferiore."
+  ],
+  "OP03-056": [
+    "[Principale] Pesca 2 carte.",
+    "Attiva l’effetto [Principale] di questa carta."
+  ],
+  "OP03-057": [
+    "[Principale] Metti fino a 1 Personaggio di costo 5 o inferiore in fondo al mazzo del proprietario.",
+    "Metti fino a 1 Personaggio di costo 3 o inferiore in fondo al mazzo del proprietario."
+  ],
+  "OP03-058": [
+    "Questo Leader non può attaccare.\n[Attiva: Principale] DON!! −1 (puoi rimettere 1 DON!! dal campo nel tuo mazzo DON!!) e puoi mettere a riposo questo Leader: gioca dalla mano fino a 1 Personaggio di tipo {Galley-La Company} di costo 5 o inferiore."
+  ],
+  "OP03-060": [
+    "[Quando attacca] DON!! −1 (Puoi rimettere nel mazzo DON!! il numero indicato di DON!! dal tuo campo.): Pesca 2 carte e scarta 1 carta dalla mano."
+  ],
+  "OP03-062": [
+    "[All’ingresso] Guarda le prime 5 carte del tuo mazzo. Rivela fino a 1 carta di tipo {Water Seven} diversa da [Kokoro] e aggiungila alla mano. Metti le altre in fondo al mazzo in qualsiasi ordine."
+  ],
+  "OP03-063": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)\n[All’ingresso] DON!! −1 (Puoi rimettere nel mazzo DON!! il numero indicato di DON!! dal tuo campo.): Se il tuo Leader è di tipo {Water Seven}, pesca 1 carta."
+  ],
+  "OP03-064": [
+    "[Al K.O.] Se il tuo Leader è di tipo {Galley-La Company}, aggiungi fino a 1 DON!! dal tuo mazzo DON!! e mettilo a riposo."
+  ],
+  "OP03-065": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)"
+  ],
+  "OP03-067": [
+    "[DON!! x1] [Quando attacca] Se il tuo Leader è di tipo {Galley-La Company}, aggiungi fino a 1 DON!! dal tuo mazzo DON!! e mettilo a riposo."
+  ],
+  "OP03-068": [
+    "[Esilio] (Quando questa carta infligge danni, la carta colpita viene scartata senza attivarne l’Innesco.)\n[Al K.O.] Se il tuo Leader è di tipo {Impel Down}, aggiungi fino a 1 DON!! dal tuo mazzo DON!! e mettilo a riposo."
+  ],
+  "OP03-071": [
+    "[Quando attacca] DON!! −1 (Puoi rimettere nel mazzo DON!! il numero indicato di DON!! dal tuo campo.): Metti a riposo fino a 1 Personaggio avversario di costo 5 o inferiore."
+  ],
+  "OP03-072": [
+    "[Contromossa] Puoi scartare 1 carta dalla mano: Fino a 1 tuo Leader o Personaggio ottiene +3000 di potenza per questa battaglia.",
+    "Aggiungi fino a 1 DON!! dal tuo mazzo DON!! e rendilo attivo."
+  ],
+  "OP03-073": [
+    "[Principale] DON!! −1 (Puoi rimettere nel mazzo DON!! il numero indicato di DON!! dal tuo campo.): Se il tuo Leader è di tipo {Water Seven}, Metti K.O. fino a 1 Personaggio avversario di costo 2 o inferiore.",
+    "Attiva l’effetto [Principale] di questa carta."
+  ],
+  "OP03-074": [
+    "[Principale] DON!! −2 (Puoi rimettere il numero indicato di DON!! dal campo nel tuo mazzo DON!!.): Metti fino a 1 Personaggio avversario di costo 4 o inferiore in fondo al mazzo del proprietario.",
+    "Attiva l’effetto [Principale] di questa carta."
+  ],
+  "OP03-075": [
+    "[Attiva: Principale] Puoi mettere a riposo questo Luogo: Se il tuo Leader è [Iceburg], aggiungi fino a 1 DON!! dal tuo mazzo DON!! e mettilo a riposo."
+  ],
+  "OP03-076": [
+    "[Durante il tuo turno] [Una volta per turno] Quando un Personaggio avversario viene messo K.O., puoi scartare 2 carte dalla mano per rendere attivo questo Leader."
+  ],
+  "OP03-077": [
+    "[DON!! x2] [Quando attacca] Puoi mettere a riposo 2 DON!! nell’area dei costi e scartare 1 carta dalla mano: se hai al massimo 1 carta Vita, puoi mettere la prima carta del tuo mazzo in cima alle tue carte Vita."
+  ],
+  "OP03-088": [
+    "Questo Personaggio non può essere messo K.O. dagli effetti.\n[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)"
+  ],
+  "OP03-093": [
+    "[All’ingresso] Puoi scartare 1 carta dalla mano: Se il tipo del tuo Leader include “CP”, Metti K.O. fino a 1 Personaggio avversario di costo 1 o inferiore."
+  ],
+  "OP03-094": [
+    null,
+    "Gioca dagli scarti fino a 1 Personaggio nero di costo 3 o inferiore."
+  ],
+  "OP03-095": [
+    null,
+    "L’avversario scarta 1 carta dalla mano."
+  ],
+  "OP03-096": [
+    null,
+    "Pesca 2 carte."
+  ],
+  "OP03-097": [
+    "[Contromossa] Puoi scartare 1 carta dalla mano: Fino a 1 tuo Leader o Personaggio ottiene +3000 di potenza per questa battaglia.",
+    "Pesca 1 carta. Poi metti K.O. fino a 1 Personaggio avversario di costo 1 o inferiore."
+  ],
+  "OP03-098": [
+    null,
+    "Gioca questa carta."
+  ],
+  "OP03-100": [
+    null,
+    "Puoi scartare la prima o l’ultima delle tue carte Vita: gioca questa carta."
+  ],
+  "OP03-102": [
+    "[DON!! x2] [Quando attacca] Puoi aggiungere alla mano la prima o l’ultima delle tue carte Vita: Puoi mettere la prima carta del tuo mazzo in cima alle tue carte Vita."
+  ],
+  "OP03-105": [
+    "[DON!! x1] [Quando attacca] Puoi scartare dalla mano 1 carta con [Innesco]: Questo Personaggio ottiene +3000 di potenza per questa battaglia."
+  ],
+  "OP03-108": [
+    null,
+    "Puoi scartare 1 carta dalla mano: Gioca questa carta."
+  ],
+  "OP03-113": [
+    "[Al K.O.] Guarda le prime 3 carte del tuo mazzo. Rivela fino a 1 carta di tipo {Big Mom Pirates} e aggiungila alla mano. Metti le altre in fondo al mazzo in qualsiasi ordine.",
+    "Puoi scartare 1 carta dalla mano: Gioca questa carta."
+  ],
+  "OP03-116": [
+    "[All’ingresso] Pesca 3 carte e scarta 2 carte dalla mano.",
+    "Gioca questa carta."
+  ],
+  "OP03-117": [
+    null,
+    "Gioca questa carta."
+  ],
+  "OP03-119": [
+    null,
+    "Gioca dalla mano fino a 1 Personaggio di costo 4 o inferiore con [Innesco]."
+  ],
+  "OP03-120": [
+    null,
+    "Attiva l’effetto [Principale] di questa carta."
+  ],
+  "OP04-001": [
+    "Questo Leader non può attaccare.\n[Attiva: Principale] [Una volta per turno] Puoi mettere a riposo 2 DON!! nell’area dei costi: pesca 1 carta e assegna [Rapidità] a un massimo di 1 tuo Personaggio per questo turno.\n(Quel Personaggio può attaccare nel turno in cui viene giocato.)"
+  ],
+  "OP04-003": [
+    "[Al K.O.] Metti K.O. fino a 1 Personaggio avversario con potenza base 5000 o inferiore."
+  ],
+  "OP04-008": [
+    "[DON!! x1] [Quando attacca] Se il tuo Leader è [Nefeltari Vivi], riduci di 3000 la potenza di massimo 1 Personaggio avversario per questo turno. Poi metti K.O. fino a 1 Personaggio avversario di potenza 0 o inferiore."
+  ],
+  "OP04-013": [
+    "[DON!! x1] [Quando attacca] Metti K.O. fino a 1 Personaggio avversario di potenza 4000 o inferiore."
+  ],
+  "OP04-014": [
+    "[Esilio] (Quando questa carta infligge danni, la carta colpita viene scartata senza attivarne l’Innesco.)"
+  ],
+  "OP04-015": [
+    "[All’ingresso] Riduci di 2000 la potenza di massimo 1 Personaggio avversario per questo turno."
+  ],
+  "OP04-018": [
+    null,
+    "Attiva l’effetto [Principale] di questa carta."
+  ],
+  "OP04-019": [
+    "[Fine del tuo turno] Rendi attivi fino a 2 dei tuoi DON!!"
+  ],
+  "OP04-020": [
+    "[DON!! x1] [Durante il tuo turno] Il costo di tutti i Personaggi avversari diminuisce di 1.\n[Fine del tuo turno] Puoi mettere a riposo 1 DON!! nell’area dei costi: rendi attivo fino a 1 tuo Personaggio di costo 5 o inferiore."
+  ],
+  "OP04-022": [
+    "[Attiva: Principale] Puoi mettere a riposo questo Personaggio: Metti a riposo fino a 1 Personaggio avversario di costo 1 o inferiore."
+  ],
+  "OP04-025": [
+    "[Quando l’avversario attacca] ➁ (Puoi mettere a riposo il numero indicato di DON!! nella tua area dei costi.): Metti a riposo fino a 1 Personaggio avversario di costo 4 o inferiore."
+  ],
+  "OP04-027": [
+    "[DON!! x1] [Fine del tuo turno] Rendi attivo questo Personaggio."
+  ],
+  "OP04-029": [
+    "[Fine del tuo turno] Rendi attivi fino a 1 dei tuoi DON!!"
+  ],
+  "OP04-030": [
+    "[All’ingresso] Metti K.O. fino a 1 Personaggio avversario a riposo di costo 5 o inferiore.\n[Quando l’avversario attacca] ➁ (Puoi mettere a riposo il numero indicato di DON!! nella tua area dei costi.): Metti a riposo fino a 1 Personaggio avversario di costo 4 o inferiore."
+  ],
+  "OP04-032": [
+    "[Fine del tuo turno] Puoi scartare questo Personaggio: Rendi attivi fino a 2 dei tuoi DON!!"
+  ],
+  "OP04-035": [
+    null,
+    "Fino a 1 tuo Leader ottiene +2000 di potenza per questo turno."
+  ],
+  "OP04-036": [
+    "[Contromossa] Guarda le prime 5 carte del tuo mazzo. Rivela fino a 1 carta di tipo {Donquixote Pirates} e aggiungila alla mano. Metti le altre in fondo al mazzo in qualsiasi ordine.",
+    "Attiva l’effetto [Contromossa] di questa carta."
+  ],
+  "OP04-037": [
+    null,
+    "Metti K.O. fino a 1 Personaggio avversario a riposo di costo 4 o inferiore."
+  ],
+  "OP04-038": [
+    null,
+    "Rendi attivi fino a 5 dei tuoi DON!!"
+  ],
+  "OP04-039": [
+    "Questo Leader non può attaccare.\n[Attiva: Principale] [Una volta per turno] Puoi mettere a riposo 1 DON!! nell’area dei costi: se hai al massimo 6 carte in mano, guarda le prime 2 carte del tuo mazzo. Rivela fino a 1 carta di tipo {Dressrosa} e aggiungila alla mano. Poi scarta le carte rimanenti."
+  ],
+  "OP04-040": [
+    "[DON!! x1] [Quando attacca] Se hai al massimo 4 carte in totale fra area Vita e mano, pesca 1 carta. Se hai un Personaggio di costo 8 o superiore, invece di pescare 1 carta puoi mettere la prima carta del tuo mazzo in cima alle tue carte Vita."
+  ],
+  "OP04-041": [
+    "[All’ingresso] Puoi scartare 2 carte dalla mano: Guarda le prime 5 carte del tuo mazzo. Rivela fino a 1 carta di tipo {East Blue} e aggiungila alla mano. Metti le altre in fondo al mazzo in qualsiasi ordine."
+  ],
+  "OP04-045": [
+    "[All’ingresso] Pesca 1 carta."
+  ],
+  "OP04-049": [
+    "[Al K.O.] Pesca 1 carta."
+  ],
+  "OP04-051": [
+    "[All’ingresso] Guarda le prime 5 carte del tuo mazzo. Rivela fino a 1 carta di tipo {Animal Kingdom Pirates} diversa da [Who's.Who] e aggiungila alla mano. Metti le altre in fondo al mazzo in qualsiasi ordine."
+  ],
+  "OP04-052": [
+    "[Attiva: Principale] ➁ (Puoi mettere a riposo il numero indicato di DON!! nella tua area dei costi.) Puoi mettere a riposo questo Personaggio: Pesca 1 carta.",
+    "Gioca questa carta."
+  ],
+  "OP04-055": [
+    null,
+    "Attiva l’effetto [Principale] di questa carta."
+  ],
+  "OP04-056": [
+    null,
+    "Metti fino a 1 Personaggio di costo 4 o inferiore in fondo al mazzo del proprietario."
+  ],
+  "OP04-057": [
+    null,
+    "Fai tornare in mano al proprietario fino a 1 Personaggio di costo 6 o inferiore."
+  ],
+  "OP04-058": [
+    "[Durante il turno avversario] [Una volta per turno] Quando un tuo effetto fa tornare un DON!! dal tuo campo nel tuo mazzo DON!!, aggiungi fino a 1 DON!! dal tuo mazzo DON!! e rendilo attivo."
+  ],
+  "OP04-061": [
+    "[Attiva: Principale] Puoi scartare questo Personaggio: Se il tuo Leader è di tipo {Water Seven}, aggiungi fino a 1 DON!! dal tuo mazzo DON!! e mettilo a riposo."
+  ],
+  "OP04-064": [
+    null,
+    "DON!! −2 (Puoi rimettere nel mazzo DON!! il numero indicato di DON!! dal tuo campo.): Gioca questa carta."
+  ],
+  "OP04-065": [
+    null,
+    "DON!! −1 (Puoi rimettere nel mazzo DON!! il numero indicato di DON!! dal tuo campo.): Gioca questa carta."
+  ],
+  "OP04-066": [
+    "[All’ingresso] Guarda le prime 5 carte del tuo mazzo. Rivela fino a 1 carta il cui tipo include “Baroque Works” e aggiungila alla mano. Metti le altre in fondo al mazzo in qualsiasi ordine.",
+    "DON!! −1 (Puoi rimettere nel mazzo DON!! il numero indicato di DON!! dal tuo campo.): Gioca questa carta."
+  ],
+  "OP04-067": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)",
+    "DON!! −1 (Puoi rimettere nel mazzo DON!! il numero indicato di DON!! dal tuo campo.): Gioca questa carta."
+  ],
+  "OP04-069": [
+    null,
+    "DON!! −1: Gioca questa carta."
+  ],
+  "OP04-070": [
+    "[Quando l’avversario attacca] [Una volta per turno] DON!! −1 (Puoi rimettere nel mazzo DON!! il numero indicato di DON!! dal tuo campo.): Riduci di 1000 la potenza di massimo 1 Personaggio avversario per questo turno."
+  ],
+  "OP04-072": [
+    "[Quando l’avversario attacca] [Una volta per turno] DON!! −2 (Puoi rimettere nel mazzo DON!! il numero indicato di DON!! dal tuo campo.) Puoi mettere a riposo questo Personaggio: Metti K.O. fino a 1 Personaggio avversario di costo 4 o inferiore."
+  ],
+  "OP04-073": [
+    null,
+    "Gioca questa carta."
+  ],
+  "OP04-074": [
+    null,
+    "Aggiungi fino a 1 DON!! dal tuo mazzo DON!! e rendilo attivo."
+  ],
+  "OP04-075": [
+    null,
+    "Aggiungi fino a 1 DON!! dal tuo mazzo DON!! e rendilo attivo."
+  ],
+  "OP04-076": [
+    "[Contromossa] DON!! −1 (Puoi rimettere nel mazzo DON!! il numero indicato di DON!! dal tuo campo.): Fino a 1 tuo Leader o Personaggio ottiene +1000 di potenza per questo turno.",
+    "Aggiungi fino a 1 DON!! dal tuo mazzo DON!! e rendilo attivo."
+  ],
+  "OP04-077": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)"
+  ],
+  "OP04-089": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)"
+  ],
+  "OP04-093": [
+    null,
+    "Pesca 3 carte e scarta 2 carte dalla mano."
+  ],
+  "OP04-094": [
+    null,
+    "Puoi mettere a riposo il tuo Leader: metti K.O. fino a 1 Personaggio avversario di costo 5 o inferiore."
+  ],
+  "OP04-095": [
+    null,
+    "Pesca 2 carte e scarta 1 carta dalla mano."
+  ],
+  "OP04-099": [
+    null,
+    "Se hai al massimo 1 carta Vita, gioca questa carta."
+  ],
+  "OP04-100": [
+    null,
+    "Scegli fino a 1 Leader o Personaggio avversario. La carta scelta non può attaccare durante questo turno."
+  ],
+  "OP04-101": [
+    "[Durante il tuo turno] [All’ingresso] Pesca 1 carta.",
+    "Gioca questa carta. Poi metti K.O. fino a 1 Personaggio avversario di costo 2 o inferiore."
+  ],
+  "OP04-102": [
+    "[Attiva: Principale] [Una volta per turno] ➀ (Puoi mettere a riposo il numero indicato di DON!! nella tua area dei costi.) Puoi aggiungere alla mano la prima o l’ultima delle tue carte Vita: Rendi attivo questo Personaggio."
+  ],
+  "OP04-103": [
+    null,
+    "Gioca questa carta."
+  ],
+  "OP04-104": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)",
+    "Puoi scartare 1 carta dalla mano: Gioca questa carta."
+  ],
+  "OP04-105": [
+    "[Attiva: Principale] [Una volta per turno] Puoi scartare dalla mano 1 carta con [Innesco]: Metti a riposo fino a 1 Personaggio avversario di costo 2 o inferiore."
+  ],
+  "OP04-106": [
+    null,
+    "Puoi scartare 1 carta dalla mano: Gioca questa carta."
+  ],
+  "OP04-108": [
+    null,
+    "Puoi scartare 1 carta dalla mano: Gioca questa carta."
+  ],
+  "OP04-111": [
+    null,
+    "Gioca questa carta."
+  ],
+  "OP04-113": [
+    null,
+    "Gioca questa carta."
+  ],
+  "OP04-115": [
+    null,
+    "Fino a un tuo Leader o Personaggio ottiene +1000 di potenza per questo turno."
+  ],
+  "OP04-116": [
+    null,
+    "Pesca una carta."
+  ],
+  "OP04-117": [
+    null,
+    "Puoi aggiungere alla mano la prima o l’ultima delle tue carte Vita: Metti fino a 1 carta dalla mano in cima alle tue carte Vita."
+  ],
+  "OP05-001": [
+    "[DON!! x1] [Durante il turno avversario] [Una volta per turno] Se un tuo Personaggio con potenza 5000 o superiore sta per essere messo K.O., puoi invece ridurne la potenza di 1000 per questo turno."
+  ],
+  "OP05-002": [
+    "[Attiva: Principale] [Una volta per turno] Puoi scartare dalla mano 1 carta di tipo {Revolutionary Army}: fino a 3 tuoi Personaggi di tipo {Revolutionary Army} o con [Innesco] ottengono +3000 di potenza per questo turno."
+  ],
+  "OP05-006": [
+    "[All’ingresso] Se il tuo Leader è di tipo {Revolutionary Army}, riduci di 3000 la potenza di massimo 1 Personaggio avversario per questo turno."
+  ],
+  "OP05-008": [
+    "[DON!! x1] [Attiva: Principale] [Una volta per turno] Assegna fino a 2 DON!! a riposo al tuo Leader o a 1 dei tuoi Personaggi."
+  ],
+  "OP05-009": [
+    "[All’ingresso] Pesca 1 carta se il tuo Leader ha potenza 0 o inferiore."
+  ],
+  "OP05-010": [
+    "[All’ingresso] Metti K.O. fino a 1 Personaggio avversario di potenza 1000 o inferiore."
+  ],
+  "OP05-011": [
+    "[All’ingresso] Metti K.O. fino a 1 Personaggio avversario di potenza 2000 o inferiore.",
+    "Se il tuo Leader è multicolore, gioca questa carta."
+  ],
+  "OP05-013": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)"
+  ],
+  "OP05-014": [
+    "[DON!! x1] [Quando attacca] Riduci di 2000 la potenza di massimo 1 Personaggio avversario per questo turno."
+  ],
+  "OP05-015": [
+    "[All’ingresso] Guarda le prime 5 carte del tuo mazzo. Rivela fino a 1 carta di tipo {Revolutionary Army} diversa da [Belo Betty] e aggiungila alla mano. Metti le altre in fondo al mazzo in qualsiasi ordine."
+  ],
+  "OP05-016": [
+    null,
+    "Puoi scartare 1 carta dalla mano: Se il tuo Leader è multicolore, gioca questa carta."
+  ],
+  "OP05-017": [
+    null,
+    "Puoi scartare 1 carta dalla mano: Se il tuo Leader è multicolore, gioca questa carta."
+  ],
+  "OP05-018": [
+    null,
+    "Gioca dalla mano fino a 1 Personaggio di tipo {Revolutionary Army} con potenza 5000 o inferiore."
+  ],
+  "OP05-019": [
+    null,
+    "Attiva l’effetto [Principale] di questa carta."
+  ],
+  "OP05-020": [
+    "[Principale] Fino a 1 tuo Leader o Personaggio ottiene +2000 di potenza per questo turno. Poi metti K.O. fino a 1 Personaggio avversario di potenza 2000 o inferiore.",
+    "Fino a un tuo Leader o Personaggio ottiene +1000 di potenza per questo turno."
+  ],
+  "OP05-022": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)\n[Fine del tuo turno] Se hai al massimo 6 carte in mano, rendi attivo questo Leader."
+  ],
+  "OP05-023": [
+    "[DON!! x1] [Quando attacca] Metti K.O. fino a 1 Personaggio avversario a riposo di costo 3 o inferiore."
+  ],
+  "OP05-024": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)"
+  ],
+  "OP05-025": [
+    "[Attiva: Principale] Puoi mettere a riposo questo Personaggio: Metti a riposo fino a 1 Personaggio avversario di costo 3 o inferiore."
+  ],
+  "OP05-027": [
+    "[Attiva: Principale] Puoi scartare questo Personaggio: Metti a riposo fino a 1 Personaggio avversario di costo 3 o inferiore."
+  ],
+  "OP05-028": [
+    "[Attiva: Principale] Puoi scartare questo Personaggio: Metti K.O. fino a 1 Personaggio avversario a riposo di costo 2 o inferiore."
+  ],
+  "OP05-029": [
+    "[Quando l’avversario attacca] [Una volta per turno] ➀ (Puoi mettere a riposo il numero indicato di DON!! nella tua area dei costi.): Metti a riposo fino a 1 Personaggio avversario di costo 6 o inferiore."
+  ],
+  "OP05-033": [
+    "[Attiva: Principale] ➀ (Puoi mettere a riposo il numero indicato di DON!! nella tua area dei costi.) Puoi mettere a riposo questo Personaggio: Gioca dalla mano fino a 1 Personaggio di tipo {Donquixote Pirates} di costo 2 o inferiore."
+  ],
+  "OP05-034": [
+    "[Attiva: Principale] ➀ (Puoi mettere a riposo il numero indicato di DON!! nella tua area dei costi.) Puoi mettere a riposo questo Personaggio: Guarda le prime 5 carte del tuo mazzo. Rivela fino a 1 carta di tipo {Donquixote Pirates} e aggiungila alla mano. Metti le altre in fondo al mazzo in qualsiasi ordine."
+  ],
+  "OP05-036": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)\n[Quando blocca] Metti a riposo fino a 1 Personaggio avversario di costo 4 o inferiore."
+  ],
+  "OP05-037": [
+    "[Contromossa] Puoi scartare 1 carta dalla mano: Fino a 1 tuo Leader o Personaggio ottiene +3000 di potenza per questa battaglia.",
+    "Metti a riposo fino a 1 Personaggio avversario di costo 4 o inferiore."
+  ],
+  "OP05-038": [
+    null,
+    "Metti a riposo fino a 1 Leader o Personaggio avversario di costo 3 o inferiore."
+  ],
+  "OP05-039": [
+    "[Contromossa] Fino a 1 tuo Leader o Personaggio ottiene +4000 di potenza per questa battaglia. Poi metti K.O. fino a 1 Personaggio avversario a riposo di costo 3 o inferiore.",
+    "Metti K.O. fino a 1 Personaggio avversario a riposo di costo 5 o inferiore."
+  ],
+  "OP05-041": [
+    "[Attiva: Principale] [Una volta per turno] Puoi scartare 1 carta dalla mano: Pesca 1 carta.\n[Quando attacca] Riduci di 1 il costo di massimo 1 Personaggio avversario per questo turno."
+  ],
+  "OP05-048": [
+    "[DON!! x1] [Quando attacca] Metti fino a 1 Personaggio di costo 2 o inferiore in fondo al mazzo del proprietario."
+  ],
+  "OP05-049": [
+    "[DON!! x1] [Quando attacca] Fai tornare in mano al proprietario fino a 1 Personaggio di costo 3 o inferiore."
+  ],
+  "OP05-051": [
+    "[All’ingresso] Metti fino a 1 Personaggio di costo 4 o inferiore in fondo al mazzo del proprietario."
+  ],
+  "OP05-052": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)"
+  ],
+  "OP05-054": [
+    "[All’ingresso] Pesca 2 carte e metti 2 carte dalla mano in fondo al tuo mazzo in qualsiasi ordine."
+  ],
+  "OP05-055": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)\n[All’ingresso] Guarda le prime 5 carte del tuo mazzo e disponile in cima o in fondo al mazzo in qualsiasi ordine."
+  ],
+  "OP05-057": [
+    null,
+    "Fai tornare in mano al proprietario fino a 1 Personaggio di costo 3 o inferiore."
+  ],
+  "OP05-058": [
+    null,
+    "Metti tutti i Personaggi di costo 2 o inferiore in fondo ai mazzi dei rispettivi proprietari."
+  ],
+  "OP05-059": [
+    null,
+    "Se il tuo Leader è multicolore, pesca 2 carte."
+  ],
+  "OP05-064": [
+    "[All’ingresso] Guarda le prime 5 carte del tuo mazzo. Rivela fino a 1 carta di tipo {Kid Pirates} diversa da [Killer] e aggiungila alla mano. Metti le altre in fondo al mazzo in qualsiasi ordine."
+  ],
+  "OP05-073": [
+    null,
+    "DON!! −1 (Puoi rimettere nel mazzo DON!! il numero indicato di DON!! dal tuo campo.): Gioca questa carta."
+  ],
+  "OP05-075": [
+    "[Quando l’avversario attacca] [Una volta per turno] DON!! −1 (Puoi rimettere nel mazzo DON!! il numero indicato di DON!! dal tuo campo.): Gioca dalla mano fino a 1 Personaggio di tipo {Baroque Works} di costo 3 o inferiore."
+  ],
+  "OP05-077": [
+    "[Principale] DON!! −1 (Puoi rimettere nel mazzo DON!! il numero indicato di DON!! dal tuo campo.): Riduci di 5000 la potenza di massimo 1 Personaggio avversario per questo turno.",
+    "Aggiungi fino a 1 DON!! dal tuo mazzo DON!! e rendilo attivo."
+  ],
+  "OP05-078": [
+    null,
+    "Aggiungi fino a 1 DON!! dal tuo mazzo DON!! e rendilo attivo."
+  ],
+  "OP05-081": [
+    "[Attiva: Principale] Puoi scartare questo Personaggio: Riduci di 3 il costo di massimo 1 Personaggio avversario per questo turno."
+  ],
+  "OP05-094": [
+    null,
+    "Pesca 2 carte e scarta 1 carta dalla mano."
+  ],
+  "OP05-096": [
+    null,
+    "Scegli fino a 1 Personaggio avversario di costo 6 o inferiore. Mettilo K.O. oppure fallo tornare in mano al proprietario."
+  ],
+  "OP05-098": [
+    "[Durante il turno avversario] [Una volta per turno] Quando il numero delle tue carte Vita scende a 0, metti la prima carta del tuo mazzo in cima alle tue carte Vita. Poi scarta 1 carta dalla mano."
+  ],
+  "OP05-102": [
+    "[All’ingresso] Metti K.O. fino a 1 Personaggio avversario di costo pari o inferiore al numero di carte Vita dell’avversario."
+  ],
+  "OP05-105": [
+    null,
+    "Puoi scartare 1 carta dalla mano: Gioca questa carta."
+  ],
+  "OP05-106": [
+    "[All’ingresso] Guarda le prime 5 carte del tuo mazzo. Rivela fino a 1 carta di tipo {Sky Island} diversa da [Shura] e aggiungila alla mano. Metti le altre in fondo al mazzo in qualsiasi ordine.",
+    "Gioca questa carta."
+  ],
+  "OP05-113": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)"
+  ],
+  "OP05-114": [
+    null,
+    "Metti K.O. fino a 1 Personaggio avversario di costo pari o inferiore al numero di carte Vita dell’avversario."
+  ],
+  "OP05-115": [
+    null,
+    "Puoi scartare 2 carte dalla mano: Puoi mettere la prima carta del tuo mazzo in cima alle tue carte Vita."
+  ],
+  "OP05-116": [
+    "[Principale] Metti K.O. fino a 1 Personaggio avversario di costo pari o inferiore al numero di carte Vita dell’avversario.",
+    "Attiva l’effetto [Principale] di questa carta."
+  ],
+  "OP05-117": [
+    "[All’ingresso] Guarda le prime 5 carte del tuo mazzo. Rivela fino a 1 carta di tipo {Sky Island} e aggiungila alla mano. Metti le altre in fondo al mazzo in qualsiasi ordine."
+  ],
+  "OP06-001": [
+    "[Quando attacca] Puoi scartare dalla mano 1 carta di tipo {FILM}: riduci di 2000 la potenza di massimo 1 Personaggio avversario per questo turno. Poi aggiungi fino a 1 DON!! dal tuo mazzo DON!! e mettilo a riposo."
+  ],
+  "OP06-004": [
+    "[All’ingresso] Gioca dalla mano fino a 1 [Lily Carnation]."
+  ],
+  "OP06-007": [
+    "[All’ingresso] Metti K.O. fino a 1 Personaggio avversario di potenza 10000 o inferiore."
+  ],
+  "OP06-013": [
+    "[All’ingresso] Guarda le prime 3 carte del tuo mazzo. Rivela fino a 1 carta di tipo {FILM} e aggiungila alla mano. Metti le altre in fondo al mazzo in qualsiasi ordine.",
+    "Attiva l’effetto [All’ingresso] di questa carta."
+  ],
+  "OP06-018": [
+    null,
+    "Metti K.O. fino a 1 Personaggio avversario di potenza 5000 o inferiore."
+  ],
+  "OP06-019": [
+    "[Principale] Metti K.O. fino a 1 Personaggio avversario di potenza 5000 o inferiore.",
+    "Metti K.O. fino a 1 Personaggio avversario di potenza 4000 o inferiore."
+  ],
+  "OP06-020": [
+    "[Attiva: Principale] Puoi mettere a riposo questo Leader: metti a riposo fino a 1 DON!! avversario o 1 Personaggio avversario di costo 3 o inferiore. Per il resto del turno non puoi aggiungere carte Vita alla mano con i tuoi effetti."
+  ],
+  "OP06-021": [
+    "[Attiva: Principale] [Una volta per turno] Scegli un’opzione:\n• Metti a riposo fino a 1 Personaggio avversario di costo 4 o inferiore.\n• Riduci di 1 il costo di massimo 1 Personaggio avversario per questo turno."
+  ],
+  "OP06-023": [
+    null,
+    "Metti a riposo fino a 1 Personaggio avversario di costo 4 o inferiore."
+  ],
+  "OP06-025": [
+    "[All’ingresso] Guarda le prime 4 carte del tuo mazzo. Rivela fino a 1 carta di tipo {Fish-Man} o {Merfolk} diversa da [Camie] e aggiungila alla mano. Metti le altre in fondo al mazzo in qualsiasi ordine."
+  ],
+  "OP06-027": [
+    "[Al K.O.] Metti a riposo fino a 1 Personaggio avversario di costo 3 o inferiore."
+  ],
+  "OP06-031": [
+    null,
+    "Gioca dalla mano fino a 1 Personaggio di tipo {Fish-Man} o {Merfolk} di costo 3 o inferiore."
+  ],
+  "OP06-032": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)"
+  ],
+  "OP06-038": [
+    null,
+    "Metti K.O. fino a 1 Personaggio avversario a riposo di costo 3 o inferiore."
+  ],
+  "OP06-039": [
+    null,
+    "Attiva l’effetto [Principale] di questa carta."
+  ],
+  "OP06-040": [
+    null,
+    "Attiva l’effetto [Principale] di questa carta."
+  ],
+  "OP06-041": [
+    "[All’ingresso] Metti a riposo tutti i Personaggi avversari.",
+    "Gioca questa carta."
+  ],
+  "OP06-042": [
+    "[Durante il tuo turno] [Una volta per turno] Quando un DON!! dal tuo campo torna nel tuo mazzo DON!!, pesca 1 carta."
+  ],
+  "OP06-045": [
+    "[All’ingresso] Pesca 2 carte e metti 2 carte dalla mano in fondo al tuo mazzo in qualsiasi ordine."
+  ],
+  "OP06-046": [
+    "[All’ingresso] Metti fino a 1 Personaggio di costo 2 o inferiore in fondo al mazzo del proprietario."
+  ],
+  "OP06-050": [
+    "[All’ingresso] Guarda le prime 5 carte del tuo mazzo. Rivela fino a 1 carta di tipo {Navy} diversa da [Tashigi] e aggiungila alla mano. Metti le altre in fondo al mazzo in qualsiasi ordine."
+  ],
+  "OP06-053": [
+    "[Al K.O.] Metti fino a 1 Personaggio di costo 2 o inferiore in fondo al mazzo del proprietario."
+  ],
+  "OP06-056": [
+    null,
+    "Attiva l’effetto [Principale] di questa carta."
+  ],
+  "OP06-057": [
+    null,
+    "Gioca dalla mano fino a 1 Personaggio di costo 2."
+  ],
+  "OP06-058": [
+    null,
+    "Metti fino a 1 Personaggio di costo 5 o inferiore in fondo al mazzo del proprietario."
+  ],
+  "OP06-059": [
+    null,
+    "Guarda le prime 5 carte del tuo mazzo e disponile in cima o in fondo al mazzo in qualsiasi ordine."
+  ],
+  "OP06-077": [
+    null,
+    "Metti fino a 1 Personaggio avversario di costo 4 o inferiore in fondo al mazzo del proprietario."
+  ],
+  "OP06-078": [
+    "[Principale] Guarda le prime 5 carte del tuo mazzo. Rivela fino a 1 carta diversa da [GERMA 66] il cui tipo include “GERMA” e aggiungila alla mano. Metti le altre in fondo al mazzo in qualsiasi ordine.",
+    "Pesca una carta."
+  ],
+  "OP06-080": [
+    "[DON!! x1] [Quando attacca] Puoi mettere a riposo 2 DON!! nell’area dei costi e scartare 1 carta dalla mano: scarta le prime 2 carte del tuo mazzo e gioca dagli scarti fino a 1 Personaggio di tipo {Thriller Bark Pirates} di costo 4 o inferiore."
+  ],
+  "OP06-084": [
+    "[Al K.O.] Fino a 1 tuo Leader o Personaggio ottiene +1000 di potenza per questo turno."
+  ],
+  "OP06-087": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)"
+  ],
+  "OP06-095": [
+    null,
+    "Pesca 2 carte e scarta 1 carta dalla mano."
+  ],
+  "OP06-096": [
+    null,
+    "Attiva l’effetto [Contromossa] di questa carta."
+  ],
+  "OP06-097": [
+    "[Principale] Scarta 1 carta dalla mano avversaria.",
+    "Attiva l’effetto [Principale] di questa carta."
+  ],
+  "OP06-101": [
+    null,
+    "Metti K.O. fino a 1 Personaggio avversario di costo 5 o inferiore."
+  ],
+  "OP06-102": [
+    null,
+    "Se hai al massimo 2 carte Vita, gioca questa carta."
+  ],
+  "OP06-106": [
+    "[All’ingresso] Puoi aggiungere alla mano la prima o l’ultima delle tue carte Vita: Metti fino a 1 carta dalla mano in cima alle tue carte Vita."
+  ],
+  "OP06-108": [
+    null,
+    "Fino a 1 tuo Leader o Personaggio di tipo {Land of Wano} ottiene +2000 di potenza per questo turno."
+  ],
+  "OP06-111": [
+    null,
+    "Se hai al massimo 2 carte Vita, gioca questa carta."
+  ],
+  "OP06-115": [
+    "[Contromossa] Puoi scartare 1 carta dalla mano: Fino a 1 tuo Leader o Personaggio ottiene +3000 di potenza per questa battaglia.",
+    "Se non hai carte Vita, puoi mettere la prima carta del tuo mazzo in cima alle tue carte Vita. Poi scarta 1 carta dalla mano."
+  ],
+  "OP06-116": [
+    null,
+    "Pesca una carta."
+  ],
+  "OP06-118": [
+    "[Quando attacca] [Una volta per turno] ➀ (Puoi mettere a riposo il numero indicato di DON!! nella tua area dei costi.): Rendi attivo questo Personaggio.\n[Attiva: Principale] [Una volta per turno] ➁ (Puoi mettere a riposo il numero indicato di DON!! nella tua area dei costi.): Rendi attivo questo Personaggio."
+  ],
+  "OP07-001": [
+    "[Attiva: Principale] [Una volta per turno] Riassegna a 1 tuo Personaggio fino a 2 dei tuoi DON!! già assegnati."
+  ],
+  "OP07-005": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)\n[All’ingresso] Riduci di 2000 la potenza di massimo 1 Personaggio avversario per questo turno."
+  ],
+  "OP07-008": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)",
+    "Gioca questa carta."
+  ],
+  "OP07-010": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)\n[Quando l’avversario attacca] [Una volta per turno] Puoi scartare 1 carta dalla mano: Fino a 1 tuo Leader o Personaggio ottiene +2000 di potenza per questa battaglia."
+  ],
+  "OP07-011": [
+    "[DON!! x1] [Quando attacca] Metti K.O. fino a 1 Personaggio avversario di potenza 2000 o inferiore."
+  ],
+  "OP07-012": [
+    "[All’ingresso] Riduci di 1000 la potenza di massimo 1 Personaggio avversario per questo turno."
+  ],
+  "OP07-015": [
+    "[Rapidità] (Questa carta può attaccare nel turno in cui viene giocata.)\n[All’ingresso] Assegna fino a 2 DON!! a riposo al tuo Leader o a 1 dei tuoi Personaggi."
+  ],
+  "OP07-016": [
+    null,
+    "Attiva l’effetto [Principale] di questa carta."
+  ],
+  "OP07-017": [
+    null,
+    "Attiva l’effetto [Principale] di questa carta."
+  ],
+  "OP07-018": [
+    null,
+    "Attiva l’effetto [Contromossa] di questa carta."
+  ],
+  "OP07-035": [
+    null,
+    "Metti K.O. fino a 1 Personaggio avversario a riposo di costo 4 o inferiore."
+  ],
+  "OP07-038": [
+    "[Durante il tuo turno] [Una volta per turno] Puoi attivare questo effetto quando un tuo effetto rimuove un Personaggio dal campo. Se hai al massimo 5 carte in mano, pesca 1 carta."
+  ],
+  "OP07-039": [
+    "[DON!! x1] [Quando attacca] Guarda le prime 3 carte del tuo mazzo e disponile in cima o in fondo al mazzo in qualsiasi ordine."
+  ],
+  "OP07-041": [
+    "[All’ingresso] Guarda le prime 5 carte del tuo mazzo. Rivela fino a 1 carta di tipo {Amazon Lily} o {Kuja Pirates} diversa da [Gloriosa (Grandma Nyon)] e aggiungila alla mano. Metti le altre in fondo al mazzo in qualsiasi ordine."
+  ],
+  "OP07-044": [
+    "[All’ingresso] Pesca 1 carta."
+  ],
+  "OP07-046": [
+    "[All’ingresso] Guarda le prime 5 carte del tuo mazzo. Rivela fino a 1 carta di tipo {The Seven Warlords of the Sea} e aggiungila alla mano. Metti le altre in fondo al mazzo in qualsiasi ordine."
+  ],
+  "OP07-054": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)\n[All’ingresso] Pesca 1 carta."
+  ],
+  "OP07-055": [
+    null,
+    "Puoi far tornare 1 tuo Personaggio in mano al proprietario: fai tornare in mano al proprietario fino a 1 Personaggio avversario di costo 5 o inferiore."
+  ],
+  "OP07-056": [
+    null,
+    "Pesca 2 carte e metti 2 carte dalla mano in fondo al tuo mazzo in qualsiasi ordine."
+  ],
+  "OP07-057": [
+    null,
+    "Pesca una carta."
+  ],
+  "OP07-059": [
+    "[Quando attacca] DON!! −3 (puoi rimettere 3 DON!! dal tuo campo nel tuo mazzo DON!!): se hai almeno 3 Personaggi di tipo {Foxy Pirates}, scegli il Leader avversario a riposo e fino a 1 Personaggio avversario. Le carte scelte non tornano attive nella prossima fase di ripristino dell’avversario."
+  ],
+  "OP07-061": [
+    "[All’ingresso] DON!! −1 (Puoi rimettere nel mazzo DON!! il numero indicato di DON!! dal tuo campo.): Se il tuo Leader è di tipo {The Vinsmoke Family}, pesca 1 carta."
+  ],
+  "OP07-068": [
+    "[DON!! x1] [Quando attacca] Se hai sul campo un numero di DON!! pari o inferiore a quello avversario, aggiungi fino a 1 DON!! dal tuo mazzo DON!! e mettilo a riposo."
+  ],
+  "OP07-074": [
+    "[Attiva: Principale] Puoi scartare questo Personaggio: Se il tuo Leader è di tipo {Foxy Pirates}, aggiungi fino a 1 DON!! dal tuo mazzo DON!! e mettilo a riposo."
+  ],
+  "OP07-076": [
+    null,
+    "Aggiungi fino a 1 DON!! dal tuo mazzo DON!! e rendilo attivo."
+  ],
+  "OP07-077": [
+    null,
+    "Attiva l’effetto [Principale] di questa carta."
+  ],
+  "OP07-078": [
+    null,
+    "Aggiungi fino a 1 DON!! dal tuo mazzo DON!! e rendilo attivo."
+  ],
+  "OP07-079": [
+    "[Quando attacca] Puoi scartare le prime 2 carte del tuo mazzo: riduci di 1 il costo di massimo 1 Personaggio avversario per questo turno."
+  ],
+  "OP07-081": [
+    "[DON!! x1] [Durante il tuo turno] Il costo di tutti i Personaggi avversari diminuisce di 1."
+  ],
+  "OP07-084": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)"
+  ],
+  "OP07-094": [
+    null,
+    "Fai tornare in mano al proprietario fino a 1 tuo Personaggio."
+  ],
+  "OP07-095": [
+    null,
+    "Fino a un tuo Leader o Personaggio ottiene +1000 di potenza per questo turno."
+  ],
+  "OP07-096": [
+    null,
+    "Metti K.O. fino a 1 Personaggio avversario di costo 3 o inferiore."
+  ],
+  "OP07-097": [
+    "Questo Leader non può attaccare.\n[Attiva: Principale] [Una volta per turno] Puoi mettere a riposo 1 DON!! nell’area dei costi: scegli dalla mano fino a 1 carta di tipo {Egghead} di costo 5 o inferiore. Giocala oppure mettila a faccia in su in cima alle tue carte Vita."
+  ],
+  "OP07-098": [
+    null,
+    "Se il tuo Leader è [Vegapunk], gioca questa carta."
+  ],
+  "OP07-099": [
+    null,
+    "Fino a 1 tuo Leader o Personaggio di tipo {Egghead} ottiene +2000 di potenza fino alla fine del tuo prossimo turno."
+  ],
+  "OP07-100": [
+    null,
+    "Se il tuo Leader è [Vegapunk], gioca questa carta."
+  ],
+  "OP07-101": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)",
+    "Se il tuo Leader è [Vegapunk], gioca questa carta."
+  ],
+  "OP07-102": [
+    null,
+    "Fai tornare in mano al proprietario fino a 1 Personaggio avversario di costo 4 o inferiore e aggiungi questa carta alla mano."
+  ],
+  "OP07-103": [
+    null,
+    "Fino a 1 tuo Personaggio di tipo {Egghead} ottiene [Bloccante] per questo turno. Poi aggiungi questa carta alla mano."
+  ],
+  "OP07-104": [
+    null,
+    "Se il tuo Leader è di tipo {Egghead}, pesca 2 carte."
+  ],
+  "OP07-105": [
+    null,
+    "Se il tuo Leader è [Vegapunk], gioca questa carta."
+  ],
+  "OP07-106": [
+    "[DON!! x1] [Quando attacca] Se hai al massimo 1 carta Vita, Metti K.O. fino a 1 Personaggio avversario di costo 3 o inferiore."
+  ],
+  "OP07-107": [
+    null,
+    "Pesca 1 carta. Poi, se hai al massimo 1 carta Vita, gioca questa carta."
+  ],
+  "OP07-109": [
+    null,
+    "Metti K.O. fino a 1 Personaggio avversario di costo 4 o inferiore."
+  ],
+  "OP07-110": [
+    "[All’ingresso] Puoi aggiungere alla mano la prima o l’ultima delle tue carte Vita: Metti K.O. fino a 1 Personaggio avversario di costo 2 o inferiore.",
+    "Se il tuo Leader è [Vegapunk], gioca questa carta."
+  ],
+  "OP07-111": [
+    "[All’ingresso] Guarda le prime 5 carte del tuo mazzo. Rivela fino a 1 carta di tipo {Egghead} diversa da [Lilith] e aggiungila alla mano. Metti le altre in fondo al mazzo in qualsiasi ordine.",
+    "Se il tuo Leader è [Vegapunk], gioca questa carta."
+  ],
+  "OP07-113": [
+    null,
+    "Se il tuo Leader è di tipo {Egghead}, metti a riposo fino a 1 Leader o Personaggio avversario."
+  ],
+  "OP07-114": [
+    "[Principale] Guarda le prime 5 carte del tuo mazzo. Rivela fino a 1 carta di tipo {Egghead} diversa da [He Possesses the World's Most Brilliant Mind] e aggiungila alla mano. Metti le altre in fondo al mazzo in qualsiasi ordine.",
+    "Pesca una carta."
+  ],
+  "OP07-115": [
+    null,
+    "Gioca dagli scarti fino a 1 tuo Personaggio di tipo {Egghead} di costo 5 o inferiore."
+  ],
+  "OP07-117": [
+    null,
+    "Gioca questa carta."
+  ],
+  "OP08-001": [
+    "[Attiva: Principale] [Una volta per turno] Scegli fino a 3 tuoi Personaggi di tipo {Animal} o {Drum Kingdom} e assegna a ciascuno fino a 1 DON!! a riposo."
+  ],
+  "OP08-002": [
+    "[DON!! x1] [Attiva: Principale] [Una volta per turno] Pesca 1 carta e metti 1 carta dalla mano in cima o in fondo al mazzo. Poi riduci di 2000 la potenza di massimo 1 Personaggio avversario per questo turno."
+  ],
+  "OP08-003": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)"
+  ],
+  "OP08-008": [
+    "[All’ingresso] Riduci di 1000 la potenza di massimo 1 Personaggio avversario per questo turno.\n[DON!! x1] [Attiva: Principale] [Una volta per turno] Puoi aggiungere alla mano la prima delle tue carte Vita: Questo Personaggio ottiene [Rapidità] per questo turno.\n(Questa carta può attaccare nel turno in cui viene giocata.)"
+  ],
+  "OP08-012": [
+    "[DON!! x2] [Quando attacca] Se il tuo Leader è di tipo {Drum Kingdom}, Metti K.O. fino a 1 Personaggio avversario di potenza 4000 o inferiore."
+  ],
+  "OP08-013": [
+    "[DON!! x2] Questo Personaggio ottiene [Rapidità].\n(Questa carta può attaccare nel turno in cui viene giocata.)"
+  ],
+  "OP08-017": [
+    null,
+    "Fino a un tuo Leader o Personaggio ottiene +1000 di potenza per questo turno."
+  ],
+  "OP08-018": [
+    null,
+    "Riduci di 3000 la potenza di massimo 1 Leader o Personaggio avversario per questo turno."
+  ],
+  "OP08-019": [
+    null,
+    "Metti K.O. fino a 1 Personaggio avversario di potenza 5000 o inferiore."
+  ],
+  "OP08-021": [
+    "[Attiva: Principale] [Una volta per turno] Se hai un Personaggio di tipo {Minks}, metti a riposo fino a 1 Personaggio avversario di costo 5 o inferiore."
+  ],
+  "OP08-034": [
+    "[All’ingresso] Guarda le prime 5 carte del tuo mazzo. Rivela fino a 1 carta di tipo {Minks} diversa da [Wanda] e aggiungila alla mano. Metti le altre in fondo al mazzo in qualsiasi ordine."
+  ],
+  "OP08-036": [
+    null,
+    "Metti a riposo fino a 1 Personaggio avversario."
+  ],
+  "OP08-037": [
+    null,
+    "Pesca una carta."
+  ],
+  "OP08-038": [
+    null,
+    "Metti a riposo fino a 1 Personaggio avversario di costo 3 o inferiore."
+  ],
+  "OP08-042": [
+    "[DON!! x1] [Quando attacca] Fai tornare in mano al proprietario fino a 1 Personaggio di costo 3 o inferiore."
+  ],
+  "OP08-053": [
+    null,
+    "Pesca una carta."
+  ],
+  "OP08-056": [
+    null,
+    "Gioca questa carta."
+  ],
+  "OP08-057": [
+    "[Attiva: Principale] [Una volta per turno] DON!! −2 (puoi rimettere 2 DON!! dal tuo campo nel tuo mazzo DON!!): scegli un’opzione.\n• Se hai al massimo 5 carte in mano, pesca 1 carta.\n• Riduci di 2 il costo di massimo 1 Personaggio avversario per questo turno."
+  ],
+  "OP08-058": [
+    "[Quando attacca] Puoi girare a faccia in su le prime 2 delle tue carte Vita: aggiungi fino a 1 DON!! dal tuo mazzo DON!! e mettilo a riposo."
+  ],
+  "OP08-061": [
+    "[Quando attacca] DON!! −1 (Puoi rimettere nel mazzo DON!! il numero indicato di DON!! dal tuo campo.): Metti K.O. fino a 1 Personaggio avversario di costo 3 o inferiore."
+  ],
+  "OP08-064": [
+    "[Attiva: Principale] [Una volta per turno] DON!! −1 (Puoi rimettere nel mazzo DON!! il numero indicato di DON!! dal tuo campo.): Gioca dalla mano fino a 1 [Biscuit Warrior]."
+  ],
+  "OP08-066": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)\n[Al K.O.] Aggiungi fino a 1 DON!! dal tuo mazzo DON!! e mettilo a riposo."
+  ],
+  "OP08-068": [
+    "[Al K.O.] Aggiungi fino a 1 DON!! dal tuo mazzo DON!! e mettilo a riposo.",
+    "DON!! −1 (Puoi rimettere nel mazzo DON!! il numero indicato di DON!! dal tuo campo.): Gioca questa carta."
+  ],
+  "OP08-075": [
+    null,
+    "Aggiungi fino a 1 DON!! dal tuo mazzo DON!! e rendilo attivo."
+  ],
+  "OP08-076": [
+    null,
+    "Aggiungi fino a 1 DON!! dal tuo mazzo DON!! e rendilo attivo."
+  ],
+  "OP08-080": [
+    "[All’ingresso] Guarda le prime 5 carte del tuo mazzo. Rivela fino a 1 carta di tipo {Animal Kingdom Pirates} diversa da [Queen] e aggiungila alla mano. Metti le altre in fondo al mazzo in qualsiasi ordine."
+  ],
+  "OP08-083": [
+    "[DON!! x1] [Durante il tuo turno] Il costo di tutti i Personaggi avversari diminuisce di 1."
+  ],
+  "OP08-087": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)\n[Attiva: Principale] [Una volta per turno] Riduci di 1 il costo di massimo 1 Personaggio avversario per questo turno."
+  ],
+  "OP08-091": [
+    "[All’ingresso] Puoi scartare 1 carta dalla mano: Metti K.O. fino a 1 Personaggio avversario di costo 3 o inferiore.",
+    "Metti K.O. fino a 1 Personaggio avversario di costo 3 o inferiore."
+  ],
+  "OP08-093": [
+    "[DON!! x1] Il costo di questo Personaggio aumenta di 2."
+  ],
+  "OP08-094": [
+    null,
+    "Attiva l’effetto [Principale] di questa carta."
+  ],
+  "OP08-095": [
+    null,
+    "Fino a 1 tuo Leader o Personaggio ottiene +2000 di potenza per questo turno."
+  ],
+  "OP08-096": [
+    null,
+    "Gioca dagli scarti fino a 1 Personaggio nero di costo 3 o inferiore."
+  ],
+  "OP08-097": [
+    null,
+    "Metti K.O. fino a 1 Personaggio avversario di costo 3 o inferiore."
+  ],
+  "OP08-098": [
+    "[DON!! x1] [Quando attacca] Gioca dalla mano fino a 1 Personaggio di tipo {Shandian Warrior} di costo pari o inferiore al numero dei tuoi DON!! in campo. Se lo fai, aggiungi alla mano la prima delle tue carte Vita."
+  ],
+  "OP08-104": [
+    null,
+    "Puoi scartare 1 carta dalla mano: gioca questa carta. Poi pesca 1 carta."
+  ],
+  "OP08-105": [
+    null,
+    "Pesca 2 carte e scarta 1 carta dalla mano."
+  ],
+  "OP08-106": [
+    null,
+    "Attiva l’effetto [All’ingresso] di questa carta."
+  ],
+  "OP08-111": [
+    "[DON!! x1] [Quando attacca] L’avversario non può attivare [Bloccante] in questa battaglia.",
+    "Puoi scartare 1 carta dalla mano: Se hai al massimo 2 carte Vita, gioca questa carta."
+  ],
+  "OP08-112": [
+    null,
+    "Attiva l’effetto [All’ingresso] di questa carta."
+  ],
+  "OP08-113": [
+    null,
+    "Puoi scartare 1 carta dalla mano: se hai al massimo 2 carte Vita, gioca questa carta e metti K.O. fino a 1 Personaggio avversario di costo 3 o inferiore."
+  ],
+  "OP08-114": [
+    null,
+    "Puoi scartare 1 carta dalla mano: Se hai al massimo 2 carte Vita, gioca questa carta."
+  ],
+  "OP08-115": [
+    null,
+    "Pesca 2 carte e scarta 1 carta dalla mano."
+  ],
+  "OP08-117": [
+    null,
+    "Puoi aggiungere alla mano la prima delle tue carte Vita: Metti fino a 1 carta dalla mano in cima alle tue carte Vita."
+  ],
+  "OP09-002": [
+    "[All’ingresso] Guarda le prime 5 carte del tuo mazzo. Rivela fino a 1 carta di tipo {Red-Haired Pirates} e aggiungila alla mano. Metti le altre in fondo al mazzo in qualsiasi ordine."
+  ],
+  "OP09-003": [
+    "[Quando attacca] Riduci di 2000 la potenza di massimo 1 Personaggio avversario per questo turno."
+  ],
+  "OP09-019": [
+    null,
+    "Pesca una carta."
+  ],
+  "OP09-021": [
+    "[Attiva: Principale] Puoi mettere a riposo questo Luogo: Se il tuo Leader è di tipo {Red-Haired Pirates}, riduci di 1000 la potenza di massimo 1 Personaggio avversario per questo turno."
+  ],
+  "OP09-022": [
+    "I tuoi Personaggi entrano in gioco a riposo.\n[Attiva: Principale] [Una volta per turno] Puoi mettere a riposo 3 dei tuoi DON!!: aggiungi fino a 1 DON!! dal tuo mazzo DON!! e mettilo a riposo, poi gioca dalla mano fino a 1 Personaggio di tipo {ODYSSEY} di costo 5 o inferiore."
+  ],
+  "OP09-032": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)\n[Quando l’avversario attacca] [Una volta per turno] Rendi attivo questo Personaggio."
+  ],
+  "OP09-039": [
+    null,
+    "Metti K.O. fino a 1 Personaggio avversario a riposo di costo 4 o inferiore."
+  ],
+  "OP09-040": [
+    null,
+    "Metti a riposo fino a 1 Personaggio avversario di costo 4 o inferiore."
+  ],
+  "OP09-041": [
+    null,
+    "Metti a riposo fino a 1 Personaggio avversario di costo 4 o inferiore."
+  ],
+  "OP09-047": [
+    "[Doppio attacco] (Questa carta infligge 2 danni.)\n[Al K.O.] Pesca 2 carte e scarta 1 carta dalla mano."
+  ],
+  "OP09-048": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)\n[All’ingresso] Pesca 2 carte e scarta 1 carta dalla mano."
+  ],
+  "OP09-058": [
+    null,
+    "Fai tornare in mano al proprietario fino a 1 Personaggio di costo 3 o inferiore."
+  ],
+  "OP09-059": [
+    null,
+    "Pesca una carta."
+  ],
+  "OP09-062": [
+    "[Esilio] (Quando questa carta infligge danni, la carta colpita viene scartata senza attivarne l’Innesco.)\n[Quando attacca] Puoi scartare dalla mano 1 carta con [Innesco]: aggiungi fino a 1 DON!! dal tuo mazzo DON!! e mettilo a riposo."
+  ],
+  "OP09-071": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)"
+  ],
+  "OP09-072": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)\n[All’ingresso] DON!! −2, Puoi scartare 1 carta dalla mano: Pesca 2 carte."
+  ],
+  "OP09-075": [
+    "[All’ingresso] Puoi aggiungere alla mano la prima delle tue carte Vita: Se il tuo Leader è di tipo {Kid Pirates}, aggiungi fino a 1 DON!! dal tuo mazzo DON!! e rendilo attivo."
+  ],
+  "OP09-079": [
+    null,
+    "Aggiungi fino a 1 DON!! dal tuo mazzo DON!! e rendilo attivo."
+  ],
+  "OP09-085": [
+    "[All’ingresso] Gioca a riposo dagli scarti fino a 1 Personaggio di tipo {Thriller Bark Pirates} di costo 2 o inferiore."
+  ],
+  "OP09-096": [
+    null,
+    "Attiva l’effetto [Principale] di questa carta."
+  ],
+  "OP09-097": [
+    null,
+    "Annulla l’effetto di massimo 1 Leader o Personaggio avversario per questo turno."
+  ],
+  "OP09-098": [
+    null,
+    "Annulla l’effetto di massimo 1 Leader o Personaggio avversario per questo turno."
+  ],
+  "OP09-100": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)",
+    "Se il tuo Leader è di tipo {Revolutionary Army} e tu e il tuo avversario avete in totale al massimo 5 carte Vita, gioca questa carta."
+  ],
+  "OP09-102": [
+    null,
+    "Attiva l’effetto [All’ingresso] di questa carta."
+  ],
+  "OP09-104": [
+    null,
+    "Se il tuo Leader è multicolore, pesca 2 carte."
+  ],
+  "OP09-105": [
+    null,
+    "Se il tuo Leader è di tipo {Egghead}, metti fino a 1 carta dalla cima del tuo mazzo in cima alle tue carte Vita. Poi scarta 2 carte dalla mano."
+  ],
+  "OP09-106": [
+    null,
+    "Se il tuo Leader è [Nico Robin], pesca 3 carte e scarta 2 carte dalla mano."
+  ],
+  "OP09-107": [
+    null,
+    "Gioca dalla mano fino a 1 Personaggio giallo di costo 3 o inferiore."
+  ],
+  "OP09-108": [
+    null,
+    "Se il tuo Leader è di tipo {Revolutionary Army} e tu e il tuo avversario avete in totale al massimo 5 carte Vita, gioca questa carta."
+  ],
+  "OP09-109": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)",
+    "Se il tuo Leader è [Nico Robin], gioca questa carta."
+  ],
+  "OP09-110": [
+    "[All’ingresso] Pesca 2 carte e scarta 2 carte dalla mano.",
+    "Gioca questa carta."
+  ],
+  "OP09-111": [
+    null,
+    "Se il tuo Leader è di tipo {Egghead} e l’avversario ha almeno 6 carte in mano, l’avversario scarta 2 carte dalla mano."
+  ],
+  "OP09-112": [
+    "[All’ingresso] Se hai al massimo 2 carte Vita, pesca 1 carta.",
+    "Se il tuo Leader è di tipo {Revolutionary Army} e tu e il tuo avversario avete in totale al massimo 5 carte Vita, gioca questa carta."
+  ],
+  "OP09-114": [
+    null,
+    "Se tu e l’avversario avete in totale al massimo 5 carte Vita, gioca questa carta."
+  ],
+  "OP09-115": [
+    null,
+    "Pesca una carta."
+  ],
+  "OP09-116": [
+    "[Contromossa] Fino a 1 tuo Leader o Personaggio ottiene +2000 di potenza per questa battaglia.",
+    "Gioca dalla mano fino a 1 Personaggio di tipo {Revolutionary Army} di costo 4 o inferiore."
+  ],
+  "OP09-117": [
+    null,
+    "Pesca una carta."
+  ],
+  "OP10-001": [
+    "[Durante il turno avversario] Tutti i tuoi Personaggi di tipo {Navy} o {Punk Hazard} ottengono +1000 di potenza.\n[Attiva: Principale] [Una volta per turno] Se hai un Personaggio con potenza 7000 o superiore, rendi attivi fino a 2 dei tuoi DON!!"
+  ],
+  "OP10-002": [
+    "[DON!! x2] [Quando attacca] Puoi far tornare in mano al proprietario 1 tuo Personaggio di tipo {Punk Hazard} di costo 2 o superiore: metti K.O. fino a 1 Personaggio avversario di potenza 4000 o inferiore."
+  ],
+  "OP10-003": [
+    "[Fine del tuo turno] Se hai un Personaggio di tipo {Donquixote Pirates} con potenza 6000 o superiore, rendi attivo fino a 1 dei tuoi DON!!\n[Durante il turno avversario] [Una volta per turno] Quando attivi un Evento, aggiungi fino a 1 DON!! dal tuo mazzo DON!! e rendilo attivo."
+  ],
+  "OP10-004": [
+    "[All’ingresso] Guarda le prime 5 carte del tuo mazzo. Rivela fino a 1 carta di tipo {Punk Hazard} diversa da [Vergo] e aggiungila alla mano. Metti le altre in fondo al mazzo in qualsiasi ordine."
+  ],
+  "OP10-005": [
+    "[Durante il tuo turno] Questo Personaggio ottiene +3000 di potenza.\n[Al K.O.] Pesca 1 carta."
+  ],
+  "OP10-007": [
+    "[All’ingresso] Gioca dalla mano fino a 1 Personaggio di tipo {Punk Hazard} di costo 2 o inferiore."
+  ],
+  "OP10-009": [
+    "[All’ingresso] Se il tuo Leader è di tipo {Punk Hazard}, riduci di 3000 la potenza di massimo 1 Personaggio avversario per questo turno."
+  ],
+  "OP10-011": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)\n[Durante il turno avversario] Questo Personaggio ottiene +2000 di potenza."
+  ],
+  "OP10-012": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)"
+  ],
+  "OP10-015": [
+    "[All’ingresso] Riduci di 1000 la potenza di massimo 1 Personaggio avversario per questo turno."
+  ],
+  "OP10-018": [
+    null,
+    "Fino a un tuo Leader o Personaggio ottiene +1000 di potenza per questo turno."
+  ],
+  "OP10-020": [
+    null,
+    "Metti K.O. fino a 1 Personaggio avversario di potenza 3000 o inferiore."
+  ],
+  "OP10-022": [
+    "[DON!! x1] [Attiva: Principale] [Una volta per turno] Se il costo totale dei tuoi Personaggi è almeno 5, puoi far tornare 1 tuo Personaggio in mano al proprietario: rivela la prima delle tue carte Vita. Se è un Personaggio di tipo {Supernovas} di costo 5 o inferiore, puoi giocarlo."
+  ],
+  "OP10-035": [
+    "[Al K.O.] Metti a riposo fino a 1 Leader o Personaggio avversario di costo 5 o inferiore."
+  ],
+  "OP10-039": [
+    null,
+    "Metti a riposo fino a 1 Personaggio avversario di costo 5 o inferiore."
+  ],
+  "OP10-041": [
+    "[Principale] Metti a riposo fino a 1 Personaggio avversario di costo 6 o inferiore. Poi metti K.O. fino a 1 Personaggio avversario a riposo di costo 5 o inferiore.",
+    "Metti a riposo fino a 1 Personaggio avversario di costo 4 o inferiore."
+  ],
+  "OP10-042": [
+    "Il costo di tutti i tuoi Personaggi di tipo {Dressrosa} di costo 2 o superiore aumenta di 1.\n[Durante il turno avversario] [Una volta per turno] Puoi attivare questo effetto quando un tuo Personaggio di tipo {Dressrosa} viene rimosso dal campo da un effetto avversario o messo K.O. Se hai al massimo 5 carte in mano, pesca 1 carta."
+  ],
+  "OP10-045": [
+    "[Quando attacca] [Una volta per turno] Pesca 2 carte e scarta 1 carta dalla mano."
+  ],
+  "OP10-046": [
+    "[All’ingresso] Fai tornare in mano al proprietario fino a 1 Personaggio di costo 5 o inferiore."
+  ],
+  "OP10-052": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)\n[All’ingresso] Metti fino a 1 Personaggio di costo 1 o inferiore in fondo al mazzo del proprietario."
+  ],
+  "OP10-059": [
+    null,
+    "Attiva l’effetto [Principale] di questa carta."
+  ],
+  "OP10-060": [
+    null,
+    "Attiva l’effetto [Principale] di questa carta."
+  ],
+  "OP10-061": [
+    null,
+    "Fai tornare in mano al proprietario fino a 1 Personaggio di costo 2 o inferiore."
+  ],
+  "OP10-064": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)"
+  ],
+  "OP10-066": [
+    "[Quando l’avversario attacca] [Una volta per turno] Puoi mettere a riposo 2 dei tuoi DON!!: Metti a riposo fino a 1 Personaggio avversario di costo 4 o inferiore."
+  ],
+  "OP10-069": [
+    "[DON!! x1] [Quando attacca] DON!! −1 (Puoi rimettere nel mazzo DON!! il numero indicato di DON!! dal tuo campo.): Metti K.O. fino a 1 Personaggio avversario di costo 1 o inferiore."
+  ],
+  "OP10-071": [
+    "[All’ingresso] DON!! −1: Gioca dalla mano fino a 1 Personaggio di tipo {Donquixote Pirates} di costo 5 o inferiore.\n[Quando l’avversario attacca] [Una volta per turno] Puoi mettere a riposo 1 dei tuoi DON!!: Aggiungi fino a 1 DON!! dal tuo mazzo DON!! e mettilo in posizione attiva."
+  ],
+  "OP10-076": [
+    "[All’ingresso] Puoi scartare 1 carta dalla mano: Se il tuo Leader è di tipo {Donquixote Pirates}, aggiungi fino a 1 DON!! dal tuo mazzo DON!! e rendilo attivo."
+  ],
+  "OP10-077": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)\n[Quando blocca] Puoi mettere a riposo 2 dei tuoi DON!!: Aggiungi fino a 1 DON!! dal tuo mazzo DON!! e mettilo in posizione attiva."
+  ],
+  "OP10-079": [
+    null,
+    "Aggiungi fino a 1 DON!! dal tuo mazzo DON!! e rendilo attivo."
+  ],
+  "OP10-080": [
+    null,
+    "Aggiungi fino a 1 DON!! dal tuo mazzo DON!! e rendilo attivo."
+  ],
+  "OP10-090": [
+    "[Bloccante]\n[Al K.O.] Gioca a riposo dagli scarti fino a 1 Personaggio di tipo {Dressrosa} di costo 3 o inferiore."
+  ],
+  "OP10-094": [
+    "[DON!! x1] Questo Personaggio ottiene [Doppio attacco]."
+  ],
+  "OP10-096": [
+    null,
+    "Metti K.O. fino a 1 Personaggio avversario di tipo {The Seven Warlords of the Sea} di costo 4 o inferiore."
+  ],
+  "OP10-097": [
+    null,
+    "Pesca 2 carte e scarta 1 carta dalla mano."
+  ],
+  "OP10-098": [
+    null,
+    "Annulla per questo turno gli effetti di massimo 1 Leader e di massimo 1 Personaggio dell’avversario."
+  ],
+  "OP10-100": [
+    null,
+    "Se il tuo Leader è di tipo {Revolutionary Army} e tu e il tuo avversario avete in totale al massimo 5 carte Vita, gioca questa carta."
+  ],
+  "OP10-110": [
+    null,
+    "Se hai al massimo 2 carte Vita, gioca questa carta."
+  ],
+  "OP10-113": [
+    null,
+    "Puoi scartare 1 carta dalla mano: Se il tuo Leader è di tipo {Supernovas}, gioca questa carta."
+  ],
+  "OP10-115": [
+    null,
+    "Metti K.O. fino a 1 Personaggio avversario di costo pari o inferiore al numero di carte Vita dell’avversario."
+  ],
+  "OP10-116": [
+    null,
+    "Pesca 2 carte e scarta 1 carta dalla mano."
+  ],
+  "OP10-117": [
+    null,
+    "Pesca una carta."
+  ],
+  "EB01-056": [
+    "[All’ingresso] Puoi aggiungere alla mano la prima o l’ultima delle tue carte Vita: Pesca 1 carta."
+  ],
+  "OP11-001": [
+    "I tuoi Personaggi di tipo {SWORD} possono attaccare i Personaggi nel turno in cui vengono giocati.\n[Una volta per turno] Se un tuo Personaggio di tipo {Navy} con potenza base 7000 o inferiore sta per essere rimosso dal campo da un effetto avversario, puoi invece mettere 3 carte dai tuoi scarti in fondo al mazzo in qualsiasi ordine."
+  ],
+  "OP11-002": [
+    "[All’ingresso] Riduci di 1000 la potenza di massimo 1 Personaggio avversario per questo turno. Poi metti K.O. fino a 1 Personaggio avversario di potenza 0 o inferiore."
+  ],
+  "OP11-004": [
+    "[All’ingresso] Guarda le prime 5 carte del tuo mazzo. Rivela fino a 1 carta di tipo {Navy} diversa da [Kujyaku] e aggiungila alla mano. Metti le altre in fondo al mazzo in qualsiasi ordine.\n[Attiva: Principale] Puoi scartare questo Personaggio: Fino a 1 tuo Personaggio ottiene +1000 di potenza per questo turno."
+  ],
+  "OP11-008": [
+    "[Bloccante]\n[All’ingresso] Puoi scartare 1 carta dalla mano: Se il tuo Leader è di tipo {Navy}, riduci di 6000 la potenza di massimo 1 Personaggio avversario per questo turno."
+  ],
+  "OP11-016": [
+    "[Attiva: Principale] [Una volta per turno] Assegna fino a 1 DON!! a riposo al tuo Leader o a 1 dei tuoi Personaggi."
+  ],
+  "OP11-018": [
+    "[Principale] Riduci di 4000 la potenza di massimo 1 Personaggio avversario per questo turno. Poi metti K.O. fino a 1 Personaggio avversario di potenza 6000 o inferiore.",
+    "Metti K.O. fino a 1 Personaggio avversario di potenza 6000 o inferiore."
+  ],
+  "OP11-019": [
+    null,
+    "Fino a un tuo Leader o Personaggio ottiene +1000 di potenza per questo turno."
+  ],
+  "OP11-020": [
+    null,
+    "Metti K.O. fino a 1 Personaggio avversario di potenza 4000 o inferiore."
+  ],
+  "OP11-021": [
+    "[Fine del tuo turno] Se hai al massimo 6 carte in mano, rendi attivi fino a 1 dei tuoi Personaggi di tipo {Fish-Man} o {Merfolk} e fino a 1 dei tuoi DON!!"
+  ],
+  "OP11-022": [
+    "Questo Leader non può attaccare.\n[Attiva: Principale] [Una volta per turno] Puoi mettere a riposo 1 dei tuoi DON!! e girare a faccia in su la prima carta delle tue Vite: gioca dalla mano fino a 1 Personaggio di tipo {Neptunian} o [Megalo] con costo pari o inferiore al numero di DON!! sul tuo campo."
+  ],
+  "OP11-023": [
+    null,
+    "Metti a riposo fino a 1 Personaggio avversario di costo 4 o inferiore."
+  ],
+  "OP11-028": [
+    null,
+    "Metti K.O. fino a 1 Personaggio avversario a riposo di costo 3 o inferiore."
+  ],
+  "OP11-029": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)\n[All’ingresso] Metti a riposo fino a 1 Personaggio avversario di costo 1 o inferiore."
+  ],
+  "OP11-037": [
+    null,
+    "Pesca una carta."
+  ],
+  "OP11-039": [
+    null,
+    "Metti a riposo fino a 1 Personaggio avversario di costo 4 o inferiore."
+  ],
+  "OP11-040": [
+    "Puoi attivare questo effetto all’inizio del tuo turno. Se hai almeno 8 DON!! sul tuo campo, guarda le prime 5 carte del tuo mazzo, rivela fino a 1 carta di tipo {Straw Hat Crew} e aggiungila alla mano. Poi metti le altre in cima o in fondo al mazzo in qualsiasi ordine."
+  ],
+  "OP11-041": [
+    "[Durante il tuo turno] [Una volta per turno] Quando una carta viene rimossa dalle tue Vite o da quelle avversarie, puoi attivare questo effetto. Se hai al massimo 7 carte in mano, pesca 1 carta.\n[DON!! x1] [Quando l’avversario attacca] [Una volta per turno] Puoi scartare 1 carta dalla mano: questo Leader ottiene +2000 di potenza per questo turno."
+  ],
+  "OP11-042": [
+    "[All’ingresso] Puoi scartare dalla mano 1 carta di tipo {Firetank Pirates}: Questo Personaggio ottiene [Rapidità] per questo turno.\n(Questa carta può attaccare nel turno in cui viene giocata.)"
+  ],
+  "OP11-059": [
+    null,
+    "Fai tornare in mano al proprietario fino a 1 Personaggio di costo 2 o inferiore."
+  ],
+  "OP11-060": [
+    null,
+    "Attiva l’effetto [Principale] di questa carta."
+  ],
+  "OP11-061": [
+    null,
+    "Metti fino a 1 Personaggio di costo 1 o inferiore in fondo al mazzo del proprietario."
+  ],
+  "OP11-069": [
+    "[All’ingresso] Puoi aggiungere alla mano la prima delle tue carte Vita: Se il tuo Leader è di tipo {Big Mom Pirates}, aggiungi fino a 1 DON!! dal tuo mazzo DON!! e rendilo attivo."
+  ],
+  "OP11-075": [
+    null,
+    "Attiva l’effetto [All’ingresso] di questa carta."
+  ],
+  "OP11-090": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)"
+  ],
+  "OP11-098": [
+    null,
+    "Fino a un tuo Leader o Personaggio ottiene +1000 di potenza per questo turno."
+  ],
+  "OP11-099": [
+    null,
+    "Attiva l’effetto [Principale] di questa carta."
+  ],
+  "OP11-106": [
+    "[All’ingresso] Puoi aggiungere alla mano la prima o l’ultima delle tue carte Vita: Metti K.O. fino a 1 Personaggio avversario di costo 5 o inferiore."
+  ],
+  "OP11-115": [
+    null,
+    "Metti K.O. fino a 1 Personaggio avversario di costo 2 o inferiore."
+  ],
+  "OP11-116": [
+    null,
+    "Metti fino a 1 Personaggio avversario di costo 4 o inferiore a faccia in su in cima o in fondo alle carte Vita del proprietario."
+  ],
+  "OP12-001": [
+    "Per le regole del gioco, non puoi includere nel mazzo carte con costo 5 o superiore.\n[Attiva: Principale] [Una volta per turno] Puoi rivelare 2 Eventi dalla mano: fino a 1 dei tuoi Personaggi con potenza base 4000 o inferiore ottiene +2000 di potenza per questo turno."
+  ],
+  "OP12-008": [
+    "[Bloccante]\n[Quando l’avversario attacca] [Una volta per turno] Puoi scartare 1 carta dalla mano: Riduci di 2000 la potenza di massimo 1 Leader o Personaggio avversario per questo turno."
+  ],
+  "OP12-033": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)\n[Quando blocca] Metti a riposo fino a 1 Personaggio avversario di costo 5 o inferiore."
+  ],
+  "OP12-041": [
+    "[Attiva: Principale] [Una volta per turno] DON!! −1: attiva dalla mano fino a 1 Evento di tipo {Straw Hat Crew} con costo base 3 o inferiore.\n[Quando attacca] Se hai sul campo un numero di DON!! pari o inferiore a quello avversario, aggiungi fino a 1 DON!! dal tuo mazzo DON!! e mettilo a riposo."
+  ],
+  "OP12-058": [
+    null,
+    "Pesca una carta."
+  ],
+  "OP12-061": [
+    "[Una volta per turno] Se il tuo [Trafalgar Law] sta per essere messo K.O., puoi invece aggiungere alla mano la prima carta delle tue Vite.\n[Attiva: Principale] [Una volta per turno] DON!! −1: la prossima volta che giochi dalla mano [Trafalgar Law] con costo 4 o superiore in questo turno, riducine il costo di 2."
+  ],
+  "OP12-075": [
+    null,
+    "DON!! −1: Gioca questa carta."
+  ],
+  "OP12-077": [
+    null,
+    "Pesca una carta."
+  ],
+  "OP12-080": [
+    null,
+    "Gioca questa carta."
+  ],
+  "OP12-081": [
+    "Quando questo Leader attacca il Leader avversario, se hai almeno 2 Personaggi con costo 8 o superiore, pesca 1 carta.\n[Una volta per turno] Puoi attivare questo effetto quando l’avversario gioca un Personaggio con costo base 8 o superiore oppure gioca un Personaggio tramite l’effetto di un Personaggio. L’avversario aggiunge alla mano la prima carta delle proprie Vite."
+  ],
+  "OP12-096": [
+    null,
+    "Pesca 1 carta e scarta la prima carta del tuo mazzo."
+  ],
+  "OP12-097": [
+    null,
+    "Attiva l’effetto [Principale] di questa carta."
+  ],
+  "OP12-101": [
+    null,
+    "Se il tuo Leader è di tipo {Supernovas}, gioca questa carta."
+  ],
+  "OP12-104": [
+    null,
+    "Metti K.O. fino a 1 Personaggio avversario di costo 4 o inferiore."
+  ],
+  "OP12-106": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)"
+  ],
+  "OP12-109": [
+    null,
+    "Metti K.O. fino a 1 Personaggio avversario di costo 1 o inferiore e aggiungi questa carta alla mano."
+  ],
+  "OP12-112": [
+    null,
+    "Se il tuo Leader è multicolore, pesca 2 carte."
+  ],
+  "OP12-116": [
+    null,
+    "Pesca una carta."
+  ],
+  "OP13-001": [
+    "[DON!! x1] [Quando l’avversario attacca] Se hai al massimo 5 DON!! attivi, puoi mettere a riposo un numero qualsiasi dei tuoi DON!! Per ogni DON!! messo a riposo in questo modo, questo Leader o fino a 1 dei tuoi Personaggi di tipo {Straw Hat Crew} ottiene +2000 di potenza per questa battaglia."
+  ],
+  "OP13-002": [
+    "[Quando l’avversario attacca] [Una volta per turno] Puoi scartare 1 carta dalla mano: fino a 1 Leader o Personaggio avversario perde 2000 di potenza per questa battaglia.\n[DON!! x1] [Una volta per turno] Quando subisci danni o un tuo Personaggio con potenza base 6000 o superiore viene messo K.O., pesca 1 carta."
+  ],
+  "OP13-003": [
+    "Se hai DON!! sul campo, assegna al tuo Leader 1 dei DON!! messi in campo durante la tua fase DON!!\nSe hai al massimo 9 DON!! sul campo, questo Leader perde 2000 di potenza."
+  ],
+  "OP13-007": [
+    "[Attiva: Principale] Puoi assegnare 1 DON!! attivo al tuo Leader o a un tuo Personaggio e scartare questo Personaggio: fino a 1 Personaggio avversario perde 3000 di potenza per questo turno."
+  ],
+  "OP13-013": [
+    "[All’ingresso] Metti K.O. fino a 1 Personaggio avversario di potenza 0 o inferiore."
+  ],
+  "OP13-014": [
+    null,
+    "Fino a 1 delle tue carte [Portgas.D.Ace] ottiene +3000 di potenza per questo turno."
+  ],
+  "OP13-020": [
+    "[Principale] Riduci di 5000 la potenza di massimo 1 Personaggio avversario per questo turno.",
+    "Attiva l’effetto [Principale] di questa carta."
+  ],
+  "OP13-030": [
+    "[All’ingresso] Rendi attivi fino a 2 dei tuoi DON!!"
+  ],
+  "OP13-033": [
+    "[Al K.O.] Metti a riposo fino a 2 carte avversarie."
+  ],
+  "OP13-038": [
+    null,
+    "Metti a riposo fino a 1 Personaggio avversario di costo 5 o inferiore."
+  ],
+  "OP13-039": [
+    "[Contromossa] Metti K.O. fino a 1 Personaggio avversario a riposo di costo 4 o inferiore.",
+    "Attiva l’effetto [Contromossa] di questa carta."
+  ],
+  "OP13-041": [
+    "[All’ingresso] Pesca 2 carte."
+  ],
+  "OP13-056": [
+    "[Quando attacca] Se il tipo del tuo Leader include “Whitebeard Pirates”, pesca 1 carta."
+  ],
+  "OP13-059": [
+    null,
+    "Pesca una carta."
+  ],
+  "OP13-065": [
+    "[All’ingresso] Guarda le prime 5 carte del tuo mazzo. Rivela fino a 1 carta diversa da [Shanks] il cui tipo include “Roger Pirates” e aggiungila alla mano. Metti le altre in fondo al mazzo in qualsiasi ordine."
+  ],
+  "OP13-079": [
+    "Per le regole del gioco, non puoi includere nel mazzo Eventi di costo 2 o superiore. All’inizio della partita gioca dal mazzo fino a 1 Luogo di tipo {Mary Geoise}.\n[Attiva: Principale] [Una volta per turno] Puoi scartare 1 dei tuoi Personaggi di tipo {Celestial Dragons} o 1 carta dalla mano: pesca 1 carta."
+  ],
+  "OP13-093": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)\n[All’ingresso] Pesca 2 carte e scarta 2 carte dalla mano."
+  ],
+  "OP13-096": [
+    null,
+    "Attiva l’effetto [Principale] di questa carta."
+  ],
+  "OP13-100": [
+    "[Durante il tuo turno] [Una volta per turno] Puoi attivare questo effetto quando giochi un Personaggio con [Innesco]. Assegna fino a 2 DON!! a riposo a 1 dei tuoi Leader o Personaggi."
+  ],
+  "OP13-102": [
+    null,
+    "Pesca 1 carta e metti a riposo fino a 1 Personaggio avversario di costo 3 o inferiore."
+  ],
+  "OP13-106": [
+    null,
+    "Gioca questa carta."
+  ],
+  "OP13-108": [
+    null,
+    "Se hai al massimo 1 carta Vita, metti a riposo fino a 1 Personaggio avversario di costo 7 o inferiore."
+  ],
+  "OP13-109": [
+    null,
+    "Pesca 2 carte e scarta 1 carta dalla mano."
+  ],
+  "OP13-113": [
+    null,
+    "Attiva l’effetto [All’ingresso] di questa carta."
+  ],
+  "OP13-114": [
+    null,
+    "Puoi scartare 1 carta dalla mano: Gioca questa carta."
+  ],
+  "OP13-115": [
+    null,
+    "Pesca una carta."
+  ],
+  "OP13-117": [
+    null,
+    "Pesca una carta."
+  ],
+  "EB04-018": [
+    "[All’ingresso] Puoi mettere a riposo questo Personaggio: Metti K.O. fino a 1 Personaggio avversario a riposo di potenza 8000 o inferiore."
+  ],
+  "EB04-020": [
+    null,
+    "Metti a riposo fino a 1 Personaggio avversario di costo 4 o inferiore."
+  ],
+  "EB04-027": [
+    "[All’ingresso] Pesca 2 carte e scarta 1 carta dalla mano.",
+    "Gioca dalla mano fino a 1 Personaggio con potenza 5000 o inferiore e [Innesco]."
+  ],
+  "EB04-032": [
+    "[All’ingresso] Puoi scartare dalla mano 1 carta di tipo {Animal Kingdom Pirates}: Pesca 2 carte.\n[Attiva: Principale] [Una volta per turno] Puoi mettere a riposo 2 dei tuoi DON!!: Se il tuo Leader è di tipo {Animal Kingdom Pirates}, aggiungi fino a 1 DON!! dal tuo mazzo DON!! e mettilo a riposo."
+  ],
+  "EB04-039": [
+    "[All’ingresso] Aggiungi fino a 1 DON!! dal tuo mazzo DON!! e mettilo in posizione attiva.\n[Attiva: Principale] Puoi scartare questo Personaggio: Gioca dalla mano fino a 1 Personaggio di tipo {Kid Pirates} di costo 5 o inferiore."
+  ],
+  "EB04-041": [
+    null,
+    "Pesca 2 carte e scarta 1 carta dalla mano."
+  ],
+  "OP14-001": [
+    "[Attiva: Principale] [Una volta per turno] Scegli 2 dei tuoi Personaggi di tipo {Supernovas} o {Heart Pirates}. Scambia tra loro le potenze base dei Personaggi scelti per questo turno."
+  ],
+  "OP14-005": [
+    "[Attiva: Principale] [Una volta per turno] Assegna fino a 1 DON!! a riposo al tuo Leader o a 1 dei tuoi Personaggi."
+  ],
+  "OP14-011": [
+    "[DON!! x2] Questo Personaggio ottiene [Bloccante].\n(Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)"
+  ],
+  "OP14-013": [
+    "[All’ingresso] Guarda le prime 5 carte del tuo mazzo. Rivela fino a 1 carta di tipo {Supernovas} diversa da [Monkey.D.Luffy] e aggiungila alla mano. Metti le altre in fondo al mazzo in qualsiasi ordine.\n[Quando attacca] Riduci di 1000 la potenza di massimo 1 Personaggio avversario per questo turno."
+  ],
+  "OP14-018": [
+    null,
+    "Gioca dalla mano fino a 1 Personaggio rosso di potenza 2000 o inferiore."
+  ],
+  "OP14-019": [
+    null,
+    "Pesca una carta."
+  ],
+  "OP14-020": [
+    "Se il Leader avversario ha l’attributo <Taglio>, questo Leader ottiene +1000 di potenza.\n[Attiva: Principale] [Una volta per turno] Puoi mettere a riposo 1 delle tue carte: se in campo c’è un Personaggio di costo 5 o superiore, rendi attivi fino a 3 dei tuoi DON!! Poi, per questo turno, non puoi giocare carte Personaggio."
+  ],
+  "OP14-023": [
+    "[Fine del tuo turno] Rendi attivo questo Personaggio."
+  ],
+  "OP14-036": [
+    null,
+    "Puoi mettere a riposo 1 delle tue carte: metti a riposo fino a 1 Personaggio avversario con potenza base 7000 o inferiore."
+  ],
+  "OP14-040": [
+    "[Attiva: Principale] Puoi scartare 1 carta dalla mano: assegna fino a 2 DON!! a riposo a 1 dei tuoi Leader o Personaggi di tipo {Fish-Man} o {Merfolk}."
+  ],
+  "OP14-041": [
+    "[Durante il turno avversario] Quando giochi un Personaggio, pesca 1 carta.\n[DON!! x1] [Una volta per turno] Quando un tuo Personaggio di tipo {Amazon Lily} o {Kuja Pirates} con potenza base 5000 o superiore viene messo K.O., aggiungi alla mano dell’avversario fino a 1 carta dalla cima delle sue Vite."
+  ],
+  "OP14-043": [
+    "[All’ingresso] Gioca dalla mano fino a 1 Personaggio di tipo {Fish-Man} o {Merfolk} di costo 3 o inferiore.\n[Al K.O.] Pesca 1 carta."
+  ],
+  "OP14-050": [
+    "[All’ingresso] Se il tuo Leader è di tipo {Fish-Man}, pesca 1 carta."
+  ],
+  "OP14-051": [
+    "[DON!! x2] [Al K.O.] Pesca 1 carta."
+  ],
+  "OP14-052": [
+    "[Bloccante]\n[All’ingresso] Puoi scartare 3 carte dalla mano: Gioca dalla mano fino a 1 Personaggio di tipo {Impel Down} di costo 6 o inferiore."
+  ],
+  "OP14-057": [
+    null,
+    "Pesca 2 carte."
+  ],
+  "OP14-059": [
+    null,
+    "Fai tornare in mano al proprietario fino a 1 Personaggio di costo 4 o inferiore."
+  ],
+  "OP14-060": [
+    "[Quando l’avversario attacca] [Una volta per turno] DON!! −1: scegli il tuo Leader o 1 dei tuoi Personaggi di tipo {Donquixote Pirates}. La carta scelta diventa il nuovo bersaglio dell’attacco."
+  ],
+  "OP14-071": [
+    "[Fine del tuo turno] Se il tuo Leader è di tipo {Donquixote Pirates}, aggiungi fino a 1 DON!! dal tuo mazzo DON!! e rendilo attivo."
+  ],
+  "OP14-072": [
+    "[All’ingresso] Aggiungi fino a 1 DON!! dal tuo mazzo DON!! e mettilo in posizione attiva.\n[Al K.O.] DON!! −1: Puoi mettere la prima carta del tuo mazzo in cima alle tue carte Vita."
+  ],
+  "OP14-076": [
+    "[Principale] Puoi mettere a riposo 2 dei tuoi DON!!: Se il tuo Leader è di tipo {Donquixote Pirates}, aggiungi fino a 1 DON!! dal tuo mazzo DON!! e mettilo a riposo.\n[Contromossa] Il tuo Leader ottiene +3000 di potenza per questa battaglia."
+  ],
+  "OP14-079": [
+    "I tuoi effetti non possono rimuovere dal campo i Personaggi avversari.\n[Attiva: Principale] [Una volta per turno] Puoi mettere K.O. 1 dei tuoi Personaggi con un tipo che include “Baroque Works”: riduci di 10 il costo di fino a 1 Personaggio avversario per questo turno. Poi puoi scartare le prime 2 carte del tuo mazzo."
+  ],
+  "OP14-080": [
+    "[Attiva: Principale] [Una volta per turno] Puoi mettere K.O. 1 dei tuoi Personaggi di tipo {Thriller Bark Pirates}: il tuo Leader e tutti i tuoi Personaggi ottengono +1000 di potenza per questo turno.\n[Quando attacca] Puoi scartare 3 carte dalla mano: aggiungi fino a 1 carta dalla cima del tuo mazzo alla cima delle tue Vite."
+  ],
+  "OP14-082": [
+    null,
+    "Gioca a riposo dagli scarti fino a 1 Personaggio di tipo {Thriller Bark Pirates} di costo 2 o inferiore."
+  ],
+  "OP14-085": [
+    "[Al K.O.] Pesca 2 carte e scarta 2 carte dalla mano."
+  ],
+  "OP14-089": [
+    "[Al K.O.] Pesca 2 carte e scarta 2 carte dalla mano.",
+    "Gioca a riposo dagli scarti fino a 1 Personaggio di tipo {Thriller Bark Pirates} di costo 4 o inferiore."
+  ],
+  "OP14-097": [
+    null,
+    "Attiva l’effetto [Principale] di questa carta."
+  ],
+  "OP14-099": [
+    null,
+    "Attiva l’effetto [Principale] di questa carta."
+  ],
+  "OP14-100": [
+    "[Al K.O.] Guarda le prime 3 carte del tuo mazzo. Rivela fino a 1 carta di tipo {Thriller Bark Pirates} e aggiungila alla mano. Metti le altre in fondo al mazzo in qualsiasi ordine.",
+    "Gioca a riposo dagli scarti fino a 1 Personaggio di tipo {Thriller Bark Pirates} di costo 4 o inferiore."
+  ],
+  "OP14-102": [
+    null,
+    "Gioca a riposo dagli scarti fino a 1 Personaggio di tipo {Thriller Bark Pirates} di costo 4 o inferiore."
+  ],
+  "OP14-103": [
+    "[All’ingresso] Puoi aggiungere alla mano la prima o l’ultima delle tue carte Vita: Metti fino a 1 carta dalla mano in cima alle tue carte Vita.",
+    "Gioca questa carta."
+  ],
+  "OP14-104": [
+    null,
+    "Gioca dagli scarti fino a 1 Personaggio di costo 4 o inferiore."
+  ],
+  "OP14-105": [
+    null,
+    "Se il tuo Leader è di tipo {Kuja Pirates}, gioca questa carta."
+  ],
+  "OP14-106": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)",
+    "Gioca questa carta."
+  ],
+  "OP14-107": [
+    null,
+    "Se il tuo Leader è di tipo {Kuja Pirates}, gioca questa carta."
+  ],
+  "OP14-108": [
+    null,
+    "Attiva l’effetto [All’ingresso] di questa carta."
+  ],
+  "OP14-109": [
+    "[Bloccante]",
+    "Gioca a riposo dagli scarti fino a 1 Personaggio di tipo {Thriller Bark Pirates} di costo 4 o inferiore."
+  ],
+  "OP14-110": [
+    null,
+    "Gioca a riposo dagli scarti fino a 1 Personaggio di tipo {Thriller Bark Pirates} di costo 4 o inferiore."
+  ],
+  "OP14-111": [
+    null,
+    "Gioca a riposo dagli scarti fino a 1 Personaggio di tipo {Thriller Bark Pirates} di costo 4 o inferiore."
+  ],
+  "OP14-112": [
+    null,
+    "Gioca dalla mano fino a 1 Personaggio con potenza 6000 o inferiore e [Innesco]."
+  ],
+  "OP14-113": [
+    null,
+    "Se il tuo Leader è di tipo {Kuja Pirates}, gioca questa carta."
+  ],
+  "OP14-114": [
+    null,
+    "Se il tuo Leader è di tipo {Kuja Pirates}, gioca questa carta."
+  ],
+  "OP14-115": [
+    null,
+    "Se il tuo Leader è di tipo {Kuja Pirates}, gioca questa carta."
+  ],
+  "OP14-116": [
+    null,
+    "Pesca una carta."
+  ],
+  "OP14-117": [
+    null,
+    "Gioca a riposo dagli scarti fino a 1 Personaggio di tipo {Thriller Bark Pirates} di costo 4 o inferiore."
+  ],
+  "OP14-118": [
+    null,
+    "Gioca dalla mano fino a 1 Personaggio con potenza 6000 o inferiore e [Innesco]."
+  ],
+  "EB01-023": [
+    "[All’ingresso] Pesca 1 carta."
+  ],
+  "EB04-002": [
+    "[All’ingresso] Guarda le prime 4 carte del tuo mazzo. Rivela fino a 1 carta di tipo {Egghead} o {Straw Hat Crew} diversa da [Jewelry Bonney] e aggiungila alla mano. Metti le altre in fondo al mazzo in qualsiasi ordine."
+  ],
+  "EB04-008": [
+    "[Principale] Se hai al massimo 2 carte Vita, riduci di 3000 la potenza di massimo 1 Personaggio avversario per questo turno.\n[Contromossa] Il tuo Leader ottiene +3000 di potenza per questa battaglia."
+  ],
+  "EB04-049": [
+    null,
+    "Attiva l’effetto [Principale] di questa carta."
+  ],
+  "EB04-051": [
+    null,
+    "Tutti i Personaggi avversari perdono 3000 di potenza per questo turno. Poi, se non hai carte Vita, gioca questa carta."
+  ],
+  "EB04-053": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)\n[Quando blocca] Se hai al massimo 2 carte Vita, pesca 1 carta."
+  ],
+  "EB04-055": [
+    "[Al K.O.] Gioca dalla mano fino a 1 Personaggio di tipo {Revolutionary Army} di costo 4 o inferiore.",
+    "Se il tuo Leader è di tipo {Revolutionary Army} e tu e il tuo avversario avete in totale al massimo 5 carte Vita, gioca questa carta."
+  ],
+  "EB04-059": [
+    null,
+    "Pesca 2 carte e scarta 1 carta dalla mano."
+  ],
+  "EB04-060": [
+    null,
+    "Pesca 2 carte e scarta 1 carta dalla mano."
+  ],
+  "OP15-001": [
+    "[DON!! x1] [Durante il turno avversario] Se i soli Personaggi sul tuo campo sono di tipo {East Blue}, tutti i Personaggi avversari perdono 2000 di potenza.\n[Attiva: Principale] [Una volta per turno] Metti a riposo fino a 1 Personaggio avversario a cui sono assegnati almeno 2 DON!!"
+  ],
+  "OP15-002": [
+    "[Quando attacca]/[Quando l’avversario attacca] Puoi scartare dalla mano un numero qualsiasi di carte Evento o Luogo. Per ogni carta scartata, questo Leader ottiene +1000 di potenza per questa battaglia.\n[Attiva: Principale] [Una volta per turno] Se in questo turno hai attivato un Evento di costo base 3 o superiore, pesca 1 carta."
+  ],
+  "OP15-019": [
+    null,
+    "Riduci di 4000 la potenza di massimo 1 Personaggio avversario per questo turno."
+  ],
+  "OP15-022": [
+    "Per le regole del gioco, non perdi quando rimani con 0 carte nel mazzo. Perdi alla fine del turno in cui il tuo mazzo si svuota.\n[Attiva: Principale] [Una volta per turno] Scarta le prime 4 carte del tuo mazzo. Poi, se hai 0 carte nel mazzo, rendi attivo fino a 1 dei tuoi Personaggi."
+  ],
+  "OP15-037": [
+    "[Principale] Guarda le prime 5 carte del tuo mazzo. Rivela fino a 1 carta di tipo {East Blue} diversa da [The Outcome Will Tell Us Who's Strong and Who's Weak] e aggiungila alla mano. Metti le altre in fondo al mazzo in qualsiasi ordine.",
+    "Pesca una carta."
+  ],
+  "OP15-039": [
+    "Questo Leader non può attaccare.\n[Attiva: Principale] Puoi mettere a riposo questo Leader e far tornare 1 dei tuoi Personaggi di tipo {Dressrosa} in mano al proprietario: gioca dalla mano fino a 1 Personaggio di tipo {Dressrosa} di costo 3."
+  ],
+  "OP15-040": [
+    "[All’ingresso] Guarda le prime 3 carte del tuo mazzo. Rivela fino a 1 carta di tipo {Dressrosa} e aggiungila alla mano. Metti le altre in fondo al mazzo in qualsiasi ordine."
+  ],
+  "OP15-043": [
+    "[All’ingresso] Gioca dalla mano fino a 1 [Bobby Funk]."
+  ],
+  "OP15-050": [
+    "Se hai [Kelly Funk], questo Personaggio ottiene +3000 di potenza."
+  ],
+  "OP15-053": [
+    "[DON!! x1] Questo Personaggio ottiene [Bloccante].\n[All’ingresso] Guarda le prime 3 carte del tuo mazzo. Rivela fino a 1 carta di tipo {Dressrosa} e aggiungila alla mano. Metti le altre in fondo al mazzo in qualsiasi ordine."
+  ],
+  "OP15-056": [
+    null,
+    "Pesca 2 carte."
+  ],
+  "OP15-058": [
+    "Per le regole del gioco, il tuo mazzo DON!! contiene 6 carte.\n[Attiva: Principale] [Una volta per turno] Dal tuo secondo turno in poi, aggiungi fino a 1 DON!! dal tuo mazzo DON!! e rendilo attivo, poi aggiungi fino ad altri 4 DON!! e mettili a riposo. Quindi assegna fino a 4 DON!! a riposo a 1 dei tuoi Personaggi."
+  ],
+  "OP15-079": [
+    "[Al K.O.] Riprendi in mano dagli scarti fino a 1 carta di tipo {Thriller Bark Pirates}.",
+    "Attiva l’effetto [Al K.O.] di questa carta."
+  ],
+  "OP15-097": [
+    null,
+    "Attiva l’effetto [Principale] di questa carta."
+  ],
+  "OP15-098": [
+    "Se l’avversario sta per rimuovere dal campo un tuo Personaggio di tipo {Sky Island} con potenza base 6000 o superiore, puoi invece aggiungere alla mano la prima carta delle tue Vite."
+  ],
+  "OP15-103": [
+    null,
+    "Pesca 1 carta. Poi, se hai al massimo 2 carte Vita, gioca questa carta."
+  ],
+  "OP15-104": [
+    null,
+    "Pesca 2 carte e scarta 1 carta dalla mano."
+  ],
+  "OP15-106": [
+    null,
+    "Pesca 1 carta. Poi gioca dalla mano fino a 1 Personaggio o Luogo giallo di costo 2 o inferiore."
+  ],
+  "OP15-108": [
+    "[All’ingresso] Guarda le prime 3 carte del tuo mazzo. Rivela fino a 1 carta di tipo {Sky Island} e aggiungila alla mano. Metti le altre in fondo al mazzo in qualsiasi ordine."
+  ],
+  "OP15-112": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)\n[All’ingresso] Gioca dalla mano fino a 1 Personaggio di tipo {Shandian Warrior} di costo 3 o inferiore."
+  ],
+  "OP15-113": [
+    "[All’ingresso] Puoi scartare 1 carta dalla mano: Puoi mettere la prima carta del tuo mazzo in cima alle tue carte Vita."
+  ],
+  "OP15-115": [
+    "[Principale] Metti K.O. fino a 1 Personaggio avversario di costo 4 o inferiore. Poi aggiungi alla mano la prima carta delle tue Vite.",
+    "Metti K.O. fino a 1 Personaggio avversario di costo 4 o inferiore."
+  ],
+  "OP15-117": [
+    null,
+    "Se il tuo Leader è di tipo {Sky Island}, pesca 2 carte."
+  ],
+  "OP16-001": [
+    "[Attiva: Principale] [Una volta per turno] Fino a 1 dei tuoi Personaggi [Monkey.D.Luffy] o fino a 1 dei tuoi Personaggi con un tipo che include “Whitebeard Pirates”, con potenza 8000 o superiore, ottiene [Rapidità] per questo turno."
+  ],
+  "OP16-006": [
+    "[All’ingresso] Puoi mettere a riposo 2 dei tuoi DON!!: Metti K.O. fino a 1 Personaggio avversario di potenza 4000 o inferiore."
+  ],
+  "OP16-013": [
+    "[Al K.O.] Metti K.O. fino a 1 Personaggio avversario con potenza base 8000 o inferiore."
+  ],
+  "OP16-019": [
+    null,
+    "Il tuo Leader ottiene +1000 di potenza per questo turno."
+  ],
+  "OP16-022": [
+    "[Attiva: Principale] [Una volta per turno] Se i soli Personaggi sul tuo campo sono di tipo {Impel Down}, rendi attivi fino a 2 dei tuoi DON!!"
+  ],
+  "OP16-027": [
+    "[DON!! x1] Questo Personaggio ottiene +2000 di potenza."
+  ],
+  "OP16-039": [
+    null,
+    "Metti a riposo il Leader avversario."
+  ],
+  "OP16-041": [
+    "[DON!! x1] [Una volta per turno] Puoi attivare questo effetto quando un tuo Personaggio di tipo {Impel Down} viene rimosso dal campo. Gioca dalla mano fino a 1 carta [Prisoner of Impel Down]."
+  ],
+  "OP16-044": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)"
+  ],
+  "OP16-049": [
+    "[Attiva: Principale] Puoi mettere a riposo questo Personaggio: Pesca 1 carta."
+  ],
+  "OP16-052": [
+    "[Attiva: Principale] [Una volta per turno] Assegna fino a 1 DON!! a riposo al tuo Leader o a 1 dei tuoi Personaggi."
+  ],
+  "OP16-057": [
+    null,
+    "Pesca 2 carte e scarta 1 carta dalla mano."
+  ],
+  "OP16-060": [
+    "[Attiva: Principale] Puoi rimettere 8 dei tuoi DON!! attivi nel mazzo DON!!: gioca dalla mano fino a 3 Personaggi di tipo {Admiral} con nomi diversi."
+  ],
+  "OP16-064": [
+    "[All’ingresso] Guarda le prime 5 carte del tuo mazzo. Rivela fino a 1 carta di tipo {Navy} diversa da [Koby] e aggiungila alla mano. Metti le altre in fondo al mazzo in qualsiasi ordine."
+  ],
+  "OP16-070": [
+    "[Bloccante]\n[All’ingresso] Puoi mettere a riposo 2 dei tuoi DON!!: Se il tuo Leader è di tipo {Navy}, aggiungi fino a 1 DON!! dal tuo mazzo DON!! e mettilo a riposo."
+  ],
+  "OP16-072": [
+    "[All’ingresso] Guarda le prime 5 carte del tuo mazzo. Rivela fino a 1 carta di tipo {Impel Down} e aggiungila alla mano. Metti le altre in fondo al mazzo in qualsiasi ordine."
+  ],
+  "OP16-078": [
+    "[All’ingresso] Guarda le prime 5 carte del tuo mazzo. Rivela fino a 1 carta di tipo {Navy} e aggiungila alla mano. Metti le altre in fondo al mazzo in qualsiasi ordine.\n[Attiva: Principale] DON!! −1, Puoi mettere a riposo questo Luogo: Pesca 1 carte e scarta 1 carta dalla mano."
+  ],
+  "OP16-079": [
+    "Quando un Personaggio di tipo {Land of Wano} viene giocato dai tuoi scarti, quel Personaggio ottiene [Rapidità] per questo turno.\n(Questa carta può attaccare nel turno in cui viene giocata.)"
+  ],
+  "OP16-080": [
+    "[Durante il turno avversario] Il costo di tutti i tuoi Personaggi aumenta di 1.\n[Quando l’avversario attacca] [Una volta per turno] Puoi scartare dalla mano 1 carta con [Innesco]: cambia il bersaglio dell’attacco scegliendo questo Leader o uno dei tuoi Personaggi di tipo {Blackbeard Pirates}."
+  ],
+  "OP16-088": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)"
+  ],
+  "OP16-101": [
+    null,
+    "Riprendi in mano dagli scarti fino a 1 [Yamato]."
+  ],
+  "OP16-102": [
+    null,
+    "Attiva l’effetto [Al K.O.] di questa carta."
+  ],
+  "OP16-103": [
+    null,
+    "Attiva l’effetto [Al K.O.] di questa carta."
+  ],
+  "OP16-104": [
+    null,
+    "Pesca 1 carta e gioca dagli scarti fino a 1 Personaggio di tipo {Blackbeard Pirates} di costo 1."
+  ],
+  "OP16-105": [
+    null,
+    "Se hai al massimo 1 carta Vita, gioca dagli scarti fino a 1 [Absalom], 1 [Dr. Hogback] e 1 [Perona], ciascuno di costo 4 o inferiore."
+  ],
+  "OP16-106": [
+    null,
+    "Attiva l’effetto [Al K.O.] di questa carta."
+  ],
+  "OP16-107": [
+    null,
+    "Puoi scartare 1 carta dalla mano: Gioca questa carta."
+  ],
+  "OP16-108": [
+    null,
+    "Pesca 2 carte."
+  ],
+  "OP16-109": [
+    null,
+    "Attiva l’effetto [Al K.O.] di questa carta."
+  ],
+  "OP16-110": [
+    null,
+    "Attiva l’effetto [Al K.O.] di questa carta."
+  ],
+  "OP16-111": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)",
+    "Se hai al massimo 2 carte Vita, gioca questa carta."
+  ],
+  "OP16-113": [
+    null,
+    "Se il tuo Leader è di tipo {Kuja Pirates}, gioca questa carta."
+  ],
+  "OP16-114": [
+    "[Al K.O.] Metti K.O. fino a 1 Personaggio avversario di costo 4 o inferiore.",
+    "Attiva l’effetto [Al K.O.] di questa carta."
+  ],
+  "OP16-115": [
+    null,
+    "Annulla l’effetto di massimo 1 Leader o Personaggio avversario per questo turno."
+  ],
+  "OP16-116": [
+    null,
+    "Pesca 2 carte e scarta 1 carta dalla mano."
+  ],
+  "OP16-117": [
+    null,
+    "Riprendi in mano dagli scarti fino a 1 carta di tipo {Blackbeard Pirates}."
+  ],
+  "OP16-119": [
+    null,
+    "Annulla l’effetto di massimo 1 Personaggio avversario per questo turno. Poi metti K.O. fino a 1 Personaggio avversario di costo 5 o inferiore."
+  ],
+  "OP17-001": [
+    "[Quando l’avversario attacca] [Una volta per turno] Puoi scartare 1 carta dalla mano: Fino a 1 tuo Leader o Personaggio ottiene +4000 di potenza per questa battaglia."
+  ],
+  "OP17-002": [
+    "[Durante il turno avversario] Questo Personaggio ottiene +3000 di potenza."
+  ],
+  "OP17-009": [
+    "[Durante il turno avversario] Questo Personaggio ottiene +3000 di potenza.\n[All’ingresso] Metti K.O. fino a 1 Personaggio avversario con potenza base 2000 o inferiore."
+  ],
+  "OP17-011": [
+    "[DON!! x2] [Quando attacca] Riduci di 4000 la potenza di massimo 1 Personaggio avversario per questo turno."
+  ],
+  "OP17-014": [
+    "[All’ingresso] Metti K.O. fino a 1 Personaggio avversario con potenza base 2000 o inferiore.\n[Quando l’avversario attacca] Puoi scartare questo Personaggio: Il tuo Leader ottiene +1000 di potenza per questa battaglia."
+  ],
+  "OP17-019": [
+    "[Principale] Guarda le prime 5 carte del tuo mazzo. Rivela fino a 1 carta il cui tipo include “Whitebeard Pirates” e aggiungila alla mano. Metti le altre in fondo al mazzo in qualsiasi ordine.",
+    "Il tuo Leader ottiene +1000 di potenza per questo turno."
+  ],
+  "OP17-020": [
+    "[Attiva: Principale] [Una volta per turno] Puoi scartare 1 carta dalla mano o mettere a riposo 1 dei tuoi DON!!: fino a 1 Personaggio avversario a riposo non tornerà attivo nella prossima fase di ripristino dell’avversario."
+  ],
+  "OP17-024": [
+    "[Esilio] (Quando questa carta infligge danni, la carta colpita viene scartata senza attivarne l’Innesco.)\n[All’ingresso] Metti a riposo fino a 1 Personaggio avversario."
+  ],
+  "OP17-028": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)\n[All’ingresso] Metti K.O. fino a 1 Personaggio avversario a riposo di costo 6 o inferiore."
+  ],
+  "OP17-032": [
+    "[All’ingresso] Guarda le prime 3 carte del tuo mazzo. Rivela fino a 1 carta il cui tipo include “Red-Haired Pirates” e aggiungila alla mano. Metti le altre in fondo al mazzo in qualsiasi ordine."
+  ],
+  "OP17-039": [
+    "[Quando attacca] Puoi scartare 1 carta dalla mano: rivela la prima carta del tuo mazzo. Se il suo tipo include “Rocks Pirates”, pesca 2 carte."
+  ],
+  "OP17-046": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)\n[All’ingresso] Metti fino a 1 Personaggio di costo 5 o inferiore in fondo al mazzo del proprietario."
+  ],
+  "OP17-058": [
+    "[Quando attacca]/[Quando l’avversario attacca] [Una volta per turno] DON!! −1: fino a 1 Personaggio avversario perde 2000 di potenza per questo turno."
+  ],
+  "OP17-064": [
+    "[Bloccante]\n[Quando l’avversario attacca] [Una volta per turno] Puoi scartare 1 carta dalla mano: Fino a 1 tuo Leader o Personaggio ottiene +2000 di potenza per questa battaglia."
+  ],
+  "OP17-069": [
+    "[Rapidità: Personaggio] (Questa carta può attaccare i Personaggi nel turno in cui viene giocata.)\n[All’ingresso] DON!! −1: Se il tuo Leader è di tipo {Animal Kingdom Pirates}, riduci di 2000 la potenza di massimo 1 Personaggio avversario per questo turno."
+  ],
+  "OP17-071": [
+    null,
+    "Gioca questa carta."
+  ],
+  "OP17-072": [
+    "[Bloccante]\n[Quando l’avversario attacca] [Una volta per turno] Puoi scartare 1 carta dalla mano: Fino a 1 tuo Leader o Personaggio ottiene +1000 di potenza per questa battaglia."
+  ],
+  "OP17-075": [
+    "[All’ingresso] DON!! −2: Scarta 1 carta dalla mano avversaria."
+  ],
+  "OP17-076": [
+    null,
+    "DON!! −1: Pesca 2 carte."
+  ],
+  "OP17-079": [
+    "Tutti i tuoi Personaggi di costo 12 o superiore ottengono [Bloccante].\n(Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)"
+  ],
+  "OP17-086": [
+    "[All’ingresso] Puoi scartare dalla mano 1 carta di tipo {Elbaph}: Pesca 2 carte."
+  ],
+  "OP17-096": [
+    null,
+    "Riprendi in mano dagli scarti fino a 1 carta di tipo {Elbaph}."
+  ],
+  "OP17-099": [
+    "[Quando attacca] Puoi scartare 1 carta dalla mano: l’avversario sceglie una delle seguenti opzioni:\n• Scarta 1 carta dalla propria mano. Poi aggiunge fino a 1 carta dalla cima del proprio mazzo alla cima delle proprie Vite.\n• Scarta 1 carta dalla tua mano."
+  ],
+  "OP17-101": [
+    "[Attiva: Principale] [Una volta per turno] Puoi aggiungere alla mano la prima delle tue carte Vita: Riduci di 3000 la potenza di massimo 1 Personaggio avversario per questo turno.",
+    "Puoi scartare 1 carta dalla mano: Metti K.O. fino a 1 Personaggio avversario di costo 5 o inferiore."
+  ],
+  "OP17-102": [
+    null,
+    "Gioca questa carta."
+  ],
+  "OP17-103": [
+    null,
+    "Gioca questa carta."
+  ],
+  "OP17-104": [
+    null,
+    "Gioca questa carta."
+  ],
+  "OP17-106": [
+    null,
+    "Gioca questa carta."
+  ],
+  "OP17-107": [
+    null,
+    "Gioca questa carta."
+  ],
+  "OP17-108": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)",
+    "Metti a riposo fino a 1 Personaggio avversario di costo 6 o inferiore."
+  ],
+  "OP17-109": [
+    "[All’ingresso] Puoi scartare dalla mano 1 carta con [Innesco]: Pesca 3 carte.",
+    "Guarda le prime 5 carte del tuo mazzo. Rivela fino a 1 carta di tipo {Big Mom Pirates} e aggiungila alla mano. Metti le altre in fondo al mazzo in qualsiasi ordine."
+  ],
+  "OP17-110": [
+    null,
+    "Gioca questa carta."
+  ],
+  "OP17-111": [
+    null,
+    "Gioca questa carta."
+  ],
+  "OP17-113": [
+    "[All’ingresso] Guarda le prime 3 carte del tuo mazzo. Rivela fino a 1 carta di tipo {Big Mom Pirates} e aggiungila alla mano. Metti le altre in fondo al mazzo in qualsiasi ordine."
+  ],
+  "OP17-114": [
+    null,
+    "Gioca questa carta."
+  ],
+  "OP17-117": [
+    null,
+    "L’avversario può scartare 3 carte dalla mano. Se non lo fa, metti K.O. fino a 1 Personaggio avversario di costo 6 o inferiore."
+  ],
+  "OP18-001": [
+    "Tutti i tuoi Personaggi che hanno sia il tipo {Animal} sia il tipo {Alabasta} ottengono [Rapidità] e +1000 di potenza.\n[Una volta per turno] Quando un tuo Personaggio di tipo {Alabasta} viene messo K.O., pesca 1 carta."
+  ],
+  "OP18-002": [
+    "[All’ingresso] Puoi scartare dalla mano 1 carta di tipo {Alabasta}: Pesca 2 carte."
+  ],
+  "OP18-018": [
+    null,
+    "Fino a 1 tuo Leader o Personaggio ottiene +2000 di potenza per questo turno."
+  ],
+  "OP18-021": [
+    "Tutte le carte Luogo nella tua mano hanno Contrattacco +3000.\n[Attiva: Principale] [Una volta per turno] DON!! −1: gioca dalla mano fino a 1 Luogo di costo 5 o inferiore."
+  ],
+  "OP18-022": [
+    "[DON!! x3] [Quando attacca] [Una volta per turno] Puoi rendere attivo questo Leader. Se lo fai, questo Leader non tornerà attivo nella tua prossima fase di ripristino."
+  ],
+  "OP18-038": [
+    null,
+    "Pesca una carta."
+  ],
+  "OP18-040": [
+    "[Principale] Metti K.O. fino a 1 Personaggio avversario a riposo di costo 7 o inferiore.",
+    "Metti a riposo fino a 1 Personaggio avversario di costo 7 o inferiore."
+  ],
+  "OP18-041": [
+    "Quando viene messo K.O. un tuo Personaggio con un tipo che include “Baroque Works” e potenza base 3000 o superiore, pesca 1 carta e il tuo avversario scarta 1 carta dalla mano."
+  ],
+  "OP18-044": [
+    "[DON!! x1] Questo Personaggio ottiene +1000 di potenza.\n[All’ingresso] Pesca 1 carte e scarta 1 carta dalla mano."
+  ],
+  "OP18-057": [
+    "[Principale] Puoi mettere a riposo 3 dei tuoi DON!!: Fai tornare in mano al proprietario fino a 1 Personaggio di costo 5 o inferiore.\n[Contromossa] Il tuo Leader ottiene +3000 di potenza per questa battaglia."
+  ],
+  "OP18-058": [
+    null,
+    "Attiva l’effetto [Principale] di questa carta."
+  ],
+  "OP18-060": [
+    "[Una volta per turno] Quando un Personaggio viene giocato dai tuoi scarti, pesca 2 carte e scarta 1 carta dalla mano.\n[Attiva: Principale] [Una volta per turno] Puoi scartare 1 carta dalla mano: se hai un Personaggio con potenza base 8000 o superiore, aggiungi fino a 1 DON!! attivo dal tuo mazzo DON!!"
+  ],
+  "OP18-067": [
+    "[All’ingresso] Puoi scartare dalla mano 1 carta di tipo {Big Mom Pirates}: Pesca 2 carte."
+  ],
+  "OP18-074": [
+    null,
+    "DON!! −1: riprendi in mano dagli scarti fino a 2 carte Luogo."
+  ],
+  "OP18-079": [
+    "[Attiva: Principale] Puoi mettere a riposo 2 dei tuoi DON!! e questo Leader e scartare dalla mano 1 carta con un tipo che include “CP”: aggiungi fino a 1 carta dalla cima del tuo mazzo alla cima delle tue Vite."
+  ],
+  "OP18-081": [
+    null,
+    "Gioca a riposo dagli scarti fino a 1 Personaggio di tipo {Thriller Bark Pirates} di costo 4 o inferiore."
+  ],
+  "OP18-086": [
+    "Il costo di questo Personaggio aumenta di 12.\n[Al K.O.] Metti K.O. fino a 1 Personaggio avversario di costo 4 o inferiore."
+  ],
+  "OP18-094": [
+    "[Principale] Guarda le prime 5 carte del tuo mazzo. Rivela fino a 1 carta di tipo {Elbaph} e aggiungila alla mano. Metti le altre in fondo al mazzo in qualsiasi ordine.",
+    "Pesca una carta."
+  ],
+  "OP18-095": [
+    null,
+    "Attiva l’effetto [Principale] di questa carta."
+  ],
+  "OP18-098": [
+    "[Inarrestabile] (Questa carta non può essere bloccata.)"
+  ],
+  "OP18-099": [
+    null,
+    "Se il tipo del tuo Leader include “CP”, pesca 1 carta e metti fino a 1 Personaggio di costo 8 o inferiore in fondo al mazzo del proprietario."
+  ],
+  "OP18-100": [
+    null,
+    "Se il tipo del tuo Leader include “CP”, pesca 1 carta e metti a riposo fino a 1 Leader o Personaggio avversario."
+  ],
+  "OP18-101": [
+    null,
+    "Se il tipo del tuo Leader include “CP”, metti K.O. o a riposo fino a 1 Personaggio avversario di costo 6 o inferiore."
+  ],
+  "OP18-103": [
+    null,
+    "Se il tipo del tuo Leader include “CP”, pesca 1 carta e metti fino a 1 Personaggio di costo 8 o inferiore in fondo al mazzo del proprietario."
+  ],
+  "OP18-104": [
+    "[Esilio] (Quando questa carta infligge danni, la carta colpita viene scartata senza attivarne l’Innesco.)"
+  ],
+  "OP18-105": [
+    null,
+    "Se il tipo del tuo Leader include “CP”, rivela dalla mano fino a 1 carta diversa da [Spandam] il cui tipo include “CP”. Attiva l’effetto [Innesco] della carta rivelata."
+  ],
+  "OP18-106": [
+    "[Doppio attacco] (Questa carta infligge 2 danni.)"
+  ],
+  "OP18-107": [
+    "[Bloccante]",
+    "Se il tipo del tuo Leader include “CP”, metti fino a 1 Personaggio di costo 5 o inferiore in fondo al mazzo del proprietario."
+  ],
+  "OP18-109": [
+    "[Bloccante]",
+    "Se il tipo del tuo Leader include “CP”, metti K.O. o a riposo fino a 1 Personaggio avversario di costo 6 o inferiore."
+  ],
+  "OP18-110": [
+    "[All’ingresso] Guarda le prime 4 carte del tuo mazzo. Rivela fino a 1 carta diversa da [Blueno] il cui tipo include “CP” e aggiungila alla mano. Metti le altre in fondo al mazzo in qualsiasi ordine.",
+    "Pesca 1 carta e metti K.O. fino a 1 Personaggio avversario di costo 2 o inferiore."
+  ],
+  "OP18-111": [
+    "[Rapidità] (Questa carta può attaccare nel turno in cui viene giocata.)"
+  ],
+  "OP18-112": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)"
+  ],
+  "OP18-113": [
+    null,
+    "Se il tipo del tuo Leader include “CP”, pesca 1 carta e metti fino a 1 Personaggio di costo 8 o inferiore in fondo al mazzo del proprietario."
+  ],
+  "OP18-114": [
+    null,
+    "Se il tipo del tuo Leader include “CP”, metti fino a 1 Personaggio di costo 5 o inferiore in fondo al mazzo del proprietario."
+  ],
+  "OP18-115": [
+    "[Principale] Metti K.O. fino a 1 Personaggio avversario di costo 5 o inferiore.",
+    "Se il tipo del tuo Leader include “CP”, pesca 1 carta e metti fino a 1 Personaggio di costo 7 o inferiore in fondo al mazzo del proprietario."
+  ],
+  "OP18-116": [
+    "[Contromossa] Puoi scartare 1 carta dalla mano: Fino a 1 tuo Leader o Personaggio ottiene +3000 di potenza per questa battaglia.",
+    "Se il tipo del tuo Leader include “CP”, metti a riposo fino a 1 Personaggio avversario."
+  ],
+  "EB01-006": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)[DON!! x2] [Quando attacca] Riduci di 3000 la potenza di massimo 1 Personaggio avversario per questo turno."
+  ],
+  "EB01-007": [
+    "[Attiva: Principale] [Una volta per turno] Assegna fino a 1 DON!! a riposo al tuo Leader o a 1 dei tuoi Personaggi."
+  ],
+  "EB01-010": [
+    "[Contromossa] Metti K.O. fino a 1 Personaggio avversario con potenza base 6000 o inferiore.",
+    "Metti K.O. fino a 1 Personaggio avversario con potenza base 5000 o inferiore."
+  ],
+  "EB01-016": [
+    "[Attiva: Principale] Puoi mettere a riposo questo Personaggio: Metti K.O. fino a 1 Personaggio avversario a riposo di costo 1 o inferiore."
+  ],
+  "EB01-017": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)"
+  ],
+  "EB01-020": [
+    null,
+    "Attiva l’effetto [Principale] di questa carta."
+  ],
+  "EB01-028": [
+    null,
+    "Rimetti fino a 1 Personaggio di costo 3 o inferiore in fondo al mazzo del proprietario."
+  ],
+  "EB01-029": [
+    null,
+    "Fai tornare in mano al proprietario fino a 1 Personaggio di costo 8 o inferiore."
+  ],
+  "EB01-030": [
+    null,
+    "Gioca questa carta."
+  ],
+  "EB01-034": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)\n[Quando l’avversario attacca] [Una volta per turno] DON!! −1 (Puoi rimettere nel mazzo DON!! il numero indicato di DON!! dal tuo campo.): Se il tipo del tuo Leader include “Baroque Works”, aggiungi fino a 1 DON!! dal tuo mazzo DON!! e rendilo attivo."
+  ],
+  "EB01-035": [
+    null,
+    "DON!! −1 (Puoi rimettere nel mazzo DON!! il numero indicato di DON!! dal tuo campo.): Gioca questa carta."
+  ],
+  "EB01-036": [
+    "[Rapidità] (Questa carta può attaccare nel turno in cui viene giocata.)\n[Al K.O.] Se il tuo Leader è di tipo {Impel Down}, aggiungi fino a 1 DON!! dal tuo mazzo DON!! e mettilo a riposo."
+  ],
+  "EB01-037": [
+    "[Quando l’avversario attacca] [Una volta per turno] DON!! −1 (Puoi rimettere nel mazzo DON!! il numero indicato di DON!! dal tuo campo.): Metti K.O. fino a 1 Personaggio avversario di costo 2 o inferiore."
+  ],
+  "EB01-038": [
+    null,
+    "DON!! −1: Pesca 2 carte."
+  ],
+  "EB01-039": [
+    "[Principale] DON!! −1 (Puoi rimettere nel mazzo DON!! il numero indicato di DON!! dal tuo campo.): Metti K.O. fino a 1 Personaggio avversario di costo 8 o inferiore.",
+    "Aggiungi fino a 1 DON!! dal tuo mazzo DON!! e rendilo attivo."
+  ],
+  "EB01-048": [
+    "[Attiva: Principale] Puoi mettere a riposo questo Personaggio: Riduci di 4 il costo di massimo 1 Personaggio avversario per questo turno."
+  ],
+  "EB01-049": [
+    "[All’ingresso] Metti K.O. fino a 1 Personaggio avversario di costo 2 o inferiore."
+  ],
+  "EB01-051": [
+    null,
+    "Attiva l’effetto [Principale] di questa carta."
+  ],
+  "EB01-053": [
+    null,
+    "Riduci di 3000 la potenza di massimo 2 carte in totale fra Leader e Personaggi avversari per questo turno."
+  ],
+  "EB01-054": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)\n[All’ingresso] Se il tuo avversario ha al massimo 1 carta Vita, Metti K.O. fino a 1 Personaggio avversario di costo 3 o inferiore."
+  ],
+  "EB01-059": [
+    null,
+    "Metti K.O. fino a 1 Personaggio avversario di costo pari o inferiore alla somma delle tue carte Vita e di quelle avversarie."
+  ],
+  "EB01-060": [
+    null,
+    "Pesca 2 carte e scarta 1 carta dalla mano."
+  ],
+  "EB02-007": [
+    null,
+    "Metti K.O. fino a 1 Personaggio avversario di potenza 4000 o inferiore."
+  ],
+  "EB02-008": [
+    null,
+    "Attiva l’effetto [Principale] di questa carta."
+  ],
+  "EB02-012": [
+    "Se hai [Sarfunkel], questo Personaggio ottiene [Bloccante]."
+  ],
+  "EB02-014": [
+    "[All’ingresso] Gioca dalla mano fino a 1 [Gaimon]."
+  ],
+  "EB02-017": [
+    "[All’ingresso] Guarda le prime 5 carte del tuo mazzo. Rivela fino a 1 carta di tipo {Straw Hat Crew} diversa da [Nami] e aggiungila alla mano. Metti le altre in fondo al mazzo in qualsiasi ordine."
+  ],
+  "EB02-018": [
+    null,
+    "Metti a riposo fino a 1 Personaggio avversario di costo 4 o inferiore."
+  ],
+  "EB02-020": [
+    null,
+    "Attiva l’effetto [Principale] di questa carta."
+  ],
+  "EB02-021": [
+    null,
+    "Metti a riposo fino a 1 Personaggio avversario di costo 4 o inferiore."
+  ],
+  "EB02-030": [
+    null,
+    "Pesca una carta."
+  ],
+  "EB02-031": [
+    null,
+    "Attiva l’effetto [Principale] di questa carta."
+  ],
+  "EB02-036": [
+    "[Bloccante]\n[Al K.O.] DON!! −1: Guarda le prime 3 carte del tuo mazzo. Rivela fino a 1 carta di tipo {Straw Hat Crew} e aggiungila alla mano. Metti le altre in fondo al mazzo in qualsiasi ordine."
+  ],
+  "EB02-038": [
+    "[All’ingresso] Gioca dalla mano fino a 1 Personaggio di tipo {Impel Down} di costo 2 o inferiore."
+  ],
+  "EB02-040": [
+    null,
+    "Attiva l’effetto [Principale] di questa carta."
+  ],
+  "EB02-050": [
+    null,
+    "Attiva l’effetto [Principale] di questa carta."
+  ],
+  "EB02-055": [
+    null,
+    "Se il tuo Leader è di tipo {Fish-Man} o {Merfolk} e hai al massimo 2 carte Vita, gioca questa carta."
+  ],
+  "EB02-056": [
+    null,
+    "Pesca una carta."
+  ],
+  "EB02-058": [
+    null,
+    "Attiva l’effetto [Principale] di questa carta."
+  ],
+  "EB03-011": [
+    null,
+    "Riduci di 2000 la potenza di massimo 1 Personaggio avversario per questo turno."
+  ],
+  "EB03-019": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)"
+  ],
+  "EB03-020": [
+    null,
+    "Rendi attivo fino a 1 tuo Personaggio."
+  ],
+  "EB03-022": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)\n[All’ingresso] Metti fino a 1 Personaggio di costo 4 o inferiore in fondo al mazzo del proprietario."
+  ],
+  "EB03-023": [
+    "[All’ingresso] Guarda le prime 5 carte del tuo mazzo e disponile in cima o in fondo al mazzo in qualsiasi ordine."
+  ],
+  "EB03-054": [
+    null,
+    "Puoi scartare 1 carta dalla mano: Gioca questa carta."
+  ],
+  "EB03-058": [
+    "[Durante il tuo turno] [All’ingresso] Se hai al massimo 2 carte Vita, pesca 1 carta.",
+    "Se il tuo Leader è [Vegapunk], gioca questa carta."
+  ],
+  "EB03-059": [
+    null,
+    "Scegli fino a 1 Personaggio avversario di costo 6 o inferiore diverso da [Monkey.D.Luffy]. Non può attaccare durante questo turno."
+  ],
+  "EB03-060": [
+    null,
+    "Attiva l’effetto [Principale] di questa carta."
+  ],
+  "EB05-012": [
+    "[All’ingresso] Metti a riposo fino a 1 Personaggio avversario di costo 6 o inferiore."
+  ],
+  "EB05-016": [
+    null,
+    "Metti a riposo fino a 1 Personaggio avversario di costo 6 o inferiore."
+  ],
+  "EB05-019": [
+    null,
+    "Se l’avversario ha al massimo 3 carte Vita, gioca dalla mano fino a 1 Personaggio di tipo {Land of Wano} con potenza 6000 o inferiore."
+  ],
+  "EB05-022": [
+    "[Al K.O.] Pesca 2 carte."
+  ],
+  "EB05-025": [
+    "[All’ingresso] Guarda le prime 3 carte del tuo mazzo. Rivela fino a 1 carta di tipo {Impel Down} e aggiungila alla mano. Metti le altre in fondo al mazzo in qualsiasi ordine.",
+    "Attiva l’effetto [All’ingresso] di questa carta."
+  ],
+  "EB05-029": [
+    null,
+    "Pesca 2 carte e scarta 1 carta dalla mano."
+  ],
+  "EB05-037": [
+    "[All’ingresso] Guarda le prime 3 carte del tuo mazzo. Rivela fino a 1 carta di tipo {Animal Kingdom Pirates} e aggiungila alla mano. Metti le altre in fondo al mazzo in qualsiasi ordine."
+  ],
+  "EB05-039": [
+    "[Principale] DON!! −1: Se il tuo Leader è di tipo {The Vinsmoke Family}, riduci di 4000 la potenza di massimo 1 Personaggio avversario per questo turno.\n[Contromossa] DON!! −1: Il tuo Leader ottiene +4000 di potenza per questa battaglia."
+  ],
+  "EB05-042": [
+    "[All’ingresso] Pesca 2 carte e scarta 2 carte dalla mano."
+  ],
+  "EB05-043": [
+    "[Al K.O.] metti K.O. o a riposo fino a 1 Personaggio avversario di costo 6 o inferiore."
+  ],
+  "EB05-050": [
+    null,
+    "Attiva l’effetto [All’ingresso] di questa carta."
+  ],
+  "EB05-051": [
+    null,
+    "Gioca questa carta."
+  ],
+  "EB05-052": [
+    null,
+    "Pesca 2 carte e scarta 1 carta dalla mano."
+  ],
+  "EB05-053": [
+    null,
+    "Puoi scartare 1 carta dalla mano: Se hai al massimo 2 carte Vita, gioca questa carta."
+  ],
+  "EB05-054": [
+    null,
+    "Gioca dalla mano fino a 2 Personaggi di tipo {Big Mom Pirates} con potenza 4000."
+  ],
+  "EB05-055": [
+    null,
+    "Puoi scartare 1 carta dalla mano: Se hai al massimo 2 carte Vita, gioca questa carta."
+  ],
+  "EB05-056": [
+    "[All’ingresso] Puoi scartare dalla mano 1 carta con [Innesco]: Se il tuo Leader è [Nico Robin], pesca 2 carte.",
+    "Gioca questa carta."
+  ],
+  "EB05-057": [
+    null,
+    "Se hai al massimo 2 carte Vita, gioca dalla mano fino a 1 Personaggio con potenza 6000 o inferiore e [Innesco]."
+  ],
+  "EB05-059": [
+    null,
+    "Pesca 1 carta e gioca dalla mano fino a 1 Personaggio con potenza 4000 e [Innesco]."
+  ],
+  "P-014": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)",
+    "Gioca questa carta."
+  ],
+  "P-063": [
+    "[All’ingresso] Metti a riposo fino a 1 Personaggio avversario di costo 1 o inferiore."
+  ],
+  "P-068": [
+    "[Attiva: Principale] Puoi scartare questo Personaggio: Guarda le prime 5 carte del tuo mazzo e disponile in cima o in fondo al mazzo in qualsiasi ordine."
+  ],
+  "P-069": [
+    "[Attiva: Principale] [Una volta per turno] Assegna fino a 1 DON!! a riposo al tuo Leader o a 1 dei tuoi Personaggi."
+  ],
+  "P-070": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)"
+  ],
+  "P-073": [
+    "[Attiva: Principale] [Una volta per turno] Puoi aggiungere alla mano la prima o l’ultima delle tue carte Vita: Questo Personaggio ottiene +1000 di potenza per questo turno."
+  ],
+  "PRB02-004": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)\n[Quando l’avversario attacca] [Una volta per turno] Rendi attivi fino a 1 dei tuoi DON!!"
+  ],
+  "PRB02-007": [
+    "[All’ingresso] Guarda le prime 5 carte del tuo mazzo. Rivela fino a 1 carta di tipo {The Seven Warlords of the Sea} diversa da [Jinbe] e aggiungila alla mano. Metti le altre in fondo al mazzo in qualsiasi ordine.\n[Quando attacca] Metti fino a 1 Personaggio di costo 1 o inferiore in fondo al mazzo del proprietario."
+  ],
+  "PRB02-008": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)\n[Al K.O.] Pesca 2 carte."
+  ],
+  "PRB02-011": [
+    "[Bloccante]\n[All’ingresso] Se il tuo Leader è multicolore, aggiungi fino a 1 DON!! dal tuo mazzo DON!! e mettilo a riposo."
+  ],
+  "PRB02-012": [
+    "[All’ingresso] Guarda le prime 5 carte del tuo mazzo. Rivela fino a 1 carta di tipo {Straw Hat Crew} diversa da [Nami] e aggiungila alla mano. Metti le altre in fondo al mazzo in qualsiasi ordine.",
+    "Gioca questa carta."
+  ],
+  "PRB02-016": [
+    null,
+    "Metti a riposo fino a 1 Personaggio avversario di costo 4 o inferiore."
+  ],
+  "PRB02-017": [
+    null,
+    "Metti K.O. fino a 1 Personaggio avversario di costo 4 o inferiore."
+  ],
+  "P-001": [
+    "[DON!! x2] Questo Personaggio ottiene [Rapidità].\n(Questa carta può attaccare nel turno in cui viene giocata.)"
+  ],
+  "P-028": [
+    "[Doppio attacco] (Questa carta infligge 2 danni.)"
+  ],
+  "P-049": [
+    "[All’ingresso] Guarda le prime 5 carte del tuo mazzo e disponile in cima o in fondo al mazzo in qualsiasi ordine."
+  ],
+  "P-056": [
+    "[All’ingresso] ➁ (Puoi mettere a riposo il numero indicato di DON!! nella tua area dei costi.): Fai tornare in mano al proprietario fino a 1 Personaggio di costo 5 o inferiore."
+  ],
+  "P-002": [
+    null,
+    "Attiva l’effetto [Principale] di questa carta."
+  ],
+  "P-003": [
+    "[DON!! x2] Questo Personaggio ottiene [Doppio attacco].\n(Questa carta infligge 2 danni.)"
+  ],
+  "P-004": [
+    "[DON!! x1] Questo Personaggio ottiene [Bloccante].\n(Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)"
+  ],
+  "P-006": [
+    "[DON!! x2] [Durante il tuo turno] Questo Personaggio ottiene +2000 di potenza."
+  ],
+  "P-017": [
+    "[All’ingresso] Riduci di 2000 la potenza di massimo 1 Personaggio avversario per questo turno."
+  ],
+  "P-018": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)"
+  ],
+  "P-019": [
+    "[DON!! x1] [Quando attacca] Metti K.O. fino a 1 Personaggio avversario di potenza 3000 o inferiore."
+  ],
+  "P-020": [
+    "[All’ingresso] Fino a 1 tuo Leader o Personaggio ottiene +1000 di potenza per questo turno."
+  ],
+  "P-024": [
+    null,
+    "Fino a un tuo Leader o Personaggio ottiene +1000 di potenza per questo turno."
+  ],
+  "P-026": [
+    "[Quando attacca] Riduci di 3 il costo di massimo 1 Personaggio avversario per questo turno."
+  ],
+  "P-031": [
+    "[All’ingresso] Aggiungi fino a 1 DON!! dal tuo mazzo DON!! e mettilo a riposo."
+  ],
+  "P-042": [
+    null,
+    "Metti K.O. fino a 1 Personaggio avversario di costo 4 o inferiore."
+  ],
+  "P-043": [
+    "[All’ingresso] Fai tornare in mano al proprietario fino a 1 Personaggio di costo 3 o inferiore."
+  ],
+  "P-045": [
+    "[Esilio] (Quando questa carta infligge danni, la carta colpita viene scartata senza attivarne l’Innesco.)"
+  ],
+  "P-071": [
+    "[Al K.O.] Puoi aggiungere questo Personaggio alla mano."
+  ],
+  "P-099": [
+    "[Quando attacca] DON!! −10 (Puoi rimettere nel mazzo DON!! il numero indicato di DON!! dal tuo campo.): Rendi attivo questo Personaggio."
+  ],
+  "P-106": [
+    null,
+    "Pesca 1 carta e metti K.O. fino a 1 Personaggio avversario di costo 2 o inferiore."
+  ],
+  "P-113": [
+    null,
+    "Metti K.O. fino a 1 Personaggio avversario di costo 3 o inferiore."
+  ],
+  "P-115": [
+    "[All’ingresso] Assegna fino a 1 DON!! a riposo al tuo Leader o a 1 dei tuoi Personaggi.",
+    "Gioca dalla mano fino a 1 Personaggio giallo con potenza 5000 o inferiore e [Innesco]."
+  ],
+  "P-135": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)\n[All’ingresso] Metti a riposo fino a 1 Personaggio avversario di costo 5 o inferiore."
+  ],
+  "P-155": [
+    "[Quando attacca] Puoi scartare dalla mano 1 carta con [Innesco]: Riduci di 2000 la potenza di massimo 1 Personaggio avversario per questo turno.",
+    "Se il tuo avversario ha al massimo 3 carte Vita, gioca questa carta."
+  ],
+  "EB06-017": [
+    "[All’ingresso] Metti a riposo fino a 1 Personaggio avversario di costo 3 o inferiore."
+  ],
+  "EB06-055": [
+    null,
+    "Metti K.O. fino a 1 Personaggio avversario con attributo Taglio di costo 7 o inferiore oppure fino a 1 Personaggio avversario di costo 5 o inferiore."
+  ],
+  "P-138": [
+    "[Durante il turno avversario] Questo Personaggio ottiene +2000 di potenza."
+  ],
+  "P-108": [
+    "[Bloccante] (Quando l’avversario dichiara un attacco, puoi mettere a riposo questa carta per farla diventare il nuovo bersaglio dell’attacco.)\n[Al K.O.] Rendi attivi fino a 2 dei tuoi DON!!"
+  ],
+  "P-160": [
+    null,
+    "[Innesco] Se hai al massimo 2 carte Vita, gioca questa carta."
+  ],
+  "EB06-052": [
+    "[Al K.O.] Puoi mettere la prima carta del tuo mazzo in cima alle tue carte Vita.",
+    "[Innesco] Se il tuo Leader è di tipo {Revolutionary Army} e tu e il tuo avversario avete in totale al massimo 5 carte Vita, gioca questa carta."
+  ],
+  "P-122": [
+    "[Attiva: Principale] [Una volta per turno] Fino a un Sabo, un Portgas D. Ace e un Monkey D. Luffy tra i tuoi Personaggi ottengono ciascuno +1000 di potenza per questo turno."
+  ],
+  "P-126": [
+    "[All’ingresso] Puoi mettere a riposo 1 DON!! per dare [Rapidità] a questo Personaggio e fino a un Monkey D. Luffy e un Portgas D. Ace con potenza base 6000."
+  ],
+  "P-128": [
+    "[All’ingresso] Se hai in gioco Sabo o Monkey D. Luffy, fino a 1 Personaggio avversario perde 3000 di potenza per questo turno."
+  ],
+  "P-129": [
+    "[All’ingresso] Fino a 1 tuo Personaggio con potenza originale 6000 ottiene +2000 di potenza per questo turno."
+  ],
+  "P-130": [
+    "[All’ingresso] Guarda le prime 5 carte del mazzo. Rivela fino a una carta Marina e aggiungila alla mano. Metti le altre in fondo in qualsiasi ordine e scarta una carta dalla mano.",
+    "Attiva l’effetto [All’ingresso] di questa carta."
+  ],
+  "P-132": [
+    "[All’ingresso] Puoi mettere a riposo 4 DON!! per giocare dalla mano fino a un Sabo e un Portgas D. Ace con potenza 6000."
+  ],
+  "P-133": [
+    "Se hai in gioco un Personaggio senza effetti di base, questo Personaggio ottiene +2000 di potenza."
+  ],
+  "P-134": [
+    "[Principale] Guarda le prime 3 carte del mazzo. Rivela fino a un Sabo, Monkey D. Luffy o Portgas D. Ace e aggiungilo alla mano. Metti le carte rimanenti in fondo in qualsiasi ordine. Se non hai aggiunto carte alla mano, pesca una carta.",
+    "Attiva l’effetto [Principale] di questa carta."
+  ],
+  "P-087": [
+    null,
+    null
+  ],
+  "P-094": [
+    "[All’ingresso] Metti KO fino a un Personaggio avversario a riposo di costo 2 o inferiore.",
+    null
+  ],
+  "P-095": [
+    "[Attacco avversario] [Una volta per turno] Puoi scartare un Evento per dare +2000 di potenza al tuo Leader o a un tuo Personaggio per questa battaglia.",
+    null
+  ],
+  "P-109": [
+    "[Bloccante] [All’ingresso] Guarda le prime 3 carte del tuo mazzo e rimettile in cima o in fondo nell’ordine che preferisci. Poi assegna fino a un DON!! a riposo al tuo Leader o a un tuo Personaggio.",
+    null
+  ],
+  "P-120": [
+    "In mano costa 2 in meno nel turno in cui una carta ha lasciato la Vita avversaria.",
+    null
+  ],
+  "P-121": [
+    "[All’ingresso] Scarta le prime 3 carte del tuo mazzo. [KO] L’avversario scarta 2 carte dalla mano.",
+    null
+  ],
+  "P-150": [
+    "[Tuo turno] [All’ingresso] Gioca dagli scarti fino a un Personaggio di costo 1 con Trigger.",
+    "Pesca una carta. Fino a un Personaggio avversario di costo 6 o inferiore non può attaccare in questo turno."
+  ],
+  "P-151": [
+    "[All’ingresso] Puoi scartare una carta. Se il tuo Leader è della Marina, aggiungi fino a un DON!! a riposo dal mazzo DON!!. Poi guarda le prime 5 carte del mazzo, rivela e aggiungi alla mano fino a una carta Marina e metti le altre in fondo in qualsiasi ordine.",
+    null
+  ]
+}

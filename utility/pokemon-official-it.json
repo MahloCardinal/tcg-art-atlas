@@ -1,0 +1,394 @@
+[
+  {
+    "source": "https://www.pokemon.com/it/gcc/archivio-carte/series/bw3/98",
+    "name": "Stored Power",
+    "text": "Move all Energy attached to this Pokémon to 1 of your Benched Pokémon.",
+    "nameIt": "Veicolaforza",
+    "textIt": "Sposta tutte le Energie da questo Pokémon a uno di quelli nella tua panchina."
+  },
+  {
+    "source": "https://www.pokemon.com/it/gcc/archivio-carte/series/bw3/98",
+    "name": "Victory Star",
+    "text": "Once during your turn, after you flip any coins for an attack, you may ignore all effects of those coin flips and being flipping those coins again. You can't use more than 1 Victory Star Ability each turn.",
+    "nameIt": "Vittorstella",
+    "textIt": "Una sola volta durante il tuo turno, dopo aver lanciato la moneta tutte le volte richieste da un attacco, puoi ignorare tutti gli effetti di quei lanci e lanciare nuovamente la moneta. Puoi usare l’abilità Vittorstella solo una volta per turno."
+  },
+  {
+    "source": "https://www.pokemon.com/it/gcc/archivio-carte/series/bw9/66",
+    "name": "Vilify",
+    "text": "Discard as many Pokémon as you like from your hand. This attack does 30 damage times the number of Pokémon you discarded.",
+    "nameIt": "Calunnia",
+    "textIt": "Scarta tutti i Pokémon che vuoi dalla tua mano. Questo attacco infligge 30 danni per ogni Pokémon che hai scartato."
+  },
+  {
+    "source": "https://www.pokemon.com/it/gcc/archivio-carte/series/cel25c/109_A",
+    "name": "Flash Impact",
+    "text": "Does 30 damage to 1 of your Pokémon, and don't apply Weakness and Resistance to this damage.",
+    "nameIt": "Impattoflash",
+    "textIt": "Infligge 30 danni a 1 dei tuoi Pokémon, e non applicare Debolezza e Resistenza a questo danno."
+  },
+  {
+    "source": "https://www.pokemon.com/it/gcc/archivio-carte/series/cel25c/109_A",
+    "name": "Bright Look",
+    "text": "Once during your turn (before your attack), when you put Luxray GL LV.X from your hand onto your Active Luxray GL, you may switch the Defending Pokémon with 1 of your opponent's Benched Pokémon.",
+    "nameIt": "Brillasguardo",
+    "textIt": "Una sola volta durante il tuo turno (prima del tuo attacco), quando metti Luxray GL LIV.X dalla tua mano sul tuo Luxray GL Attivo, puoi scambiare il Pokémon Difensore con 1 dei Pokémon nella Panchina del tuo avversario."
+  },
+  {
+    "source": "https://www.pokemon.com/it/gcc/archivio-carte/series/col1/39",
+    "name": "Swords Dance",
+    "text": "During your next turn, Zangoose's Lost Claw attack's base damage is 80.",
+    "nameIt": "Danza delle Spade",
+    "textIt": ""
+  },
+  {
+    "source": "https://www.pokemon.com/it/gcc/archivio-carte/series/col1/39",
+    "name": "Lost Claw",
+    "text": "Choose 1 card from your opponent's hand without looking and put it in the Lost Zone.",
+    "nameIt": "Artiglio Perduto",
+    "textIt": "Scegli senza guardare 1 delle carte che il tuo avversario ha in mano e mettila nell’Area Perduta."
+  },
+  {
+    "source": "https://www.pokemon.com/it/gcc/archivio-carte/series/dp1/120",
+    "name": "Hydro Impact",
+    "text": "Choose 1 of your opponent's Pokémon. This attack does 80 damage to that Pokémon (Don't apply Weakness and Resistance for Benched Pokémon.) Empoleon can't attack during your next turn.",
+    "nameIt": "Idroimpatto",
+    "textIt": "Scegli 1 dei Pokémon del tuo avversario. Questo attacco infligge 80 danni a quel Pokémon. (Non applicare Debolezza e Resistenza ai Pokémon in Panchina.) Empoleon non può attaccare durante il tuo prossimo turno."
+  },
+  {
+    "source": "https://www.pokemon.com/it/gcc/archivio-carte/series/dp1/120",
+    "name": "Supreme Command",
+    "text": "Once during your turn (before your attack), you may choose up to 2 cards from your opponent's hand without looking and put them face down next to the Defending Pokémon. (These cards are not in play or in your opponent's hand.) At the end of your opponent's next turn, return those cards to your opponent's hand. This power can't be used if Empoleon is affected by a Special Condition.",
+    "nameIt": "Comando Supremo",
+    "textIt": "Una sola volta durante il tuo turno (prima del tuo attacco), puoi scegliere fino a 2 carte dalla mano del tuo avversario senza guardare, e metterle a faccia in giù vicino al Pokémon Difensore. (Queste carte non sono in gioco né nella mano del tuo avversario.) Alla fine del prossimo turno del tuo avversario, il tuo avversario riprende quelle carte in mano. Questo potere non può essere usato se Empoleon è influenzato da una Condizione Speciale."
+  },
+  {
+    "source": "https://www.pokemon.com/it/gcc/archivio-carte/series/dp1/121",
+    "name": "Flare Up",
+    "text": "Search your discard pile for 8 Fire Energy cards, show them to your opponent, and shuffle them into your deck. (This attack does nothing if you don't have 8 Fire Energy cards in your discard pile.)",
+    "nameIt": "Infiammarsi",
+    "textIt": "Cerca nella tua pila degli scarti 8 carte Energia Fire, mostrale al tuo avversario, e rimischiale nel tuo mazzo. (Questo attacco non ha effetto se non hai 8 carte Energia Fire nella tua pila degli scarti.)"
+  },
+  {
+    "source": "https://www.pokemon.com/it/gcc/archivio-carte/series/dp1/121",
+    "name": "Burning Head",
+    "text": "Once during your turn (before your attack), you may look at the top 3 cards of your deck, choose 1 of them, and put it into your hand. Discard the other 2 cards. This power can't be used if Infernape is affected by a Special Condition.",
+    "nameIt": "Ardicapo",
+    "textIt": "Una sola volta durante il tuo turno (prima del tuo attacco), puoi guardare le prime 3 carte del tuo mazzo, sceglierne 1, e aggiungerla alla tua mano. Scarta le altre 2 carte. Questo potere non può essere usato se Infernape è influenzato da una Condizione Speciale."
+  },
+  {
+    "source": "https://www.pokemon.com/it/gcc/archivio-carte/series/dp1/27",
+    "name": "Life Drain",
+    "text": "Flip a coin. If heads, put damage counters on the Defending Pokémon until it is 10 HP away from being Knocked Out.",
+    "nameIt": "Assorbivita",
+    "textIt": "Lancia una moneta. Se esce testa, metti tanti segnalini danno sul Pokémon Difensore finché è a 10 PV da essere messo K.O.."
+  },
+  {
+    "source": "https://www.pokemon.com/it/gcc/archivio-carte/series/dp1/27",
+    "name": "Shadow Dance",
+    "text": "Put 4 damage counters on your opponent's Pokémon in any way you like. Then, switch Gengar with 1 of your Benched Pokémon.",
+    "nameIt": "Danza delle Ombre",
+    "textIt": "Metti 4 segnalini danno sui Pokémon del tuo avversario nel modo che preferisci. Quindi, scambia Gengar con 1 dei tuoi Pokémon in Panchina."
+  },
+  {
+    "source": "https://www.pokemon.com/it/gcc/archivio-carte/series/dp1/40",
+    "name": "Nasty Plot",
+    "text": "Search your deck for any 1 card and put it into your hand. Shuffle your deck afterward.",
+    "nameIt": "Congiura",
+    "textIt": "Cerca nel tuo mazzo 1 carta qualsiasi e aggiungila alla tua mano. Poi rimischia le carte del tuo mazzo."
+  },
+  {
+    "source": "https://www.pokemon.com/it/gcc/archivio-carte/series/dp1/40",
+    "name": "Dark Pulse",
+    "text": "Does 10 damage times the total amount of Darkness Energy attached to all of your Pokémon.",
+    "nameIt": "Neropulsar",
+    "textIt": "Infligge 10 danni per il numero totale di Energie Darkness assegnate a tutti i tuoi Pokémon."
+  },
+  {
+    "source": "https://www.pokemon.com/it/gcc/archivio-carte/series/dp1/43",
+    "name": "Errand-Running",
+    "text": "Search your deck for a Trainer card, show it to your opponent, and put it into your hand. Shuffle your deck afterward.",
+    "nameIt": "Far Spesa",
+    "textIt": "Cerca nel tuo mazzo una carta Trainer, mostrala al tuo avversario, e aggiungila alla tua mano. Poi rimischia le carte del tuo mazzo."
+  },
+  {
+    "source": "https://www.pokemon.com/it/gcc/archivio-carte/series/dp1/45",
+    "name": "Magical Leaf",
+    "text": "Flip a coin. If heads, this attack does 20 damage plus 20 more damage and remove 3 damage counters from Cherrim.",
+    "nameIt": "Fogliamagica",
+    "textIt": "Lancia una moneta. Se esce testa, questo attacco infligge 20 danni più altri 20 danni e togli 3 segnalini danno da Cherrim."
+  },
+  {
+    "source": "https://www.pokemon.com/it/gcc/archivio-carte/series/dp3/10",
+    "name": "Rainbow Wing",
+    "text": "This attack does 20 damage times the number of different types of basic Energy cards attached to Ho-Oh.",
+    "nameIt": "Alarcobaleno",
+    "textIt": "Questo attacco infligge 20 danni per ogni diverso tipo di carta Energia base assegnata a Ho-Oh."
+  },
+  {
+    "source": "https://www.pokemon.com/it/gcc/archivio-carte/series/dp3/10",
+    "name": "Phoenix Turn",
+    "text": "Once during your opponent's turn, if Ho-Oh would be Knocked Out by damage from an attack, you may flip a coin. If heads, Ho-Oh isn't discarded. Instead, remove all damage counters, Special Conditions, and other effects from Ho-Oh. Then, discard all cards attached to Ho-Oh (except for Energy cards). This counts as Ho-Oh being Knocked Out and your opponent takes a Prize card.",
+    "nameIt": "Segreto della Fenice",
+    "textIt": "Una sola volta durante il turno del tuo avversario, se Ho-Oh dovesse essere messo K.O. dal danno di un attacco, puoi lanciare una moneta. Se esce testa, Ho-Oh non viene scartato. Togli da Ho-Oh tutti i segnalini danno, le Condizioni Speciali, e qualsiasi altro effetto presente. Quindi, scarta tutte le carte assegnate a Ho-Oh (escluse le carte Energia). Conta come un K.O. per Ho-Oh, e il tuo avversario prende una carta Premio."
+  },
+  {
+    "source": "https://www.pokemon.com/it/gcc/archivio-carte/series/dp3/109",
+    "name": "Ferment Poison",
+    "text": "The Defending Pokémon is now Poisoned. As long as the Defending Pokémon remains Poisoned by this attack, it can't use any Poké-Body.",
+    "nameIt": "Veleno Ribollente",
+    "textIt": "Il Pokémon Difensore è Avvelenato. Fintanto che il Pokémon Difensore resta Avvelenato da questo attacco, non può usare nessun Poké-Body."
+  },
+  {
+    "source": "https://www.pokemon.com/it/gcc/archivio-carte/series/dp3/109",
+    "name": "Pot Shell",
+    "text": "Prevent all effects of attacks, including damage, done to Shuckle by your opponent's Pokémon that has any Special Energy cards attached to it.",
+    "nameIt": "Vasoscudo",
+    "textIt": "Previeni tutti gli effetti degli attacchi, incluso il danno, inflitti a Shuckle dai Pokémon del tuo avversario che hanno delle carte Energia Speciali assegnate."
+  },
+  {
+    "source": "https://www.pokemon.com/it/gcc/archivio-carte/series/dp3/112",
+    "name": "Aqua Tail",
+    "text": "Flip a coin for each Water Energy attached to Squirtle. This attack does 20 damage plus 10 more damage for each heads.",
+    "nameIt": "Idrondata",
+    "textIt": "Lancia una moneta per ogni Energia Water assegnata a Squirtle. Questo attacco infligge 20 danni più altri 10 danni ogni volta che esce testa."
+  },
+  {
+    "source": "https://www.pokemon.com/it/gcc/archivio-carte/series/dp3/28",
+    "name": "Encore",
+    "text": "Choose 1 of the Defending Pokémon's attacks. That Pokémon can use only that attack during your opponent's next turn.",
+    "nameIt": "Ripeti",
+    "textIt": "Scegli 1 degli attacchi del Pokémon Difensore. Quel Pokémon può usare solo quell’attacco durante il prossimo turno del tuo avversario."
+  },
+  {
+    "source": "https://www.pokemon.com/it/gcc/archivio-carte/series/dp3/28",
+    "name": "Break Beam",
+    "text": "You may do 40 damage plus 20 more damage. If you do, Golduck is now Confused.",
+    "nameIt": "Spaccaraggio",
+    "textIt": "Puoi infliggere 40 danni più altri 20 danni. Se lo fai, Golduck è Confuso."
+  },
+  {
+    "source": "https://www.pokemon.com/it/gcc/archivio-carte/series/dp6/12",
+    "name": "Enthusiasm",
+    "text": "If you have Poliwag, Poliwhirl, and Poliwrath in play, each of these Pokémon's attacks does 60 more damage to the Defending Pokémon (before applying Weakness and Resistance).",
+    "nameIt": "Entusiasmo",
+    "textIt": "Se hai Poliwag, Polwhirl, e Poliwrath in gioco, ciascuno degli attacchi di questi Pokémon infligge altri 60 danni al Pokémon Difensore (prima di applicare Debolezza e Resistenza)."
+  },
+  {
+    "source": "https://www.pokemon.com/it/gcc/archivio-carte/series/dp6/19",
+    "name": "Time Walk",
+    "text": "Once during your turn, when you put Azelf from your hand onto your Bench, you may look at all of your face-down Prize cards. If you do, you may choose 1 Pokémon you find there, show it to your opponent, and put it into your hand. Then, choose 1 card in your hand and put it as a Prize card face down.",
+    "nameIt": "Passeggiata nel Tempo",
+    "textIt": "Una sola volta durante il tuo turno, quando metti Azelf dalla tua mano nella tua Panchina, puoi guardare tutte le tue carte Premio a faccia in giù. Se lo fai, puoi scegliere 1 Pokémon che trovi tra queste carte, mostrarlo al tuo avversario, e aggiungerlo alle carte che hai in mano. Quindi, scegli 1 carta tra quelle che hai in mano e mettila come carta Premio a faccia in giù."
+  },
+  {
+    "source": "https://www.pokemon.com/it/gcc/archivio-carte/series/dp6/41",
+    "name": "Black Soot",
+    "text": "Flip a coin. If heads, the Defending Pokémon is now Burned and Paralyzed.",
+    "nameIt": "Cenerescura",
+    "textIt": "Lancia una moneta. Se esce testa, il Pokémon Difensore è Bruciato e Paralizzato."
+  },
+  {
+    "source": "https://www.pokemon.com/it/gcc/archivio-carte/series/dp6/41",
+    "name": "White Smoke",
+    "text": "As long as Torkoal is your Active Pokémon, prevent all effects, including damage, done to your Benched Pokémon by your opponent's attacks.",
+    "nameIt": "Fumochiaro",
+    "textIt": "Fintanto che Torkoal è il tuo Pokémon Attivo, previeni tutti gli effetti, incluso il danno, inflitti ai tuoi Pokémon in Panchina dagli attacchi del tuo avversario."
+  },
+  {
+    "source": "https://www.pokemon.com/it/gcc/archivio-carte/series/dp6/42",
+    "name": "Hidden Power",
+    "text": "Flip a coin. If heads, this attack does 10 damage plus 10 more damage. If tails, Unown ! does 10 damage to itself, and this attack's damage isn't affected by Weakness or Resistance.",
+    "nameIt": "Introforza",
+    "textIt": "Lancia una moneta. Se esce testa, questo attacco infligge 10 danni più altri 10 danni. Se esce croce, Unown ! si infligge 10 danni, e il danno di questo attacco non è influenzato da Debolezza o Resistenza."
+  },
+  {
+    "source": "https://www.pokemon.com/it/gcc/archivio-carte/series/dp6/42",
+    "name": "!",
+    "text": "Once during your turn, when you put Unown ! from your hand onto your Bench, you may flip a coin. If heads, put 2 damage counters on 1 of your opponent's Pokémon. If tails, put 2 damage counters on 1 of your Pokémon.",
+    "nameIt": "!",
+    "textIt": "Una sola volta durante il tuo turno, quando metti Unown ! dalla tua mano nella tua Panchina, puoi lanciare una moneta. Se esce testa, metti 2 segnalini danno su 1 dei Pokémon del tuo avversario. Se esce croce, metti 2 segnalini danno su 1 dei tuoi Pokémon."
+  },
+  {
+    "source": "https://www.pokemon.com/it/gcc/archivio-carte/series/dp6/44",
+    "name": "Burning Scent",
+    "text": "The Defending Pokémon is now Burned and Poisoned. Before applying these effects, you may switch 1 of the Defending Pokémon with 1 of your opponent's Benched Pokémon. The new Defending Pokémon is now Burned and Poisoned.",
+    "nameIt": "Aromardente",
+    "textIt": "Il Pokémon Difensore è Bruciato e Avvelenato. Prima di applicare questi effetti, puoi scambiare 1 dei Pokémon Difensori con 1 dei Pokémon nella Panchina del tuo avversario. Il nuovo Pokémon Difensore è Bruciato e Avvelenato."
+  },
+  {
+    "source": "https://www.pokemon.com/it/gcc/archivio-carte/series/dp6/44",
+    "name": "Energy Dissolve",
+    "text": "Discard an Energy attached to the Defending Pokémon at the end of your opponent's next turn.",
+    "nameIt": "Dissolvi Energia",
+    "textIt": "Alla fine del prossimo turno del tuo avversario, scarta 1 Energia assegnata al Pokémon Difensore."
+  },
+  {
+    "source": "https://www.pokemon.com/it/gcc/archivio-carte/series/dp6/79",
+    "name": "VACATION",
+    "text": "Once during your turn (before your attack), you may remove 2 damage counters from each of your Pokémon. If you do, your turn ends. This power can't be used if Unown V is affected by a Special Condition.",
+    "nameIt": "VACANZA",
+    "textIt": "Una sola volta durante il tuo turno (prima del tuo attacco), puoi togliere 2 segnalini danno da ciascuno dei tuoi Pokémon. Se lo fai, il tuo turno termina. Questo potere non può essere usato se Unown V è influenzato da una Condizione Speciale."
+  },
+  {
+    "source": "https://www.pokemon.com/it/gcc/archivio-carte/series/dp6/80",
+    "name": "WALL",
+    "text": "As long as Unown W is your Active Pokémon, any damage done to your Pokémon by an opponent's attack is reduced by 10 (after applying Weakness and Resistance).",
+    "nameIt": "WALL",
+    "textIt": "Fintanto che Unown W è il tuo Pokémon Attivo, qualsiasi danno inflitto ai tuoi Pokémon da un attacco dell’avversario è ridotto di 10 (dopo aver applicato Debolezza e Resistenza)."
+  },
+  {
+    "source": "https://www.pokemon.com/it/gcc/archivio-carte/series/dp7/101",
+    "name": "Ember",
+    "text": "Discard a Fire Energy attached to Charmander.",
+    "nameIt": "Braciere",
+    "textIt": "Scarta un’Energia Fire assegnata a Charmander."
+  },
+  {
+    "source": "https://www.pokemon.com/it/gcc/archivio-carte/series/dp7/11",
+    "name": "Crash Impact",
+    "text": "Torterra does 20 damage to itself. Your opponent switches the Defending Pokémon with 1 of his or her Benched Pokémon, if any.",
+    "nameIt": "Impatto Distruttivo",
+    "textIt": "Torterra si infligge 20 danni. Il tuo avversario scambia il Pokémon Difensore con 1 dei suoi Pokémon in Panchina, se ne ha."
+  },
+  {
+    "source": "https://www.pokemon.com/it/gcc/archivio-carte/series/dp7/11",
+    "name": "Land Shake",
+    "text": "During your opponent's next turn, when your opponent puts a Basic Pokémon from his or her hand onto his or her Bench, put 2 damage counters on that Pokémon.",
+    "nameIt": "Scuotiterra",
+    "textIt": "Durante il prossimo turno del tuo avversario, quando il tuo avversario mette un Pokémon Base dalla sua mano nella sua Panchina, metti 2 segnalini danno su quel Pokémon."
+  },
+  {
+    "source": "https://www.pokemon.com/it/gcc/archivio-carte/series/dp7/11",
+    "name": "Sunshine Song",
+    "text": "Once during your turn (before your attack), when you play Torterra from your hand to evolve 1 of your Pokémon, you may choose as many of your Grass Pokémon in play as you like. For each Grass Pokémon you choose, search your deck for an Evolution card that evolves from that Pokémon and evolve it. Shuffle your deck afterward.",
+    "nameIt": "Solecanto",
+    "textIt": "Una sola volta durante il tuo turno (prima del tuo attacco), quando giochi Torterra dalla tua mano per evolvere 1 dei tuoi Pokémon, puoi scegliere un qualsiasi numero di Pokémon di tipo Grass che hai in gioco. Per ogni Pokémon Grass che scegli, cerca nel tuo mazzo una carta Evoluzione che evolva da quel Pokémon, ed evolvilo. Poi rimischia le carte del tuo mazzo."
+  },
+  {
+    "source": "https://www.pokemon.com/it/gcc/archivio-carte/series/dp7/31",
+    "name": "Bee Drain",
+    "text": "After your attack, remove from Vespiquen the number of damage counters equal to the damage you did to the Defending Pokémon.",
+    "nameIt": "Apeassorbi",
+    "textIt": "Dopo il tuo attacco, togli da Vespiquen un numero di segnalini danno pari al danno che hai inflitto al Pokémon Difensore."
+  },
+  {
+    "source": "https://www.pokemon.com/it/gcc/archivio-carte/series/dp7/31",
+    "name": "Bee Powder",
+    "text": "Flip 2 coins. If both are heads, the Defending Pokémon is now Burned, Paralyzed, and Poisoned.",
+    "nameIt": "Apepolvere",
+    "textIt": "Lancia 2 volte una moneta. Se entrambe le volte esce testa, il Pokémon Difensore è Bruciato, Paralizzato e Avvelenato."
+  },
+  {
+    "source": "https://www.pokemon.com/it/gcc/archivio-carte/series/dp7/31",
+    "name": "Green Dignity",
+    "text": "As long as you have more Prize cards left than your opponent, Vespiquen's attacks do 10 more damage for each Grass Pokémon on your Bench to the Active Pokémon (before applying Weakness and Resistance).",
+    "nameIt": "Verdignità",
+    "textIt": "Fintanto che hai più carte Premio rimaste rispetto al tuo avversario, gli attacchi di Vespiquen infliggono ai Pokémon Attivi altri 10 danni per ciascun Pokémon di tipo Grass presente nella tua Panchina (prima di applicare Debolezza e Resistenza)."
+  },
+  {
+    "source": "https://www.pokemon.com/it/gcc/archivio-carte/series/dp7/34",
+    "name": "Dark One-eye",
+    "text": "You may discard a card from your hand. If you do, your opponent discards a card from his or her hand.",
+    "nameIt": "Cicloposcuro",
+    "textIt": "Puoi scartare una delle carte che hai in mano. Se lo fai, il tuo avversario scarta una delle carte che ha in mano."
+  },
+  {
+    "source": "https://www.pokemon.com/it/gcc/archivio-carte/series/dp7/51",
+    "name": "Mach Blade",
+    "text": "Flip a coin. If heads, this attack does 50 damage to 1 of your opponent's Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)",
+    "nameIt": "Lama Mach",
+    "textIt": "Lancia una moneta. Se esce testa, questo attacco infligge 50 danni a 1 dei Pokémon del tuo avversario. (Non applicare Debolezza e Resistenza ai Pokémon in Panchina.)"
+  },
+  {
+    "source": "https://www.pokemon.com/it/gcc/archivio-carte/series/dp7/54",
+    "name": "Self-abandonment",
+    "text": "Flip a coin. If heads, this attack does 30 damage to the Defending Pokémon. If tails, Bidoof does 10 damage to itself.",
+    "nameIt": "Abnegazione",
+    "textIt": "Lancia una moneta. Se esce testa, questo attacco infligge 30 danni al Pokémon Difensore. Se esce croce, Bidoof si infligge 10 danni."
+  },
+  {
+    "source": "https://www.pokemon.com/it/gcc/archivio-carte/series/hgss1/8",
+    "name": "Extrasensory",
+    "text": "If you have the same number of cards in your hand as your opponent, this attack does 40 damage plus 40 more damage.",
+    "nameIt": "Extrasenso",
+    "textIt": "Se hai lo stesso numero di carte in mano rispetto al tuo avversario, questo attacco infligge 40 danni più altri 40 danni."
+  },
+  {
+    "source": "https://www.pokemon.com/it/gcc/archivio-carte/series/hgss1/8",
+    "name": "Night Sight",
+    "text": "Once during your turn (before your attack), you may draw a card. This power can't be used if Noctowl is affected by a Special Condition.",
+    "nameIt": "Vista Notturna",
+    "textIt": "Una sola volta durante il tuo turno (prima del tuo attacco), puoi pescare una carta. Questo potere non può essere usato se Noctowl è influenzato da una Condizione Speciale."
+  },
+  {
+    "source": "https://www.pokemon.com/it/gcc/archivio-carte/series/hgss3/2",
+    "name": "Solar Suggestion",
+    "text": "Move up to 4 damage counters from any of your Pokémon to any of your opponent's Pokémon in any way you like.",
+    "nameIt": "Miraggio",
+    "textIt": "Sposta fino a 4 segnalini danno da qualsiasi dei tuoi Pokémon a uno dei Pokémon del tuo avversario nel modo che preferisci."
+  },
+  {
+    "source": "https://www.pokemon.com/it/gcc/archivio-carte/series/hgss3/44",
+    "name": "Enraged Assault",
+    "text": "If Vespiquen is on your Bench and has any damage counters on it, this attack does 20 damage plus 60 more damage and the Defending Pokémon is now Poisoned.",
+    "nameIt": "Assaltofuria",
+    "textIt": "Se Vespiquen è nella tua Panchina e ha dei segnalini danno su di sé, questo attacco infligge 20 danni più altri 60 danni e il Pokémon Difensore è Avvelenato."
+  },
+  {
+    "source": "https://www.pokemon.com/it/gcc/archivio-carte/series/hgss4/3",
+    "name": "Leaf Bind",
+    "text": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed.",
+    "nameIt": "Legafoglia",
+    "textIt": "Lancia una moneta. Se esce testa, il Pokémon Difensore è Paralizzato."
+  },
+  {
+    "source": "https://www.pokemon.com/it/gcc/archivio-carte/series/hgss4/94",
+    "name": "Hurl into Darkness",
+    "text": "Look at your opponent's hand and choose a number of Pokémon you find there up to the number of Psychic Energy attached to Gengar. Put the Pokémon you chose in the Lost Zone.",
+    "nameIt": "Spinta nell’Oscurità",
+    "textIt": "Guarda le carte che il tuo avversario ha in mano e scegli un numero di Pokémon pari al numero di Energie Psychic assegnate a Gengar. Metti i Pokémon che hai scelto nell’Area Perduta."
+  },
+  {
+    "source": "https://www.pokemon.com/it/gcc/archivio-carte/series/hgss4/94",
+    "name": "Catastrophe",
+    "text": "As long as Gengar is your Active Pokémon, if any of your opponent's Pokémon would be Knocked Out, put that Pokémon in the Lost Zone instead of discarding. (Discard all cards attached to that Pokémon.)",
+    "nameIt": "Catastrofe",
+    "textIt": "Fintanto che Gengar è il tuo Pokémon Attivo, se uno qualsiasi dei Pokémon del tuo avversario viene messo K.O., metti quel Pokémon nell’Area Perduta invece di scartarlo. (Scarta tutte le carte assegnate a quel Pokémon)."
+  },
+  {
+    "source": "https://www.pokemon.com/it/gcc/archivio-carte/series/pl1/1",
+    "name": "Gigavolt",
+    "text": "Flip a coin. If heads, this attack does 30 damage plus 30 more damage. If tails, the Defending Pokémon is now Paralyzed.",
+    "nameIt": "Gigavolt",
+    "textIt": "Lancia una moneta. Se esce testa, questo attacco infligge 30 danni più altri 30 danni. Se esce croce, il Pokémon Difensore è Paralizzato."
+  },
+  {
+    "source": "https://www.pokemon.com/it/gcc/archivio-carte/series/pl1/1",
+    "name": "Damage Bind",
+    "text": "Each Pokémon that has any damage counters on it (both yours and your opponent's) can't use any Poké-Powers.",
+    "nameIt": "Dannostretta",
+    "textIt": "Ogni Pokémon con dei segnalini danno su di sé (sia i tuoi che quelli del tuo avversario) non può usare Poké-Power."
+  },
+  {
+    "source": "https://www.pokemon.com/it/gcc/archivio-carte/series/pl4/97",
+    "name": "Compound Pain",
+    "text": "This attack does 30 damage to each of your opponent's Pokémon that already has any damage counters on it. (Don't apply Weakness and Resistance for Benched Pokémon.)",
+    "nameIt": "Peggiopena",
+    "textIt": "Questo attacco infligge 30 danni a ciascuno dei Pokémon del tuo avversario che ha dei segnalini danno su di sé. (Non applicare Debolezza e Resistenza ai Pokémon in Panchina.)"
+  },
+  {
+    "source": "https://www.pokemon.com/it/gcc/archivio-carte/series/pl4/97",
+    "name": "Level-Down",
+    "text": "Once during your turn (before your attack), you may choose 1 of your opponent's Pokémon LV.X. Remove the Level-Up card from that Pokémon and have your opponent shuffle that card into his or her deck. The power can't be used if Gengar is affected by a Special Condition.",
+    "nameIt": "Livellomeno",
+    "textIt": "Una sola volta durante il tuo turno (prima del tuo attacco), puoi scegliere 1 dei Pokémon LIV.X del tuo avversario. Rimuovi la carta Livellopiù da quel Pokémon e falla rimischiare al tuo avversario nel suo mazzo. Questo potere non può essere usato se Gengar è influenzato da una Condizione Speciale."
+  },
+  {
+    "source": "https://www.pokemon.com/it/gcc/archivio-carte/series/xy1/4",
+    "name": "Harden",
+    "text": "During your opponent's next turn, if this Pokémon would be damaged by an attack, prevent that attack's damage done to this Pokémon if that damage is 60 or less.",
+    "nameIt": "Rafforzatore",
+    "textIt": "Durante il prossimo turno del tuo avversario, se questo Pokémon sta per essere danneggiato da un attacco, previeni il danno di quell’attacco inflitto a questo Pokémon se quel danno è 60 o meno."
+  }
+]

@@ -91,7 +91,7 @@
       for(const button of root.document.querySelectorAll('[data-ui-language]'))button.setAttribute('aria-pressed',String(button.dataset.uiLanguage===next));
       for(const group of root.document.querySelectorAll('.locale-switch'))group.setAttribute('aria-label',translate('Lingua del sito'));
       for(const picker of root.document.querySelectorAll('.locale-picker')){
-        const selected=picker.querySelector('[data-ui-language="'+next+'"] svg');
+        const selected=picker.querySelector('[data-ui-language="'+next+'"] .print-flag');
         if(!selected)continue;
         picker.querySelector('.locale-current').replaceChildren(selected.cloneNode(true));
         picker.querySelector('summary').setAttribute('aria-label',translate('Lingua del sito')+': '+selected.closest('button').title);

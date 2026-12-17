@@ -39,7 +39,7 @@ function orderedTraits(values, game) {
   return [...new Set(values.filter(value => value && value !== 'DON!!'))].sort((a,b) => rank(a)-rank(b) || (traitNames[a] || a).localeCompare(traitNames[b] || b,'it'));
 }
 function hasCatalogFilters(filters) {
-  return !!(activeSearchQuery(filters.query) || ['sets','categories','rarities','traits'].some(key=>filters[key]?.length) || (filters.game === 'onepiece' && filters.art && filters.art !== 'all'));
+  return !!(activeSearchQuery(filters.query) || ['sets','categories','rarities','traits','attributes','counters','blocks','costs'].some(key=>filters[key]?.length) || (filters.game === 'onepiece' && (hasPlayFilters(filters) || filters.art && filters.art !== 'all')));
 }
 function catalogSortOptions(game) {
   return [['recent','Uscita più recente'],['oldest','Uscita meno recente'],...(game !== 'pokemon' ? [['index','Numero crescente'],['index-desc','Numero decrescente']] : []),['name','Nome A–Z'],['name-desc','Nome Z–A'],['price-desc','Più costose'],['price','Meno costose']];
@@ -59,10 +59,10 @@ function orderByCardNumber(a,b,sort) {
   return (sort === 'index' ? comparison : -comparison) || Number(a.isAlternative === true)-Number(b.isAlternative === true);
 }
 function filterDefaultLabel(key, game) {
-  return {sets:'Ogni espansione',categories:'Ogni tipo',rarities:'Ogni rarità',traits:game === 'pokemon' ? 'Ogni tipo' : 'Ogni colore'}[key];
+  return {costs:'Ogni costo',attributes:'Ogni attributo',counters:'Ogni counter',blocks:'Ogni blocco',sets:'Ogni espansione',categories:'Ogni tipo',rarities:'Ogni rarità',traits:game === 'pokemon' ? 'Ogni tipo' : 'Ogni colore'}[key];
 }
 const defaultCatalogSort = () => 'recent';
-const defaultCatalogFilters = game => ({query:'',sets:[],categories:[],rarities:[],traits:[],art:'all',sort:defaultCatalogSort(game)});
+const defaultCatalogFilters = game => ({query:'',sets:[],categories:[],rarities:[],traits:[],attributes:[],counters:[],blocks:[],costs:[],powerMin:'',powerMax:'',art:'all',sort:defaultCatalogSort(game)});
 const defaultExpansionFilters = game => ({expansionQuery:'',expansionLanguage:game === 'onepiece' ? 'all' : 'en',expansionCategory:game === 'onepiece' ? 'all' : 'expansion'});
 
 function rememberViewFilters(memory, state) {
@@ -97,15 +97,38 @@ function artistCardSearchText(card, names) {
     ...(card.productVersions || []).map(product => names?.get(`${card.game}:${product.productId || product.setId}`) || '')].join(' '));
 }
 
-function searchableCardText(card, names, artistOnly = false) {
+const effectCache = new WeakMap();
+function effectSearchText(card, language) {
+  if (!language) return '';
+  const ref = globalThis.PK_INDEX?.[card.id], game = globalThis.ATLAS_GAME;
+  const pokemon = card.game === 'pokemon';
+  const r = pokemon ? ref && globalThis.PK_RULES?.[ref[0]]?.[ref[1]] : game?.byCard?.[card.id] || game?.rules?.[card.code];
+  if (!r) return '';
+  const cached = effectCache.get(r);
+  if (cached?.language === language) return cached.text;
+  const terms = [];
+  if (pokemon) {
+    const suffix = ({it:'It',fr:'Fr'})[language] || '';
+    for (const move of [r.ancientTrait,...r.abilities||[],...r.attacks||[]]) {
+      if (move) terms.push(move.type,move['name'+suffix]||move.name,move['text'+suffix]||move.text);
+    }
+    r.rules?.forEach((rule,i)=>terms.push(r['rules'+suffix]?.[i]||rule));
+  } else {
+    terms.push(r[language]?.[0]||r.text,r[language]?.[1]||r.trigger,language==='fr'&&r.subtypeFr||r.subtype);
+  }
+  const text = ' '+normalize(terms.filter(Boolean).join(' ').replace(/[{}\[\]]/g,''));
+  effectCache.set(r,{language,text});
+  return text;
+}
+function searchableCardText(card, names, artistOnly = false, language) {
   const data = cardFilterData(card);
-  if (!names) return artistOnly ? normalize(card.name) : data.text;
+  if (!names) return (artistOnly ? normalize(card.name) : data.text)+effectSearchText(card,language);
   if (data.expansionNames !== names) {
     data.expansionNames = names;
     data.expansionText = artistCardSearchText(card,names);
     data.fullText = data.text + ' ' + data.expansionText;
   }
-  return artistOnly ? data.expansionText : data.fullText;
+  return (artistOnly ? data.expansionText : data.fullText)+effectSearchText(card,language);
 }
 
 function orderedRarities(values, game) {
@@ -117,8 +140,8 @@ function cardTraits(card) {
   return card.game === 'pokemon' ? card.types?.length ? card.types : [card.category === 'Trainer' ? 'Trainer' : card.category === 'Energy' ? 'Energy' : 'Unknown'] : card.category === 'DON!!' ? [] : card.colors?.length ? card.colors : ['Unknown'];
 }
 function languageImages(card) {
-  const versions = card.imageVersions?.length ? card.imageVersions : [{ language: card.imageLanguage || 'und', image: card.image }];
-  return versions.map(version => ({ ...version, language: ({ jp: 'ja', jap: 'ja', ita: 'it', eng: 'en', source: 'und' }[String(version.language).toLowerCase()] || String(version.language).toLowerCase()) }));
+  const versions = card.imageVersions?.length ? card.imageVersions : [{ language: card.imageLanguage, image: card.image }];
+  return versions.map(version => ({ ...version, language: ({ jp: 'ja', jap: 'ja', ita: 'it', eng: 'en' }[String(version.language).toLowerCase()] || String(version.language).toLowerCase()) }));
 }
 const matchesAny = (selected, values) => !selected || selected === 'all' || (Array.isArray(selected) ? !selected.length || selected.some(value => values.includes(value)) : values.includes(selected));
 
@@ -173,7 +196,29 @@ function orderedFilterCards(cards, filters) {
   }
   return cache.get(key);
 }
+function hasPlayFilters(filters) {
+  return ['attributes','counters','blocks','costs'].some(k=>filters[k]?.length) ||
+    ['powerMin','powerMax'].some(k=>filters[k]!=null && filters[k]!=='');
+}
+function matchesPlayFilters(card,f) {
+  const game=globalThis.ATLAS_GAME;
+  const r=game?.byCard?.[card.id]||game?.rules[card.code];
+  if(!r)return false;
+  const block=game.prints?.[card.id]||r.block;
+  if(f.blocks?.length&&!f.blocks.includes(String(block||'none')))return false;
+  if(f.counters?.length&&!f.counters.includes(String(Number(r.counter)||'none')))return false;
+  if(f.attributes?.length&&!String(r.attribute||'').split('/').some(x=>f.attributes.includes(x.trim())))return false;
+  if(f.costs?.length&&(r.type==='LEADER'||!f.costs.includes(String(r.cost??''))))return false;
+  for(const key of ['power']){
+    const min=f[key+'Min']??'',max=f[key+'Max']??'';
+    if(min===''&&max==='')continue;
+    const raw=String(r[key]??'').replace(/\s/g,'');
+    if(!raw||!Number.isFinite(+raw)||(min!==''&&+raw<+min)||(max!==''&&+raw>+max))return false;
+  }
+  return true;
+}
 function filterCards(cards, filters, favorites = []) {
+  const filterPlay=filters.game==='onepiece'&&hasPlayFilters(filters);
   const matchesSearch = searchMatcher(filters.query);
   const favoriteSet = favorites instanceof Set ? favorites : new Set(favorites);
   const selectedRarities = (filters.rarities ?? filters.rarity)?.map?.(value=>canonicalRarity(value,filters.game)) || canonicalRarity(filters.rarities ?? filters.rarity,filters.game);
@@ -188,8 +233,9 @@ function filterCards(cards, filters, favorites = []) {
     if (card.game === 'onepiece' && card.category === 'DON!!' && !includeDon) return false;
     if (artist && !data.artists.includes(artist) || !matchesAny(filters.categories,[card.category]) || !matchesAny(selectedSets,data.sets) || !matchesAny(selectedRarities,data.rarities) || !matchesAny(filters.traits,data.traits) || filters.onlyFavorites && !favoriteSet.has(card.id)) return false;
     if (card.game !== 'pokemon' && filters.art && filters.art !== 'all' && card.isAlternative !== (filters.art === 'alternative') && !(filters.art === 'standard' && !standardCodes.has(cardArtworkKey(card)))) return false;
+    if (filterPlay&&!matchesPlayFilters(card,filters))return false;
     if (!matchesSearch) return true;
-    return matchesSearch(searchableCardText(card,filters.expansionNames,filters.searchExpansions));
+    return matchesSearch(searchableCardText(card,filters.expansionNames,filters.searchExpansions,filters.effectLanguage));
   });
 }
 
@@ -474,7 +520,7 @@ function createCatalogLoader(metadata, loadFile, transform = card => card) {
       }).then(resolve,reject).finally(()=>{active--;pump();});
     }
   };
-  const matches=(file,{sets=[],group,keys}={})=>keys ? keys.has(file.key) : group ? !file.groups||file.groups.includes(group) : !sets.length||!file.sets||sets.some(set=>set.startsWith(file.game+':')&&file.sets.includes(catalogParentKey(set).slice(file.game.length+1)));
+  const matches=(file,{sets=[],group,groups,keys}={})=>keys ? keys.has(file.key) : group ? !file.groups||file.groups.includes(group)||groups?.some(key=>file.groups.includes(key)) : !sets.length||!file.sets||sets.some(set=>set.startsWith(file.game+':')&&file.sets.includes(catalogParentKey(set).slice(file.game.length+1)));
   const ready = (game,selection) => !metadata.cardFiles || files.filter(file=>file.game===game&&matches(file,selection)).every(file=>chunks.has(file.key));
   return {ready, async load(games,selection) {
     const needed=files.filter(file=>games.includes(file.game)&&matches(file,selection));

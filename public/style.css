@@ -121,7 +121,7 @@ select { width: 100%; appearance: none; background-image: url("data:image/svg+xm
 .multi-filter summary:hover .filter-value { border-color: #667086; }
 .multi-filter[open] .filter-label { color: var(--text); }
 .multi-filter:not([open])>.filter-options { display: none; }
-.filter-options { z-index: 45; overflow: auto; scrollbar-gutter: stable; overscroll-behavior: contain; border: 1px solid #51596c; padding: 5px; border-radius: 10px; background: #1c2029; box-shadow: 0 12px 30px #0004; animation: menu-reveal .2s var(--ease-out); }
+.filter-options { z-index: 35; overflow: auto; scrollbar-gutter: stable; overscroll-behavior: contain; border: 1px solid #51596c; padding: 5px; border-radius: 10px; background: #1c2029; box-shadow: 0 12px 30px #0004; animation: menu-reveal .2s var(--ease-out); }
 .check-option { border-radius: 5px; display: flex; cursor: pointer; transition: background-color .15s ease,color .15s ease; }
 .check-option:hover { background: var(--panel); }
 .check-option:focus-within { background: #343b4a; }

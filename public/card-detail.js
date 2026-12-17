@@ -5,24 +5,14 @@ function popupLanguages(images) {
   const rank = language => language === 'en' ? 0 : language === 'ja' ? 1 : 2;
   return (choices.length ? choices : [...images]).sort((a,b)=>rank(a.language)-rank(b.language));
 }
-const cardLanguageFlags = {
-  en: '<path fill="#163878" d="M0 0h60v40H0z"/><path stroke="#fff" stroke-width="9" d="m0 0 60 40M0 40 60 0"/><path stroke="#cf243a" stroke-width="4" d="m0 0 60 40M0 40 60 0"/><path stroke="#fff" stroke-width="14" d="M30 0v40M0 20h60"/><path stroke="#cf243a" stroke-width="8" d="M30 0v40M0 20h60"/>',
-  ja: '<circle cx="30" cy="20" r="12" fill="#bc002d"/>',
-  it: '<path fill="#009246" d="M0 0h20v40H0z"/><path fill="#ce2b37" d="M40 0h20v40H40z"/>',
-  fr: '<path fill="#002654" d="M0 0h20v40H0z"/><path fill="#ed2939" d="M40 0h20v40H40z"/>',
-  de: '<path d="M0 0h60v14H0z"/><path fill="#d00" d="M0 14h60v13H0z"/><path fill="#ffce00" d="M0 27h60v13H0z"/>',
-  es: '<path fill="#aa151b" d="M0 0h60v40H0z"/><path fill="#f1bf00" d="M0 10h60v20H0z"/><path fill="#aa151b" d="M14 15h8v9l-4 3-4-3z"/>',
-  pt: '<path fill="#d00" d="M0 0h60v40H0z"/><path fill="#046a38" d="M0 0h24v40H0z"/><circle cx="24" cy="20" r="7" fill="#ffcc00"/><path fill="#d00" d="M20 15h8v8l-4 3-4-3z"/>',
-  ko: '<g transform="rotate(32 30 20)"><circle cx="30" cy="20" r="9" fill="#cd2e3a"/><path fill="#0047a0" d="M21 20a9 9 0 0 0 18 0 4.5 4.5 0 0 1-9 0 4.5 4.5 0 0 0-9 0"/><path stroke="#20232d" stroke-width="1.6" d="M14 14v12m3-12v12m-6-12v12m32-12v12m3-12v12m3-12v12"/></g>',
-  pl: '<path fill="#dc143c" d="M0 20h60v20H0z"/>',
-  nl: '<path fill="#ae1c28" d="M0 0h60v13H0z"/><path fill="#21468b" d="M0 27h60v13H0z"/>',
-  'zh-hant': '<path fill="#fe0000" d="M0 0h60v40H0z"/><path fill="#000095" d="M0 0h30v20H0z"/><circle fill="#fff" cx="15" cy="10" r="5"/>',
-};
-function cardLanguageFlag(language) {
-  const flag = cardLanguageFlags[language];
-  return flag
-    ? `<svg viewBox="0 0 60 40" aria-hidden="true"><path fill="#fff" d="M0 0h60v40H0z"/>${flag}</svg>`
-    : `<span aria-hidden="true">${/^[a-z]{2}$/.test(language) ? language.toUpperCase() : '—'}</span>`;
+function pokemonRarityMarkup(card,esc){
+  const marks={Common:'●',Uncommon:'◆',Rare:'★','Holo Rare':'★','Double Rare':'★★','Triple Rare':'★★★','Ultra Rare':'★★','Hyper Rare':'★★★','Illustration Rare':'★','Special Illustration Rare':'★★','Shiny Rare':'✦','Shiny Ultra Rare':'✦✦','Gold Star':'★','Prism Rare':'◇','Amazing Rare':'A','ACE SPEC Rare':'ACE',Promo:'★'};
+  const codes={'Super Rare':'SR','Shining Rare':'✦','Secret Rare':'★','Rainbow Rare':'HR','Trainer Rare':'TR','Character Rare':'CHR','Radiant Rare':'K','Character Super Rare':'CSR','Art Rare':'AR','Special Art Rare':'SAR','Black White Rare':'BWR','Mega Ultra Rare':'MUR','Mega Hyper Rare':'MHR','Mega Attack Rare':'MAR','Pikachu Rare':'P','Futuristic Rare':'F','RGB Rare':'RGB','Shiny Super Rare':'SSR',LEGEND:'L'};
+  return cardRarities(card).map(r=>{
+    const mark=card.imageLanguage==='ja'&&card.releaseDate>='2010-12-01'?({Common:'C',Uncommon:'U',Rare:'R','Holo Rare':'R','Double Rare':'RR','Triple Rare':'RRR','Ultra Rare':'UR','Hyper Rare':'HR','Shiny Rare':'S'}[r]||codes[r]||marks[r]):marks[r]||codes[r];
+    const tone=/Illustration|Hyper|Gold Star/.test(r)?'gold':/Holo|Ultra/.test(r)?'silver':'';
+    return (mark?`<span aria-hidden="true" data-no-i18n class="rarity-mark ${tone}">${esc(mark)}</span>`:'')+esc(r==='Unknown'?'—':r);
+  }).join(' / ')||'—';
 }
 function pokemonPrintTypes(card) {
   const names = {holo:'Holo',reverse:'Reverse holo',firstEdition:'1° edizione',wPromo:'W Promo'};
@@ -31,19 +21,25 @@ function pokemonPrintTypes(card) {
 }
 
 // A new array is produced whenever another catalog chunk becomes available.
+const effectGroups=new Map();
+for(const group of globalThis.PK_EFFECT_GROUPS||[])for(const key of group)effectGroups.set(key,group);
+function popupKey(card){
+ const key=cardArtworkKey(card);
+ return effectGroups.get(key)?.[0]||key;
+}
 const variantsByCatalog = new WeakMap();
 function cardVariants(cards, card) {
   let groups = variantsByCatalog.get(cards);
   if (!groups) {
     groups = new Map();
     for (const other of cards) {
-      const key = cardArtworkKey(other);
+      const key = popupKey(other);
       if (!groups.has(key)) groups.set(key, []);
       groups.get(key).push(other);
     }
     variantsByCatalog.set(cards, groups);
   }
-  return [...(groups.get(cardArtworkKey(card)) || [])]
+  return [...(groups.get(popupKey(card)) || [])]
     .sort((a, b) => Number(a.game === 'onepiece' && a.isAlternative) - Number(b.game === 'onepiece' && b.isAlternative) || (a.releaseDate || '').localeCompare(b.releaseDate || '') || a.id.localeCompare(b.id));
 }
 // A scan can be reused by several products without hiding those product editions.
@@ -87,7 +83,7 @@ function mergePopupLanguages(versions) {
     return !combined.some(other=>other!==version && other.productId===version.productId && other.languagePrints.some(print=>print.id!==version.id && (print.image===image.image || (print.image!==version.image && print.imageVersions.some(view=>view.language===image.language && view.image===image.image)))));
   })}));
 }
-function cardPopupVersions(cards, card, sets, productCatalog = []) {
+function cardPopupVersions(cards, card, sets, productCatalog = [], separate = false) {
   const versions = cardVariants(cards, card).flatMap(other => {
     const products = other.productVersions?.length ? other.productVersions : [{ setId: other.setId }];
     return products.map(product => {
@@ -108,6 +104,7 @@ function cardPopupVersions(cards, card, sets, productCatalog = []) {
       return { ...other, setId: product.setId, productId, product:set, provenanceLabel, printGroup:product.printGroup, translationGroup:product.translationGroup, versionKey: `${other.id}:${productId}`, variantLabel: label, imageVersions: images, image: image.image, imageLanguage:image.language };
     });
   });
+  if(separate)return versions;
   const confirmed = new Map();
   for (const version of versions) {
     const key = version.printGroup || version.translationGroup;
@@ -131,6 +128,21 @@ function cardPopupVersions(cards, card, sets, productCatalog = []) {
     for (const version of group) version.imageVersions = images;
   }
   return mergePopupLanguages(versions);
+}
+// Materialize independent print lists. Prefer the actual regional record over
+// a translated image attached to another print of the same product.
+function regionalLists(versions){
+ const lists=new Map(),native=new Set(versions.map(v=>v.productId+'|'+v.imageLanguage+'|'+v.image));
+ for(const v of versions)for(const view of v.imageVersions){
+  const key=v.productId+'|'+view.language+'|'+view.image;
+  const own=v.imageLanguage===view.language&&v.image===view.image;
+  if(!own&&native.has(key))continue;
+  if(!lists.has(view.language))lists.set(view.language,new Map());
+  const group=lists.get(view.language),id=v.printGroup&&!v.printGroup.startsWith('regional:')?v.printGroup:key;
+  if(!group.has(id)||v.printGroup===v.productId+':'+v.id)group.set(id,{...v,image:view.image,imageLanguage:view.language,imageVersions:[view],versionKey:v.versionKey+':'+view.language});
+ }
+ const first=v=>Number(v.game==='onepiece'&&v.setId===v.code.split('-')[0]&&!v.isAlternative);
+ return new Map([...lists].map(([lang,items])=>[lang,[...items.values()].sort((a,b)=>first(b)-first(a))]));
 }
 function popupVariantPreviews(versions) {
   return versions.map(version=>({...version,previewKey:version.versionKey}));
@@ -174,7 +186,8 @@ function localizedPrint(cards, card, image) {
   if (card.game !== 'pokemon' || card.imageLanguage === image.language) return card;
   const matches = cardVariants(cards,card).filter(other =>
     other.imageLanguage === image.language && other.image === image.image);
-  return matches.length === 1 ? matches[0] : card;
+  if (matches.length === 1) return matches[0];
+  return image.printedNumber ? {...card,printedNumber:image.printedNumber} : card;
 }
 function popupSource(version,card,set) {
   if (card.game !== 'onepiece') return '';
@@ -211,13 +224,28 @@ function markupNode(markup) {
   return template.content.firstElementChild;
 }
 
+// Compare the detached template with the live tree. Async panels own their contents.
+function patchDetailNode(node,next){
+  if(node.nodeName!==next.nodeName){node.replaceWith(next);return}
+  if(node.nodeType!==1){if(node.nodeValue!==next.nodeValue)node.nodeValue=next.nodeValue;return}
+  if(node.matches('.history-plot,.chart-currency,.card-extras,.cardmarket-price-value,.usd-value'))return;
+  for(const a of [...node.attributes])if(!next.hasAttribute(a.name)&&!(a.name==='style'&&node._typeWidth))node.removeAttribute(a.name);
+  for(const a of next.attributes)if(node.getAttribute(a.name)!==a.value)node.setAttribute(a.name,a.value);
+  if(node.tagName==='TEXTAREA'){if(node.value!==next.textContent)node.value=next.textContent;return}
+  const children=[...next.childNodes];
+  for(const [i,child] of children.entries()){
+    if(node.childNodes[i])patchDetailNode(node.childNodes[i],child);
+    else node.append(child);
+  }
+  while(node.childNodes.length>children.length)node.lastChild.remove();
+}
 // Updating a print must preserve thumbnail nodes, loaded images and their scroll.
 function patchPopupContent(dialog, markup) {
   const template = document.createElement('template');
   template.innerHTML = markup;
   const next = template.content;
-  for (const selector of ['.detail-heading','.detail-facts','.card-observation-form','.detail-navigation']) {
-    dialog.querySelector(selector).replaceWith(next.querySelector(selector));
+  for (const selector of ['.detail-heading','.detail-facts','.card-extras','.card-observation-form','.detail-navigation']) {
+    patchDetailNode(dialog.querySelector(selector),next.querySelector(selector));
   }
   const image = dialog.querySelector('#detail-image'), replacement = next.querySelector('#detail-image');
   if ((image.dataset.src || image.getAttribute('src')) !== replacement.dataset.src) image.replaceWith(replacement);
@@ -225,7 +253,11 @@ function patchPopupContent(dialog, markup) {
   enlarge.setAttribute('aria-label',next.querySelector('.detail-image-open').getAttribute('aria-label'));
   dialog.querySelector('[data-image-tab]').href = next.querySelector('[data-image-tab]').href;
   const list = dialog.querySelector('.variant-list'), nextList = next.querySelector('.variant-list');
-  if (!list || !nextList) return false;
+  if(!list||!nextList){
+    if(list)list.closest('.detail-variants').remove();
+    if(nextList)dialog.querySelector('.detail-info-content').append(nextList.closest('.detail-variants'));
+    return !!(list||nextList);
+  }
   const items = [...nextList.children].map(node=>({key:node.dataset.renderKey,node}));
   let changed = reconcileChildren(list,items,item=>item.node);
   const desired = new Map(items.map(item=>[item.key,item.node]));
@@ -258,7 +290,7 @@ function createCardDialog({
   let currentCardProductId;
   let filteredCardIds = [];
   let filteredCardIndex = 0;
-  const imageLanguages = new Map();
+  const selectedPrints = new Map();
   let popupLanguage;
 
   function openCard(id, mode = 'card', productSetId, preferredLanguage) {
@@ -267,15 +299,15 @@ function createCardDialog({
     productSetId ||= saved?.product;
     let card = cardsById.get(id);
     if (!card) return;
-    const selection={group:cardArtworkKey(card)};
+    const selection={group:cardArtworkKey(card),groups:effectGroups.get(cardArtworkKey(card))};
     if(catalogLoader && !catalogLoader.ready(card.game,selection)){
       const request=openCard.request=(openCard.request||0)+1;
       requestCards([card.game],selection).then(()=>{if(openCard.request===request)openCard(id,mode,productSetId,preferredLanguage);}).catch(error=>toast(error.message));return;
     }
     stopDetailImage();
     const previous = cardsById.get(currentCardId);
-    const sameArtwork = previous && cardArtworkKey(previous) === cardArtworkKey(card) && $('#card-dialog').open;
-    if (!sameArtwork) { stopVariantImages(); imageLanguages.clear(); popupLanguage = undefined; }
+    const sameArtwork = previous && popupKey(previous) === popupKey(card)&&['variant','language','refresh'].includes(mode) && $('#card-dialog').open;
+    if (!sameArtwork) { stopVariantImages(); selectedPrints.clear(); popupLanguage = undefined; }
     currentCardId = id;
     const dialog = $('#card-dialog');
     const preservePosition = dialog.open && ['variant','language','refresh'].includes(mode);
@@ -289,50 +321,65 @@ function createCardDialog({
       filteredCardIndex = Math.max(0, filteredCardIds.indexOf(id));
     }
     dialog.classList.toggle('instant-version', mode === 'variant' || mode === 'language');
-    const variants = cardPopupVersions(catalog.cards, card, catalog.sets, catalog.products);
-    const preferredSetId = productSetId || (mode === 'refresh' ? currentCardProductId : '') || cardDisplaySet(card, state.sets, catalog.sets).id;
-    let activeVersion = selectPopupVersion(variants, id, preferredSetId);
-    const versions = popupLanguages(activeVersion.imageVersions);
-    if (preferredLanguage) popupLanguage = preferredLanguage;
-    const image = versions.find(version => version.language === popupLanguage) || versions[0];
-    const translatedPrint = activeVersion.languagePrints?.find(print=>print.imageLanguage===image.language && print.image===image.image) || (activeVersion.printGroup ? variants.find(v=>v.versionKey===activeVersion.versionKey) : undefined);
-    if (translatedPrint) {
-      card = cardsById.get(translatedPrint.id);
-      activeVersion = selectPopupVersion(variants,translatedPrint.id,translatedPrint.productId);
-      currentCardId = card.id;
-    }
+    const raw=cardPopupVersions(catalog.cards,card,catalog.sets,catalog.products,true);
+    const lists=regionalLists(raw);
+    let target=productSetId||(mode==='refresh'?currentCardProductId:'')||cardDisplaySet(card,state.sets,catalog.sets).id;
+    const requested=raw.find(v=>v.id===id&&v.productId===target)||raw.find(v=>v.id===id&&v.setId===target)||raw.find(v=>v.id===id);
+    target=requested?.productId||target;
+    const available=[...lists.keys()].filter(l=>l&&l!=='und'&&l!=='source').sort((a,b)=>languageRank(a)-languageRank(b));
+    function languageRank(l){return l==='en'?0:l==='ja'?1:2}
+    const lang=[preferredLanguage,popupLanguage,saved?.language,requested?.imageLanguage,...available].find(l=>available.includes(l));
+    const variants=lists.get(lang);
+    if(!variants?.length)return;
+    const wanted=requested?.imageVersions.find(v=>v.language===lang)?.image;
+    const activeVersion=variants.find(v=>v.id===id&&v.productId===target)||variants.find(v=>v.productId===target&&v.image===wanted)||variants.find(v=>requested?.printGroup&&v.printGroup===requested.printGroup)||variants.find(v=>v.id===id)||variants.find(v=>v.image===wanted)||variants[0];
+    const image=activeVersion.imageVersions[0];
+    card=cardsById.get(activeVersion.id)||activeVersion;
+    currentCardId=card.id;
+    popupLanguage=lang;
+    selectedPrints.set(lang,activeVersion.versionKey);
     currentCardSetId = activeVersion.setId;
     currentCardProductId = activeVersion.productId;
     let displaySet = activeVersion.product || catalog.sets.find(set => set.game === card.game && set.id === currentCardSetId);
     if ((card.game === 'pokemon' || displaySet.subgroup) && card.releaseDate && !displaySet.releaseDates) displaySet = {...displaySet,releaseDate:card.releaseDate};
-    imageLanguages.set(activeVersion.versionKey, image.language);
+
     const expansionReferences = popupExpansionReferences(variants, activeVersion, image.language);
     const localPrint = localizedPrint(catalog.cards,card,image);
-    const priceReferences = localPrint === card ? expansionReferences : [{...localPrint,productId:printScope(localPrint)}];
-    const source = popupSource(activeVersion,card,displaySet);
-    const languageOptions = versions.length > 1 ? versions.map(view=>{
-      const print = activeVersion.languagePrints?.find(p=>p.imageLanguage===view.language && p.image===view.image)
-        || localizedPrint(catalog.cards,card,view);
-      const product = print.product || (print.id===card.id ? displaySet :
-        catalog.sets.find(set=>set.game===print.game && set.id===print.setId));
-      const lang=view.language;
-      const date=print.releaseDates?.[lang] || product?.releaseDates?.[lang]
-        || (!print.releaseDates && (print.game==='pokemon' || product?.collection || product?.subgroup) && print.imageLanguage===lang && print.releaseDate)
-        || (!product?.releaseDates && product?.releaseDate);
-      const label=esc(languageName(lang));
-      const stamp=date ? `<time datetime="${esc(date)}">${shortDateLabel(date)}</time>` : 'N.D.';
-      return `<button type="button" data-image-language="${esc(lang)}" aria-pressed="${lang===image.language}" aria-label="${label}" title="${label}">${cardLanguageFlag(lang)}<span class="print-locale">${label}${stamp}</span></button>`;
-    }).join('') : '';
+    const priceReferences = localPrint.id === card.id ? expansionReferences : [{...localPrint,productId:printScope(localPrint)}];
+    const date=card.releaseDates?.[lang]||displaySet.releaseDates?.[lang]||
+      (!card.releaseDates&&card.imageLanguage===lang&&(card.game==='pokemon'||displaySet.collection||displaySet.subgroup)&&card.releaseDate)||
+      (!displaySet.releaseDates&&displaySet.releaseDate);
+    const releaseStamp=date?`<time datetime="${esc(date)}" title="${esc(dateLabel(date)+(card.releaseDateDayDefault?' — giorno 1 convenzionale':card.releaseDateSharedJapanese?' — prima distribuzione giapponese':''))}">${shortDateLabel(date)}</time>`:'—';
+    const flag=l=>{
+      const cc=({en:'gb',ja:'jp',ko:'kr','zh-hant':'tw',de:'de',es:'es',it:'it',fr:'fr',pl:'pl',pt:'pt',nl:'nl'})[l];
+      return cc?`<img class="print-flag" src="./popup/${cc}.png" alt="">`:'';
+    };
+    const languageOptions=available.map(l=>`<button type="button" data-image-language="${esc(l)}" aria-pressed="${lang===l}" ${available.length===1?'disabled':''} title="${esc(languageName(l))}" aria-label="${esc(languageName(l))}" data-no-i18n>${flag(l)}<span>${esc(l==='ja'?'JP':l.toUpperCase())}</span></button>`).join('');
+    const mobile=available.length===1?flag(lang):card.game==='pokemon'?`<div class="pk-languages">${languageOptions}</div>`:`<details><summary aria-label="${esc(languageName(lang))}">${flag(lang)}</summary><div>${languageOptions}</div></details>`;
+    function originLabel(reference,fallback){
+      const label=esc(popupExpansionLabel(reference,fallback));
+      if(card.game!=='pokemon')return label;
+      const set=catalog.sets.find(s=>s.game==='pokemon'&&s.id===reference.setId)||fallback;
+      const symbol=reference.product?.symbol||set?.symbol;
+      return (symbol?`<img class="origin-symbol" src="${esc(symbol)}" width="18" height="18" alt="">`:`<span class="origin-placeholder" aria-hidden="true">▱</span>`)+label;
+    }
     const facts = [
-      [card.game === 'onepiece' ? 'Serie' : 'Espansione', expansionReferences.map(reference => `<span class="expansion-reference"><a class="text-button" href="#catalogo/${card.game}/${encodeURIComponent(reference.setId)}" draggable="false" data-open-set="${esc(reference.setId)}" data-set-game="${card.game}">${esc(popupExpansionLabel(reference, displaySet))}</a></span>`).join(''), true],
-      ...(source && source !== 'Standard' && source !== popupExpansionLabel(activeVersion,displaySet) ? [['Fonte',source,false]] : []),
-      ['Illustratore', card.illustrator ? illustratorCredits(card.illustrator).map(name=>`<a href="#illustratore/${encodeURIComponent(illustratorSectionName(name))}" data-illustrator="${esc(illustratorSectionName(name))}">${esc(name)}</a>`).join(' &amp; ') : 'N.D.', true],
+      [card.game === 'onepiece' ? 'Serie' : 'Espansione', expansionReferences.map(reference => `<span class="expansion-reference"><a class="text-button" href="#catalogo/${card.game}/${encodeURIComponent(reference.setId)}" draggable="false" data-open-set="${esc(reference.setId)}" data-set-game="${card.game}">${originLabel(reference,displaySet)}</a></span>`).join(''), true],
+      ['Uscita',releaseStamp,true],
+      ['Illustratore', card.illustrator && !/^(?:N\.D\.|N\/A|unknown)$/i.test(card.illustrator) ? illustratorCredits(card.illustrator).map(name=>`<a href="#illustratore/${encodeURIComponent(illustratorSectionName(name))}" data-illustrator="${esc(illustratorSectionName(name))}">${esc(name)}</a>`).join(' &amp; ') : '—', true],
     ];
-    const previewVersions = popupVariantPreviews(variants, activeVersion);
+    const origins=variants.filter(v=>v.image===activeVersion.image);
+    const previews=new Map();
+    for(const v of variants){
+      if(!previews.has(v.image)||v===activeVersion)previews.set(v.image,v);
+    }
+    const previewVersions = popupVariantPreviews([...previews.values()], activeVersion);
+    if(origins.length>1){
+      facts[0][1]=`<details class="origin-picker"><summary class="expansion-reference">${originLabel(expansionReferences[0],displaySet)}</summary><div>${origins.map(v=>`<button type="button" data-variant="${esc(v.id)}" data-variant-set="${esc(v.productId)}" aria-pressed="${v===activeVersion}">${originLabel(popupExpansionReferences(variants,v,lang)[0],v.product||displaySet)}</button>`).join('')}<a data-open-set="${esc(expansionReferences[0].setId)}" data-set-game="${card.game}" href="#catalogo/${card.game}/${encodeURIComponent(expansionReferences[0].setId)}"><span>Vai all’espansione selezionata</span> ↗</a></div></details>`;
+    }
     const printTypes = card.game === 'pokemon' ? pokemonPrintTypes(card) : '';
     const variantItems = previewVersions.map(entry => {
-      const remembered = entry.imageVersions.find(view=>view.language===imageLanguages.get(entry.versionKey));
-      const other = entry.versionKey === activeVersion.versionKey ? {...activeVersion,image:image.image} : {...entry,image:remembered?.image || entry.image};
+      const other=entry;
       return `<button data-render-key="${esc(entry.previewKey)}" class="variant-thumb ${other.versionKey === activeVersion.versionKey ? 'selected' : ''}" data-variant="${esc(other.id)}" data-variant-set="${esc(other.productId || other.setId)}" title="${esc(other.variantLabel)}" aria-label="${esc(other.variantLabel)} — ${esc(cardPrintCode(other))}" aria-pressed="${other.versionKey === activeVersion.versionKey}"><img data-src="${esc(other.image)}" alt="" decoding="async"/><span>${esc(other.variantLabel)}</span></button>`;
     }).join('');
     const markup = `
@@ -341,26 +388,72 @@ function createCardDialog({
       <div class="detail-info">
         <nav class="detail-navigation page-controls" aria-label="Navigazione carte filtrate"><button class="icon-button" data-step="-1" aria-label="Carta precedente" ${filteredCardIds.length < 2 ? 'disabled' : ''}>${icon('left')}</button><span aria-live="polite">${filteredCardIndex + 1} / ${filteredCardIds.length}</span><button class="icon-button" data-step="1" aria-label="Carta successiva" ${filteredCardIds.length < 2 ? 'disabled' : ''}>${icon('right')}</button><button class="detail-close icon-button" data-close="card-dialog" aria-label="Chiudi carta">${icon('close')}</button></nav>
         <div class="detail-info-content">
-        <header class="detail-heading">${favoriteMarkup(card,true,activeVersion.productId||card.setId,image.language)}<h2 id="detail-title">${esc(card.name)}</h2></header>
+        <header class="detail-heading">${favoriteMarkup(card,true,activeVersion.productId||card.setId,image.language)}<h2 id="detail-title">${esc(card.name)}</h2>${card.game==='pokemon'?`<div class="mobile-print">${mobile}</div>`:''}<div class="language-switch" role="group" aria-label="Lingua della carta">${languageOptions}</div></header>
         <dl class="detail-facts">
-          ${card.category !== 'DON!!' ? `<div class="card-identity-row"><dt>${card.game === 'pokemon' ? 'Numero' : 'Codice'}</dt><dd class="card-number">${esc(numbersLabel(localPrint))}</dd></div><div><dt>Rarità</dt><dd>${esc(factValue(cardRarities(card).join(' / ')))}</dd></div>` : ''}
+          ${card.category !== 'DON!!' ? `<div class="card-identity-row"><dt>${card.game === 'pokemon' ? 'Numero' : 'Codice'}</dt><dd class="card-number">${esc(numbersLabel(localPrint)).replaceAll('N.D.','—')}</dd></div>${card.game==='pokemon'?'':`<div><dt>Rarità</dt><dd>${esc(factValue(cardRarities(card).join(' / '))).replaceAll('N.D.','—')}</dd></div>`}` : ''}
+          <div class="mobile-print" ${card.game==='pokemon'?'hidden':''}><dt>Lingua</dt><dd>${card.game==='pokemon'?'':mobile}</dd></div>
           ${facts.map(([name,value,markup])=>`<div><dt>${esc(name)}</dt><dd>${markup ? factValue(value) : esc(factValue(value))}</dd></div>`).join('')}
-          <div class="language-row"><dt>Lingua</dt><dd>${versions.length > 1 ? `<div class="language-switch" role="group" aria-label="Lingua della carta">${languageOptions}</div>` : `<span>${esc(languageName(image.language))}</span>`}</dd></div>
+          ${card.game==='pokemon'?`<div class="pk-edition"><dl><div><dt>Rarità</dt><dd>${pokemonRarityMarkup(card,esc)}</dd></div>
           ${printTypes ? `<div class="print-types-row"><dt>Tipologie</dt><dd>${esc(printTypes)}</dd></div>` : ''}
-          <div class="release-date-row"><dt>Uscita</dt><dd class="inline-facts release-date-values">${popupReleaseDateRows(displaySet,card).map(row => `<span>${row.region ? `<span class="region-code">${esc(row.region)}:</span> ` : ''}${row.date ? `<time datetime="${esc(row.date)}" title="${esc(dateLabel(row.date)+(card.releaseDateDayDefault ? " — giorno 1 convenzionale: la fonte indica solo il mese" : card.releaseDateSharedJapanese ? " — prima distribuzione giapponese" : ""))}">${shortDateLabel(row.date)}</time>` : 'N.D.'}</span>`).join('')}</dd></div>
-          <div class="cardmarket-price-row"><dt>Prezzo (trend)</dt><dd class="cardmarket-price-value" aria-live="polite">${expansionReferences.map(() => '<span class="price-reference">N.D.</span>').join('')}</dd></div>
+          </dl></div>`:''}
+          <div class="market-wrap"><dt class="market-label">Prezzi</dt><dd class="markets">
+            <section class="market cm"><h3><img src="./popup/cm.png" alt="">Cardmarket <small>EUR</small></h3><div class="cardmarket-price-value" aria-live="polite">—</div></section>
+            <section class="market usd"><h3><img src="./popup/tcg.ico" alt="">TCGplayer <small>USD</small></h3><div class="usd-value" aria-live="polite">—</div></section>
+          </dd><dd class="market-history"><div class="history-head"><strong>Storico prezzi</strong><div class="chart-currency" role="group" aria-label="Valuta del grafico"><button type="button" data-currency="EUR">€ EUR</button><button type="button" data-currency="USD">$ USD</button></div></div><div class="history-plot"><span>—</span></div></dd></div>
         </dl>
+        <div class="card-extras" data-no-i18n></div>
         <form class="card-observation-form" data-card-id="${esc(card.id)}" data-product-set="${esc(currentCardSetId)}" data-product-id="${esc(currentCardProductId)}" data-version-key="${esc(card.id+':'+currentCardProductId)}" data-language="${esc(image.language)}"><label for="card-observation">Osservazioni</label><div class="observation-fields"><textarea id="card-observation" name="text" maxlength="5000" rows="2" placeholder="Segnala un problema con questa variante" required>${esc(reviewDrafts.get(card.id+':'+currentCardProductId)?.text || '')}</textarea><button type="submit" class="secondary-button">Invia</button></div><p class="observation-status" role="status" aria-live="polite"></p></form>
         ${previewVersions.length > 1 ? `<section class="detail-variants" aria-labelledby="variants-title"><h3 id="variants-title">Varianti</h3><div class="variant-list" tabindex="0" aria-label="Varianti disponibili">${variantItems}</div></section>` : ''}
       </div></div></div>`;
-    const variantsChanged = sameArtwork ? patchPopupContent(dialog,markup) : (dialog.innerHTML = markup, true);
+    const reuse=dialog.open&&previous?.game===card.game;
+    const variantsChanged = reuse ? patchPopupContent(dialog,markup) : (dialog.innerHTML = markup, true);
+    const chart=dialog.querySelector('.history-plot');
+    const factsBox=dialog.querySelector('.detail-facts');
+    if(card.game==='pokemon'&&typeof ResizeObserver==='function'&&!factsBox._typeWidth){
+      const expansion=factsBox.querySelector('.expansion-reference')?.closest('dd')?.parentElement;
+      if(expansion){
+        factsBox._typeWidth=new ResizeObserver(([entry])=>{
+          const width=entry.borderBoxSize?.[0]?.inlineSize||expansion.offsetWidth;
+          if(width)factsBox.style.setProperty('--types-min',width/2+'px');
+        });
+        factsBox._typeWidth.observe(expansion);
+      }
+    }
+    Object.assign(chart,{usdReady:false,cmReady:false,guide:null,quote:null,product:null});
+    globalThis.atlasExtras?.(dialog.querySelector('.card-extras'),card,image.language);
     renderCardmarketPrice($('.cardmarket-price-value', dialog), priceReferences, image.language);
     if (!dialog.open) dialog.showModal();
     if (!preservePosition) $('.detail-close').focus({preventScroll:true});
     else if (hadVariantFocus && !document.activeElement.closest('.variant-list')) $('.variant-thumb.selected')?.focus({preventScroll:true});
+    else if (mode==='language'&&globalThis.matchMedia?.('(max-width:700px)').matches) $('.mobile-print summary,.mobile-print [aria-pressed=true]',dialog)?.focus({preventScroll:true});
     else if (hadLanguageFocus) $('[data-image-language][aria-pressed=true]')?.focus({preventScroll:true});
     dialog.scrollTop = popupScroll.dialog;
-    $('.detail-info-content').scrollTop = popupScroll.content;
+    const content=$('.detail-info-content',dialog);
+    // Keep the current offset reachable even when the new print is shorter.
+    content._printResize?.disconnect();
+    content._printGuard?.abort();
+    content.style.removeProperty('--print-tail');
+    if(preservePosition&&popupScroll.content>0&&typeof ResizeObserver==='function'){
+      const bottom=popupScroll.content+content.clientHeight;
+      const reserve=()=>{
+        const last=content.lastElementChild;
+        if(!last||!dialog.open)return;
+        const height=last.getBoundingClientRect().bottom-content.getBoundingClientRect().top+content.scrollTop+parseFloat(getComputedStyle(content).paddingBottom);
+        content.style.setProperty('--print-tail',Math.max(0,Math.ceil(bottom-height))+'px');
+      };
+      const guard=content._printGuard=new AbortController();
+      const settle=()=>{
+        if(guard.signal.aborted||!dialog.open)return;
+        reserve();
+        content.scrollTop=popupScroll.content;
+      };
+      for(const type of ['wheel','touchmove','pointerdown','keydown'])content.addEventListener(type,()=>guard.abort(),{signal:guard.signal,passive:true});
+      reserve();
+      requestAnimationFrame(()=>{settle();requestAnimationFrame(settle)});
+      content._printResize=new ResizeObserver(()=>guard.signal.aborted?reserve():settle());
+      for(const child of content.children)content._printResize.observe(child);
+    }
+    content.scrollTop = popupScroll.content;
     $('.detail-body').scrollTop = popupScroll.body;
     const updatedVariants=$('.variant-list',dialog);
     if (updatedVariants) {
@@ -368,13 +461,18 @@ function createCardDialog({
       updatedVariants.scrollTop=popupScroll.top;
     }
     stopDetailImage = loadVisibleImages($('.detail-art',dialog));
-    if (variantsChanged) { stopVariantImages(); stopVariantImages = loadVisibleImages($('.detail-variants',dialog)); }
+    if (variantsChanged||!sameArtwork) { stopVariantImages(); stopVariantImages = loadVisibleImages($('.detail-variants',dialog)); }
   }
   $('#card-dialog').addEventListener('pointerdown',event=>{
+    if(!event.target.closest('.origin-picker'))$('.origin-picker[open]')?.removeAttribute('open');
+    if(!event.target.closest('.mobile-print'))$('.mobile-print details[open]')?.removeAttribute('open');
     if (event.target.closest('.variant-thumb, .price-reference a')) event.preventDefault();
   });
   $('#card-dialog').addEventListener('close',()=>{
-    imageLanguages.clear();
+    $('.detail-facts')?._typeWidth?.disconnect();
+    $('.detail-info-content')?._printResize?.disconnect();
+    $('.detail-info-content')?._printGuard?.abort();
+    selectedPrints.clear();
     popupLanguage = undefined;
     stopDetailImage();
     stopVariantImages();
@@ -384,9 +482,14 @@ function createCardDialog({
     const {catalog, cardsById} = getCatalog();
     const card = cardsById.get(currentCardId);
     if (!card) return;
-    const version = selectPopupVersion(cardPopupVersions(catalog.cards,card,catalog.sets,catalog.products),card.id,currentCardProductId);
-    if (!version || !popupLanguages(version.imageVersions).some(image=>image.language===language)) return;
-    const print = version.languagePrints?.find(print=>print.imageLanguage===language && print.image===version.imageVersions.find(view=>view.language===language)?.image) || version;
+    if(language===popupLanguage){
+      $('#card-dialog .mobile-print details')?.removeAttribute('open');
+      return;
+    }
+    const lists=regionalLists(cardPopupVersions(catalog.cards,card,catalog.sets,catalog.products,true));
+    const list=lists.get(language);
+    if(!list?.length)return;
+    const print=list.find(v=>v.versionKey===selectedPrints.get(language))||list[0];
     openCard(print.id,'language',print.productId,language);
   }
   function stepCard(delta) {

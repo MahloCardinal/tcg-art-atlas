@@ -12,6 +12,14 @@ self.onmessage=({data})=>{
         const key=JSON.stringify([job.filters,job.filters.onlyFavorites?job.favorites:[]]);
         if(!cache.has(key)){
           const filters={...job.filters,expansionNames:names};
+          if (filters.effectLanguage || hasPlayFilters(filters)) {
+            if (filters.game === 'onepiece' && !self.ATLAS_GAME) importScripts('onepiece-game.js');
+            if (filters.game === 'pokemon') {
+              if (!self.PK_INDEX) importScripts('pokemon-game.js');
+              const parts=new Set(cards.map(c=>self.PK_INDEX[c.id]?.[0]).filter(n=>n!=null&&!self.PK_RULES?.[n]));
+              if(parts.size) importScripts(...Array.from(parts,n=>'pokemon-game-'+n+'.js'));
+            }
+          }
           cache.set(key,visibleCardResults(filterCards(cards,filters,job.favorites),filters.art).map(card=>card.id));
           if(cache.size>12)cache.delete(cache.keys().next().value);
         }

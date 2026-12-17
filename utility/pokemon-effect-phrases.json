@@ -1,0 +1,122 @@
+{
+  "The Defending Pokémon can't retreat during your opponent's next turn.": [
+    "Il Pokémon difensore non può ritirarsi durante il prossimo turno del tuo avversario.",
+    "Le Pokémon Défenseur ne peut pas battre en retraite pendant le prochain tour de votre adversaire."
+  ],
+  "If the Defending Pokémon tries to attack during your opponent's next turn, your opponent flips a coin. If tails, that attack does nothing.": [
+    "Se il Pokémon difensore prova ad attaccare durante il prossimo turno del tuo avversario, il tuo avversario lancia una moneta. Se esce croce, quell’attacco non ha effetto.",
+    "Si le Pokémon Défenseur essaie d’attaquer pendant le prochain tour de votre adversaire, celui-ci lance une pièce. Si c’est pile, cette attaque n’a aucun effet."
+  ],
+  "Search your deck for a Basic Pokémon and put it onto your Bench. Then, shuffle your deck.": [
+    "Cerca nel tuo mazzo un Pokémon Base e mettilo nella tua panchina. Poi rimischia le carte del tuo mazzo.",
+    "Cherchez dans votre deck un Pokémon de base et placez-le sur votre Banc. Mélangez ensuite votre deck."
+  ],
+  "Flip a coin. If heads, during your opponent's next turn, prevent all damage from and effects of attacks done to this Pokémon.": [
+    "Lancia una moneta. Se esce testa, durante il prossimo turno del tuo avversario previeni tutti i danni e gli effetti degli attacchi inflitti a questo Pokémon.",
+    "Lancez une pièce. Si c’est face, pendant le prochain tour de votre adversaire, évitez tous les dégâts et effets des attaques infligés à ce Pokémon."
+  ],
+  "Choose a random card from your opponent's hand. Your opponent reveals that card and shuffles it into their deck.": [
+    "Scegli una carta a caso dalla mano del tuo avversario. Il tuo avversario la mostra e la rimischia nel suo mazzo.",
+    "Choisissez une carte au hasard dans la main de votre adversaire. Votre adversaire montre cette carte et la mélange avec son deck."
+  ],
+  "Flip a coin. If heads, the Defending Pokémon can't attack during your opponent's next turn.": [
+    "Lancia una moneta. Se esce testa, il Pokémon difensore non può attaccare durante il prossimo turno del tuo avversario.",
+    "Lancez une pièce. Si c’est face, le Pokémon Défenseur ne peut pas attaquer pendant le prochain tour de votre adversaire."
+  ],
+  "Your opponent reveals their hand.": [
+    "Il tuo avversario mostra le carte che ha in mano.",
+    "Votre adversaire montre sa main."
+  ],
+  "Switch out your opponent's Active Pokémon to the Bench. (Your opponent chooses the new Active Pokémon.)": [
+    "Sposta il Pokémon attivo del tuo avversario in panchina. Il tuo avversario sceglie il nuovo Pokémon attivo.",
+    "Envoyez le Pokémon Actif de votre adversaire sur le Banc. Votre adversaire choisit le nouveau Pokémon Actif."
+  ],
+  "This attack's damage isn't affected by Weakness or Resistance, or by any effects on your opponent's Active Pokémon.": [
+    "I danni di questo attacco non sono influenzati da debolezza, resistenza o altri effetti presenti sul Pokémon attivo del tuo avversario.",
+    "Les dégâts de cette attaque ne sont affectés ni par la Faiblesse, ni par la Résistance, ni par les effets en action sur le Pokémon Actif de votre adversaire."
+  ],
+  "Flip 2 coins. If either of them is tails, this attack does nothing.": [
+    "Lancia 2 volte una moneta. Se esce almeno una volta croce, questo attacco non ha effetto.",
+    "Lancez 2 pièces. Si vous obtenez au moins un côté pile, cette attaque n’a aucun effet."
+  ],
+  "Search your deck for a Fire Energy card and attach it to this Pokémon. Then, shuffle your deck.": [
+    "Cerca nel tuo mazzo una carta Energia Fuoco e assegnala a questo Pokémon. Poi rimischia il tuo mazzo.",
+    "Cherchez dans votre deck une carte Énergie Feu et attachez-la à ce Pokémon. Mélangez ensuite votre deck."
+  ],
+  "If the Defending Pokémon has any Energy cards attached to it, choose 1 of them and discard it.": [
+    "Se il Pokémon difensore ha delle carte Energia assegnate, scegline una e scartala.",
+    "Si des cartes Énergie sont attachées au Pokémon Défenseur, choisissez-en une et défaussez-la."
+  ],
+  "The Defending Pokémon is now Poisoned. Put 2 damage counters instead of 1 on the Defending Pokémon between turns.": [
+    "Il Pokémon difensore viene avvelenato. Tra un turno e l’altro, metti 2 segnalini danno invece di 1 sul Pokémon difensore.",
+    "Le Pokémon Défenseur est maintenant Empoisonné. Entre deux tours, placez 2 marqueurs de dégâts au lieu de 1 sur le Pokémon Défenseur."
+  ],
+  "Remove 1 damage counter from each of your Pokémon.": [
+    "Rimuovi un segnalino danno da ciascuno dei tuoi Pokémon.",
+    "Retirez un marqueur de dégâts de chacun de vos Pokémon."
+  ],
+  "Choose 1 of your opponent's Active Pokémon's attacks. That Pokémon can't use that attack during your opponent's next turn.": [
+    "Scegli uno degli attacchi del Pokémon attivo del tuo avversario. Quel Pokémon non può usare quell’attacco durante il prossimo turno del tuo avversario.",
+    "Choisissez une attaque du Pokémon Actif de votre adversaire. Ce Pokémon ne peut pas utiliser cette attaque pendant le prochain tour de votre adversaire."
+  ],
+  "Discard a Special Energy attached to the Defending Pokémon.": [
+    "Scarta un’Energia speciale assegnata al Pokémon difensore.",
+    "Défaussez une Énergie spéciale attachée au Pokémon Défenseur."
+  ],
+  "Don't apply Weakness and Resistance for this attack. (Any other effects that would happen after applying Weakness and Resistance still happen.)": [
+    "Non applicare debolezza e resistenza per questo attacco. Gli altri effetti che si verificherebbero dopo aver applicato debolezza e resistenza si verificano comunque.",
+    "N’appliquez ni la Faiblesse ni la Résistance pour cette attaque. Les autres effets qui se produiraient après application de la Faiblesse et de la Résistance se produisent quand même."
+  ],
+  "You may discard any Stadium card in play.": [
+    "Puoi scartare una carta Stadio in gioco.",
+    "Vous pouvez défausser une carte Stade en jeu."
+  ],
+  "Your opponent switches the Defending Pokémon with 1 of his or her Benched Pokémon, if any.": [
+    "Il tuo avversario scambia il Pokémon difensore con uno dei Pokémon nella sua panchina, se ce ne sono.",
+    "Votre adversaire échange le Pokémon Défenseur contre l’un de ses Pokémon de Banc, s’il en a."
+  ],
+  "Choose 1 card from your opponent's hand without looking and discard it.": [
+    "Scegli una carta dalla mano del tuo avversario senza guardare e scartala.",
+    "Choisissez une carte de la main de votre adversaire sans regarder et défaussez-la."
+  ],
+  "Switch the Defending Pokémon with 1 of your opponent's Benched Pokémon.": [
+    "Scambia il Pokémon difensore con uno dei Pokémon nella panchina del tuo avversario.",
+    "Échangez le Pokémon Défenseur contre l’un des Pokémon de Banc de votre adversaire."
+  ],
+  "Search your deck for a Basic Pokémon and put it onto your Bench. Shuffle your deck afterward.": [
+    "Cerca nel tuo mazzo un Pokémon Base e mettilo nella tua panchina. Poi rimischia le carte del tuo mazzo.",
+    "Cherchez dans votre deck un Pokémon de base et placez-le sur votre Banc. Mélangez ensuite votre deck."
+  ],
+  "Heal {n} damage from this Pokémon.": [
+    "Cura {n} danni da questo Pokémon.",
+    "Soignez {n} dégâts de ce Pokémon."
+  ],
+  "During your opponent's next turn, any damage done by attacks from the Defending Pokémon is reduced by {n} (before applying Weakness and Resistance).": [
+    "Durante il prossimo turno del tuo avversario, i danni inflitti dagli attacchi del Pokémon difensore sono ridotti di {n}, prima di applicare debolezza e resistenza.",
+    "Pendant le prochain tour de votre adversaire, les dégâts infligés par les attaques du Pokémon Défenseur sont réduits de {n} avant application de la Faiblesse et de la Résistance."
+  ],
+  "Search your deck for up to {n} Basic Pokémon and put them onto your Bench. Shuffle your deck afterward.": [
+    "Cerca nel tuo mazzo fino a {n} Pokémon Base e mettili nella tua panchina. Poi rimischia il tuo mazzo.",
+    "Cherchez dans votre deck jusqu’à {n} Pokémon de base et placez-les sur votre Banc. Mélangez ensuite votre deck."
+  ],
+  "Flip a coin until you get tails. This attack does {n} damage for each heads.": [
+    "Lancia una moneta finché non esce croce. Questo attacco infligge {n} danni ogni volta che esce testa.",
+    "Lancez une pièce jusqu’à obtenir pile. Cette attaque inflige {n} dégâts pour chaque face."
+  ],
+  "This attack does {n} more damage for each of your opponent's Benched Pokémon.": [
+    "Questo attacco infligge {n} danni in più per ogni Pokémon nella panchina del tuo avversario.",
+    "Cette attaque inflige {n} dégâts supplémentaires pour chaque Pokémon de Banc de votre adversaire."
+  ],
+  "Flip a coin until you get tails. This attack does {n} damage times the number of heads.": [
+    "Lancia una moneta finché non esce croce. Questo attacco infligge {n} danni ogni volta che esce testa.",
+    "Lancez une pièce jusqu’à obtenir pile. Cette attaque inflige {n} dégâts pour chaque face."
+  ],
+  "You may draw cards until you have {n} cards in your hand.": [
+    "Puoi pescare fino ad avere {n} carte in mano.",
+    "Vous pouvez piocher jusqu’à avoir {n} cartes en main."
+  ],
+  "Draw cards until you have {n} cards in your hand.": [
+    "Pesca fino ad avere {n} carte in mano.",
+    "Piochez jusqu’à avoir {n} cartes en main."
+  ]
+}
