@@ -7,6 +7,11 @@
     }));
     return files.get(name);
   }
+  globalThis.loadMarketUSD=async games=>{
+    const names=games.includes('pokemon')?['onepiece-usd','pokemon-usd']:['onepiece-usd'];
+    await Promise.allSettled(names.map(load));
+    return {onepiece:globalThis.ATLAS_USD,pokemon:globalThis.PK_USD};
+  };
   const lang=()=>document.documentElement.lang.split('-')[0];
   const tr=(it,en,fr)=>({it,en,fr}[lang()]||en);
   const el=(tag,text,cls)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!=null)n.textContent=text;return n};

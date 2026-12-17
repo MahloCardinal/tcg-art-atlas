@@ -63,11 +63,12 @@ function convertMarket(price,from,to,rates,date){
   const fx=rateOn(rates,date);
   return fx?(from==='USD'?price/fx.rate:price*fx.rate):null;
 }
+const localDevelopment = globalThis.location?.protocol === 'file:' || ['localhost','127.0.0.1','[::1]'].includes(globalThis.location?.hostname);
 let chartCurrency='EUR';
 function trendChart(plot){
   if(!plot?.isConnected||!plot.usdReady||!plot.cmReady)return;
   const {guide,quote,usd,product,dual}=plot,fx=usd?.fx||{};
-  const date=[guide?.createdAt?.slice(0,10),product&&usd?.date].filter(Boolean).sort().at(-1)||usd?.date;
+  const date=[guide?.createdAt?.slice(0,10),product&&usd?.date].filter(Boolean).sort().at(-1)||usd?.date||(localDevelopment?new Date().toISOString().slice(0,10):null);
   if(!date)return;
   const day=i=>new Date(Date.parse(date)-i*86400000).toISOString().slice(0,10);
   const items=Array.from({length:31},(_,i)=>{
@@ -76,12 +77,12 @@ function trendChart(plot){
     const tcg=product&&(d===usd.date?product[1]:usd.history?.[d]?.[product[0]]);
     return {d,cm,tcg};
   });
-  const demo=globalThis.ATLAS_LOCAL?.active&&!items.some(r=>r.cm>0)&&items.filter(r=>r.tcg>0).length<2;
+  const demo=localDevelopment&&items.filter(r=>r.cm>0).length<2&&items.filter(r=>r.tcg>0).length<2;
   if(demo)items.forEach((r,i)=>{
     r.cm=7+Math.sin(i/4)+i/14;
     r.tcg=dual?10+Math.cos(i/3)+i/15:null;
   });
-  const series=[['cm','Cardmarket','EUR','#ffafbb'],['tcg','TCGplayer','USD','#85d6ff']].filter(([key])=>items.some(row=>row[key]>0));
+  const series=[['cm','Cardmarket','EUR','#75baff'],['tcg','TCGplayer','USD','#ffdb66']].filter(([key])=>items.some(row=>row[key]>0));
   const select=plot.parentElement.querySelector('.chart-currency');
 
   const canConvert=series.every(([key,,from])=>items.every(row=>!row[key]||rateOn(fx,row.d)));
@@ -130,15 +131,10 @@ function trendChart(plot){
     values.forEach((value,i)=>{
       if(value==null)return;
       const x=i/30*100+'%',y=8+88*(max-value)/(max-min);
-      if(prev)svg(chart,'line',{x1:prev.x,y1:prev.y,x2:x,y2:y,stroke:color,'stroke-width':2,'stroke-dasharray':i-prev.i>1?'4 4':'none'});
+      if(prev)svg(chart,'line',{x1:prev.x,y1:prev.y,x2:x,y2:y,stroke:color,'stroke-width':2,'stroke-linecap':'round'});
       prev={x,y,i};
     });
-    values.forEach((value,i)=>{
-      if(value==null)return;
-      const d=items[i].d,fxInfo=from===currency?null:rateOn(fx,d);
-      const point=svg(chart,'circle',{cx:i/30*100+'%',cy:8+88*(max-value)/(max-min),r:3,fill:color});
-      svg(point,'title',{},label+' · '+d+' · '+fmt.format(value)+(fxInfo?' · BCE '+fxInfo.day+' · 1 EUR = '+fxInfo.rate+' USD':''));
-    });
+
   }
 }
 
@@ -146,7 +142,13 @@ function trendChart(plot){
 async function collectionValue(list, cardsById) {
   const ids=list.favorites;
   const games=[...new Set(ids.map(id=>cardsById.get(id)?.game).filter(Boolean))];
-  const guides=new Map(await Promise.all(games.map(async game=>[game,await pricesWithHistory(game).catch(()=>null)])));
+  const [usd,rows]=await Promise.all([
+    loadMarketUSD(games),
+    Promise.all(games.map(async game=>[game,await pricesWithHistory(game).catch(()=>null)]))
+  ]);
+  const guides=new Map(rows);
+  const fx=usd.onepiece?.fx||{};
+  const rate=fx[Object.keys(fx).sort().at(-1)];
   let value=0, missing=0;
   const today=new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Rome'}), day=Date.parse(today);
   const guideDates=new Map([...guides].map(([game,guide])=>[game,{
@@ -161,13 +163,16 @@ async function collectionValue(list, cardsById) {
     const savedProduct=list.prints?.[id]?.product;
     const product=savedProduct || card?.productVersions?.[0]?.productId || card?.productId || card?.setId;
     const entry=card && priceEntry(guide,id,product,lang);
-    if (!entry) { missing++; continue; }
+    if (!card) { missing++; continue; }
     const {age:guideAge,history}=guideDates.get(card.game);
     const lows=[];
-    for (const rows of history) if (rows[entry.idProduct]?.[1]>0) lows.push(rows[entry.idProduct][1]);
+    if(entry) for (const rows of history) if (rows[entry.idProduct]?.[1]>0) lows.push(rows[entry.idProduct][1]);
     if(guideAge>=0 && guideAge<=7 && entry?.low>0)lows.push(entry.low);
     const amount=(guideAge===0 && entry?.low)||(lows.length?Math.min(...lows):0)||entry?.trend;
-    if(amount>0)value+=amount;else missing++;
+    const dollars=lang==='en' && usd[card.game]?.quotes?.[id]?.[1];
+    if(amount>0)value+=amount;
+    else if(dollars>0 && rate>0)value+=dollars/rate;
+    else missing++;
   }
-  return {value,missing};
+  return {value,missing,rate};
 }

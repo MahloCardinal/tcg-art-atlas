@@ -26,6 +26,9 @@ Misurare le traduzioni con `node utility/translation-coverage.cjs`. Verificare c
 
 ## Lavori aperti
 
+- **Storico TCGplayer** — Verificare se esistono fonti utilizzabili per integrare i prezzi passati, con data, valuta e stampa corretta. Evitare di interpolare quotazioni mancanti nei dati salvati.
+- **Pagina Info** — Descrivere il sito e aggiungere un video che mostri come installarlo come web app sul telefono.
+
 - **Pokémon** — Proseguire con i set successivi a EX Power Keepers. Le 3.132 associazioni TCGplayer sono in utility/pokemon-usd-bindings.json. Controllare il primo refresh giornaliero dopo il push. Completare le descrizioni di attacchi e abilità (5.406 italiane e 1.969 francesi mancanti) e 3.433 nomi italiani. Tutti i nomi francesi e le 3.612 regole in entrambe le lingue sono presenti. Verificare le schede ufficiali italiane in `utility/pokemon-official-it.json` per URL, nome ed effetto. Conservare le integrazioni editoriali in `utility/pokemon-move-names.json` e `utility/pokemon-effect-phrases.json` usate da `utility/pokemon-italian.py` quando manca una corrispondenza. Vedi la guida tecnica per la rigenerazione.
 
 - **Varianti Pokémon** — Il pannello di gioco copre 31.062 su 32.184 stampe Pokémon. Restano 1.122 schede. Conservare le corrispondenze verificate con Limitless e TCGdex in utility/pokemon-supplement.json, letto da utility/pokemon-effects.py. Estendere le firme degli effetti ai prodotti senza dati completi. Vedi la guida tecnica. Non dedurre equivalenze dal solo nome.
@@ -49,7 +52,9 @@ Leggi prima i commenti salvati in [Carte da verificare](utility/cardmarket-da-ve
 
 ## Operazioni ricorrenti
 
-- Le osservazioni locali si leggono nel report unico alla voce “Osservazioni da index locale”. Con `npm run dev` si salvano automaticamente. Da `file://` seleziona il report in Chrome o Edge al primo invio. Riapri il report per vedere le nuove note. Il sito online usa Firestore.
+Per verificare la navigazione mobile, toccare ciascuna voce della barra inferiore durante lo scorrimento inerziale del catalogo. Il primo tocco deve eseguire una sola azione. Controllare anche «Torna su» nella lista degli illustratori e la centratura dei testi di ricerca su telefono.
+
+- Mostrare il modulo delle osservazioni anche in anteprima locale, con lo stesso aspetto del sito online. In locale il pulsante Invia non salva e non trasmette dati. Online le osservazioni vengono inviate a Firestore. Il report CardMarket conserva le proprie annotazioni indipendenti.
 
 - `npm run dev` avvia il sito locale. `npm run cardmarket:da-verificare` rigenera il report in utility.
 - `node utility/pokemon-numbers.mjs --download` controlla i numeri inglesi con [Pokémon TCG Data](https://github.com/PokemonTCG/pokemon-tcg-data) e i riscontri visivi in `utility/pokemon-numbers-checked.json`. Esamina `temp/pokemon-numbers.json` prima di usare `--apply`. Il numero regionale è salvato nella versione dell’immagine.

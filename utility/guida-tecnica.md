@@ -83,7 +83,7 @@ Usare Node 22.12 o successivo per la manutenzione. Le dipendenze di sviluppo son
 - `npm run hosting:piano`: confronta il commit attuale con l'ultimo pubblicato correttamente, riutilizza gli hash online e prepara soltanto contenuti nuovi o modificati in `.firebase/`.
 - `npm run hosting:pubblica`: applica il piano già testato, controlla il contenuto online e pulisce le vecchie versioni non servite.
 
-La destinazione è [tcg-art-atlas.web.app](https://tcg-art-atlas.web.app), progetto Firebase `tcg-art-atlas`. Il contenuto statico può essere aperto anche con `public/index.html`; account e osservazioni richiedono un’origine supportata da Firebase e connessione. Il server locale non scrive più note in un documento locale.
+La destinazione è [tcg-art-atlas.web.app](https://tcg-art-atlas.web.app), progetto Firebase `tcg-art-atlas`. Il contenuto statico può essere aperto anche con `public/index.html`; account e osservazioni richiedono un’origine supportata da Firebase e connessione. Il modulo resta visibile anche in locale, con invio disattivato. In assenza di uno storico sufficiente, il grafico locale usa dati di esempio contrassegnati come simulazione.
 
 Su entrambi i domini Hosting, `public/auth.js` usa il dominio della pagina come `authDomain`. Conserva autorizzati in Firebase Authentication i due domini e nel client OAuth Google i relativi URL `/__/auth/handler`. Nella web app installata il login usa il redirect. Nel browser normale usa il popup. Dopo un deploy, verifica il ritorno dal login su un iPhone con l’app aperta dalla schermata Home.
 
@@ -226,7 +226,7 @@ Le liste ammettono spazi nel nome, hanno import/export del contenuto e nuove lis
 
 Gli account possono gestire più collezioni (`kind: "collection"`) con inserimento automatico opzionale. Per una nuova carta, lasciare vuoto il prezzo o inserire zero equivale a una spesa di 0 €. La modifica in una tessera richiede invece un prezzo esplicito e la conferma, perché il campo vuoto mostra come suggerimento l’importo già salvato. Gli importi accettano fino a 999999,99 € e due decimali. Conservare il valore zero in `purchases`, nei backup (`purchasePrice`) e nella sincronizzazione fra dispositivi. Le notifiche di aggiunta e rimozione rimangono in basso per tre secondi anche nei popup.
 
-Le osservazioni di debug sono documenti privati `cardObservations` con carta, prodotto, versione, lingua, immagine e messaggio della stampa attiva. L’invio funziona anche per ospiti tramite Auth anonima, senza cambiare le liste o il menu account. Non reintrodurre un selettore di file locale e non pubblicare le note in `public/`.
+Le osservazioni di debug sono documenti privati `cardObservations` con carta, prodotto, versione, lingua, immagine e messaggio della stampa attiva. L’invio funziona anche per ospiti tramite Auth anonima, senza cambiare le liste o il menu account. Non pubblicare le note in `public/`.
 
 Per le nuove osservazioni successive al lotto del 15 dicembre 2026, mostrare al titolare quelle che non iniziano con la parola esatta `ADMIN` e attendere conferma prima di applicarle o eliminarle. Il prefisso è una convenzione e non autentica il mittente.
 

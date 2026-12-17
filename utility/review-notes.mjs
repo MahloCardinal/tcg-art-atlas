@@ -32,10 +32,9 @@ export function startNotes(){
     for(const key of detached){
       const label=document.createElement('label'),field=document.createElement('textarea');
       field.dataset.note=key;
-      const local=key.startsWith('index|');
-      label.textContent=local?key.split('|').slice(1,-1).join(' · '):key;
+      label.textContent=key;
       label.append(field);
-      (local?el('local-observations'):area).append(label);
+      area.append(label);
       fields.push(field);
     }
   }
@@ -71,7 +70,6 @@ export function startNotes(){
       copy.querySelector('#save-html').disabled=false;
       copy.querySelector('#save-status').textContent='';
       copy.querySelector('#other-notes').replaceChildren();
-      copy.querySelector('#local-observations').replaceChildren();
       copy.querySelector('#other-notes').hidden=true;
       for(const field of copy.querySelectorAll('textarea'))field.textContent='';
       const blob=new Blob(['<!doctype html>\n',copy.outerHTML],{type:'text/html;charset=utf-8'});
@@ -80,10 +78,6 @@ export function startNotes(){
         if(previous){
           const block=previous.match(/<script id="review-notes" type="application\/json">([\s\S]*?)<\/script>/);
           if(!block)throw Error('File diverso dal report');
-          for(const [key,value] of Object.entries(JSON.parse(block[1]))){
-            if(key.startsWith('index|')&&!(key in notes))saved[key]=value;
-          }
-          copy.querySelector('#review-notes').textContent=JSON.stringify(saved,null,2).replaceAll('<','\\u003c');
         }
         const stream=await handle.createWritable();
         await stream.write('<!doctype html>\n'+copy.outerHTML);

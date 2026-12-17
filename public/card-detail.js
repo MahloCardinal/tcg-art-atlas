@@ -336,6 +336,10 @@ function createCardDialog({
     const image=activeVersion.imageVersions[0];
     card=cardsById.get(activeVersion.id)||activeVersion;
     currentCardId=card.id;
+    if (mode==='variant'||mode==='language') {
+      const index=filteredCardIds.indexOf(card.id);
+      if(index>=0) filteredCardIndex=index;
+    }
     popupLanguage=lang;
     selectedPrints.set(lang,activeVersion.versionKey);
     currentCardSetId = activeVersion.setId;
@@ -355,7 +359,7 @@ function createCardDialog({
       return cc?`<img class="print-flag" src="./popup/${cc}.png" alt="">`:'';
     };
     const languageOptions=available.map(l=>`<button type="button" data-image-language="${esc(l)}" aria-pressed="${lang===l}" ${available.length===1?'disabled':''} title="${esc(languageName(l))}" aria-label="${esc(languageName(l))}" data-no-i18n>${flag(l)}<span>${esc(l==='ja'?'JP':l.toUpperCase())}</span></button>`).join('');
-    const mobile=available.length===1?flag(lang):card.game==='pokemon'?`<div class="pk-languages">${languageOptions}</div>`:`<details><summary aria-label="${esc(languageName(lang))}">${flag(lang)}</summary><div>${languageOptions}</div></details>`;
+    const mobile=available.length===1?flag(lang):`<div class="pk-languages">${languageOptions}</div>`;
     function originLabel(reference,fallback){
       const label=esc(popupExpansionLabel(reference,fallback));
       if(card.game!=='pokemon')return label;
@@ -377,6 +381,7 @@ function createCardDialog({
     if(origins.length>1){
       facts[0][1]=`<details class="origin-picker"><summary class="expansion-reference">${originLabel(expansionReferences[0],displaySet)}</summary><div>${origins.map(v=>`<button type="button" data-variant="${esc(v.id)}" data-variant-set="${esc(v.productId)}" aria-pressed="${v===activeVersion}">${originLabel(popupExpansionReferences(variants,v,lang)[0],v.product||displaySet)}</button>`).join('')}<a data-open-set="${esc(expansionReferences[0].setId)}" data-set-game="${card.game}" href="#catalogo/${card.game}/${encodeURIComponent(expansionReferences[0].setId)}"><span>Vai all’espansione selezionata</span> ↗</a></div></details>`;
     }
+    if (card.game==='onepiece') facts.unshift(facts.splice(1,1)[0]);
     const printTypes = card.game === 'pokemon' ? pokemonPrintTypes(card) : '';
     const variantItems = previewVersions.map(entry => {
       const other=entry;
@@ -388,10 +393,9 @@ function createCardDialog({
       <div class="detail-info">
         <nav class="detail-navigation page-controls" aria-label="Navigazione carte filtrate"><button class="icon-button" data-step="-1" aria-label="Carta precedente" ${filteredCardIds.length < 2 ? 'disabled' : ''}>${icon('left')}</button><span aria-live="polite">${filteredCardIndex + 1} / ${filteredCardIds.length}</span><button class="icon-button" data-step="1" aria-label="Carta successiva" ${filteredCardIds.length < 2 ? 'disabled' : ''}>${icon('right')}</button><button class="detail-close icon-button" data-close="card-dialog" aria-label="Chiudi carta">${icon('close')}</button></nav>
         <div class="detail-info-content">
-        <header class="detail-heading">${favoriteMarkup(card,true,activeVersion.productId||card.setId,image.language)}<h2 id="detail-title">${esc(card.name)}</h2>${card.game==='pokemon'?`<div class="mobile-print">${mobile}</div>`:''}<div class="language-switch" role="group" aria-label="Lingua della carta">${languageOptions}</div></header>
+        <header class="detail-heading">${favoriteMarkup(card,true,activeVersion.productId||card.setId,image.language)}<h2 id="detail-title">${esc(card.name)}</h2><div class="mobile-print">${mobile}</div><div class="language-switch" role="group" aria-label="Lingua della carta">${languageOptions}</div></header>
         <dl class="detail-facts">
           ${card.category !== 'DON!!' ? `<div class="card-identity-row"><dt>${card.game === 'pokemon' ? 'Numero' : 'Codice'}</dt><dd class="card-number">${esc(numbersLabel(localPrint)).replaceAll('N.D.','—')}</dd></div>${card.game==='pokemon'?'':`<div><dt>Rarità</dt><dd>${esc(factValue(cardRarities(card).join(' / '))).replaceAll('N.D.','—')}</dd></div>`}` : ''}
-          <div class="mobile-print" ${card.game==='pokemon'?'hidden':''}><dt>Lingua</dt><dd>${card.game==='pokemon'?'':mobile}</dd></div>
           ${facts.map(([name,value,markup])=>`<div><dt>${esc(name)}</dt><dd>${markup ? factValue(value) : esc(factValue(value))}</dd></div>`).join('')}
           ${card.game==='pokemon'?`<div class="pk-edition"><dl><div><dt>Rarità</dt><dd>${pokemonRarityMarkup(card,esc)}</dd></div>
           ${printTypes ? `<div class="print-types-row"><dt>Tipologie</dt><dd>${esc(printTypes)}</dd></div>` : ''}
@@ -425,7 +429,7 @@ function createCardDialog({
     if (!dialog.open) dialog.showModal();
     if (!preservePosition) $('.detail-close').focus({preventScroll:true});
     else if (hadVariantFocus && !document.activeElement.closest('.variant-list')) $('.variant-thumb.selected')?.focus({preventScroll:true});
-    else if (mode==='language'&&globalThis.matchMedia?.('(max-width:700px)').matches) $('.mobile-print summary,.mobile-print [aria-pressed=true]',dialog)?.focus({preventScroll:true});
+    else if (mode==='language'&&globalThis.matchMedia?.('(max-width:700px)').matches) $('.mobile-print [aria-pressed=true]',dialog)?.focus({preventScroll:true});
     else if (hadLanguageFocus) $('[data-image-language][aria-pressed=true]')?.focus({preventScroll:true});
     dialog.scrollTop = popupScroll.dialog;
     const content=$('.detail-info-content',dialog);
@@ -465,7 +469,6 @@ function createCardDialog({
   }
   $('#card-dialog').addEventListener('pointerdown',event=>{
     if(!event.target.closest('.origin-picker'))$('.origin-picker[open]')?.removeAttribute('open');
-    if(!event.target.closest('.mobile-print'))$('.mobile-print details[open]')?.removeAttribute('open');
     if (event.target.closest('.variant-thumb, .price-reference a')) event.preventDefault();
   });
   $('#card-dialog').addEventListener('close',()=>{
@@ -482,10 +485,7 @@ function createCardDialog({
     const {catalog, cardsById} = getCatalog();
     const card = cardsById.get(currentCardId);
     if (!card) return;
-    if(language===popupLanguage){
-      $('#card-dialog .mobile-print details')?.removeAttribute('open');
-      return;
-    }
+    if(language===popupLanguage)return;
     const lists=regionalLists(cardPopupVersions(catalog.cards,card,catalog.sets,catalog.products,true));
     const list=lists.get(language);
     if(!list?.length)return;

@@ -1,6 +1,22 @@
 import{test}from'node:test';import assert from'node:assert/strict';import{createContext,Script,runInContext}from'node:vm';import{readFile}from'node:fs/promises';
 import {appSource as source} from './app-source.mjs';
 const library=await readFile(new URL('../public/library.js',import.meta.url),'utf8');
+test('Valore stimato usa TCGplayer solo in assenza di prezzi Cardmarket per la stampa inglese',async()=>{
+  const prices=await readFile(new URL('../public/prices.js',import.meta.url),'utf8');
+  const context=createContext({loadMarketUSD:async()=>({onepiece:{
+    fx:{'2026-01-02':1.25,'2026-01-01':1.1},quotes:{a:[10,99],b:[11,5],c:[12,10]}
+  }})});
+  new Script(prices).runInContext(context);
+  context.pricesWithHistory=async()=>({createdAt:'2026-01-02',entries:[
+    {cardId:'a',language:'en',productId:'op',trend:3}
+  ]});
+  const favorites=['a','b','c'];
+  const cards=new Map(favorites.map(id=>[id,{game:'onepiece',setId:'op',imageLanguage:'en'}]));
+  const result=await context.collectionValue({favorites,prints:{c:{language:'ja'}}},cards);
+  assert.equal(result.value,7);
+  assert.equal(result.rate,1.25);
+  assert.equal(result.missing,1);
+});
 test('Le liste iniziali seguono la lingua finché il nome non viene personalizzato',()=>{
   const context=createContext({Intl,URL});
   new Script(source).runInContext(context);

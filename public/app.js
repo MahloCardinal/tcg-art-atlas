@@ -286,10 +286,10 @@ const backTop = $('#back-to-top');
 let backTopPosition = 1;
 
 function positionBackTop(clientX) {
-  const area = state.view === 'expansions' ? $('#expansions-grid') : $('#gallery');
+  const area = state.view === 'expansions' ? $('#expansions-grid') : state.view === 'illustrators' ? $('#illustrators-grid') : $('#gallery');
   const gap = parseFloat(getComputedStyle(backTop).getPropertyValue('--back-top-gap')) || 22;
   const box = area.getBoundingClientRect();
-  const bounds = state.view !== 'expansions' && $('#gallery-more').hidden ? {...box, left:box.left, right:box.right, top:box.top, bottom:$('#cards-page').getBoundingClientRect().bottom + parseFloat(getComputedStyle($('.catalog')).paddingBottom)} : box;
+  const bounds = area.id === 'gallery' && $('#gallery-more').hidden ? {...box, left:box.left, right:box.right, top:box.top, bottom:$('#cards-page').getBoundingClientRect().bottom + parseFloat(getComputedStyle($('.catalog')).paddingBottom)} : box;
   const dockHeight = $('.mobile-dock').offsetHeight;
   const placement = backToTopPlacement(bounds, backTop.offsetWidth, backTop.offsetHeight, innerWidth, innerHeight-dockHeight, backTopPosition, clientX, gap);
   if (!placement) { backTop.hidden = true; return; }
@@ -704,6 +704,26 @@ $('#site-menu').addEventListener('toggle', () => {
   else syncMobileFilters();
 });
 bindOutsideMenuDismiss($('#site-menu'), document, event => !$('#logout-confirm').hidden || !!event.target.closest('.mobile-dock'));
+// Durante lo scorrimento inerziale il browser può consumare il click nativo.
+const dock=$('.mobile-dock');
+let dockTap;
+dock.addEventListener('touchstart',event=>{
+  dockTap=null;
+  const button=event.target.closest('.mobile-dock > button, #mobile-game-slot > details > summary, .mobile-dock > #site-menu > summary');
+  if(!button || event.touches.length!==1 || !event.cancelable)return;
+  event.preventDefault();
+  const {clientX:x,clientY:y}=event.touches[0];
+  dockTap={button,x,y};
+  window.scrollTo({top:window.scrollY,behavior:'instant'});
+},{passive:false});
+dock.addEventListener('touchcancel',()=>{dockTap=null});
+dock.addEventListener('touchend',event=>{
+  const tap=dockTap;
+  dockTap=null;
+  if(!tap)return;
+  const {clientX:x,clientY:y}=event.changedTouches[0];
+  if(Math.hypot(x-tap.x,y-tap.y)<12 && tap.button.contains(document.elementFromPoint(x,y)))tap.button.click();
+});
 let filterPositionFrame;
 function scheduleFilterPosition() {
   if (filterPositionFrame !== undefined) return;
@@ -721,8 +741,8 @@ window.addEventListener('scroll', event => {
   if (!(event.target instanceof Element) || !event.target.closest('.filter-options')) scheduleFilterPosition();
 }, true);
 function syncBackToTop() {
-  const expansions = state.view === 'expansions';
-  backTop.hidden = ['home','illustrators'].includes(state.view) || window.scrollY < 240 || (expansions ? !$('#expansions-empty').hidden : !results.length || $('.catalog-toolbar').getBoundingClientRect().bottom > 0);
+  const empty = state.view === 'expansions' ? $('#expansions-empty') : state.view === 'illustrators' ? $('#illustrators-empty') : null;
+  backTop.hidden = state.view === 'home' || window.scrollY < 240 || (empty ? !empty.hidden : !results.length || $('.catalog-toolbar').getBoundingClientRect().bottom > 0);
   if (!backTop.hidden) positionBackTop();
 }
 window.addEventListener('scroll', syncBackToTop, { passive: true });
@@ -784,6 +804,7 @@ function renderExpansions() {
   const visible = new Set(sets.map(set => set.id));
   $$('.expansion-tile', grid).forEach(tile => { tile.hidden = !visible.has(decodeURIComponent(tile.hash.split('/').pop())); });
   $$('.expansion-group', grid).forEach(group => { group.hidden = !$$('.expansion-tile',group).some(tile => !tile.hidden); });
+  syncCollapseButton();
   stopExpansionImages = loadVisibleImages($('#expansions-grid'));
   section.restore();
   syncBackToTop();
@@ -1208,16 +1229,29 @@ const isOwnedCard = id => ownedIds.has(id);
 function memberLists(id) {
   return collection.lists.filter(list => list.favorites.includes(id)).map(list => list.id);
 }
+let ownedCurrency='EUR';
+$('#owned-currency').addEventListener('click',event=>{
+  const unit=event.target.closest('[data-unit]')?.dataset.unit;
+  if(unit && unit!==ownedCurrency){ownedCurrency=unit;renderOwnedSummary();}
+});
 async function renderOwnedSummary(){
   const list=activeList(), panel=$('#owned-summary'), generation=panel.generation=(panel.generation||0)+1;
-  const ids=list.favorites, euro=n=>new Intl.NumberFormat(globalThis.TCG_I18N?.locale || 'it-IT',{style:'currency',currency:'EUR'}).format(n);
+  const ids=list.favorites;
   const spent=ids.reduce((sum,id)=>sum+(list.purchases[id]??1),0);
-  $('#owned-spent').textContent=euro(spent);
+  $('#owned-spent').textContent='…';
   $('#owned-value').textContent='…';
   $('#owned-missing').hidden=true;
-  const {value,missing}=await collectionValue(list,cardsById);
+  const {value,missing,rate}=await collectionValue(list,cardsById);
   if(panel.generation!==generation || !ownedView()) return;
-  $('#owned-value').textContent=missing && missing===ids.length?'N.D.':euro(value);
+  if(!(rate>0)) ownedCurrency='EUR';
+  for(const button of $$('#owned-currency button')){
+    button.disabled=button.dataset.unit==='USD' && !(rate>0);
+    button.setAttribute('aria-pressed',String(button.dataset.unit===ownedCurrency));
+  }
+  const money=new Intl.NumberFormat(globalThis.TCG_I18N?.locale||'it-IT',{style:'currency',currency:ownedCurrency});
+  const multiplier=ownedCurrency==='USD'?rate:1;
+  $('#owned-spent').textContent=money.format(spent*multiplier);
+  $('#owned-value').textContent=missing && missing===ids.length?'N.D.':money.format(value*multiplier);
   $('#owned-missing').textContent=missing===1?'Prezzo non disponibile per 1 carta':`Prezzo non disponibile per ${missing} carte`;
   $('#owned-missing').hidden=!missing;
 }
@@ -1529,9 +1563,22 @@ function setExpansionCollapsed(button, collapsed) {
   button.setAttribute('aria-label', `${collapsed ? 'Espandi' : 'Comprimi'} ${name}`);
   document.getElementById(button.getAttribute('aria-controls')).hidden = collapsed;
 }
+function syncCollapseButton(){
+  const controls=$$('.expansion-group:not([hidden]) [data-expansion-group]');
+  const button=$('#collapse-sets');
+  button.disabled=!controls.length;
+  const collapse=controls.some(item=>item.getAttribute('aria-expanded')==='true');
+  button.dataset.collapse=String(collapse);
+  button.textContent=collapse?'Comprimi tutto':'Espandi tutto';
+}
+$('#collapse-sets').addEventListener('click',event=>{
+  const collapse=event.currentTarget.dataset.collapse==='true';
+  for(const item of $$('.expansion-group:not([hidden]) [data-expansion-group]'))setExpansionCollapsed(item,collapse);
+  syncCollapseButton();
+});
 $('#expansions-grid').addEventListener('click', event => {
   const button = event.target.closest('[data-expansion-group]');
-  if (button) setExpansionCollapsed(button, button.getAttribute('aria-expanded') === 'true');
+  if (button) {setExpansionCollapsed(button, button.getAttribute('aria-expanded') === 'true');syncCollapseButton();}
 });
 bindSearchInput($('#expansion-search'), state, 'expansionQuery', renderExpansions, {delay:160,active:()=>state.view==='expansions'});
 $('#expansion-languages').addEventListener('click', event => {
@@ -1583,7 +1630,7 @@ document.addEventListener('change', event => {
   }
 });
 document.addEventListener('input', event => {
-  if (event.target.id !== 'card-observation') return;
+  if (localDevelopment || event.target.id !== 'card-observation') return;
   const key = event.target.form.dataset.versionKey;
   reviewDrafts.set(key, {text:event.target.value, id:crypto.randomUUID()});
 });
@@ -1591,6 +1638,7 @@ document.addEventListener('submit', async event => {
   const form=event.target;
   if (!form.matches('.card-observation-form')) return;
   event.preventDefault();
+  if (localDevelopment) return;
   const text=$('textarea',form).value.trim();
   if (!text) return;
   const key=form.dataset.versionKey;
@@ -1602,11 +1650,8 @@ document.addEventListener('submit', async event => {
   submit.disabled=true;status.textContent='Invio…';
   try {
     const entry=globalThis.TCG_REVIEW_NOTES.createObservation(catalog,payload);
-    if(globalThis.ATLAS_LOCAL?.active)await globalThis.ATLAS_LOCAL.send(entry);
-    else {
-      if (!globalThis.TCG_ACCOUNT) throw new Error('Accesso non disponibile. Riprova tra poco. Il testo resta disponibile.');
-      await globalThis.TCG_ACCOUNT.submitObservation(entry);
-    }
+    if (!globalThis.TCG_ACCOUNT) throw new Error('Accesso non disponibile. Riprova tra poco. Il testo resta disponibile.');
+    await globalThis.TCG_ACCOUNT.submitObservation(entry);
     const unchanged=reviewDrafts.get(key)?.id===draft.id;
     if (unchanged) reviewDrafts.delete(key);
     const currentForm=$('.card-observation-form');

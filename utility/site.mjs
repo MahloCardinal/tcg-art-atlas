@@ -6,8 +6,6 @@ import {fileURLToPath} from 'node:url';
 import {Script,createContext,runInContext} from 'node:vm';
 import assert from 'node:assert/strict';
 import '../public/review-notes.js';
-import '../public/local-review.js';
-import {writeFile,rename} from 'node:fs/promises';
 import {cleanupHostingVersions,readObservations} from './firebase.mjs';
 import {auditGuide,buildGuide,OP18_BINDINGS,EDITIONS,OP17_BINDINGS,OP17_EDITIONS,SET_MARKETS,curatedBindings,marketCode,marketEdition,languageReport} from './cardmarket.mjs';
 import {validatePlan,HOSTING_STORAGE_LIMIT} from './hosting.mjs';
@@ -420,27 +418,7 @@ else {
   const portIndex = process.argv.indexOf('--port');
   const port = Number(portIndex >= 0 ? process.argv[portIndex + 1] : process.env.PORT || 5300);
   const mime = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.webmanifest': 'application/manifest+json', '.webp': 'image/webp', '.svg': 'image/svg+xml', '.png': 'image/png', '.wasm':'application/wasm' };
-  let writing=Promise.resolve();
   const server = http.createServer(async (request, response) => {
-    if(request.method==='POST'&&request.url==='/__local-note'){
-      const {origin,host}=request.headers;
-      if(!['127.0.0.1:'+port,'localhost:'+port].includes(host)||origin!=='http://'+host||request.headers['content-type']!=='application/json'){
-        response.writeHead(403).end();return;
-      }
-      try{
-        let body='';request.setEncoding('utf8');
-        for await(const chunk of request){body+=chunk;if(body.length>40000)throw Error('Dimensione');}
-        const note=globalThis.TCG_REVIEW_NOTES.createObservation(await readCatalog(),JSON.parse(body));
-        const file=path.join(root,'utility/cardmarket-da-verificare.html');
-        writing=writing.catch(()=>{}).then(async()=>{
-          const html=globalThis.ATLAS_LOCAL.append(await readFile(file,'utf8'),note);
-          await writeFile(file+'.pending',html);
-          await rename(file+'.pending',file);
-        });
-        await writing;response.writeHead(204).end();
-      }catch{response.writeHead(400).end()}
-      return;
-    }
     if (!['GET', 'HEAD'].includes(request.method)) { response.writeHead(405, { Allow: 'GET, HEAD' }); response.end(); return; }
     try {
       const pathname = decodeURIComponent(new URL(request.url, 'http://localhost').pathname);

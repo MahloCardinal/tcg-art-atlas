@@ -77,6 +77,9 @@
     if(node.nodeType===1){
       if(node.matches(excluded)||node.closest('[data-no-i18n]'))return;
       for(const name of ['aria-label','placeholder','title','alt'])if(node.hasAttribute(name))localizeValue(node,name,node.getAttribute(name),value=>node.setAttribute(name,value));
+      if(node.matches('input[type="search"][placeholder]') && node.parentElement?.classList.contains('search-input')){
+        node.parentElement.dataset.hint=node.placeholder;
+      }
     }
     for(const child of node.childNodes||[])apply(child);
   }
