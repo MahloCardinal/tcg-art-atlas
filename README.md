@@ -2,6 +2,8 @@
 
 **Leggi questo file all’inizio di ogni sessione**, anche dopo un pull o un cambio di PC. È una guida operativa non vincolante. Le indicazioni attuali del proprietario hanno la precedenza. In caso di dubbi chiedi a lui prima di decidere.
 
+Prima del push eseguire `npm test` fino alla fine. Dopo i test unitari viene eseguito anche `utility/site.mjs --test`. Tenere la registrazione degli eventi dei moduli fuori dai blocchi di funzioni caricati in isolamento da questo controllo.
+
 Per i filtri One Piece verificare con `node --test utility/gameplay-filters.test.mjs` che la selezione multipla dei costi escluda la Vita dei Leader. In italiano mantenere il termine Counter.
 
 Nel popup verificare il cambio lingua su desktop e mobile. Ogni lingua propone le proprie stampe e conserva la selezione fino alla chiusura. Il grafico usa EUR o USD, i listini mantengono la valuta del venditore. I dati simulati sono indicati e solo locali.
@@ -13,7 +15,7 @@ Per verificare le regole Pokémon nel popup usare Dragapult ex, che presenta sia
 1. Controlla il ramo, lo stato Git e le modifiche locali. Preserva il lavoro esistente. Per gli interventi sul sito online verifica anche la versione pubblicata.
 2. Leggi le attività aperte e consulta le sezioni pertinenti della [guida tecnica](utility/guida-tecnica.md). Per One Piece vedi anche [fonti e strumenti](utility/optcg/README.md).
 3. Prima di usare gli strumenti verifica Node 22.12 o successivo e le dipendenze. Se mancano o sono disallineate, esegui tu `npm ci` dalla radice. Per gli strumenti One Piece che usano Sharp esegui anche `npm ci --prefix utility/optcg`.
-4. Verifica le modifiche con i test pertinenti e usa `npm test` prima della pubblicazione. Esegui push e deploy solo quando richiesti.
+4. Verifica le modifiche con i test pertinenti e usa `npm test` prima della pubblicazione. Quando viene richiesto di risolvere un deploy fallito, dopo i test pubblica la correzione su main e verifica il workflow fino alla conclusione. Per le altre attività lavora in locale salvo indicazioni diverse.
 5. **Aggiorna sempre il README durante la sessione e prima di interromperti.** Rimuovi i lavori conclusi e aggiorna le istruzioni cambiate. Per ogni attività sospesa lascia il punto raggiunto, i file utili, il prossimo passo e gli eventuali dubbi da chiarire. Evita cronologie, registri dei deploy ed esportazioni di osservazioni.
 
 ## Regole per le carte

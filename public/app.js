@@ -1274,8 +1274,8 @@ function syncFavoriteSave(){
   const previous=memberLists(pendingFavoriteId);
   $('#favorite-form button[type=submit]').disabled=!$$('#favorite-list-choices input').some(input=>input.checked!==previous.includes(input.value));
 }
-$('#favorite-list-choices').addEventListener('change',syncFavoriteSave);
 function renderFavoriteChoices(selected = memberLists(pendingFavoriteId)) {
+  $('#favorite-list-choices').addEventListener('change', syncFavoriteSave);
   $('#favorite-list-choices').innerHTML = ordinaryLists().map(list => `<label class="check-option"><input type="checkbox" name="favorite-list-choice" value="${esc(list.id)}" ${selected.includes(list.id) ? 'checked' : ''}/><span>${esc(listDisplayName(list))}</span></label>`).join('');
   syncFavoriteSave();
 }
