@@ -6,6 +6,8 @@ Prima del push eseguire `npm test` fino alla fine. Dopo i test unitari viene ese
 
 Per i filtri One Piece verificare con `node --test utility/gameplay-filters.test.mjs` che la selezione multipla dei costi escluda la Vita dei Leader. In italiano mantenere il termine Counter.
 
+Su Android verificare i link dei prezzi dalla PWA installata. Il tocco normale richiede Chrome esterno e mantiene come alternativa il link HTTPS. Verificare anche la ricerca Cardmarket senza quotazione.
+
 Nel popup verificare il cambio lingua su desktop e mobile. Ogni lingua propone le proprie stampe e conserva la selezione fino alla chiusura. Il grafico usa EUR o USD, i listini mantengono la valuta del venditore. I dati simulati sono indicati e solo locali.
 
 Per verificare le regole Pokémon nel popup usare Dragapult ex, che presenta sia la regola ex sia Teracristal. I simboli Energia in `public/popup/pokemon-symbols.png` usano le coordinate del [foglio di stile Pokémon](https://www.pokemon-card.com/assets/css/card-search/detail.css) riportate in `public/card-extras.js`.

@@ -7,6 +7,34 @@ import {parseHTML} from 'linkedom';
 
 import {appSource as source} from './app-source.mjs';
 
+test('La PWA Android apre i mercati in Chrome e conserva il link HTTPS',async()=>{
+  const {document,Event}=parseHTML('<dialog id="card-dialog"><a class="price-reference"><span>€</span></a></dialog>');
+  const anchor=document.querySelector('a'),calls=[],navigator={userAgent:'Android'};
+  let standalone=true;
+  const context=createContext({document,URL,navigator,location:{assign:url=>calls.push(url)},
+    matchMedia:q=>({matches:standalone && q==='(display-mode: standalone)'})});
+  runInContext(await readFile(new URL('../public/card-extras.js',import.meta.url),'utf8'),context);
+  function click(href,ctrlKey=false){
+    anchor.href=href;
+    const event=Object.assign(new Event('click',{bubbles:true,cancelable:true}),{button:0,ctrlKey});
+    anchor.firstElementChild.dispatchEvent(event);
+    assert.equal(anchor.href,href);
+    return event.defaultPrevented;
+  }
+  const product='https://www.tcgplayer.com/product/123';
+  for(const href of [product,'https://www.cardmarket.com/en/Pokemon/Products/Search?searchString=Mr.%20Mime&language=1']){
+    assert.ok(click(href));
+    assert.equal(calls.pop(),href.replace('https:','intent:')+'#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url='+encodeURIComponent(href)+';end');
+  }
+  assert.ok(!click(product,true));
+  assert.ok(!click('https://www.cardmarket.com.example.org/test'));
+  standalone=false;
+  assert.ok(!click(product));
+  standalone=true;navigator.userAgent='iPhone';
+  assert.ok(!click(product));
+  assert.equal(calls.length,0);
+});
+
 test('Removing all favorites preserves personal collections',()=>{
   const {document,context}=fixture();
   document.body.innerHTML='<form id="favorite-form"><div id="favorite-list-choices"></div></form><div id="favorite-dialog"></div>';

@@ -1,4 +1,16 @@
 (()=>{
+  // In una PWA Android _blank può aprire una Custom Tab. Mantieni href HTTPS
+  // per copia, menu contestuale e fallback se Chrome non è disponibile.
+  document.addEventListener('click',event=>{
+    if(event.defaultPrevented || event.button!==0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey)return;
+    const link=event.target.closest?.('#card-dialog a.price-reference[href]');
+    if(!link || !/Android/i.test(navigator.userAgent) || !matchMedia('(display-mode: standalone)').matches)return;
+    const url=new URL(link.href);
+    if(!['https://www.cardmarket.com','https://www.tcgplayer.com'].includes(url.origin) || url.username || url.password)return;
+    const target=url.host+url.pathname+url.search;
+    event.preventDefault();
+    location.assign('intent://'+target+'#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url='+encodeURIComponent(url.href)+';end');
+  });
   const files=new Map();
   function load(name){
     if(!files.has(name))files.set(name,new Promise((resolve,reject)=>{
