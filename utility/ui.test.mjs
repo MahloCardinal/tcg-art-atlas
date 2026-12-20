@@ -586,10 +586,10 @@ test('La collezione conserva il prezzo nei centesimi e mantiene le modifiche in 
 
 test('Tutti i mazzi ST e le loro lingue caricano il popup con un solo caricatore per immagine',async()=>{
   const {document,context}=fixture(),catalog=await loadCatalog();
-  document.body.innerHTML='<dialog id="card-dialog"></dialog>';
+  document.body.innerHTML='<main id="card-dialog" hidden></main>';
   document.defaultView.HTMLElement.prototype.focus=function(){};
   Object.defineProperty(document,'activeElement',{get:()=>document.body});
-  const dialog=document.querySelector('dialog');dialog.showModal=()=>{dialog.open=true;};
+  const dialog=document.querySelector('#card-dialog');
   const observers=new Set();class Observer{constructor(callback){this.callback=callback;this.targets=new Set();observers.add(this);}observe(image){this.targets.add(image);}unobserve(image){this.targets.delete(image);}disconnect(){this.targets.clear();observers.delete(this);}}
   Object.assign(context,{catalog,cardsById:new Map(catalog.cards.map(card=>[card.id,card])),state:{sets:[]},results:[],
     $:(s,root=document)=>root.querySelector(s),IntersectionObserver:Observer,renderCardmarketPrice:()=>{},esc:v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),icon:()=>'',numbersLabel:c=>c.code,languageName:l=>l,dateLabel:d=>d,shortDateLabel:d=>d,favoriteMarkup:()=>'',reviewDrafts:new Map()});
@@ -599,7 +599,7 @@ test('Tutti i mazzi ST e le loro lingue caricano il popup con un solo caricatore
   const products=catalog.products.filter(p=>p.game==='onepiece'&&/^ST\d{2}$/.test(p.id));
   let tested=0,withoutVariants=0;
   for(const product of products)for(const card of catalog.cards.filter(c=>c.game==='onepiece'&&c.productVersions.some(v=>v.productId===product.id)))for(const view of runInContext('cardProductImages',context)(card,product.id)){
-    dialog.open=false;dialog.dispatchEvent(new document.defaultView.Event('close'));
+    dialog.hidden=true;dialog.dispatchEvent(new document.defaultView.Event('close'));
     open(card.id,'card',product.id,view.language);
     const main=dialog.querySelector('#detail-image');
     if(!tested){
@@ -628,7 +628,7 @@ test('Tutti i mazzi ST e le loro lingue caricano il popup con un solo caricatore
   console.log(`Popup ST verificati: ${products.length} mazzi, ${tested} combinazioni carta/prodotto/lingua; ${withoutVariants} senza pannello varianti.`);
 });
 function popup(image,selected,label='Caption'){
-  return `<div><div class="detail-heading">H</div><dl class="detail-facts">F</dl><div class="card-extras"></div><form class="card-observation-form"></form><nav class="detail-navigation"></nav><button class="detail-image-open" aria-label="Open"><img id="detail-image" data-src="${image}"></button><a data-image-tab href="${image}"></a><div class="variant-list">${['a','b'].map(key=>`<button data-render-key="${key}" class="variant-thumb${selected===key?' selected':''}" data-variant="${key}" data-variant-set="set" title="${key}" aria-label="${key}" aria-pressed="${selected===key}"><img data-src="${key}.webp"><span>${key==='a'?label:'B'}</span></button>`).join('')}</div></div>`;
+  return `<div><div class="detail-heading">H</div><nav class="detail-sections"></nav><dl class="detail-facts">F</dl><div class="card-extras"></div><form class="card-observation-form"></form><nav class="detail-navigation"></nav><button class="detail-image-open" aria-label="Open"><img id="detail-image" data-src="${image}"></button><a data-image-tab href="${image}"></a><div class="variant-list">${['a','b'].map(key=>`<button data-render-key="${key}" class="variant-thumb${selected===key?' selected':''}" data-variant="${key}" data-variant-set="set" title="${key}" aria-label="${key}" aria-pressed="${selected===key}"><img data-src="${key}.webp"><span>${key==='a'?label:'B'}</span></button>`).join('')}</div></div>`;
 }
 test('Cambiare variante preserva gli elementi delle anteprime e sostituisce solo l’immagine principale',()=>{
   const {document,api}=fixture(),root=api.markupNode(popup('a.webp','a'));document.body.append(root);
@@ -643,7 +643,7 @@ test('Cambiare variante preserva gli elementi delle anteprime e sostituisce solo
 });
 
 test('I blocchi aggiungono 100 carte, conservano le precedenti e terminano senza duplicati',()=>{
-  const {document,context,api}=fixture();document.body.innerHTML='<section id="cards-page"><div id="gallery"></div><button id="gallery-more"></button><select id="card-size"></select></section><dialog id="card-dialog"></dialog>';
+  const {document,context,api}=fixture();document.body.innerHTML='<section id="cards-page"><div id="gallery"></div><button id="gallery-more"></button><select id="card-size"></select></section><main id="card-dialog" hidden></main>';
   const observers=[];class Observer{constructor(callback){this.callback=callback;observers.push(this);}observe(node){this.node=node;}disconnect(){this.node=null;}}
   const cards=Array.from({length:237},(_,i)=>({id:String(i),game:'onepiece',setId:'OP08',image:`${i}.webp`,imageLanguage:'en'}));
   Object.assign(context,api,{state:{view:'catalog',sets:[],size:'small'},catalog:{sets:[{game:'onepiece',id:'OP08'}]},results:cards,visibleCount:100,galleryObserver:undefined,IntersectionObserver:Observer,

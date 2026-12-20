@@ -60,3 +60,24 @@ test('Swallow Bond en Avant e filtri One Piece usano i dati di gioco corretti',(
  assert.equal(api.canonicalRarity('Holo Rare','pokemon'),'Holofoil Rare');
  assert.equal(api.canonicalRarity('ACE SPEC Rare','pokemon'),'Ace Spec Rare');
 });
+
+test('Le sigle Super Rare e Ultra Rare condividono il filtro Pokémon senza alterare One Piece',()=>{
+ const api=runInNewContext(core+'\n;({canonicalRarity,orderedRarities,pokemonRarityRows,filterCards})');
+ const names=['Super Rare','Ultra Rare','Super Rare (SR)','Ultra Rare (UR)'];
+ assert.deepEqual([...api.orderedRarities(names,'pokemon')],['Ultra Rare']);
+ assert.equal(api.canonicalRarity('SR','onepiece'),'SR');
+ const rows=api.pokemonRarityRows.flatMap(([label,,, ...children])=>[label,...children]);
+ assert.equal(new Set(rows).size,rows.length);
+ const cards=names.map((rarity,i)=>({name:'Test',id:String(i),game:'pokemon',code:String(i),rarity}));
+ assert.equal(api.filterCards(cards,{game:'pokemon',rarities:['Ultra Rare']}).length,4);
+});
+
+test('Fixed identifica solo le rarità mancanti Pokémon e lascia invariati i DON!!',()=>{
+ const api=runInNewContext(core+'\n;({cardRarities,canonicalRarity,pokemonRarityRows})');
+ for(const rarity of ['Unknown','Unknow','Fixed',undefined]){
+   assert.deepEqual([...api.cardRarities({game:'pokemon',rarity})],['Fixed']);
+ }
+ assert.equal(api.canonicalRarity('Unknown','onepiece'),'Unknown');
+ assert.equal(api.pokemonRarityRows.find(([v])=>v==='Fixed')[1],'■');
+ assert.equal(api.cardRarities({game:'onepiece',category:'DON!!'}).length,0);
+});

@@ -1,2 +1,4 @@
 /node_modules/
 /temp/
+/.impeccable/config.local.json
+/.impeccable/hook.cache.json

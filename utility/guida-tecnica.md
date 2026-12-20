@@ -117,6 +117,31 @@ Dopo modifiche funzionali eseguire i test appropriati e verificare desktop/mobil
 
 Per pubblicazioni da PC diversi preservare gli hash degli asset già verificati: la compressione gzip su sistemi differenti può produrre hash diversi a parità di contenuto. Riutilizzare la cache della CLI solo per file realmente verificati contro il manifesto Hosting, escludendo quelli modificati; non falsificare controlli su contenuti non verificati. Dopo il deploy confrontare i file applicativi online con quelli locali e rimuovere cache e log temporanei.
 
+## Operazioni ricorrenti
+
+L’assistente esegue i comandi necessari dalla radice del progetto. Per installazione, test e deploy vedi [Lavoro locale e pubblicazione](#lavoro-locale-e-pubblicazione). Per le segnalazioni segui [Preferiti e osservazioni](#preferiti-e-osservazioni).
+
+### Cataloghi e prezzi
+
+- Le rarità internazionali Pokémon seguono [Bulbapedia](https://bulbapedia.bulbagarden.net/wiki/Rarity_%28TCG%29). Conservare le categorie storiche e regionali distinte. Per Pokémon il catalogo rende le rarità mancanti come Fixed (quadrato nero con bordo bianco), seguendo la [guida Cardmarket](https://help.cardmarket.com/en/finding-and-listing-pokemon-cards). Verificare le eccezioni sulla carta e conservare i valori grezzi della fonte. Per One Piece mantenere inglesi tipi e attributi anche con interfaccia italiana.
+- `node utility/pokemon-numbers.mjs --download` controlla i numeri inglesi con [Pokémon TCG Data](https://github.com/PokemonTCG/pokemon-tcg-data) e i riscontri visivi in `utility/pokemon-numbers-checked.json`. Esamina `temp/pokemon-numbers.json` prima di usare `--apply`. Il numero regionale è salvato nella versione dell’immagine.
+- Misurare le traduzioni con `node utility/translation-coverage.cjs`. Verificare che la lingua del sito controlli il testo di gioco e quella del popup solo stampa, varianti e mercati. Il report esclude le schede prive della sola quotazione.
+- Leggi prima i commenti salvati in [Carte da verificare](cardmarket-da-verificare.html), nel blocco JSON `review-notes`. Usa il filtro “Con commenti” per le singole carte. Il pulsante “Salva HTML” permette di sostituire il file nella cartella `utility`. Le bozze nel browser sono visibili solo sullo stesso PC.
+- Rigenerare i testi degli Allenatori con `node utility/trainer-data.mjs` dai dati TCGdex. Dopo modifiche alle stampe One Piece eseguire `node utility/artwork-versions.mjs`.
+- Per integrare lo storico dei prezzi usa gli [archivi giornalieri TCGCSV](https://tcgcsv.com/faq) in formato PPMd. Estrai con 7-Zip in `temp/archive/AAAA-MM-GG/{3,68}/gruppo/prices` e lancia `node utility/tcgplayer-history.mjs`. Usa le associazioni e le finiture del catalogo corrente. Non interpolare. Il grafico usa gli ultimi 31 giorni.
+- Per estendere il listino Pokémon aggiungere il set e il gruppo verificato in `utility/pokemon-tcgplayer.mjs`. Eseguire `node utility/pokemon-tcgplayer.mjs --expand 1430` sostituendo 1430 con i gruppi da integrare separati da spazi. Verificare codice, lingua, nome, finitura e identificativi esistenti. Senza `--expand` il comando aggiorna solo i prezzi.
+- **One Piece** — Per i sottotipi usare il campo feature di Bandai e conservare i nomi inglesi per il confronto con gli effetti. Sono presenti in francese tutti i 2.722 effetti e i 546 inneschi. Conservare le integrazioni editoriali in `utility/optcg/french-effects.json` e `utility/optcg/french-clauses.mjs`. Dopo la rigenerazione verificare anche con `node --test utility/gameplay-filters.test.mjs`. Per i Leader evento con codice P leggere anche ATLAS_GAME.byCard, perché la Vita cambia tra stampe. Le bozze italiane sono sospese in `utility/optcg/italian-draft.json`. Il generatore le esclude dal sito salvo opzione esplicita. Eseguire `node --test utility/optcg/italian.test.mjs` dopo la rigenerazione.
+
+### Controlli dell’interfaccia
+
+- Per i filtri One Piece verificare che la selezione multipla dei costi escluda la Vita dei Leader. In italiano mantenere Counter, tipi e attributi inglesi. Tenere i listener fuori dai blocchi di funzioni caricati in isolamento da `utility/site.mjs`.
+
+- Su Android verificare i link dei prezzi dalla PWA installata. Il tocco normale richiede Chrome esterno e mantiene come alternativa il link HTTPS. Verificare anche la ricerca Cardmarket senza quotazione.
+- Nel popup verificare il cambio lingua su desktop e mobile. Ogni lingua propone le proprie stampe e conserva la selezione fino alla chiusura. Il grafico usa EUR o USD, i listini mantengono la valuta del venditore. I dati simulati sono indicati e solo locali.
+- Per verificare le regole Pokémon nel popup usare Dragapult ex, che presenta sia la regola ex sia Teracristal. I simboli Energia in `public/popup/pokemon-symbols.png` usano le coordinate del [foglio di stile Pokémon](https://www.pokemon-card.com/assets/css/card-search/detail.css) riportate in `public/card-extras.js`.
+- Per verificare la navigazione mobile, toccare ciascuna voce della barra inferiore durante lo scorrimento inerziale del catalogo. Il primo tocco deve eseguire una sola azione. Controllare anche «Torna su» nella lista degli illustratori e la centratura dei testi di ricerca su telefono.
+- Mostrare il modulo delle osservazioni anche in anteprima locale, con lo stesso aspetto del sito online. In locale il pulsante Invia non salva e non trasmette dati. Online le osservazioni vengono inviate a Firestore. Il report CardMarket conserva le proprie annotazioni indipendenti.
+
 ## Dati, immagini e prodotti
 
 Se conosci il mese e l’anno di uscita di una carta ma manca il giorno, usa il giorno 1 e segnala nel tooltip che è convenzionale. Se manca anche il mese, lascia la data incompleta finché non trovi una fonte.

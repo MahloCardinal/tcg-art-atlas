@@ -249,5 +249,5 @@
       }
     }
   };
-  document.addEventListener('tcg:language-change',()=>document.querySelector('#card-dialog[open] .card-extras')?.updateRules?.());
+  document.addEventListener('tcg:language-change',()=>document.querySelector('#card-dialog:not([hidden]) .card-extras')?.updateRules?.());
 })();

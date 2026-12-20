@@ -62,6 +62,12 @@ async function check(){
   }
   assert.equal(populatedSets.size,sets.size,'Tutte le espansioni devono avere almeno una carta');
   assert.equal(populatedProducts.size,products.size,'Tutti i prodotti devono avere almeno una stampa');
+  for(const product of products.values()){
+    if(product.game!=='pokemon'||!/^(SPECIAL|ANNIVERSARY)_COLLECTIONS_/.test(product.setId))continue;
+    assert.ok(product.image,'Logo espansione assente: '+product.id);
+    images.add(product.image);
+    if(product.symbol)images.add(product.symbol);
+  }
   for(const set of sets.values()){
     assert.match(set.folder,/^[A-Z0-9]+(?:_[A-Z0-9]+)*$/);if(set.image)images.add(set.image);if(set.symbol)images.add(set.symbol);
     if(set.productCount)assert.equal([...products.values()].filter(p=>p.game===set.game&&p.setId===set.id).length,set.productCount);
@@ -379,7 +385,7 @@ async function test(){
   const law=by.get('op-ST02-009'),versions=api.cardPopupVersions(cards,law,catalog.sets,catalog.products);assert.equal(versions.length,4);
   const family=api.selectPopupVersion(versions,law.id,'FAMILY_DECK_JP'),starter=api.selectPopupVersion(versions,law.id,'ST02');assert.equal(family.product.releaseDate,'2023-04-29');assert.equal(family.imageVersions.length,1);assert.equal(family.imageVersions[0].language,'ja');assert.equal(starter.product.releaseDate,'2022-12-02');assert.notEqual(family.setId,starter.setId);
   const wc=catalog.sets.find(s=>s.id==='WORLD_CHAMPIONSHIPS_2007');assert.ok(wc?.productCount>1);const wcProducts=catalog.products.filter(p=>p.setId===wc.id&&p.game==='pokemon');assert.equal(wcProducts.length,wc.productCount);
-  const dialog={querySelector:s=>nodes[s],open:false,innerHTML:'',dataset:{},scrollTop:0,classList:{toggle(){}},addEventListener(){},showModal(){this.open=true;}};const nodes={'#card-dialog':dialog,'.variant-list':{scrollTop:0},'.history-plot':{},'.detail-info-content':{scrollTop:0,style:{removeProperty(){}}},'.detail-body':{scrollTop:0},'.variant-thumb.selected':{focus(){}},'.detail-close':{focus(){}}};
+  const dialog={querySelector:s=>nodes[s],hidden:true,innerHTML:'',dataset:{},scrollTop:0,classList:{toggle(){}},addEventListener(){}};const nodes={'#card-dialog':dialog,'.variant-list':{scrollTop:0},'.history-plot':{},'.detail-info-content':{scrollTop:0,style:{removeProperty(){}}},'.detail-body':{scrollTop:0},'.variant-thumb.selected':{focus(){}},'.detail-close':{focus(){}}};
   const popupState={sets:['onepiece:LEARNING_DECKS']};
   const popup=createContext({Intl,URL});
   new Script(app).runInContext(popup);
@@ -425,7 +431,7 @@ else if (process.argv.includes('--test')) await test();
 else {
   const portIndex = process.argv.indexOf('--port');
   const port = Number(portIndex >= 0 ? process.argv[portIndex + 1] : process.env.PORT || 5300);
-  const mime = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.webmanifest': 'application/manifest+json', '.webp': 'image/webp', '.svg': 'image/svg+xml', '.png': 'image/png', '.wasm':'application/wasm' };
+  const mime = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.webmanifest': 'application/manifest+json', '.webp': 'image/webp', '.svg': 'image/svg+xml', '.png': 'image/png', '.woff2':'font/woff2', '.wasm':'application/wasm' };
   const server = http.createServer(async (request, response) => {
     if (!['GET', 'HEAD'].includes(request.method)) { response.writeHead(405, { Allow: 'GET, HEAD' }); response.end(); return; }
     try {

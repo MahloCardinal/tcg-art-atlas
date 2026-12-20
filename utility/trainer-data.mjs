@@ -40,6 +40,19 @@ for(const c of cards){
       if(values.size===1&&(field==='name'||exact.length))result[prefix+(l==='en'?'':l==='it'?'It':'Fr')]=[...values][0];
     }
   }
+  // Reprints can fill translation gaps only when their original wording matches.
+  if(result.text){
+    const wording=value=>value.trim().replace(/\s+/g,' ');
+    const same=rows.filter(r=>r.effect.en && wording(r.effect.en)===wording(result.text));
+    for(const [language,suffix] of [['it','It'],['fr','Fr']]){
+      for(const [field,prefix] of [['name','name'],['effect','text']]){
+        const key=prefix+suffix;
+        if(result[key])continue;
+        const alternatives=new Set(same.map(r=>r[field][language]).filter(Boolean));
+        if(alternatives.size===1)result[key]=[...alternatives][0];
+      }
+    }
+  }
   if(!result.nameIt&&!result.nameFr&&!result.text)continue;
   const key=JSON.stringify(result);
   if(!unique.has(key))unique.set(key,records.push(result)-1);

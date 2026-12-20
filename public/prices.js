@@ -82,7 +82,7 @@ function trendChart(plot){
     r.cm=7+Math.sin(i/4)+i/14;
     r.tcg=dual?10+Math.cos(i/3)+i/15:null;
   });
-  const series=[['cm','Cardmarket','EUR','#75baff'],['tcg','TCGplayer','USD','#ffdb66']].filter(([key])=>items.some(row=>row[key]>0));
+  const series=[['cm','Cardmarket','EUR','#2168ac'],['tcg','TCGplayer','USD','#ad7300']].filter(([key])=>items.some(row=>row[key]>0));
   const select=plot.parentElement.querySelector('.chart-currency');
 
   const canConvert=series.every(([key,,from])=>items.every(row=>!row[key]||rateOn(fx,row.d)));

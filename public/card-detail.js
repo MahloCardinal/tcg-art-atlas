@@ -7,10 +7,11 @@ function popupLanguages(images) {
 }
 function pokemonRarityMarkup(card,esc){
   const marks={Common:'●',Uncommon:'◆',Rare:'★','Holofoil Rare':'★','Double Rare':'★★','Triple Rare':'★★★','Ultra Rare':'★★','Hyper Rare':'★★★','Illustration Rare':'★','Special Illustration Rare':'★★','Shiny Rare':'✦','Shiny Ultra Rare':'✦✦','Gold Star':'★','Prism Rare':'◇','Amazing Rare':'A','Ace Spec Rare':'ACE',Promo:'★'};
-  const codes={'Super Rare':'SR','Shining Rare':'✦','Secret Rare':'★','Rainbow Rare':'HR','Trainer Rare':'TR','Character Rare':'CHR','Radiant Rare':'K','Character Super Rare':'CSR','Art Rare':'AR','Special Art Rare':'SAR','Black White Rare':'BWR','Mega Ultra Rare':'MUR','Mega Hyper Rare':'MHR','Mega Attack Rare':'MAR','Pikachu Rare':'P','Futuristic Rare':'F','RGB Rare':'RGB','Shiny Super Rare':'SSR',LEGEND:'L'};
+  const codes={'Shining Rare':'✦','Secret Rare':'★','Rainbow Rare':'HR','Trainer Rare':'TR','Character Rare':'CHR','Radiant Rare':'K','Character Super Rare':'CSR','Art Rare':'AR','Special Art Rare':'SAR','Black White Rare':'BWR','Mega Ultra Rare':'MUR','Mega Hyper Rare':'MHR','Mega Attack Rare':'MAR','Pikachu Rare':'P','Futuristic Rare':'F','RGB Rare':'RGB','Shiny Super Rare':'SSR',LEGEND:'L'};
   return cardRarities(card).map(r=>{
-    const mark=card.imageLanguage==='ja'&&card.releaseDate>='2010-12-01'?({Common:'C',Uncommon:'U',Rare:'R','Holofoil Rare':'R','Double Rare':'RR','Triple Rare':'RRR','Ultra Rare':'UR','Hyper Rare':'HR','Shiny Rare':'S'}[r]||codes[r]||marks[r]):marks[r]||codes[r];
-    const tone=/Illustration|Hyper|Gold Star/.test(r)?'gold':/Holo|Ultra/.test(r)?'silver':'';
+    const family=pokemonRarityRows.find(([name])=>name===r);
+    const mark=r!=='Fixed'&&card.imageLanguage==='ja'&&card.releaseDate>='2010-12-01'?({Common:'C',Uncommon:'U',Rare:'R','Holofoil Rare':'R','Double Rare':'RR','Triple Rare':'RRR','Ultra Rare':card.rarity==='Super Rare'?'SR':'UR','Hyper Rare':'HR','Shiny Rare':'S'}[r]||codes[r]||marks[r]):family?.[1]||(r==='Shiny Ultra Rare'?'☆☆':marks[r]||codes[r]);
+    const tone=family?.[2]??(/Gold Star|Shiny/.test(r)?'gold':/Holo|Ultra/.test(r)?'silver':'');
     return (mark?`<span aria-hidden="true" data-no-i18n class="rarity-mark ${tone}">${esc(mark)}</span>`:'')+esc(r==='Unknown'?'—':r);
   }).join(' / ')||'—';
 }
@@ -244,7 +245,7 @@ function patchPopupContent(dialog, markup) {
   const template = document.createElement('template');
   template.innerHTML = markup;
   const next = template.content;
-  for (const selector of ['.detail-heading','.detail-facts','.card-extras','.card-observation-form','.detail-navigation']) {
+  for (const selector of ['.detail-heading','.detail-sections','.detail-facts','.card-extras','.card-observation-form','.detail-navigation']) {
     patchDetailNode(dialog.querySelector(selector),next.querySelector(selector));
   }
   const image = dialog.querySelector('#detail-image'), replacement = next.querySelector('#detail-image');
@@ -280,7 +281,7 @@ const numbersLabel = card => card.game === 'pokemon' ? Object.hasOwn(card, 'prin
 
 // I blocchi possono arrivare dopo l'apertura. Leggere sempre gli indici correnti.
 function createCardDialog({
-  getCatalog, state, savedPrint, requestCards, onClose, reviewDrafts,
+  getCatalog, state, savedPrint, requestCards, onOpen, onClose, reviewDrafts,
   $, esc, icon, languageName, dateLabel, shortDateLabel, favoriteMarkup, renderCardmarketPrice, toast
 }) {
   let stopDetailImage = () => {};
@@ -312,13 +313,13 @@ function createCardDialog({
     }
     stopDetailImage();
     const previous = cardsById.get(currentCardId);
-    const sameArtwork = previous && popupKey(previous) === popupKey(card)&&['variant','language','refresh'].includes(mode) && $('#card-dialog').open;
+    const sameArtwork = previous && popupKey(previous) === popupKey(card)&&['variant','language','refresh'].includes(mode) && !$('#card-dialog').hidden;
     if (!sameArtwork) { stopVariantImages(); selectedPrints.clear(); popupLanguage = undefined; }
     currentCardId = id;
     const dialog = $('#card-dialog');
-    const preservePosition = dialog.open && ['variant','language','refresh'].includes(mode);
+    const preservePosition = !dialog.hidden && ['variant','language','refresh'].includes(mode);
     const variantList=$('.variant-list',dialog);
-    const popupScroll = preservePosition ? {dialog:dialog.scrollTop,content:$('.detail-info-content')?.scrollTop || 0,body:$('.detail-body')?.scrollTop || 0,left:variantList?.scrollLeft || 0,top:variantList?.scrollTop || 0} : {dialog:0,content:0,body:0,left:0,top:0};
+    const popupScroll = preservePosition ? {body:$('.detail-body')?.scrollTop || 0,left:variantList?.scrollLeft || 0,top:variantList?.scrollTop || 0} : {body:0,left:0,top:0};
     const hadVariantFocus = !!document.activeElement.closest('.variant-list');
     const hadLanguageFocus = !!document.activeElement.closest('.language-switch');
     dialog.dataset.cardGame = card.game;
@@ -395,6 +396,8 @@ function createCardDialog({
         facts[0][1]+='<span class="print-source">'+esc(source)+'</span>';
       }
       facts.unshift(facts.splice(1,1)[0]);
+    }else if(card.game==='pokemon'){
+      facts.push(facts.splice(1,1)[0]);
     }
     const printTypes = card.game === 'pokemon' ? pokemonPrintTypes(card) : '';
     const variantItems = previewVersions.map(entry => {
@@ -405,9 +408,14 @@ function createCardDialog({
       <div class="detail-body">
       <div class="detail-art"><div class="detail-image-frame"><button class="detail-image-open" data-enlarge-image aria-label="Schermo intero: ${esc(card.name)}"><img id="detail-image" fetchpriority="high" decoding="async" data-src="${esc(image.image)}" width="${image.width || card.imageWidth}" height="${image.height || card.imageHeight}" alt="${esc(card.name)} — ${esc(card.code)} — ${esc(languageName(image.language))}"/></button><div class="detail-image-actions"><button class="detail-fullscreen" data-enlarge-image>${icon('expand')}Schermo intero</button><a class="detail-new-tab" data-image-tab href="${esc(image.image)}" target="_blank" rel="noopener">Immagine in una nuova scheda${icon('external')}</a></div></div><p class="detail-image-hint">Tocca l’immagine per ingrandirla</p></div>
       <div class="detail-info">
-        <nav class="detail-navigation page-controls" aria-label="Navigazione carte filtrate"><button class="icon-button" data-step="-1" aria-label="Carta precedente" ${filteredCardIds.length < 2 ? 'disabled' : ''}>${icon('left')}</button><span aria-live="polite">${filteredCardIndex + 1} / ${filteredCardIds.length}</span><button class="icon-button" data-step="1" aria-label="Carta successiva" ${filteredCardIds.length < 2 ? 'disabled' : ''}>${icon('right')}</button><button class="detail-close icon-button" data-close="card-dialog" aria-label="Chiudi carta">${icon('close')}</button></nav>
+        <nav class="detail-navigation page-controls" aria-label="Navigazione carte filtrate"><button class="icon-button" data-step="-1" aria-label="Carta precedente" ${filteredCardIds.length < 2 ? 'disabled' : ''}>${icon('left')}</button><span aria-live="polite">${filteredCardIndex + 1} / ${filteredCardIds.length}</span><button class="icon-button" data-step="1" aria-label="Carta successiva" ${filteredCardIds.length < 2 ? 'disabled' : ''}>${icon('right')}</button><button class="detail-close icon-button" data-card-back aria-label="Torna indietro">${icon('left')}<span>Torna indietro</span></button></nav>
         <div class="detail-info-content">
         <header class="detail-heading">${favoriteMarkup(card,true,activeVersion.productId||card.setId,image.language)}<h2 id="detail-title">${esc(card.name)}</h2><div class="mobile-print">${mobile}</div><div class="language-switch" role="group" aria-label="Lingua della carta">${languageOptions}</div></header>
+        <div class="detail-sections" role="group" aria-label="Scheda carta">
+          <button type="button" data-section="info">Scheda carta</button>
+          <button type="button" data-section="prices">Prezzi</button>
+          <button type="button" data-section="variants" ${previewVersions.length<2?'hidden':''}><span>Varianti</span> <small>${previewVersions.length}</small></button>
+        </div>
         <dl class="detail-facts">
           ${card.category !== 'DON!!' ? `<div class="card-identity-row"><dt>${card.game === 'pokemon' ? 'Numero' : 'Codice'}</dt><dd class="card-number">${esc(numbersLabel(localPrint)).replaceAll('N.D.','—')}</dd></div>${card.game==='pokemon'?'':`<div><dt>Rarità</dt><dd>${esc(factValue(cardRarities(card).join(' / '))).replaceAll('N.D.','—')}</dd></div>`}` : ''}
           ${card.game==='onepiece'&&card.artVersion?`<div class="art-version"><dt>Versione</dt><dd>V.${card.artVersion}</dd></div>`:''}
@@ -422,9 +430,9 @@ function createCardDialog({
         </dl>
         <div class="card-extras" data-no-i18n></div>
         <form class="card-observation-form" data-card-id="${esc(card.id)}" data-product-set="${esc(currentCardSetId)}" data-product-id="${esc(currentCardProductId)}" data-version-key="${esc(card.id+':'+currentCardProductId)}" data-language="${esc(image.language)}"><label for="card-observation">Osservazioni</label><div class="observation-fields"><textarea id="card-observation" name="text" maxlength="5000" rows="2" placeholder="Segnala un problema con questa variante" required>${esc(reviewDrafts.get(card.id+':'+currentCardProductId)?.text || '')}</textarea><button type="submit" class="secondary-button">Invia</button></div><p class="observation-status" role="status" aria-live="polite"></p></form>
-        ${previewVersions.length > 1 ? `<section class="detail-variants" aria-labelledby="variants-title"><h3 id="variants-title">Varianti</h3><div class="variant-list" tabindex="0" aria-label="Varianti disponibili">${variantItems}</div></section>` : ''}
+        ${previewVersions.length > 1 ? `<section class="detail-variants" aria-label="Varianti"><div class="variant-list" tabindex="0" aria-label="Varianti disponibili">${variantItems}</div></section>` : ''}
       </div></div></div>`;
-    const reuse=dialog.open&&previous?.game===card.game;
+    const reuse=!dialog.hidden&&previous?.game===card.game;
     const variantsChanged = reuse ? patchPopupContent(dialog,markup) : (dialog.innerHTML = markup, true);
     const chart=dialog.querySelector('.history-plot');
     const factsBox=dialog.querySelector('.detail-facts');
@@ -441,38 +449,15 @@ function createCardDialog({
     Object.assign(chart,{usdReady:false,cmReady:false,guide:null,quote:null,product:null});
     globalThis.atlasExtras?.(dialog.querySelector('.card-extras'),card,image.language);
     renderCardmarketPrice($('.cardmarket-price-value', dialog), priceReferences, image.language);
-    if (!dialog.open) dialog.showModal();
+    if(!preservePosition && mode!=='step')dialog.dataset.section='info';
+    if(previewVersions.length<2 && dialog.dataset.section==='variants')dialog.dataset.section='info';
+    onOpen?.(card,currentCardProductId,image.language,mode,preservePosition);
+    dialog.hidden=false;
     if (!preservePosition) $('.detail-close').focus({preventScroll:true});
     else if (hadVariantFocus && !document.activeElement.closest('.variant-list')) $('.variant-thumb.selected')?.focus({preventScroll:true});
     else if (mode==='language'&&globalThis.matchMedia?.('(max-width:700px)').matches) $('.mobile-print [aria-pressed=true]',dialog)?.focus({preventScroll:true});
     else if (hadLanguageFocus) $('[data-image-language][aria-pressed=true]')?.focus({preventScroll:true});
-    dialog.scrollTop = popupScroll.dialog;
-    const content=$('.detail-info-content',dialog);
-    // Keep the current offset reachable even when the new print is shorter.
-    content._printResize?.disconnect();
-    content._printGuard?.abort();
-    content.style.removeProperty('--print-tail');
-    if(preservePosition&&popupScroll.content>0&&typeof ResizeObserver==='function'){
-      const bottom=popupScroll.content+content.clientHeight;
-      const reserve=()=>{
-        const last=content.lastElementChild;
-        if(!last||!dialog.open)return;
-        const height=last.getBoundingClientRect().bottom-content.getBoundingClientRect().top+content.scrollTop+parseFloat(getComputedStyle(content).paddingBottom);
-        content.style.setProperty('--print-tail',Math.max(0,Math.ceil(bottom-height))+'px');
-      };
-      const guard=content._printGuard=new AbortController();
-      const settle=()=>{
-        if(guard.signal.aborted||!dialog.open)return;
-        reserve();
-        content.scrollTop=popupScroll.content;
-      };
-      for(const type of ['wheel','touchmove','pointerdown','keydown'])content.addEventListener(type,()=>guard.abort(),{signal:guard.signal,passive:true});
-      reserve();
-      requestAnimationFrame(()=>{settle();requestAnimationFrame(settle)});
-      content._printResize=new ResizeObserver(()=>guard.signal.aborted?reserve():settle());
-      for(const child of content.children)content._printResize.observe(child);
-    }
-    content.scrollTop = popupScroll.content;
+
     $('.detail-body').scrollTop = popupScroll.body;
     const updatedVariants=$('.variant-list',dialog);
     if (updatedVariants) {
@@ -487,9 +472,8 @@ function createCardDialog({
     if (event.target.closest('.variant-thumb, .price-reference a')) event.preventDefault();
   });
   $('#card-dialog').addEventListener('close',()=>{
+    openCard.request=(openCard.request||0)+1;
     $('.detail-facts')?._typeWidth?.disconnect();
-    $('.detail-info-content')?._printResize?.disconnect();
-    $('.detail-info-content')?._printGuard?.abort();
     selectedPrints.clear();
     popupLanguage = undefined;
     stopDetailImage();

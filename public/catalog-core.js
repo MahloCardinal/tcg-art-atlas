@@ -21,17 +21,40 @@ function searchMatcher(value) {
 const traitNames = { Grass: 'Erba', Fire: 'Fuoco', Water: 'Acqua', Lightning: 'Elettro', Psychic: 'Psico', Fighting: 'Lotta', Darkness: 'Buio', Metal: 'Acciaio', Dragon: 'Drago', Fairy: 'Folletto', Colorless: 'Incolore', Trainer: 'Allenatore', Stadium: 'Stadio', Energy: 'Energia', Extra: 'Extra', Unknown: 'Non indicato', Red: 'Rosso', Green: 'Verde', Blue: 'Blu', Purple: 'Viola', Black: 'Nero', Yellow: 'Giallo' };
 const categoryNames = { LEADER: 'Leader', CHARACTER: 'Character', EVENT: 'Event', STAGE: 'Stage', 'DON!!': 'DON!!' };
 const onepieceRarityNames = { C: 'Common', UC: 'Uncommon', R: 'Rare', SR: 'Super Rare', SEC: 'Secret Rare', 'SP CARD': 'Special Card', TR: 'Treasure Rare', L: 'Leader' };
+// International rarity families. Keep regional print labels available as narrower filters.
+const pokemonRarityRows = [
+  ['Common','●',''],
+  ['Uncommon','◆',''],
+  ['Rare','★','','Holofoil Rare','Trainer Rare'],
+  ['Double Rare','★★','','Triple Rare'],
+  ['Ultra Rare','★★','silver','Gold Star','LEGEND','Prism Rare','Amazing Rare','Radiant Rare'],
+  ['Shiny Rare','☆','gold','Shiny Ultra Rare','Shiny Super Rare'],
+  ['Secret Rare','★','','Shining Rare','Rainbow Rare'],
+  ['Ace Spec Rare','★','pink'],
+  ['Illustration Rare','★','gold','Art Rare','Character Rare'],
+  ['Special Illustration Rare','★★','gold','Special Art Rare','Character Super Rare'],
+  ['Mega Attack Rare','★★','pastel'],
+  ['Hyper Rare','★★★','gold'],
+  ['Mega Hyper Rare','★','outlined','Mega Ultra Rare'],
+  ['Promo','★',''],
+  ['Fixed','■','fixed']
+];
 const rarityOrders = {
-  pokemon: ['Common','Uncommon','Rare','Holofoil Rare','Shiny Rare','Double Rare','Ultra Rare','Secret Rare','Ace Spec Rare','Illustration Rare','Special Illustration Rare','Mega Attack Rare','Hyper Rare','Mega Hyper Rare','Amazing Rare','Super Rare','Prism Rare','LEGEND','Shining Rare','Gold Star','Promo','Unknown'],
+  pokemon: pokemonRarityRows.flatMap(([name,,, ...children])=>[name,...children]),
   onepiece: ['C', 'UC', 'R', 'SR', 'SEC', 'SP CARD', 'TR', 'L', 'Promo (P)'],
 };
-const pokemonRarityAliases = {'Holo Rare':'Holofoil Rare','ACE SPEC Rare':'Ace Spec Rare','Common (C)':'Common','Uncommon (U)':'Uncommon','Rare (R)':'Rare','Double Rare (RR)':'Double Rare','Super Rare (SR)':'Super Rare','Ultra Rare (UR)':'Ultra Rare','Unknow':'Unknown'};
+const pokemonRarityAliases = {Unknown:'Fixed','Super Rare':'Ultra Rare','Super Rare (SR)':'Ultra Rare','Holo Rare':'Holofoil Rare','ACE SPEC Rare':'Ace Spec Rare','Common (C)':'Common','Uncommon (U)':'Uncommon','Rare (R)':'Rare','Double Rare (RR)':'Double Rare','Ultra Rare (UR)':'Ultra Rare','Unknow':'Fixed'};
 const onepieceRarityAliases = {P:'Promo (P)',PR:'Promo (P)',SP:'SP CARD'};
 const canonicalRarity = (value, game) => {
   const name = (game === 'pokemon' ? pokemonRarityAliases[value] : onepieceRarityAliases[value]) || value;
   return game === 'pokemon' && typeof name === 'string' ? name.replace(/\s+\([^()]+\)$/, '') : name;
 };
-const cardRarities = card => card.game === 'onepiece' && card.category === 'DON!!' ? [] : [...new Set((card.rarities || [card.rarity]).filter(Boolean).map(value => canonicalRarity(value,card.game)))];
+function cardRarities(card) {
+  if(card.game==='onepiece'&&card.category==='DON!!')return [];
+  const labels=(card.rarities?.length?card.rarities:[card.rarity]).filter(Boolean);
+  if(!labels.length&&card.game==='pokemon')return ['Fixed'];
+  return [...new Set(labels.map(value=>canonicalRarity(value,card.game)))];
+}
 const traitColors = {Grass:'#8bd58b',Fire:'#ff9878',Water:'#82bfff',Lightning:'#ffe05a',Psychic:'#d9a1ec',Fighting:'#e8a17b',Darkness:'#b7a9d2',Metal:'#b9cbd5',Dragon:'#d8bd74',Fairy:'#f2accf',Colorless:'#e1e3e8',Trainer:'#b9c5de',Stadium:'#9ccdb2',Energy:'#e9d497',Extra:'#c7b9e9',Unknown:'#a6adbf',Red:'#ff8585',Green:'#88d59c',Blue:'#82bfff',Purple:'#c6a2f4',Black:'#b7bdc9',Yellow:'#ffe05a'};
 function orderedTraits(values, game) {
   const last = game === 'pokemon' ? ['Trainer','Stadium','Energy','Extra','Unknown'] : ['Unknown'];
