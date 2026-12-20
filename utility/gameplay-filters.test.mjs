@@ -49,3 +49,14 @@ test('One Piece conserve les effets et déclenchements français',()=>{
  assert.match(x.text,/\[Main\].*2000/);
  assert.match(x.trigger,/4000/);
 });
+
+test('Swallow Bond en Avant e filtri One Piece usano i dati di gioco corretti',()=>{
+ const api=runInNewContext(core+'\n;({categoryNames,matchesPlayFilters,canonicalRarity})',{ATLAS_GAME:globalThis.ATLAS_GAME});
+ assert.equal(api.categoryNames.CHARACTER,'Character');
+ assert.equal(api.categoryNames.EVENT,'Event');
+ const card={id:'op-OP15-096',code:'OP15-096'};
+ assert.ok(api.matchesPlayFilters(card,{blocks:['4']}));
+ assert.ok(!api.matchesPlayFilters(card,{blocks:['none']}));
+ assert.equal(api.canonicalRarity('Holo Rare','pokemon'),'Holofoil Rare');
+ assert.equal(api.canonicalRarity('ACE SPEC Rare','pokemon'),'Ace Spec Rare');
+});

@@ -47,10 +47,6 @@ export function mergeUsdHistory(data,old){
 export async function refresh(cached){
  const file='public/onepiece-usd.js',map=bindings(),previous=parseUsd(fs.readFileSync(file));
  const get=async(url,name)=>cached?fs.readFileSync('temp/opwork/'+name,'utf8'):download(url);
- async function download(url){
-  const dir=fs.mkdtempSync(join(tmpdir(),'atlas-')),target=join(dir,'data');
-  try{await run(process.platform==='win32'?'curl.exe':'curl',['-fsSL','-o',target,'--retry','3','--max-time','40',url==='ecb'?'https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml':'https://tcgcsv.com/'+url]);return fs.readFileSync(target,'utf8')}finally{fs.rmSync(target,{force:true});fs.rmdirSync(dir)}
- }
  const stamp=async()=>(await get('last-updated.txt','date.txt')).trim().slice(0,10);
  const date=await stamp();
  if(date<previous.date||!cached&&(Date.now()-Date.parse(date)>3*86400000||Date.parse(date)>Date.now()))throw Error('Data TCGCSV non valida '+date);
@@ -78,3 +74,8 @@ export async function refresh(cached){
  console.log({date,products:Object.keys(map).length,count});
 }
 if(process.argv[1]&&pathToFileURL(process.argv[1]).href===import.meta.url)await refresh(process.argv.includes('--cached'));
+
+export async function download(url){
+  const dir=fs.mkdtempSync(join(tmpdir(),'atlas-')),target=join(dir,'data');
+  try{await run(process.platform==='win32'?'curl.exe':'curl',['-fsSL','-o',target,'--retry','3','--max-time','40',url==='ecb'?'https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml':'https://tcgcsv.com/'+url]);return fs.readFileSync(target,'utf8')}finally{fs.rmSync(target,{force:true});fs.rmdirSync(dir)}
+ }

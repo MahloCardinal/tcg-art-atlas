@@ -426,9 +426,6 @@ dialog::backdrop { background: #090b12cf; backdrop-filter: blur(4px); animation:
 .filter-label, .select-filter>span { font-size: 11px; font-weight: 550; letter-spacing: .025em; margin-bottom: 6px; }
 .filter-value, .select-filter select { background-color: #1c222c; border: 1px solid #414959; box-shadow: none; }
 .select-filter { gap: 0; }
-.filter-chips { display: flex; align-items: center; flex-wrap: wrap; gap: 7px; margin-top: 15px; }
-.filter-chip { display: inline-flex; align-items: center; gap: 7px; max-width: 100%; padding: 5px 8px; border: 1px solid #615c43; font-size: 12px; text-align: left; }
-.filter-chip svg { width: 12px; height: 12px; }
 @media (hover:hover) and (pointer:fine) {
   .card-tile:has(:focus-visible) .card-art, .card-tile:hover .card-art { transform: translateY(-2px); }
   .card-tile:hover .art-open img { filter: drop-shadow(0 6px 8px #0005); }
@@ -453,7 +450,6 @@ dialog::backdrop { background: #090b12cf; backdrop-filter: blur(4px); animation:
   .card-tile:focus-within .art-open img, .card-tile:focus-within .card-art, .card-tile:hover .art-open img, .card-tile:hover .card-art { transform: none; }
 }
 @media (max-width:700px) {
-  .filter-chip { overflow-wrap: anywhere; }
 }
 .card-dialog .detail-image-frame img, .variant-list .variant-thumb img { object-fit: cover; border-radius: var(--card-radius); }
 .detail-fullscreen svg { width: 16px; height: 16px; }
@@ -488,11 +484,9 @@ dialog::backdrop { background: #090b12cf; backdrop-filter: blur(4px); animation:
   #expansion-filters .language-flags { justify-content: center; }
 }
 .multi-filter { --filter-color: var(--accent); }
-#rarity-filter, .filter-chip[data-remove-filter=rarities] { --filter-color: #8bd5a0; }
-#type-filter, .filter-chip[data-remove-filter=traits] { --filter-color: #94c4fa; }
-#category-filter, .filter-chip[data-remove-filter=categories] { --filter-color: #f1b38d; }
-.filter-chip[data-remove-filter=art] { --filter-color: #c6a4f4; }
-.filter-chip[data-remove-filter=query] { --filter-color: #8ad4d7; }
+#rarity-filter { --filter-color: #8bd5a0; }
+#type-filter { --filter-color: #94c4fa; }
+#category-filter { --filter-color: #f1b38d; }
 .multi-filter .filter-label { color: var(--filter-color); }
 .has-selection .filter-value { font-weight: 500; color: var(--filter-color); border-color: color-mix(in srgb,var(--filter-color) 55%,transparent); background: color-mix(in srgb,var(--filter-color) 6%,transparent); }
 .has-selection summary::after { border-color: var(--filter-color); }
@@ -500,8 +494,6 @@ dialog::backdrop { background: #090b12cf; backdrop-filter: blur(4px); animation:
 .check-option>span { min-width: 0; overflow-wrap: anywhere; }
 .check-option input { accent-color: var(--filter-color); }
 .filter-options { overflow-x: hidden; }
-.filter-chip { --filter-color: var(--accent); color: var(--filter-color); border-color: color-mix(in srgb,var(--filter-color) 40%,transparent); background: color-mix(in srgb,var(--filter-color) 6%,transparent); }
-.filter-chip:hover { border-color: color-mix(in srgb,var(--filter-color) 70%,transparent); background: color-mix(in srgb,var(--filter-color) 12%,transparent); }
 @media (max-width:700px) {
   .multi-filter { position: relative; }
   .expansion-meta { font-size: 10px; }

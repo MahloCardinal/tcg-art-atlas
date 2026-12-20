@@ -99,7 +99,7 @@ test('Il worker reale conserva artwork, lingue, ordini e filtri e scarta le rice
 });
 
 test('Le ricerche attendono una pausa e una risposta tardiva non sovrascrive una nuova sezione',async()=>{
-  const {context,bindSearchInput}=api(),{document}=parseHTML('<html><body><input><div id="gallery"></div><div id="empty-state"></div><div id="filter-chips"></div></body></html>');
+  const {context,bindSearchInput}=api(),{document}=parseHTML('<html><body><input><div id="gallery"></div><div id="empty-state"></div><button id="reset-filters"></button></body></html>');
   const timers=new Map();let sequence=0,updates=0;context.setTimeout=callback=>{timers.set(++sequence,callback);return sequence;};context.clearTimeout=id=>timers.delete(id);
   const input=document.querySelector('input'),state={query:'',view:'catalog',game:'pokemon'},jobs=[];
   bindSearchInput(input,state,'query',()=>updates++,{delay:160,active:()=>state.view==='catalog'});

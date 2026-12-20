@@ -6,10 +6,10 @@ function popupLanguages(images) {
   return (choices.length ? choices : [...images]).sort((a,b)=>rank(a.language)-rank(b.language));
 }
 function pokemonRarityMarkup(card,esc){
-  const marks={Common:'●',Uncommon:'◆',Rare:'★','Holo Rare':'★','Double Rare':'★★','Triple Rare':'★★★','Ultra Rare':'★★','Hyper Rare':'★★★','Illustration Rare':'★','Special Illustration Rare':'★★','Shiny Rare':'✦','Shiny Ultra Rare':'✦✦','Gold Star':'★','Prism Rare':'◇','Amazing Rare':'A','ACE SPEC Rare':'ACE',Promo:'★'};
+  const marks={Common:'●',Uncommon:'◆',Rare:'★','Holofoil Rare':'★','Double Rare':'★★','Triple Rare':'★★★','Ultra Rare':'★★','Hyper Rare':'★★★','Illustration Rare':'★','Special Illustration Rare':'★★','Shiny Rare':'✦','Shiny Ultra Rare':'✦✦','Gold Star':'★','Prism Rare':'◇','Amazing Rare':'A','Ace Spec Rare':'ACE',Promo:'★'};
   const codes={'Super Rare':'SR','Shining Rare':'✦','Secret Rare':'★','Rainbow Rare':'HR','Trainer Rare':'TR','Character Rare':'CHR','Radiant Rare':'K','Character Super Rare':'CSR','Art Rare':'AR','Special Art Rare':'SAR','Black White Rare':'BWR','Mega Ultra Rare':'MUR','Mega Hyper Rare':'MHR','Mega Attack Rare':'MAR','Pikachu Rare':'P','Futuristic Rare':'F','RGB Rare':'RGB','Shiny Super Rare':'SSR',LEGEND:'L'};
   return cardRarities(card).map(r=>{
-    const mark=card.imageLanguage==='ja'&&card.releaseDate>='2010-12-01'?({Common:'C',Uncommon:'U',Rare:'R','Holo Rare':'R','Double Rare':'RR','Triple Rare':'RRR','Ultra Rare':'UR','Hyper Rare':'HR','Shiny Rare':'S'}[r]||codes[r]||marks[r]):marks[r]||codes[r];
+    const mark=card.imageLanguage==='ja'&&card.releaseDate>='2010-12-01'?({Common:'C',Uncommon:'U',Rare:'R','Holofoil Rare':'R','Double Rare':'RR','Triple Rare':'RRR','Ultra Rare':'UR','Hyper Rare':'HR','Shiny Rare':'S'}[r]||codes[r]||marks[r]):marks[r]||codes[r];
     const tone=/Illustration|Hyper|Gold Star/.test(r)?'gold':/Holo|Ultra/.test(r)?'silver':'';
     return (mark?`<span aria-hidden="true" data-no-i18n class="rarity-mark ${tone}">${esc(mark)}</span>`:'')+esc(r==='Unknown'?'—':r);
   }).join(' / ')||'—';
@@ -295,14 +295,20 @@ function createCardDialog({
 
   function openCard(id, mode = 'card', productSetId, preferredLanguage) {
     const {catalog, cardsById, catalogLoader, results} = getCatalog();
+    const listId=id;
+    const listed=cardsById.get(id);
     const saved = ['card','step'].includes(mode) ? savedPrint(id) : null;
+    if(listed?.basePrintId){
+      preferredLanguage=listed.imageLanguage;
+      id=listed.basePrintId;
+    }
     productSetId ||= saved?.product;
     let card = cardsById.get(id);
     if (!card) return;
     const selection={group:cardArtworkKey(card),groups:effectGroups.get(cardArtworkKey(card))};
     if(catalogLoader && !catalogLoader.ready(card.game,selection)){
       const request=openCard.request=(openCard.request||0)+1;
-      requestCards([card.game],selection).then(()=>{if(openCard.request===request)openCard(id,mode,productSetId,preferredLanguage);}).catch(error=>toast(error.message));return;
+      requestCards([card.game],selection).then(()=>{if(openCard.request===request)openCard(listId,mode,productSetId,preferredLanguage);}).catch(error=>toast(error.message));return;
     }
     stopDetailImage();
     const previous = cardsById.get(currentCardId);
@@ -318,7 +324,7 @@ function createCardDialog({
     dialog.dataset.cardGame = card.game;
     if (mode === 'card' || mode === 'scan') {
       filteredCardIds = mode==='scan' ? [id] : results.map(card => card.id);
-      filteredCardIndex = Math.max(0, filteredCardIds.indexOf(id));
+      filteredCardIndex = Math.max(0, filteredCardIds.indexOf(listId));
     }
     dialog.classList.toggle('instant-version', mode === 'variant' || mode === 'language');
     const raw=cardPopupVersions(catalog.cards,card,catalog.sets,catalog.products,true);
@@ -328,7 +334,8 @@ function createCardDialog({
     target=requested?.productId||target;
     const available=[...lists.keys()].filter(l=>l&&l!=='und'&&l!=='source').sort((a,b)=>languageRank(a)-languageRank(b));
     function languageRank(l){return l==='en'?0:l==='ja'?1:2}
-    const lang=[preferredLanguage,popupLanguage,saved?.language,requested?.imageLanguage,...available].find(l=>available.includes(l));
+    const requestedLanguages=available.filter(l=>requested?.imageVersions.some(view=>view.language===l));
+    const lang=[preferredLanguage,popupLanguage,saved?.language,state.view==='favorites'?requested?.imageLanguage:null,...requestedLanguages,...available].find(l=>available.includes(l)&&(mode==='language'||!requestedLanguages.length||requestedLanguages.includes(l)));
     const variants=lists.get(lang);
     if(!variants?.length)return;
     const wanted=requested?.imageVersions.find(v=>v.language===lang)?.image;
@@ -337,7 +344,7 @@ function createCardDialog({
     card=cardsById.get(activeVersion.id)||activeVersion;
     currentCardId=card.id;
     if (mode==='variant'||mode==='language') {
-      const index=filteredCardIds.indexOf(card.id);
+      const index=filteredCardIds.indexOf(state.view==='favorites' && lang!==card.imageLanguage?card.id+'@lang-'+lang:card.id);
       if(index>=0) filteredCardIndex=index;
     }
     popupLanguage=lang;
@@ -381,7 +388,14 @@ function createCardDialog({
     if(origins.length>1){
       facts[0][1]=`<details class="origin-picker"><summary class="expansion-reference">${originLabel(expansionReferences[0],displaySet)}</summary><div>${origins.map(v=>`<button type="button" data-variant="${esc(v.id)}" data-variant-set="${esc(v.productId)}" aria-pressed="${v===activeVersion}">${originLabel(popupExpansionReferences(variants,v,lang)[0],v.product||displaySet)}</button>`).join('')}<a data-open-set="${esc(expansionReferences[0].setId)}" data-set-game="${card.game}" href="#catalogo/${card.game}/${encodeURIComponent(expansionReferences[0].setId)}"><span>Vai all’espansione selezionata</span> ↗</a></div></details>`;
     }
-    if (card.game==='onepiece') facts.unshift(facts.splice(1,1)[0]);
+    if(card.game==='onepiece'){
+      const source=activeVersion.provenanceLabel||activeVersion.product?.name;
+      const macro=catalog.sets.find(s=>s.game===card.game&&s.id===activeVersion.setId);
+      if(source&&macro&&source!==macro.name){
+        facts[0][1]+='<span class="print-source">'+esc(source)+'</span>';
+      }
+      facts.unshift(facts.splice(1,1)[0]);
+    }
     const printTypes = card.game === 'pokemon' ? pokemonPrintTypes(card) : '';
     const variantItems = previewVersions.map(entry => {
       const other=entry;
@@ -396,6 +410,7 @@ function createCardDialog({
         <header class="detail-heading">${favoriteMarkup(card,true,activeVersion.productId||card.setId,image.language)}<h2 id="detail-title">${esc(card.name)}</h2><div class="mobile-print">${mobile}</div><div class="language-switch" role="group" aria-label="Lingua della carta">${languageOptions}</div></header>
         <dl class="detail-facts">
           ${card.category !== 'DON!!' ? `<div class="card-identity-row"><dt>${card.game === 'pokemon' ? 'Numero' : 'Codice'}</dt><dd class="card-number">${esc(numbersLabel(localPrint)).replaceAll('N.D.','—')}</dd></div>${card.game==='pokemon'?'':`<div><dt>Rarità</dt><dd>${esc(factValue(cardRarities(card).join(' / '))).replaceAll('N.D.','—')}</dd></div>`}` : ''}
+          ${card.game==='onepiece'&&card.artVersion?`<div class="art-version"><dt>Versione</dt><dd>V.${card.artVersion}</dd></div>`:''}
           ${facts.map(([name,value,markup])=>`<div><dt>${esc(name)}</dt><dd>${markup ? factValue(value) : esc(factValue(value))}</dd></div>`).join('')}
           ${card.game==='pokemon'?`<div class="pk-edition"><dl><div><dt>Rarità</dt><dd>${pokemonRarityMarkup(card,esc)}</dd></div>
           ${printTypes ? `<div class="print-types-row"><dt>Tipologie</dt><dd>${esc(printTypes)}</dd></div>` : ''}
@@ -489,7 +504,10 @@ function createCardDialog({
     const lists=regionalLists(cardPopupVersions(catalog.cards,card,catalog.sets,catalog.products,true));
     const list=lists.get(language);
     if(!list?.length)return;
-    const print=list.find(v=>v.versionKey===selectedPrints.get(language))||list[0];
+    const sameVersion=card.artVersion?list.filter(v=>v.artVersion===card.artVersion):[];
+    const choices=sameVersion.length?sameVersion:list;
+    const print=choices.find(v=>v.id===card.id&&v.productId===currentCardProductId)
+      ||choices.find(v=>v.versionKey===selectedPrints.get(language))||choices[0];
     openCard(print.id,'language',print.productId,language);
   }
   function stepCard(delta) {

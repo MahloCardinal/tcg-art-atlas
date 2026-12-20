@@ -12,7 +12,7 @@ function cardmarketQuote(data, card, productId, language) {
   }
   const hasTrend = Number.isFinite(entry.trend) && entry.trend > 0;
   const metric = marketPriceMetric(entry);
-  return {idProduct:entry.idProduct,trend:entry.trend,price:metric ? new Intl.NumberFormat('it-IT', {style:'currency', currency:'EUR'}).format(entry[metric]) : 'N.D.', hasTrend, metric, matched:true, sourceName:entry.sourceName || '', date:data.createdAt?.slice(0,10) || '', url:directLink || `https://www.cardmarket.com/${game}/Products?idProduct=${entry.idProduct}&language=${marketLanguage}`};
+  return {idProduct:entry.idProduct,trend:entry.trend,price:metric ? '€ '+new Intl.NumberFormat('it-IT',{minimumFractionDigits:2,maximumFractionDigits:2}).format(entry[metric]) : 'N.D.', hasTrend, metric, matched:true, sourceName:entry.sourceName || '', date:data.createdAt?.slice(0,10) || '', url:directLink || `https://www.cardmarket.com/${game}/Products?idProduct=${entry.idProduct}&language=${marketLanguage}`};
 }
 function marketPriceMetric(entry) {
   return entry && ['trend','low','avg1','avg7','avg30','avg'].find(field => Number.isFinite(entry[field]) && entry[field] > 0) || null;
@@ -94,7 +94,7 @@ function trendChart(plot){
   }
   plot.replaceChildren();
   if(!series.length){plot.textContent='—';return}
-  const fmt=new Intl.NumberFormat(document.documentElement.lang||'it',{style:'currency',currency});
+  const fmt=new Intl.NumberFormat(document.documentElement.lang||'it',{minimumFractionDigits:2,maximumFractionDigits:2});
   const legend=document.createElement('div');legend.className='chart-legend';
   if(demo){
     const tag=document.createElement('strong');
@@ -123,7 +123,7 @@ function trendChart(plot){
   for(let i=0;i<5;i++){
     const y=8+i*22,x=i*25+'%';
     svg(chart,'line',{class:'gridline',x1:0,x2:'100%',y1:y,y2:y});
-    svg(chart,'text',{x:-7,y:y+3,'text-anchor':'end'},fmt.format(max-(max-min)*i/4));
+    svg(chart,'text',{x:-7,y:y+3,'text-anchor':'end'},(currency==='USD'?'$ ':'€ ')+fmt.format(max-(max-min)*i/4));
     svg(chart,'text',{x,y:116,'text-anchor':'middle'},items[Math.round(i*7.5)].d.slice(5).split('-').reverse().join('/'));
   }
   for(const {values,color,label,from} of lines){

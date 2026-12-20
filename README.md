@@ -22,13 +22,18 @@ Per verificare le regole Pokémon nel popup usare Dragapult ex, che presenta sia
 
 ## Regole per le carte
 
+Se una carta viene eliminata, rimuoverla anche dai preferiti interessati senza creare alias. Riepilogare al proprietario carte, liste e utenti coinvolti, indicando se non è stato possibile verificare Firebase.
+
 - Prima di aggiornare le carte, consulta le regole su [dati, immagini e prodotti](utility/guida-tecnica.md#dati-immagini-e-prodotti) e, per le promozionali, sulle [date delle promo](utility/guida-tecnica.md#date-promo).
 
 Misurare le traduzioni con `node utility/translation-coverage.cjs`. Verificare che la lingua del sito controlli il testo di gioco e quella del popup solo stampa, varianti e mercati. Il report esclude le schede prive della sola quotazione.
 
 ## Lavori aperti
 
-- **Storico TCGplayer** — Verificare se esistono fonti utilizzabili per integrare i prezzi passati, con data, valuta e stampa corretta. Evitare di interpolare quotazioni mancanti nei dati salvati.
+- Dopo il prossimo deploy verificare le correzioni delle osservazioni ancora aperte direttamente sul sito prima della pulizia Firestore. Cercare immagini definitive con SAMPLE del set inglese 1° anniversario di Ono Tako. La checklist Bandai contiene ancora segnaposto NOW DESIGNING.
+
+- Completare le traduzioni Allenatore mancanti. Rigenerare con utility/trainer-data.mjs dai dati TCGdex e utility/artwork-versions.mjs dopo modifiche alle stampe One Piece.
+
 - **Pagina Info** — Descrivere il sito e aggiungere un video che mostri come installarlo come web app sul telefono.
 
 - **Pokémon** — Proseguire con i set successivi a EX Power Keepers. Le 3.132 associazioni TCGplayer sono in utility/pokemon-usd-bindings.json. Controllare il primo refresh giornaliero dopo il push. Completare le descrizioni di attacchi e abilità (5.406 italiane e 1.969 francesi mancanti) e 3.433 nomi italiani. Tutti i nomi francesi e le 3.612 regole in entrambe le lingue sono presenti. Verificare le schede ufficiali italiane in `utility/pokemon-official-it.json` per URL, nome ed effetto. Conservare le integrazioni editoriali in `utility/pokemon-move-names.json` e `utility/pokemon-effect-phrases.json` usate da `utility/pokemon-italian.py` quando manca una corrispondenza. Vedi la guida tecnica per la rigenerazione.
@@ -38,10 +43,10 @@ Misurare le traduzioni con `node utility/translation-coverage.cjs`. Verificare c
 - **Da fare · Pre-release One Piece** — Verificare le stampe reali con timbro anniversario, scritta dorata Pre-Release o altri segni distintivi e sostituire le immagini condivise con le versioni senza timbro.
 
 - **One Piece** — Per i sottotipi usare il campo feature di Bandai e conservare i nomi inglesi per il confronto con gli effetti. Sono presenti in francese tutti i 2.722 effetti e i 546 inneschi. Conservare le integrazioni editoriali in `utility/optcg/french-effects.json` e `utility/optcg/french-clauses.mjs`. Dopo la rigenerazione verificare anche con `node --test utility/gameplay-filters.test.mjs`. Per i Leader evento con codice P leggere anche ATLAS_GAME.byCard, perché la Vita cambia tra stampe. Le bozze italiane sono sospese in `utility/optcg/italian-draft.json`. Il generatore le esclude dal sito salvo opzione esplicita. Eseguire `node --test utility/optcg/italian.test.mjs` dopo la rigenerazione. TCGplayer copre 7.354 registrazioni su 8.726 con inglese disponibile. Per le 1.372 rimanenti verificare in particolare le finiture PRB e le promo senza un ID univoco con utility/optcg/tcg-compare.cjs. Dopo il push su main verificare la prima esecuzione del refresh congiunto CardMarket, TCGplayer e cambio BCE su GitHub Actions.
-
 Leggi prima i commenti salvati in [Carte da verificare](utility/cardmarket-da-verificare.html), nel blocco JSON `review-notes`. Usa il filtro “Con commenti” per le singole carte. Il pulsante “Salva HTML” permette di sostituire il file nella cartella `utility`. Le bozze nel browser sono visibili solo sullo stesso PC.
 
 - **Scansioni One Piece** — Cercare originali puliti per le 199 ricostruzioni ancora senza riferimento. Il conteggio aggiornato viene da `utility/optcg/processed.json` (campo `reference` nullo). Rigenerare `temp/onepiece-aggiornamento.html` con `node utility/optcg/report-final.mjs`. Vedere [strumenti e fonti](utility/optcg/README.md). Verificare visivamente lingua, bordi, timbri e finitura prima di sostituire i file. Conservare SAMPLE in assenza di una scansione autentica pulita.
+
 - **Prezzi** — Proseguire dai casi aperti in [report Cardmarket](utility/cardmarket-da-verificare.html). Per ST37, ST38, EB06 e Best Selection 2 e 7 usare `node utility/optcg/check-previews.mjs temp/cm-current.json` con il nuovo catalogo prodotti One Piece. Controllare i candidati prima di aggiungere `--apply` e rigenerare il report con `npm run cardmarket:da-verificare`. Distinguere le associazioni mancanti dai prodotti già collegati senza quotazione.
 
 ## Dove conservare i file
@@ -53,6 +58,9 @@ Leggi prima i commenti salvati in [Carte da verificare](utility/cardmarket-da-ve
 - Lascia nella radice i file di configurazione di Git, npm e Firebase. I workflow restano in `.github/workflows/`. Non creare `.agents`.
 
 ## Operazioni ricorrenti
+
+- Per integrare lo storico dei prezzi usa gli [archivi giornalieri TCGCSV](https://tcgcsv.com/faq) in formato PPMd. Estrai con 7-Zip in `temp/archive/AAAA-MM-GG/{3,68}/gruppo/prices` e lancia `node utility/tcgplayer-history.mjs`. Usa le associazioni e le finiture del catalogo corrente. Non interpolare. Il grafico usa gli ultimi 31 giorni.
+- Le rarità internazionali Pokémon seguono [Bulbapedia](https://bulbapedia.bulbagarden.net/wiki/Rarity_%28TCG%29). Conservare le categorie storiche e regionali distinte. Per One Piece mantenere inglesi tipi e attributi anche con interfaccia italiana.
 
 Per verificare la navigazione mobile, toccare ciascuna voce della barra inferiore durante lo scorrimento inerziale del catalogo. Il primo tocco deve eseguire una sola azione. Controllare anche «Torna su» nella lista degli illustratori e la centratura dei testi di ricerca su telefono.
 

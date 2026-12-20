@@ -1,16 +1,18 @@
 function scanCodes(text, game) {
-  const value=text.toUpperCase();
+  const value=text.toUpperCase().replace(/[‐‑‒–—−ー]/g,'-');
   if(game==='onepiece'){
     const digits=part=>part.replace(/[OISBLR:]/g,letter=>({O:'0',I:'1',S:'5',B:'8',L:'1',R:'1',':':'1'})[letter]);
     // Rarity and block marks can be recognised as extra characters joined to the number.
     const matches=value.matchAll(/\b(?:(OP|EB|PRB|ST|SD)\s*([0-9OISBL]{2})|(P))\s*[-–—]\s*([0-9OISBLR:][0-9OISBL]{2})/g);
-    return [...new Set([...matches].map(([,prefix,set,promo,number])=>scanCodeKey(`${promo || prefix+digits(set)}-${digits(number)}`)))];
+    const promos=[...value.matchAll(/\bP\s*[-.:]?\s*([0-9OISBL]{3})(?!\d)/g)].map(([,number])=>scanCodeKey('P-'+digits(number)));
+    return [...new Set([...promos,...[...matches].map(([,prefix,set,promo,number])=>scanCodeKey(`${promo || prefix+digits(set)}-${digits(number)}`))])];
   }
   const pattern=/\b(?:[A-Z]{0,4}\d{1,4}|[A-Z]{1,4}\d{0,3})\s*\/\s*(?:[A-Z]{0,4}\d{1,4}|[A-Z]{1,4}\d{0,3})\b/g;
-  return [...new Set((value.match(pattern)||[]).map(scanCodeKey))];
+  const promos=value.match(/\b(?:SWSH|SM|XY|BW|DP|HGSS|SVP|SV|MEP|PR-SV|PR-SW)\s*[- ]?\s*\d{1,4}\b|\b\d{1,4}\s*\/\s*(?:S|SM|XY|SV|M|BW)\s*-\s*P\b/g)||[];
+  return [...new Set([...(value.match(pattern)||[]),...promos].map(scanCodeKey))];
 }
 function scanCodeKey(value) {
-  return String(value??'').toUpperCase().replace(/\s/g,'').replace(/[–—]/g,'-').replace(/\b0+(?=\d)/g,'');
+  return String(value??'').toUpperCase().replace(/^(SWSH|SM|XY|BW|DP|HGSS|SVP|SV|MEP)\s*-?\s*0*(?=\d)/,'$1').replace(/\s/g,'').replace(/[–—]/g,'-').replace(/\b0+(?=\d)/g,'');
 }
 function scanMatches(cards, text, game, number) {
   const codes=new Set(scanCodes(text,game));
@@ -21,7 +23,7 @@ function scanMatches(cards, text, game, number) {
   for(const card of cards) {
     const printed=scanCodeKey(number(card));
     const name=clean(card.name);
-    const exact=codes.has(printed);
+    const exact=codes.has(printed)||game==='pokemon'&&[card.code,card.printedNumber,...(card.codes||[])].some(code=>code&&codes.has(scanCodeKey(code)));
     const named=name.length>=3 && haystack.includes(' '+name+' ');
     if(exact || named)results.push({card,rank:(exact?4:0)+(named?2:0)+(!card.isAlternative?1:0)});
   }
@@ -52,7 +54,7 @@ async function recognizeCardImage(file, game, createClient) {
     if(scanCodes(full,game).length)return full;
     const bottom=Math.floor(bitmap.height*.84);
     const left=game==='onepiece'?Math.floor(bitmap.width*.48):0;
-    const width=game==='onepiece'?bitmap.width-left:Math.ceil(bitmap.width*.75);
+    const width=bitmap.width-left;
     return full+'\n'+await recognize(left,bottom,width,bitmap.height-bottom,1200);
   } finally { bitmap.close(); }
 }

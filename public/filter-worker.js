@@ -13,14 +13,16 @@ self.onmessage=({data})=>{
         if(!cache.has(key)){
           const filters={...job.filters,expansionNames:names};
           if (filters.effectLanguage || hasPlayFilters(filters)) {
-            if (filters.game === 'onepiece' && !self.ATLAS_GAME) importScripts('onepiece-game.js');
-            if (filters.game === 'pokemon') {
+            if (filters.game !== 'pokemon' && !self.ATLAS_GAME) importScripts('onepiece-game.js');
+            if (filters.game !== 'onepiece') {
               if (!self.PK_INDEX) importScripts('pokemon-game.js');
-              const parts=new Set(cards.map(c=>self.PK_INDEX[c.id]?.[0]).filter(n=>n!=null&&!self.PK_RULES?.[n]));
+              if(!self.ATLAS_TRAINERS)importScripts('pokemon-trainers.js');
+              const parts=new Set(cards.map(c=>self.PK_INDEX[c.id.split('@')[0]]?.[0]).filter(n=>n!=null&&!self.PK_RULES?.[n]));
               if(parts.size) importScripts(...Array.from(parts,n=>'pokemon-game-'+n+'.js'));
             }
           }
-          cache.set(key,visibleCardResults(filterCards(cards,filters,job.favorites),filters.art).map(card=>card.id));
+          const hits=filterCards(cards,filters,job.favorites);
+          cache.set(key,(priceSort(filters.sort)?hits:visibleCardResults(hits,filters.art)).map(card=>card.id));
           if(cache.size>12)cache.delete(cache.keys().next().value);
         }
         self.postMessage({id:job.id,ids:cache.get(key)});

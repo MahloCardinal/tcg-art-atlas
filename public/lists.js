@@ -280,7 +280,7 @@ function validateLibrary(value) {
   return { schemaVersion:2,listOrder:'newest-first',lists,
     defaultListId:lists.some(l=>l.kind!=='collection' && l.id===value.defaultListId) ? value.defaultListId : null,
     defaultCollectionId:lists.some(l=>l.kind==='collection' && l.id===value.defaultCollectionId) ? value.defaultCollectionId : null,
-    ...(['pokemon','onepiece'].includes(preferences?.game) && ['it','en','fr'].includes(preferences?.language) ? {preferences:{game:preferences.game,language:preferences.language,savedAt:Number.isSafeInteger(preferences.savedAt) ? preferences.savedAt : 0}} : {})
+    ...(['pokemon','onepiece'].includes(preferences?.game) && ['it','en','fr'].includes(preferences?.language) ? {preferences:{...(preferences.noticeClosed?{noticeClosed:true}:{}),game:preferences.game,language:preferences.language,savedAt:Number.isSafeInteger(preferences.savedAt) ? preferences.savedAt : 0}} : {})
   };
 }
 function importListContent(library, listId, value, cards = []) {

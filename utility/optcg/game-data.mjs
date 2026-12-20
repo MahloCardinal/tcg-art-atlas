@@ -104,5 +104,7 @@ for(const c of cards){
  const print=byPrint[c.id.slice(3)]||byPrint[scan];
  if(print&&print[0]!==rules[c.code]?.block)prints[c.id]=print[0];
 }
+rules['OP15-096'].block='4';
+delete prints['op-OP15-096'];
 write('onepiece-game','ATLAS_GAME',{rules,prints,byCard});
 console.log(Object.keys(rules).length);

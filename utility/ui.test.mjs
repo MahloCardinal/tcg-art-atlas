@@ -120,7 +120,7 @@ test('In un catalogo misto il numero usa la data per Pokémon e i prezzi mancant
 
 test('La pagina preferiti mostra entrambi i giochi e distingue una lista vuota',()=>{
   const {context,document}=fixture();
-  document.body.innerHTML='<div id="gallery"></div><div id="empty-state"></div><div id="filter-chips"></div>';
+  document.body.innerHTML='<div id="gallery"></div><div id="empty-state"></div><button id="reset-filters"></button>';
   const cards=['pokemon','onepiece'].map((game,index)=>({id:String(index),game,name:game,code:String(index),image:game+'.webp',artworkGroup:game})),favorites=['0','1'];
   Object.assign(context,{catalog:{cards},state:{view:'favorites',game:'pokemon'},galleryObserver:undefined,visibleCount:0,results:[],
     $:selector=>document.querySelector(selector),stopGalleryImages:()=>{},cardsById:new Map(cards.map(card=>[card.id,card])),libraryLoading:false,unavailableListCards:new Set(),activeList:()=>({favorites}),collectionRoute:()=>false,ownedView:()=>false,renderFilterChips:()=>{},syncBackToTop:()=>{}});
@@ -230,7 +230,7 @@ test('I prezzi preferiscono Trend e minimo, poi la media più recente, senza mes
   const {context,document}=fixture(),quote=runInContext('cardmarketQuote',context);
   const card={id:'chopper',game:'onepiece',code:'OP18-010'},entry={cardId:card.id,productId:'OP18',language:'ja',idProduct:926606,trend:10,low:9,avg1:8,avg7:7,avg30:6,avg:5};
   const data={createdAt:'2026-12-03T02:00:00Z',entries:[entry]};
-  const expected=[['trend','10,00 €'],['low','9,00 €'],['avg1','8,00 €'],['avg7','7,00 €'],['avg30','6,00 €'],['avg','5,00 €']];
+  const expected=[['trend','€ 10,00'],['low','€ 9,00'],['avg1','€ 8,00'],['avg7','€ 7,00'],['avg30','€ 6,00'],['avg','€ 5,00']];
   for(const [metric,price]of expected){const actual=quote(data,card,'OP18','ja');assert.equal(actual.metric,metric);assert.equal(actual.price,price);assert.equal(actual.hasTrend,metric==='trend');assert.ok(actual.url.endsWith('idProduct=926606&language=7'));entry[metric]=null;}
   assert.equal(quote(data,card,'OP18','ja').price,'N.D.');
   for(const invalid of [0,-1,NaN,Infinity,'0.02']){for(const [field]of expected)entry[field]=invalid;assert.equal(quote(data,card,'OP18','ja').metric,null);}
@@ -481,15 +481,16 @@ test('Un caricamento concorrente non invalida l’indirizzo delle carte senza va
   stops.forEach(stop=>stop());
 });
 
-test('Un solo checkbox mostra la propria etichetta, compresi colore e nome completo dell’espansione',()=>{
-  const {document,context}=fixture(),keys=['sets','categories','rarities','traits'];
-  const ids=['set-filter','category-filter','rarity-filter','type-filter'],labels=['Romance Dawn · OP01','Personaggio','Super Rare','Nero'];
-  document.body.innerHTML=ids.map((id,i)=>`<details id="${id}"><summary><span class="filter-value"></span></summary><label><input value="all"><span>Ogni</span></label><label><input value="chosen"><span>${labels[i]}</span></label></details>`).join('');
-  Object.assign(context,{state:{game:'onepiece',...Object.fromEntries(keys.map(key=>[key,['chosen']]))},$: (s,root=document)=>root.querySelector(s),$$:(s,root=document)=>[...root.querySelectorAll(s)]});
+test('Il filtro espansione conserva il nome e i pulsanti indicano la selezione',()=>{
+  const {document,context}=fixture();
+  document.body.innerHTML='<details id="set-filter"><summary><span class="filter-value"></span></summary><label><input value="chosen"><span>Romance Dawn · OP01</span></label></details><button data-facet="traits" value="Black"></button>';
+  Object.assign(context,{state:{game:'onepiece',sets:['chosen'],traits:['Black']},$: (s,root=document)=>root.querySelector(s),$$:(s,root=document)=>[...root.querySelectorAll(s)]});
   new Script(source.slice(source.indexOf('function syncFilters()'),source.indexOf('const mobileFilterMedia'))).runInContext(context);
-  runInContext('syncFilters()',context);ids.forEach((id,i)=>assert.equal(document.querySelector('#'+id+' .filter-value').textContent,labels[i]));
-  context.state.traits=['chosen','other'];runInContext('syncFilters()',context);assert.equal(document.querySelector('#type-filter .filter-value').textContent,'2 colori selezionati');
-  context.state.traits=[];runInContext('syncFilters()',context);assert.equal(document.querySelector('#type-filter .filter-value').textContent,'Ogni colore');
+  runInContext('syncFilters()',context);
+  assert.equal(document.querySelector('.filter-value').textContent,'Romance Dawn · OP01');
+  assert.equal(document.querySelector('button').getAttribute('aria-pressed'),'true');
+  context.state.traits=[];runInContext('syncFilters()',context);
+  assert.equal(document.querySelector('button').getAttribute('aria-pressed'),'false');
 });
 
 test('La prima apertura di ogni filtro posiziona solo il menu e conserva tutte le immagini della galleria',()=>{

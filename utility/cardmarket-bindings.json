@@ -8490,12 +8490,6 @@
         2
       ],
       [
-        "op-TCG657315",
-        "en",
-        857252,
-        2
-      ],
-      [
         "op-TCG657328",
         "en",
         857265,
@@ -8529,12 +8523,6 @@
         "op-TCG657387",
         "en",
         857324,
-        2
-      ],
-      [
-        "op-TCG657390",
-        "en",
-        857327,
         2
       ],
       [
@@ -8799,13 +8787,6 @@
         ],
         "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
       },
-      "857252": {
-        "cardIds": [
-          "op-OP13-054_p1",
-          "op-TCG657315"
-        ],
-        "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
-      },
       "857265": {
         "cardIds": [
           "op-OP13-065_p1",
@@ -8838,13 +8819,6 @@
         "cardIds": [
           "op-OP13-108_p1",
           "op-TCG657387"
-        ],
-        "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
-      },
-      "857327": {
-        "cardIds": [
-          "op-OP13-110_p1",
-          "op-TCG657390"
         ],
         "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
       },
@@ -15255,11 +15229,6 @@
         "reason": "Scansione inglese, edizione e finitura Cardmarket da verificare"
       },
       {
-        "cardId": "op-unverified-OP10-032AA1",
-        "language": "en",
-        "reason": "Scansione inglese, edizione e finitura Cardmarket da verificare"
-      },
-      {
         "cardId": "op-unverified-OP10-042AA1",
         "language": "en",
         "reason": "Scansione inglese, edizione e finitura Cardmarket da verificare"
@@ -17389,12 +17358,6 @@
         2
       ],
       [
-        "op-TCG596965",
-        "en",
-        802904,
-        2
-      ],
-      [
         "op-TCG596986",
         "en",
         802924,
@@ -17775,13 +17738,6 @@
         "cardIds": [
           "op-OP09-023_p1",
           "op-TCG596949"
-        ],
-        "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
-      },
-      "802904": {
-        "cardIds": [
-          "op-OP09-037_p1",
-          "op-TCG596965"
         ],
         "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
       },
@@ -29003,12 +28959,6 @@
         3
       ],
       [
-        "op-OP04-112_p3",
-        "en",
-        799294,
-        2
-      ],
-      [
         "op-OP04-089_p4",
         "en",
         799286,
@@ -29339,17 +29289,6 @@
         ],
         "source": "https://product-images.s3.cardmarket.com/1621/PRB01/799292/799292.jpg",
         "reason": "Scansione CM della stampa OP04-104 (ONE PIECE CARD THE BEST- [PRB-01] · Parallel): confronto con illustrazione, codice e lingua locali."
-      },
-      "799294": {
-        "idExpansion": 5805,
-        "cardIds": [
-          "op-OP04-112_p3"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://product-images.s3.cardmarket.com/1621/PRB01/799294/799294.jpg",
-        "reason": "Scansione CM della stampa OP04-112 (ONE PIECE CARD THE BEST- [PRB-01] · Parallel): confronto con illustrazione, codice e lingua locali."
       },
       "799682": {
         "idExpansion": 5303,
@@ -37480,36 +37419,6 @@
         null
       ],
       [
-        "op-OP01-017AA",
-        "en",
-        778614,
-        null
-      ],
-      [
-        "op-OP01-016AA",
-        "en",
-        778601,
-        null
-      ],
-      [
-        "op-OP01-013AA",
-        "en",
-        778617,
-        null
-      ],
-      [
-        "op-OP01-025AA",
-        "en",
-        778616,
-        null
-      ],
-      [
-        "op-OP01-004AA",
-        "en",
-        778619,
-        null
-      ],
-      [
         "op-OP01-077AA1",
         "ja",
         829830,
@@ -38386,61 +38295,6 @@
         ],
         "source": "https://product-images.s3.cardmarket.com/1621/UP-JP/764438/764438.jpg",
         "reason": "Scansione CM della stampa OP01-021 (Promotion Card Set): confronto con illustrazione, codice e lingua locali."
-      },
-      "778601": {
-        "idExpansion": 5267,
-        "cardIds": [
-          "op-OP01-016AA"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://product-images.s3.cardmarket.com/1621/PB-XX/778601/778601.jpg",
-        "reason": "Scansione CM della stampa OP01-016 (English Version 1st Anniversary Set): confronto con illustrazione, codice e lingua locali."
-      },
-      "778614": {
-        "idExpansion": 5267,
-        "cardIds": [
-          "op-OP01-017AA"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://product-images.s3.cardmarket.com/1621/PB-XX/778614/778614.jpg",
-        "reason": "Scansione CM della stampa OP01-017 (English Version 1st Anniversary Set): confronto con illustrazione, codice e lingua locali."
-      },
-      "778616": {
-        "idExpansion": 5267,
-        "cardIds": [
-          "op-OP01-025AA"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://product-images.s3.cardmarket.com/1621/PB-XX/778616/778616.jpg",
-        "reason": "Scansione CM della stampa OP01-025 (English Version 1st Anniversary Set): confronto con illustrazione, codice e lingua locali."
-      },
-      "778617": {
-        "idExpansion": 5267,
-        "cardIds": [
-          "op-OP01-013AA"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://product-images.s3.cardmarket.com/1621/PB-XX/778617/778617.jpg",
-        "reason": "Scansione CM della stampa OP01-013 (English Version 1st Anniversary Set): confronto con illustrazione, codice e lingua locali."
-      },
-      "778619": {
-        "idExpansion": 5267,
-        "cardIds": [
-          "op-OP01-004AA"
-        ],
-        "languages": [
-          "en"
-        ],
-        "source": "https://product-images.s3.cardmarket.com/1621/PB-XX/778619/778619.jpg",
-        "reason": "Scansione CM della stampa OP01-004 (English Version 1st Anniversary Set): confronto con illustrazione, codice e lingua locali."
       },
       "780213": {
         "idExpansion": 5262,
@@ -52208,12 +52062,6 @@
         3
       ],
       [
-        "op-TCG672826",
-        "en",
-        872237,
-        3
-      ],
-      [
         "op-TCG672827",
         "en",
         872239,
@@ -52332,13 +52180,6 @@
         "cardIds": [
           "op-EB03-024_p2",
           "op-TCG672822"
-        ],
-        "reason": "Stessa stampa base/foil rappresentata anche da una ristampa o scheda sorgente del catalogo; conservati gli ID locali."
-      },
-      "872237": {
-        "cardIds": [
-          "op-EB03-045_p2",
-          "op-TCG672826"
         ],
         "reason": "Stessa stampa base/foil rappresentata anche da una ristampa o scheda sorgente del catalogo; conservati gli ID locali."
       },
@@ -62399,7 +62240,7 @@
         null
       ],
       [
-        "op-complete-en-OP07-029_r1",
+        "op-OP07-029",
         "en",
         852399,
         null
@@ -69756,7 +69597,16 @@
         1
       ]
     ],
-    "unlisted": [],
+    "unlisted": [
+      {
+        "cardId": "op-TCG649682",
+        "language": "ja",
+        "reason": "Versione giapponese Best Selection Vol. 4 da verificare su Cardmarket",
+        "candidateProductIds": [
+          832194
+        ]
+      }
+    ],
     "externalProducts": {
       "832195": {
         "idExpansion": 5510,
@@ -70918,7 +70768,8 @@
     },
     "scopedCardIds": [
       "op-complete-ja-OP05-036_p1",
-      "op-TCG584366"
+      "op-TCG584366",
+      "op-TCG710696"
     ],
     "bindings": [
       [
@@ -70931,6 +70782,12 @@
         "op-TCG584366",
         "en",
         794718,
+        1
+      ],
+      [
+        "op-TCG710696",
+        "en",
+        895114,
         1
       ]
     ],
@@ -71038,7 +70895,9 @@
       "en": 5303
     },
     "scopedCardIds": [
-      "op-OP06-101_p4"
+      "op-OP06-101_p4",
+      "op-complete-en-P-079_p1",
+      "op-complete-en-P-079_p2"
     ],
     "bindings": [
       [
@@ -71046,10 +70905,33 @@
         "en",
         842352,
         null
+      ],
+      [
+        "op-complete-en-P-079_p1",
+        "en",
+        878512,
+        2
+      ],
+      [
+        "op-complete-en-P-079_p2",
+        "en",
+        842347,
+        1
       ]
     ],
     "unlisted": [],
     "externalProducts": {
+      "842347": {
+        "idExpansion": 5262,
+        "cardIds": [
+          "op-complete-en-P-079_p2"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Special-Tournaments-Promos/Lim-P-079-V1",
+        "reason": "Edizione e numero di versione indicati dal curatore per questa stampa."
+      },
       "842352": {
         "idExpansion": 5303,
         "cardIds": [
@@ -71060,6 +70942,17 @@
         ],
         "source": "https://product-images.s3.cardmarket.com/1621/UP/842352/842352.jpg",
         "reason": "Scansione CM della stampa OP06-101 (CS 25-26 Event Pack · Parallel): confronto con illustrazione, codice e lingua locali."
+      },
+      "878512": {
+        "idExpansion": 5262,
+        "cardIds": [
+          "op-complete-en-P-079_p1"
+        ],
+        "languages": [
+          "en"
+        ],
+        "source": "https://www.cardmarket.com/en/OnePiece/Products/Singles/Special-Tournaments-Promos/Lim-P-079-V2",
+        "reason": "Edizione e numero di versione indicati dal curatore per questa stampa."
       }
     }
   },
@@ -71719,5 +71612,88 @@
         ]
       }
     ]
+  },
+  "ANNIV_1": {
+    "editions": {
+      "en": 5267
+    },
+    "scopedCardIds": [
+      "op-TCG557283",
+      "op-TCG557284",
+      "op-TCG557285",
+      "op-TCG557286",
+      "op-TCG557287",
+      "op-TCG557288",
+      "op-TCG557289",
+      "op-TCG557290",
+      "op-TCG557291",
+      "op-TCG557292"
+    ],
+    "bindings": [
+      [
+        "op-TCG557283",
+        "en",
+        778610,
+        null
+      ],
+      [
+        "op-TCG557284",
+        "en",
+        778619,
+        null
+      ],
+      [
+        "op-TCG557285",
+        "en",
+        778617,
+        null
+      ],
+      [
+        "op-TCG557286",
+        "en",
+        778601,
+        null
+      ],
+      [
+        "op-TCG557287",
+        "en",
+        778600,
+        null
+      ],
+      [
+        "op-TCG557288",
+        "en",
+        778616,
+        null
+      ],
+      [
+        "op-TCG557289",
+        "en",
+        778618,
+        null
+      ],
+      [
+        "op-TCG557290",
+        "en",
+        778607,
+        null
+      ],
+      [
+        "op-TCG557291",
+        "en",
+        778614,
+        null
+      ],
+      [
+        "op-TCG557292",
+        "en",
+        778602,
+        null
+      ]
+    ],
+    "unlisted": [],
+    "references": {
+      "en": "https://en.onepiece-cardgame.com/cardlist/?series=569801"
+    }
   }
 }

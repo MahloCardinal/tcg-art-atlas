@@ -1,11 +1,10 @@
+import {download,mergeUsdHistory} from './tcgplayer.mjs';
 import fs from 'node:fs';
 import {loadCatalog} from './catalog.mjs';
 const groups={BASE_SET:604,BASE_SET_2:605,JUNGLE:635,FOSSIL:630,TEAM_ROCKET:1373,gym1:1441,gym2:1440,neo1:1396,'neo2': 1434, 'neo3': 1389, 'neo4': 1444, 'lc': 1374, 'ecard1': 1375, 'cc_aquapolis': 1397, 'cc_skyridge': 1372, 'cc_ex-ruby-sapphire': 1393, 'cc_ex-sandstorm': 1392, 'cc_ex-dragon': 1376, 'cc_ex-team-magma-vs-team-aqua': 1377, 'cc_ex-hidden-legends': 1416, 'cc_ex-firered-leafgreen': 1419, 'cc_ex-team-rocket-returns': 1428, 'cc_ex-deoxys': 1404, 'cc_ex-emerald': 1410, 'cc_ex-unseen-forces': 1398, 'cc_ex-delta-species': 1429, 'cc_ex-legend-maker': 1378, 'cc_ex-holon-phantoms': 1379, 'cc_ex-crystal-guardians': 1395, 'cc_ex-dragon-frontiers': 1411, 'cc_ex-power-keepers': 1383};
 async function get(path,file){
  if(process.argv.includes('--cached'))return fs.readFileSync('temp/'+file,'utf8');
- const r=await fetch('https://tcgcsv.com/'+path,{signal:AbortSignal.timeout(30000)});
- if(!r.ok)throw Error(path+' '+r.status);
- return r.text();
+ return download(path);
 }
 const stamp=async()=> (await get('last-updated.txt','pkdate.txt')).trim().slice(0,10);
 const expand=process.argv.includes('--expand');
@@ -46,5 +45,5 @@ if(!process.argv.includes('--expand')){
 if(date<previous.date||Object.values(quotes).filter(q=>q[1]>0).length<Object.keys(quotes).length*.85)throw Error('Listino obsoleto o parziale');
 if(!Object.keys(quotes).length||date!==await stamp())throw Error('Listino incompleto o modificato');
 if(expand)fs.writeFileSync(file,JSON.stringify(bindings,null,2)+'\n');
-fs.writeFileSync('public/pokemon-usd.js','globalThis.PK_USD='+JSON.stringify({date,quotes})+';\n');
+fs.writeFileSync('public/pokemon-usd.js','globalThis.PK_USD='+JSON.stringify(mergeUsdHistory({date,quotes},previous))+';\n');
 console.log(date,Object.keys(quotes).length,Object.values(quotes).filter(q=>q[1]).length);

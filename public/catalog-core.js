@@ -18,14 +18,14 @@ function searchMatcher(value) {
   return text => (!prefix || text.includes(prefix)) && words.every(word => word.test(text));
 }
 
-const traitNames = { Grass: 'Erba', Fire: 'Fuoco', Water: 'Acqua', Lightning: 'Elettro', Psychic: 'Psico', Fighting: 'Lotta', Darkness: 'Buio', Metal: 'Acciaio', Dragon: 'Drago', Fairy: 'Folletto', Colorless: 'Incolore', Trainer: 'Addestramento', Stadium: 'Stadio', Energy: 'Energia', Extra: 'Extra', Unknown: 'Non indicato', Red: 'Rosso', Green: 'Verde', Blue: 'Blu', Purple: 'Viola', Black: 'Nero', Yellow: 'Giallo' };
-const categoryNames = { LEADER: 'Leader', CHARACTER: 'Personaggio', EVENT: 'Evento', STAGE: 'Stage', 'DON!!': 'DON!!' };
+const traitNames = { Grass: 'Erba', Fire: 'Fuoco', Water: 'Acqua', Lightning: 'Elettro', Psychic: 'Psico', Fighting: 'Lotta', Darkness: 'Buio', Metal: 'Acciaio', Dragon: 'Drago', Fairy: 'Folletto', Colorless: 'Incolore', Trainer: 'Allenatore', Stadium: 'Stadio', Energy: 'Energia', Extra: 'Extra', Unknown: 'Non indicato', Red: 'Rosso', Green: 'Verde', Blue: 'Blu', Purple: 'Viola', Black: 'Nero', Yellow: 'Giallo' };
+const categoryNames = { LEADER: 'Leader', CHARACTER: 'Character', EVENT: 'Event', STAGE: 'Stage', 'DON!!': 'DON!!' };
 const onepieceRarityNames = { C: 'Common', UC: 'Uncommon', R: 'Rare', SR: 'Super Rare', SEC: 'Secret Rare', 'SP CARD': 'Special Card', TR: 'Treasure Rare', L: 'Leader' };
 const rarityOrders = {
-  pokemon: ['Common', 'Uncommon', 'Rare', 'Holo Rare', 'Amazing Rare', 'Double Rare', 'Super Rare', 'Ultra Rare', 'Prism Rare', 'LEGEND', 'Shining Rare', 'Gold Star', 'Promo', 'Unknown'],
+  pokemon: ['Common','Uncommon','Rare','Holofoil Rare','Shiny Rare','Double Rare','Ultra Rare','Secret Rare','Ace Spec Rare','Illustration Rare','Special Illustration Rare','Mega Attack Rare','Hyper Rare','Mega Hyper Rare','Amazing Rare','Super Rare','Prism Rare','LEGEND','Shining Rare','Gold Star','Promo','Unknown'],
   onepiece: ['C', 'UC', 'R', 'SR', 'SEC', 'SP CARD', 'TR', 'L', 'Promo (P)'],
 };
-const pokemonRarityAliases = {'Common (C)':'Common','Uncommon (U)':'Uncommon','Rare (R)':'Rare','Double Rare (RR)':'Double Rare','Super Rare (SR)':'Super Rare','Ultra Rare (UR)':'Ultra Rare','Unknow':'Unknown'};
+const pokemonRarityAliases = {'Holo Rare':'Holofoil Rare','ACE SPEC Rare':'Ace Spec Rare','Common (C)':'Common','Uncommon (U)':'Uncommon','Rare (R)':'Rare','Double Rare (RR)':'Double Rare','Super Rare (SR)':'Super Rare','Ultra Rare (UR)':'Ultra Rare','Unknow':'Unknown'};
 const onepieceRarityAliases = {P:'Promo (P)',PR:'Promo (P)',SP:'SP CARD'};
 const canonicalRarity = (value, game) => {
   const name = (game === 'pokemon' ? pokemonRarityAliases[value] : onepieceRarityAliases[value]) || value;
@@ -39,7 +39,7 @@ function orderedTraits(values, game) {
   return [...new Set(values.filter(value => value && value !== 'DON!!'))].sort((a,b) => rank(a)-rank(b) || (traitNames[a] || a).localeCompare(traitNames[b] || b,'it'));
 }
 function hasCatalogFilters(filters) {
-  return !!(activeSearchQuery(filters.query) || ['sets','categories','rarities','traits','attributes','counters','blocks','costs'].some(key=>filters[key]?.length) || (filters.game === 'onepiece' && (hasPlayFilters(filters) || filters.art && filters.art !== 'all')));
+  return !!(activeSearchQuery(filters.query) || ['sets','categories','rarities','traits','attributes','counters','blocks','costs','powers'].some(key=>filters[key]?.length) || (filters.game === 'onepiece' && (hasPlayFilters(filters) || filters.art && filters.art !== 'all')));
 }
 function catalogSortOptions(game) {
   return [['recent','Uscita più recente'],['oldest','Uscita meno recente'],...(game !== 'pokemon' ? [['index','Numero crescente'],['index-desc','Numero decrescente']] : []),['name','Nome A–Z'],['name-desc','Nome Z–A'],['price-desc','Più costose'],['price','Meno costose']];
@@ -62,7 +62,7 @@ function filterDefaultLabel(key, game) {
   return {costs:'Ogni costo',attributes:'Ogni attributo',counters:'Ogni counter',blocks:'Ogni blocco',sets:'Ogni espansione',categories:'Ogni tipo',rarities:'Ogni rarità',traits:game === 'pokemon' ? 'Ogni tipo' : 'Ogni colore'}[key];
 }
 const defaultCatalogSort = () => 'recent';
-const defaultCatalogFilters = game => ({query:'',sets:[],categories:[],rarities:[],traits:[],attributes:[],counters:[],blocks:[],costs:[],powerMin:'',powerMax:'',art:'all',sort:defaultCatalogSort(game)});
+const defaultCatalogFilters = game => ({query:'',sets:[],categories:[],rarities:[],traits:[],attributes:[],counters:[],blocks:[],costs:[],powers:[],art:'all',sort:defaultCatalogSort(game)});
 const defaultExpansionFilters = game => ({expansionQuery:'',expansionLanguage:game === 'onepiece' ? 'all' : 'en',expansionCategory:game === 'onepiece' ? 'all' : 'expansion'});
 
 function rememberViewFilters(memory, state) {
@@ -90,7 +90,7 @@ function cardSearchText(card) {
   // Pokémon source codes often contain an internal expansion slug, not a printed code.
   const numbers = [card.printedNumber, ...[card.number, ...(card.numbers || [])].filter(value=>/^[a-z]*\d+(?:[a-z]|\/\d+)?$/i.test(value))].filter(Boolean);
   const codes = card.game === 'pokemon' ? [cardExportCode(card)] : [card.code, ...(card.codes || [])];
-  return normalize([card.name, ...codes, ...numbers, card.illustrator,card.seriesName,card.sourceLabel].join(' '));
+  return normalize([card.name, ...codes, ...numbers].join(' '));
 }
 function artistCardSearchText(card, names) {
   return normalize([card.name, ...(card.setIds || [card.setId]).map(id => names?.get(`${card.game}:${id}`) || ''),
@@ -100,35 +100,39 @@ function artistCardSearchText(card, names) {
 const effectCache = new WeakMap();
 function effectSearchText(card, language) {
   if (!language) return '';
-  const ref = globalThis.PK_INDEX?.[card.id], game = globalThis.ATLAS_GAME;
+  const baseId=card.id.split('@')[0];
+  const ref = globalThis.PK_INDEX?.[baseId], game = globalThis.ATLAS_GAME;
   const pokemon = card.game === 'pokemon';
-  const r = pokemon ? ref && globalThis.PK_RULES?.[ref[0]]?.[ref[1]] : game?.byCard?.[card.id] || game?.rules?.[card.code];
+  const r = pokemon ? ref && globalThis.PK_RULES?.[ref[0]]?.[ref[1]] : game?.byCard?.[baseId] || game?.rules?.[card.code];
+  const trainer=pokemon ? globalThis.ATLAS_TRAINERS : null;
+  const t=trainer?.records[trainer.index[baseId]];
+  if(t)return ' '+normalize(Object.values(t).join(' '));
   if (!r) return '';
   const cached = effectCache.get(r);
-  if (cached?.language === language) return cached.text;
+  if (cached) return cached;
   const terms = [];
   if (pokemon) {
-    const suffix = ({it:'It',fr:'Fr'})[language] || '';
+    terms.push(r.name,r.nameIt,r.nameFr);
     for (const move of [r.ancientTrait,...r.abilities||[],...r.attacks||[]]) {
-      if (move) terms.push(move.type,move['name'+suffix]||move.name,move['text'+suffix]||move.text);
+      if (move) terms.push(move.type,move.name,move.nameIt,move.nameFr,move.text,move.textIt,move.textFr);
     }
-    r.rules?.forEach((rule,i)=>terms.push(r['rules'+suffix]?.[i]||rule));
+    r.rules?.forEach((rule,i)=>terms.push(rule,r.rulesIt?.[i],r.rulesFr?.[i]));
   } else {
-    terms.push(r[language]?.[0]||r.text,r[language]?.[1]||r.trigger,language==='fr'&&r.subtypeFr||r.subtype);
+    terms.push(r.text,r.trigger,...(r.it||[]),...(r.fr||[]),r.subtypeFr,r.subtype);
   }
   const text = ' '+normalize(terms.filter(Boolean).join(' ').replace(/[{}\[\]]/g,''));
-  effectCache.set(r,{language,text});
+  effectCache.set(r,text);
   return text;
 }
 function searchableCardText(card, names, artistOnly = false, language) {
   const data = cardFilterData(card);
-  if (!names) return (artistOnly ? normalize(card.name) : data.text)+effectSearchText(card,language);
+  if (!artistOnly || !names) return data.text+effectSearchText(card,language);
   if (data.expansionNames !== names) {
     data.expansionNames = names;
     data.expansionText = artistCardSearchText(card,names);
-    data.fullText = data.text + ' ' + data.expansionText;
+
   }
-  return (artistOnly ? data.expansionText : data.fullText)+effectSearchText(card,language);
+  return data.expansionText+effectSearchText(card,language);
 }
 
 function orderedRarities(values, game) {
@@ -197,7 +201,7 @@ function orderedFilterCards(cards, filters) {
   return cache.get(key);
 }
 function hasPlayFilters(filters) {
-  return ['attributes','counters','blocks','costs'].some(k=>filters[k]?.length) ||
+  return ['attributes','counters','blocks','costs','powers'].some(k=>filters[k]?.length) ||
     ['powerMin','powerMax'].some(k=>filters[k]!=null && filters[k]!=='');
 }
 function matchesPlayFilters(card,f) {
@@ -208,6 +212,7 @@ function matchesPlayFilters(card,f) {
   if(f.blocks?.length&&!f.blocks.includes(String(block||'none')))return false;
   if(f.counters?.length&&!f.counters.includes(String(Number(r.counter)||'none')))return false;
   if(f.attributes?.length&&!String(r.attribute||'').split('/').some(x=>f.attributes.includes(x.trim())))return false;
+  if(f.powers?.length&&!f.powers.includes(String(r.power??'').replace(/\s/g,'')))return false;
   if(f.costs?.length&&(r.type==='LEADER'||!f.costs.includes(String(r.cost??''))))return false;
   for(const key of ['power']){
     const min=f[key+'Min']??'',max=f[key+'Max']??'';
@@ -232,7 +237,9 @@ function filterCards(cards, filters, favorites = []) {
     const data = cardFilterData(card);
     if (card.game === 'onepiece' && card.category === 'DON!!' && !includeDon) return false;
     if (artist && !data.artists.includes(artist) || !matchesAny(filters.categories,[card.category]) || !matchesAny(selectedSets,data.sets) || !matchesAny(selectedRarities,data.rarities) || !matchesAny(filters.traits,data.traits) || filters.onlyFavorites && !favoriteSet.has(card.id)) return false;
-    if (card.game !== 'pokemon' && filters.art && filters.art !== 'all' && card.isAlternative !== (filters.art === 'alternative') && !(filters.art === 'standard' && !standardCodes.has(cardArtworkKey(card)))) return false;
+    if(card.artVersion && filters.art && filters.art!=='all'){
+      if((card.artVersion===1)!==(filters.art==='standard'))return false;
+    } else if (card.game !== 'pokemon' && filters.art && filters.art !== 'all' && card.isAlternative !== (filters.art === 'alternative') && !(filters.art === 'standard' && !standardCodes.has(cardArtworkKey(card)))) return false;
     if (filterPlay&&!matchesPlayFilters(card,filters))return false;
     if (!matchesSearch) return true;
     return matchesSearch(searchableCardText(card,filters.expansionNames,filters.searchExpansions,filters.effectLanguage));
@@ -279,6 +286,16 @@ function groupCardResults(cards) {
   });
 }
 function visibleCardResults(cards, art = 'standard') {
+  if(cards.some(c=>c.artVersion)){
+    const representatives=new Map();
+    for(const c of cards){
+      const key=c.artVersion?cardArtworkKey(c)+'|'+c.artVersion:c.id;
+      const previous=representatives.get(key);
+      if(!previous||previous.imageLanguage!=='en'&&c.imageLanguage==='en')representatives.set(key,c);
+    }
+    const pokemon=new Set(visibleCardResults(cards.filter(c=>!c.artVersion),art));
+    return [...representatives.values()].filter(c=>c.artVersion||pokemon.has(c));
+  }
   if (art === 'standard') return groupCardResults(cards);
   const translations = new Map(), translationKeys = new Map();
   for (const card of cards) {
@@ -434,6 +451,7 @@ function catalogSetSelections(game, setId, sets, aliases = {}) {
   if (game === 'onepiece' && /^STARTER_DECKS_\d{4}$/.test(setId)) return sets.filter(set => set.game === game && /^ST\d+(?:_PRE)?$/.test(set.id) && set.releaseDate?.startsWith(setId.slice(-4))).map(set => `${game}:${set.id}`);
   if (game === 'onepiece' && setId === 'DOUBLE_PACKS' && !sets.some(set=>set.game===game && set.id===setId)) return sets.filter(set => set.game === game && /^DP\d+$/.test(set.id)).map(set => `${game}:${set.id}`);
   if (game==='onepiece' && sets.some(s=>s.game===game && s.subgroups && Object.hasOwn(s.subgroups,setId))) return [game+':'+setId];
+  if(sets.some(set=>set.game===game&&set.id===setId&&set.directorySet))return [game+':'+setId];
   const key = resolveAlias(`${game}:${setId}`, aliases);
   return sets.some(set => `${set.game}:${set.id}` === key) ? [key] : [];
 }
@@ -505,7 +523,7 @@ function groupExpansionSets(sets) {
 // Caricamento dei blocchi e comunicazione con il worker.
 
 function cardGamesForView(view, game) {
-  return ['home','expansions','favorites'].includes(view) ? [] : [game];
+  return ['illustrators','illustrator'].includes(view)?['pokemon','onepiece']:['home','competitive','expansions','favorites'].includes(view) ? [] : [game];
 }
 function createCatalogLoader(metadata, loadFile, transform = card => card) {
   const files = metadata.cardFiles || [], chunks = new Map(), requests = new Map();
@@ -536,7 +554,7 @@ function createCatalogLoader(metadata, loadFile, transform = card => card) {
 }
 function filterCardProjection(card) {
   const result = {};
-  for (const key of ['id','game','name','code','codes','number','numbers','printedNumber','illustrator','category','rarity','rarities','types','colors','isAlternative','artworkGroup','image','imageLanguage','releaseDate','productId','setId','setIds','printOrigin','seriesName','sourceLabel']) if (Object.hasOwn(card,key)) result[key]=card[key];
+  for (const key of ['id','game','name','code','codes','number','numbers','printedNumber','illustrator','category','rarity','rarities','types','colors','isAlternative','artworkGroup','image','imageLanguage','releaseDate','productId','setId','setIds','printOrigin','artVersion','seriesName','sourceLabel']) if (Object.hasOwn(card,key)) result[key]=card[key];
   if (card.imageVersions) result.imageVersions=card.imageVersions.map(({image,language})=>({image,language}));
   if (card.productVersions) result.productVersions=card.productVersions.map(({productId,setId,translationGroup,printGroup})=>({productId,setId,translationGroup,printGroup}));
   return result;

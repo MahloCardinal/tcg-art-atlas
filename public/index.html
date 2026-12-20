@@ -31,6 +31,7 @@
   <script defer src="./review-notes.js"></script>
   <script defer src="./card-extras.js"></script>
   <script defer src="./library.js"></script>
+  <script defer src="./onepiece-versions.js"></script>
   <script defer src="./catalog-core.js"></script>
   <script defer src="./lists.js"></script>
   <script defer src="./prices.js"></script>
@@ -45,10 +46,11 @@
   <a class="skip-link" href="#home-page">Vai al contenuto</a>
   <header class="app-header directory-header"><div class="app-header-inner">
     <h1><a id="home-link" href="#home" aria-label="TCG Art Atlas — Homepage"><img class="site-logo" src="./logos/tcg_art_atlas_logo.webp?v=1abe6b89" alt="TCG Art Atlas" width="92" height="52" /><img class="mobile-brand-symbol" src="./favicon.svg?v=navy3" alt="" width="26" height="26"/></a><span class="mobile-wordmark" aria-hidden="true">TCG ART ATLAS</span></h1>
-    <details class="game-picker" id="game-picker"><summary aria-label="Scegli gioco"><span class="game-logo"><img id="current-game-logo" alt="" width="112" height="40"/></span><span class="picker-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m7 9 5 5 5-5"/></svg></span><span class="dock-label">Gioco</span></summary><div class="game-options" role="group" aria-label="Gioco"><button data-game="pokemon" aria-pressed="false"><img src="./logos/pokemon/pokemon_logo.webp" alt="Pokémon Trading Card Game" width="112" height="40"/></button><button data-game="onepiece" aria-pressed="false"><img src="./logos/onepiece/onepiece_logo.webp" alt="One Piece Card Game" width="112" height="40"/></button></div></details>
+    <div id="game-picker"><span>Gioco</span><div class="account-games" role="group" aria-label="Gioco"><button data-game="pokemon" aria-pressed="false"><img src="./logos/pokemon/pokemon_logo.webp" alt="Pokémon Trading Card Game" width="112" height="40"/></button><button data-game="onepiece" aria-pressed="false"><img src="./logos/onepiece/onepiece_logo.webp" alt="One Piece Card Game" width="112" height="40"/></button></div></div>
     <nav class="view-tabs" aria-label="Sezioni">
         <button data-view="catalog" class="active" aria-current="page"><span data-icon="cards"></span><span class="tab-label"><span>Catalogo</span><span class="tab-label-reserve" aria-hidden="true">Catalogo</span></span></button>
         <button data-view="expansions"><span data-icon="layers"></span><span class="tab-label"><span>Espansioni</span><span class="tab-label-reserve" aria-hidden="true">Espansioni</span></span></button>
+        <button data-view="competitive"><span data-icon="trophy"></span><span>Competitivo</span></button>
         <button data-view="illustrators"><span data-icon="artists"></span><span class="tab-label"><span>Illustratori</span><span class="tab-label-reserve" aria-hidden="true">Illustratori</span></span></button>
         <button data-view="favorites"><span data-icon="heart"></span><span class="tab-label"><span>Preferiti</span><span class="tab-label-reserve" aria-hidden="true">Preferiti</span></span></button><button data-view="collection"><span data-icon="collection"></span><span class="tab-label"><span>Collezione</span><span class="tab-label-reserve" aria-hidden="true">Collezione</span></span></button>
       </nav>
@@ -59,7 +61,7 @@
     <button id="mobile-cards" type="button"><span data-icon="cards"></span><span>Carte</span></button>
     <button id="mobile-lists" type="button"><span data-icon="collection"></span><span>Liste</span></button>
     <button class="dock-scan" type="button" data-open-scan aria-haspopup="dialog"><span class="dock-scan-icon" data-icon="scan"></span><span>Scan</span></button>
-    <div id="mobile-game-slot"></div>
+    <button type="button" data-view="competitive"><span data-icon="trophy"></span><span>Competitivo</span></button>
     <details id="site-menu" class="site-menu"><summary class="menu-toggle" aria-label="Impostazioni account"><span data-icon="account"></span><span>Account</span></summary><div class="site-menu-panel"><div class="account-menu-content">
       <div id="account-mobile-controls"><div id="account-language-row"><span>Lingua</span></div></div>
       <div id="mobile-account-links" class="account-settings-links">
@@ -71,6 +73,7 @@
   </nav>
   <nav id="mobile-card-tabs" class="mobile-subnav" aria-label="Carte" hidden><button type="button" data-view="catalog">Catalogo</button><button type="button" data-view="expansions">Espansioni</button><button type="button" data-view="illustrators">Illustratori</button></nav>
   <nav id="mobile-list-tabs" class="mobile-subnav" aria-label="Liste" hidden><button type="button" data-view="favorites">Preferiti</button><button type="button" data-view="collection">Collezione</button></nav>
+  <main id="competitive-page" hidden aria-label="Competitivo"></main>
   <main id="home-page" class="home-page" tabindex="-1" aria-labelledby="home-title">
     <div class="home-content">
       <h2 id="home-title">Esplora i disegni dei tuoi artisti preferiti</h2>
@@ -90,18 +93,23 @@
     <section id="filters" hidden class="filters" aria-label="Filtri catalogo"><div class="mobile-filter-heading"><strong>Filtri</strong><button id="mobile-filter-close" class="icon-button" aria-label="Chiudi filtri"><span data-icon="close"></span></button></div>
       <div class="filter-bar">
         <details id="set-filter" class="multi-filter"><summary><span class="filter-label sr-only">Espansione</span><span class="filter-value">Ogni espansione</span></summary><div class="filter-options" role="group" aria-label="Espansioni"></div></details>
-        <details id="rarity-filter" class="multi-filter"><summary><span class="filter-label sr-only">Rarità</span><span class="filter-value">Ogni rarità</span></summary><div class="filter-options" role="group" aria-label="Rarità"></div></details>
-        <details id="category-filter" class="multi-filter" hidden><summary><span class="filter-label sr-only">Tipo</span><span class="filter-value">Ogni tipo</span></summary><div class="filter-options" role="group" aria-label="Tipi One Piece"></div></details>
-        <details id="type-filter" class="multi-filter"><summary><span class="filter-label sr-only" id="type-filter-label">Tipo</span><span class="filter-value">Ogni tipo</span></summary><div class="filter-options" role="group" aria-label="Tipi"></div></details>
+
+
+
         <label class="select-filter" for="art-filter"><span class="sr-only">Artwork</span><select id="art-filter"><option value="all" selected>Ogni artwork</option><option value="standard">Artwork standard</option><option value="alternative">Artwork alternative</option></select></label>
         <button id="reset-filters" disabled class="secondary-button filter-reset" aria-label="Azzera filtri" title="Azzera filtri"><span data-icon="reset"></span><span>Azzera filtri</span></button>
       </div>
+      <div class="base-filters">
+        <div class="facet" id="rarity-filter"><span class="facet-title">Rarità</span><div class="facet-buttons" role="group" aria-label="Rarità"></div></div>
+        <div class="facet" id="category-filter" hidden><span class="facet-title">Tipo</span><div class="facet-buttons" role="group" aria-label="Tipi One Piece"></div></div>
+        <div class="facet" id="type-filter"><span class="facet-title" id="type-filter-label">Tipo</span><div class="facet-buttons" role="group" aria-label="Tipi"></div></div>
+      </div>
       <div id="game-filters" hidden>
-        <details id="costs-filter" class="multi-filter"><summary><span class="filter-label sr-only">Costo</span><span class="filter-value"></span></summary><div class="filter-options" role="group" aria-label="Costo"></div></details>
-        <div class="game-range" role="group" aria-label="Potenza"><span>Potenza</span><input type="number" min="0" step="1000" inputmode="numeric" data-range="powerMin" aria-label="Potenza min" placeholder="Min"><input type="number" min="0" step="1000" inputmode="numeric" data-range="powerMax" aria-label="Potenza max" placeholder="Max"></div>
-        <details id="attributes-filter" class="multi-filter"><summary><span class="filter-label sr-only">Attributo</span><span class="filter-value"></span></summary><div class="filter-options" role="group" aria-label="Attributo"></div></details>
-        <details id="counters-filter" class="multi-filter"><summary><span class="filter-label sr-only">Counter</span><span class="filter-value"></span></summary><div class="filter-options" role="group" aria-label="Counter"></div></details>
-        <details id="blocks-filter" class="multi-filter"><summary><span class="filter-label sr-only">Blocco</span><span class="filter-value"></span></summary><div class="filter-options" role="group" aria-label="Blocco"></div></details>
+        <div class="facet" id="costs-filter"><span class="facet-title">Costo</span><div class="facet-buttons" role="group" aria-label="Costo"></div></div>
+        <div class="facet" id="powers-filter"><span class="facet-title">Potenza</span><div class="facet-buttons" role="group" aria-label="Potenza"></div></div>
+        <div class="facet" id="attributes-filter"><span class="facet-title">Attributo</span><div class="facet-buttons" role="group" aria-label="Attributo"></div></div>
+        <div class="facet" id="counters-filter"><span class="facet-title">Counter</span><div class="facet-buttons" role="group" aria-label="Counter"></div></div>
+        <div class="facet" id="blocks-filter"><span class="facet-title">Blocco</span><div class="facet-buttons" role="group" aria-label="Blocco"></div></div>
       </div>
     </section>
     <main class="catalog">
@@ -128,21 +136,21 @@
           <button type="button" class="primary-button" data-new-list><span data-icon="plus"></span>Nuova lista</button>
         </div>
         <div class="favorites-settings"><div class="favorite-preference"><label class="auto-save-label"><input id="auto-save-list" type="checkbox"/><span>Inserisci automaticamente in:</span></label><select id="default-favorite-list" aria-label="Lista per il salvataggio automatico"></select></div></div>
-        <section id="owned-summary" hidden><div id="owned-currency"><button type="button" aria-pressed="true" data-unit="EUR">€ EUR</button><button type="button" aria-pressed="false" data-unit="USD">$ USD</button></div><dl class="owned-totals" aria-live="polite">
+        <section id="owned-summary" hidden><div id="owned-currency"><button type="button" aria-pressed="true" data-unit="EUR">€</button><button type="button" aria-pressed="false" data-unit="USD">$</button></div><dl class="owned-totals" aria-live="polite">
           <div><dt>Spesa</dt><dd id="owned-spent">…</dd></div>
           <div><dt>Valore stimato</dt><dd id="owned-value">…</dd><dd id="owned-missing" class="owned-valuation-note" hidden></dd></div>
         </dl><div class="illustrator-directory-controls">
-          <div class="search-filter"><label class="sr-only" for="owned-search">Cerca nella collezione</label><span class="search-input"><span data-icon="search"></span><input id="owned-search" type="search" placeholder="Nome, effetti, illustratore, ..." autocomplete="off"/></span></div>
+          <div class="search-filter"><label class="sr-only" for="owned-search">Cerca nella collezione</label><span class="search-input"><span data-icon="search"></span><input id="owned-search" type="search" placeholder="Nome, codice o effetto" autocomplete="off"/></span></div>
         </div></section>
       </section>
-      <header id="illustrator-heading" class="illustrator-heading" hidden><h2 id="illustrator-title"></h2><div class="illustrator-directory-controls"><div class="search-filter illustrator-search"><label class="sr-only" for="artist-card-search">Cerca carte per nome o espansione</label><span class="search-input"><span data-icon="search"></span><input id="artist-card-search" type="search" placeholder="Nome, effetti, illustratore, ..." autocomplete="off"/></span></div></div></header>
+      <header id="illustrator-heading" class="illustrator-heading" hidden><h2 id="illustrator-title"></h2><div class="illustrator-directory-controls"><div class="search-filter illustrator-search"><label class="sr-only" for="artist-card-search">Cerca carte per nome o espansione</label><span class="search-input"><span data-icon="search"></span><input id="artist-card-search" type="search" placeholder="Nome, codice o effetto" autocomplete="off"/></span></div></div></header>
       <div class="catalog-toolbar" tabindex="-1">
         <div class="catalog-search-controls"><div class="catalog-search-row">
-        <div id="catalog-search" class="search-filter catalog-search"><label class="sr-only" for="search">Nome, codice o artista</label><span class="search-input"><span data-icon="search"></span><input id="search" type="search" placeholder="Nome, effetti, illustratore, ..." autocomplete="off" /></span></div>
+        <div id="catalog-search" class="search-filter catalog-search"><label class="sr-only" for="search">Nome, codice o effetto</label><span class="search-input"><span data-icon="search"></span><input id="search" type="search" placeholder="Nome, codice o effetto" autocomplete="off" /></span></div>
         <button id="mobile-filter-toggle" class="mobile-filter-toggle" hidden aria-label="Altri filtri" aria-expanded="false" aria-controls="filters"><span data-icon="filter"></span><span class="mobile-filter-label">Altri filtri</span></button>
         </div>
         <div class="catalog-tools"><div class="display-controls"><select id="card-size" aria-label="Dimensioni anteprime"><option value="small">Immagini piccole</option><option value="medium" selected>Immagini medie</option><option value="large">Immagini grandi</option></select><select id="sort" aria-label="Ordina per"><option value="recent">Uscita più recente</option><option value="oldest">Uscita meno recente</option><option value="name">Nome A–Z</option><option value="name-desc">Nome Z–A</option></select></div></div>
-        </div><div id="filter-chips" class="filter-chips" aria-label="Filtri attivi" hidden></div>
+        </div>
       </div>
       <div id="gallery" class="gallery" tabindex="-1" aria-label="Carte"></div>
       <div id="empty-state" class="empty-state" hidden></div>

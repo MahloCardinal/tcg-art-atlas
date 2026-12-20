@@ -28,9 +28,9 @@
   const tr=(it,en,fr)=>({it,en,fr}[lang()]||en);
   const el=(tag,text,cls)=>{const n=document.createElement(tag);if(cls)n.className=cls;if(text!=null)n.textContent=text;return n};
   const terms={
-    LEADER:['Leader','Leader','Leader'],CHARACTER:['Personaggio','Character','Personnage'],STAGE:['Luogo','Stage','Lieu'],EVENT:['Evento','Event','Événement'],
+    LEADER:['Leader','Leader','Leader'],CHARACTER:['Character','Character','Personnage'],STAGE:['Stage','Stage','Lieu'],EVENT:['Event','Event','Événement'],
     Red:['Rosso','Red','Rouge'],Blue:['Blu','Blue','Bleu'],Purple:['Viola','Purple','Violet'],Green:['Verde','Green','Vert'],Yellow:['Giallo','Yellow','Jaune'],Black:['Nero','Black','Noir'],
-    Slash:['Taglio','Slash','Tranchant'],Strike:['Colpo','Strike','Frappe'],Ranged:['Distanza','Ranged','Distance'],Wisdom:['Saggezza','Wisdom','Sagesse'],Special:['Speciale','Special','Spécial']
+    Slash:['Slash','Slash','Tranchant'],Strike:['Strike','Strike','Frappe'],Ranged:['Ranged','Ranged','Distance'],Wisdom:['Wisdom','Wisdom','Sagesse'],Special:['Special','Special','Spécial']
   };
   const term=x=>terms[x]?tr(...terms[x]):x;
   function gameplay(slot,c){
@@ -78,6 +78,7 @@
     const block=game.prints[c.id]||r.block;
     const blockValue=fact(tr('Blocco','Block','Bloc'),block);
     if(block&&block!=='-')blockValue.replaceChildren(el('span',block,'block-mark'));
+    grid.insertBefore(grid.lastElementChild,grid.querySelector('.subtypes'));
     details.append(grid);
     const localized=r[lang()];
     for(const [i,text] of [r.text,r.trigger].entries()){
@@ -92,7 +93,7 @@
         const kind=/^DON!!\s*[x×]\s*\d+$/i.test(key)?'don':
           /^(Trigger|Innesco|Déclenchement)$/i.test(key)?'trigger':
           /^(Once per turn|Una volta per turno|Une fois par tour)$/i.test(key)?'once':
-          /^(Opponent.s turn|Durante il turno avversario|Tour adverse)$/i.test(key)?'turn':
+          /^(Opponent.s turn|Durante il turno avversario|Tour adverse)$/i.test(key)?'timing':
           /^(Blocker|Bloccante|Bloqueur|Rush(?:: Character)?|Rapidità(?:: Personaggio)?|Initiative(?:\s*:\s*Personnage)?|Exil|Imblocable|Inarrestabile|Banish|Esilio|Bannissement|Double Attack|Doppio attacco|Double attaque|Unblockable|Imbloccabile)$/i.test(key)?'ability':
           /^(Counter|Contromossa|Contre)$/i.test(key)?'counter':
           /^(Your turn|Durante il tuo turno|Tuo turno|Votre tour|On Play|All.ingresso|Jouée|On K\.O\.|Al K\.O\.|En cas de KO|Activate\s*:\s*Main|Attiva\s*:\s*Principale|Activation\s*:\s*Principale|When Attacking|Quando attacca|En attaquant|On Block|Quando blocca|En bloquant|Main|Principale|End of Your Turn|Fine del tuo turno|Fin de votre tour|On Your Opponent.s Attack|Quando l.avversario attacca|Attaque adverse|Lors de l.attaque adverse)$/i.test(key)?'timing':'';
@@ -103,7 +104,20 @@
     slot.append(details);
   }
   async function pokemon(slot,c){
-    const ref=globalThis.PK_INDEX?.[c.id];
+    const id=c.id.split('@')[0];
+    if(c.category==='Trainer'){
+      await load('pokemon-trainers').catch(()=>{});
+      const data=globalThis.ATLAS_TRAINERS,t=data?.records[data.index[id]];
+      if(t){
+        const panel=el('section',null,'play-details pk-play');
+        panel.append(el('strong',tr(t.nameIt||c.name,c.name,t.nameFr||c.name)));
+        const description=tr(t.textIt||t.text,t.text,t.textFr||t.text);
+        if(description)panel.append(el('p',description));
+        slot.append(panel);
+        return;
+      }
+    }
+    const ref=globalThis.PK_INDEX?.[id];
     if(ref&&!globalThis.PK_RULES?.[ref[0]])await load('pokemon-game-'+ref[0]).catch(()=>{});
 
     const r=ref&&globalThis.PK_RULES?.[ref[0]]?.[ref[1]];
@@ -151,7 +165,7 @@
     for(const a of [r.ancientTrait,...r.abilities||[],...r.attacks||[]].filter(Boolean)){
       const line=el('div',null,'pk-move');
       const title=el('strong');
-      const badge=a===r.ancientTrait?tr('Tratto antico','Ancient Trait','Trait Antique'):a.type==='Ability'?tr('Abilità','Ability','Talent'):a.type;
+      const badge=a===r.ancientTrait?tr('Tratto antico','Ancient Trait','Trait Antique'):({'Ability':tr('Abilità','Ability','Talent'),'Pokémon Power':tr('Potere Pokémon','Pokémon Power','Pouvoir Pokémon'),'Poké-Body':tr('Poké-Body','Poké-Body','Poké-Body'),'Poké-Power':tr('Poké-Power','Poké-Power','Poké-Power')})[a.type]||a.type;
       if(badge)title.append(el('span',badge,'ability-key'));
       title.append(...(a.cost||[]).map(energy),a['name'+suffix]||a.name);line.append(title);
       if(a.damage){line.classList.add('has-damage');line.append(el('b',a.damage,'attack-damage'))}
@@ -225,7 +239,7 @@
     {
       const panel=slot.parentElement.querySelector('.usd-value');
       if(panel){
-        const value=el(price?'a':'span',price?.[1]>0?'$'+price[1].toFixed(2):'—','price-reference');
+        const value=el(price?'a':'span',price?.[1]>0?'$ '+price[1].toFixed(2):'—','price-reference');
         if(price){
           value.href='https://www.tcgplayer.com/product/'+price[0];value.target='_blank';value.rel='noopener noreferrer';
           value.append(' ↗');

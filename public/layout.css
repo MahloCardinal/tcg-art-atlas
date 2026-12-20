@@ -109,7 +109,6 @@ html[data-view=home] .home-page::before { content: ''; position: absolute; inset
 .catalog-search-row:has(>#catalog-search[hidden]) { display: none; }
 .catalog-search-row>#catalog-search { flex: 1 1 0; min-width: 0; width: 100%; max-width: 100%; }
 #game-picker:not([data-ready]) { visibility:hidden; }
-.catalog-toolbar>.filter-chips { margin: 0; align-content: start; }
 .catalog-search-controls>.catalog-tools { width: auto; margin-left: 0; justify-content: flex-start; }
 .catalog:has(#cards-page:not([hidden])) { padding-bottom: 76px; }
 .app-header-inner>.view-tabs { padding-left: 20px; border-left: 1px solid #d59aa940; }
@@ -192,8 +191,6 @@ body:not(.legal-page) { min-height: 100svh; display: flex; flex-direction: colum
  #filters{display:grid;grid-template-columns:minmax(210px,280px) minmax(0,1fr);gap:12px;padding:14px;background:#232631;border:1px solid #d59aa945;border-radius:10px}
  #filters[hidden]{display:none}
  #filters .filter-bar{grid-column:1/-1}
- #filters .filter-chips{min-width:0;height:var(--control-height);margin:0;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:thin}
- #filters .filter-chip{flex:none}
  #filters .multi-filter .filter-value,#filters .choice-trigger{background:#252833;border-color:color-mix(in srgb,var(--filter-color,var(--accent)) 62%,transparent)}
  #filters .multi-filter summary::after,#filters .choice-trigger::after{border-color:var(--filter-color,var(--accent))}
  [data-select=art-filter]{--filter-color:#c6a4f4}
@@ -247,8 +244,6 @@ body:not(.legal-page) { min-height: 100svh; display: flex; flex-direction: colum
 .card-tile:has(.purchase-price) .card-caption { padding:6px 2px 3px; }
 .card-tile:has(.purchase-price) .card-actions { top:5px; right:5px; }
 @media(min-width:701px){
-#filters .filter-chips{overflow-x:auto;overflow-y:hidden;scrollbar-width:thin}
-#filters .filter-chip{padding:1px 6px;font-size:11px;white-space:nowrap;line-height:16px;max-width:none}
 .catalog-search-controls:has(.display-controls){grid-column:1/-1}
 html[data-app-loading=true]{overflow:auto}
 html[data-app-loading=true] body>:is(header.app-header,footer.site-footer,div.layout){visibility:visible}
@@ -268,7 +263,7 @@ html[data-app-loading=true] .app-loading::after,#route-loading::after{order:-1}
 }
 
 @media (min-width:701px) { .site-footer { background:#292d3b00; backdrop-filter:none; -webkit-backdrop-filter:none; } }
-#storage-notice:not([hidden]) { position:fixed; z-index:1000; inset:auto 0 64px; display:flex; align-items:center; gap:8px; margin:0 auto; width:min(94%,510px); background:#171922f5; color:#eee; border:1px solid #ffffff30; border-radius:8px; padding:5px 6px 5px 14px; font-size:12px; line-height:1.4; }
+#storage-notice:not([hidden]) { position:fixed; z-index:1000; inset:auto 0 14px; display:flex; align-items:center; gap:8px; margin:0 auto; width:min(94%,510px); background:#171922f5; color:#eee; border:1px solid #ffffff30; border-radius:8px; padding:5px 6px 5px 14px; font-size:12px; line-height:1.4; }
 #storage-notice img { flex:none; object-fit:contain; }
 #storage-notice button { display:grid; place-items:center; flex:none; width:36px; height:36px; padding:0; background:transparent; color:inherit; border:0; cursor:pointer; }
 #storage-notice button span { display:flex; }
@@ -372,9 +367,9 @@ html[data-app-loading=true] .app-loading::after,#route-loading::after{order:-1}
   #card-dialog .detail-image-frame { width:min(100%,330px,calc(38svh * 5 / 7)); }
   :is(#owned-amount,[data-purchase-price]) { font-size:16px; }
   .mobile-dock #game-picker, .mobile-dock #site-menu { height:100%; width:100%; margin:0; }
-  .mobile-dock :is(#game-picker>summary,#site-menu>summary,#mobile-cards,#mobile-lists,.dock-scan) { position:relative; display:flex; flex-direction:column; justify-content:center; align-items:center; gap:4px; background:transparent; color:var(--muted); border:0; margin:0; padding:0; width:100%; height:100%; font-size:11px; font-weight:650; }
+  .mobile-dock :is(#game-picker>summary,#site-menu>summary,#mobile-cards,#mobile-lists,[data-view=competitive],.dock-scan) { position:relative; display:flex; flex-direction:column; justify-content:center; align-items:center; gap:4px; background:transparent; color:var(--muted); border:0; margin:0; padding:0; width:100%; height:100%; font-size:11px; font-weight:650; }
   .mobile-dock [aria-current=page], .mobile-dock details[open]>summary { color:var(--accent); }
-  .mobile-dock :is(#mobile-cards,#mobile-lists)[aria-current=page] { width:calc(100% - 6px); height:calc(100% - 12px); margin:6px 3px; border-radius:9px; color:var(--dock-surface); background:var(--accent); }
+  .mobile-dock :is(#mobile-cards,#mobile-lists,[data-view=competitive])[aria-current=page] { width:calc(100% - 6px); height:calc(100% - 12px); margin:6px 3px; border-radius:9px; color:var(--dock-surface); background:var(--accent); }
   .mobile-dock :is(button,summary):focus-visible { outline:2px solid var(--accent); outline-offset:-3px; border-radius:7px; }
   .mobile-dock svg { width:21px; height:21px; }
   .mobile-dock .dock-label { display:block; }
@@ -433,8 +428,6 @@ html[data-app-loading=true] .app-loading::after,#route-loading::after{order:-1}
   .catalog-search-row>#mobile-filter-toggle svg { width:16px; height:16px; }
   .catalog-search-row>#reset-filters { flex:none; width:var(--search-row-height); height:var(--search-row-height); align-self:center; padding:0; }
   .catalog-search-row>#reset-filters>span:last-child { display:none; }
-  .filter-chips { max-width:100%; flex-wrap:nowrap; overflow-x:auto; scrollbar-width:thin; }
-  .filter-chip { flex:none; }
   #filters { inset:auto 0 0; width:100%; max-height:72dvh; padding:14px 16px max(16px,env(safe-area-inset-bottom,0px)); border:1px solid var(--menu-outline); border-radius:19px 19px 0 0; transform:none; opacity:0; transition:opacity .15s,visibility .15s; background:var(--surface); }
   #filters.mobile-drawer-open { opacity:1; transform:none; }
   #filters .mobile-filter-heading { position:relative; z-index:46; }
@@ -760,7 +753,6 @@ html[data-app-loading=true] .app-loading::after,#route-loading::after{order:-1}
 #card-dialog .pk-edition dd {overflow-wrap:anywhere}
 
 /* Keep the print selector and the gameplay strip stable during navigation. */
-#filters .filter-chip,.filter-chips .filter-chip {border-radius:0}
 #card-dialog .detail-info-content::after {content:"";display:block;height:var(--print-tail,0px);pointer-events:none}
 #card-dialog .detail-info-content {overflow-anchor:none;scroll-behavior:auto}
 #card-dialog .detail-heading .language-switch,#card-dialog .chart-currency,#card-dialog .pk-languages {
@@ -875,25 +867,19 @@ html[data-app-loading=true] .app-loading::after,#route-loading::after{order:-1}
   .catalog-search-row>#mobile-filter-toggle .mobile-filter-label {display:none}
 }
 
-#attributes-filter,.filter-chip[data-remove-filter=attributes] {--filter-color:#7ac8c7}
-#counters-filter,.filter-chip[data-remove-filter=counters] {--filter-color:#ec848a}
-#blocks-filter,.filter-chip[data-remove-filter=blocks] {--filter-color:#d8b576}
+#attributes-filter {--filter-color:#7ac8c7}
+#counters-filter {--filter-color:#ec848a}
+#blocks-filter {--filter-color:#d8b576}
 #game-filters:not([hidden]) {display:grid;grid-column:1/-1;grid-template-columns:repeat(2,minmax(0,1.35fr)) repeat(3,minmax(0,1fr));gap:10px;align-items:center}
-.game-range {display:flex;align-items:center;gap:4px;min-width:0;font-size:12px;color:var(--muted)}
-.game-range span {padding-right:3px}
-#game-filters .game-range input {flex:1 1 0;min-width:0;width:100%;padding-inline:6px;appearance:textfield;text-align:center;font-variant-numeric:tabular-nums}
-.game-range input::-webkit-inner-spin-button,.game-range input::-webkit-outer-spin-button {appearance:none;margin:0}
 #favorite-form button[type=submit]:disabled,#owned-save:disabled {opacity:.45;cursor:default;filter:saturate(.6)}
 @media(max-width:700px){
   #game-filters:not([hidden]) {grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 8px;margin-top:10px}
-  #game-filters :is(.game-range,#blocks-filter) {grid-column:1/-1}
-  #game-filters .game-range span {flex:0 0 27%}
   #card-dialog[data-card-game=pokemon] .pk-edition .print-types-row {flex:1 1 0;max-width:none;min-width:0}
   #card-dialog[data-card-game=onepiece] .play-details dl {grid-template-columns:repeat(6,minmax(0,1fr))}
   #card-dialog[data-card-game=onepiece] .play-details dl>div {grid-column:span 3}
   #card-dialog[data-card-game=onepiece] .play-details dl>div:is(:nth-child(3),:nth-child(4),:nth-child(6)) {grid-column:span 2;grid-row:2}
   #card-dialog[data-card-game=onepiece] .play-details dl>div:nth-child(5) {grid-area:3/1/4/4}
-  #card-dialog[data-card-game=onepiece] .play-details dl>div:nth-child(8) {grid-area:3/4/4/7}
+  #card-dialog[data-card-game=onepiece] .play-details dl>div:nth-child(7) {grid-area:3/4/4/7}
   #card-dialog[data-card-game=onepiece] .play-details dl>.subtypes {grid-area:4/1/5/-1}
   #card-dialog[data-card-game=onepiece] .play-details dl dt {font-size:10px;overflow-wrap:anywhere}
   #card-dialog[data-card-game=onepiece] .play-details dl dd {overflow:visible;max-height:none}
@@ -916,37 +902,7 @@ html[data-app-loading=true] .app-loading::after,#route-loading::after{order:-1}
   #card-dialog[data-card-game=onepiece] .stacked-types .play-symbol {gap:3px;white-space:nowrap}
   #card-dialog[data-card-game=onepiece] .stacked-types i {width:11px;height:11px}
 }
-#filters :is(#costs-filter,#blocks-filter)[open]>.filter-options {
-  display:grid;
-  grid-template-columns:repeat(4,minmax(0,1fr));
-  scrollbar-gutter:auto;
-  gap:6px 4px;
-  padding:8px;
-}
-#filters :is(#costs-filter,#blocks-filter) .check-option {
-  grid-column:1/-1;
-  margin:0;
-  justify-content:center;
-}
-#filters :is(#costs-filter,#blocks-filter) .check-option:has(input:not([value=all],[value=none])) {
-  grid-column:auto;
-  justify-self:center;
-  width:min(100%,36px);
-  aspect-ratio:1;
-  padding:0;
-  border-radius:50%;
-  border:1px solid white;
-  background:#161922;
-  color:white;
-  box-shadow:none;
-  font-weight:700;
-  font-variant-numeric:tabular-nums;
-}
-#filters :is(#costs-filter,#blocks-filter) .check-option:has(input:not([value=all],[value=none]):checked) {
-  background:white;
-  color:#161922;
-}
-#filters :is(#costs-filter,#blocks-filter) .check-option:has(input:focus-visible) {outline-offset:1px}
+
 
 #card-dialog[data-card-game=onepiece] .detail-facts:has(.card-identity-row) {
  grid-template-columns:auto auto auto minmax(0,1.4fr) minmax(0,1fr)
@@ -956,3 +912,76 @@ html[data-app-loading=true] .app-loading::after,#route-loading::after{order:-1}
  #card-dialog[data-card-game=onepiece] .detail-facts:has(.card-identity-row) {grid-template-columns:repeat(3,minmax(0,1fr))}
  #card-dialog[data-card-game=onepiece] .detail-facts>div:nth-last-child(3) {grid-column:span 2}
 }
+
+/* Navigation and account */
+#competitive-page { flex:1; min-height:65svh }
+#game-picker {display:flex;align-items:center;justify-content:space-between;width:auto;height:auto;margin:8px 0 12px;padding:0 6px;font-size:13px}
+.account-games {display:flex;gap:4px}
+.account-games button {display:grid;place-items:center;min-height:36px;width:68px;padding:4px;border:0;border-radius:7px;background:transparent;opacity:.67}
+.account-games button:is(:hover,[aria-pressed=true]) {background:var(--accent-soft);opacity:1}
+.account-games img {width:58px;height:26px;object-fit:contain}
+.account-games [data-game=onepiece] img {filter:brightness(0) invert(1)}
+#mobile-account-links :is(#google-logout,#delete-account) {width:100%;margin:0;padding:8px;justify-content:flex-start;background:transparent;border:0;text-align:left;border-radius:7px;font:inherit;font-size:13px}
+#mobile-account-links #delete-account {color:#ff818a}
+#mobile-account-links :is(#google-logout,#delete-account):hover {background:#ffffff0d}
+.app-header .view-tabs button:hover,.app-header .site-menu>summary:hover,.app-header #home-link:hover {background:var(--accent-soft);border-radius:8px}
+#card-dialog :is(.language-switch,.pk-languages,.mobile-print) button[aria-pressed=true] {color:white}
+#card-dialog .detail-facts>div:has(.origin-picker) dd {max-height:none;overflow:visible}
+#card-dialog .origin-picker[open] {position:relative;z-index:10}
+#card-dialog .origin-picker summary {padding-right:24px;cursor:pointer}
+#card-dialog .origin-picker>div {width:100%;min-width:0;max-height:180px;overflow:auto}
+#card-dialog .origin-picker button {white-space:normal;overflow-wrap:anywhere}
+#card-dialog .print-source {display:block;color:var(--muted);font-size:12px;line-height:1.35;margin-top:3px}
+#card-dialog[data-card-game=onepiece] .detail-facts:has(.art-version) {grid-template-columns:repeat(4,minmax(0,1fr))}
+#card-dialog[data-card-game=onepiece] .detail-facts:has(.art-version)>div:nth-last-child(-n+3):not(.market-wrap) {grid-column:span 2;justify-self:stretch;width:auto;min-width:0}
+#card-dialog[data-card-game=onepiece] .detail-facts>div:has(.print-source) dd {max-height:none}
+@media(min-width:701px){
+ #expansion-filters .search-filter {flex:0 1 auto;width:auto}
+ #expansion-filters .search-input {flex:0 1 218px;min-width:185px}
+ #illustrator-heading .illustrator-search {width:min(100%,560px);max-width:560px;flex:0 1 560px}
+ #card-dialog[data-card-game=onepiece] .play-details dl {grid-template-columns:repeat(6,minmax(0,1fr))}
+ #card-dialog[data-card-game=onepiece] .play-details dl>div:nth-child(7) {grid-area:2/1/3/2}
+ #card-dialog[data-card-game=onepiece] .play-details dl>div.subtypes {grid-area:2/2/3/-1;justify-self:stretch;width:auto}
+}
+@media(max-width:700px){
+ .mobile-dock.keyboard-active {visibility:hidden;pointer-events:none}
+ .app-header {cursor:pointer}
+ #card-dialog .detail-heading {align-items:center}
+ #card-dialog .detail-heading :is(.detail-action-slot,.mobile-print,h2) {align-self:center;margin-block:0}
+ #card-dialog[data-card-game=onepiece] .play-details dl>div:nth-child(7) {grid-area:3/4/4/7}
+ #card-dialog[data-card-game=onepiece] .detail-facts:has(.art-version) {grid-template-columns:1.2fr .85fr .88fr 1.18fr}
+ #card-dialog[data-card-game=onepiece] .detail-facts:has(.art-version)>div:not(.market-wrap){padding:6px}
+ #card-dialog[data-card-game=onepiece] .detail-facts:has(.art-version)>div:not(.market-wrap) dd {font-size:11px}
+}
+/* Compact multi-select groups */
+#filters .base-filters,#filters #game-filters:not([hidden]) {display:grid;grid-column:1/-1;gap:10px;align-items:start}
+#filters .base-filters {grid-template-columns:1.15fr 1fr 1.25fr}
+#filters .base-filters:has(#category-filter[hidden]) {grid-template-columns:1.4fr 1fr}
+#filters #game-filters:not([hidden]) {grid-template-columns:1.15fr 1fr 1.25fr}
+@media(min-width:701px){
+ #attributes-filter {grid-area:1/1}
+ #counters-filter {grid-area:1/2}
+ #blocks-filter {grid-area:1/3}
+ #costs-filter {grid-area:2/1}
+ #powers-filter {grid-area:2/2/3/-1}
+}
+.facet-title {display:block;font-size:12px;font-weight:650;color:var(--filter-color,var(--muted));margin-bottom:6px}
+.facet-buttons {display:flex;flex-wrap:wrap;gap:4px}
+.facet-buttons button {cursor:pointer;min-height:28px;min-width:29px;padding:4px 8px;font-size:12px;line-height:1.2;font-weight:550;color:var(--trait-color,#dce1ec);background:#191d26;border:1px solid #3c4250;border-radius:7px}
+.facet-buttons button:hover {border-color:var(--trait-color,var(--accent))}
+.facet-buttons button[aria-pressed=true] {background:var(--trait-color,var(--accent));color:#171a24;border-color:transparent;font-weight:700}
+@media(min-width:701px){
+ #filters .filter-bar {display:grid;grid-template-columns:minmax(170px,1.3fr) minmax(150px,1fr) minmax(150px,.8fr) auto;gap:10px}
+ #filters .filter-bar>* {min-width:0;width:auto;max-width:none}
+ #filters .filter-bar #reset-filters {justify-self:end}
+}
+@media(max-width:700px){
+ #filters .filter-bar,#filters .base-filters,#filters .base-filters:has(#category-filter[hidden]),#filters #game-filters:not([hidden]) {display:grid;grid-template-columns:1fr;gap:12px}
+ #filters #game-filters:not([hidden]) {margin-top:12px}
+ #filters .base-filters {margin-top:12px}
+ #filters .facet {grid-column:1/-1}
+ #filters .facet-buttons button {min-height:34px;min-width:34px}
+ #filters.mobile-drawer-open {overflow-y:auto;overscroll-behavior:contain}
+}
+
+@media(max-width:760px){.mobile-dock button[data-view=competitive]{font-size:clamp(9px,2.5vw,11px)}}
