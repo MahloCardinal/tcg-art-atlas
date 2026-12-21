@@ -8,6 +8,7 @@ import '../public/onepiece-game.js';
 
 const core=readFileSync(new URL('../public/catalog-core.js',import.meta.url),'utf8');
 test('Filtri di gioco inclusivi, doppio attributo, zero, Leader e blocco della stampa',()=>{
+ assert.equal(ATLAS_GAME.rules['OP04-016'].cost,'0');
  const game={rules:{
   a:{type:'CHARACTER',cost:'0',power:'5 000',attribute:'Slash/Strike',counter:'+1000',block:'1'},
   b:{type:'LEADER',cost:'4',power:5000},c:{type:'EVENT',cost:'2'}

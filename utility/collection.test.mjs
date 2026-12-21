@@ -79,6 +79,13 @@ test('Le notifiche identificano la carta e soltanto le liste effettivamente modi
 test('Il merge fra dispositivi conserva prezzi remoti e modifiche locali indipendenti',()=>{
 const context=createContext({});new Script(library).runInContext(context);const merge=context.TCG_LIBRARIES.mergeLibraries;
 const make=p=>({schemaVersion:2,listOrder:'newest-first',lists:[{id:'collection',name:'Collezione',kind:'collection',favorites:['a','b'],notes:{},purchases:p}],defaultListId:null});
+const moved=make({a:1,b:1}),added=make({a:1,b:3,c:5});
+moved.lists[0].favorites.reverse();
+added.lists[0].favorites.push('c');
+const reordered=merge(make({a:1,b:1}),moved,added).lists[0];
+assert.deepEqual([...reordered.favorites],['b','a','c']);
+assert.equal(reordered.purchases.b,3);
+assert.equal(reordered.purchases.c,5);
 const result=merge(make({a:1,b:1}),make({a:2,b:1}),make({a:1,b:3}));assert.deepEqual(JSON.parse(JSON.stringify(result.lists[0].purchases)),{a:2,b:3});
 const base={...make({}),preferences:{game:'pokemon',language:'en',savedAt:1}};
 const local={...base,preferences:{game:'onepiece',language:'en',savedAt:2}};
@@ -118,4 +125,60 @@ test('La cancellazione dell’account svuota le liste prima di cancellare l’id
   assert.deepEqual(calls,['lists','identity']);
   assert.equal(values.has(libraryStore.key(uid)),false);
   assert.equal(values.get(libraryStore.key(null)),'guest');
+});
+
+test('Tasche indipendenti per formato, sincronizzazione e rimozione dalla lista',()=>{
+ const a=api(),base=a.emptyLibrary(),list=base.lists[0];
+ list.favorites=['a','b','c'];
+ list.binder={size:2,color:'#abcdef',compact:true,slots:{2:{0:'a',1:'a',2:'missing'},3:{4:'a'}}};
+ const clean=a.validateLibrary(JSON.parse(JSON.stringify(base)));
+ const read=data=>data.lists.find(l=>l.id===list.id).binder.slots;
+ assert.deepEqual({...read(clean)[2]},{0:'a'});
+ assert.equal(read(clean)[3][4],'a');
+ const mine=structuredClone(clean),other=structuredClone(clean);
+ read(mine)[2][1]='b';read(other)[2][2]='c';
+ const ctx=createContext({});new Script(library).runInContext(ctx);
+ const merged=ctx.TCG_LIBRARIES.mergeLibraries(clean,mine,other);
+ assert.deepEqual({...read(merged)[2]},{0:'a',1:'b',2:'c'});
+ const removed=a.assignFavoriteLists(merged,'a',[]);
+ assert.deepEqual({...read(removed)[2]},{1:'b',2:'c'});
+ assert.equal(read(removed)[3][4],undefined);
+});
+
+test('Valuta account e pagine vuote sopravvivono al salvataggio e al merge',()=>{
+ const a=api(),base=a.emptyLibrary();
+ const ctx=createContext({});new Script(library).runInContext(ctx);
+ const mine=structuredClone(base),remote=structuredClone(base);
+ remote.currency='USD';
+ mine.lists[0].favorites=['card'];
+ mine.lists[0].binder={size:2,pages:{2:4},slots:{2:{0:'card'},3:{27:'card'}}};
+ const stored=a.validateLibrary(JSON.parse(JSON.stringify(mine)));
+ assert.equal(stored.lists[0].binder.pages[2],4);
+ assert.equal(stored.lists[0].binder.pages[3],4);
+ const combined=a.validateLibrary(ctx.TCG_LIBRARIES.mergeLibraries(base,stored,remote));
+ assert.equal(combined.currency,'USD');
+ assert.equal(combined.lists[0].binder.pages[2],4);
+ const shortened=structuredClone(combined);
+ shortened.lists[0].binder.pages[2]=3;
+ for(const [local,remote] of [[combined,shortened],[shortened,combined]]){
+   const merged=ctx.TCG_LIBRARIES.mergeLibraries(combined,local,remote);
+   assert.equal(merged.lists[0].binder.pages[2],3);
+ }
+ const changed=structuredClone(combined);changed.currency='EUR';
+ assert.equal(ctx.TCG_LIBRARIES.mergeLibraries(combined,changed,combined).currency,'EUR');
+ changed.currency='invalid';
+ assert.equal(a.validateLibrary(changed).currency,undefined);
+});
+
+test('Quaderno: dieci facciate vuote totali per formato, senza perdere le carte',()=>{
+ const apiContext=createContext({Intl,URL});new Script(source).runInContext(apiContext);
+ const {cleanBinder,emptyBinderPages}=runInContext('({cleanBinder,emptyBinderPages})',apiContext);
+ const {binder}=cleanBinder({size:2,pages:{2:18,3:10},slots:{2:{0:'a',1:'b',65:'c'},3:{}}},['a','b','c']);
+ assert.equal(emptyBinderPages(binder),10);
+ assert.equal(binder.pages[2],12);
+ assert.equal(binder.pages[3],10);
+ assert.deepEqual({...binder.slots[2]},{0:'a',1:'b',45:'c'});
+ const reduced=cleanBinder(binder,['c']).binder;
+ assert.equal(reduced.pages[2],11);
+ assert.equal(reduced.slots[2][41],'c');
 });

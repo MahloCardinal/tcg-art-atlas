@@ -133,11 +133,12 @@ function cardPopupVersions(cards, card, sets, productCatalog = [], separate = fa
 // Materialize independent print lists. Prefer the actual regional record over
 // a translated image attached to another print of the same product.
 function regionalLists(versions){
+ const regionalImages=new Set(versions.filter(v=>v.regionalSourceId).map(v=>v.imageLanguage+'|'+v.image));
  const lists=new Map(),native=new Set(versions.map(v=>v.productId+'|'+v.imageLanguage+'|'+v.image));
  for(const v of versions)for(const view of v.imageVersions){
   const key=v.productId+'|'+view.language+'|'+view.image;
   const own=v.imageLanguage===view.language&&v.image===view.image;
-  if(!own&&native.has(key))continue;
+  if(!own&&(native.has(key)||regionalImages.has(view.language+'|'+view.image)))continue;
   if(!lists.has(view.language))lists.set(view.language,new Map());
   const group=lists.get(view.language),id=v.printGroup&&!v.printGroup.startsWith('regional:')?v.printGroup:key;
   if(!group.has(id)||v.printGroup===v.productId+':'+v.id)group.set(id,{...v,image:view.image,imageLanguage:view.language,imageVersions:[view],versionKey:v.versionKey+':'+view.language});
@@ -229,7 +230,7 @@ function markupNode(markup) {
 function patchDetailNode(node,next){
   if(node.nodeName!==next.nodeName){node.replaceWith(next);return}
   if(node.nodeType!==1){if(node.nodeValue!==next.nodeValue)node.nodeValue=next.nodeValue;return}
-  if(node.matches('.history-plot,.chart-currency,.card-extras,.cardmarket-price-value,.usd-value'))return;
+  if(node.matches('.history-plot,.card-extras,.cardmarket-price-value,.usd-value'))return;
   for(const a of [...node.attributes])if(!next.hasAttribute(a.name)&&!(a.name==='style'&&node._typeWidth))node.removeAttribute(a.name);
   for(const a of next.attributes)if(node.getAttribute(a.name)!==a.value)node.setAttribute(a.name,a.value);
   if(node.tagName==='TEXTAREA'){if(node.value!==next.textContent)node.value=next.textContent;return}
@@ -361,7 +362,7 @@ function createCardDialog({
     const date=card.releaseDates?.[lang]||displaySet.releaseDates?.[lang]||
       (!card.releaseDates&&card.imageLanguage===lang&&(card.game==='pokemon'||displaySet.collection||displaySet.subgroup)&&card.releaseDate)||
       (!displaySet.releaseDates&&displaySet.releaseDate);
-    const releaseStamp=date?`<time datetime="${esc(date)}" title="${esc(dateLabel(date)+(card.releaseDateDayDefault?' — giorno 1 convenzionale':card.releaseDateSharedJapanese?' — prima distribuzione giapponese':''))}">${shortDateLabel(date)}</time>`:'—';
+    const releaseStamp=date?`${card.estimatedRelease?'<span>Prevista</span> ':''}<time datetime="${esc(date)}" title="${esc(dateLabel(date)+(card.releaseDateDayDefault?' — giorno 1 convenzionale':card.releaseDateSharedJapanese?' — prima distribuzione giapponese':''))}">${shortDateLabel(date)}</time>`:'—';
     const flag=l=>{
       const cc=({en:'gb',ja:'jp',ko:'kr','zh-hant':'tw',de:'de',es:'es',it:'it',fr:'fr',pl:'pl',pt:'pt',nl:'nl'})[l];
       return cc?`<img class="print-flag" src="./popup/${cc}.png" alt="">`:'';
@@ -426,7 +427,7 @@ function createCardDialog({
           <div class="market-wrap"><dt class="market-label">Prezzi</dt><dd class="markets">
             <section class="market cm"><h3><img src="./popup/cm.png" alt="">Cardmarket <small>EUR</small></h3><div class="cardmarket-price-value" aria-live="polite">—</div></section>
             <section class="market usd"><h3><img src="./popup/tcg.ico" alt="">TCGplayer <small>USD</small></h3><div class="usd-value" aria-live="polite">—</div></section>
-          </dd><dd class="market-history"><div class="history-head"><strong>Storico prezzi</strong><div class="chart-currency" role="group" aria-label="Valuta del grafico"><button type="button" data-currency="EUR">€ EUR</button><button type="button" data-currency="USD">$ USD</button></div></div><div class="history-plot"><span>—</span></div></dd></div>
+          </dd><dd class="market-history"><div class="history-plot"><span>—</span></div></dd></div>
         </dl>
         <div class="card-extras" data-no-i18n></div>
         <form class="card-observation-form" data-card-id="${esc(card.id)}" data-product-set="${esc(currentCardSetId)}" data-product-id="${esc(currentCardProductId)}" data-version-key="${esc(card.id+':'+currentCardProductId)}" data-language="${esc(image.language)}"><label for="card-observation">Osservazioni</label><div class="observation-fields"><textarea id="card-observation" name="text" maxlength="5000" rows="2" placeholder="Segnala un problema con questa variante" required>${esc(reviewDrafts.get(card.id+':'+currentCardProductId)?.text || '')}</textarea><button type="submit" class="secondary-button">Invia</button></div><p class="observation-status" role="status" aria-live="polite"></p></form>

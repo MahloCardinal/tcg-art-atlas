@@ -11,7 +11,40 @@ const groups={BASE_SET:604,BASE_SET_2:605,JUNGLE:635,FOSSIL:630,TEAM_ROCKET:1373
  'cc_plasma-storm':1413,'cc_plasma-freeze':1382,'cc_plasma-blast':1370,'cc_legendary-treasures':1409,
  'cc_xy-base-set':1387,'cc_flashfire':1464,'cc_furious-fists':1481,'cc_phantom-forces':1494,
  'cc_primal-clash':1509,'cc_double-crisis':1525,'cc_roaring-skies':1534,'cc_ancient-origins':1576,
- 'cc_breakthrough':1661,'cc_breakpoint':1701,'cc_generations':1728,'cc_fates-collide':1780,'cc_steam-siege':1815,'cc_evolutions':1842};
+ 'cc_breakthrough':1661,'cc_breakpoint':1701,'cc_generations':1728,'cc_fates-collide':1780,'cc_steam-siege':1815,'cc_evolutions':1842,
+ 'cc_sun-moon':1863,'cc_guardians-rising':1919,'cc_burning-shadows':1957,'cc_crimson-invasion':2071,
+ 'cc_ultra-prism':2178,'cc_forbidden-light':2209,'cc_celestial-storm':2278,'cc_lost-thunder':2328,
+ 'cc_team-up':2377,'cc_unbroken-bonds':2420,'cc_unified-minds':2464,'cc_cosmic-eclipse':2534,
+ 'cc_shining-legends':2054,'cc_dragon-majesty':2295,'cc_detective-pikachu':2409,'cc_hidden-fates':2480,
+ 'cc_sword-shield':2585,'cc_rebel-clash':2626,'cc_darkness-ablaze':2675,'cc_champion-s-path':2685,
+ 'cc_vivid-voltage':2701,'cc_shining-fates':2754,'cc_battle-styles':2765,'cc_chilling-reign':2807,
+ 'cc_evolving-skies':2848,'cc_celebrations':2867,'cc_fusion-strike':2906,'cc_brilliant-stars':2948,
+ 'cc_astral-radiance':3040,'cc_pokemon-go':3064,'cc_lost-origin':3118,'cc_silver-tempest':3170,
+ 'cc_crown-zenith':17688,PROMOS_SUN_MOON:1861,PROMOS_SWORD_SHIELD:2545,
+ 'cc_scarlet-violet':22873,
+ 'cc_paldea-evolved':23120,
+ 'cc_obsidian-flames':23228,
+ 'cc_paradox-rift':23286,
+ 'cc_temporal-forces':23381,
+ 'cc_twilight-masquerade':23473,
+ 'cc_stellar-crown':23537,
+ 'cc_surging-sparks':23651,
+ 'cc_journey-together':24073,
+ 'cc_destined-rivals':24269,
+ 'cc_scarlet-violet-151':23237,
+ 'cc_paldean-fates':23353,
+ 'cc_shrouded-fable':23529,
+ 'cc_prismatic-evolutions':23821,
+ 'cc_black-bolt':24325,
+ 'cc_white-flare':24326,
+ 'cc_sv-black-star-promos':22872,
+ 'cc_scarlet-violet-energies':24382};
+const subgroups=[
+ ['cc_hidden-fates',2594,'SV'],['cc_shining-fates',2781,'SV'],
+ ['cc_brilliant-stars',3020,'TG'],['cc_astral-radiance',3068,'TG'],
+ ['cc_lost-origin',3172,'TG'],['cc_silver-tempest',17674,'TG'],['cc_crown-zenith',17689,'GG'],
+ ['alternate',1938],['league',1539]
+];
 async function get(path,file){
  if(process.argv.includes('--cached'))return fs.readFileSync('temp/'+file,'utf8');
  return download(path);
@@ -24,43 +57,107 @@ const date=await stamp(),quotes={},catalog=expand?await loadCatalog():null;
 const previous=JSON.parse(fs.readFileSync('public/pokemon-usd.js','utf8').trim().split('PK_USD=')[1].slice(0,-1));
 const selected=new Set(process.argv.slice(2).filter(x=>/^\d+$/.test(x)).map(Number));
 const norm=s=>s.replaceAll('♀','f').replaceAll('♂','m').toLowerCase().normalize('NFD').replace(/[^a-z0-9♀♂]/g,'');
-for(const [set,id] of Object.entries(groups)){
+const numberKey=value=>norm(String(value)).replace(/^([a-z]*)0+(?=\d)/,'$1');
+const suffixSets=new Set(Object.keys(groups).filter(set=>set.startsWith('cc_')&&groups[set]>=1863&&groups[set]<=2534));
+function matchesStamp(c,p){
+ const label=c.variantLabel||'';
+ if(c.number==='152a'&&c.setId==='cc_team-up')return p.productId===211520; // Oceania Staff
+ if(c.number==='121a'&&c.setId==='cc_guardians-rising')
+   return p.productId===(/staff/i.test(label)?247303:/oceania/i.test(label)?247302:247301);
+ if(/\[Staff\]/i.test(p.name)!==/staff/i.test(label))return false;
+ const place=p.name.match(/\[(\d)(?:st|nd|rd|th) Place\]/i)?.[1];
+ if(place&&place!==(label.match(/(\d)(?:st|nd|rd|th) Place/i)?.[1]||'1'))return false;
+ return !label||/staff|place/i.test(label);
+}
+// Manually reviewed prints (e.g. stamped, Jumbo) can belong to additional groups.
+const feeds=[...Object.entries(groups),...subgroups];
+const known=new Set(feeds.map(([,id])=>id));
+const byGroup=new Map();
+for(const [key,[pid,id,finish]] of Object.entries(bindings)){
+ if(!byGroup.has(id))byGroup.set(id,[]);
+ byGroup.get(id).push({key,pid,finish});
+}
+for(const [,id] of Object.values(bindings)){
+ if(!known.has(id)){known.add(id);feeds.push([null,id])}
+}
+for(const [set,id,prefix] of feeds){
  const read=async kind=>JSON.parse(await get('tcgplayer/3/'+id+'/'+kind,'pk'+id+kind+'.json')).results;
- if(expand && selected.size && !selected.has(id) && previous.date===date){
-  for(const [key,[,group]] of Object.entries(bindings))if(group===id)quotes[key]=previous.quotes[key];
+ const linked=byGroup.get(id)||[];
+ if(!expand&&!linked.length)continue;
+ if(expand && selected.size && !selected.has(id) && previous.date===date &&
+    linked.every(({key,pid,finish})=>previous.quotes[key]?.[0]===pid&&previous.quotes[key]?.[2]===finish)){
+  for(const {key} of linked)quotes[key]=previous.quotes[key];
   continue;
  }
  const prices=await read('prices');
- for(const [key,[pid,group,finish]] of Object.entries(bindings)){
-   if(group!==id)continue;
-   const match=prices.find(p=>p.productId===pid&&p.subTypeName===finish);
+ const finishes=new Map();
+ for(const row of prices){
+   if(!finishes.has(row.productId))finishes.set(row.productId,[]);
+   finishes.get(row.productId).push(row);
+ }
+ for(const {key,pid,finish} of linked){
+   const match=finishes.get(pid)?.find(p=>p.subTypeName===finish);
    quotes[key]=[pid,match?.marketPrice||null,finish];
-  }
- if(!expand || selected.size && !selected.has(id))continue;
+ }
+ if(!expand || !set || selected.size && !selected.has(id))continue;
  const products=await read('products');
  for(const c of catalog.cards){
-  if(bindings[c.id]||c.game!=='pokemon'||c.imageLanguage!=='en'||(c.setId!==set&&!c.productVersions?.some(v=>v.productId===set))||c.variantLabel||c.id.includes('-v-'))continue;
+  if(bindings[c.id]||c.game!=='pokemon'||c.imageLanguage!=='en')continue;
+  const alternate=id===1938||id===1539;
+  const promo=id===1861||id===2545||id===22872;
+  const cover=String(c.number).match(/^(SM|SWSH)?0*1$/)&&norm(c.variantLabel||'')===norm((c.productVersions?.[0]?.productId||'').replace(/^cc_/,''));
+  const uniqueNumber=promo||cover;
+  const source=c.productVersions?.[0]?.productId||c.setId;
+  if(alternate){
+    if(!suffixSets.has(source)||!/^\d+[ab]$/i.test(c.number))continue;
+    if(id===1938&&c.variantLabel)continue;
+  }else{
+    if((c.setId!==set&&!c.productVersions?.some(v=>v.productId===set))||(c.variantLabel&&!cover)||c.id.includes('-v-'))continue;
+    if((String(c.number).match(/^(SV|GG|TG)\d/i)?.[1]||'')!==(prefix||''))continue;
+  }
+  const sm=id>=1863&&id<=2534;
+  const modern=alternate||id>=1861;
+  const energy=modern&&(!c.number||/unnumbered$/i.test(c.number))&&/ Energy\b/.test(c.name);
   const hgss=[1402,1399,1403,1381,1415].includes(id);
   const shiny=/^SH(?:[1-9]|1[0-2])$/i.test(c.number);
   const rotom=set==='cc_rising-rivals'&&/^RT[1-6]$/i.test(c.number);
-  const expected=(shiny||id===1415&&/^SL\d+$/.test(c.number))?c.name+' (Shiny)'
+  const charm=sm&&/^Fairy Charm /.test(c.name)&&({Grass:'G',Psychic:'P',Fighting:'F',Dragon:'O',Lightning:'L'})[c.name.slice(12)];
+  const expected=charm?'Fairy Charm '+charm:(shiny||id===1415&&/^SL\d+$/.test(c.number))?c.name+' (Shiny)'
     :set==='cc_platinum'&&c.number==='126'?c.name+' (Land Forme)'
     :set==='cc_platinum'&&c.number==='127'?c.name+' (Sky Forme)'
     :set==='cc_arceus'&&/^AR[1-9]$/i.test(c.number)?c.name+' ('+c.number+')'
     :set==='cc_rising-rivals'&&['99','100'].includes(c.number)?c.name+' (Special)':c.name;
   const matches=products.filter(p=>{
    const number=p.extendedData.find(x=>x.name==='Number')?.value.split('/')[0];
-   if(!number||norm(number.replace(/^0+/,''))!==norm(String(c.number).replace(/^0+/,'')))return false;
-   const name=hgss?p.name.replace(/ \((Prime|Top|Bottom|Basic|Special|Red)\)$/i,''):p.name;
+   if(energy)return !number&&norm(p.name)===norm(c.name+(id===1863?' (2017 Unnumbered)':''));
+   if(!number||numberKey(number)!==numberKey(c.number))return false;
+   if(id===1539&&!matchesStamp(c,p))return false;
+   if(alternate)return norm(p.name.split(' - ')[0].replace(' (Pokemon League)',''))===norm(c.name);
+   if(id>=22872){
+     // Only remove descriptions of the standard print. Staff, Winner and pattern editions remain distinct.
+     const base=p.name.replace(/ \[Professor \w+\]/,'').replace(/ \((?:Prerelease|Cosmos? Holo|World Championships? 20\d\d|Illustration Contest 2024)\)$/,'');
+     return norm(base.replace(/(?: - ?| )\d+(?:\/\d+)?$/,''))===norm(c.name);
+   }
+   if(promo)return norm(p.name.replace(/ - (?:SM|SWSH)\d+[a-z]?(?: \((?:Prerelease|Let's Play, Eevee!|Cosmos Holo|Holiday Calendar)\))?$/i,''))===norm(c.name);
+   // Sun & Moon full arts and secrets have their own collector numbers.
+   // Preserve alternate letter suffixes and require an unambiguous product.
+   const name=modern?p.name
+     .replace(/ \((?:SV)?\d+\)$/i,'')
+     .replace(/ \[(?:Professor \w+|Cyrus|Lysandre)\]/,'')
+     .replace(/^(Horror|Speed|Heat|Hiding|Powerful) ([PLRDC]) Energy$/,(_,type,symbol)=>type+' '+({P:'Psychic',L:'Lightning',R:'Fire',D:'Darkness',C:'Colorless'})[symbol]+' Energy')
+     .replace(/ \((?:Holo Common|Holo Uncommon|Holo Rare|Secret Shining|Alternate Art Secret|Full Art|Secret Rare|Secret|Alternate Full Art|Alternate Art|Rainbow Rare)\)$/i,'').replace(/ Prism Star$/i,' ◇'):hgss?p.name.replace(/ \((Prime|Top|Bottom|Basic|Special|Red)\)$/i,''):p.name;
    return norm(name.replace(/ - \d+\/\d+$/,'').replace(/ \((?:Holo|Non-Holo|Rare|[0-9]+)\)$/i,''))===norm(expected);
   });
   if(matches.length!==1)continue;
-  const pid=matches[0].productId,rows=prices.filter(p=>p.productId===pid);
+  const pid=matches[0].productId,rows=finishes.get(pid)||[];
   const foil=hgss&&(c.name==='Alph Lithograph'||c.rarity==='LEGEND')||c.finishes?.includes('holo')&&(!c.finishes.includes('normal')||/Holo Rare|Ultra Rare/.test(c.rarity));
-  const pref=(shiny||rotom)?rows.find(p=>p.subTypeName==='Reverse Holofoil'):rows.find(p=>p.subTypeName===(foil?'Unlimited Holofoil':'Unlimited'))||rows.find(p=>p.subTypeName===(foil?'Holofoil':'Normal'));
-  if(!pref)continue;
-  bindings[c.id]=[pid,id,pref.subTypeName];
-  quotes[c.id]=[pid,pref.marketPrice||null,pref.subTypeName];
+  const pref=(shiny||rotom||id===1539)?rows.find(p=>p.subTypeName==='Reverse Holofoil'):rows.find(p=>p.subTypeName===(foil?'Unlimited Holofoil':'Unlimited'))||rows.find(p=>p.subTypeName===(foil?'Holofoil':'Normal'));
+  // The Oceania Staff promo has a product page but no quoted finish in the feed.
+  const standardHolo=id>=22872&&rows.some(r=>r.subTypeName==='Holofoil')&&rows.every(r=>['Holofoil','Reverse Holofoil'].includes(r.subTypeName));
+  const price=pref||(standardHolo?rows.find(r=>r.subTypeName==='Holofoil'):null)||(pid===211520?{subTypeName:'Reverse Holofoil'}:null)||(modern&&rows.length===1&&rows[0].subTypeName==='Holofoil'&&(uniqueNumber||c.finishes?.includes('holo'))?rows[0]:null);
+  if(!price)continue;
+  bindings[c.id]=[pid,id,price.subTypeName];
+  quotes[c.id]=[pid,price.marketPrice||null,price.subTypeName];
  }
 }
 if(!expand){
@@ -69,6 +166,7 @@ if(!expand){
  }
  for(const key of Object.keys(quotes))if(!previous.quotes[key])delete quotes[key];
 }
+if(Object.keys(quotes).length!==Object.keys(bindings).length)throw Error('Associazioni TCGplayer mancanti nel listino');
 if(date<previous.date||Object.values(quotes).filter(q=>q[1]>0).length<Object.keys(quotes).length*.85)throw Error('Listino obsoleto o parziale');
 if(!Object.keys(quotes).length||date!==await stamp())throw Error('Listino incompleto o modificato');
 if(expand)fs.writeFileSync(file,JSON.stringify(bindings,null,2)+'\n');

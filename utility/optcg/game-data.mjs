@@ -104,6 +104,11 @@ for(const c of cards){
  const print=byPrint[c.id.slice(3)]||byPrint[scan];
  if(print&&print[0]!==rules[c.code]?.block)prints[c.id]=print[0];
 }
+// Zero is blank in Bandai's HTML for these events. Don't infer costs for future cards.
+for(const code of 'OP04-016 OP02-068 OP03-072 OP03-097 OP05-037 OP06-115 OP12-016 OP12-017 OP12-018 OP12-019 OP13-076 EB04-009 OP15-074 OP15-075 OP15-076 OP15-077 OP15-078 OP15-096 OP16-020 OP17-038 OP17-055 OP17-056 OP17-076 OP18-059 OP18-116 EB05-040'.split(' ')){
+  const card=rules[code];
+  if(card?.type==='EVENT' && !card.cost)card.cost='0';
+}
 rules['OP15-096'].block='4';
 delete prints['op-OP15-096'];
 write('onepiece-game','ATLAS_GAME',{rules,prints,byCard});

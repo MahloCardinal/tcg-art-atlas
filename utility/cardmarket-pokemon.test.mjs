@@ -247,7 +247,8 @@ test('Celestial Storm–151 copre altri trenta set, sottoserie e numerazioni cor
   const sets=Object.entries(POKEMON_MARKETS).filter(([id,m])=>m.editions.en&&!/^(PROMOS|ENERGIES|COLLABORATIONS)_/.test(catalog.products.find(p=>p.id===id).setId)&&catalog.products.find(p=>p.id===id).releaseDate>='2018-08-01'&&catalog.products.find(p=>p.id===id).releaseDate<=lastDate);
   assert.equal(sets.length,30);
   for(const[id,m]of sets)for(const card of catalog.cards.filter(c=>c.game==='pokemon'&&!c.id.includes('-v-')&&c.productVersions.some(p=>p.productId===id&&p.languages.includes('en')))){
-    assert.ok(m.bindings.some(b=>b.cardId===card.id&&b.language==='en')||card.name.includes('Unnumbered')&&m.unlisted.some(b=>b.cardId===card.id&&b.language==='en'),card.id);
+    const region=card.regionalSourceId&&bindings.find(b=>b.cardId===card.regionalSourceId&&b.productId===card.regionalSourceProduct&&b.image===card.image&&b.language==='en');
+    assert.ok(region||m.bindings.some(b=>b.cardId===card.id&&b.language==='en')||(card.checklistId||card.regionalSourceId||card.name.includes('Unnumbered'))&&m.unlisted.some(b=>b.cardId===card.id&&b.language==='en'),card.id);
   }
   const lookup=id=>bindings.find(b=>b.cardId===id&&b.language==='en');
   assert.equal(lookup('pk-cc_celestial-storm-177a').idProduct,450883);
@@ -424,4 +425,17 @@ test('Vending, numeri Intro Pack e full art giapponesi conservano la stampa veri
   assert.equal(lookup('pk-cc_brilliant-stars-grass-energy-2022-unnumbered','en').idProduct,609088);
   assert.equal(lookup('pk-cc_plasma-storm-95').idProduct,568020);
   assert.equal(lookup('pk-cc_plasma-storm-95').idExpansion,4190);
+});
+
+test('Le checklist inglesi recuperate hanno numeri distinti e prodotti TCGplayer dedicati',async()=>{
+  const usd=JSON.parse(await readFile(new URL('./pokemon-usd-bindings.json',import.meta.url),'utf8'));
+  for(const [product,count] of Object.entries({'cc_pokemon-go':88,'cc_shining-legends':81,'cc_scarlet-violet-151':207,'cc_paldean-fates':245,'cc_shrouded-fable':99,'cc_prismatic-evolutions':180,'cc_black-bolt':172,'cc_white-flare':173})){
+    const prints=catalog.cards.filter(c=>c.game==='pokemon'&&c.imageLanguage==='en'&&c.productVersions[0].productId===product&&!c.id.includes('-v-'));
+    assert.equal(new Set(prints.map(c=>c.number)).size,count,product);
+    const products=prints.map(c=>usd[c.id]?.[0]);
+    assert.ok(products.every(Number.isInteger),product);
+    assert.equal(new Set(products).size,count,product);
+  }
+  assert.equal(usd['pk-cc_shining-legends-77a'][0],198529);
+  assert.equal(usd['pk-cc_pokemon-go-002'][0],274434);
 });

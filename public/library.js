@@ -9,6 +9,15 @@ function mergeLibraries(base, local, remote) {
     const originalIds = new Set(before?.favorites), localIds = new Set(mine.favorites);
     for (const id of originalIds) if (!localIds.has(id)) favorites.delete(id);
     for (const id of localIds) if (!originalIds.has(id)) favorites.add(id);
+    // Apply intentional local reordering while retaining remote additions and deletions.
+    const common=mine.favorites.filter(id=>originalIds.has(id));
+    const prior=(before?.favorites||[]).filter(id=>localIds.has(id));
+    if(common.some((id,i)=>prior[i]!==id)){
+      const order=mine.favorites.filter(id=>favorites.has(id));
+      for(const id of favorites)if(!localIds.has(id))order.push(id);
+      favorites.clear();
+      for(const id of order)favorites.add(id);
+    }
     const notes = {...other.notes};
     for (const key of new Set([...Object.keys(before?.notes || {}),...Object.keys(mine.notes)])) {
       if (mine.notes[key] === before?.notes[key]) continue;
@@ -20,19 +29,40 @@ function mergeLibraries(base, local, remote) {
     if(personal)for(const id of favorites){if(mine.prints?.[id] && JSON.stringify(mine.prints[id])!==JSON.stringify(before?.prints?.[id]))prints[id]=mine.prints[id];}
     const renamed = !before || mine.name !== before.name || mine.customName !== before.customName;
     const label = renamed ? mine : other;
-    return {...other,...(personal?{prints}:{}),name:label.name,...(label.customName ? {customName:true} : {}),favorites:[...favorites],notes,...(personal?{kind:'collection',purchases:Object.fromEntries([...favorites].map(id=>[id,purchases[id]??1]))}:{})};
+    // Merge independent edits to pockets on different devices.
+    let binder=other.binder;
+    if(mine.binder){
+      binder={...binder,slots:{},pages:{}};
+      for(const field of ['size','compact','color']){
+        if(!other.binder || mine.binder[field]!==before?.binder?.[field])binder[field]=mine.binder[field];
+      }
+      for(const size of [2,3]){
+        const original=before?.binder?.slots?.[size]||{},local=mine.binder.slots?.[size]||{};
+        const merged={...other.binder?.slots?.[size]};
+        for(const pos of new Set([...Object.keys(original),...Object.keys(local)])){
+          if(original[pos]===local[pos])continue;
+          if(local[pos])merged[pos]=local[pos];else delete merged[pos];
+        }
+        binder.slots[size]=merged;
+        const previous=before?.binder?.pages?.[size]||1;
+        const here=mine.binder.pages?.[size]||1,there=other.binder?.pages?.[size]||1;
+        binder.pages[size]=here===previous?there:there===previous?here:Math.max(here,there);
+      }
+    }
+    return {...other,...(binder?{binder}:{}),...(personal?{prints}:{}),name:label.name,...(label.customName ? {customName:true} : {}),favorites:[...favorites],notes,...(personal?{kind:'collection',purchases:Object.fromEntries([...favorites].map(id=>[id,purchases[id]??1]))}:{})};
   };
   const remoteIds = new Set(remote.lists.map(list => list.id));
   const added = local.lists.filter(list => !original.has(list.id) && !remoteIds.has(list.id));
   const lists = [...added,...remote.lists.filter(list => !deleted.has(list.id)).map(mergeList)];
   if (!lists.length) lists.push({id:'preferiti',name:'Preferiti',favorites:[],notes:{}});
+  const currency=local.currency!==base.currency?local.currency:remote.currency;
   const preferred = local.defaultListId !== base.defaultListId ? local.defaultListId : remote.defaultListId;
   const preferredCollection = local.defaultCollectionId !== base.defaultCollectionId ? local.defaultCollectionId : remote.defaultCollectionId;
   const updatedPreferences = (local.preferences?.savedAt || 0) > (base.preferences?.savedAt || 0);
   const preferences = updatedPreferences && local.preferences.savedAt >= (remote.preferences?.savedAt || 0) ? local.preferences : remote.preferences;
   return {schemaVersion:2,listOrder:'newest-first',lists,defaultListId:lists.some(list => list.kind!=='collection' && list.id===preferred) ? preferred : null,
     defaultCollectionId:lists.some(list=>list.kind==='collection' && list.id===preferredCollection) ? preferredCollection : null,
-    ...(preferences ? {preferences} : {})
+    ...(currency?{currency}:{}),...(preferences ? {preferences} : {})
   };
 }
 

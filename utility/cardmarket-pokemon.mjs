@@ -37,6 +37,13 @@ export function auditPokemonMappings(catalog,productsData,markets=POKEMON_MARKET
   const printsByProduct=new Map();
   for(const card of catalog.cards){
     if(card.game!=='pokemon')continue;
+    // A standalone regional listing can use the exact same scan already audited on its source.
+    if(card.regionalSourceId){
+      const source=cards.get(card.regionalSourceId),lang=card.imageLanguage;
+      if(!source?.productVersions.some(p=>p.productId===card.regionalSourceProduct)||!views(source).some(v=>v.image===card.image&&v.language===lang))throw Error('Scansione regionale non confermata: '+card.id);
+      const ref=bindingsByKey.get(card.regionalSourceProduct+':'+source.id+':'+lang);
+      if(ref?.image===card.image&&!bindingsByKey.has(card.productVersions[0].productId+':'+card.id+':'+lang))continue;
+    }
     const images=views(card);
     for(const product of card.productVersions||[]){
       const editions=markets[product.productId]?.editions;

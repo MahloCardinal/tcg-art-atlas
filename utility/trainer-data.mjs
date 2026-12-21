@@ -27,12 +27,14 @@ for(let i=0;i+512<=bytes.length;){
   byName.get(key).push({number:parseInt(file.split('/').pop()),set:norm(file.split('/').at(-2)),name,effect});
 }
 const {cards,products}=await loadCatalog(),sets=new Map(products.filter(p=>p.game==='pokemon').map(p=>[p.id,norm(p.name)]));
+// Different English expansion labels in TCGdex. Still require the same trainer and number.
+const setAliases=new Map([['megaevolutionbaseset','megaevolution'],['xybaseset','xy'],['svblackstarpromos','svpblackstarpromos']]);
 const index={},records=[],unique=new Map();
 for(const c of cards){
   if(c.game!=='pokemon'||c.category!=='Trainer')continue;
   const rows=byName.get(norm(c.name))||[];
   const set=sets.get(c.productVersions?.[0]?.productId)||norm(c.setId);
-  const exact=rows.filter(r=>r.set===set&&r.number===parseInt(c.number));
+  const exact=rows.filter(r=>r.set===(setAliases.get(set)||set)&&r.number===parseInt(c.number));
   const result={};
   for(const [field,prefix] of [['name','name'],['effect','text']]){
     for(const l of ['en','it','fr']){

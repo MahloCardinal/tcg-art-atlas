@@ -15,3 +15,17 @@ test('Le associazioni divise conservano dati e ordine e rifiutano percorsi ester
     await writeFile(file,JSON.stringify(manifest));await writeFile(path.join(directory,manifest.marketFiles[1]),JSON.stringify({one:table.markets.one}));await assert.rejects(loadPokemonBindings(file),/duplicato/);
   }finally{await rm(directory,{recursive:true,force:true});}
 });
+
+test('TCGplayer distingue suffissi, Shiny Vault e collezioni TG/GG per prodotto e finitura',async()=>{
+ const {parseUsd,auditUsd}=await import('./tcgplayer.mjs');
+ const map=JSON.parse(await readFile(new URL('./pokemon-usd-bindings.json',import.meta.url),'utf8'));
+ const guide=parseUsd(await readFile(new URL('../public/pokemon-usd.js',import.meta.url),'utf8'));
+ auditUsd(guide,map);
+ for(const [key,[,,finish]] of Object.entries(map))assert.equal(guide.quotes[key][2],finish,key);
+ for(const [key,id,group] of [
+   ['team-up-152',183954,2377],['team-up-152a',211520,1539],['team-up-152b',216702,1938],
+   ['hidden-fates-sv67',197821,2594],['shining-fates-sv122',232518,2781],
+   ['brilliant-stars-tg30',264234,3020],['astral-radiance-tg30',272502,3068],
+   ['lost-origin-tg30',284303,3172],['silver-tempest-tg30',452049,17674],['crown-zenith-gg70',478101,17689]
+ ])assert.deepEqual(map['pk-cc_'+key].slice(0,2),[id,group]);
+});

@@ -231,6 +231,7 @@ const shapes = {
   trash: '<path d="M4 7h16M9 7V4h6v3m3 0-1 13H7L6 7m4 4v5m4-5v5"/>',
   more: '<circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/>',
   plus: '<path d="M12 5v14M5 12h14"/>',
+  dollar: '<path d="M12 2v20M17 7c-2-3-10-3-10 1 0 5 10 3 10 8 0 4-8 4-10 1"/>',
   euro: '<path d="M18 5.75a6 6 0 0 0-4-1.5c-4 0-6.75 3.25-6.75 7.75s2.75 7.75 6.75 7.75a6 6 0 0 0 4-1.5M6 10h9.5M6 14H15"/>',
   download: '<path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/>',
   upload: '<path d="M12 16V4m-5 5 5-5 5 5M4 16v5h16v-5"/>',
@@ -284,13 +285,28 @@ let storageAvailable = true;
 let visibleCount = 100;
 let galleryObserver;
 const backTop = $('#back-to-top');
+let unpriced=null;
+const album=createAlbum();
+function segment(group){
+  const buttons=$$('button',group);
+  Object.defineProperty(group,'value',{
+    get:()=>group.querySelector('[aria-pressed=true]')?.dataset.choice,
+    set:value=>buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.choice===value)))
+  });
+  group.value=buttons[0].dataset.choice;
+  for(const button of buttons)button.addEventListener('click',()=>{
+    if(group.value===button.dataset.choice)return;
+    group.value=button.dataset.choice;
+    group.dispatchEvent(new Event('change'));
+  });
+}
 let backTopPosition = 1;
 
 function positionBackTop(clientX) {
   const area = state.view === 'expansions' ? $('#expansions-grid') : state.view === 'illustrators' ? $('#illustrators-grid') : $('#gallery');
   const gap = parseFloat(getComputedStyle(backTop).getPropertyValue('--back-top-gap')) || 22;
   const box = area.getBoundingClientRect();
-  const bounds = area.id === 'gallery' && $('#gallery-more').hidden ? {...box, left:box.left, right:box.right, top:box.top, bottom:$('#cards-page').getBoundingClientRect().bottom + parseFloat(getComputedStyle($('.catalog')).paddingBottom)} : box;
+  const bounds = area.id !== 'gallery' || $('#gallery-more').hidden ? {...box, left:box.left, right:box.right, top:box.top, bottom:box.bottom + backTop.offsetHeight + gap + 10} : box;
   const dockHeight = $('.mobile-dock').offsetHeight;
   const placement = backToTopPlacement(bounds, backTop.offsetWidth, backTop.offsetHeight, innerWidth, innerHeight-dockHeight, backTopPosition, clientX, gap);
   if (!placement) { backTop.hidden = true; return; }
@@ -408,11 +424,24 @@ function populateFilters() {
   $('#art-filter').value = state.art;
   $('#search').value = state.query;
 }
+function listOrderKey(){
+  return JSON.stringify(['atlas-order',libraryStore?.scope?.uid||'guest',activeList().id,collectionRoute()]);
+}
+function rememberListOrder(value){
+  try{localStorage.setItem(listOrderKey(),value)}catch{}
+}
 function syncSortOptions() {
   const game = ['catalog','illustrator'].includes(state.view) ? state.game : 'all';
   const select = $('#sort'), key = currentSortKey();
+  if(state.view==='favorites'){
+    const scope=listOrderKey();
+    if(select.dataset.orderScope!==scope){
+      select.dataset.orderScope=scope;
+      try{state[key]=localStorage.getItem(scope)||'recent'}catch{}
+    }
+  }
   if (select.dataset.game !== game) {
-    select.innerHTML = catalogSortOptions(game).map(([value,label])=>`<option value="${value}">${label}</option>`).join('');
+    select.innerHTML = [...catalogSortOptions(game),...(game==='all'?[['custom','Personalizzato']]:[])].map(([value,label])=>`<option value="${value}">${label}</option>`).join('');
     select.dataset.game = game;
   }
   if (![...select.options].some(option=>option.value===state[key])) state[key] = 'recent';
@@ -462,7 +491,7 @@ let mobileCardsView='expansions', mobileListsView='favorites';
 function syncHeaderLayout() {
   const menu=$('#site-menu'), header=$('.app-header-inner');
   const mobile=mobileFilterMedia.matches;
-  $('#home-link').href=mobile?'#catalogo/'+state.game:'#home';
+  $('#home-link').href='#home';
   $('.mobile-dock').hidden=!mobile;
   if(mobile){
     $('.mobile-dock').append(menu);
@@ -497,20 +526,20 @@ function dismissFilterPopover(panel) {
   panel.removeAttribute('style');
 }
 function openSheetFilterPopover(panel, anchor) {
-  const {left, top, width} = anchor.getBoundingClientRect();
-  const above = top - Math.max(0, $('.app-header').getBoundingClientRect().bottom) - 12;
-  const maxHeight = Math.max(40,Math.min(260,above));
-  const bottom = top - 5;
-  const close = $('#mobile-filter-close').getBoundingClientRect();
-  const menuWidth = bottom > close.top && bottom - maxHeight < close.bottom
-    ? Math.min(width, close.left - left - 6) : width;
+  const {left,top,bottom,width}=anchor.getBoundingClientRect();
+  const viewport=window.visualViewport;
+  const below=(viewport?viewport.height+viewport.offsetTop:innerHeight)-bottom-12;
+  const above=top-Math.max(0,$('.app-header').getBoundingClientRect().bottom)-12;
   panel.setAttribute('popover','manual');
-  Object.assign(panel.style,{
-    position:'fixed', left:`${left}px`, width:`${menuWidth}px`, maxWidth:`${menuWidth}px`,
-    top:'auto', bottom:`${innerHeight - bottom}px`,
-    maxHeight:`${maxHeight}px`
-  });
-  if (!panel.matches(':popover-open')) panel.showPopover();
+  Object.assign(panel.style,{position:'fixed',left:left+'px',width:width+'px',maxWidth:width+'px',maxHeight:'260px'});
+  if(!panel.matches(':popover-open'))panel.showPopover();
+  const up=below<Math.min(260,panel.scrollHeight+4)&&above>below;
+  const close=$('#mobile-filter-close').getBoundingClientRect();
+  if(up && top-5>close.top && top-5-Math.min(260,panel.scrollHeight+4)<close.bottom){
+    panel.style.width=Math.max(80,Math.min(width,close.left-left-6))+'px';
+  }
+  Object.assign(panel.style,{top:up?'auto':bottom+5+'px',bottom:up?innerHeight-top+5+'px':'auto',
+    maxHeight:Math.max(40,Math.min(260,up?above:below))+'px'});
 }
 function closeChoicePanels(except) {
   for (const choice of choiceSelects.values()) {
@@ -551,7 +580,7 @@ function positionChoicePanel(choice) {
   const box = choice.trigger.getBoundingClientRect();
   const below = innerHeight - box.bottom - 12;
   const above = box.top - Math.max(0, $('.app-header').getBoundingClientRect().bottom) - 12;
-  const upward = (mobileFilterMedia.matches && !!choice.root.closest('#filters')) || (below < 170 && above > below);
+  const upward = below < Math.min(260,choice.options.scrollHeight+4) && above > below;
   Object.assign(choice.options.style,{top:upward ? 'auto' : 'calc(100% + 5px)',bottom:upward ? 'calc(100% + 5px)' : 'auto',maxHeight:`${Math.max(40,Math.min(260,upward ? above : below))}px`});
   if (choice.root.closest('dialog') && typeof choice.options.showPopover === 'function') {
     // Let long menus extend outside the dialog without changing its size.
@@ -663,7 +692,22 @@ mobileFilterMedia.addEventListener('change', () => {
   setMobileFiltersOpen(false);
   syncCardSize();
 });
-window.addEventListener('pageshow', () => {
+function recoverGallery(){
+  if(!routeReady || document.hidden || !$('#card-dialog').hidden || !['catalog','illustrator','favorites'].includes(state.view))return;
+  const gallery=$('#gallery');
+  if(!gallery.childElementCount && results.length && $('#empty-state').hidden && !gallery.hasAttribute('aria-busy')){
+    appendCardBatch(false);
+  }else if((!gallery.childElementCount && $('#empty-state').hidden) || gallery.inert || gallery.hasAttribute('aria-busy')){
+    filterEngine?.close();filterEngine=null;
+    renderCardResults();
+  }else{
+    galleryObserver?.disconnect();
+    if(!$('#gallery-more').hidden)galleryObserver?.observe($('#gallery-more'));
+  }
+}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)requestAnimationFrame(recoverGallery)});
+window.addEventListener('pageshow', event => {
+  if(event.persisted)requestAnimationFrame(recoverGallery);
   syncChoiceSelects();
 });
 function closeFilterPanels(except) {
@@ -689,7 +733,7 @@ function positionFilterPanel(filter) {
   const headerBottom = Math.max(0, $('.app-header').getBoundingClientRect().bottom);
   const below = window.innerHeight - anchor.bottom - 12;
   const above = anchor.top - headerBottom - 12;
-  const upward = inSheet || (below < 170 && above > below);
+  const upward = below < Math.min(260,panel.scrollHeight+4) && above > below;
   const maxHeight = Math.max(40, Math.min(260, upward ? above : below));
   Object.assign(panel.style, {
     position: mobile ? 'absolute' : 'fixed', width: `${anchor.width}px`, maxWidth: `${anchor.width}px`,
@@ -737,6 +781,18 @@ function syncKeyboard(){
 window.visualViewport?.addEventListener('resize',syncKeyboard);
 document.addEventListener('focusin',syncKeyboard);
 document.addEventListener('focusout',()=>requestAnimationFrame(syncKeyboard));
+let editingTouch;
+document.addEventListener('touchstart',event=>{
+  const field=document.activeElement;
+  editingTouch=mobileFilterMedia.matches && event.touches.length===1 && field?.matches('input:not([type=checkbox]),textarea,[contenteditable=true]')
+    ? {field,y:event.touches[0].clientY}:null;
+},{passive:true});
+document.addEventListener('touchmove',event=>{
+  if(editingTouch && event.touches.length===1 && Math.abs(event.touches[0].clientY-editingTouch.y)>9){
+    editingTouch.field.blur();
+    editingTouch=null;
+  }
+},{passive:true});
 let dockTap;
 dock.addEventListener('touchstart',event=>{
   dockTap=null;
@@ -771,7 +827,14 @@ window.addEventListener('resize', () => { syncMobileFilters(); scheduleFilterPos
 window.addEventListener('scroll', event => {
   if (!(event.target instanceof Element) || !event.target.closest('.filter-options')) scheduleFilterPosition();
 }, true);
+$('#toolbar-top').addEventListener('click',returnToTop);
+window.addEventListener('resize',syncBackToTop);
 function syncBackToTop() {
+  const toolbar=$('.catalog-toolbar');
+  const pin=innerWidth>700 && toolbar.offsetWidth>0 && $('#toolbar-anchor').getBoundingClientRect().top<0 && $('#album-frame').getBoundingClientRect().bottom>toolbar.offsetHeight;
+  toolbar.classList.toggle('pinned',pin);
+  if(innerWidth>700 && toolbar.offsetWidth>0){backTop.hidden=true;return}
+
   const empty = state.view === 'expansions' ? $('#expansions-empty') : state.view === 'illustrators' ? $('#illustrators-empty') : null;
   backTop.hidden = ['competitive','home'].includes(state.view) || window.scrollY < 240 || (empty ? !empty.hidden : !results.length || $('.catalog-toolbar').getBoundingClientRect().bottom > 0);
   if (!backTop.hidden) positionBackTop();
@@ -793,7 +856,7 @@ function renderIllustrators() {
   section.restore();
 }
 function expansionDatesMarkup(set) {
-  return releaseDateRows(set).map(row => `<span class="regional-date">${row.region ? `<span class="region-code">${esc(row.region)}:</span>` : ''}${row.date ? `<time datetime="${esc(row.date)}" title="${esc(dateLabel(row.date))}">${shortDateLabel(row.date, '2-digit')}</time>` : '<span>N.D.</span>'}</span>`).join('');
+  return releaseDateRows(set).map(row => `<span class="regional-date">${set.id==='ANNIV_4'?'<span>Prevista</span> ':''}${row.region ? `<span class="region-code">${esc(row.region)}:</span>` : ''}${row.date ? `<time datetime="${esc(row.date)}" title="${esc(dateLabel(row.date)+(set.releaseDateDayDefault?' — giorno 1 convenzionale':''))}">${shortDateLabel(row.date, '2-digit')}</time>` : '<span>N.D.</span>'}</span>`).join('');
 }
 $('#compact-sets').addEventListener('click', event => {
   const compact = $('#expansions-grid').classList.toggle('compact-sets');
@@ -881,7 +944,7 @@ function prepareSection() {
   let filters;
   if (view === 'favorites') {
     key = location.hash.split('/')[0] + ':' + activeList().id;
-    filters = collectionRoute() ? [state.ownedSort,ownedFilters] : state.favoriteSort;
+    filters = [state[currentSortKey()],ownedFilters];
   } else if (view === 'illustrator') {
     key += ':' + illustrator;
     filters = [artistCardQuery,sort];
@@ -927,8 +990,9 @@ function readRoute() {
     detail.dispatchEvent(new Event('close'));
     cardOrigin=null;
     if(origin){
-      window.scrollTo({top:origin.top,behavior:'instant'});
       if(hash===origin.hash){
+        recoverGallery();
+        window.scrollTo({top:origin.top,behavior:'instant'});
         origin.trigger?.focus({preventScroll:true});
         return;
       }
@@ -953,8 +1017,13 @@ function readRoute() {
     $('#empty-state').hidden=true;
     $('#gallery-more').hidden=true;
   }
+  if(mobileFilterMedia.matches){
+    sectionPositions.clear();
+    window.scrollTo({top:0,behavior:'instant'});
+  }
   const route = routeSelection(location.hash, state.game);
   state.view = route.view;
+  if(state.view==='favorites'&&typeof album!=='undefined')album.readPage(hash);
   state.game = route.game;
   saveDeviceGame(state.game);
   syncHeaderGame();
@@ -1005,7 +1074,7 @@ function favoriteMarkup(card, detail = false, product=card.setId,language=card.i
   const label = remove ? `Rimuovi da ${listDisplayName(activeList())}` : on ? 'Gestisci liste' : 'Aggiungi ai preferiti';
   const heart = `<button class="${detail ? 'detail-favorite icon-button' : 'favorite-button'} ${on ? 'is-favorite' : ''}" data-favorite="${esc(card.id)}" ${libraryLoading ? 'disabled' : ''} aria-label="${esc(label)}: ${esc(card.name)} — ${esc(card.code)} — ${esc(card.variantLabel)}" aria-pressed="${on}">${icon('heart')}</button>`;
   const owned = isOwnedCard(card.id);
-  const actions=`<span class="card-actions"><button type="button" data-actions="${esc(card.id)}" aria-label="Azioni carta" aria-expanded="false">+</button>${heart}<button type="button" data-owned="${esc(card.id)}" data-product="${esc(product)}" data-language="${esc(language)}" aria-label="${owned?'Rimuovi dalla collezione':'Aggiungi alla collezione'}" aria-pressed="${owned}" ${libraryLoading?'disabled':''}>${icon('euro')}</button></span>`;
+  const actions=`<span class="card-actions"><button type="button" data-actions="${esc(card.id)}" aria-label="Azioni carta" aria-expanded="false">+</button>${heart}<button type="button" data-owned="${esc(card.id)}" data-product="${esc(product)}" data-language="${esc(language)}" aria-label="${owned?'Rimuovi dalla collezione':'Aggiungi alla collezione'}" aria-pressed="${owned}" ${libraryLoading?'disabled':''}>${icon(displayCurrency()==='USD'?'dollar':'euro')}</button></span>`;
   return detail ? `<span class="detail-action-slot">${actions}</span>` : actions;
 }
 function displayedPrint(card,saved) {
@@ -1028,7 +1097,7 @@ function previewCode(card, product) {
 function tile(card) {
   const list = ownedView() ? activeList() : null;
   const {image,product}=displayedPrint(card,list?.prints?.[card.id]);
-  const subtitle = previewCode(card,product)+(state.view==='favorites'?' · '+languageName(image.language):'');
+  const subtitle = previewCode(card,product);
   const purchase = list ? `<div class="purchase-price"><label for="price-${esc(card.id)}">Prezzo di acquisto</label><div class="purchase-price-controls"><div class="purchase-price-field"><input id="price-${esc(card.id)}" type="text" inputmode="decimal" lang="it" maxlength="9" data-purchase-price="${esc(card.id)}" aria-label="Prezzo di acquisto: ${esc(card.name)}"/><span class="purchase-currency" aria-hidden="true">€</span></div><button type="button" class="icon-button" data-confirm-price aria-label="Conferma prezzo" title="Conferma prezzo" disabled>${icon('check')}</button></div></div>` : '';
   return `<article class="card-tile" style="--tile-tint:${traitColors[cardTraits(card)[0]] || traitColors.Unknown}" data-card-game="${card.game}"><div class="card-art"><button class="art-open" data-open-card="${esc(card.id)}" aria-label="Apri ${esc(card.name)} — ${esc(card.code)} — ${esc(card.variantLabel)}"><img src="${image.image}" loading="lazy" alt="${esc(card.name)} — ${esc(card.variantLabel)}" width="${card.imageWidth}" height="${card.imageHeight}" decoding="async"/></button>${favoriteMarkup(card,false,product,image.language)}</div><div class="card-caption"><button class="card-name" data-open-card="${esc(card.id)}" title="${esc(card.name)}">${esc(card.name)}</button><p class="card-subtitle" title="${esc(subtitle)}">${esc(subtitle)}</p>${purchase}</div></article>`;
 }
@@ -1051,8 +1120,8 @@ function render(loading = false) {
   $('#competitive-page').hidden=state.view!=='competitive';
   $('.skip-link').href = home ? '#home-page' : '#gallery';
   $('.skip-link').textContent = home ? 'Vai al contenuto' : 'Vai alle carte';
-  $('#home-link').href = mobileFilterMedia.matches?'#catalogo/'+state.game:'#home';
-  $('#home-link').setAttribute('aria-label',mobileFilterMedia.matches?'Catalogo':'TCG Art Atlas — Homepage');
+  $('#home-link').href = '#home';
+  $('#home-link').setAttribute('aria-label','TCG Art Atlas — Homepage');
   $$('[data-view]').forEach(button => { const active = button.dataset.view === state.view || (state.view === 'illustrator' && button.dataset.view === 'illustrators'); button.classList.toggle('active', active); if (active) button.setAttribute('aria-current','page'); else button.removeAttribute('aria-current'); });
   if(ownedView()){for(const button of document.querySelectorAll('.view-tabs [data-view]')){button.classList.toggle('active',button.dataset.view==='collection');if(button.dataset.view==='collection')button.setAttribute('aria-current','page');else button.removeAttribute('aria-current');}}
   for (const button of $$('#mobile-list-tabs [data-view]')) {
@@ -1123,7 +1192,7 @@ function renderCardResults() {
   stopGalleryImages();
   const expansionNames = catalog.expansionNames;
   const filters = favorites ? {game:'all',art:'all',sort:collectionRoute()?state.ownedSort:state.favoriteSort,onlyFavorites:true} : artist ? {game:'all',art:'all',sort:state.sort,illustrator:state.illustrator,query:state.artistCardQuery,searchExpansions:true,expansionNames} : {...state,expansionNames};
-  const effectLanguage=activeSearchQuery(favorites ? (collectionRoute()?ownedFilters.query:"") : filters.query) ? document.documentElement.lang.split('-')[0] : '';
+  const effectLanguage=activeSearchQuery(favorites ? (ownedFilters.query) : filters.query) ? document.documentElement.lang.split('-')[0] : '';
   if(effectLanguage)filters.effectLanguage=effectLanguage;
   const commit = cards => {
   if (!cards || request !== renderCardResults.version || state.view !== view) return;
@@ -1137,7 +1206,7 @@ function renderCardResults() {
   }
   appendCardBatch(false);
   section?.restore();
-  $('#empty-state').hidden = !!results.length;
+  $('#empty-state').hidden = !!results.length || !!(favorites && typeof album!=='undefined' && album.side);
   if (!results.length && ownedView()) { $('#empty-state').textContent=activeList().favorites.length ? 'Nessuna carta corrisponde ai filtri.' : 'La collezione è vuota'; } else if (!results.length) {
     const emptyList = favorites && !activeList().favorites.length;
     $('#empty-state').innerHTML = `<p>${emptyList ? 'La lista è ancora vuota' : favorites ? 'Nessuna carta disponibile in questa lista' : 'Nessuna carta trovata.'}</p>${emptyList ? '<p class="secondary-text">Clicca sul bottone con il cuore delle carte che vuoi aggiungere</p><button class="secondary-button" data-view="catalog">Esplora il catalogo</button>' : favorites ? '' : `<button class="secondary-button filter-reset" data-action="reset" ${hasCatalogFilters(state) ? '' : 'disabled'}>${icon('reset')}<span>Azzera filtri</span></button>`}`;
@@ -1156,7 +1225,7 @@ function renderCardResults() {
       const byGame = new Map(entries);
       const sorted=sortByMarketPrice(cards,filters.sort,card=>{
         const {product,language} = displayedPrint(card,savedPrints?.[card.id]);
-        const price = priceEntry(byGame.get(card.game),card.id,product,language);
+        const price = priceEntry(byGame.get(card.game),card.id,product,language,card);
         const metric = marketPriceMetric(price);
         return metric ? price[metric] : null;
       });
@@ -1166,7 +1235,7 @@ function renderCardResults() {
   };
   if (favorites) {
     const owned=collectionRoute();
-    if ((owned && !ownedView()) || libraryLoading) { commit([]); $('#empty-state').hidden=true; return; }
+    if ((owned && !ownedView()) || libraryLoading) { $('#gallery').replaceChildren(); $('#gallery').setAttribute('aria-busy','true'); $('#empty-state').hidden=true; return; }
     const list=activeList();
     const draw=async()=>{
       if(owned)for(const id of [...list.favorites]){
@@ -1174,19 +1243,23 @@ function renderCardResults() {
         const key=id+'@lang-'+lang;
         if(!lang||!cardsById.has(key)||list.favorites.includes(key))continue;
         list.favorites[list.favorites.indexOf(id)]=key;
+        for(const page of Object.values(list.binder?.slots||{}))for(const pos of Object.keys(page))if(page[pos]===id)page[pos]=key;
         for(const map of [list.prints,list.purchases,list.notes])if(map&&Object.hasOwn(map,id)){map[key]=map[id];delete map[id]}
         syncLibraryIndexes();
       }
-      if (owned) {
+      {
+        if(typeof album!=='undefined' && album.side){
+          const cards=Object.values(album.slots()).map(id=>cardsById.get(id)).filter(Boolean);
+          commit(cards);return;
+        }
         if(effectLanguage){
           await prepareSearch(list.favorites.map(id=>cardsById.get(id))).catch(console.warn);
           if(request!==renderCardResults.version)return;
         }
-        const cards=filterOwnedCards(list.favorites,cardsById,{...ownedFilters,expansionNames,effectLanguage});
-        drawResults(orderedFilterCards(cards,{game:'all',sort:filters.sort}));
-      } else {
-        const cards=list.favorites.map(id=>cardsById.get(id)).filter(Boolean);
-        drawResults(orderedFilterCards(cards,filters));
+        if(typeof unpriced!=='undefined'&&unpriced&&unpriced.key!==listOrderKey())unpriced=null;
+        const ids=typeof unpriced!=='undefined'&&unpriced?list.favorites.filter(id=>unpriced.ids.has(id)):list.favorites;
+        const cards=filterOwnedCards(ids,cardsById,{...ownedFilters,expansionNames,effectLanguage});
+        drawResults(filters.sort==='custom'?cards:orderedFilterCards(cards,{game:'all',sort:filters.sort}));
       }
     };
     const missing=list.favorites.filter(id=>!cardsById.has(id)&&!unavailableListCards.has(id));
@@ -1199,7 +1272,7 @@ function renderCardResults() {
         if (request!==renderCardResults.version || state.view!==view || (owned && !ownedView())) return;
         draw();
         $('#export-list').disabled=false;
-        if (owned) renderOwnedSummary();
+        renderOwnedSummary();
       }).catch(error=>{if(request===renderCardResults.version)showCatalogError(error);});
     }
     return;
@@ -1207,25 +1280,32 @@ function renderCardResults() {
   const fallback = async () => { if(effectLanguage||hasPlayFilters(filters))await prepareSearch(catalog.cards.filter(c=>filters.game==='all'||c.game===filters.game)).catch(console.warn); if (request === renderCardResults.version && state.view === view) {const hits=filterCards(catalog.cards,filters);drawResults(priceSort(filters.sort)?hits:visibleCardResults(hits,filters.art))}; };
   if (typeof filterEngine !== 'undefined' && filterEngine) {
     $('#gallery').setAttribute('aria-busy','true');$('#gallery').inert=true;
-    filterEngine.search(filters).then(ids=>{if(ids)drawResults(ids.map(id=>cardsById.get(id)).filter(Boolean));}).catch(()=>{filterEngine?.close();filterEngine=null;fallback();});
+    filterEngine.search(filters).then(ids=>{if(request!==renderCardResults.version)return; if(ids?.length && !ids.some(id=>cardsById.has(id)) || !ids)return fallback();drawResults(ids.map(id=>cardsById.get(id)).filter(Boolean));}).catch(()=>{filterEngine?.close();filterEngine=null;fallback();});
   } else fallback();
 }
 function appendCardBatch(extend = true) {
   if (extend) visibleCount = Math.min(results.length,visibleCount + 100);
   const list = state.view === 'favorites' && ownedView() ? activeList() : null;
-  const batch = results.slice(0,visibleCount);
+  const book=typeof album!=='undefined' && state.view==='favorites' && album.side;
+  const batch=book ? [] : results.slice(0,visibleCount);
   const items = batch.map(card=>{
     const {image,product}=displayedPrint(card,list?.prints?.[card.id]);
     return {key:`${card.id}:${product}:${image.image}:${list?'collection':''}`,card};
   });
   stopGalleryImages();
-  reconcileChildren($('#gallery'),items,item=>markupNode(tile(item.card)));
+  if(book)album.renderPages();
+  else {
+    const gallery=$('#gallery');
+    if(gallery.firstElementChild?.classList.contains('album-sheet'))gallery.replaceChildren();
+    reconcileChildren(gallery,items,item=>markupNode(tile(item.card)));
+  }
   syncFavoriteButtons($('#gallery'));
-  if(list)for(const input of $('#gallery').querySelectorAll('[data-purchase-price]'))updatePurchaseEditor(input,list.purchases[input.dataset.purchasePrice]??1);
+  if(list)for(const input of $('#gallery').querySelectorAll('[data-purchase-price]'))showPurchase(input,list.purchases[input.dataset.purchasePrice]??1);
   for(const image of [...$('#gallery').querySelectorAll('img')].slice(0,12)){image.loading='eager';image.fetchPriority='high';}
   syncCardSize();
   stopGalleryImages = loadVisibleImages($('#gallery'));
-  const more = visibleCount < results.length;
+  if(typeof album!=='undefined')album.decorate();
+  const more = !book && visibleCount < results.length;
   $('#gallery-more').hidden = !more;
   $('#gallery-more').disabled = false;
   galleryObserver?.disconnect();
@@ -1250,9 +1330,354 @@ function resetFilters() {
 function collectionRoute(){return state.view==='favorites' && location.hash.split('/')[0]==='#collezione';}
 function ownedView(){return collectionRoute() && !!libraryStore?.scope?.uid;}
 const ownedFilters={query:''};
+function createAlbum(){
+  const grid=$('#gallery'),frame=$('#album-frame'),pager=$('#album-pager');
+  const view=$('#album-view'),size=$('#album-size'),color=$('#album-color'),density=$('#album-density');
+  for(const control of [view,size,density])segment(control);
+  const marker=document.createElement('div');
+  marker.id='insertion-line';marker.hidden=true;document.body.append(marker);
+  const picker=$('#pocket-picker'),search=$('#pocket-search'),choices=$('#pocket-options');
+  let current=0,key='',selected=null,drag=null,suppress=false,editing,pendingPage;
+  const book=()=>state.view==='favorites' && view.value==='book';
+  function settings(){
+    const list=activeList();
+    const binder=list.binder ||= {size:3,compact:false,color:'#49394c',slots:{2:{},3:{}}};
+    binder.pages ||= {2:1,3:1};
+    return binder;
+  }
+  function slots(){const config=settings();return config.slots[config.size]}
+  function readPage(hash){
+    const match=/^#(?:preferiti|collezione)\/(?:pokemon|onepiece)\/quaderno\/([^/]+)\/([23])\/([1-9]\d{0,5})$/.exec(hash);
+    pendingPage=match;
+    view.value=match?'book':'grid';
+    key='';unpriced=null;
+  }
+  function restorePage(){
+    if(!pendingPage||libraryLoading||(collectionRoute()&&!ownedView()))return;
+    const [,id,format,page]=pendingPage;
+    pendingPage=null;
+    const list=visibleLists().find(l=>encodeURIComponent(l.id)===id);
+    if(!list){view.value='grid';return}
+    selectList(list.id);settings().size=Number(format);
+    reset();current=Number(page)-1;
+  }
+  function address(){
+    if(!/^#(preferiti|collezione)(\/|$)/.test(location.hash))return;
+    const root=location.hash.split('/')[0]+'/'+state.game;
+    const next=book()?root+'/quaderno/'+encodeURIComponent(activeList().id)+'/'+settings().size+'/'+(current+1):root;
+    if(location.hash!==next)history.replaceState(history.state,'',next);
+  }
+  function reset(){
+    const next=listOrderKey()+'|'+view.value+'|'+(book()?settings().size:0);
+    if(next!==key){key=next;current=0;selected=null;picker.close()}
+  }
+  function renderPages(){
+    reset();
+    const config=settings(),count=config.size**2,positions=slots();
+    const total=config.pages[config.size];
+    current=Math.min(total-1,Math.max(0,current));
+    const spread=Math.ceil(current/2);
+    current=Math.max(0,spread*2-1);
+    const pages=spread?[2*spread-1,2*spread].filter(n=>n<total):[0];
+    address();
+    const fragment=document.createDocumentFragment();
+    if(!spread){
+      const cover=document.createElement('div');
+      cover.className='album-sheet inside-cover';
+      cover.setAttribute('aria-hidden','true');
+      fragment.append(cover);
+    }
+    for(const n of pages){
+      const page=document.createElement('section');page.className='album-sheet';page.dataset.page=n;
+      for(let i=0;i<count;i++){
+        const pos=n*count+i,card=cardsById.get(positions[pos]);
+        const pocket=document.createElement('div');pocket.className='pocket';pocket.dataset.pos=pos;
+        if(card){
+          const entry=markupNode(tile(card));
+          const remove=document.createElement('button');
+          remove.type='button';remove.className='unpin';remove.textContent='×';
+          remove.title='Rimuovi dal quaderno';remove.setAttribute('aria-label',remove.title);
+          $('.card-art',entry).append(remove);
+          pocket.append(entry);
+        }else{
+          const add=document.createElement('button');
+          add.type='button';add.className='album-pocket';add.textContent='+';
+          add.setAttribute('aria-label','Scegli una carta');pocket.append(add);
+        }
+        page.append(pocket);
+      }
+      fragment.append(page);
+    }
+    grid.replaceChildren(fragment);
+    frame.style.setProperty('--across',config.size);
+    frame.style.setProperty('--paper',config.color);
+    frame.classList.add('spread');
+    frame.classList.toggle('priced',ownedView());
+    frame.classList.toggle('compact',config.compact);
+    color.value=config.color;size.value=String(config.size);density.value=config.compact?'compact':'full';
+    const output=$('output',pager);
+    output.textContent=pages.map(n=>n+1).join('-')+' / '+total;
+    const last=pages.at(-1);
+    $('[data-turn="-1"]',pager).disabled=!spread;
+    $('[data-turn="1"]',pager).disabled=last>=total-1;
+    const filled=n=>Array.from({length:count},(_,i)=>positions[n*count+i]).some(Boolean);
+    $('#add-page').disabled=emptyBinderPages(config)>=10||(total+1)*count>1000000;
+    const deletes=$('#delete-pages');
+    deletes.replaceChildren();
+    for(const n of pages){
+      if(total===1||filled(n))continue;
+      const button=document.createElement('button');
+      button.type='button';button.dataset.removePage=n;
+      const label=document.createElement('span');
+      label.textContent='Elimina pagina';
+      button.append(label,' '+(n+1));
+      deletes.append(button);
+    }
+  }
+  function decorate(){
+    const lists=state.view==='favorites',open=book();
+    $('#missing-filter').hidden=!lists||open;
+    if(lists&&!open)syncMissingButton();
+    view.hidden=!lists;$('#list-query').hidden=!lists||open;$('#album-tools').hidden=!open;
+    frame.classList.toggle('book',open);pager.hidden=!open;
+    $('.catalog-search-controls').classList.toggle('list-mode',lists);
+    $('.catalog-search-controls').classList.toggle('book-mode',open);
+    if(!lists)return;
+    reset();
+    for(const entry of $$('.card-tile',grid)){
+      const id=$('[data-open-card]',entry).dataset.openCard;
+      let handle=$('.move-card',entry);
+      if(!handle){
+        handle=document.createElement('button');handle.type='button';handle.className='move-card';
+        handle.textContent='⠿';handle.title='Sposta carta';handle.setAttribute('aria-label','Sposta carta');
+        $('.card-art',entry).append(handle);
+      }
+      handle.dataset.move=id;
+      handle.setAttribute('aria-pressed',String(selected===id));
+    }
+  }
+  function saveBook(){
+    const list=activeList();
+    if(emptyBinderPages(settings())>10)list.binder=cleanBinder(list.binder,list.favorites).binder;
+    selected=null;persist();renderCardResults();
+  }
+  function move(from,target,after=false){
+    if(libraryLoading||!target)return;
+    if(book()){
+      const map=slots(),src=Object.keys(map).find(pos=>map[pos]===from),dest=target.closest('.pocket')?.dataset.pos;
+      if(src==null||dest==null||src===dest)return;
+      if(map[dest])map[src]=map[dest];else delete map[src];
+      map[dest]=from;saveBook();return;
+    }
+    const to=$('[data-open-card]',target)?.dataset.openCard;
+    const list=activeList(),order=results.map(c=>c.id);
+    const a=order.indexOf(from),b=order.indexOf(to);
+    if(a<0||b<0||a===b)return;
+    const at=b+(after?1:0)-(a<b?1:0);
+    if(at===a)return;
+    order.splice(at,0,order.splice(a,1)[0]);
+    const visible=new Set(order);
+    let i=0;
+    list.favorites=list.favorites.map(id=>visible.has(id)?order[i++]:id);
+    state[currentSortKey()]='custom';rememberListOrder('custom');
+    selected=null;syncSortOptions();persist();
+    const y=scrollY;
+    renderCardResults();
+    if(!ownedFilters.query && at>=visibleCount){visibleCount=Math.ceil((at+1)/100)*100;appendCardBatch(false)}
+    window.scrollTo({top:y,behavior:'instant'});
+  }
+  view.addEventListener('change',()=>{unpriced=null;syncMissingButton();selected=null;current=0;address();renderCardResults()});
+  size.addEventListener('change',()=>{settings().size=Number(size.value);current=0;saveBook()});
+  color.addEventListener('input',()=>frame.style.setProperty('--paper',color.value));
+  color.addEventListener('change',()=>{settings().color=color.value;persist()});
+  density.addEventListener('change',()=>{settings().compact=density.value==='compact';saveBook()});
+  // The outgoing and incoming sides rotate around the same spine.
+  function flip(turn,old,rect,under){
+    const incoming=turn>0?grid.firstElementChild:grid.lastElementChild;
+    const box=grid.getBoundingClientRect();
+    const duration=460;
+    const timing={duration,easing:'cubic-bezier(.36,.02,.28,1)'};
+    const side=turn>0?'left':'right';
+    incoming.style.transformOrigin=turn>0?'right center':'left center';
+    const target=incoming.getBoundingClientRect();
+    // Keep the previous facing page in place until the leaf covers it.
+    if(under&&under!==old&&grid.children.length===2){
+      under.inert=true;
+      under.setAttribute('aria-hidden','true');
+      under.querySelectorAll('[id]').forEach(node=>node.removeAttribute('id'));
+      under.classList.add('turning');
+      Object.assign(under.style,{left:(target.left-box.left)+'px',top:(target.top-box.top)+'px',width:target.width+'px',height:target.height+'px',zIndex:'0'});
+      incoming.style.zIndex='1';
+      grid.append(under);
+    }
+    const offset=turn>0?rect.left-target.right:rect.right-target.left;
+    old.inert=true;
+    old.setAttribute('aria-hidden','true');
+    old.querySelectorAll('[id]').forEach(node=>node.removeAttribute('id'));
+    old.classList.add('turning');
+    Object.assign(old.style,{left:(rect.left-box.left)+'px',top:(rect.top-box.top)+'px',width:rect.width+'px',height:rect.height+'px',transformOrigin:side+' center'});
+    grid.append(old);
+    const outgoing=old.animate([
+      {transform:'perspective(1400px) rotateY(0deg)'},
+      {transform:'perspective(1400px) translateX('+(-offset/2)+'px) rotateY('+(-90*turn)+'deg)',filter:'brightness(.62)',offset:.5},
+      {transform:'perspective(1400px) translateX('+(-offset)+'px) rotateY('+(-180*turn)+'deg)'}
+    ],timing);
+    outgoing.onfinish=outgoing.oncancel=()=>{
+      old.remove();
+      if(under!==old)under?.remove();
+    };
+    incoming.animate([
+      {transform:'perspective(1400px) translateX('+offset+'px) rotateY('+(180*turn)+'deg)'},
+      {transform:'perspective(1400px) translateX('+(offset/2)+'px) rotateY('+(90*turn)+'deg)',filter:'brightness(.68)',offset:.5},
+      {transform:'perspective(1400px) rotateY(0deg)'}
+    ],timing);
+  }
+  pager.addEventListener('click',event=>{
+    event.stopPropagation();
+    const button=event.target.closest('button');
+    if(!button||button.disabled||!book()||libraryLoading)return;
+    const config=settings(),count=config.size**2,positions=slots(),total=config.pages[config.size];
+    const turn=Number(button.dataset.turn);
+    grid.querySelectorAll('.turning').forEach(node=>node.remove());
+    const under=turn>0?grid.firstElementChild:grid.lastElementChild;
+    const old=turn>0?grid.lastElementChild:grid.firstElementChild;
+    const rect=old.getBoundingClientRect();
+    if(button.id==='add-page'||button.hasAttribute('data-remove-page')){
+      const adding=button.id==='add-page';
+      const page=adding?Math.min(total,current+(current?2:1)):Number(button.dataset.removePage);
+      const filled=n=>Object.keys(positions).some(pos=>Math.floor(pos/count)===n);
+      if(adding?emptyBinderPages(config)>=10:(total<=1||page>=total||filled(page)))return;
+      const delta=adding?1:-1;
+      for(const pos of Object.keys(positions).map(Number).sort((a,b)=>delta*(b-a))){
+        if(pos<page*count)continue;
+        positions[pos+delta*count]=positions[pos];delete positions[pos];
+      }
+      config.pages[config.size]+=delta;
+      current=adding?page:Math.min(current,total-2);
+      persist();
+    }else if(turn)current=Math.max(0,2*(Math.ceil(current/2)+turn)-1);
+    else return;
+    appendCardBatch(false);
+    if(turn&&!matchMedia('(prefers-reduced-motion: reduce)').matches)flip(turn,old,rect,under);
+  });
+  function populate(){
+    const used=new Set(Object.values(slots())),list=activeList();
+    const cards=filterOwnedCards(list.favorites,cardsById,{query:search.value}).filter(card=>!used.has(card.id));
+    $('#pocket-empty').hidden=!!cards.length;
+    choices.innerHTML=cards.map(card=>{
+      const {image,product}=displayedPrint(card,list.prints?.[card.id]);
+      return '<button type="button" data-place="'+esc(card.id)+'"><img loading="lazy" src="'+esc(image.image)+'" alt=""><strong>'+esc(card.name)+'</strong><small>'+esc(previewCode(card,product))+'</small></button>';
+    }).join('');
+    choices.scrollTop=0;
+  }
+  search.addEventListener('input',populate);
+  $('[data-picker-close]').addEventListener('click',()=>picker.close());
+  choices.addEventListener('click',event=>{
+    const id=event.target.closest('[data-place]')?.dataset.place;
+    if(!id||libraryLoading||!book()||editing.key!==key||!activeList().favorites.includes(id)||Object.values(slots()).includes(id)||slots()[editing.pos])return;
+    slots()[editing.pos]=id;picker.close();saveBook();
+  });
+  // Horizontal gestures start on the paper or a card, never on a drag handle.
+  let swipe;
+  grid.addEventListener('pointerdown',event=>{
+    swipe=null;
+    if(event.pointerType!=='touch'||!event.isPrimary||!book()||drag||
+      event.target.closest('[data-move],.card-actions,.unpin,.purchase-price,input,select'))return;
+    swipe={id:event.pointerId,x:event.clientX,y:event.clientY};
+  });
+  grid.addEventListener('pointercancel',()=>{swipe=null});
+  grid.addEventListener('pointerup',event=>{
+    const start=swipe;swipe=null;
+    if(!start||start.id!==event.pointerId||drag||!book())return;
+    const dx=event.clientX-start.x,dy=event.clientY-start.y;
+    if(Math.abs(dx)<42||Math.abs(dx)<Math.abs(dy)*1.6)return;
+    const stopTap=e=>{
+      if(e.pointerId===start.id||e.pointerType==='touch'){e.preventDefault();e.stopImmediatePropagation()}
+    };
+    document.addEventListener('click',stopTap,true);
+    setTimeout(()=>document.removeEventListener('click',stopTap,true),240);
+    const arrow=pager.querySelector(dx<0?'[data-turn="1"]':'[data-turn="-1"]');
+    if(!arrow.disabled)arrow.click();
+  });
+  grid.addEventListener('pointerdown',event=>{
+    const handle=event.target.closest('[data-move]');
+    if(!handle||event.button!==0||!event.isPrimary)return;
+    handle.setPointerCapture(event.pointerId);
+    drag={handle,id:event.pointerId,x:event.clientX,y:event.clientY};
+  });
+  grid.addEventListener('pointermove',event=>{
+    if(!drag||drag.id!==event.pointerId)return;
+    const dx=event.clientX-drag.x,dy=event.clientY-drag.y;
+    if(!drag.tile && Math.hypot(dx,dy)<6)return;
+    drag.tile=drag.handle.closest('.card-tile');
+    drag.tile.classList.add('lifting');
+    drag.tile.style.transform='translate('+dx+'px,'+dy+'px)';
+    marker.hidden=true;
+    drag.target?.classList.remove('landing','insert-before','insert-after');
+    drag.target=document.elementFromPoint(event.clientX,event.clientY)?.closest(book()?'#gallery .pocket':'#gallery .card-tile');
+    if(!drag.target&&!book()&&document.elementFromPoint(event.clientX,event.clientY)===grid){
+      drag.target=[...grid.querySelectorAll('.card-tile:not(.lifting)')].find(tile=>{
+        const box=tile.getBoundingClientRect();
+        return event.clientY>=box.top&&event.clientY<=box.bottom&&event.clientX>=box.left-12&&event.clientX<=box.right+12;
+      });
+    }
+    if(drag.target){
+      const rect=drag.target.getBoundingClientRect();
+      drag.after=event.clientX>rect.left+rect.width/2;
+      if(!book()){
+        const gap=parseFloat(getComputedStyle(grid).columnGap)||10;
+        marker.hidden=false;
+        Object.assign(marker.style,{top:rect.top+'px',height:rect.height+'px',left:(drag.after?rect.right+gap/2:rect.left-gap/2)+'px'});
+      }
+      drag.target.classList.add(book()?'landing':drag.after?'insert-after':'insert-before');
+    }
+    if(event.clientY<65||event.clientY>innerHeight-80)window.scrollBy(0,event.clientY<65?-22:22);
+  });
+  function drop(event){
+    if(!drag||event.pointerId!==drag.id)return;
+    const {tile,handle,target,after}=drag;drag=null;
+    marker.hidden=true;
+    target?.classList.remove('landing','insert-before','insert-after');
+    if(!tile)return;
+    tile.classList.remove('lifting');tile.style.transform='';
+    if(event.type==='pointerup'){
+      suppress=true;setTimeout(()=>suppress=false,350);
+      move(handle.dataset.move,target,after);
+    }
+  }
+  for(const name of ['pointerup','pointercancel','lostpointercapture'])grid.addEventListener(name,drop);
+  document.addEventListener('pointerdown',event=>{
+    const active=grid.querySelector('.touch-tools');
+    if(active&&!active.contains(event.target))active.classList.remove('touch-tools');
+  },true);
+  grid.addEventListener('click',event=>{
+    if(suppress){event.stopPropagation();suppress=false;return}
+    const pocket=event.target.closest('.pocket');
+    const touchTile=event.target.closest('.book.compact .card-tile:not(.touch-tools)');
+    if(touchTile&&event.pointerType==='touch'&&!event.target.closest('button.move-card,.unpin,.card-actions')){
+      event.stopPropagation();event.preventDefault();touchTile.classList.add('touch-tools');return;
+    }
+    if(pocket&&event.target.closest('.unpin,.album-pocket')){
+      event.stopPropagation();
+      if(event.target.closest('.unpin')){delete slots()[pocket.dataset.pos];saveBook()}
+      else if(selected)move(selected,pocket);
+      else{editing={key,pos:pocket.dataset.pos};search.value='';populate();picker.showModal()}
+      return;
+    }
+    const handle=event.target.closest('[data-move]');
+    if(!handle)return;
+    event.stopPropagation();
+    if(selected && selected!==handle.dataset.move){
+      const after=results.findIndex(c=>c.id===selected)<results.findIndex(c=>c.id===handle.dataset.move);
+      move(selected,handle.closest('.card-tile'),after);
+    }else {selected=selected?null:handle.dataset.move;decorate()}
+  },true);
+  return {get side(){return book()?settings().size:0},slots,renderPages,decorate,readPage,restorePage};
+}
 let ownedSize='medium';
 function syncCardSize() {
   const select = $('#card-size'), owned = collectionRoute();
+
   select.querySelector('option[value=small]').hidden = owned;
   select.value = owned ? ownedSize : state.size;
   $('#gallery').dataset.size = select.value;
@@ -1294,35 +1719,99 @@ const isOwnedCard = id => ownedIds.has(id);
 function memberLists(id) {
   return collection.lists.filter(list => list.favorites.includes(id)).map(list => list.id);
 }
-let ownedCurrency='EUR';
-$('#owned-currency').addEventListener('click',event=>{
+// Purchases stay in EUR in the library and exports. Keep the rate used by each edit.
+function purchaseRate(){
+  const fx=globalThis.ATLAS_USD?.fx||{};
+  return displayCurrency()==='USD' ? fx[Object.keys(fx).sort().at(-1)]||0 : 1;
+}
+function setPurchaseUnit(input){
+  const usd=displayCurrency()==='USD', rate=purchaseRate();
+  if(input.dataset.rate && Number(input.dataset.rate)!==rate && input.value){
+    const draft=Number(input.value.replace(',','.'));
+    if(Number.isFinite(draft)&&rate>0)input.value=input.dataset.validPrice=(draft*rate/Number(input.dataset.rate)).toFixed(2).replace('.',',');
+  }
+  input.dataset.rate=String(rate);
+  input.disabled=!rate;
+  if(input.id==='owned-amount'){
+    $('#owned-price-field').firstChild.textContent=usd?'Prezzo di acquisto ($) · facoltativo':'Prezzo di acquisto (€) · facoltativo';
+  }else input.parentElement.querySelector('.purchase-currency').textContent=usd?'$':'€';
+  return rate;
+}
+function showPurchase(input,amount,reset=false){
+  const rate=setPurchaseUnit(input);
+  updatePurchaseEditor(input,Math.round(amount*rate*100)/100,reset);
+  if(!rate)input.placeholder='—';
+}
+function purchaseEuros(input,optional=false){
+  const value=parsePurchaseInput(input.value,{optional});
+  if(!value)return 0;
+  return purchasePrice(value/Number(input.dataset.rate));
+}
+function syncCurrency(){
+  for(const button of $$('[data-owned]'))button.innerHTML=icon(displayCurrency()==='USD'?'dollar':'euro');
+  for(const button of $$('#account-currency button'))button.setAttribute('aria-pressed',String(button.dataset.unit===displayCurrency()));
+}
+syncCurrency();
+$('#account-currency').addEventListener('click',event=>{
   const unit=event.target.closest('[data-unit]')?.dataset.unit;
-  if(unit && unit!==ownedCurrency){ownedCurrency=unit;renderOwnedSummary();}
+  if(!unit||unit===displayCurrency())return;
+  if(libraryStore?.scope?.uid){
+    if(libraryLoading||!libraryStore.scope.ready)return;
+    collection.currency=accountCurrency=unit;
+    persist();
+  }else localStorage.setItem('atlas.currency',unit);
+  syncCurrency();
+
+  for(const plot of $$('.history-plot'))if(plot.cmReady)trendChart(plot);
+  if(state.view==='favorites'){
+    if(ownedView())for(const input of $$('#gallery [data-purchase-price]'))showPurchase(input,activeList().purchases[input.dataset.purchasePrice]??1);
+    renderOwnedSummary();
+  }
+});
+function syncMissingButton(){
+  const button=$('#missing-filter');
+  button.setAttribute('aria-checked',String(!!unpriced));
+  button.disabled=libraryLoading||$('#owned-summary').listKey!==listOrderKey();
+}
+$('#missing-filter').addEventListener('click',()=>{
+  const panel=$('#owned-summary');
+  if(panel.listKey!==listOrderKey()||album.side)return;
+  unpriced=unpriced?null:{key:panel.listKey,ids:panel.missingIds};
+  syncMissingButton();renderCardResults();
 });
 async function renderOwnedSummary(){
   const list=activeList(), panel=$('#owned-summary'), generation=panel.generation=(panel.generation||0)+1;
   const ids=list.favorites;
-  const spent=ids.reduce((sum,id)=>sum+(list.purchases[id]??1),0);
+  const spent=ids.reduce((sum,id)=>sum+(list.purchases?.[id]??1),0);
   $('#owned-spent').textContent='…';
   $('#owned-value').textContent='…';
-  $('#owned-missing').hidden=true;
-  const {value,missing,rate}=await collectionValue(list,cardsById);
-  if(panel.generation!==generation || !ownedView()) return;
-  if(!(rate>0)) ownedCurrency='EUR';
-  for(const button of $$('#owned-currency button')){
-    button.disabled=button.dataset.unit==='USD' && !(rate>0);
-    button.setAttribute('aria-pressed',String(button.dataset.unit===ownedCurrency));
+  $('#owned-missing span').textContent='';
+  const {value,missing,missingIds,rate}=await collectionValue(list,cardsById);
+  if(panel.generation!==generation || state.view!=='favorites' || activeList().id!==list.id) return;
+  panel.listKey=listOrderKey();panel.missingIds=missingIds;
+  if(unpriced){
+    const previous=unpriced.ids;
+    unpriced=unpriced.key===panel.listKey?{key:panel.listKey,ids:missingIds}:null;
+    if(!unpriced||previous.size!==missing||[...previous].some(id=>!missingIds.has(id)))renderCardResults();
   }
+  syncMissingButton();
+  const ownedCurrency=displayCurrency();
   const format=new Intl.NumberFormat(globalThis.TCG_I18N?.locale||'it-IT',{minimumFractionDigits:2,maximumFractionDigits:2});
-  const money={format:n=>(ownedCurrency==='USD'?'$ ':'€ ')+format.format(n)};
+  const money={format:n=>!Number.isFinite(n)?'—':(ownedCurrency==='USD'?'$ ':'€ ')+format.format(n)};
   const multiplier=ownedCurrency==='USD'?rate:1;
+  if(ownedView())for(const input of $$('#gallery [data-purchase-price]')){
+    showPurchase(input,list.purchases[input.dataset.purchasePrice]??1);
+  }
   $('#owned-spent').textContent=money.format(spent*multiplier);
   $('#owned-value').textContent=missing && missing===ids.length?'N.D.':money.format(value*multiplier);
-  $('#owned-missing').textContent=missing===1?'Prezzo non disponibile per 1 carta':`Prezzo non disponibile per ${missing} carte`;
-  $('#owned-missing').hidden=!missing;
+  $('#owned-missing span').textContent=missing===1?'Prezzo non disponibile per 1 carta':`Prezzo non disponibile per ${missing} carte`;
+  if(!missing)$('#owned-missing span').textContent='';
 }
 function renderFavoriteLists() {
-  $('#owned-summary').hidden=!ownedView();
+  album.restorePage();
+  $('#owned-summary').hidden=libraryLoading;
+  if(!libraryLoading&&activeList()&&unpriced?.key!==listOrderKey())unpriced=null;
+  $('#owned-spent').parentElement.hidden=!ownedView();
   const lists=visibleLists(), owned=collectionRoute(), list=activeList(), loading=libraryLoading || (owned && !ownedView());
   $('#list-page-title').textContent=owned ? 'Organizza le tue Collezioni' : 'Organizza i tuoi Preferiti';
   selectList(list.id);
@@ -1336,7 +1825,7 @@ function renderFavoriteLists() {
   $('#export-list').disabled=loading || list.favorites.some(id=>!cardsById.has(id)&&!unavailableListCards.has(id));
   $('#delete-list').disabled = loading || lists.length === 1;
   $('#clear-list').disabled = loading || !list.favorites.length && !Object.keys(list.notes).length;
-  if (ownedView() && !libraryLoading) renderOwnedSummary();
+  if (!loading && list.favorites.every(id=>cardsById.has(id)||unavailableListCards.has(id))) renderOwnedSummary();
 }
 function refreshFavorites(message, changedIds) {
   persist();
@@ -1446,6 +1935,7 @@ function openPurchaseDialog(button) {
   syncChoiceSelects();
   $('#owned-amount').value='';
   $('#owned-amount').dataset.validPrice='';
+  if(!setPurchaseUnit($('#owned-amount')))loadMarketUSD(['onepiece']).then(()=>setPurchaseUnit($('#owned-amount')));
   syncPurchaseDialog();
   dialog.showModal();
   choiceSelects.get(select).trigger.focus({preventScroll:true});
@@ -1687,9 +2177,9 @@ $('#expansion-category').addEventListener('change', event => {
   renderExpansions();
 });
 bindSearchInput($('#search'), state, 'query', renderCardResults, {delay:160,active:()=>state.view==='catalog'});
-bindSearchInput($('#owned-search'), ownedFilters, 'query', renderCardResults, {active:ownedView});
+bindSearchInput($('#owned-search'), ownedFilters, 'query', renderCardResults, {active:()=>state.view==='favorites'});
 $('.app-header').addEventListener('click',event=>{
-  if(mobileFilterMedia.matches){ event.preventDefault();navigate('catalog'); }
+  if(mobileFilterMedia.matches){ event.preventDefault();navigate('home'); }
   else if(event.target.closest('#home-link')){event.preventDefault();navigate('home');}
 });
 $('.skip-link').addEventListener('click', event => { event.preventDefault(); const target = state.view === 'home' ? $('#home-page') : $('#gallery'); target.focus({preventScroll:true}); target.scrollIntoView({block:'start'}); });
@@ -1704,6 +2194,7 @@ for (const [id, filterKey] of [['art-filter', 'art'], ['sort', 'sort'], ['card-s
     const key = id === 'sort' ? currentSortKey() : filterKey;
     if (state[key] === event.target.value) return;
     state[key] = event.target.value;
+    if(id==='sort' && state.view==='favorites')rememberListOrder(state[key]);
     renderCardResults();
   });
 }
@@ -1774,7 +2265,7 @@ $('#owned-purchase-form').addEventListener('submit',event=>{
   const removing=previous.includes(listId);
   let purchase;
   if (!removing) {
-    try { purchase={product,language,listId,amount:parsePurchaseInput($('#owned-amount').value,{optional:true})}; } catch(error) { toast(error.message); return; }
+    try { purchase={product,language,listId,amount:purchaseEuros($('#owned-amount'),true)}; } catch(error) { toast(error.message); return; }
   }
   dialog.close();
   saveCardMemberships(id,previous,removing ? previous.filter(key=>key!==listId) : [...previous,listId],purchase);
@@ -1817,8 +2308,8 @@ $('#gallery').addEventListener('click',event=>{
   const list=activeList(),id=input.dataset.purchasePrice;
   if(!Object.hasOwn(list.purchases,id))return;
   try {
-    list.purchases[id]=parsePurchaseInput(input.value);
-    updatePurchaseEditor(input,list.purchases[id],true);
+    list.purchases[id]=purchaseEuros(input);
+    showPurchase(input,list.purchases[id],true);
     persist();
     renderOwnedSummary();
   } catch(error) {
@@ -2019,6 +2510,16 @@ function displayPrints(card) {
       display.setIds=[product.id,product.setId];
       display.releaseDate=product.releaseDate||display.releaseDate;
     }
+    if(/^ANNIV_[1-4]$/.test(print.setId) && !display.releaseDate){
+      const region=/Chinese/i.test(print.seriesName)?'cn':/English/i.test(print.seriesName)?'en':'jp';
+      const date=product?.editionDates?.[region];
+      if(date){
+        display.releaseDate=date;
+        display.releaseDateDayDefault=true;
+        display.releaseDateSharedJapanese=print.setId==='ANNIV_4';
+        display.estimatedRelease=print.setId==='ANNIV_4';
+      }
+    }
     if (product?.collection) display.printOrigin=collectionProvenance(print,product);
     return display;
   });
@@ -2106,6 +2607,8 @@ function initialize() {
       onChange(value,{uid,loading}) {
         const changed = JSON.stringify(collection) !== JSON.stringify(value) || libraryLoading !== loading;
         collection = validateLibrary(value); libraryLoading = loading;
+        accountCurrency=uid?(collection.currency||'EUR'):undefined;
+        syncCurrency();
         restoreAccountPreferences(uid,loading);
         if (routeReady && changed) { render(); if (!$('#card-dialog').hidden) openCard(cardDialog.currentCardId,'refresh'); }
       },

@@ -1,7 +1,8 @@
 // Listini, storico e valutazione delle collezioni.
 
 function cardmarketQuote(data, card, productId, language) {
-  const entry = !data?.game || data.game === card.game ? priceEntry(data,card.id,productId,language) : undefined;
+  const entry = !data?.game || data.game === card.game ? priceEntry(data,card.id,productId,language)
+    ?? (card.regionalSourceId && card.imageLanguage===language ? priceEntry(data,card.regionalSourceId,card.regionalSourceProduct,language) : undefined) : undefined;
   const marketLanguage = {en:1,ja:7}[language];
   const game = card.game === 'pokemon' ? 'Pokemon' : 'OnePiece';
   const savedLink = card.marketLinks?.[language];
@@ -12,14 +13,15 @@ function cardmarketQuote(data, card, productId, language) {
   }
   const hasTrend = Number.isFinite(entry.trend) && entry.trend > 0;
   const metric = marketPriceMetric(entry);
-  return {idProduct:entry.idProduct,trend:entry.trend,price:metric ? '€ '+new Intl.NumberFormat('it-IT',{minimumFractionDigits:2,maximumFractionDigits:2}).format(entry[metric]) : 'N.D.', hasTrend, metric, matched:true, sourceName:entry.sourceName || '', date:data.createdAt?.slice(0,10) || '', url:directLink || `https://www.cardmarket.com/${game}/Products?idProduct=${entry.idProduct}&language=${marketLanguage}`};
+  return {idProduct:entry.idProduct,trend:entry.trend,low:entry.low,price:metric ? '€ '+new Intl.NumberFormat('it-IT',{minimumFractionDigits:2,maximumFractionDigits:2}).format(entry[metric]) : 'N.D.', hasTrend, metric, matched:true, sourceName:entry.sourceName || '', date:data.createdAt?.slice(0,10) || '', url:directLink || `https://www.cardmarket.com/${game}/Products?idProduct=${entry.idProduct}&language=${marketLanguage}`};
 }
 function marketPriceMetric(entry) {
-  return entry && ['trend','low','avg1','avg7','avg30','avg'].find(field => Number.isFinite(entry[field]) && entry[field] > 0) || null;
+  return entry && ['low','trend','avg1','avg7','avg30','avg'].find(field => Number.isFinite(entry[field]) && entry[field] > 0) || null;
 }
 const priceIndexes = new WeakMap();
-function priceEntry(guide,cardId,product,language){
+function priceEntry(guide,cardId,product,language,card){
   if(!guide)return;
+  if(card?.regionalSourceId&&card.imageLanguage===language)return priceEntry(guide,cardId,product,language)??priceEntry(guide,card.regionalSourceId,card.regionalSourceProduct,language);
   let index=priceIndexes.get(guide);
   if(!index){
     index=new Map(guide.entries.map(entry=>[JSON.stringify([entry.cardId,entry.productId,entry.language]),entry]));
@@ -64,7 +66,11 @@ function convertMarket(price,from,to,rates,date){
   return fx?(from==='USD'?price/fx.rate:price*fx.rate):null;
 }
 const localDevelopment = globalThis.location?.protocol === 'file:' || ['localhost','127.0.0.1','[::1]'].includes(globalThis.location?.hostname);
-let chartCurrency='EUR';
+let accountCurrency;
+function displayCurrency(){
+  if(accountCurrency)return accountCurrency;
+  try{return localStorage.getItem('atlas.currency')==='USD'?'USD':'EUR'}catch{return 'EUR'}
+}
 function trendChart(plot){
   if(!plot?.isConnected||!plot.usdReady||!plot.cmReady)return;
   const {guide,quote,usd,product,dual}=plot,fx=usd?.fx||{};
@@ -73,7 +79,8 @@ function trendChart(plot){
   const day=i=>new Date(Date.parse(date)-i*86400000).toISOString().slice(0,10);
   const items=Array.from({length:31},(_,i)=>{
     const d=day(30-i);
-    const cm=d===quote?.date?quote.trend:guide?.history?.[d]?.[quote?.idProduct]?.[0];
+    const row=guide?.history?.[d]?.[quote?.idProduct];
+    const cm=d===quote?.date?(quote.low>0?quote.low:quote.trend):(row?.[1]>0?row[1]:row?.[0]);
     const tcg=product&&(d===usd.date?product[1]:usd.history?.[d]?.[product[0]]);
     return {d,cm,tcg};
   });
@@ -83,15 +90,7 @@ function trendChart(plot){
     r.tcg=dual?10+Math.cos(i/3)+i/15:null;
   });
   const series=[['cm','Cardmarket','EUR','#2168ac'],['tcg','TCGplayer','USD','#ad7300']].filter(([key])=>items.some(row=>row[key]>0));
-  const select=plot.parentElement.querySelector('.chart-currency');
-
-  const canConvert=series.every(([key,,from])=>items.every(row=>!row[key]||rateOn(fx,row.d)));
-  const currency=canConvert?chartCurrency:series[0]?.[2]||'EUR';
-  for(const button of select.querySelectorAll('[data-currency]')){
-    button.setAttribute('aria-pressed',String(button.dataset.currency===currency));
-    button.disabled=!canConvert||!series.length;
-    button.onclick=()=>{chartCurrency=button.dataset.currency;trendChart(plot)};
-  }
+  const currency=displayCurrency();
   plot.replaceChildren();
   if(!series.length){plot.textContent='—';return}
   const fmt=new Intl.NumberFormat(document.documentElement.lang||'it',{minimumFractionDigits:2,maximumFractionDigits:2});
@@ -110,6 +109,7 @@ function trendChart(plot){
   });
   plot.append(legend);
   const prices=lines.flatMap(l=>l.values).filter(v=>v!=null);
+  if(!prices.length){plot.textContent='—';return}
   const lo=Math.min(...prices),hi=Math.max(...prices),margin=Math.max(.02,(hi-lo)*.08);
   const min=Math.max(0,lo-margin),max=hi+margin;
   const ns='http://www.w3.org/2000/svg';
@@ -149,7 +149,7 @@ async function collectionValue(list, cardsById) {
   const guides=new Map(rows);
   const fx=usd.onepiece?.fx||{};
   const rate=fx[Object.keys(fx).sort().at(-1)];
-  let value=0, missing=0;
+  let value=0;const missingIds=new Set();
   const today=new Date().toLocaleDateString('sv-SE',{timeZone:'Europe/Rome'}), day=Date.parse(today);
   const guideDates=new Map([...guides].map(([game,guide])=>[game,{
     age:(day-Date.parse(guide?.createdAt?.slice(0,10)))/86400000,
@@ -162,8 +162,8 @@ async function collectionValue(list, cardsById) {
     const card=cardsById.get(id),guide=guides.get(card?.game),lang=list.prints?.[id]?.language||card?.imageLanguage||card?.imageVersions?.[0]?.language;
     const savedProduct=list.prints?.[id]?.product;
     const product=savedProduct || card?.productVersions?.[0]?.productId || card?.productId || card?.setId;
-    const entry=card && priceEntry(guide,id,product,lang);
-    if (!card) { missing++; continue; }
+    const entry=card && priceEntry(guide,id,product,lang,card);
+    if (!card) { missingIds.add(id); continue; }
     const {age:guideAge,history}=guideDates.get(card.game);
     const lows=[];
     if(entry) for (const rows of history) if (rows[entry.idProduct]?.[1]>0) lows.push(rows[entry.idProduct][1]);
@@ -172,7 +172,7 @@ async function collectionValue(list, cardsById) {
     const dollars=lang==='en' && usd[card.game]?.quotes?.[id]?.[1];
     if(amount>0)value+=amount;
     else if(dollars>0 && rate>0)value+=dollars/rate;
-    else missing++;
+    else missingIds.add(id);
   }
-  return {value,missing,rate};
+  return {value,missing:missingIds.size,missingIds,rate};
 }

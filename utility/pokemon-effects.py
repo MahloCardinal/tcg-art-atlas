@@ -54,6 +54,7 @@ for f in catalog['cardFiles']:
         candidates=by_folder.get(folder,set())
         if len(candidates)!=1:candidates={mapping.get(c['setId'])}
         if folder in subsets:candidates=candidates|{subsets[folder]}
+        if c.get('checklistId'):candidates={c['checklistId']}
         if jp:candidates={jp}
         matches=[cards[k,number] for k in candidates if (k,number) in cards and norm(c['name'])==norm(cards[k,number]['name'])]
         d=matches[0] if len(matches)==1 else None
@@ -125,6 +126,7 @@ for c in all_cards:
                 prefix=next((v for k,v in prefixes.items() if c['id'].startswith(k)),())
                 matches=[v for v in options.values() if v.startswith(prefix) and by_id[v]['name']==c['name']]
                 if len(matches)==1:ref=matches[0]
+    if not ref and c.get('regionalSourceId'):ref=known.get(c['regionalSourceId'])
     if not ref:continue
     part=sum(ref.encode())%16
     parts[part][ref]=rules[ref]

@@ -122,7 +122,7 @@ test('La pagina preferiti mostra entrambi i giochi e distingue una lista vuota',
   const {context,document}=fixture();
   document.body.innerHTML='<div id="gallery"></div><div id="empty-state"></div><button id="reset-filters"></button>';
   const cards=['pokemon','onepiece'].map((game,index)=>({id:String(index),game,name:game,code:String(index),image:game+'.webp',artworkGroup:game})),favorites=['0','1'];
-  Object.assign(context,{catalog:{cards},state:{view:'favorites',game:'pokemon'},galleryObserver:undefined,visibleCount:0,results:[],
+  Object.assign(context,{catalog:{cards},ownedFilters:{query:""},state:{view:'favorites',game:'pokemon'},galleryObserver:undefined,visibleCount:0,results:[],
     $:selector=>document.querySelector(selector),stopGalleryImages:()=>{},cardsById:new Map(cards.map(card=>[card.id,card])),libraryLoading:false,unavailableListCards:new Set(),activeList:()=>({favorites}),collectionRoute:()=>false,ownedView:()=>false,renderFilterChips:()=>{},syncBackToTop:()=>{}});
   new Script(source.slice(source.indexOf('function renderCardResults('),source.indexOf('function appendCardBatch('))+`function appendCardBatch(){document.querySelector('#gallery').replaceChildren(...results.map(card=>{const node=document.createElement('article');node.dataset.game=card.game;return node;}));}`).runInContext(context);
   for(const game of ['pokemon','onepiece']){
@@ -226,12 +226,12 @@ test('Una scansione aggiornata cambia cache senza cambiare ID e percorso della c
   assert.equal(note.image,card.image,'Le segnalazioni conservano il percorso canonico, senza parametri di cache');
 });
 
-test('I prezzi preferiscono Trend e minimo, poi la media più recente, senza mescolare stampe o lingue',async()=>{
+test('I prezzi preferiscono minimo e Trend, poi la media più recente, senza mescolare stampe o lingue',async()=>{
   const {context,document}=fixture(),quote=runInContext('cardmarketQuote',context);
   const card={id:'chopper',game:'onepiece',code:'OP18-010'},entry={cardId:card.id,productId:'OP18',language:'ja',idProduct:926606,trend:10,low:9,avg1:8,avg7:7,avg30:6,avg:5};
   const data={createdAt:'2026-12-03T02:00:00Z',entries:[entry]};
-  const expected=[['trend','€ 10,00'],['low','€ 9,00'],['avg1','€ 8,00'],['avg7','€ 7,00'],['avg30','€ 6,00'],['avg','€ 5,00']];
-  for(const [metric,price]of expected){const actual=quote(data,card,'OP18','ja');assert.equal(actual.metric,metric);assert.equal(actual.price,price);assert.equal(actual.hasTrend,metric==='trend');assert.ok(actual.url.endsWith('idProduct=926606&language=7'));entry[metric]=null;}
+  const expected=[['low','€ 9,00'],['trend','€ 10,00'],['avg1','€ 8,00'],['avg7','€ 7,00'],['avg30','€ 6,00'],['avg','€ 5,00']];
+  for(const [metric,price]of expected){const actual=quote(data,card,'OP18','ja');assert.equal(actual.metric,metric);assert.equal(actual.price,price);assert.equal(actual.hasTrend,entry.trend>0);assert.ok(actual.url.endsWith('idProduct=926606&language=7'));entry[metric]=null;}
   assert.equal(quote(data,card,'OP18','ja').price,'N.D.');
   for(const invalid of [0,-1,NaN,Infinity,'0.02']){for(const [field]of expected)entry[field]=invalid;assert.equal(quote(data,card,'OP18','ja').metric,null);}
   Object.assign(entry,{trend:null,low:null,avg1:0.02,avg7:0.03,avg30:0.04,avg:0.05});
@@ -357,7 +357,9 @@ test('Jungle e Fossil hanno scansioni distinte e Pidgeot mostra il numero della 
   const view=scyther.imageVersions.find(v=>v.language==='en');
   const translated=localizedPrint(catalog.cards,scyther,view);
   assert.equal(cardPrintCode(translated),'#006/159');
-  assert.equal(translated.id,scyther.id);
+  assert.equal(translated.id,'pk-cc_crown-zenith-006');
+  assert.equal(translated.regionalSourceId,scyther.id);
+  assert.equal(translated.image,view.image);
   assert.equal(cardPrintCode(scyther),'#001/068');
   const magmortar=catalog.cards.find(c=>c.id==='pk-jp_dragon-blade-008');
   const english=localizedPrint(catalog.cards,magmortar,magmortar.imageVersions.find(v=>v.language==='en'));
@@ -516,17 +518,20 @@ test('La prima apertura di ogni filtro posiziona solo il menu e conserva tutte l
   const filter=document.querySelector('#set-filter'), panel=filter.querySelector('.filter-options');
   let visible=false;
   panel.matches=selector=>selector===':popover-open' && visible;
-  panel.showPopover=()=>{
-    assert.equal(panel.style.top,'auto');
-    assert.equal(panel.style.bottom,'805px');
-    assert.equal(panel.style.width,'119px','La tendina lascia libero il pulsante di chiusura');
-    visible=true;
-  };
+  panel.showPopover=()=>{visible=true;};
+  Object.defineProperty(panel,'scrollHeight',{value:230});
   panel.hidePopover=()=>{visible=false;};
   filter.querySelector('summary').dispatchEvent(new document.defaultView.Event('click',{bubbles:true}));
   assert.equal(panel.getAttribute('popover'),'manual','La tendina è nascosta prima del toggle nativo');
   assert.equal(visible,false);
   filter.open=true;filter.dispatchEvent(new document.defaultView.Event('toggle'));
+  assert.equal(panel.style.top,'137px');
+  assert.equal(panel.style.bottom,'auto');
+  assert.equal(panel.style.width,'160px');
+  filter.querySelector('.filter-value').getBoundingClientRect=()=>({left:20,top:800,bottom:832,width:160});
+  context.positionFilterPanel(filter);
+  assert.equal(panel.style.top,'auto');
+  assert.equal(panel.style.bottom,'105px');
   assert.equal(visible,true);
   filter.open=false;filter.dispatchEvent(new document.defaultView.Event('toggle'));
   assert.equal(visible,false);
@@ -547,7 +552,7 @@ test('Il dialogo di acquisto consente di salvare senza spesa e usa un menu della
   Object.assign(context,{$,personalLists:()=>[list],memberLists:()=>[],libraryLoading:false,libraryStore:{scope:{uid:'user'}},
     saveCardMemberships:(id,previous,next,purchase)=>{saved=purchase;},innerHeight:780,mobileFilterMedia:{matches:false},closeFilterPanels(){}});
   const section=(start,end)=>source.slice(source.indexOf(start),source.indexOf(end,source.indexOf(start)));
-  new Script(section('function syncPurchaseDialog()', 'function openPurchaseDialog(')+
+  new Script(section('function purchaseEuros(', 'function syncCurrency(')+section('function syncPurchaseDialog()', 'function openPurchaseDialog(')+
     section("$('#purchase-list').addEventListener","$('#favorite-form').addEventListener")+
     section('function openChoicePanel(choice)', 'for (const id of')).runInContext(context);
   context.syncPurchaseDialog();
@@ -555,6 +560,9 @@ test('Il dialogo di acquisto consente di salvare senza spesa e usa un menu della
   form.dispatchEvent(new document.defaultView.Event('submit'));
   assert.equal(saved.amount,0);
   assert.equal(saved.listId,'test');
+  input.dataset.rate='1.25';
+  input.value='12,50';
+  assert.equal(context.purchaseEuros(input),10);
   input.value='1,001';context.syncPurchaseDialog();
   assert.equal($('#owned-save').disabled,true);
   const root=$('#purchase-list-field'),trigger=document.createElement('button'),options=document.createElement('div');

@@ -256,6 +256,46 @@ function validateCollection(value, knownIds) {
   return { schemaVersion: 1, favorites: [...new Set(value.favorites.map(currentPrintId))].filter(id => !ids || ids.has(id)), notes };
 }
 
+function emptyBinderPages({size,pages,slots}){
+  return pages[size]-new Set(Object.keys(slots[size]).map(pos=>Math.floor(pos/(size*size)))).size;
+}
+function cleanBinder(binder,ids){
+  if(!binder || typeof binder!=='object')return {};
+  const allowed=new Set(ids);
+  const slots={};
+  for(const size of [2,3]){
+    const seen=new Set();
+    slots[size]={};
+    for(const [index,id] of Object.entries(binder.slots?.[size]||{})){
+      if(!/^(0|[1-9][0-9]{0,5})$/.test(index)||!allowed.has(id)||seen.has(id))continue;
+      slots[size][index]=id;
+      seen.add(id);
+    }
+  }
+  const pages={};
+  for(const size of [2,3]){
+    const requested=binder.pages?.[size];
+    pages[size]=Number.isSafeInteger(requested)&&requested>0&&requested<=Math.floor(1000000/(size*size))?requested:1;
+    const count=size*size;
+    const positions=Object.keys(slots[size]);
+    for(const pos of positions)pages[size]=Math.max(pages[size],1+Math.floor(pos/count));
+    // Removing the last card can create an eleventh blank leaf. Keep the first ten gaps.
+    const extra=emptyBinderPages({size,pages,slots})-10;
+    if(extra>0){
+      const compacted={};
+      let prior=-1,occupied=0;
+      for(const pos of positions){
+        const page=Math.floor(pos/count);
+        if(page!==prior){occupied++;prior=page}
+        const dest=Math.min(page,occupied-1+10);
+        compacted[dest*count+pos%count]=slots[size][pos];
+      }
+      slots[size]=compacted;
+      pages[size]-=extra;
+    }
+  }
+  return {binder:{pages,size:binder.size===2?2:3,color:typeof binder.color==='string'&&/^#[0-9a-f]{6}$/i.test(binder.color)?binder.color:'#49394c',compact:binder.compact===true,slots}};
+}
 function validateLibrary(value) {
   if (value?.schemaVersion === 1) {
     const content = validateCollection(value);
@@ -271,13 +311,14 @@ function validateLibrary(value) {
     const content = validateCollection({ schemaVersion: 1, favorites: list.favorites, notes: list.notes });
     list=migratePrintFields(list);
     const personal=list.kind==='collection'||list.id==='collection'||(!list.kind && normalize(list.name)==='collezione');
-    return { id: list.id, name: list.name.trim(), ...(list.customName === true ? {customName:true} : {}), favorites: content.favorites, notes: content.notes,...(personal?{kind:'collection',prints:Object.fromEntries(content.favorites.filter(id=>typeof list.prints?.[id]?.product==='string' && typeof list.prints[id].language==='string').map(id=>[id,{product:list.prints[id].product,language:list.prints[id].language}])),purchases:Object.fromEntries(content.favorites.map(id=>[id,purchasePrice(list.purchases?.[id]??1)]))}:{kind:'favorites'}) };
+    return { ...cleanBinder(list.binder,content.favorites), id: list.id, name: list.name.trim(), ...(list.customName === true ? {customName:true} : {}), favorites: content.favorites, notes: content.notes,...(personal?{kind:'collection',prints:Object.fromEntries(content.favorites.filter(id=>typeof list.prints?.[id]?.product==='string' && typeof list.prints[id].language==='string').map(id=>[id,{product:list.prints[id].product,language:list.prints[id].language}])),purchases:Object.fromEntries(content.favorites.map(id=>[id,purchasePrice(list.purchases?.[id]??1)]))}:{kind:'favorites'}) };
   });
   if (value.listOrder !== 'newest-first') lists.reverse();
   if(!lists.some(list=>list.kind!=='collection'))lists.unshift({id:ids.has('preferiti')?'preferiti-1':'preferiti',name:'Preferiti',favorites:[],notes:{}});
   if(!lists.some(list=>list.kind==='collection'))lists.push(collectionList());
   const preferences = value.preferences;
   return { schemaVersion:2,listOrder:'newest-first',lists,
+    ...(['EUR','USD'].includes(value.currency)?{currency:value.currency}:{}),
     defaultListId:lists.some(l=>l.kind!=='collection' && l.id===value.defaultListId) ? value.defaultListId : null,
     defaultCollectionId:lists.some(l=>l.kind==='collection' && l.id===value.defaultCollectionId) ? value.defaultCollectionId : null,
     ...(['pokemon','onepiece'].includes(preferences?.game) && ['it','en','fr'].includes(preferences?.language) ? {preferences:{...(preferences.noticeClosed?{noticeClosed:true}:{}),game:preferences.game,language:preferences.language,savedAt:Number.isSafeInteger(preferences.savedAt) ? preferences.savedAt : 0}} : {})
@@ -306,7 +347,7 @@ function assignFavoriteLists(library, id, listIds, price, purchaseListId) {
     const favorites = wanted ? exists ? list.favorites : [...list.favorites, id] : list.favorites.filter(value => value !== id);
     const purchases=list.kind==='collection'?Object.fromEntries(favorites.map(key=>[key,key===id?purchasePrice(listPrice??list.purchases?.[key]??1):list.purchases?.[key]??1])):null;
     const prints = purchases ? Object.fromEntries(Object.entries(list.prints || {}).filter(([key])=>Object.hasOwn(purchases,key))) : null;
-    return { ...list, favorites,...(purchases?{purchases,prints}:{}) };
+    return { ...list, ...cleanBinder(list.binder,favorites), favorites,...(purchases?{purchases,prints}:{}) };
   }) };
 }
 function saveFavoriteSelection(library, cardId, listIds, price, purchaseListId) {
@@ -325,7 +366,7 @@ function listChangeMessages(name,lists,previous,next) {
 }
 function clearFavoriteList(library, listId) {
   if (!library.lists.some(list=>list.id===listId)) throw new Error('Lista non disponibile.');
-  return {...library,lists:library.lists.map(list=>list.id===listId ? {...list,favorites:[],notes:{},...(list.kind==='collection'?{purchases:{},prints:{}}:{})} : list)};
+  return {...library,lists:library.lists.map(list=>list.id===listId ? {...list,...cleanBinder(list.binder,[]),favorites:[],notes:{},...(list.kind==='collection'?{purchases:{},prints:{}}:{})} : list)};
 }
 function loadCollection(storage) {
   const current = storage.getItem(STORAGE_KEY);

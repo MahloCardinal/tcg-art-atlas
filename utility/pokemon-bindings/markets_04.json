@@ -61934,7 +61934,18 @@
         }
       }
     ],
-    "unlisted": [],
+    "unlisted": [
+      {
+        "cardId": "pk-jp_battle-theme-deck-victini-006",
+        "language": "ja",
+        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+      },
+      {
+        "cardId": "pk-jp_battle-theme-deck-victini-011",
+        "language": "ja",
+        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+      }
+    ],
     "japaneseSources": [
       {
         "idExpansion": 4211,
@@ -62268,7 +62279,38 @@
         }
       }
     ],
-    "unlisted": [],
+    "unlisted": [
+      {
+        "cardId": "pk-jp_dialga-palkia-lv-x-constructed-standard-decks-024",
+        "language": "ja",
+        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+      },
+      {
+        "cardId": "pk-jp_dialga-palkia-lv-x-constructed-standard-decks-022",
+        "language": "ja",
+        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+      },
+      {
+        "cardId": "pk-jp_dialga-palkia-lv-x-constructed-standard-decks-023",
+        "language": "ja",
+        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+      },
+      {
+        "cardId": "pk-jp_dialga-palkia-lv-x-constructed-standard-decks-025",
+        "language": "ja",
+        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+      },
+      {
+        "cardId": "pk-jp_dialga-palkia-lv-x-constructed-standard-decks-021",
+        "language": "ja",
+        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+      },
+      {
+        "cardId": "pk-jp_dialga-palkia-lv-x-constructed-standard-decks-006",
+        "language": "ja",
+        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+      }
+    ],
     "japaneseSources": [
       {
         "idExpansion": 4312,
@@ -62448,7 +62490,13 @@
         }
       }
     ],
-    "unlisted": [],
+    "unlisted": [
+      {
+        "cardId": "pk-jp_dpt-gift-box-pikachu-004",
+        "language": "ja",
+        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+      }
+    ],
     "japaneseSources": [
       {
         "idExpansion": 4290,
@@ -62608,7 +62656,23 @@
         }
       }
     ],
-    "unlisted": [],
+    "unlisted": [
+      {
+        "cardId": "pk-jp_emboar-ex-vs-togekiss-ex-battle-starter-set-017",
+        "language": "ja",
+        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+      },
+      {
+        "cardId": "pk-jp_emboar-ex-vs-togekiss-ex-battle-starter-set-019",
+        "language": "ja",
+        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+      },
+      {
+        "cardId": "pk-jp_emboar-ex-vs-togekiss-ex-battle-starter-set-021",
+        "language": "ja",
+        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+      }
+    ],
     "japaneseSources": [
       {
         "idExpansion": 4238,
@@ -62718,7 +62782,13 @@
         }
       }
     ],
-    "unlisted": [],
+    "unlisted": [
+      {
+        "cardId": "pk-jp_emerald-gift-box-rayquaza-014",
+        "language": "ja",
+        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+      }
+    ],
     "japaneseSources": [
       {
         "idExpansion": 5724,
@@ -62826,7 +62896,13 @@
         }
       }
     ],
-    "unlisted": [],
+    "unlisted": [
+      {
+        "cardId": "pk-jp_fighting-quick-construction-pack-010",
+        "language": "ja",
+        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+      }
+    ],
     "japaneseSources": [
       {
         "idExpansion": 5723,
@@ -64352,7 +64428,18 @@
         }
       }
     ],
-    "unlisted": [],
+    "unlisted": [
+      {
+        "cardId": "pk-jp_magmortar-vs-electivire-deck-kit-010",
+        "language": "ja",
+        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+      },
+      {
+        "cardId": "pk-jp_magmortar-vs-electivire-deck-kit-002",
+        "language": "ja",
+        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+      }
+    ],
     "japaneseSources": [
       {
         "idExpansion": 4307,
@@ -64848,7 +64935,13 @@
         }
       }
     ],
-    "unlisted": [],
+    "unlisted": [
+      {
+        "cardId": "pk-jp_mewtwo-vs-genesect-deck-kit-mewtwo-016",
+        "language": "ja",
+        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+      }
+    ],
     "japaneseSources": [
       {
         "idExpansion": 4179,
@@ -67290,7 +67383,23 @@
         }
       }
     ],
-    "unlisted": [],
+    "unlisted": [
+      {
+        "cardId": "pk-jp_national-beginning-set-031",
+        "language": "ja",
+        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+      },
+      {
+        "cardId": "pk-jp_national-beginning-set-033",
+        "language": "ja",
+        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+      },
+      {
+        "cardId": "pk-jp_national-beginning-set-032",
+        "language": "ja",
+        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+      }
+    ],
     "japaneseSources": [
       {
         "idExpansion": 4196,
@@ -95792,7 +95901,13 @@
         }
       }
     ],
-    "unlisted": [],
+    "unlisted": [
+      {
+        "cardId": "pk-cc_dragon-majesty-3",
+        "language": "en",
+        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+      }
+    ],
     "japaneseSources": []
   },
   "cc_lost-thunder": {
@@ -128444,7 +128559,118 @@
         }
       }
     ],
-    "unlisted": [],
+    "unlisted": [
+      {
+        "cardId": "pk-cc_hidden-fates-13",
+        "language": "en",
+        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+      },
+      {
+        "cardId": "pk-cc_hidden-fates-51",
+        "language": "en",
+        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+      },
+      {
+        "cardId": "pk-cc_hidden-fates-52",
+        "language": "en",
+        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+      },
+      {
+        "cardId": "pk-cc_hidden-fates-56",
+        "language": "en",
+        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+      },
+      {
+        "cardId": "pk-cc_hidden-fates-57",
+        "language": "en",
+        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+      },
+      {
+        "cardId": "pk-cc_hidden-fates-59",
+        "language": "en",
+        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+      },
+      {
+        "cardId": "pk-cc_hidden-fates-60",
+        "language": "en",
+        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+      },
+      {
+        "cardId": "pk-cc_hidden-fates-65",
+        "language": "en",
+        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+      },
+      {
+        "cardId": "pk-cc_hidden-fates-sv46",
+        "language": "en",
+        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+      },
+      {
+        "cardId": "pk-cc_hidden-fates-sv47",
+        "language": "en",
+        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+      },
+      {
+        "cardId": "pk-cc_hidden-fates-sv51",
+        "language": "en",
+        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+      },
+      {
+        "cardId": "pk-cc_hidden-fates-sv52",
+        "language": "en",
+        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+      },
+      {
+        "cardId": "pk-cc_hidden-fates-sv53",
+        "language": "en",
+        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+      },
+      {
+        "cardId": "pk-cc_hidden-fates-sv58",
+        "language": "en",
+        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+      },
+      {
+        "cardId": "pk-cc_hidden-fates-sv61",
+        "language": "en",
+        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+      },
+      {
+        "cardId": "pk-cc_hidden-fates-sv64",
+        "language": "en",
+        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+      },
+      {
+        "cardId": "pk-cc_hidden-fates-sv66",
+        "language": "en",
+        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+      },
+      {
+        "cardId": "pk-cc_hidden-fates-sv68",
+        "language": "en",
+        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+      },
+      {
+        "cardId": "pk-cc_hidden-fates-sv70",
+        "language": "en",
+        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+      },
+      {
+        "cardId": "pk-cc_hidden-fates-sv79",
+        "language": "en",
+        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+      },
+      {
+        "cardId": "pk-cc_hidden-fates-sv91",
+        "language": "en",
+        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+      },
+      {
+        "cardId": "pk-cc_hidden-fates-sv94",
+        "language": "en",
+        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+      }
+    ],
     "japaneseSources": []
   }
 }

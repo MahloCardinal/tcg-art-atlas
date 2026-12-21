@@ -388,7 +388,7 @@ function setDisplayLabels(sets) {
 }
 function formatSetName(name, game) {
   if (game === 'onepiece') {
-    const collections = { 'carte da prodotti speciali': 'Carte da prodotti speciali', 'carte da eventi e campagne': 'Carte da eventi e campagne', 'carte promozionali giapponesi': 'Carte Promo Giapponesi', 'carte promo giapponesi': 'Carte Promo Giapponesi', 'prodotti speciali giapponesi': 'Prodotti speciali Giapponesi' };
+    const collections = { 'carte da eventi, campagne e prodotti speciali':'Carte da eventi e campagne e prodotti speciali', 'carte da eventi e campagne e prodotti speciali':'Carte da eventi e campagne e prodotti speciali', 'carte da prodotti speciali': 'Carte da prodotti speciali', 'carte da eventi e campagne': 'Carte da eventi e campagne', 'carte promozionali giapponesi': 'Carte Promo Giapponesi', 'carte promo giapponesi': 'Carte Promo Giapponesi', 'prodotti speciali giapponesi': 'Prodotti speciali Giapponesi' };
     const collection = collections[String(name).trim().toLocaleLowerCase('it')];
     if (collection) return collection;
   }
