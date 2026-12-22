@@ -46,16 +46,27 @@ Se una carta viene eliminata, rimuoverla anche dai preferiti interessati senza c
 
 ## Lavori aperti
 
+- **Richiesta dell'utente** - Sia desktop che mobile, organizzare meglio la divisione dei pannelli con info generiche, prezzi, e filtri delle sezioni preferiti e collezione
+
+- **Richiesta dell'utente** - Da desktop unire meglio visivamente il bottone per il menu account e il menu stesso (sia posizione, sia elementi come la freccetta che c'è nella versione mobile)
+
+- **Richiesta dell'utente** - Da desktop fare in modo che il click centrale del mouse (o comunque la shortcut che apre in una nuova scheda) funzioni sui bottoni delle carte e delle espansioni
+
+- **Richiesta dell'utente** - Da mobile migliorare la velocità e la qualità della transizione in caso di scorrimento con il dito. Se possibile fare l'effetto di transizione visiva tra una sottosezione e l'altra, come se facessero parte della stessa 'pagina' orizzontalmente, e ci si spostasse. A livello di prestazioni, si può fare che durante il movimento si muova solo uno 'screen' del contenuto, con immagini bloccate a quando si inizia lo scorrimento e tutti i contenuti (bottoni, ecc...) bloccati
+
+- **Richiesta dell'utente** - Quando si clicca il bottone dell'anteprima per inserire in preferiti o collezione, il '+' si deforma. Correggere questo bug visivo.
+
+- **Richiesta dell'utente** - Nelle pagine delle singole carte unire le sottosezioni prezzi e varianti, mettendole in formato di lista verticale dove in ogni riga c'è l'immagine seguita dai pannelli dei prezzi e dal grafico.
+
+- **Pre-release One Piece** — Verificare le stampe reali con timbro anniversario, scritta dorata Pre-Release o altri segni distintivi e sostituire le immagini condivise con le versioni senza timbro.
+
+- **TCGplayer One Piece** — Controllare le finiture PRB e le promo senza un ID univoco con `utility/optcg/tcg-compare.cjs`. Dopo il prossimo push verificare il primo aggiornamento congiunto Cardmarket, TCGplayer e cambio BCE su GitHub Actions.
 
 - **Allenatori Pokémon** — Tutte le 5.955 stampe Allenatore hanno nomi italiani e francesi. Le 3.020 con effetto inglese hanno le due traduzioni. Riprendere dalla verifica dei titoli editoriali rispetto alle scansioni ufficiali, soprattutto promo giapponesi e set con numerazione diversa. Per le carte senza testo inglese cercare prima set e numero esatti in TCGdex. Mantenere i prefissi XY, TG, GG e SV. In `utility/trainer-data.mjs` per integrare gli effetti dalle ristampe richiedere identico testo inglese e traduzione univoca. Le traduzioni editoriali di `utility/trainer-translations.json` colmano solo i campi mancanti. Verificare anche la copertura con `node --test utility/gameplay-filters.test.mjs`.
 
 - **Pokémon** — TCGplayer contiene 17.895 associazioni in `utility/pokemon-usd-bindings.json`. Le 68 stampe residue di Sole e Luna sono collegate, inclusa Pokémon Communication 152a Oceania Staff (211520, prezzo assente nel listino del 20/12/2026). Pokémon GO (88) e Shining Legends (81) includono le alternative numerate. Le stampe con `regionalSourceId` riusano la scansione e la quotazione Cardmarket della stessa lingua. Non eliminare la stampa di origine. Verificare le nuove voci `unlisted` Cardmarket e le scansioni giapponesi senza prodotto o numero univoco. Per Spada e Scudo controllare le quattro promo Professor Program ancora aperte nel gruppo TCGCSV 2332 — Kabu 186, Friends in Galar 140 Top 8, Kamado 149 e Professor Laventon 162. Non usare il prodotto 556967 per Top 8 senza conferma del timbro. Restano da verificare separatamente 118 varianti aggiuntive dei set principali di Sole e Luna, e, per Scarlatto e Violetto, 14 promo e 138 varianti speciali. I 18 gruppi TCGplayer di questa serie hanno 3.646 collegamenti. Ricalcolare le coperture linguistiche dopo il recupero delle stampe. Completare le descrizioni di attacchi e abilità (5.406 italiane e 1.969 francesi mancanti) e 3.433 nomi italiani. Tutti i nomi francesi e le 3.612 regole in entrambe le lingue sono presenti. Verificare le schede ufficiali italiane in `utility/pokemon-official-it.json` per URL, nome ed effetto. Conservare le integrazioni editoriali in `utility/pokemon-move-names.json` e `utility/pokemon-effect-phrases.json` usate da `utility/pokemon-italian.py` quando manca una corrispondenza. Vedi la guida tecnica per la rigenerazione.
 
 - **Varianti Pokémon** — Il pannello di gioco copre 31.062 su 32.184 stampe Pokémon. Restano 1.122 schede. Conservare le corrispondenze verificate con Limitless e TCGdex in utility/pokemon-supplement.json, letto da utility/pokemon-effects.py. Estendere le firme degli effetti ai prodotti senza dati completi. Vedi la guida tecnica. Non dedurre equivalenze dal solo nome.
-
-- **Da fare · Pre-release One Piece** — Verificare le stampe reali con timbro anniversario, scritta dorata Pre-Release o altri segni distintivi e sostituire le immagini condivise con le versioni senza timbro.
-
-- **TCGplayer One Piece** — Controllare le finiture PRB e le promo senza un ID univoco con `utility/optcg/tcg-compare.cjs`. Dopo il prossimo push verificare il primo aggiornamento congiunto Cardmarket, TCGplayer e cambio BCE su GitHub Actions.
 
 - **Scansioni One Piece** — Cercare originali puliti per le 199 ricostruzioni ancora senza riferimento. Il conteggio aggiornato viene da `utility/optcg/processed.json` (campo `reference` nullo). Rigenerare `temp/onepiece-aggiornamento.html` con `node utility/optcg/report-final.mjs`. Vedere [strumenti e fonti](utility/optcg/README.md). Verificare visivamente lingua, bordi, timbri e finitura prima di sostituire i file. Conservare SAMPLE in assenza di una scansione autentica pulita.
 
@@ -66,6 +77,8 @@ Se una carta viene eliminata, rimuoverla anche dai preferiti interessati senza c
 Escludere questa attività da richieste generiche come “prosegui con le cose da fare nel README”.
 
 - **Scan** — Riguardo lo scan One Piece, i DON dello scan continuano a mostrare “DON” 3 volte, mentre devono mostrare il nome e l’eventuale espansione. Da cosa deriva quel “DON” 3 volte? Inoltre ancora non riconosce affatto leader e promo, non sembra identificarli bene. Inoltre lo scan Pokémon continua a fallire.
+
+- **Aggiornamento sezioni** — Si potrebbero unire le sezioni 'Preferiti' e 'Collezione'. In tal caso sarebbe da gestire l'inserimento nella nuova lista unificata, e la navigazione tra carte possedute e non nella sezione unificata.
 
 ## Dove conservare i file
 
