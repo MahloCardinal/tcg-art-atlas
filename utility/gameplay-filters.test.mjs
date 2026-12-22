@@ -82,3 +82,30 @@ test('Fixed identifica solo le rarità mancanti Pokémon e lascia invariati i DO
  assert.equal(api.pokemonRarityRows.find(([v])=>v==='Fixed')[1],'■');
  assert.equal(api.cardRarities({game:'onepiece',category:'DON!!'}).length,0);
 });
+
+test('Allenatori Pokémon: codici alfanumerici, sottoserie e testi per singola stampa',async()=>{
+  await import('../public/pokemon-trainers.js');
+  const {records,index}=globalThis.ATLAS_TRAINERS;
+  const trainer=id=>records[index['pk-cc_'+id]];
+  assert.equal(trainer('xy-black-star-promos-xy203').name,'Gym Badge');
+  assert.match(trainer('xy-black-star-promos-xy203').textFr,/pièce/);
+  assert.equal(trainer('crown-zenith-gg57').name,'Adaman');
+  assert.equal(trainer('lost-origin-tg23').name,"Adventurer's Discovery");
+  assert.equal(trainer('guardians-rising-121a').name,'Choice Band');
+  for(let n=81;n<=90;n++){
+    const row=trainer('hidden-fates-sv'+n);
+    assert.ok(row.nameIt && row.nameFr && row.textIt && row.textFr);
+  }
+  assert.notEqual(trainer('hidden-fates-sv87').textIt,trainer('hidden-fates-sv88').textIt);
+});
+
+test('Gym Heroes e Gym Challenge hanno tutte le traduzioni degli Allenatori',async()=>{
+  await import('../public/pokemon-trainers.js');
+  const {records,index}=globalThis.ATLAS_TRAINERS;
+  for(const [prefix,count] of [['pk-gym1-',35],['pk-gym2-',31]]){
+    const cards=Object.keys(index).filter(id=>id.startsWith(prefix));
+    assert.equal(cards.length,count);
+    for(const id of cards)for(const field of ['nameIt','nameFr','textIt','textFr'])
+      assert.ok(records[index[id]][field]?.trim(),id+' '+field);
+  }
+});

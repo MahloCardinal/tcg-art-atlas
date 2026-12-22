@@ -325,6 +325,14 @@ const gameName = value => value === 'pokemon' ? 'Pokémon' : 'One Piece';
 const dateLabel = date => printedDateLabel(date);
 const shortDateLabel = (date, year = 'numeric') => printedDateLabel(date,true,year);
 async function renderCardmarketPrice(panel, references, language) {
+  // The guide is product-wide. Only the outgoing offers can be filtered.
+  const offersLink=href=>{
+    const url=new URL(href);
+    const code={en:1,ja:7,it:5}[language];
+    if(code)url.searchParams.set('language',code);
+    url.searchParams.set('minCondition','2');
+    return esc(url.href);
+  };
   if (!panel) return;
   const token=panel.priceRequest=Symbol();
   try {
@@ -333,18 +341,18 @@ async function renderCardmarketPrice(panel, references, language) {
     panel.innerHTML = references.map(reference => {
       const quote = cardmarketQuote(data, reference, reference.productId, language);
       const description = {trend:'Trend ufficiale aggregato del prodotto',low:'Prezzo minimo del prodotto (Trend non disponibile)',avg1:'Media di vendita di 1 giorno (Trend e minimo non disponibili)',avg7:'Media di vendita di 7 giorni (Trend e minimo non disponibili)',avg30:'Media di vendita di 30 giorni (Trend e minimo non disponibili)',avg:'Media di vendita generale (Trend e minimo non disponibili)'}[quote.metric] || (quote.matched ? 'Trend, minimo e medie non disponibili' : 'Cerca su CardMarket: stampa non ancora associata');
-      const metric={trend:'Trend',low:'Low',avg1:'Avg 1',avg7:'Avg 7',avg30:'Avg 30',avg:'Avg'}[quote.metric]||'Trend';
+      const metric={trend:'Trend',low:'Lowest',avg1:'Avg 1',avg7:'Avg 7',avg30:'Avg 30',avg:'Avg'}[quote.metric]||'Trend';
       const plot=panel.closest?.('.market-wrap')?.querySelector('.history-plot');
       if(plot){Object.assign(plot,{guide:data,quote,cmReady:true});trendChart(plot)}
       const shown=quote.price==='N.D.'?'—':quote.price;
       const product=quote.sourceName || reference.product?.name || reference.productId;
-      return `<a class="price-reference" href="${esc(quote.url)}" target="_blank" rel="noopener noreferrer" aria-label="Cardmarket · ${esc(product)} · ${esc(languageName(language))} · ${esc(shown)}" title="${esc(description)} · ${esc(product)}"><span>${esc(shown)}</span> ↗</a><small>${metric} · ${quote.date?esc(shortDateLabel(quote.date)):'—'}</small>`;
+      return `<small class="market-date">${quote.date?esc(shortDateLabel(quote.date)):'—'}</small><div class="market-line"><a class="price-reference" href="${offersLink(quote.url)}" target="_blank" rel="noopener noreferrer" aria-label="Cardmarket · ${esc(product)} · ${esc(languageName(language))} · ${esc(shown)}" title="${esc(description)} · ${esc(product)}"><span>${esc(shown)}</span> ↗</a><small>${metric}</small></div>`;
     }).join('');
   } catch {
     if(panel.priceRequest!==token)return;
     const plot=panel.closest?.('.market-wrap')?.querySelector('.history-plot');
     if(plot){plot.cmReady=true;trendChart(plot)}
-    if (panel.isConnected) panel.innerHTML = references.map(reference=>{ const quote=cardmarketQuote(null,reference,reference.productId,language); return `<a class="price-reference" href="${esc(quote.url)}" target="_blank" rel="noopener noreferrer" title="Cerca su CardMarket"><span>—</span> ↗</a><small>Trend · —</small>`; }).join('');
+    if (panel.isConnected) panel.innerHTML = references.map(reference=>{ const quote=cardmarketQuote(null,reference,reference.productId,language); return `<small class="market-date">—</small><div class="market-line"><a class="price-reference" href="${offersLink(quote.url)}" target="_blank" rel="noopener noreferrer" title="Cerca su CardMarket"><span>—</span> ↗</a><small>Trend</small></div>`; }).join('');
   }
 }
 
@@ -505,6 +513,13 @@ function syncMobileNavigation() {
   const cardView=state.view==='illustrator'?'illustrators':state.view;
   const cards=['catalog','expansions','illustrators'].includes(cardView), lists=state.view==='favorites';
   const owned=lists && location.hash.split('/')[0]==='#collezione';
+  const activeView=owned?'collection':cardView;
+  const selector=mobileFilterMedia.matches?'.mobile-subnav [data-view],.mobile-dock [data-view]':'.view-tabs [data-view]';
+  for(const button of document.querySelectorAll(selector)){
+    const active=button.dataset.view===activeView;
+    button.classList.toggle('active',active);
+    if(active)button.setAttribute('aria-current','page');else button.removeAttribute('aria-current');
+  }
   if(cards) mobileCardsView=cardView;
   if(lists) mobileListsView=owned?'collection':'favorites';
   $('#mobile-card-tabs').hidden=!mobileFilterMedia.matches || !cards;
@@ -793,6 +808,41 @@ document.addEventListener('touchmove',event=>{
     editingTouch=null;
   }
 },{passive:true});
+// Navigate only between adjacent tabs of the visible mobile section.
+let sectionSwipe;
+document.addEventListener('touchstart',event=>{
+  sectionSwipe=null;
+  if(!mobileFilterMedia.matches || event.touches.length!==1 ||
+     !event.target.closest('.layout,.mobile-subnav') ||
+     event.target.closest('input,textarea,select,dialog,details,.card-actions,[data-move],[contenteditable],.filter-options') ||
+     document.querySelector('dialog[open],#site-menu[open],.mobile-drawer-open,#card-dialog:not([hidden])'))return;
+  const tabs=document.querySelector('.mobile-subnav:not([hidden])');
+  const current=tabs?.querySelector('[aria-current="page"]');
+  const {clientX:x,clientY:y,identifier}=event.touches[0];
+  if(!current || x<24 || x>innerWidth-24 ||
+     (event.target.closest('#gallery') && state.view==='favorites' && $('#album-view').value==='book'))return;
+  for(let el=event.target;el && el!==document.body;el=el.parentElement){
+    if(el.scrollWidth>el.clientWidth+1 && /^(auto|scroll)$/.test(getComputedStyle(el).overflowX))return;
+  }
+  sectionSwipe={current,x,y,identifier};
+},{passive:true});
+document.addEventListener('touchmove',event=>{
+  if(sectionSwipe && (event.touches.length!==1 || Math.abs(event.touches[0].clientY-sectionSwipe.y)>40))sectionSwipe=null;
+},{passive:true});
+document.addEventListener('touchcancel',()=>{sectionSwipe=null});
+document.addEventListener('touchend',event=>{
+  const start=sectionSwipe;
+  sectionSwipe=null;
+  if(!start || event.defaultPrevented || event.touches.length || start.current.parentElement.hidden ||
+     !start.current.hasAttribute('aria-current'))return;
+  const end=event.changedTouches[0];
+  const dx=end.clientX-start.x,dy=end.clientY-start.y;
+  if(end.identifier!==start.identifier || Math.abs(dx)<Math.max(60,2*Math.abs(dy)))return;
+  const next=dx<0?start.current.nextElementSibling:start.current.previousElementSibling;
+  if(!next)return;
+  if(event.cancelable)event.preventDefault();
+  next.click();
+},{passive:false});
 let dockTap;
 dock.addEventListener('touchstart',event=>{
   dockTap=null;
@@ -831,7 +881,7 @@ $('#toolbar-top').addEventListener('click',returnToTop);
 window.addEventListener('resize',syncBackToTop);
 function syncBackToTop() {
   const toolbar=$('.catalog-toolbar');
-  const pin=innerWidth>700 && toolbar.offsetWidth>0 && $('#toolbar-anchor').getBoundingClientRect().top<0 && $('#album-frame').getBoundingClientRect().bottom>toolbar.offsetHeight;
+  const pin=innerWidth>700 && toolbar.offsetWidth>0 && $('#toolbar-anchor').getBoundingClientRect().top<21 && $('#album-frame').getBoundingClientRect().bottom>toolbar.offsetHeight;
   toolbar.classList.toggle('pinned',pin);
   if(innerWidth>700 && toolbar.offsetWidth>0){backTop.hidden=true;return}
 
@@ -1120,15 +1170,6 @@ function render(loading = false) {
   $('#competitive-page').hidden=state.view!=='competitive';
   $('.skip-link').href = home ? '#home-page' : '#gallery';
   $('.skip-link').textContent = home ? 'Vai al contenuto' : 'Vai alle carte';
-  $('#home-link').href = '#home';
-  $('#home-link').setAttribute('aria-label','TCG Art Atlas — Homepage');
-  $$('[data-view]').forEach(button => { const active = button.dataset.view === state.view || (state.view === 'illustrator' && button.dataset.view === 'illustrators'); button.classList.toggle('active', active); if (active) button.setAttribute('aria-current','page'); else button.removeAttribute('aria-current'); });
-  if(ownedView()){for(const button of document.querySelectorAll('.view-tabs [data-view]')){button.classList.toggle('active',button.dataset.view==='collection');if(button.dataset.view==='collection')button.setAttribute('aria-current','page');else button.removeAttribute('aria-current');}}
-  for (const button of $$('#mobile-list-tabs [data-view]')) {
-    const active=state.view==='favorites' && (button.dataset.view==='collection')===collectionRoute();
-    button.classList.toggle('active',active);
-    if(active)button.setAttribute('aria-current','page');else button.removeAttribute('aria-current');
-  }
   syncMobileNavigation();
   if (loading) return;
   if (state.view==='competitive'){stopGalleryImages();stopExpansionImages();galleryObserver?.disconnect();backTop.hidden=true;return;}
@@ -1148,7 +1189,6 @@ function render(loading = false) {
   $('#filters').hidden = expansions || artist || directory || favorites;
   $('#catalog-search').hidden = state.view !== 'catalog';
   $('.layout').classList.toggle('show-expansions', expansions || artist || directory || favorites);
-  $('.app-header').classList.toggle('directory-header', expansions || artist || directory || favorites);
   syncMobileFilters();
   $('#illustrator-heading').hidden = !artist;
   $('#favorites-heading').hidden = state.view !== 'favorites';

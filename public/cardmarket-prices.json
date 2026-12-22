@@ -22389,20 +22389,7 @@
       "avg30": 0.34
     },
     {
-      "cardId": "op-OP13-007_p1",
-      "productId": "OP13",
-      "language": "en",
-      "idProduct": 857198,
-      "idExpansion": 6187,
-      "trend": 8.62,
-      "low": 8,
-      "avg": 11.23,
-      "avg1": 12.25,
-      "avg7": 10.88,
-      "avg30": 11.85
-    },
-    {
-      "cardId": "op-OP13-007_p1",
+      "cardId": "op-TCG657261",
       "productId": "OP13",
       "language": "ja",
       "idProduct": 845254,
@@ -22857,20 +22844,7 @@
       "avg30": 0.2
     },
     {
-      "cardId": "op-OP13-023_p1",
-      "productId": "OP13",
-      "language": "en",
-      "idProduct": 857216,
-      "idExpansion": 6187,
-      "trend": 3.47,
-      "low": 2.9,
-      "avg": 4.12,
-      "avg1": 3.45,
-      "avg7": 3.56,
-      "avg30": 3.99
-    },
-    {
-      "cardId": "op-OP13-023_p1",
+      "cardId": "op-TCG657279",
       "productId": "OP13",
       "language": "ja",
       "idProduct": 845272,
@@ -23039,20 +23013,7 @@
       "avg30": 0.18
     },
     {
-      "cardId": "op-OP13-028_p1",
-      "productId": "OP13",
-      "language": "en",
-      "idProduct": 857223,
-      "idExpansion": 6187,
-      "trend": 8.66,
-      "low": 5.89,
-      "avg": 7.92,
-      "avg1": 7.65,
-      "avg7": 8.82,
-      "avg30": 8.37
-    },
-    {
-      "cardId": "op-OP13-028_p1",
+      "cardId": "op-TCG657286",
       "productId": "OP13",
       "language": "ja",
       "idProduct": 845279,
@@ -23429,20 +23390,7 @@
       "avg30": 0.14
     },
     {
-      "cardId": "op-OP13-042_p1",
-      "productId": "OP13",
-      "language": "en",
-      "idProduct": 857238,
-      "idExpansion": 6187,
-      "trend": 7.97,
-      "low": 6.99,
-      "avg": 9.89,
-      "avg1": 7.29,
-      "avg7": 8.75,
-      "avg30": 11.59
-    },
-    {
-      "cardId": "op-OP13-042_p1",
+      "cardId": "op-TCG657301",
       "productId": "OP13",
       "language": "ja",
       "idProduct": 845311,
@@ -24131,20 +24079,7 @@
       "avg30": 0.07
     },
     {
-      "cardId": "op-OP13-065_p1",
-      "productId": "OP13",
-      "language": "en",
-      "idProduct": 857265,
-      "idExpansion": 6187,
-      "trend": 6.69,
-      "low": 5.57,
-      "avg": 6.26,
-      "avg1": 7.9,
-      "avg7": 7.86,
-      "avg30": 7.16
-    },
-    {
-      "cardId": "op-OP13-065_p1",
+      "cardId": "op-TCG657328",
       "productId": "OP13",
       "language": "ja",
       "idProduct": 845599,
@@ -24183,20 +24118,7 @@
       "avg30": 0.16
     },
     {
-      "cardId": "op-OP13-066_p1",
-      "productId": "OP13",
-      "language": "en",
-      "idProduct": 857267,
-      "idExpansion": 6187,
-      "trend": 4.04,
-      "low": 2.7,
-      "avg": 3.96,
-      "avg1": 5.04,
-      "avg7": 4.35,
-      "avg30": 4.15
-    },
-    {
-      "cardId": "op-OP13-066_p1",
+      "cardId": "op-TCG657330",
       "productId": "OP13",
       "language": "ja",
       "idProduct": 845601,
@@ -25379,20 +25301,7 @@
       "avg30": 0.09
     },
     {
-      "cardId": "op-OP13-100_p1",
-      "productId": "OP13",
-      "language": "en",
-      "idProduct": 857315,
-      "idExpansion": 6187,
-      "trend": 10.86,
-      "low": 9.5,
-      "avg": 12.27,
-      "avg1": 12.21,
-      "avg7": 11,
-      "avg30": 12.41
-    },
-    {
-      "cardId": "op-OP13-100_p1",
+      "cardId": "op-TCG657378",
       "productId": "OP13",
       "language": "ja",
       "idProduct": 845649,
@@ -25613,20 +25522,7 @@
       "avg30": 0.15
     },
     {
-      "cardId": "op-OP13-108_p1",
-      "productId": "OP13",
-      "language": "en",
-      "idProduct": 857324,
-      "idExpansion": 6187,
-      "trend": 10.02,
-      "low": 4.99,
-      "avg": 9.42,
-      "avg1": 8.89,
-      "avg7": 8.63,
-      "avg30": 9.63
-    },
-    {
-      "cardId": "op-OP13-108_p1",
+      "cardId": "op-TCG657387",
       "productId": "OP13",
       "language": "ja",
       "idProduct": 845658,
@@ -25795,20 +25691,7 @@
       "avg30": 0.06
     },
     {
-      "cardId": "op-OP13-113_p1",
-      "productId": "OP13",
-      "language": "en",
-      "idProduct": 857331,
-      "idExpansion": 6187,
-      "trend": 10.25,
-      "low": 7,
-      "avg": 10.58,
-      "avg1": 9.42,
-      "avg7": 10.13,
-      "avg30": 10.5
-    },
-    {
-      "cardId": "op-OP13-113_p1",
+      "cardId": "op-TCG657394",
       "productId": "OP13",
       "language": "ja",
       "idProduct": 845665,
@@ -25847,20 +25730,7 @@
       "avg30": 0.06
     },
     {
-      "cardId": "op-OP13-114_p1",
-      "productId": "OP13",
-      "language": "en",
-      "idProduct": 857333,
-      "idExpansion": 6187,
-      "trend": 3.69,
-      "low": 1.8,
-      "avg": 3.48,
-      "avg1": 3.97,
-      "avg7": 3.86,
-      "avg30": 3.64
-    },
-    {
-      "cardId": "op-OP13-114_p1",
+      "cardId": "op-TCG657396",
       "productId": "OP13",
       "language": "ja",
       "idProduct": 845667,
@@ -25977,20 +25847,7 @@
       "avg30": 2.36
     },
     {
-      "cardId": "op-OP13-118_p1",
-      "productId": "OP13",
-      "language": "en",
-      "idProduct": 857338,
-      "idExpansion": 6187,
-      "trend": 53.64,
-      "low": 42,
-      "avg": 60.22,
-      "avg1": 50,
-      "avg7": 50.08,
-      "avg30": 58.27
-    },
-    {
-      "cardId": "op-OP13-118_p1",
+      "cardId": "op-TCG657403",
       "productId": "OP13",
       "language": "ja",
       "idProduct": 845672,
@@ -26055,20 +25912,7 @@
       "avg30": 198.09
     },
     {
-      "cardId": "op-OP13-118_p4",
-      "productId": "OP13",
-      "language": "en",
-      "idProduct": 857341,
-      "idExpansion": 6187,
-      "trend": 228.26,
-      "low": 170,
-      "avg": 243.54,
-      "avg1": 214.9,
-      "avg7": 230.72,
-      "avg30": 274.02
-    },
-    {
-      "cardId": "op-OP13-118_p4",
+      "cardId": "op-TCG657404",
       "productId": "OP13",
       "language": "ja",
       "idProduct": 845675,
@@ -26185,20 +26029,7 @@
       "avg30": 2098.75
     },
     {
-      "cardId": "op-OP13-119_p4",
-      "productId": "OP13",
-      "language": "en",
-      "idProduct": 857344,
-      "idExpansion": 6187,
-      "trend": 211.24,
-      "low": 94,
-      "avg": 90,
-      "avg1": 92.9,
-      "avg7": 196.84,
-      "avg30": 186.8
-    },
-    {
-      "cardId": "op-OP13-119_p4",
+      "cardId": "op-TCG657409",
       "productId": "OP13",
       "language": "ja",
       "idProduct": 845680,
@@ -26237,20 +26068,7 @@
       "avg30": 1.18
     },
     {
-      "cardId": "op-OP13-120_p1",
-      "productId": "OP13",
-      "language": "en",
-      "idProduct": 857349,
-      "idExpansion": 6187,
-      "trend": 15.95,
-      "low": 12.79,
-      "avg": 18.56,
-      "avg1": 13.4,
-      "avg7": 14.09,
-      "avg30": 17.48
-    },
-    {
-      "cardId": "op-OP13-120_p1",
+      "cardId": "op-TCG657413",
       "productId": "OP13",
       "language": "ja",
       "idProduct": 845682,
@@ -26315,20 +26133,7 @@
       "avg30": 2050.5
     },
     {
-      "cardId": "op-OP13-120_p4",
-      "productId": "OP13",
-      "language": "en",
-      "idProduct": 857352,
-      "idExpansion": 6187,
-      "trend": 5559.32,
-      "low": 2399,
-      "avg": 2700,
-      "avg1": 2700,
-      "avg7": 4250,
-      "avg30": 3282.28
-    },
-    {
-      "cardId": "op-OP13-120_p4",
+      "cardId": "op-TCG657414",
       "productId": "OP13",
       "language": "ja",
       "idProduct": 845685,
@@ -27298,20 +27103,7 @@
       "avg30": 0.41
     },
     {
-      "cardId": "op-OP12-014_p1",
-      "productId": "OP12",
-      "language": "en",
-      "idProduct": 842904,
-      "idExpansion": 6186,
-      "trend": 12.29,
-      "low": 8.5,
-      "avg": 11.62,
-      "avg1": 10.64,
-      "avg7": 12.62,
-      "avg30": 12.36
-    },
-    {
-      "cardId": "op-OP12-014_p1",
+      "cardId": "op-TCG643740",
       "productId": "OP12",
       "language": "ja",
       "idProduct": 830240,
@@ -30106,20 +29898,7 @@
       "avg30": 0.24
     },
     {
-      "cardId": "op-OP12-102_p1",
-      "productId": "OP12",
-      "language": "en",
-      "idProduct": 843012,
-      "idExpansion": 6186,
-      "trend": 5.01,
-      "low": 2.99,
-      "avg": 6.22,
-      "avg1": 5.48,
-      "avg7": 6.47,
-      "avg30": 7.92
-    },
-    {
-      "cardId": "op-OP12-102_p1",
+      "cardId": "op-TCG643848",
       "productId": "OP12",
       "language": "ja",
       "idProduct": 830347,
@@ -31218,20 +30997,7 @@
       "avg30": 0.26
     },
     {
-      "cardId": "op-OP11-004_p1",
-      "productId": "OP11",
-      "language": "en",
-      "idProduct": 827082,
-      "idExpansion": 6033,
-      "trend": 4.7,
-      "low": 3.9,
-      "avg": 5.38,
-      "avg1": 4.75,
-      "avg7": 5.3,
-      "avg30": 5.35
-    },
-    {
-      "cardId": "op-OP11-004_p1",
+      "cardId": "op-TCG632360",
       "productId": "OP11",
       "language": "ja",
       "idProduct": 817355,
@@ -31426,20 +31192,7 @@
       "avg30": 0.18
     },
     {
-      "cardId": "op-OP11-010_p1",
-      "productId": "OP11",
-      "language": "en",
-      "idProduct": 827090,
-      "idExpansion": 6033,
-      "trend": 4.41,
-      "low": 3.39,
-      "avg": 4.62,
-      "avg1": 5.39,
-      "avg7": 3.93,
-      "avg30": 4.54
-    },
-    {
-      "cardId": "op-OP11-010_p1",
+      "cardId": "op-TCG632368",
       "productId": "OP11",
       "language": "ja",
       "idProduct": 817363,
@@ -31764,20 +31517,7 @@
       "avg30": 0.1
     },
     {
-      "cardId": "op-OP11-021_p1",
-      "productId": "OP11",
-      "language": "en",
-      "idProduct": 827103,
-      "idExpansion": 6033,
-      "trend": 8.08,
-      "low": 5.26,
-      "avg": 8.51,
-      "avg1": 6,
-      "avg7": 8.37,
-      "avg30": 8.4
-    },
-    {
-      "cardId": "op-OP11-021_p1",
+      "cardId": "op-TCG632381",
       "productId": "OP11",
       "language": "ja",
       "idProduct": 817376,
@@ -31816,20 +31556,7 @@
       "avg30": 0.08
     },
     {
-      "cardId": "op-OP11-022_p1",
-      "productId": "OP11",
-      "language": "en",
-      "idProduct": 827105,
-      "idExpansion": 6033,
-      "trend": 15.1,
-      "low": 15,
-      "avg": 17.65,
-      "avg1": 17.31,
-      "avg7": 17.62,
-      "avg30": 20.74
-    },
-    {
-      "cardId": "op-OP11-022_p1",
+      "cardId": "op-TCG632383",
       "productId": "OP11",
       "language": "ja",
       "idProduct": 817378,
@@ -32414,20 +32141,7 @@
       "avg30": 0.12
     },
     {
-      "cardId": "op-OP11-041_p1",
-      "productId": "OP11",
-      "language": "en",
-      "idProduct": 827128,
-      "idExpansion": 6033,
-      "trend": 32.63,
-      "low": 29,
-      "avg": 35.21,
-      "avg1": 32,
-      "avg7": 33.6,
-      "avg30": 36.14
-    },
-    {
-      "cardId": "op-OP11-041_p1",
+      "cardId": "op-TCG632406",
       "productId": "OP11",
       "language": "ja",
       "idProduct": 817403,
@@ -33428,20 +33142,7 @@
       "avg30": 0.08
     },
     {
-      "cardId": "op-OP11-073_p1",
-      "productId": "OP11",
-      "language": "en",
-      "idProduct": 827205,
-      "idExpansion": 6033,
-      "trend": 4.23,
-      "low": 3.92,
-      "avg": 4.47,
-      "avg1": 5,
-      "avg7": 4.5,
-      "avg30": 4.56
-    },
-    {
-      "cardId": "op-OP11-073_p1",
+      "cardId": "op-TCG632445",
       "productId": "OP11",
       "language": "ja",
       "idProduct": 817442,
@@ -35169,20 +34870,7 @@
       "avg30": 24.89
     },
     {
-      "cardId": "op-OP07-021_p2",
-      "productId": "OP10",
-      "language": "en",
-      "idProduct": 817000,
-      "idExpansion": 5974,
-      "trend": 25.24,
-      "low": 20,
-      "avg": 24.62,
-      "avg1": 24.49,
-      "avg7": 24.85,
-      "avg30": 24.72
-    },
-    {
-      "cardId": "op-OP07-021_p2",
+      "cardId": "op-TCG617029",
       "productId": "OP10",
       "language": "ja",
       "idProduct": 802161,
@@ -35193,19 +34881,6 @@
       "avg1": 14.99,
       "avg7": 15.84,
       "avg30": 19.42
-    },
-    {
-      "cardId": "op-OP08-052_p2",
-      "productId": "OP10",
-      "language": "en",
-      "idProduct": 817001,
-      "idExpansion": 5974,
-      "trend": 35.59,
-      "low": 33.3,
-      "avg": 43.52,
-      "avg1": 48.99,
-      "avg7": 32.7,
-      "avg30": 43.6
     },
     {
       "cardId": "op-OP10-001",
@@ -35234,20 +34909,7 @@
       "avg30": 0.11
     },
     {
-      "cardId": "op-OP10-001_p1",
-      "productId": "OP10",
-      "language": "en",
-      "idProduct": 817003,
-      "idExpansion": 5974,
-      "trend": 11.71,
-      "low": 10,
-      "avg": 12.55,
-      "avg1": 13.9,
-      "avg7": 11.99,
-      "avg30": 13.23
-    },
-    {
-      "cardId": "op-OP10-001_p1",
+      "cardId": "op-TCG617031",
       "productId": "OP10",
       "language": "ja",
       "idProduct": 802163,
@@ -35286,20 +34948,7 @@
       "avg30": 0.09
     },
     {
-      "cardId": "op-OP10-002_p1",
-      "productId": "OP10",
-      "language": "en",
-      "idProduct": 817005,
-      "idExpansion": 5974,
-      "trend": 7.33,
-      "low": 6.98,
-      "avg": 8.17,
-      "avg1": 7,
-      "avg7": 7.68,
-      "avg30": 8.61
-    },
-    {
-      "cardId": "op-OP10-002_p1",
+      "cardId": "op-TCG617033",
       "productId": "OP10",
       "language": "ja",
       "idProduct": 802165,
@@ -35338,20 +34987,7 @@
       "avg30": 0.11
     },
     {
-      "cardId": "op-OP10-003_p1",
-      "productId": "OP10",
-      "language": "en",
-      "idProduct": 817007,
-      "idExpansion": 5974,
-      "trend": 19.8,
-      "low": 15.6,
-      "avg": 19.41,
-      "avg1": 19.45,
-      "avg7": 19.27,
-      "avg30": 18.8
-    },
-    {
-      "cardId": "op-OP10-003_p1",
+      "cardId": "op-TCG617035",
       "productId": "OP10",
       "language": "ja",
       "idProduct": 802167,
@@ -35416,20 +35052,7 @@
       "avg30": 0.34
     },
     {
-      "cardId": "op-OP10-005_p1",
-      "productId": "OP10",
-      "language": "en",
-      "idProduct": 817010,
-      "idExpansion": 5974,
-      "trend": 6.85,
-      "low": 6.29,
-      "avg": 7.23,
-      "avg1": 8.5,
-      "avg7": 7.27,
-      "avg30": 8.14
-    },
-    {
-      "cardId": "op-OP10-005_p1",
+      "cardId": "op-TCG617038",
       "productId": "OP10",
       "language": "ja",
       "idProduct": 802170,
@@ -35728,20 +35351,7 @@
       "avg30": 0.14
     },
     {
-      "cardId": "op-OP10-016_p1",
-      "productId": "OP10",
-      "language": "en",
-      "idProduct": 817023,
-      "idExpansion": 5974,
-      "trend": 3.25,
-      "low": 1.98,
-      "avg": 3.42,
-      "avg1": 3.8,
-      "avg7": 3.2,
-      "avg30": 3.33
-    },
-    {
-      "cardId": "op-OP10-016_p1",
+      "cardId": "op-TCG617050",
       "productId": "OP10",
       "language": "ja",
       "idProduct": 802182,
@@ -36404,20 +36014,7 @@
       "avg30": 0.1
     },
     {
-      "cardId": "op-OP10-037_p1",
-      "productId": "OP10",
-      "language": "en",
-      "idProduct": 817049,
-      "idExpansion": 5974,
-      "trend": 2.22,
-      "low": 1.2,
-      "avg": 2.42,
-      "avg1": 1.86,
-      "avg7": 2.49,
-      "avg30": 2.32
-    },
-    {
-      "cardId": "op-OP10-037_p1",
+      "cardId": "op-TCG617076",
       "productId": "OP10",
       "language": "ja",
       "idProduct": 802226,
@@ -36664,20 +36261,7 @@
       "avg30": 0.13
     },
     {
-      "cardId": "op-OP10-045_p1",
-      "productId": "OP10",
-      "language": "en",
-      "idProduct": 817059,
-      "idExpansion": 5974,
-      "trend": 6.36,
-      "low": 5,
-      "avg": 6.73,
-      "avg1": 7.65,
-      "avg7": 6.96,
-      "avg30": 7.06
-    },
-    {
-      "cardId": "op-OP10-045_p1",
+      "cardId": "op-TCG617086",
       "productId": "OP10",
       "language": "ja",
       "idProduct": 802236,
@@ -37314,20 +36898,7 @@
       "avg30": 0.06
     },
     {
-      "cardId": "op-OP10-067_p1",
-      "productId": "OP10",
-      "language": "en",
-      "idProduct": 817084,
-      "idExpansion": 5974,
-      "trend": 7.12,
-      "low": 5.99,
-      "avg": 7.52,
-      "avg1": 7.33,
-      "avg7": 7.28,
-      "avg30": 7.52
-    },
-    {
-      "cardId": "op-OP10-067_p1",
+      "cardId": "op-TCG617111",
       "productId": "OP10",
       "language": "ja",
       "idProduct": 802267,
@@ -38276,20 +37847,7 @@
       "avg30": 0.12
     },
     {
-      "cardId": "op-OP10-099_p1",
-      "productId": "OP10",
-      "language": "en",
-      "idProduct": 817121,
-      "idExpansion": 5974,
-      "trend": 13.64,
-      "low": 10,
-      "avg": 15.12,
-      "avg1": 17.17,
-      "avg7": 14.04,
-      "avg30": 15.74
-    },
-    {
-      "cardId": "op-OP10-099_p1",
+      "cardId": "op-TCG617148",
       "productId": "OP10",
       "language": "ja",
       "idProduct": 802308,
@@ -39732,20 +39290,7 @@
       "avg30": 129.65
     },
     {
-      "cardId": "op-OP09-004_p3",
-      "productId": "OP09",
-      "language": "en",
-      "idProduct": 802866,
-      "idExpansion": 5755,
-      "trend": 1963.22,
-      "low": 599.99,
-      "avg": 2100,
-      "avg1": 2100,
-      "avg7": 1664.29,
-      "avg30": 1514.11
-    },
-    {
-      "cardId": "op-OP09-004_p3",
+      "cardId": "op-TCG596927",
       "productId": "OP09",
       "language": "ja",
       "idProduct": 786309,
@@ -39888,20 +39433,7 @@
       "avg30": 0.12
     },
     {
-      "cardId": "op-OP09-009_p1",
-      "productId": "OP09",
-      "language": "en",
-      "idProduct": 802872,
-      "idExpansion": 5755,
-      "trend": 4.73,
-      "low": 3.5,
-      "avg": 4.76,
-      "avg1": 3,
-      "avg7": 5.14,
-      "avg30": 4.8
-    },
-    {
-      "cardId": "op-OP09-009_p1",
+      "cardId": "op-TCG596933",
       "productId": "OP09",
       "language": "ja",
       "idProduct": 786315,
@@ -40304,20 +39836,7 @@
       "avg30": 0.11
     },
     {
-      "cardId": "op-OP09-023_p1",
-      "productId": "OP09",
-      "language": "en",
-      "idProduct": 802888,
-      "idExpansion": 5755,
-      "trend": 1.51,
-      "low": 0.89,
-      "avg": 1.64,
-      "avg1": 2.46,
-      "avg7": 1.74,
-      "avg30": 1.7
-    },
-    {
-      "cardId": "op-OP09-023_p1",
+      "cardId": "op-TCG596949",
       "productId": "OP09",
       "language": "ja",
       "idProduct": 786331,
@@ -41240,19 +40759,6 @@
       "avg30": 1216.46
     },
     {
-      "cardId": "op-OP09-051_p3",
-      "productId": "OP09",
-      "language": "en",
-      "idProduct": 802924,
-      "idExpansion": 5755,
-      "trend": 121.61,
-      "low": 89.9,
-      "avg": 122.52,
-      "avg1": 220,
-      "avg7": 121.25,
-      "avg30": 136.71
-    },
-    {
       "cardId": "op-OP09-052",
       "productId": "OP09",
       "language": "en",
@@ -41903,20 +41409,7 @@
       "avg30": 0.12
     },
     {
-      "cardId": "op-OP09-072_p1",
-      "productId": "OP09",
-      "language": "en",
-      "idProduct": 802951,
-      "idExpansion": 5755,
-      "trend": 5.54,
-      "low": 4,
-      "avg": 5.82,
-      "avg1": 5.46,
-      "avg7": 5.77,
-      "avg30": 5.7
-    },
-    {
-      "cardId": "op-OP09-072_p1",
+      "cardId": "op-TCG597012",
       "productId": "OP09",
       "language": "ja",
       "idProduct": 786455,
@@ -42553,20 +42046,7 @@
       "avg30": 105.4
     },
     {
-      "cardId": "op-OP09-093_p3",
-      "productId": "OP09",
-      "language": "en",
-      "idProduct": 802976,
-      "idExpansion": 5755,
-      "trend": 1920.13,
-      "low": 1490,
-      "avg": 1250,
-      "avg1": 1250,
-      "avg7": 1846.67,
-      "avg30": 1484.02
-    },
-    {
-      "cardId": "op-OP09-093_p3",
+      "cardId": "op-TCG597037",
       "productId": "OP09",
       "language": "ja",
       "idProduct": 786508,
@@ -43307,20 +42787,7 @@
       "avg30": 20.69
     },
     {
-      "cardId": "op-OP09-118_p2",
-      "productId": "OP09",
-      "language": "en",
-      "idProduct": 803005,
-      "idExpansion": 5755,
-      "trend": 10970.38,
-      "low": 7000,
-      "avg": 5500,
-      "avg1": 5500,
-      "avg7": 9573.75,
-      "avg30": 5524.64
-    },
-    {
-      "cardId": "op-OP09-118_p2",
+      "cardId": "op-TCG597065",
       "productId": "OP09",
       "language": "ja",
       "idProduct": 786549,
@@ -43385,20 +42852,7 @@
       "avg30": 9.91
     },
     {
-      "cardId": "op-OP09-119_p2",
-      "productId": "OP09",
-      "language": "en",
-      "idProduct": 803008,
-      "idExpansion": 5755,
-      "trend": 3071.15,
-      "low": 1800,
-      "avg": 3500,
-      "avg1": 3500,
-      "avg7": 2901.88,
-      "avg30": 2543.12
-    },
-    {
-      "cardId": "op-OP09-119_p2",
+      "cardId": "op-TCG597068",
       "productId": "OP09",
       "language": "ja",
       "idProduct": 786554,
@@ -43580,7 +43034,7 @@
       "avg30": 726.63
     },
     {
-      "cardId": "op-OP09-051_p3",
+      "cardId": "op-TCG596986",
       "productId": "OP09",
       "language": "ja",
       "idProduct": 786420,
@@ -43996,20 +43450,7 @@
       "avg30": 0.09
     },
     {
-      "cardId": "op-OP08-001_p1",
-      "productId": "OP08",
-      "language": "en",
-      "idProduct": 787816,
-      "idExpansion": 5610,
-      "trend": 34.6,
-      "low": 34.95,
-      "avg": 36.4,
-      "avg1": 34.44,
-      "avg7": 34.63,
-      "avg30": 38.01
-    },
-    {
-      "cardId": "op-OP08-001_p1",
+      "cardId": "op-TCG558022",
       "productId": "OP08",
       "language": "ja",
       "idProduct": 771618,
@@ -44204,20 +43645,7 @@
       "avg30": 0.32
     },
     {
-      "cardId": "op-OP08-007_p1",
-      "productId": "OP08",
-      "language": "en",
-      "idProduct": 787833,
-      "idExpansion": 5610,
-      "trend": 16.09,
-      "low": 14.99,
-      "avg": 17.29,
-      "avg1": 17.5,
-      "avg7": 17.96,
-      "avg30": 18.64
-    },
-    {
-      "cardId": "op-OP08-007_p1",
+      "cardId": "op-TCG558030",
       "productId": "OP08",
       "language": "ja",
       "idProduct": 771626,
@@ -44438,20 +43866,7 @@
       "avg30": 0.08
     },
     {
-      "cardId": "op-OP08-015_p1",
-      "productId": "OP08",
-      "language": "en",
-      "idProduct": 787851,
-      "idExpansion": 5610,
-      "trend": 2.5,
-      "low": 1.9,
-      "avg": 2.57,
-      "avg1": 2.11,
-      "avg7": 2.53,
-      "avg30": 2.54
-    },
-    {
-      "cardId": "op-OP08-015_p1",
+      "cardId": "op-TCG558039",
       "productId": "OP08",
       "language": "ja",
       "idProduct": 771635,
@@ -45738,20 +45153,7 @@
       "avg30": 0.1
     },
     {
-      "cardId": "op-OP08-058_p1",
-      "productId": "OP08",
-      "language": "en",
-      "idProduct": 787946,
-      "idExpansion": 5610,
-      "trend": 36.06,
-      "low": 22,
-      "avg": 28.73,
-      "avg1": 85,
-      "avg7": 36.62,
-      "avg30": 39
-    },
-    {
-      "cardId": "op-OP08-058_p1",
+      "cardId": "op-TCG558089",
       "productId": "OP08",
       "language": "ja",
       "idProduct": 771684,
@@ -45998,20 +45400,7 @@
       "avg30": 0.07
     },
     {
-      "cardId": "op-OP08-067_p1",
-      "productId": "OP08",
-      "language": "en",
-      "idProduct": 787960,
-      "idExpansion": 5610,
-      "trend": 5.6,
-      "low": 4.9,
-      "avg": 5.3,
-      "avg1": 4.5,
-      "avg7": 5.43,
-      "avg30": 5.26
-    },
-    {
-      "cardId": "op-OP08-067_p1",
+      "cardId": "op-TCG558099",
       "productId": "OP08",
       "language": "ja",
       "idProduct": 771694,
@@ -46076,20 +45465,7 @@
       "avg30": 0.3
     },
     {
-      "cardId": "op-OP08-069_p1",
-      "productId": "OP08",
-      "language": "en",
-      "idProduct": 787964,
-      "idExpansion": 5610,
-      "trend": 5.55,
-      "low": 3,
-      "avg": 6.68,
-      "avg1": 3.99,
-      "avg7": 4.84,
-      "avg30": 7.57
-    },
-    {
-      "cardId": "op-OP08-069_p1",
+      "cardId": "op-TCG558102",
       "productId": "OP08",
       "language": "ja",
       "idProduct": 771705,
@@ -46570,20 +45946,7 @@
       "avg30": 0.15
     },
     {
-      "cardId": "op-OP08-084_p1",
-      "productId": "OP08",
-      "language": "en",
-      "idProduct": 787989,
-      "idExpansion": 5610,
-      "trend": 2.48,
-      "low": 1.74,
-      "avg": 2.59,
-      "avg1": 1.94,
-      "avg7": 2.62,
-      "avg30": 2.58
-    },
-    {
-      "cardId": "op-OP08-084_p1",
+      "cardId": "op-TCG558121",
       "productId": "OP08",
       "language": "ja",
       "idProduct": 771724,
@@ -46934,32 +46297,6 @@
       "avg30": 0.03
     },
     {
-      "cardId": "op-OP08-098",
-      "productId": "OP08",
-      "language": "en",
-      "idProduct": 788003,
-      "idExpansion": 5610,
-      "trend": 0.08,
-      "low": 0.02,
-      "avg": 0.06,
-      "avg1": 0.13,
-      "avg7": 0.09,
-      "avg30": 0.07
-    },
-    {
-      "cardId": "op-OP08-098",
-      "productId": "OP08",
-      "language": "ja",
-      "idProduct": 771738,
-      "idExpansion": 5744,
-      "trend": 0.05,
-      "low": 0.02,
-      "avg": 0.05,
-      "avg1": 0.02,
-      "avg7": 0.09,
-      "avg30": 0.09
-    },
-    {
       "cardId": "op-OP08-098_p1",
       "productId": "OP08",
       "language": "en",
@@ -47220,20 +46557,7 @@
       "avg30": 0.5
     },
     {
-      "cardId": "op-OP08-106_p1",
-      "productId": "OP08",
-      "language": "en",
-      "idProduct": 788014,
-      "idExpansion": 5610,
-      "trend": 9,
-      "low": 8.99,
-      "avg": 10.58,
-      "avg1": 10.21,
-      "avg7": 10.29,
-      "avg30": 12.54
-    },
-    {
-      "cardId": "op-OP08-106_p1",
+      "cardId": "op-TCG558146",
       "productId": "OP08",
       "language": "ja",
       "idProduct": 771749,
@@ -47610,20 +46934,7 @@
       "avg30": 0.79
     },
     {
-      "cardId": "op-OP08-118_p1",
-      "productId": "OP08",
-      "language": "en",
-      "idProduct": 788029,
-      "idExpansion": 5610,
-      "trend": 12.41,
-      "low": 10.98,
-      "avg": 11.65,
-      "avg1": 11.9,
-      "avg7": 11.98,
-      "avg30": 11.8
-    },
-    {
-      "cardId": "op-OP08-118_p1",
+      "cardId": "op-TCG558161",
       "productId": "OP08",
       "language": "ja",
       "idProduct": 771764,
@@ -47636,20 +46947,7 @@
       "avg30": 7.77
     },
     {
-      "cardId": "op-OP08-118_p2",
-      "productId": "OP08",
-      "language": "en",
-      "idProduct": 788030,
-      "idExpansion": 5610,
-      "trend": 452.89,
-      "low": 350,
-      "avg": 420.5,
-      "avg1": 390,
-      "avg7": 417.11,
-      "avg30": 478.47
-    },
-    {
-      "cardId": "op-OP08-118_p2",
+      "cardId": "op-TCG558162",
       "productId": "OP08",
       "language": "ja",
       "idProduct": 771765,
@@ -51848,20 +51146,7 @@
       "avg30": 0.81
     },
     {
-      "cardId": "op-OP07-118_p1",
-      "productId": "OP07",
-      "language": "en",
-      "idProduct": 775638,
-      "idExpansion": 5586,
-      "trend": 5.92,
-      "low": 4.89,
-      "avg": 6.81,
-      "avg1": 4.9,
-      "avg7": 6.3,
-      "avg30": 7.06
-    },
-    {
-      "cardId": "op-OP07-118_p1",
+      "cardId": "op-TCG545919",
       "productId": "OP07",
       "language": "ja",
       "idProduct": 759898,
@@ -53901,20 +53186,7 @@
       "avg30": 0.13
     },
     {
-      "cardId": "op-OP06-050_p1",
-      "productId": "OP06",
-      "language": "en",
-      "idProduct": 760546,
-      "idExpansion": 5524,
-      "trend": 5.3,
-      "low": 3.98,
-      "avg": 5.99,
-      "avg1": 5,
-      "avg7": 5.59,
-      "avg30": 5.96
-    },
-    {
-      "cardId": "op-OP06-050_p1",
+      "cardId": "op-TCG541051",
       "productId": "OP06",
       "language": "ja",
       "idProduct": 746312,
@@ -54472,20 +53744,7 @@
       "avg30": 0.17
     },
     {
-      "cardId": "op-OP06-069_p1",
-      "productId": "OP06",
-      "language": "en",
-      "idProduct": 760568,
-      "idExpansion": 5524,
-      "trend": 8.13,
-      "low": 5.9,
-      "avg": 8.68,
-      "avg1": 9,
-      "avg7": 8.72,
-      "avg30": 8.97
-    },
-    {
-      "cardId": "op-OP06-069_p1",
+      "cardId": "op-TCG541064",
       "productId": "OP06",
       "language": "ja",
       "idProduct": 746334,
@@ -54784,20 +54043,7 @@
       "avg30": 0.11
     },
     {
-      "cardId": "op-OP06-080_p1",
-      "productId": "OP06",
-      "language": "en",
-      "idProduct": 760580,
-      "idExpansion": 5524,
-      "trend": 11.41,
-      "low": 8,
-      "avg": 12.11,
-      "avg1": 12.45,
-      "avg7": 11.41,
-      "avg30": 12.02
-    },
-    {
-      "cardId": "op-OP06-080_p1",
+      "cardId": "op-TCG541054",
       "productId": "OP06",
       "language": "ja",
       "idProduct": 746346,
@@ -55433,20 +54679,7 @@
       "avg30": 0.25
     },
     {
-      "cardId": "op-OP06-101_p1",
-      "productId": "OP06",
-      "language": "en",
-      "idProduct": 760605,
-      "idExpansion": 5524,
-      "trend": 7.42,
-      "low": 7.55,
-      "avg": 9.04,
-      "avg1": 7.44,
-      "avg7": 8.06,
-      "avg30": 10.45
-    },
-    {
-      "cardId": "op-OP06-101_p1",
+      "cardId": "op-TCG539492",
       "productId": "OP06",
       "language": "ja",
       "idProduct": 746371,
@@ -55589,20 +54822,7 @@
       "avg30": 0.14
     },
     {
-      "cardId": "op-OP06-106_p1",
-      "productId": "OP06",
-      "language": "en",
-      "idProduct": 760611,
-      "idExpansion": 5524,
-      "trend": 7.63,
-      "low": 7.81,
-      "avg": 9.01,
-      "avg1": 8.41,
-      "avg7": 8.87,
-      "avg30": 10.33
-    },
-    {
-      "cardId": "op-OP06-106_p1",
+      "cardId": "op-TCG539502",
       "productId": "OP06",
       "language": "ja",
       "idProduct": 746377,
@@ -55641,20 +54861,7 @@
       "avg30": 0.09
     },
     {
-      "cardId": "op-OP06-107_p1",
-      "productId": "OP06",
-      "language": "en",
-      "idProduct": 760613,
-      "idExpansion": 5524,
-      "trend": 0.15,
-      "low": 0.02,
-      "avg": 0.2,
-      "avg1": 0.02,
-      "avg7": 0.09,
-      "avg30": 0.17
-    },
-    {
-      "cardId": "op-OP06-107_p1",
+      "cardId": "op-TCG539500",
       "productId": "OP06",
       "language": "ja",
       "idProduct": 746379,
@@ -60360,20 +59567,7 @@
       "avg30": 3.78
     },
     {
-      "cardId": "op-OP05-119_p1",
-      "productId": "OP05",
-      "language": "en",
-      "idProduct": 747877,
-      "idExpansion": 5426,
-      "trend": 159.63,
-      "low": 115,
-      "avg": 147.97,
-      "avg1": 130,
-      "avg7": 170.81,
-      "avg30": 160.19
-    },
-    {
-      "cardId": "op-OP05-119_p1",
+      "cardId": "op-TCG530122",
       "productId": "OP05",
       "language": "ja",
       "idProduct": 733462,
@@ -60386,20 +59580,7 @@
       "avg30": 132.08
     },
     {
-      "cardId": "op-OP05-119_p2",
-      "productId": "OP05",
-      "language": "en",
-      "idProduct": 747878,
-      "idExpansion": 5426,
-      "trend": 12008.32,
-      "low": 7189.99,
-      "avg": 10500,
-      "avg1": 10500,
-      "avg7": 11325,
-      "avg30": 8292.16
-    },
-    {
-      "cardId": "op-OP05-119_p2",
+      "cardId": "op-TCG527026",
       "productId": "OP05",
       "language": "ja",
       "idProduct": 733463,
@@ -70318,20 +69499,7 @@
       "avg30": 26.03
     },
     {
-      "cardId": "op-OP02-013AA2",
-      "productId": "OP02",
-      "language": "en",
-      "idProduct": 700823,
-      "idExpansion": 5263,
-      "trend": 1749.78,
-      "low": 990,
-      "avg": 1603.33,
-      "avg1": 2030,
-      "avg7": 1794.29,
-      "avg30": 1694.62
-    },
-    {
-      "cardId": "op-OP02-013AA2",
+      "cardId": "op-TCG485862",
       "productId": "OP02",
       "language": "ja",
       "idProduct": 768412,
@@ -70942,20 +70110,7 @@
       "avg30": 0.1
     },
     {
-      "cardId": "op-OP02-031AA",
-      "productId": "OP02",
-      "language": "en",
-      "idProduct": 700876,
-      "idExpansion": 5263,
-      "trend": 3.04,
-      "low": 2.28,
-      "avg": 3.56,
-      "avg1": 3.53,
-      "avg7": 3.56,
-      "avg30": 3.71
-    },
-    {
-      "cardId": "op-OP02-031AA",
+      "cardId": "op-TCG485236",
       "productId": "OP02",
       "language": "ja",
       "idProduct": 768436,
@@ -71826,20 +70981,7 @@
       "avg30": 0.11
     },
     {
-      "cardId": "op-OP02-059AA",
-      "productId": "OP02",
-      "language": "en",
-      "idProduct": 700905,
-      "idExpansion": 5263,
-      "trend": 15.32,
-      "low": 13.5,
-      "avg": 17.57,
-      "avg1": 16.99,
-      "avg7": 17.2,
-      "avg30": 20.78
-    },
-    {
-      "cardId": "op-OP02-059AA",
+      "cardId": "op-TCG485237",
       "productId": "OP02",
       "language": "ja",
       "idProduct": 768470,
@@ -73386,20 +72528,7 @@
       "avg30": 0.05
     },
     {
-      "cardId": "op-OP02-108AA",
-      "productId": "OP02",
-      "language": "en",
-      "idProduct": 701052,
-      "idExpansion": 5263,
-      "trend": 3.51,
-      "low": 2.49,
-      "avg": 3.5,
-      "avg1": 2.98,
-      "avg7": 3.98,
-      "avg30": 3.38
-    },
-    {
-      "cardId": "op-OP02-108AA",
+      "cardId": "op-TCG485245",
       "productId": "OP02",
       "language": "ja",
       "idProduct": 768531,
@@ -74425,20 +73554,7 @@
       "avg30": 5.18
     },
     {
-      "cardId": "op-OP01-001AA3",
-      "productId": "OP01",
-      "language": "en",
-      "idProduct": 690369,
-      "idExpansion": 5229,
-      "trend": 546.38,
-      "low": 450,
-      "avg": 528.75,
-      "avg1": 487.5,
-      "avg7": 544.36,
-      "avg30": 604.13
-    },
-    {
-      "cardId": "op-OP01-001AA3",
+      "cardId": "op-TCG454513",
       "productId": "OP01",
       "language": "ja",
       "idProduct": 768236,
@@ -74685,20 +73801,7 @@
       "avg30": 0.05
     },
     {
-      "cardId": "op-OP01-008AA",
-      "productId": "OP01",
-      "language": "en",
-      "idProduct": 690804,
-      "idExpansion": 5229,
-      "trend": 3.08,
-      "low": 2,
-      "avg": 3.17,
-      "avg1": 6.19,
-      "avg7": 3.28,
-      "avg30": 4.05
-    },
-    {
-      "cardId": "op-OP01-008AA",
+      "cardId": "op-TCG453507",
       "productId": "OP01",
       "language": "ja",
       "idProduct": 768247,
@@ -74841,20 +73944,7 @@
       "avg30": 0.51
     },
     {
-      "cardId": "op-OP01-013AA3",
-      "productId": "OP01",
-      "language": "en",
-      "idProduct": 690810,
-      "idExpansion": 5229,
-      "trend": 33.11,
-      "low": 49.9,
-      "avg": 50.23,
-      "avg1": 50,
-      "avg7": 53.65,
-      "avg30": 63.89
-    },
-    {
-      "cardId": "op-OP01-013AA3",
+      "cardId": "op-TCG454530",
       "productId": "OP01",
       "language": "ja",
       "idProduct": 768253,
@@ -74945,20 +74035,7 @@
       "avg30": 0.28
     },
     {
-      "cardId": "op-OP01-016AA2",
-      "productId": "OP01",
-      "language": "en",
-      "idProduct": 690815,
-      "idExpansion": 5229,
-      "trend": 401.15,
-      "low": 289.99,
-      "avg": 379,
-      "avg1": 340,
-      "avg7": 365.11,
-      "avg30": 374.83
-    },
-    {
-      "cardId": "op-OP01-016AA2",
+      "cardId": "op-TCG454536",
       "productId": "OP01",
       "language": "ja",
       "idProduct": 768257,
@@ -75413,20 +74490,7 @@
       "avg30": 0.24
     },
     {
-      "cardId": "op-OP01-031AA",
-      "productId": "OP01",
-      "language": "en",
-      "idProduct": 690834,
-      "idExpansion": 5229,
-      "trend": 90.36,
-      "low": 72,
-      "avg": 84.03,
-      "avg1": 79.85,
-      "avg7": 82,
-      "avg30": 88.07
-    },
-    {
-      "cardId": "op-OP01-031AA",
+      "cardId": "op-TCG454552",
       "productId": "OP01",
       "language": "ja",
       "idProduct": 768275,
@@ -76310,20 +75374,7 @@
       "avg30": 0.71
     },
     {
-      "cardId": "op-OP01-060AA",
-      "productId": "OP01",
-      "language": "en",
-      "idProduct": 690882,
-      "idExpansion": 5229,
-      "trend": 309.46,
-      "low": 130,
-      "avg": 179,
-      "avg1": 179,
-      "avg7": 293.66,
-      "avg30": 260.51
-    },
-    {
-      "cardId": "op-OP01-060AA",
+      "cardId": "op-TCG454586",
       "productId": "OP01",
       "language": "ja",
       "idProduct": 768310,
@@ -76414,20 +75465,7 @@
       "avg30": 0.51
     },
     {
-      "cardId": "op-OP01-062AA",
-      "productId": "OP01",
-      "language": "en",
-      "idProduct": 690886,
-      "idExpansion": 5229,
-      "trend": 144.37,
-      "low": 105,
-      "avg": 148.3,
-      "avg1": 108.35,
-      "avg7": 142.94,
-      "avg30": 130.37
-    },
-    {
-      "cardId": "op-OP01-062AA",
+      "cardId": "op-TCG454589",
       "productId": "OP01",
       "language": "ja",
       "idProduct": 768314,
@@ -76596,20 +75634,7 @@
       "avg30": 0.32
     },
     {
-      "cardId": "op-OP01-067AA",
-      "productId": "OP01",
-      "language": "en",
-      "idProduct": 690893,
-      "idExpansion": 5229,
-      "trend": 12.05,
-      "low": 11.5,
-      "avg": 12.84,
-      "avg1": 14.4,
-      "avg7": 12.85,
-      "avg30": 13.57
-    },
-    {
-      "cardId": "op-OP01-067AA",
+      "cardId": "op-TCG454594",
       "productId": "OP01",
       "language": "ja",
       "idProduct": 768321,
@@ -76804,20 +75829,7 @@
       "avg30": 0.19
     },
     {
-      "cardId": "op-OP01-073AA",
-      "productId": "OP01",
-      "language": "en",
-      "idProduct": 690901,
-      "idExpansion": 5229,
-      "trend": 32.2,
-      "low": 12,
-      "avg": 23.49,
-      "avg1": 80,
-      "avg7": 31.14,
-      "avg30": 28.47
-    },
-    {
-      "cardId": "op-OP01-073AA",
+      "cardId": "op-TCG454603",
       "productId": "OP01",
       "language": "ja",
       "idProduct": 768329,
@@ -76986,20 +75998,7 @@
       "avg30": 0.18
     },
     {
-      "cardId": "op-OP01-078AA",
-      "productId": "OP01",
-      "language": "en",
-      "idProduct": 690908,
-      "idExpansion": 5229,
-      "trend": 84.43,
-      "low": 75,
-      "avg": 88.03,
-      "avg1": 89.9,
-      "avg7": 87.2,
-      "avg30": 100.2
-    },
-    {
-      "cardId": "op-OP01-078AA",
+      "cardId": "op-TCG454609",
       "productId": "OP01",
       "language": "ja",
       "idProduct": 768336,
@@ -77350,20 +76349,7 @@
       "avg30": 0.22
     },
     {
-      "cardId": "op-OP01-091AA",
-      "productId": "OP01",
-      "language": "en",
-      "idProduct": 690922,
-      "idExpansion": 5229,
-      "trend": 62.54,
-      "low": 67,
-      "avg": 67.84,
-      "avg1": 70,
-      "avg7": 68.35,
-      "avg30": 78.06
-    },
-    {
-      "cardId": "op-OP01-091AA",
+      "cardId": "op-TCG454623",
       "productId": "OP01",
       "language": "ja",
       "idProduct": 768351,
@@ -77480,20 +76466,7 @@
       "avg30": 0.51
     },
     {
-      "cardId": "op-OP01-094AA",
-      "productId": "OP01",
-      "language": "en",
-      "idProduct": 690927,
-      "idExpansion": 5229,
-      "trend": 26.82,
-      "low": 23,
-      "avg": 27.16,
-      "avg1": 26.49,
-      "avg7": 27.52,
-      "avg30": 27.34
-    },
-    {
-      "cardId": "op-OP01-094AA",
+      "cardId": "op-TCG454627",
       "productId": "OP01",
       "language": "ja",
       "idProduct": 768356,
@@ -77766,20 +76739,7 @@
       "avg30": 0.12
     },
     {
-      "cardId": "op-OP01-102AA",
-      "productId": "OP01",
-      "language": "en",
-      "idProduct": 690938,
-      "idExpansion": 5229,
-      "trend": 7.56,
-      "low": 5.8,
-      "avg": 7.99,
-      "avg1": 4.99,
-      "avg7": 7.24,
-      "avg30": 8.47
-    },
-    {
-      "cardId": "op-OP01-102AA",
+      "cardId": "op-TCG454638",
       "productId": "OP01",
       "language": "ja",
       "idProduct": 768367,
@@ -77974,20 +76934,7 @@
       "avg30": 0.09
     },
     {
-      "cardId": "op-OP01-109AA",
-      "productId": "OP01",
-      "language": "en",
-      "idProduct": 690946,
-      "idExpansion": 5229,
-      "trend": 2.56,
-      "low": 1.49,
-      "avg": 2.7,
-      "avg1": 2.5,
-      "avg7": 2.76,
-      "avg30": 2.79
-    },
-    {
-      "cardId": "op-OP01-109AA",
+      "cardId": "op-TCG453522",
       "productId": "OP01",
       "language": "ja",
       "idProduct": 768375,
@@ -78286,20 +77233,7 @@
       "avg30": 2.07
     },
     {
-      "cardId": "op-OP01-120AA",
-      "productId": "OP01",
-      "language": "en",
-      "idProduct": 690958,
-      "idExpansion": 5229,
-      "trend": 70.89,
-      "low": 67,
-      "avg": 84.04,
-      "avg1": 108.99,
-      "avg7": 88.84,
-      "avg30": 97.15
-    },
-    {
-      "cardId": "op-OP01-120AA",
+      "cardId": "op-TCG454665",
       "productId": "OP01",
       "language": "ja",
       "idProduct": 768387,
@@ -78312,20 +77246,7 @@
       "avg30": 28.66
     },
     {
-      "cardId": "op-OP01-120AA1",
-      "productId": "OP01",
-      "language": "en",
-      "idProduct": 690959,
-      "idExpansion": 5229,
-      "trend": 3696.45,
-      "low": 2290,
-      "avg": 2900,
-      "avg1": 2300,
-      "avg7": 3642.86,
-      "avg30": 3198.33
-    },
-    {
-      "cardId": "op-OP01-120AA1",
+      "cardId": "op-TCG454666",
       "productId": "OP01",
       "language": "ja",
       "idProduct": 768389,
@@ -78364,20 +77285,7 @@
       "avg30": 1.11
     },
     {
-      "cardId": "op-OP01-121AA",
-      "productId": "OP01",
-      "language": "en",
-      "idProduct": 690960,
-      "idExpansion": 5229,
-      "trend": 78.13,
-      "low": 75,
-      "avg": 91.91,
-      "avg1": 77.5,
-      "avg7": 74.77,
-      "avg30": 91.88
-    },
-    {
-      "cardId": "op-OP01-121AA",
+      "cardId": "op-TCG454669",
       "productId": "OP01",
       "language": "ja",
       "idProduct": 768392,
@@ -86732,20 +85640,7 @@
       "avg30": 0.09
     },
     {
-      "cardId": "op-P-029_r1",
-      "productId": "ST16",
-      "language": "en",
-      "idProduct": 794634,
-      "idExpansion": 5748,
-      "trend": 0.1,
-      "low": 0.02,
-      "avg": 0.07,
-      "avg1": 0.03,
-      "avg7": 0.08,
-      "avg30": 0.09
-    },
-    {
-      "cardId": "op-P-029_r1",
+      "cardId": "op-complete-en-P-029_r2",
       "productId": "ST16",
       "language": "ja",
       "idProduct": 802109,
@@ -100648,20 +99543,7 @@
       "avg30": 0.13
     },
     {
-      "cardId": "op-EB03-013_p1",
-      "productId": "EB03",
-      "language": "en",
-      "idProduct": 871978,
-      "idExpansion": 6449,
-      "trend": 4.04,
-      "low": 3.3,
-      "avg": 4.55,
-      "avg1": 3,
-      "avg7": 3.88,
-      "avg30": 4.48
-    },
-    {
-      "cardId": "op-EB03-013_p1",
+      "cardId": "op-TCG672755",
       "productId": "EB03",
       "language": "ja",
       "idProduct": 858290,
@@ -102390,20 +101272,7 @@
       "avg30": 55.56
     },
     {
-      "cardId": "op-EB03-024_p2",
-      "productId": "EB03",
-      "language": "en",
-      "idProduct": 872231,
-      "idExpansion": 6449,
-      "trend": 386.86,
-      "low": 289.99,
-      "avg": 397.99,
-      "avg1": 290,
-      "avg7": 406.49,
-      "avg30": 487.81
-    },
-    {
-      "cardId": "op-EB03-024_p2",
+      "cardId": "op-TCG672822",
       "productId": "EB03",
       "language": "ja",
       "idProduct": 858361,
@@ -102520,20 +101389,7 @@
       "avg30": 161.21
     },
     {
-      "cardId": "op-EB03-053_p2",
-      "productId": "EB03",
-      "language": "en",
-      "idProduct": 872239,
-      "idExpansion": 6449,
-      "trend": 838.7,
-      "low": 480,
-      "avg": 801.33,
-      "avg1": 1080,
-      "avg7": 805.56,
-      "avg30": 1049.23
-    },
-    {
-      "cardId": "op-EB03-053_p2",
+      "cardId": "op-TCG672827",
       "productId": "EB03",
       "language": "ja",
       "idProduct": 858366,
@@ -106850,20 +105706,7 @@
       "avg30": 0.82
     },
     {
-      "cardId": "op-OP01-120AA1",
-      "productId": "PRB01",
-      "language": "en",
-      "idProduct": 799212,
-      "idExpansion": 5805,
-      "trend": 2226.48,
-      "low": 1200,
-      "avg": 1795,
-      "avg1": 1690,
-      "avg7": 1771.43,
-      "avg30": 963.03
-    },
-    {
-      "cardId": "op-OP01-120AA1",
+      "cardId": "op-TCG587708",
       "productId": "PRB01",
       "language": "ja",
       "idProduct": 781016,
@@ -106928,20 +105771,7 @@
       "avg30": 3.18
     },
     {
-      "cardId": "op-OP02-013AA2",
-      "productId": "PRB01",
-      "language": "en",
-      "idProduct": 799216,
-      "idExpansion": 5805,
-      "trend": 1676.8,
-      "low": 1000,
-      "avg": 950,
-      "avg1": 900,
-      "avg7": 1549.86,
-      "avg30": 1085.9
-    },
-    {
-      "cardId": "op-OP02-013AA2",
+      "cardId": "op-TCG587709",
       "productId": "PRB01",
       "language": "ja",
       "idProduct": 781020,
@@ -114340,19 +113170,6 @@
       "avg1": 2.9,
       "avg7": 2.3,
       "avg30": 2.27
-    },
-    {
-      "cardId": "op-P-029_r1",
-      "productId": "PRB01",
-      "language": "en",
-      "idProduct": 799396,
-      "idExpansion": 5805,
-      "trend": 0.03,
-      "low": 0.02,
-      "avg": 0.03,
-      "avg1": 0.02,
-      "avg7": 0.03,
-      "avg30": 0.06
     },
     {
       "cardId": "op-complete-en-P-053_p2",
@@ -123317,19 +122134,6 @@
       "avg30": 0.12
     },
     {
-      "cardId": "op-P-085_r2",
-      "productId": "PRB02",
-      "language": "ja",
-      "idProduct": 839450,
-      "idExpansion": 6233,
-      "trend": 0.17,
-      "low": 0.02,
-      "avg": 0.03,
-      "avg1": 0.12,
-      "avg7": 0.12,
-      "avg30": 0.12
-    },
-    {
       "cardId": "op-complete-ja-P-088_p1",
       "productId": "PRB02",
       "language": "ja",
@@ -126513,19 +125317,6 @@
       "avg1": 0.54,
       "avg7": 0.35,
       "avg30": 0.31
-    },
-    {
-      "cardId": "op-P-085_r2",
-      "productId": "PRB02",
-      "language": "en",
-      "idProduct": 852517,
-      "idExpansion": 6242,
-      "trend": 0.17,
-      "low": 0.02,
-      "avg": 0.3,
-      "avg1": 0.15,
-      "avg7": 0.26,
-      "avg30": 0.2
     },
     {
       "cardId": "op-complete-en-P-088_p3",

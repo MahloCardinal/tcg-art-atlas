@@ -6642,13 +6642,7 @@
         1
       ],
       [
-        "op-OP13-007_p1",
-        "en",
-        857198,
-        2
-      ],
-      [
-        "op-OP13-007_p1",
+        "op-TCG657261",
         "ja",
         845254,
         2
@@ -6858,13 +6852,7 @@
         1
       ],
       [
-        "op-OP13-023_p1",
-        "en",
-        857216,
-        2
-      ],
-      [
-        "op-OP13-023_p1",
+        "op-TCG657279",
         "ja",
         845272,
         2
@@ -6942,13 +6930,7 @@
         1
       ],
       [
-        "op-OP13-028_p1",
-        "en",
-        857223,
-        2
-      ],
-      [
-        "op-OP13-028_p1",
+        "op-TCG657286",
         "ja",
         845279,
         2
@@ -7122,13 +7104,7 @@
         1
       ],
       [
-        "op-OP13-042_p1",
-        "en",
-        857238,
-        2
-      ],
-      [
-        "op-OP13-042_p1",
+        "op-TCG657301",
         "ja",
         845311,
         2
@@ -7446,13 +7422,7 @@
         1
       ],
       [
-        "op-OP13-065_p1",
-        "en",
-        857265,
-        2
-      ],
-      [
-        "op-OP13-065_p1",
+        "op-TCG657328",
         "ja",
         845599,
         2
@@ -7470,13 +7440,7 @@
         1
       ],
       [
-        "op-OP13-066_p1",
-        "en",
-        857267,
-        2
-      ],
-      [
-        "op-OP13-066_p1",
+        "op-TCG657330",
         "ja",
         845601,
         2
@@ -8022,13 +7986,7 @@
         1
       ],
       [
-        "op-OP13-100_p1",
-        "en",
-        857315,
-        2
-      ],
-      [
-        "op-OP13-100_p1",
+        "op-TCG657378",
         "ja",
         845649,
         2
@@ -8130,13 +8088,7 @@
         1
       ],
       [
-        "op-OP13-108_p1",
-        "en",
-        857324,
-        2
-      ],
-      [
-        "op-OP13-108_p1",
+        "op-TCG657387",
         "ja",
         845658,
         2
@@ -8214,13 +8166,7 @@
         1
       ],
       [
-        "op-OP13-113_p1",
-        "en",
-        857331,
-        2
-      ],
-      [
-        "op-OP13-113_p1",
+        "op-TCG657394",
         "ja",
         845665,
         2
@@ -8238,13 +8184,7 @@
         1
       ],
       [
-        "op-OP13-114_p1",
-        "en",
-        857333,
-        2
-      ],
-      [
-        "op-OP13-114_p1",
+        "op-TCG657396",
         "ja",
         845667,
         2
@@ -8298,13 +8238,7 @@
         1
       ],
       [
-        "op-OP13-118_p1",
-        "en",
-        857338,
-        2
-      ],
-      [
-        "op-OP13-118_p1",
+        "op-TCG657403",
         "ja",
         845672,
         2
@@ -8334,13 +8268,7 @@
         4
       ],
       [
-        "op-OP13-118_p4",
-        "en",
-        857341,
-        5
-      ],
-      [
-        "op-OP13-118_p4",
+        "op-TCG657404",
         "ja",
         845675,
         5
@@ -8394,13 +8322,7 @@
         4
       ],
       [
-        "op-OP13-119_p4",
-        "en",
-        857344,
-        3
-      ],
-      [
-        "op-OP13-119_p4",
+        "op-TCG657409",
         "ja",
         845680,
         5
@@ -8418,13 +8340,7 @@
         1
       ],
       [
-        "op-OP13-120_p1",
-        "en",
-        857349,
-        2
-      ],
-      [
-        "op-OP13-120_p1",
+        "op-TCG657413",
         "ja",
         845682,
         2
@@ -8454,13 +8370,7 @@
         4
       ],
       [
-        "op-OP13-120_p4",
-        "en",
-        857352,
-        5
-      ],
-      [
-        "op-OP13-120_p4",
+        "op-TCG657414",
         "ja",
         845685,
         5
@@ -8759,115 +8669,10 @@
         ],
         "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
       },
-      "857198": {
-        "cardIds": [
-          "op-OP13-007_p1",
-          "op-TCG657261"
-        ],
-        "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
-      },
-      "857216": {
-        "cardIds": [
-          "op-OP13-023_p1",
-          "op-TCG657279"
-        ],
-        "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
-      },
-      "857223": {
-        "cardIds": [
-          "op-OP13-028_p1",
-          "op-TCG657286"
-        ],
-        "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
-      },
-      "857238": {
-        "cardIds": [
-          "op-OP13-042_p1",
-          "op-TCG657301"
-        ],
-        "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
-      },
-      "857265": {
-        "cardIds": [
-          "op-OP13-065_p1",
-          "op-TCG657328"
-        ],
-        "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
-      },
-      "857267": {
-        "cardIds": [
-          "op-OP13-066_p1",
-          "op-TCG657330"
-        ],
-        "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
-      },
       "857284": {
         "cardIds": [
           "op-OP13-080_p1",
           "op-reference-78d964c48fef"
-        ],
-        "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
-      },
-      "857315": {
-        "cardIds": [
-          "op-OP13-100_p1",
-          "op-TCG657378"
-        ],
-        "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
-      },
-      "857324": {
-        "cardIds": [
-          "op-OP13-108_p1",
-          "op-TCG657387"
-        ],
-        "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
-      },
-      "857331": {
-        "cardIds": [
-          "op-OP13-113_p1",
-          "op-TCG657394"
-        ],
-        "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
-      },
-      "857333": {
-        "cardIds": [
-          "op-OP13-114_p1",
-          "op-TCG657396"
-        ],
-        "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
-      },
-      "857338": {
-        "cardIds": [
-          "op-OP13-118_p1",
-          "op-TCG657403"
-        ],
-        "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
-      },
-      "857341": {
-        "cardIds": [
-          "op-OP13-118_p4",
-          "op-TCG657404"
-        ],
-        "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
-      },
-      "857344": {
-        "cardIds": [
-          "op-OP13-119_p4",
-          "op-TCG657409"
-        ],
-        "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
-      },
-      "857349": {
-        "cardIds": [
-          "op-OP13-120_p1",
-          "op-TCG657413"
-        ],
-        "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
-      },
-      "857352": {
-        "cardIds": [
-          "op-OP13-120_p4",
-          "op-TCG657414"
         ],
         "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
       }
@@ -9210,13 +9015,7 @@
         1
       ],
       [
-        "op-OP12-014_p1",
-        "en",
-        842904,
-        2
-      ],
-      [
-        "op-OP12-014_p1",
+        "op-TCG643740",
         "ja",
         830240,
         2
@@ -10506,13 +10305,7 @@
         1
       ],
       [
-        "op-OP12-102_p1",
-        "en",
-        843012,
-        2
-      ],
-      [
-        "op-OP12-102_p1",
+        "op-TCG643848",
         "ja",
         830347,
         2
@@ -11014,22 +10807,7 @@
         "reason": "Scansione inglese, edizione e finitura Cardmarket da verificare"
       }
     ],
-    "sharedProducts": {
-      "842904": {
-        "cardIds": [
-          "op-OP12-014_p1",
-          "op-TCG643740"
-        ],
-        "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
-      },
-      "843012": {
-        "cardIds": [
-          "op-OP12-102_p1",
-          "op-TCG643848"
-        ],
-        "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
-      }
-    },
+    "sharedProducts": {},
     "reviewNotes": [
       "Codice ed edizione verificati nel Product Catalog CardMarket. Le tabelle sono curate: non riassegnare durante il refresh.",
       "Le ristampe di tornei/prodotti diversi dal booster e le lingue non verificate restano nel report senza prendere prezzi di altre stampe.",
@@ -11279,13 +11057,7 @@
         1
       ],
       [
-        "op-OP11-004_p1",
-        "en",
-        827082,
-        2
-      ],
-      [
-        "op-OP11-004_p1",
+        "op-TCG632360",
         "ja",
         817355,
         2
@@ -11375,13 +11147,7 @@
         1
       ],
       [
-        "op-OP11-010_p1",
-        "en",
-        827090,
-        2
-      ],
-      [
-        "op-OP11-010_p1",
+        "op-TCG632368",
         "ja",
         817363,
         2
@@ -11531,13 +11297,7 @@
         1
       ],
       [
-        "op-OP11-021_p1",
-        "en",
-        827103,
-        2
-      ],
-      [
-        "op-OP11-021_p1",
+        "op-TCG632381",
         "ja",
         817376,
         2
@@ -11555,13 +11315,7 @@
         1
       ],
       [
-        "op-OP11-022_p1",
-        "en",
-        827105,
-        2
-      ],
-      [
-        "op-OP11-022_p1",
+        "op-TCG632383",
         "ja",
         817378,
         2
@@ -11831,13 +11585,7 @@
         1
       ],
       [
-        "op-OP11-041_p1",
-        "en",
-        827128,
-        2
-      ],
-      [
-        "op-OP11-041_p1",
+        "op-TCG632406",
         "ja",
         817403,
         2
@@ -12299,13 +12047,7 @@
         1
       ],
       [
-        "op-OP11-073_p1",
-        "en",
-        827205,
-        2
-      ],
-      [
-        "op-OP11-073_p1",
+        "op-TCG632445",
         "ja",
         817442,
         2
@@ -13178,50 +12920,7 @@
         "reason": "Scansione inglese, edizione e finitura Cardmarket da verificare"
       }
     ],
-    "sharedProducts": {
-      "827082": {
-        "cardIds": [
-          "op-OP11-004_p1",
-          "op-TCG632360"
-        ],
-        "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
-      },
-      "827090": {
-        "cardIds": [
-          "op-OP11-010_p1",
-          "op-TCG632368"
-        ],
-        "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
-      },
-      "827103": {
-        "cardIds": [
-          "op-OP11-021_p1",
-          "op-TCG632381"
-        ],
-        "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
-      },
-      "827105": {
-        "cardIds": [
-          "op-OP11-022_p1",
-          "op-TCG632383"
-        ],
-        "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
-      },
-      "827128": {
-        "cardIds": [
-          "op-OP11-041_p1",
-          "op-TCG632406"
-        ],
-        "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
-      },
-      "827205": {
-        "cardIds": [
-          "op-OP11-073_p1",
-          "op-TCG632445"
-        ],
-        "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
-      }
-    },
+    "sharedProducts": {},
     "reviewNotes": [
       "Codice ed edizione verificati nel Product Catalog CardMarket. Le tabelle sono curate: non riassegnare durante il refresh.",
       "Le ristampe di tornei/prodotti diversi dal booster e le lingue non verificate restano nel report senza prendere prezzi di altre stampe.",
@@ -13286,21 +12985,9 @@
         1
       ],
       [
-        "op-OP07-021_p2",
-        "en",
-        817000,
-        1
-      ],
-      [
-        "op-OP07-021_p2",
+        "op-TCG617029",
         "ja",
         802161,
-        1
-      ],
-      [
-        "op-OP08-052_p2",
-        "en",
-        817001,
         1
       ],
       [
@@ -13316,13 +13003,7 @@
         1
       ],
       [
-        "op-OP10-001_p1",
-        "en",
-        817003,
-        2
-      ],
-      [
-        "op-OP10-001_p1",
+        "op-TCG617031",
         "ja",
         802163,
         2
@@ -13340,13 +13021,7 @@
         1
       ],
       [
-        "op-OP10-002_p1",
-        "en",
-        817005,
-        2
-      ],
-      [
-        "op-OP10-002_p1",
+        "op-TCG617033",
         "ja",
         802165,
         2
@@ -13364,13 +13039,7 @@
         1
       ],
       [
-        "op-OP10-003_p1",
-        "en",
-        817007,
-        2
-      ],
-      [
-        "op-OP10-003_p1",
+        "op-TCG617035",
         "ja",
         802167,
         2
@@ -13400,13 +13069,7 @@
         1
       ],
       [
-        "op-OP10-005_p1",
-        "en",
-        817010,
-        2
-      ],
-      [
-        "op-OP10-005_p1",
+        "op-TCG617038",
         "ja",
         802170,
         2
@@ -13544,13 +13207,7 @@
         1
       ],
       [
-        "op-OP10-016_p1",
-        "en",
-        817023,
-        2
-      ],
-      [
-        "op-OP10-016_p1",
+        "op-TCG617050",
         "ja",
         802182,
         2
@@ -13856,13 +13513,7 @@
         1
       ],
       [
-        "op-OP10-037_p1",
-        "en",
-        817049,
-        2
-      ],
-      [
-        "op-OP10-037_p1",
+        "op-TCG617076",
         "ja",
         802226,
         2
@@ -13976,13 +13627,7 @@
         1
       ],
       [
-        "op-OP10-045_p1",
-        "en",
-        817059,
-        2
-      ],
-      [
-        "op-OP10-045_p1",
+        "op-TCG617086",
         "ja",
         802236,
         2
@@ -14276,13 +13921,7 @@
         1
       ],
       [
-        "op-OP10-067_p1",
-        "en",
-        817084,
-        2
-      ],
-      [
-        "op-OP10-067_p1",
+        "op-TCG617111",
         "ja",
         802267,
         2
@@ -14720,13 +14359,7 @@
         1
       ],
       [
-        "op-OP10-099_p1",
-        "en",
-        817121,
-        2
-      ],
-      [
-        "op-OP10-099_p1",
+        "op-TCG617148",
         "ja",
         802308,
         2
@@ -15244,11 +14877,6 @@
         "reason": "Scansione inglese, edizione e finitura Cardmarket da verificare"
       },
       {
-        "cardId": "op-unverified-OP10-057AA",
-        "language": "en",
-        "reason": "Scansione inglese, edizione e finitura Cardmarket da verificare"
-      },
-      {
         "cardId": "op-unverified-OP10-095AA1",
         "language": "en",
         "reason": "Scansione inglese, edizione e finitura Cardmarket da verificare"
@@ -15259,85 +14887,7 @@
         "reason": "Scansione inglese, edizione e finitura Cardmarket da verificare"
       }
     ],
-    "sharedProducts": {
-      "817000": {
-        "cardIds": [
-          "op-OP07-021_p2",
-          "op-TCG617029"
-        ],
-        "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
-      },
-      "817001": {
-        "cardIds": [
-          "op-OP08-052_p2",
-          "op-TCG620135"
-        ],
-        "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
-      },
-      "817003": {
-        "cardIds": [
-          "op-OP10-001_p1",
-          "op-TCG617031"
-        ],
-        "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
-      },
-      "817005": {
-        "cardIds": [
-          "op-OP10-002_p1",
-          "op-TCG617033"
-        ],
-        "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
-      },
-      "817007": {
-        "cardIds": [
-          "op-OP10-003_p1",
-          "op-TCG617035"
-        ],
-        "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
-      },
-      "817010": {
-        "cardIds": [
-          "op-OP10-005_p1",
-          "op-TCG617038"
-        ],
-        "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
-      },
-      "817023": {
-        "cardIds": [
-          "op-OP10-016_p1",
-          "op-TCG617050"
-        ],
-        "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
-      },
-      "817049": {
-        "cardIds": [
-          "op-OP10-037_p1",
-          "op-TCG617076"
-        ],
-        "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
-      },
-      "817059": {
-        "cardIds": [
-          "op-OP10-045_p1",
-          "op-TCG617086"
-        ],
-        "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
-      },
-      "817084": {
-        "cardIds": [
-          "op-OP10-067_p1",
-          "op-TCG617111"
-        ],
-        "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
-      },
-      "817121": {
-        "cardIds": [
-          "op-OP10-099_p1",
-          "op-TCG617148"
-        ],
-        "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
-      }
-    },
+    "sharedProducts": {},
     "reviewNotes": [
       "Codice ed edizione verificati nel Product Catalog CardMarket. Le tabelle sono curate: non riassegnare durante il refresh.",
       "Le ristampe di tornei/prodotti diversi dal booster e le lingue non verificate restano nel report senza prendere prezzi di altre stampe.",
@@ -15636,13 +15186,7 @@
         3
       ],
       [
-        "op-OP09-004_p3",
-        "en",
-        802866,
-        4
-      ],
-      [
-        "op-OP09-004_p3",
+        "op-TCG596927",
         "ja",
         786309,
         4
@@ -15708,13 +15252,7 @@
         1
       ],
       [
-        "op-OP09-009_p1",
-        "en",
-        802872,
-        2
-      ],
-      [
-        "op-OP09-009_p1",
+        "op-TCG596933",
         "ja",
         786315,
         2
@@ -15900,13 +15438,7 @@
         1
       ],
       [
-        "op-OP09-023_p1",
-        "en",
-        802888,
-        2
-      ],
-      [
-        "op-OP09-023_p1",
+        "op-TCG596949",
         "ja",
         786331,
         2
@@ -16332,12 +15864,6 @@
         4
       ],
       [
-        "op-OP09-051_p3",
-        "en",
-        802924,
-        3
-      ],
-      [
         "op-OP09-052",
         "en",
         802926,
@@ -16638,13 +16164,7 @@
         1
       ],
       [
-        "op-OP09-072_p1",
-        "en",
-        802951,
-        2
-      ],
-      [
-        "op-OP09-072_p1",
+        "op-TCG597012",
         "ja",
         786455,
         2
@@ -16938,13 +16458,7 @@
         3
       ],
       [
-        "op-OP09-093_p3",
-        "en",
-        802976,
-        4
-      ],
-      [
-        "op-OP09-093_p3",
+        "op-TCG597037",
         "ja",
         786508,
         4
@@ -17286,13 +16800,7 @@
         2
       ],
       [
-        "op-OP09-118_p2",
-        "en",
-        803005,
-        3
-      ],
-      [
-        "op-OP09-118_p2",
+        "op-TCG597065",
         "ja",
         786549,
         3
@@ -17322,13 +16830,7 @@
         2
       ],
       [
-        "op-OP09-119_p2",
-        "en",
-        803008,
-        3
-      ],
-      [
-        "op-OP09-119_p2",
+        "op-TCG597068",
         "ja",
         786554,
         3
@@ -17412,7 +16914,7 @@
         null
       ],
       [
-        "op-OP09-051_p3",
+        "op-TCG596986",
         "ja",
         786420,
         null
@@ -17719,64 +17221,7 @@
         "reason": "Scansione inglese, edizione e finitura Cardmarket da verificare"
       }
     ],
-    "sharedProducts": {
-      "802866": {
-        "cardIds": [
-          "op-OP09-004_p3",
-          "op-TCG596927"
-        ],
-        "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
-      },
-      "802872": {
-        "cardIds": [
-          "op-OP09-009_p1",
-          "op-TCG596933"
-        ],
-        "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
-      },
-      "802888": {
-        "cardIds": [
-          "op-OP09-023_p1",
-          "op-TCG596949"
-        ],
-        "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
-      },
-      "802924": {
-        "cardIds": [
-          "op-OP09-051_p3",
-          "op-TCG596986"
-        ],
-        "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
-      },
-      "802951": {
-        "cardIds": [
-          "op-OP09-072_p1",
-          "op-TCG597012"
-        ],
-        "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
-      },
-      "802976": {
-        "cardIds": [
-          "op-OP09-093_p3",
-          "op-TCG597037"
-        ],
-        "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
-      },
-      "803005": {
-        "cardIds": [
-          "op-OP09-118_p2",
-          "op-TCG597065"
-        ],
-        "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
-      },
-      "803008": {
-        "cardIds": [
-          "op-OP09-119_p2",
-          "op-TCG597068"
-        ],
-        "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
-      }
-    },
+    "sharedProducts": {},
     "reviewNotes": [
       "Codice ed edizione verificati nel Product Catalog CardMarket. Le tabelle sono curate: non riassegnare durante il refresh.",
       "Le ristampe di tornei/prodotti diversi dal booster e le lingue non verificate restano nel report senza prendere prezzi di altre stampe.",
@@ -18118,13 +17563,7 @@
         1
       ],
       [
-        "op-OP08-001_p1",
-        "en",
-        787816,
-        2
-      ],
-      [
-        "op-OP08-001_p1",
+        "op-TCG558022",
         "ja",
         771618,
         2
@@ -18214,13 +17653,7 @@
         1
       ],
       [
-        "op-OP08-007_p1",
-        "en",
-        787833,
-        2
-      ],
-      [
-        "op-OP08-007_p1",
+        "op-TCG558030",
         "ja",
         771626,
         2
@@ -18322,13 +17755,7 @@
         1
       ],
       [
-        "op-OP08-015_p1",
-        "en",
-        787851,
-        2
-      ],
-      [
-        "op-OP08-015_p1",
+        "op-TCG558039",
         "ja",
         771635,
         2
@@ -18922,13 +18349,7 @@
         1
       ],
       [
-        "op-OP08-058_p1",
-        "en",
-        787946,
-        2
-      ],
-      [
-        "op-OP08-058_p1",
+        "op-TCG558089",
         "ja",
         771684,
         2
@@ -19042,13 +18463,7 @@
         1
       ],
       [
-        "op-OP08-067_p1",
-        "en",
-        787960,
-        2
-      ],
-      [
-        "op-OP08-067_p1",
+        "op-TCG558099",
         "ja",
         771694,
         2
@@ -19078,13 +18493,7 @@
         1
       ],
       [
-        "op-OP08-069_p1",
-        "en",
-        787964,
-        2
-      ],
-      [
-        "op-OP08-069_p1",
+        "op-TCG558102",
         "ja",
         771705,
         2
@@ -19306,13 +18715,7 @@
         1
       ],
       [
-        "op-OP08-084_p1",
-        "en",
-        787989,
-        2
-      ],
-      [
-        "op-OP08-084_p1",
+        "op-TCG558121",
         "ja",
         771724,
         2
@@ -19474,18 +18877,6 @@
         1
       ],
       [
-        "op-OP08-098",
-        "en",
-        788003,
-        1
-      ],
-      [
-        "op-OP08-098",
-        "ja",
-        771738,
-        1
-      ],
-      [
         "op-OP08-098_p1",
         "en",
         788004,
@@ -19606,13 +18997,7 @@
         1
       ],
       [
-        "op-OP08-106_p1",
-        "en",
-        788014,
-        2
-      ],
-      [
-        "op-OP08-106_p1",
+        "op-TCG558146",
         "ja",
         771749,
         2
@@ -19786,25 +19171,13 @@
         1
       ],
       [
-        "op-OP08-118_p1",
-        "en",
-        788029,
-        2
-      ],
-      [
-        "op-OP08-118_p1",
+        "op-TCG558161",
         "ja",
         771764,
         2
       ],
       [
-        "op-OP08-118_p2",
-        "en",
-        788030,
-        3
-      ],
-      [
-        "op-OP08-118_p2",
+        "op-TCG558162",
         "ja",
         771765,
         3
@@ -20060,92 +19433,7 @@
         "reason": "Scansione inglese, edizione e finitura Cardmarket da verificare"
       }
     ],
-    "sharedProducts": {
-      "771738": {
-        "cardIds": [
-          "op-OP08-098",
-          "op-OP08-098-original"
-        ],
-        "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
-      },
-      "787816": {
-        "cardIds": [
-          "op-OP08-001_p1",
-          "op-TCG558022"
-        ],
-        "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
-      },
-      "787833": {
-        "cardIds": [
-          "op-OP08-007_p1",
-          "op-TCG558030"
-        ],
-        "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
-      },
-      "787851": {
-        "cardIds": [
-          "op-OP08-015_p1",
-          "op-TCG558039"
-        ],
-        "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
-      },
-      "787946": {
-        "cardIds": [
-          "op-OP08-058_p1",
-          "op-TCG558089"
-        ],
-        "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
-      },
-      "787960": {
-        "cardIds": [
-          "op-OP08-067_p1",
-          "op-TCG558099"
-        ],
-        "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
-      },
-      "787964": {
-        "cardIds": [
-          "op-OP08-069_p1",
-          "op-TCG558102"
-        ],
-        "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
-      },
-      "787989": {
-        "cardIds": [
-          "op-OP08-084_p1",
-          "op-TCG558121"
-        ],
-        "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
-      },
-      "788003": {
-        "cardIds": [
-          "op-OP08-098",
-          "op-OP08-098-original"
-        ],
-        "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
-      },
-      "788014": {
-        "cardIds": [
-          "op-OP08-106_p1",
-          "op-TCG558146"
-        ],
-        "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
-      },
-      "788029": {
-        "cardIds": [
-          "op-OP08-118_p1",
-          "op-TCG558161"
-        ],
-        "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
-      },
-      "788030": {
-        "cardIds": [
-          "op-OP08-118_p2",
-          "op-TCG558162"
-        ],
-        "reason": "Stessa stampa verificata visivamente, conservata in più record locali con scansioni o provenienze differenti"
-      }
-    },
+    "sharedProducts": {},
     "reviewNotes": [
       "Codice ed edizione verificati nel Product Catalog CardMarket. Le tabelle sono curate: non riassegnare durante il refresh.",
       "Le ristampe di tornei/prodotti diversi dal booster e le lingue non verificate restano nel report senza prendere prezzi di altre stampe.",
@@ -21951,13 +21239,7 @@
         1
       ],
       [
-        "op-OP07-118_p1",
-        "en",
-        775638,
-        2
-      ],
-      [
-        "op-OP07-118_p1",
+        "op-TCG545919",
         "ja",
         759898,
         2
@@ -22167,15 +21449,7 @@
         "reason": "Scansione inglese, edizione e finitura Cardmarket da verificare"
       }
     ],
-    "sharedProducts": {
-      "775638": {
-        "cardIds": [
-          "op-OP07-118_p1",
-          "op-TCG545919"
-        ],
-        "reason": "Stessa stampa e stesso artwork verificati sulle scansioni; record locali duplicati conservati, senza accorpare finiture o lingue."
-      }
-    },
+    "sharedProducts": {},
     "reviewNotes": [
       "Confrontati codice, edizione internazionale/asiatica e scansione. Le anteprime inglesi OP02/OP03 e alcune OP06/OP07 V2 riusano erroneamente la base: verificate con la scansione alternativa e la corrispondente stampa giapponese; versioni esplicite nelle associazioni.",
       "DON giapponese identificato nel catalogo ufficiale della stessa busta con ID distinto dal DON inglese.",
@@ -23153,13 +22427,7 @@
         1
       ],
       [
-        "op-OP06-050_p1",
-        "en",
-        760546,
-        2
-      ],
-      [
-        "op-OP06-050_p1",
+        "op-TCG541051",
         "ja",
         746312,
         2
@@ -23417,13 +22685,7 @@
         1
       ],
       [
-        "op-OP06-069_p1",
-        "en",
-        760568,
-        2
-      ],
-      [
-        "op-OP06-069_p1",
+        "op-TCG541064",
         "ja",
         746334,
         2
@@ -23561,13 +22823,7 @@
         1
       ],
       [
-        "op-OP06-080_p1",
-        "en",
-        760580,
-        2
-      ],
-      [
-        "op-OP06-080_p1",
+        "op-TCG541054",
         "ja",
         746346,
         2
@@ -23861,13 +23117,7 @@
         1
       ],
       [
-        "op-OP06-101_p1",
-        "en",
-        760605,
-        2
-      ],
-      [
-        "op-OP06-101_p1",
+        "op-TCG539492",
         "ja",
         746371,
         2
@@ -23933,13 +23183,7 @@
         1
       ],
       [
-        "op-OP06-106_p1",
-        "en",
-        760611,
-        2
-      ],
-      [
-        "op-OP06-106_p1",
+        "op-TCG539502",
         "ja",
         746377,
         2
@@ -23957,13 +23201,7 @@
         1
       ],
       [
-        "op-OP06-107_p1",
-        "en",
-        760613,
-        2
-      ],
-      [
-        "op-OP06-107_p1",
+        "op-TCG539500",
         "ja",
         746379,
         2
@@ -24419,50 +23657,7 @@
         "reason": "Scansione inglese, edizione e finitura Cardmarket da verificare"
       }
     ],
-    "sharedProducts": {
-      "760546": {
-        "cardIds": [
-          "op-OP06-050_p1",
-          "op-TCG541051"
-        ],
-        "reason": "Stessa stampa e stesso artwork verificati sulle scansioni; record locali duplicati conservati, senza accorpare finiture o lingue."
-      },
-      "760568": {
-        "cardIds": [
-          "op-OP06-069_p1",
-          "op-TCG541064"
-        ],
-        "reason": "Stessa stampa e stesso artwork verificati sulle scansioni; record locali duplicati conservati, senza accorpare finiture o lingue."
-      },
-      "760580": {
-        "cardIds": [
-          "op-OP06-080_p1",
-          "op-TCG541054"
-        ],
-        "reason": "Stessa stampa e stesso artwork verificati sulle scansioni; record locali duplicati conservati, senza accorpare finiture o lingue."
-      },
-      "760605": {
-        "cardIds": [
-          "op-OP06-101_p1",
-          "op-TCG539492"
-        ],
-        "reason": "Stessa stampa e stesso artwork verificati sulle scansioni; record locali duplicati conservati, senza accorpare finiture o lingue."
-      },
-      "760611": {
-        "cardIds": [
-          "op-OP06-106_p1",
-          "op-TCG539502"
-        ],
-        "reason": "Stessa stampa e stesso artwork verificati sulle scansioni; record locali duplicati conservati, senza accorpare finiture o lingue."
-      },
-      "760613": {
-        "cardIds": [
-          "op-OP06-107_p1",
-          "op-TCG539500"
-        ],
-        "reason": "Stessa stampa e stesso artwork verificati sulle scansioni; record locali duplicati conservati, senza accorpare finiture o lingue."
-      }
-    },
+    "sharedProducts": {},
     "reviewNotes": [
       "Confrontati codice, edizione internazionale/asiatica e scansione. Le anteprime inglesi OP02/OP03 e alcune OP06/OP07 V2 riusano erroneamente la base: verificate con la scansione alternativa e la corrispondente stampa giapponese; versioni esplicite nelle associazioni.",
       "DON giapponese identificato nel catalogo ufficiale della stessa busta con ID distinto dal DON inglese.",
@@ -26534,25 +25729,13 @@
         1
       ],
       [
-        "op-OP05-119_p1",
-        "en",
-        747877,
-        2
-      ],
-      [
-        "op-OP05-119_p1",
+        "op-TCG530122",
         "ja",
         733462,
         2
       ],
       [
-        "op-OP05-119_p2",
-        "en",
-        747878,
-        3
-      ],
-      [
-        "op-OP05-119_p2",
+        "op-TCG527026",
         "ja",
         733463,
         3
@@ -26833,22 +26016,7 @@
         "reason": "Scansione inglese, edizione e finitura Cardmarket da verificare"
       }
     ],
-    "sharedProducts": {
-      "747877": {
-        "cardIds": [
-          "op-OP05-119_p1",
-          "op-TCG530122"
-        ],
-        "reason": "Stessa stampa e stesso artwork verificati sulle scansioni; record locali duplicati conservati, senza accorpare finiture o lingue."
-      },
-      "747878": {
-        "cardIds": [
-          "op-OP05-119_p2",
-          "op-TCG527026"
-        ],
-        "reason": "Stessa stampa e stesso artwork verificati sulle scansioni; record locali duplicati conservati, senza accorpare finiture o lingue."
-      }
-    },
+    "sharedProducts": {},
     "reviewNotes": [
       "Confrontati codice, edizione internazionale/asiatica e scansione. Le anteprime inglesi OP02/OP03 e alcune OP06/OP07 V2 riusano erroneamente la base: verificate con la scansione alternativa e la corrispondente stampa giapponese; versioni esplicite nelle associazioni.",
       "DON giapponese identificato nel catalogo ufficiale della stessa busta con ID distinto dal DON inglese.",
@@ -32738,13 +31906,7 @@
         2
       ],
       [
-        "op-OP02-013AA2",
-        "en",
-        700823,
-        3
-      ],
-      [
-        "op-OP02-013AA2",
+        "op-TCG485862",
         "ja",
         768412,
         3
@@ -33026,13 +32188,7 @@
         1
       ],
       [
-        "op-OP02-031AA",
-        "en",
-        700876,
-        2
-      ],
-      [
-        "op-OP02-031AA",
+        "op-TCG485236",
         "ja",
         768436,
         2
@@ -33434,13 +32590,7 @@
         1
       ],
       [
-        "op-OP02-059AA",
-        "en",
-        700905,
-        2
-      ],
-      [
-        "op-OP02-059AA",
+        "op-TCG485237",
         "ja",
         768470,
         2
@@ -34154,13 +33304,7 @@
         1
       ],
       [
-        "op-OP02-108AA",
-        "en",
-        701052,
-        2
-      ],
-      [
-        "op-OP02-108AA",
+        "op-TCG485245",
         "ja",
         768531,
         2
@@ -34754,36 +33898,7 @@
         "reason": "Scansione inglese, edizione e finitura Cardmarket da verificare"
       }
     ],
-    "sharedProducts": {
-      "700823": {
-        "cardIds": [
-          "op-OP02-013AA2",
-          "op-TCG485862"
-        ],
-        "reason": "Stessa stampa e stesso artwork verificati sulle scansioni; record locali duplicati conservati, senza accorpare finiture o lingue."
-      },
-      "700876": {
-        "cardIds": [
-          "op-OP02-031AA",
-          "op-TCG485236"
-        ],
-        "reason": "Stessa stampa e stesso artwork verificati sulle scansioni; record locali duplicati conservati, senza accorpare finiture o lingue."
-      },
-      "700905": {
-        "cardIds": [
-          "op-OP02-059AA",
-          "op-TCG485237"
-        ],
-        "reason": "Stessa stampa e stesso artwork verificati sulle scansioni; record locali duplicati conservati, senza accorpare finiture o lingue."
-      },
-      "701052": {
-        "cardIds": [
-          "op-OP02-108AA",
-          "op-TCG485245"
-        ],
-        "reason": "Stessa stampa e stesso artwork verificati sulle scansioni; record locali duplicati conservati, senza accorpare finiture o lingue."
-      }
-    },
+    "sharedProducts": {},
     "reviewNotes": [
       "Confrontati codice, edizione internazionale/asiatica e scansione. Le anteprime inglesi OP02/OP03 e alcune OP06/OP07 V2 riusano erroneamente la base: verificate con la scansione alternativa e la corrispondente stampa giapponese; versioni esplicite nelle associazioni.",
       "DON giapponese identificato nel catalogo ufficiale della stessa busta con ID distinto dal DON inglese.",
@@ -35211,13 +34326,7 @@
         1
       ],
       [
-        "op-OP01-001AA3",
-        "en",
-        690369,
-        2
-      ],
-      [
-        "op-OP01-001AA3",
+        "op-TCG454513",
         "ja",
         768236,
         2
@@ -35331,13 +34440,7 @@
         1
       ],
       [
-        "op-OP01-008AA",
-        "en",
-        690804,
-        2
-      ],
-      [
-        "op-OP01-008AA",
+        "op-TCG453507",
         "ja",
         768247,
         2
@@ -35403,13 +34506,7 @@
         1
       ],
       [
-        "op-OP01-013AA3",
-        "en",
-        690810,
-        2
-      ],
-      [
-        "op-OP01-013AA3",
+        "op-TCG454530",
         "ja",
         768253,
         2
@@ -35451,13 +34548,7 @@
         1
       ],
       [
-        "op-OP01-016AA2",
-        "en",
-        690815,
-        2
-      ],
-      [
-        "op-OP01-016AA2",
+        "op-TCG454536",
         "ja",
         768257,
         2
@@ -35667,13 +34758,7 @@
         1
       ],
       [
-        "op-OP01-031AA",
-        "en",
-        690834,
-        2
-      ],
-      [
-        "op-OP01-031AA",
+        "op-TCG454552",
         "ja",
         768275,
         2
@@ -36081,13 +35166,7 @@
         1
       ],
       [
-        "op-OP01-060AA",
-        "en",
-        690882,
-        2
-      ],
-      [
-        "op-OP01-060AA",
+        "op-TCG454586",
         "ja",
         768310,
         2
@@ -36129,13 +35208,7 @@
         1
       ],
       [
-        "op-OP01-062AA",
-        "en",
-        690886,
-        2
-      ],
-      [
-        "op-OP01-062AA",
+        "op-TCG454589",
         "ja",
         768314,
         2
@@ -36213,13 +35286,7 @@
         1
       ],
       [
-        "op-OP01-067AA",
-        "en",
-        690893,
-        2
-      ],
-      [
-        "op-OP01-067AA",
+        "op-TCG454594",
         "ja",
         768321,
         2
@@ -36309,13 +35376,7 @@
         1
       ],
       [
-        "op-OP01-073AA",
-        "en",
-        690901,
-        2
-      ],
-      [
-        "op-OP01-073AA",
+        "op-TCG454603",
         "ja",
         768329,
         2
@@ -36393,13 +35454,7 @@
         1
       ],
       [
-        "op-OP01-078AA",
-        "en",
-        690908,
-        2
-      ],
-      [
-        "op-OP01-078AA",
+        "op-TCG454609",
         "ja",
         768336,
         2
@@ -36561,13 +35616,7 @@
         1
       ],
       [
-        "op-OP01-091AA",
-        "en",
-        690922,
-        2
-      ],
-      [
-        "op-OP01-091AA",
+        "op-TCG454623",
         "ja",
         768351,
         2
@@ -36621,13 +35670,7 @@
         1
       ],
       [
-        "op-OP01-094AA",
-        "en",
-        690927,
-        2
-      ],
-      [
-        "op-OP01-094AA",
+        "op-TCG454627",
         "ja",
         768356,
         2
@@ -36753,13 +35796,7 @@
         1
       ],
       [
-        "op-OP01-102AA",
-        "en",
-        690938,
-        2
-      ],
-      [
-        "op-OP01-102AA",
+        "op-TCG454638",
         "ja",
         768367,
         2
@@ -36849,13 +35886,7 @@
         1
       ],
       [
-        "op-OP01-109AA",
-        "en",
-        690946,
-        2
-      ],
-      [
-        "op-OP01-109AA",
+        "op-TCG453522",
         "ja",
         768375,
         2
@@ -36993,25 +36024,13 @@
         1
       ],
       [
-        "op-OP01-120AA",
-        "en",
-        690958,
-        2
-      ],
-      [
-        "op-OP01-120AA",
+        "op-TCG454665",
         "ja",
         768387,
         2
       ],
       [
-        "op-OP01-120AA1",
-        "en",
-        690959,
-        3
-      ],
-      [
-        "op-OP01-120AA1",
+        "op-TCG454666",
         "ja",
         768389,
         3
@@ -37029,13 +36048,7 @@
         1
       ],
       [
-        "op-OP01-121AA",
-        "en",
-        690960,
-        2
-      ],
-      [
-        "op-OP01-121AA",
+        "op-TCG454669",
         "ja",
         768392,
         2
@@ -37869,13 +36882,6 @@
       }
     ],
     "sharedProducts": {
-      "690369": {
-        "cardIds": [
-          "op-OP01-001AA3",
-          "op-TCG454513"
-        ],
-        "reason": "Stessa stampa e stesso artwork verificati sulle scansioni; record locali duplicati conservati, senza accorpare finiture o lingue."
-      },
       "690370": {
         "cardIds": [
           "op-OP01-004",
@@ -37887,118 +36893,6 @@
         "cardIds": [
           "op-OP01-003",
           "op-TCG602806"
-        ],
-        "reason": "Stessa stampa e stesso artwork verificati sulle scansioni; record locali duplicati conservati, senza accorpare finiture o lingue."
-      },
-      "690804": {
-        "cardIds": [
-          "op-OP01-008AA",
-          "op-TCG453507"
-        ],
-        "reason": "Stessa stampa e stesso artwork verificati sulle scansioni; record locali duplicati conservati, senza accorpare finiture o lingue."
-      },
-      "690810": {
-        "cardIds": [
-          "op-OP01-013AA3",
-          "op-TCG454530"
-        ],
-        "reason": "Stessa stampa e stesso artwork verificati sulle scansioni; record locali duplicati conservati, senza accorpare finiture o lingue."
-      },
-      "690815": {
-        "cardIds": [
-          "op-OP01-016AA2",
-          "op-TCG454536"
-        ],
-        "reason": "Stessa stampa e stesso artwork verificati sulle scansioni; record locali duplicati conservati, senza accorpare finiture o lingue."
-      },
-      "690834": {
-        "cardIds": [
-          "op-OP01-031AA",
-          "op-TCG454552"
-        ],
-        "reason": "Stessa stampa e stesso artwork verificati sulle scansioni; record locali duplicati conservati, senza accorpare finiture o lingue."
-      },
-      "690882": {
-        "cardIds": [
-          "op-OP01-060AA",
-          "op-TCG454586"
-        ],
-        "reason": "Stessa stampa e stesso artwork verificati sulle scansioni; record locali duplicati conservati, senza accorpare finiture o lingue."
-      },
-      "690886": {
-        "cardIds": [
-          "op-OP01-062AA",
-          "op-TCG454589"
-        ],
-        "reason": "Stessa stampa e stesso artwork verificati sulle scansioni; record locali duplicati conservati, senza accorpare finiture o lingue."
-      },
-      "690893": {
-        "cardIds": [
-          "op-OP01-067AA",
-          "op-TCG454594"
-        ],
-        "reason": "Stessa stampa e stesso artwork verificati sulle scansioni; record locali duplicati conservati, senza accorpare finiture o lingue."
-      },
-      "690901": {
-        "cardIds": [
-          "op-OP01-073AA",
-          "op-TCG454603"
-        ],
-        "reason": "Stessa stampa e stesso artwork verificati sulle scansioni; record locali duplicati conservati, senza accorpare finiture o lingue."
-      },
-      "690908": {
-        "cardIds": [
-          "op-OP01-078AA",
-          "op-TCG454609"
-        ],
-        "reason": "Stessa stampa e stesso artwork verificati sulle scansioni; record locali duplicati conservati, senza accorpare finiture o lingue."
-      },
-      "690922": {
-        "cardIds": [
-          "op-OP01-091AA",
-          "op-TCG454623"
-        ],
-        "reason": "Stessa stampa e stesso artwork verificati sulle scansioni; record locali duplicati conservati, senza accorpare finiture o lingue."
-      },
-      "690927": {
-        "cardIds": [
-          "op-OP01-094AA",
-          "op-TCG454627"
-        ],
-        "reason": "Stessa stampa e stesso artwork verificati sulle scansioni; record locali duplicati conservati, senza accorpare finiture o lingue."
-      },
-      "690938": {
-        "cardIds": [
-          "op-OP01-102AA",
-          "op-TCG454638"
-        ],
-        "reason": "Stessa stampa e stesso artwork verificati sulle scansioni; record locali duplicati conservati, senza accorpare finiture o lingue."
-      },
-      "690946": {
-        "cardIds": [
-          "op-OP01-109AA",
-          "op-TCG453522"
-        ],
-        "reason": "Stessa stampa e stesso artwork verificati sulle scansioni; record locali duplicati conservati, senza accorpare finiture o lingue."
-      },
-      "690958": {
-        "cardIds": [
-          "op-OP01-120AA",
-          "op-TCG454665"
-        ],
-        "reason": "Stessa stampa e stesso artwork verificati sulle scansioni; record locali duplicati conservati, senza accorpare finiture o lingue."
-      },
-      "690959": {
-        "cardIds": [
-          "op-OP01-120AA1",
-          "op-TCG454666"
-        ],
-        "reason": "Stessa stampa e stesso artwork verificati sulle scansioni; record locali duplicati conservati, senza accorpare finiture o lingue."
-      },
-      "690960": {
-        "cardIds": [
-          "op-OP01-121AA",
-          "op-TCG454669"
         ],
         "reason": "Stessa stampa e stesso artwork verificati sulle scansioni; record locali duplicati conservati, senza accorpare finiture o lingue."
       },
@@ -43427,13 +42321,7 @@
         1
       ],
       [
-        "op-P-029_r1",
-        "en",
-        794634,
-        1
-      ],
-      [
-        "op-P-029_r1",
+        "op-complete-en-P-029_r2",
         "ja",
         802109,
         1
@@ -43500,15 +42388,7 @@
       ]
     ],
     "unlisted": [],
-    "sharedProducts": {
-      "794634": {
-        "cardIds": [
-          "op-complete-en-P-029_r2",
-          "op-P-029_r1"
-        ],
-        "reason": "Stessa stampa base/foil rappresentata anche da una ristampa o scheda sorgente del catalogo; conservati gli ID locali."
-      }
-    },
+    "sharedProducts": {},
     "verificationNotes": [
       "Associazioni fissate per codice, prodotto, lingua e tipo di stampa; il refresh giornaliero non riassegna gli ID.",
       "Le anteprime esterne possono confondere normale, foil, full art e alternate art. Non usare il prezzo o l’ordine numerico degli ID per scegliere una versione."
@@ -51114,13 +49994,7 @@
         1
       ],
       [
-        "op-EB03-013_p1",
-        "en",
-        871978,
-        2
-      ],
-      [
-        "op-EB03-013_p1",
+        "op-TCG672755",
         "ja",
         858290,
         2
@@ -51918,13 +50792,7 @@
         3
       ],
       [
-        "op-EB03-024_p2",
-        "en",
-        872231,
-        3
-      ],
-      [
-        "op-EB03-024_p2",
+        "op-TCG672822",
         "ja",
         858361,
         3
@@ -51978,13 +50846,7 @@
         3
       ],
       [
-        "op-EB03-053_p2",
-        "en",
-        872239,
-        3
-      ],
-      [
-        "op-EB03-053_p2",
+        "op-TCG672827",
         "ja",
         858366,
         3
@@ -52166,27 +51028,6 @@
           "op-don-677566",
           "op-don-677568",
           "op-don-677570"
-        ],
-        "reason": "Stessa stampa base/foil rappresentata anche da una ristampa o scheda sorgente del catalogo; conservati gli ID locali."
-      },
-      "871978": {
-        "cardIds": [
-          "op-EB03-013_p1",
-          "op-TCG672755"
-        ],
-        "reason": "Stessa stampa base/foil rappresentata anche da una ristampa o scheda sorgente del catalogo; conservati gli ID locali."
-      },
-      "872231": {
-        "cardIds": [
-          "op-EB03-024_p2",
-          "op-TCG672822"
-        ],
-        "reason": "Stessa stampa base/foil rappresentata anche da una ristampa o scheda sorgente del catalogo; conservati gli ID locali."
-      },
-      "872239": {
-        "cardIds": [
-          "op-EB03-053_p2",
-          "op-TCG672827"
         ],
         "reason": "Stessa stampa base/foil rappresentata anche da una ristampa o scheda sorgente del catalogo; conservati gli ID locali."
       }
@@ -54193,13 +53034,7 @@
         1
       ],
       [
-        "op-OP01-120AA1",
-        "en",
-        799212,
-        3
-      ],
-      [
-        "op-OP01-120AA1",
+        "op-TCG587708",
         "ja",
         781016,
         null
@@ -54229,13 +53064,7 @@
         null
       ],
       [
-        "op-OP02-013AA2",
-        "en",
-        799216,
-        1
-      ],
-      [
-        "op-OP02-013AA2",
+        "op-TCG587709",
         "ja",
         781020,
         null
@@ -57655,12 +56484,6 @@
         null
       ],
       [
-        "op-P-029_r1",
-        "en",
-        799396,
-        1
-      ],
-      [
         "op-complete-en-P-053_p2",
         "en",
         799400,
@@ -59895,24 +58718,10 @@
         ],
         "reason": "Stessa stampa base/foil rappresentata anche da una ristampa o scheda sorgente del catalogo; conservati gli ID locali."
       },
-      "799212": {
-        "cardIds": [
-          "op-OP01-120AA1",
-          "op-TCG587708"
-        ],
-        "reason": "Stessa stampa base/foil rappresentata anche da una ristampa o scheda sorgente del catalogo; conservati gli ID locali."
-      },
       "799213": {
         "cardIds": [
           "op-OP01-121",
           "op-TCG596374"
-        ],
-        "reason": "Stessa stampa base/foil rappresentata anche da una ristampa o scheda sorgente del catalogo; conservati gli ID locali."
-      },
-      "799216": {
-        "cardIds": [
-          "op-OP02-013AA2",
-          "op-TCG587709"
         ],
         "reason": "Stessa stampa base/foil rappresentata anche da una ristampa o scheda sorgente del catalogo; conservati gli ID locali."
       },
@@ -60478,8 +59287,7 @@
       "799396": {
         "cardIds": [
           "op-complete-en-P-029_r2",
-          "op-complete-en-P-029_p3",
-          "op-P-029_r1"
+          "op-complete-en-P-029_p3"
         ],
         "reason": "Stessa stampa base/foil rappresentata anche da una ristampa o scheda sorgente del catalogo; conservati gli ID locali."
       },
@@ -64064,12 +62872,6 @@
         null
       ],
       [
-        "op-P-085_r2",
-        "ja",
-        839450,
-        null
-      ],
-      [
         "op-complete-ja-P-088_p1",
         "ja",
         839452,
@@ -65540,12 +64342,6 @@
         null
       ],
       [
-        "op-P-085_r2",
-        "en",
-        852517,
-        null
-      ],
-      [
         "op-complete-en-P-088_p3",
         "en",
         852520,
@@ -66409,8 +65205,7 @@
       "839450": {
         "cardIds": [
           "op-complete-en-P-085_p3",
-          "op-complete-ja-P-085_p1",
-          "op-P-085_r2"
+          "op-complete-ja-P-085_p1"
         ],
         "reason": "Stessa stampa base/foil rappresentata anche da una ristampa o scheda sorgente del catalogo; conservati gli ID locali."
       },
@@ -66989,8 +65784,7 @@
       "852517": {
         "cardIds": [
           "op-complete-en-P-085_p3",
-          "op-complete-ja-P-085_p1",
-          "op-P-085_r2"
+          "op-complete-ja-P-085_p1"
         ],
         "reason": "Stessa stampa base/foil rappresentata anche da una ristampa o scheda sorgente del catalogo; conservati gli ID locali."
       },

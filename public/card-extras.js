@@ -245,7 +245,9 @@
           value.append(' ↗');
         }
         const stamp=price&&data.date?data.date.split('-').reverse().join('/'):'—';
-        panel.replaceChildren(value,el('small',(price?.[2]&&!op?price[2]:'Market Price')+' · '+stamp));
+        const line=el('div','','market-line');
+        line.append(value,el('small',price?.[2]&&!op?price[2]:'Market Price'));
+        panel.replaceChildren(el('small',stamp,'market-date'),line);
       }
     }
   };

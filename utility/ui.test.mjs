@@ -695,3 +695,25 @@ test('Le varianti linguistiche non richiedono coppie di immagini',()=>{
  assert.deepEqual(Array.from(lists.get('ja'),v=>v.id),['0','2']);
  assert.deepEqual(Array.from(lists.get('en'),v=>v.id),['1']);
 });
+
+test('Swipe mobile limitato alle schede sorelle, esclusi quaderno e gesti verticali',()=>{
+  const {document,Event}=parseHTML('<html><body><nav class="mobile-subnav"><button>Prima</button><button aria-current="page">Seconda</button></nav><div class="layout"><div id="gallery"></div></div></body></html>');
+  const state={view:'catalog'},grid=document.querySelector('#gallery');
+  const context=createContext({document,state,innerWidth:390,mobileFilterMedia:{matches:true},$:()=>({value:'book'})});
+  runInContext(source.slice(source.indexOf('let sectionSwipe;'),source.indexOf('let dockTap;')),context);
+  let clicks=0;
+  document.querySelector('button').onclick=()=>clicks++;
+  function swipe(x,y){
+    const touch={clientX:180,clientY:100,identifier:1};
+    grid.dispatchEvent(Object.assign(new Event('touchstart',{bubbles:true}),{touches:[touch]}));
+    grid.dispatchEvent(Object.assign(new Event('touchend',{bubbles:true}),{touches:[],changedTouches:[{...touch,clientX:x,clientY:y}]}));
+  }
+  swipe(300,110);
+  assert.equal(clicks,1);
+  swipe(80,100);
+  swipe(320,270);
+  swipe(210,100);
+  state.view='favorites';
+  swipe(300,110);
+  assert.equal(clicks,1);
+});

@@ -4,6 +4,11 @@ import {readFileSync,writeFileSync} from 'node:fs';
 import {loadCatalog} from './catalog.mjs';
 const bytes=gunzipSync(readFileSync(process.argv[2]||'temp/tcgdex-trainer.tar.gz'));
 const norm=x=>String(x).normalize('NFD').replace(/\p{M}/gu,'').toLowerCase().replace(/[^a-z0-9]/g,'');
+// Keep subset prefixes and suffixes distinct (TG23, GG57, XY33, 152a).
+const numberKey=value=>String(value).toUpperCase().replace(/^([A-Z]*)0+(?=\d)/,'$1');
+const editorial=JSON.parse(readFileSync(new URL('./trainer-translations.json',import.meta.url),'utf8'));
+const effects=new Map(editorial.effects.map(row=>[row.text,row]));
+if(effects.size!==editorial.effects.length)throw Error('Effetti Allenatore duplicati');
 const byName=new Map();
 for(let i=0;i+512<=bytes.length;){
   const file=bytes.toString('utf8',i,i+100).split('\0')[0];
@@ -24,21 +29,30 @@ for(let i=0;i+512<=bytes.length;){
   if(!name.en)continue;
   const key=norm(name.en);
   if(!byName.has(key))byName.set(key,[]);
-  byName.get(key).push({number:parseInt(file.split('/').pop()),set:norm(file.split('/').at(-2)),name,effect});
+  byName.get(key).push({number:numberKey(file.split('/').pop().slice(0,-3)),set:norm(file.split('/').at(-2)),name,effect});
 }
 const {cards,products}=await loadCatalog(),sets=new Map(products.filter(p=>p.game==='pokemon').map(p=>[p.id,norm(p.name)]));
 // Different English expansion labels in TCGdex. Still require the same trainer and number.
-const setAliases=new Map([['megaevolutionbaseset','megaevolution'],['xybaseset','xy'],['svblackstarpromos','svpblackstarpromos']]);
+const setAliases=new Map([['scarletviolet151','151'],['megaevolutionbaseset','megaevolution'],['xybaseset','xy'],['svblackstarpromos','svpblackstarpromos']]);
+for(const name of ['teammagmavsteamaqua','fireredleafgreen','crystalguardians','rubysapphire','unseenforces','powerkeepers','deltaspecies','dragonfrontiers','teamrocketreturns','emerald','deoxys','hiddenlegends','legendmaker','holonphantoms','sandstorm','dragon'])setAliases.set('ex'+name,name);
+const namedPrints=[...byName.values()].flat().filter(r=>/^(Professor's Research|Boss's Orders) \(.+\)$/i.test(r.name.en));
 const index={},records=[],unique=new Map();
 for(const c of cards){
   if(c.game!=='pokemon'||c.category!=='Trainer')continue;
   const rows=byName.get(norm(c.name))||[];
   const set=sets.get(c.productVersions?.[0]?.productId)||norm(c.setId);
-  const exact=rows.filter(r=>r.set===(setAliases.get(set)||set)&&r.number===parseInt(c.number));
+  const number=numberKey(c.number);
+  const subset={TG:"trainergallery",GG:"galariangallery",SV:"shinyvault",RC:"radiantcollection"}[number.match(/^[A-Z]+/)?.[0]];
+  const sourceSet=subset && rows.some(r=>r.set===set+subset && r.number===number) ? set+subset : setAliases.get(set) || set;
+  let exact=rows.filter(r=>r.set===sourceSet&&r.number===number);
+  // Alternate lettered prints reuse the base rules in the same expansion.
+  if(!exact.length && /^\d+[AB]$/.test(number))exact=rows.filter(r=>r.set===sourceSet&&r.number===number.slice(0,-1));
+  if(!exact.length && c.imageLanguage==='en')exact=namedPrints.filter(r=>r.set===sourceSet&&r.number===number&&r.name.en.startsWith(c.name+' ('));
   const result={};
   for(const [field,prefix] of [['name','name'],['effect','text']]){
     for(const l of ['en','it','fr']){
       const values=new Set((exact.length?exact:rows).map(r=>r[field][l]).filter(Boolean));
+      if(field==='name' && !values.size)for(const row of rows)if(row.name[l])values.add(row.name[l]);
       if(values.size===1&&(field==='name'||exact.length))result[prefix+(l==='en'?'':l==='it'?'It':'Fr')]=[...values][0];
     }
   }
@@ -54,6 +68,13 @@ for(const c of cards){
         if(alternatives.size===1)result[key]=[...alternatives][0];
       }
     }
+  }
+  // Editorial fallbacks never overwrite localized source text. Match the entire rule.
+  const label=editorial.names[c.name];
+  const rule=effects.get(result.text);
+  for(const [language,suffix] of [['it','It'],['fr','Fr']]){
+    if(label?.[language] && rows.some(r=>r.name.en===c.name))result['name'+suffix]??=label[language];
+    if(rule?.['text'+suffix])result['text'+suffix]??=rule['text'+suffix];
   }
   if(!result.nameIt&&!result.nameFr&&!result.text)continue;
   const key=JSON.stringify(result);

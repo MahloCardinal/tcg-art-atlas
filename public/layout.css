@@ -345,7 +345,7 @@ html[data-app-loading=true] .app-loading::after,#route-loading::after{order:-1}
   .app-header { height:var(--mobile-header-height); }
   body:not(.legal-page) .app-header { position:fixed; inset:0 0 auto; }
   .app-header-inner { min-height:0; padding:env(safe-area-inset-top,0px) 14px 0; }
-  .app-header h1 { position:relative; display:grid; place-items:center; width:100%; height:100%; }
+  .app-header h1 { position:absolute; inset:env(safe-area-inset-top,0px) 14px 0; height:auto; display:grid; grid-template-columns:minmax(0,1fr); place-items:center; }
   .app-header #home-link { position:absolute; left:0; width:40px; height:100%; display:flex; align-items:center; }
   .app-header .site-logo { display:none; }
   .mobile-wordmark { display:block; font-size:16px; font-weight:800; letter-spacing:.14em; color:var(--accent); white-space:nowrap; }
@@ -556,11 +556,14 @@ html[data-app-loading=true] .app-loading::after,#route-loading::after{order:-1}
 #card-dialog .market h3 {margin:0;color:var(--tone);font-size:13px;align-self:center}
 #card-dialog .market h3 small {display:none}
 #card-dialog .market>div {display:contents}
-#card-dialog .market .price-reference {grid-column:2;justify-self:end;font-size:15px;line-height:1.25;color:var(--text);font-weight:650;font-variant-numeric:tabular-nums;white-space:nowrap;gap:4px}
+#card-dialog .market h3 {white-space:nowrap}
+#card-dialog .market-date {grid-column:2;align-self:center;font-variant-numeric:tabular-nums}
+#card-dialog .market-line {grid-column:1/-1;display:flex;align-items:center;gap:4px 8px;flex-wrap:wrap}
+#card-dialog .market .price-reference {font-size:15px;line-height:1.25;color:var(--text);font-weight:650;font-variant-numeric:tabular-nums;white-space:nowrap;gap:4px}
 #card-dialog .market .price-reference::after {content:none}
 #card-dialog .market a.price-reference:after {content:"";position:absolute;inset:0;border-radius:7px}
 #card-dialog .market:has(a:is(:hover,:focus-visible)){box-shadow:inset 0 0 0 1px var(--tone)}
-#card-dialog .market div small {grid-column:1/-1;font-size:11px;color:var(--muted);font-weight:400}
+#card-dialog .market div small {white-space:nowrap;font-size:11px;color:var(--muted);font-weight:400}
 #card-dialog .market-history {display:flex;flex-direction:column;text-align:left;color:var(--muted);font-size:11px;gap:3px;justify-content:center;min-width:0}
 #card-dialog .market-history>strong {font-size:12px;font-weight:500}
 .history-plot {min-height:100px;position:relative;display:grid;align-content:center}
@@ -592,7 +595,7 @@ html[data-app-loading=true] .app-loading::after,#route-loading::after{order:-1}
 @container(max-width:720px){
  #card-dialog .detail-facts {grid-template-columns:auto auto 1fr}
 
- #card-dialog .detail-facts .market-wrap {grid-template-columns:185px minmax(0,1fr);gap:10px}
+ #card-dialog .detail-facts .market-wrap {grid-template-columns:202px minmax(0,1fr);gap:10px}
  .play-details dl {grid-template-columns:repeat(4,minmax(0,1fr))}
  #card-dialog .history-plot>small {position:static}
 }
@@ -600,9 +603,9 @@ html[data-app-loading=true] .app-loading::after,#route-loading::after{order:-1}
  #card-dialog .detail-facts,#card-dialog .detail-facts:not(:has(.card-identity-row)) {grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
 
  #card-dialog .detail-facts .market-wrap {grid-template-columns:minmax(0,1fr);padding:7px}
- #card-dialog .markets {grid-auto-flow:column;grid-auto-columns:minmax(0,1fr)}
+ #card-dialog .markets {grid-template-columns:repeat(auto-fit,minmax(min(100%,182px),1fr))}
  #card-dialog .market h3 {align-self:flex-start}
- #card-dialog .market {padding:8px;display:flex;flex-direction:column;align-items:start;gap:4px}
+ #card-dialog .market {padding:8px;gap:4px}
  #card-dialog .market div small {font-size:10px}
  #card-dialog .market-history {padding:2px 4px}
  #card-dialog .history-plot>small {position:absolute}
@@ -772,7 +775,6 @@ html[data-app-loading=true] .app-loading::after,#route-loading::after{order:-1}
   transform:scaleY(1.13) skewY(-5deg);filter:drop-shadow(0 1px 1px #29172920)
 }
 
-#site-language .locale-switch button,
 #card-dialog :is(.language-switch,.pk-languages,.mobile-print) button:is([aria-pressed],:hover,:focus-visible) {
 
   background:transparent;border-color:transparent;box-shadow:none
@@ -884,7 +886,7 @@ html[data-app-loading=true] .app-loading::after,#route-loading::after{order:-1}
 #game-picker {display:flex;align-items:center;justify-content:space-between;width:auto;height:auto;margin:8px 0 12px;padding:0 6px;font-size:13px}
 .account-games {display:flex;gap:4px}
 .account-games button {display:grid;place-items:center;min-height:36px;width:68px;padding:4px;border:0;border-radius:7px;background:transparent;opacity:.67}
-.account-games button:is(:hover,[aria-pressed=true]) {background:var(--accent-soft);opacity:1}
+.account-games button:hover {background:#98284f0d;opacity:1}
 .account-games img {width:58px;height:26px;object-fit:contain}
 .account-games [data-game=onepiece] img {filter:brightness(.2)}
 #mobile-account-links :is(#google-logout,#delete-account) {width:100%;margin:0;padding:8px;justify-content:flex-start;background:transparent;border:0;text-align:left;border-radius:7px;font:inherit;font-size:13px}
@@ -1129,9 +1131,10 @@ body:has(#card-dialog:not([hidden])) > :is(.layout,#home-page,#competitive-page,
 #card-dialog .detail-navigation .detail-close {grid-column:1;justify-self:start;width:auto;color:var(--accent);display:flex;gap:4px;background:none}
 #card-dialog :is(.language-switch,.pk-languages,.mobile-print) button[aria-pressed=true] {opacity:1;color:white;background:var(--accent);border-color:var(--accent)}
 .detail-sections {
- display:flex;align-items:stretch;gap:3px;padding:4px;margin-bottom:18px;
+ display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch;gap:3px;padding:4px;margin-bottom:18px;
  background:#3727350d;border-radius:13px;
 }
+.detail-sections:has([data-section=variants][hidden]) {grid-template-columns:repeat(2,minmax(0,1fr))}
 .detail-sections button {
  display:flex;align-items:center;justify-content:center;gap:6px;flex:1 1 auto;
  padding:9px 5px;border:0;border-radius:10px;background:transparent;
@@ -1143,7 +1146,7 @@ body:has(#card-dialog:not([hidden])) > :is(.layout,#home-page,#competitive-page,
 }
 .detail-sections small {
  font-size:11px;font-weight:750;font-variant-numeric:tabular-nums;line-height:18px;
- min-width:18px;padding:0 5px;border-radius:9px;background:#3727350e;
+ width:calc(3ch + 6px);flex:none;padding:0;border-radius:9px;background:#3727350e;
 }
 .detail-sections [aria-pressed=true] small {background:var(--accent);color:white}
 @media(max-width:700px){
@@ -1322,7 +1325,11 @@ html[data-app-loading=true] .app-loading::after,#route-loading::after {display:n
 .segments {display:inline-flex;align-items:stretch;gap:2px;background:transparent;border:1px solid transparent;padding:3px;border-radius:9px}
 .segments button {border:none;border-radius:6px;background:transparent;color:inherit;line-height:1.2;font-family:inherit;font-size:12px;font-weight:600;cursor:pointer;padding:7px 10px;white-space:nowrap;flex:1}
 .segments button:hover {background:#98284f0d}
-.segments button[aria-pressed=true] {background:#98284f14;color:#842746;box-shadow:inset 0 0 0 1px #98284f38}
+.segments button[aria-pressed=true] {background:var(--accent-soft);color:#842746}
+#album-view {border-color:#61304440}
+.site-menu-panel :is(.segments,.account-games,.locale-switch) button[aria-pressed=true] {
+ opacity:1;background:#98284f14;border-color:transparent;box-shadow:inset 0 0 0 1px #98284f38;border-radius:6px
+}
 #album-view {width:auto;padding:3px}
 #owned-summary .owned-totals>div:last-child :is(dt,dd) {padding-right:0}
 #owned-summary .owned-totals>div {background:var(--panel);border:1px solid var(--line);border-radius:9px;box-shadow:none}
@@ -1333,13 +1340,15 @@ html[data-app-loading=true] .app-loading::after,#route-loading::after {display:n
  #owned-summary .owned-totals {grid-template-columns:minmax(94px,auto) minmax(155px,auto)}
  #owned-summary .owned-totals:has(>div:first-child[hidden]) {grid-template-columns:minmax(190px,auto)}
  #owned-summary .owned-totals>div {padding:9px 14px}
- .catalog-toolbar {position:sticky;top:0;z-index:12}
- .catalog-toolbar.pinned {background:#302b39;box-shadow:0 6px 16px #21112232,0 0 0 7px #302b39;border-radius:4px;top:7px}
- .catalog-toolbar.pinned .catalog-search-controls {padding-right:120px}
+ .catalog-toolbar {position:sticky;top:21px;z-index:12}
+ .catalog-toolbar.pinned {background:#302b39;box-shadow:0 6px 16px #21112232,0 0 0 7px #302b39;border-radius:4px}
+ .catalog-toolbar.pinned .catalog-search-controls:not(.list-mode) {padding-right:120px}
  .pinned #toolbar-top {display:flex;align-items:center;position:absolute;top:50%;right:2px;transform:translateY(-50%);gap:5px;height:32px;background:#f4c3d1;color:#37172a;border:none;padding:0 10px}
  #toolbar-top svg {width:16px;height:16px}
+ .pinned:has(.list-mode) #toolbar-top {position:fixed;top:auto;bottom:22px;right:28px;transform:none;box-shadow:0 2px 12px #29172933}
+ .pinned .segments {border-color:#ffffff42}
  .pinned .segments,.pinned #missing-filter {color:white}
- .pinned .segments button[aria-pressed=true]{color:white;background:#ffffff20;box-shadow:inset 0 0 0 1px #ffffff42}
+ .pinned .segments button[aria-pressed=true]{color:white;background:#ffffff20}
 }
 @media(max-width:700px){
  .list-mode:not(.book-mode) .list-mode-row {display:contents}
@@ -1379,9 +1388,7 @@ html[data-app-loading=true] .app-loading::after,#route-loading::after {display:n
 
 .list-mode .catalog-tools .display-controls {flex:1;min-width:0}
 #missing-filter {flex:none}
-@media(min-width:701px) and (max-width:980px){
-  .catalog-toolbar.pinned .list-mode:not(.book-mode){flex-wrap:wrap}
-}
+
 
 /* Pocket and caption dimensions are independent of card text. */
 .book {--caption:42px;--price-row:0px}

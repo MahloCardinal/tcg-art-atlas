@@ -1,0 +1,935 @@
+{
+  "names": {
+    "Switch": {
+      "it": "Scambio",
+      "fr": "Échange"
+    },
+    "The Rocket's Trap": {
+      "it": "Trappola del Team Rocket",
+      "fr": "Piège de la Team Rocket"
+    },
+    "Charity": {
+      "it": "Carità",
+      "fr": "Charité"
+    },
+    "No Removal Gym": {
+      "it": "Palestra senza rimozione",
+      "fr": "Arène sans retrait"
+    },
+    "The Rocket's Training Gym": {
+      "it": "Palestra di allenamento del Team Rocket",
+      "fr": "Arène d’entraînement de la Team Rocket"
+    },
+    "Blaine's Last Resort": {
+      "it": "Ultima risorsa di Blaine",
+      "fr": "Dernier recours d’Auguste"
+    },
+    "Brock's Training Method": {
+      "it": "Metodo di allenamento di Brock",
+      "fr": "Méthode d’entraînement de Pierre"
+    },
+    "Celadon City Gym": {
+      "it": "Palestra di Azzurropoli",
+      "fr": "Arène de Céladopole"
+    },
+    "Cerulean City Gym": {
+      "it": "Palestra di Celestopoli",
+      "fr": "Arène d’Azuria"
+    },
+    "Erika's Maids": {
+      "it": "Assistenti di Erika",
+      "fr": "Assistantes d’Erika"
+    },
+    "Erika's Perfume": {
+      "it": "Profumo di Erika",
+      "fr": "Parfum d’Erika"
+    },
+    "Good Manners": {
+      "it": "Buone maniere",
+      "fr": "Bonnes manières"
+    },
+    "Lt. Surge's Treaty": {
+      "it": "Trattato di Lt. Surge",
+      "fr": "Traité du Major Bob"
+    },
+    "Minion of Team Rocket": {
+      "it": "Scagnozzo del Team Rocket",
+      "fr": "Sbire de la Team Rocket"
+    },
+    "Misty's Wrath": {
+      "it": "Ira di Misty",
+      "fr": "Colère d’Ondine"
+    },
+    "Pewter City Gym": {
+      "it": "Palestra di Plumbeopoli",
+      "fr": "Arène d’Argenta"
+    },
+    "Recall": {
+      "it": "Richiamo",
+      "fr": "Rappel"
+    },
+    "Sabrina's ESP": {
+      "it": "Percezione extrasensoriale di Sabrina",
+      "fr": "Perception extrasensorielle de Morgane"
+    },
+    "Secret Mission": {
+      "it": "Missione segreta",
+      "fr": "Mission secrète"
+    },
+    "Tickling Machine": {
+      "it": "Macchina del solletico",
+      "fr": "Machine à chatouilles"
+    },
+    "Vermilion City Gym": {
+      "it": "Palestra di Aranciopoli",
+      "fr": "Arène de Carmin sur Mer"
+    },
+    "Blaine's Gamble": {
+      "it": "Scommessa di Blaine",
+      "fr": "Pari d’Auguste"
+    },
+    "Energy Flow": {
+      "it": "Flusso di Energia",
+      "fr": "Flux d’Énergie"
+    },
+    "Misty's Duel": {
+      "it": "Duello di Misty",
+      "fr": "Duel d’Ondine"
+    },
+    "Narrow Gym": {
+      "it": "Palestra angusta",
+      "fr": "Arène étroite"
+    },
+    "Sabrina's Gaze": {
+      "it": "Sguardo di Sabrina",
+      "fr": "Regard de Morgane"
+    },
+    "Trash Exchange": {
+      "it": "Scambio degli scarti",
+      "fr": "Échange de défausses"
+    },
+    "Brock's Protection": {
+      "it": "Protezione di Brock",
+      "fr": "Protection de Pierre"
+    },
+    "Chaos Gym": {
+      "it": "Palestra del caos",
+      "fr": "Arène du chaos"
+    },
+    "Erika's Kindness": {
+      "it": "Gentilezza di Erika",
+      "fr": "Gentillesse d’Erika"
+    },
+    "Giovanni's Last Resort": {
+      "it": "Ultima risorsa di Giovanni",
+      "fr": "Dernier recours de Giovanni"
+    },
+    "Lt. Surge's Secret Plan": {
+      "it": "Piano segreto di Lt. Surge",
+      "fr": "Plan secret du Major Bob"
+    },
+    "Misty's Wish": {
+      "it": "Desiderio di Misty",
+      "fr": "Souhait d’Ondine"
+    },
+    "Resistance Gym": {
+      "it": "Palestra della resistenza",
+      "fr": "Arène de la résistance"
+    },
+    "Cinnabar City Gym": {
+      "it": "Palestra dell’Isola Cannella",
+      "fr": "Arène de Cramois’Île"
+    },
+    "Fuchsia City Gym": {
+      "it": "Palestra di Fucsiapoli",
+      "fr": "Arène de Parmanie"
+    },
+    "Koga's Ninja Trick": {
+      "it": "Trucco ninja di Koga",
+      "fr": "Ruse ninja de Koga"
+    },
+    "Master Ball": {
+      "it": "Master Ball",
+      "fr": "Master Ball"
+    },
+    "Misty's Tears": {
+      "it": "Lacrime di Misty",
+      "fr": "Larmes d’Ondine"
+    },
+    "Rocket's Minefield Gym": {
+      "it": "Palestra minata del Team Rocket",
+      "fr": "Arène minée de la Team Rocket"
+    },
+    "Rocket's Secret Experiment": {
+      "it": "Esperimento segreto del Team Rocket",
+      "fr": "Expérience secrète de la Team Rocket"
+    },
+    "Sabrina's Psychic Control": {
+      "it": "Controllo psichico di Sabrina",
+      "fr": "Contrôle psychique de Morgane"
+    },
+    "Saffron City Gym": {
+      "it": "Palestra di Zafferanopoli",
+      "fr": "Arène de Safrania"
+    },
+    "Viridian City Gym": {
+      "it": "Palestra di Smeraldopoli",
+      "fr": "Arène de Jadielle"
+    },
+    "Fervor": {
+      "it": "Fervore",
+      "fr": "Ferveur"
+    },
+    "Transparent Walls": {
+      "it": "Pareti trasparenti",
+      "fr": "Murs transparents"
+    },
+    "Warp Point": {
+      "it": "Punto di scambio",
+      "fr": "Point d’Échange"
+    },
+    "Pokémon Breeder": {
+      "it": "Allevapokémon",
+      "fr": "Éleveur de Pokémon"
+    },
+    "Mysterious Fossil": {
+      "it": "Fossile Misterioso",
+      "fr": "Fossile Mystérieux"
+    },
+    "Ancient Ruins": {
+      "it": "Rovine antiche",
+      "fr": "Ruines antiques"
+    },
+    "Relic Hunter": {
+      "it": "Cacciatore di reliquie",
+      "fr": "Chasseur de reliques"
+    },
+    "Desert Shaman": {
+      "it": "Sciamano del deserto",
+      "fr": "Chaman du désert"
+    },
+    "Fast Ball": {
+      "it": "Rapid Ball",
+      "fr": "Speed Ball"
+    },
+    "Mirage Stadium": {
+      "it": "Stadio miraggio",
+      "fr": "Stade mirage"
+    },
+    "Mystery Zone": {
+      "it": "Zona misteriosa",
+      "fr": "Zone mystérieuse"
+    },
+    "Oracle": {
+      "it": "Oracolo",
+      "fr": "Oracle"
+    },
+    "Star Piece": {
+      "it": "Pezzo Stella",
+      "fr": "Morceau d’Étoile"
+    },
+    "Underground Expedition": {
+      "it": "Spedizione sotterranea",
+      "fr": "Expédition souterraine"
+    },
+    "Underground Lake": {
+      "it": "Lago sotterraneo",
+      "fr": "Lac souterrain"
+    },
+    "Pokémon Retriever": {
+      "it": "Recupera Pokémon",
+      "fr": "Récupérateur de Pokémon"
+    },
+    "Pow! Hand Extension": {
+      "it": "Bam! Mano estensibile",
+      "fr": "Paf ! Main extensible"
+    },
+    "Rocket's Mission": {
+      "it": "Missione del Team Rocket",
+      "fr": "Mission de la Team Rocket"
+    },
+    "Rocket's Poké Ball": {
+      "it": "Poké Ball del Team Rocket",
+      "fr": "Poké Ball de la Team Rocket"
+    },
+    "Rocket's Tricky Gym": {
+      "it": "Palestra ingannevole del Team Rocket",
+      "fr": "Arène piégée de la Team Rocket"
+    },
+    "Surprise! Time Machine": {
+      "it": "Sorpresa! Macchina del tempo",
+      "fr": "Surprise ! Machine à voyager dans le temps"
+    },
+    "Swoop! Teleporter": {
+      "it": "Voilà! Teletrasporto",
+      "fr": "Hop ! Téléporteur"
+    },
+    "Venture Bomb": {
+      "it": "Bomba rischiosa",
+      "fr": "Bombe à risques"
+    },
+    "Here Comes Team Rocket!": {
+      "it": "Arriva il Team Rocket!",
+      "fr": "La Team Rocket débarque !"
+    },
+    "Bench Shield": {
+      "it": "Scudo della panchina",
+      "fr": "Bouclier de Banc"
+    },
+    "Department Store Girl": {
+      "it": "Commessa dei grandi magazzini",
+      "fr": "Employée du centre commercial"
+    },
+    "Expert Belt": {
+      "it": "Abilcintura",
+      "fr": "Ceinture Pro"
+    },
+    "Energy Switch": {
+      "it": "Scambio di Energia",
+      "fr": "Échange d’Énergie"
+    },
+    "Elesa": {
+      "it": "Camelia",
+      "fr": "Inezia"
+    },
+    "Computer Error": {
+      "it": "Errore del computer",
+      "fr": "Erreur informatique"
+    },
+    "Pokémon Tower": {
+      "it": "Torre Pokémon",
+      "fr": "Tour Pokémon"
+    },
+    "Rare Candy": {
+      "it": "Caramella Rara",
+      "fr": "Super Bonbon"
+    },
+    "Blaine's Quiz #1": {
+      "it": "Quiz di Blaine n. 1",
+      "fr": "Quiz d’Auguste nº 1"
+    },
+    "Blaine's Quiz #2": {
+      "it": "Quiz di Blaine n. 2",
+      "fr": "Quiz d’Auguste nº 2"
+    },
+    "Blaine's Quiz #3": {
+      "it": "Quiz di Blaine n. 3",
+      "fr": "Quiz d’Auguste nº 3"
+    },
+    "Miracle Sphere α": {
+      "it": "Sfera miracolosa α",
+      "fr": "Sphère miracle α"
+    },
+    "Miracle Sphere β": {
+      "it": "Sfera miracolosa β",
+      "fr": "Sphère miracle β"
+    },
+    "Miracle Sphere γ": {
+      "it": "Sfera miracolosa γ",
+      "fr": "Sphère miracle γ"
+    },
+    "Mystery Plate α": {
+      "it": "Lastra misteriosa α",
+      "fr": "Plaque mystérieuse α"
+    },
+    "Mystery Plate β": {
+      "it": "Lastra misteriosa β",
+      "fr": "Plaque mystérieuse β"
+    },
+    "Mystery Plate γ": {
+      "it": "Lastra misteriosa γ",
+      "fr": "Plaque mystérieuse γ"
+    },
+    "Mystery Plate δ": {
+      "it": "Lastra misteriosa δ",
+      "fr": "Plaque mystérieuse δ"
+    },
+    "Potion": {
+      "it": "Pozione"
+    },
+    "Lucky Stadium": {
+      "it": "Stadio fortunato"
+    },
+    "Dual Ball": {
+      "it": "Doppia Ball"
+    },
+    "Pokémon Reversal": {
+      "it": "Inversione Pokémon"
+    },
+    "Energy Restore": {
+      "it": "Ripristino di Energia"
+    },
+    "Professor Elm's Training Method": {
+      "it": "Metodo di allenamento del Professor Elm"
+    },
+    "Claw Fossil": {
+      "it": "Fossilunghia"
+    },
+    "Root Fossil": {
+      "it": "Radifossile"
+    },
+    "Strength Charm": {
+      "it": "Amuleto della forza"
+    },
+    "Full Heal": {
+      "it": "Cura Totale"
+    },
+    "Double Full Heal": {
+      "it": "Doppia Cura Totale"
+    },
+    "Energy Removal 2": {
+      "it": "Rimozione di Energia 2"
+    },
+    "Crystal Shard": {
+      "it": "Frammento di cristallo"
+    },
+    "Professor Birch": {
+      "it": "Professor Birch"
+    },
+    "Bebe's Search": {
+      "it": "Ricerca di Bebe"
+    },
+    "Professor Oak's Visit": {
+      "it": "Visita del Professor Oak"
+    },
+    "Alph Lithograph": {
+      "it": "Litografia d’Alfa"
+    },
+    "Gym Badge": {
+      "it": "Medaglia"
+    },
+    "Super Rod": {
+      "it": "Super Amo"
+    },
+    "Memory Berry": {
+      "it": "Bacca Memoria"
+    },
+    "Energy Charge": {
+      "it": "Carica di Energia"
+    },
+    "Balloon Berry": {
+      "it": "Bacca Palloncino"
+    },
+    "Lady Outing": {
+      "it": "Gita della signorina"
+    },
+    "Professor Oak's Research": {
+      "it": "Ricerca del Professor Oak"
+    },
+    "Celio's Network": {
+      "it": "Rete di Celio"
+    },
+    "Professor Cozmo's Discovery": {
+      "it": "Scoperta del Professor Cosmi"
+    },
+    "Mr. Fuji": {
+      "it": "Signor Fuji"
+    },
+    "Cedric Juniper": {
+      "it": "Gasparago Aralia",
+      "fr": "Spruce Keteleeria"
+    }
+  },
+  "effects": [
+    {
+      "text": "Remove 2 damage counters from 1 of your Pokémon (remove 1 damage counter if that Pokémon has only 1).",
+      "textIt": "Rimuovi due segnalini danno da uno dei tuoi Pokémon. Se ne ha uno solo, rimuovi quello."
+    },
+    {
+      "text": "Switch 1 of your Active Pokémon with 1 of your Benched Pokémon.",
+      "textIt": "Scambia uno dei tuoi Pokémon attivi con uno dei tuoi Pokémon in panchina."
+    },
+    {
+      "text": "Flip a coin. If heads, return 1 of your Pokémon and all cards attached to it to your hand.",
+      "textIt": "Lancia una moneta. Se esce testa, riprendi in mano uno dei tuoi Pokémon e tutte le carte a esso assegnate."
+    },
+    {
+      "text": "Flip a coin until you get tails. For each heads, draw a card. You may play as many Item cards as you like during your turn (before your attack).",
+      "textIt": "Lancia una moneta fino a che non esce croce. Per ogni testa, pesca una carta. Durante il tuo turno, prima di attaccare, puoi giocare tutte le carte Strumento che vuoi.",
+      "textFr": "Lancez une pièce jusqu’à obtenir pile. Pour chaque côté face, piochez une carte. Vous pouvez jouer autant de cartes Objet que vous le voulez pendant votre tour, avant votre attaque."
+    },
+    {
+      "text": "Move a basic Energy card attached to 1 of your Pokémon to another of your Pokémon.",
+      "textIt": "Sposta una carta Energia base da uno dei tuoi Pokémon a un altro dei tuoi Pokémon."
+    },
+    {
+      "text": "You can play only one Supporter card each turn. When you play this card, put it next to your Active Pokémon. When your turn ends, discard this card. Search your deck for an Evolution card, show it to your opponent, and put it into your hand. Shuffle your deck afterward.",
+      "textIt": "Puoi giocare una sola carta Aiuto per turno. Quando giochi questa carta, mettila accanto al tuo Pokémon attivo. Alla fine del tuo turno, scartala. Cerca nel tuo mazzo una carta Evoluzione, mostrala al tuo avversario e aggiungila alle carte che hai in mano. Poi rimischia il mazzo."
+    },
+    {
+      "text": "Search your deck for a basic Energy card, show it to your opponent, and put it into your hand. Shuffle your deck afterward.",
+      "textIt": "Cerca nel tuo mazzo una carta Energia base, mostrala al tuo avversario e aggiungila alle carte che hai in mano. Poi rimischia il mazzo."
+    },
+    {
+      "text": "Choose 1 of your Basic Pokémon in play. If you have a Stage 1 or Stage 2 card that evolves from that Pokémon in your hand, put that card on the Basic Pokémon. (This counts as evolving that Pokémon.)",
+      "textIt": "Scegli uno dei tuoi Pokémon Base in gioco. Se hai in mano una carta di Fase 1 o di Fase 2 che si evolve da quel Pokémon, mettila su quel Pokémon Base. Questa azione conta come evoluzione di quel Pokémon."
+    },
+    {
+      "text": "Your opponent switches 1 of his or her Defending Pokémon with 1 of his or her Benched Pokémon, if any. You switch 1 of your Active Pokémon with 1 of your Benched Pokémon, if any.",
+      "textIt": "Il tuo avversario scambia uno dei suoi Pokémon difensori con uno dei suoi Pokémon in panchina, se ne ha. Poi scambia uno dei tuoi Pokémon attivi con uno dei tuoi Pokémon in panchina, se ne hai."
+    },
+    {
+      "text": "Flip a coin. If heads, choose 1 Energy card attached to 1 of your opponent's Pokémon and discard it.",
+      "textIt": "Lancia una moneta. Se esce testa, scegli una carta Energia assegnata a uno dei Pokémon del tuo avversario e scartala."
+    },
+    {
+      "text": "You can play only one Supporter card each turn. When you play this card, put it next to your Active Pokémon. When your turn ends, discard this card. If you have any cards in your hand, shuffle 1 of them into your deck, then draw 3 cards.",
+      "textIt": "Puoi giocare una sola carta Aiuto per turno. Quando giochi questa carta, mettila accanto al tuo Pokémon attivo. Alla fine del tuo turno, scartala. Se hai carte in mano, rimischiane una nel tuo mazzo, poi pesca tre carte."
+    },
+    {
+      "text": "You can play only one Supporter card each turn. When you play this card, put it next to your Active Pokémon. When your turn ends, discard this card. Shuffle your hand into your deck, then draw 5 cards.",
+      "textIt": "Puoi giocare una sola carta Aiuto per turno. Quando giochi questa carta, mettila accanto al tuo Pokémon attivo. Alla fine del tuo turno, scartala. Rimischia le carte che hai in mano nel tuo mazzo, poi pesca cinque carte."
+    },
+    {
+      "text": "You can play only one Supporter card each turn. When you play this card, put it next to your Active Pokémon. When your turn ends, discard this card. Draw cards from your deck until you have 6 cards in your hand.",
+      "textIt": "Puoi giocare una sola carta Aiuto per turno. Quando giochi questa carta, mettila accanto al tuo Pokémon attivo. Alla fine del tuo turno, scartala. Pesca fino ad avere sei carte in mano."
+    },
+    {
+      "text": "Remove all Special Conditions from each of your Active Pokémon.",
+      "textIt": "Rimuovi tutte le condizioni speciali da ciascuno dei tuoi Pokémon attivi."
+    },
+    {
+      "text": "Attach PlusPower to 1 of your Pokémon. Discard this card at the end of your turn. If the Pokémon PlusPower is attached to attacks, the attack does 10 more damage to the Active Pokémon (before applying Weakness and Resistance).",
+      "textIt": "Assegna PlusPotenza a uno dei tuoi Pokémon. Scarta questa carta alla fine del tuo turno. Se il Pokémon a cui è assegnata PlusPotenza attacca, il suo attacco infligge 10 danni in più al Pokémon attivo, prima di applicare debolezza e resistenza."
+    },
+    {
+      "text": "You can play only one Supporter card each turn. When you play this card, put it next to your Active Pokémon. When your turn ends, discard this card. Choose a card from your hand and put it on top of your deck. Search your deck for a Pokémon, show it to your opponent, and put it into your hand. Shuffle your deck afterward. (If this is the only card in your hand, you can't play this card.)",
+      "textIt": "Puoi giocare una sola carta Aiuto per turno. Quando giochi questa carta, mettila accanto al tuo Pokémon attivo. Alla fine del tuo turno, scartala. Scegli una carta che hai in mano e mettila in cima al tuo mazzo. Cerca nel tuo mazzo un Pokémon, mostralo al tuo avversario e aggiungilo alle carte che hai in mano. Poi rimischia il mazzo. Se questa è l’unica carta che hai in mano, non puoi giocarla."
+    },
+    {
+      "text": "You can play only one Supporter card each turn. When you play this card, put it next to your Active Pokémon. When your turn ends, discard this card. Shuffle your hand into your deck. Then, count the number of cards in your opponent's hand and draw that many cards.",
+      "textIt": "Puoi giocare una sola carta Aiuto per turno. Quando giochi questa carta, mettila accanto al tuo Pokémon attivo. Alla fine del tuo turno, scartala. Rimischia le carte che hai in mano nel tuo mazzo. Poi conta le carte che il tuo avversario ha in mano e pescane altrettante."
+    },
+    {
+      "text": "Flip 3 coins. For each heads, put a Basic Energy card from your discard pile into your hand. If you don't have that many basic Energy cards in your discard pile, put all of them into your hand.",
+      "textIt": "Lancia tre monete. Per ogni testa, prendi in mano una carta Energia base dalla tua pila degli scarti. Se non ce ne sono abbastanza, prendile tutte."
+    },
+    {
+      "text": "You can play only one Supporter card each turn. When you play this card, put it next to your Active Pokémon. When your turn ends, discard this card. Search your deck for up to 3 different types of basic Energy cards, show them to your opponent, and put them into your hand. Shuffle your deck afterward.",
+      "textIt": "Puoi giocare una sola carta Aiuto per turno. Quando giochi questa carta, mettila accanto al tuo Pokémon attivo. Alla fine del tuo turno, scartala. Cerca nel tuo mazzo fino a tre carte Energia base di tipo diverso, mostrale al tuo avversario e aggiungile alle carte che hai in mano. Poi rimischia il mazzo."
+    },
+    {
+      "text": "Look at the top 3 cards of your deck, and choose a Basic Pokémon, Evolution card, or Energy card. Show it to your opponent and put it into your hand. Put the 2 other cards back on top of your deck in any order.",
+      "textIt": "Guarda le prime tre carte del tuo mazzo e scegli fra queste un Pokémon Base, una carta Evoluzione o una carta Energia. Mostra la carta scelta al tuo avversario e aggiungila alle carte che hai in mano. Rimetti le altre due in cima al mazzo nell’ordine che preferisci."
+    },
+    {
+      "text": "Search your discard pile for basic Energy cards. You may either show 1 basic Energy card to your opponent and put it into your hand, or show 3 basic Energy cards to your opponent and shuffle them into your deck.",
+      "textIt": "Cerca nella tua pila degli scarti delle carte Energia base. Puoi mostrarne una al tuo avversario e aggiungerla alle carte che hai in mano, oppure mostrargliene tre e rimischiarle nel tuo mazzo."
+    },
+    {
+      "text": "You can play only one Supporter card each turn. When you play this card, put it next to your Active Pokémon. When your turn ends, discard this card. Draw 3 cards. Then discard any 1 card from your hand.",
+      "textIt": "Puoi giocare una sola carta Aiuto per turno. Quando giochi questa carta, mettila accanto al tuo Pokémon attivo. Alla fine del tuo turno, scartala. Pesca tre carte. Poi scarta una carta che hai in mano."
+    },
+    {
+      "text": "You can play only one Supporter card each turn. When you play this card, put it next to your Active Pokémon. When your turn ends, discard this card. Search your deck for a Basic Pokémon or Evolution card (excluding Pokémon-ex), show it to your opponent, and put it into your hand. Shuffle your deck afterward.",
+      "textIt": "Puoi giocare una sola carta Aiuto per turno. Quando giochi questa carta, mettila accanto al tuo Pokémon attivo. Alla fine del tuo turno, scartala. Cerca nel tuo mazzo un Pokémon Base o una carta Evoluzione, esclusi i Pokémon-ex, mostra la carta al tuo avversario e aggiungila alle carte che hai in mano. Poi rimischia il mazzo."
+    },
+    {
+      "text": "Search your deck for a Basic Pokémon (excluding Pokémon-ex) and put it onto your Bench. Shuffle your deck afterward.",
+      "textIt": "Cerca nel tuo mazzo un Pokémon Base, esclusi i Pokémon-ex, e mettilo nella tua panchina. Poi rimischia il mazzo."
+    },
+    {
+      "text": "Look at the top 7 cards from your deck. Choose a Basic Pokémon or Evolution card from those cards, show it to your opponent, and put it into your hand. Put the other 6 cards back on top of your deck. Shuffle your deck afterward.",
+      "textIt": "Guarda le prime sette carte del tuo mazzo. Scegli fra queste un Pokémon Base o una carta Evoluzione, mostra la carta al tuo avversario e aggiungila alle carte che hai in mano. Rimetti le altre sei in cima al mazzo, poi rimischialo."
+    },
+    {
+      "text": "You can play only one Supporter card each turn. When you play this card, put it next to your Active Pokémon. When your turn ends, discard this card. Flip a coin. If heads, draw the bottom 3 cards of your deck. If tails, draw the top 2 cards of your deck.",
+      "textIt": "Puoi giocare una sola carta Aiuto per turno. Quando giochi questa carta, mettila accanto al tuo Pokémon attivo. Alla fine del tuo turno, scartala. Lancia una moneta. Se esce testa, pesca tre carte dal fondo del tuo mazzo. Se esce croce, pesca due carte dalla cima del tuo mazzo."
+    },
+    {
+      "text": "Discard 1 Energy card attached to 1 of your own Pokémon in order to choose 1 of your opponent's Pokémon and up to 2 Energy cards attached to it. Discard those Energy cards.",
+      "textIt": "Scarta una carta Energia assegnata a uno dei tuoi Pokémon per scegliere un Pokémon del tuo avversario e fino a due carte Energia a esso assegnate. Scarta quelle carte Energia.",
+      "textFr": "Défaussez une carte Énergie attachée à l’un de vos Pokémon pour choisir un Pokémon adverse et jusqu’à deux cartes Énergie qui lui sont attachées. Défaussez ces cartes Énergie."
+    },
+    {
+      "text": "Discard 1 Energy card attached to 1 of your own Pokémon in order to remove up to 4 damage counters from that Pokémon.",
+      "textIt": "Scarta una carta Energia assegnata a uno dei tuoi Pokémon per rimuovere fino a quattro segnalini danno da quel Pokémon.",
+      "textFr": "Défaussez une carte Énergie attachée à l’un de vos Pokémon pour retirer jusqu’à quatre marqueurs de dégâts de ce Pokémon."
+    },
+    {
+      "text": "Switch 1 of your Benched Pokémon with your Active Pokémon.",
+      "textIt": "Scambia uno dei tuoi Pokémon in panchina con il tuo Pokémon attivo.",
+      "textFr": "Échangez l’un de vos Pokémon de Banc contre votre Pokémon Actif."
+    },
+    {
+      "text": "Remove 1 damage counter from each of your Pokémon that has any damage counters on it.",
+      "textIt": "Rimuovi un segnalino danno da ciascuno dei tuoi Pokémon che ha almeno un segnalino danno.",
+      "textFr": "Retirez un marqueur de dégâts de chacun de vos Pokémon qui en a au moins un."
+    },
+    {
+      "text": "You may draw up to 3 cards, then your opponent may draw up to 3 cards.",
+      "textIt": "Puoi pescare fino a tre carte. Poi il tuo avversario può pescare fino a tre carte.",
+      "textFr": "Vous pouvez piocher jusqu’à trois cartes. Votre adversaire peut ensuite piocher jusqu’à trois cartes."
+    },
+    {
+      "text": "You can't play this card if you have any cards in your hand other than Blaine's Last Resort. Show your hand to your opponent, then draw 5 cards.",
+      "textIt": "Puoi giocare questa carta solo se non hai altre carte in mano. Mostra le carte che hai in mano al tuo avversario, poi pesca cinque carte.",
+      "textFr": "Vous ne pouvez jouer cette carte que si vous n’avez aucune autre carte en main. Montrez votre main à votre adversaire, puis piochez cinq cartes."
+    },
+    {
+      "text": "Your opponent chooses 1 of the following: everyone chooses 1 of his or her own Prizes and put it into his or her hand, or you draw a card.",
+      "textIt": "Il tuo avversario sceglie una delle due opzioni. Ciascun giocatore prende in mano una delle proprie carte Premio a sua scelta, oppure tu peschi una carta.",
+      "textFr": "Votre adversaire choisit l’une des deux options. Chaque joueur choisit l’une de ses cartes Récompense et l’ajoute à sa main, ou vous piochez une carte."
+    },
+    {
+      "text": "Look at the top 7 cards of your deck. Choose 2 of those cards and put them into your hand. Discard the rest.",
+      "textIt": "Guarda le prime sette carte del tuo mazzo. Scegline due e aggiungile alle carte che hai in mano. Scarta le altre.",
+      "textFr": "Regardez les sept premières cartes de votre deck. Choisissez-en deux et ajoutez-les à votre main. Défaussez les autres."
+    },
+    {
+      "text": "Look at your opponent's hand. Then, you may discard as many other cards as you want from your hand and draw that many cards.",
+      "textIt": "Guarda le carte che il tuo avversario ha in mano. Poi puoi scartare dalla tua mano tutte le altre carte che vuoi e pescarne altrettante.",
+      "textFr": "Regardez la main de votre adversaire. Vous pouvez ensuite défausser autant d’autres cartes de votre main que vous le souhaitez et piocher le même nombre de cartes."
+    },
+    {
+      "text": "Discard any number of other cards from your hand, then flip a coin. If heads, draw twice that many cards.",
+      "textIt": "Scarta un numero qualsiasi di altre carte che hai in mano, poi lancia una moneta. Se esce testa, pesca il doppio delle carte scartate.",
+      "textFr": "Défaussez autant d’autres cartes de votre main que vous le souhaitez, puis lancez une pièce. Si c’est face, piochez deux fois le nombre de cartes défaussées."
+    },
+    {
+      "text": "For each of your Pokémon, you may return any number of Energy cards attached to it to your hand.",
+      "textIt": "Per ciascuno dei tuoi Pokémon, puoi riprendere in mano un numero qualsiasi di carte Energia a esso assegnate.",
+      "textFr": "Pour chacun de vos Pokémon, vous pouvez reprendre en main autant de cartes Énergie qui lui sont attachées que vous le souhaitez."
+    },
+    {
+      "text": "Each player shuffles his or her hand into his or her deck and draws a new hand of the same number of cards.",
+      "textIt": "Ciascun giocatore rimischia le carte che ha in mano nel proprio mazzo, poi pesca lo stesso numero di carte.",
+      "textFr": "Chaque joueur mélange sa main avec son deck, puis pioche le même nombre de cartes."
+    },
+    {
+      "text": "Count the number of cards in your discard pile and shuffle them into your deck. Then discard that many cards from the top of your deck.",
+      "textIt": "Conta le carte nella tua pila degli scarti e rimischiale nel tuo mazzo. Poi scarta lo stesso numero di carte dalla cima del tuo mazzo.",
+      "textFr": "Comptez les cartes de votre pile de défausse et mélangez-les avec votre deck. Défaussez ensuite autant de cartes du dessus de votre deck."
+    },
+    {
+      "text": "Until the end of your opponent's next turn, prevent all damage from attacks done to your Benched Pokémon. (Any other effects of attacks still happen.)",
+      "textIt": "Fino alla fine del prossimo turno del tuo avversario, previeni tutti i danni inflitti dagli attacchi ai tuoi Pokémon in panchina. Gli altri effetti degli attacchi si applicano comunque.",
+      "textFr": "Jusqu’à la fin du prochain tour de votre adversaire, évitez tous les dégâts infligés par des attaques à vos Pokémon de Banc. Les autres effets des attaques s’appliquent toujours."
+    },
+    {
+      "text": "Flip 3 coins. For each heads, choose an Evolution card from your discard pile, show it to your opponent, and put it into your hand.",
+      "textIt": "Lancia tre monete. Per ogni testa, scegli una carta Evoluzione dalla tua pila degli scarti, mostrala al tuo avversario e aggiungila alle carte che hai in mano.",
+      "textFr": "Lancez trois pièces. Pour chaque côté face, choisissez une carte Évolution dans votre pile de défausse, montrez-la à votre adversaire et ajoutez-la à votre main."
+    },
+    {
+      "text": "Search your deck for a Pokémon with Dark in its name, show it to your opponent, and put it into your hand. Shuffle your deck afterward.",
+      "textIt": "Cerca nel tuo mazzo un Pokémon con “Dark” nel nome inglese, mostralo al tuo avversario e aggiungilo alle carte che hai in mano. Poi rimischia il mazzo.",
+      "textFr": "Cherchez dans votre deck un Pokémon dont le nom anglais contient « Dark », montrez-le à votre adversaire et ajoutez-le à votre main. Mélangez ensuite votre deck."
+    },
+    {
+      "text": "Flip a coin. If heads, put 1 damage counter on 1 of your opponent's Pokémon. If tails, put 1 damage counter on 1 of your Pokémon.",
+      "textIt": "Lancia una moneta. Se esce testa, metti un segnalino danno su uno dei Pokémon del tuo avversario. Se esce croce, metti un segnalino danno su uno dei tuoi Pokémon.",
+      "textFr": "Lancez une pièce. Si c’est face, placez un marqueur de dégâts sur un Pokémon adverse. Si c’est pile, placez un marqueur de dégâts sur l’un de vos Pokémon."
+    },
+    {
+      "text": "Draw cards until you have 6 cards in your hand.",
+      "textIt": "Pesca fino ad avere sei carte in mano.",
+      "textFr": "Piochez jusqu’à avoir six cartes en main."
+    },
+    {
+      "text": "Move a basic Energy from 1 of your Pokémon to another of your Pokémon.",
+      "textIt": "Sposta un’Energia base da uno dei tuoi Pokémon a un altro dei tuoi Pokémon.",
+      "textFr": "Déplacez une Énergie de base de l’un de vos Pokémon vers un autre de vos Pokémon."
+    },
+    {
+      "text": "You may draw up to 5 cards, then your opponent may draw up to 5 cards. Your turn is over now (you don't get to attack).",
+      "textIt": "Puoi pescare fino a cinque carte. Poi il tuo avversario può pescare fino a cinque carte. Il tuo turno finisce e non puoi attaccare.",
+      "textFr": "Vous pouvez piocher jusqu’à cinq cartes. Votre adversaire peut ensuite piocher jusqu’à cinq cartes. Votre tour se termine sans que vous puissiez attaquer."
+    },
+    {
+      "text": "Discard an Energy attached to your opponent's Active Pokémon. You may play only 1 Supporter card during your turn (before your attack).",
+      "textIt": "Scarta un’Energia assegnata al Pokémon attivo del tuo avversario. Durante il tuo turno, prima di attaccare, puoi giocare una sola carta Aiuto.",
+      "textFr": "Défaussez une Énergie attachée au Pokémon Actif de votre adversaire. Vous ne pouvez jouer qu’une seule carte Supporter pendant votre tour, avant votre attaque."
+    },
+    {
+      "text": "Switch your Active Pokémon with 1 of your Benched Pokémon.",
+      "textIt": "Scambia il tuo Pokémon attivo con uno dei tuoi Pokémon in panchina.",
+      "textFr": "Échangez votre Pokémon Actif contre l’un de vos Pokémon de Banc."
+    },
+    {
+      "text": "Shuffle your hand into your deck. Then, draw 7 cards. You can’t play any more Trainer cards this turn.",
+      "textIt": "Rimischia le carte che hai in mano nel tuo mazzo. Poi pesca sette carte. Per il resto di questo turno non puoi giocare altre carte Allenatore.",
+      "textFr": "Mélangez votre main avec votre deck, puis piochez sept cartes. Vous ne pouvez plus jouer de cartes Dresseur pendant ce tour."
+    },
+    {
+      "text": "Search your discard pile for up to 3 in any combination of Pokémon and basic Energy cards. Show them to your opponent and shuffle them into your deck.",
+      "textIt": "Cerca nella tua pila degli scarti fino a tre carte in qualsiasi combinazione di Pokémon e carte Energia base. Mostrale al tuo avversario e rimischiale nel tuo mazzo.",
+      "textFr": "Cherchez dans votre pile de défausse jusqu’à trois cartes dans n’importe quelle combinaison de Pokémon et de cartes Énergie de base. Montrez-les à votre adversaire et mélangez-les avec votre deck."
+    },
+    {
+      "text": "Put 3 Pokémon that have \"Alolan\" in their names from your discard pile into your hand. You may play only 1 Supporter card during your turn (before your attack).",
+      "textIt": "Prendi dalla tua pila degli scarti tre Pokémon con “di Alola” nel nome e aggiungili alle carte che hai in mano. Durante il tuo turno, prima di attaccare, puoi giocare una sola carta Aiuto."
+    },
+    {
+      "text": "Shuffle your hand into your deck. Then, draw 6 cards. You may play only 1 Supporter card during your turn (before your attack).",
+      "textIt": "Rimischia le carte che hai in mano nel tuo mazzo. Poi pesca sei carte. Durante il tuo turno, prima di attaccare, puoi giocare una sola carta Aiuto."
+    },
+    {
+      "text": "Put 4 basic Energy cards from your discard pile into your hand. You may play only 1 Supporter card during your turn (before your attack).",
+      "textIt": "Prendi dalla tua pila degli scarti quattro carte Energia base e aggiungile alle carte che hai in mano. Durante il tuo turno, prima di attaccare, puoi giocare una sola carta Aiuto."
+    },
+    {
+      "text": "Switch 1 of your opponent's Benched Pokémon with their Active Pokémon. If you do, switch your Active Pokémon with 1 of your Benched Pokémon. You may play only 1 Supporter card during your turn (before your attack).",
+      "textIt": "Scambia uno dei Pokémon nella panchina del tuo avversario con il suo Pokémon attivo. Se lo fai, scambia il tuo Pokémon attivo con uno dei tuoi Pokémon in panchina. Durante il tuo turno, prima di attaccare, puoi giocare una sola carta Aiuto."
+    },
+    {
+      "text": "Look at the top 5 cards of either player's deck and choose 1 of them. That player shuffles the other cards back into their deck. Then, put the card you chose on top of that deck. You may play only 1 Supporter card during your turn (before your attack).",
+      "textIt": "Guarda le prime cinque carte del mazzo di uno dei due giocatori e scegline una. Quel giocatore rimischia le altre nel proprio mazzo. Poi metti la carta scelta in cima a quel mazzo. Durante il tuo turno, prima di attaccare, puoi giocare una sola carta Aiuto."
+    },
+    {
+      "text": "Search your deck for up to 4 basic Energy cards, reveal them, and put them into your hand. Then, shuffle your deck. You may play only 1 Supporter card during your turn (before your attack).",
+      "textIt": "Cerca nel tuo mazzo fino a quattro carte Energia base, mostrale e aggiungile alle carte che hai in mano. Poi rimischia il mazzo. Durante il tuo turno, prima di attaccare, puoi giocare una sola carta Aiuto."
+    },
+    {
+      "text": "Basic Grass and Basic Lightning Pokémon (both yours and your opponent's) take 30 less damage from the opponent's attacks (after applying Weakness and Resistance). This card stays in play when you play it. Discard this card if another Stadium card comes into play. If another card with the same name is in play, you can't play this card.",
+      "textIt": "I Pokémon Base di tipo Erba e di tipo Lampo di entrambi i giocatori subiscono 30 danni in meno dagli attacchi dell’avversario, dopo aver applicato debolezza e resistenza. Questa carta rimane in gioco. Scartala se entra in gioco un’altra carta Stadio. Non puoi giocare questa carta se è già in gioco una carta con lo stesso nome."
+    },
+    {
+      "text": "Once during each player's turn, that player may search their deck for a Basic Water Pokémon or Basic Fighting Pokémon and, put it onto their Bench, and shuffle their deck. This card stays in play when you play it. Discard this card if another Stadium card comes into play. If another card with the same name is in play, you can't play this card.",
+      "textIt": "Una sola volta durante il proprio turno, ciascun giocatore può cercare nel proprio mazzo un Pokémon Base di tipo Acqua o Lotta, metterlo nella propria panchina e rimischiare il mazzo. Questa carta rimane in gioco. Scartala se entra in gioco un’altra carta Stadio. Non puoi giocare questa carta se è già in gioco una carta con lo stesso nome."
+    },
+    {
+      "text": "Once during each player's turn, that player may put 2 Metal Energy cards from their discard pile into their hand. This card stays in play when you play it. Discard this card if another Stadium card comes into play. If another card with the same name is in play, you can't play this card.",
+      "textIt": "Una sola volta durante il proprio turno, ciascun giocatore può prendere in mano due carte Energia Metallo dalla propria pila degli scarti. Questa carta rimane in gioco. Scartala se entra in gioco un’altra carta Stadio. Non puoi giocare questa carta se è già in gioco una carta con lo stesso nome."
+    },
+    {
+      "text": "Between turns, put 1 damage counter on each Pokémon-GX and Pokémon-EX (both yours and your opponent's). This card stays in play when you play it. Discard this card if another Stadium card comes into play. If another card with the same name is in play, you can't play this card.",
+      "textIt": "Tra un turno e l’altro, metti un segnalino danno su ciascun Pokémon-GX e Pokémon-EX di entrambi i giocatori. Questa carta rimane in gioco. Scartala se entra in gioco un’altra carta Stadio. Non puoi giocare questa carta se è già in gioco una carta con lo stesso nome."
+    },
+    {
+      "text": "You can play this card only if you have at least 1 Basic Pokémon card in your hand. Put a Basic Pokémon card from your hand into play as your Active Pokémon. Put your old Active Pokémon onto your Bench. (You can't play this card if your Bench is full.)",
+      "textIt": "Puoi giocare questa carta solo se hai in mano almeno un Pokémon Base e la tua panchina non è piena. Metti in gioco un Pokémon Base dalla tua mano come Pokémon attivo e sposta il precedente in panchina.",
+      "textFr": "Vous ne pouvez jouer cette carte que si vous avez au moins un Pokémon de base en main et que votre Banc n’est pas plein. Placez un Pokémon de base de votre main au Poste Actif et placez votre ancien Pokémon Actif sur votre Banc."
+    },
+    {
+      "text": "Discard 2 of the other cards in your hand in order to play this card. If this turn's attack does damage to the Defending Pokémon (after applying Weakness and Resistance), and if the attacking Pokémon has Misty in its name, the attack does 20 more damage to the Defending Pokémon.",
+      "textIt": "Per giocare questa carta, scarta altre due carte dalla tua mano. Se il Pokémon che attacca in questo turno ha Misty nel nome e infligge danni al Pokémon difensore dopo aver applicato debolezza e resistenza, l’attacco gli infligge 20 danni in più.",
+      "textFr": "Pour jouer cette carte, défaussez deux autres cartes de votre main. Si le Pokémon attaquant a Ondine dans son nom et que son attaque inflige des dégâts au Pokémon Défenseur ce tour-ci après application de la Faiblesse et de la Résistance, elle lui inflige 20 dégâts supplémentaires."
+    },
+    {
+      "text": "Flip a coin. If heads, choose up to 3 cards at random from your opponent's hand (don't look at them). Your opponent shuffles those cards into his or her deck.",
+      "textIt": "Lancia una moneta. Se esce testa, scegli a caso fino a tre carte dalla mano del tuo avversario senza guardarle. Il tuo avversario le rimischia nel proprio mazzo.",
+      "textFr": "Lancez une pièce. Si c’est face, choisissez au hasard jusqu’à trois cartes de la main de votre adversaire sans les regarder. Votre adversaire les mélange avec son deck."
+    },
+    {
+      "text": "Put a Basic Pokémon or Evolution card from your hand face down in front of you and tell your opponent its name. Your opponent guesses the length of that Pokémon. Flip the card over. If your opponent guessed right, he or she draws 2 cards. If your opponent guessed wrong, you draw 2 cards. Either way, return the card to your hand.",
+      "textIt": "Metti davanti a te, a faccia in giù, un Pokémon Base o una carta Evoluzione dalla tua mano e di’ al tuo avversario il suo nome. L’avversario prova a indovinare la lunghezza del Pokémon. Gira la carta. Se ha indovinato, pesca due carte, altrimenti pescane due tu. In entrambi i casi riprendi la carta in mano.",
+      "textFr": "Posez un Pokémon de base ou une carte Évolution de votre main face cachée devant vous et annoncez son nom à votre adversaire. Votre adversaire tente de deviner la taille de ce Pokémon. Retournez la carte. Si votre adversaire a deviné juste, il pioche deux cartes. Sinon, piochez-en deux. Dans les deux cas, reprenez la carte en main."
+    },
+    {
+      "text": "Attach Charity to your Active Pokémon. Unless that Pokémon gets Knocked Out, return Charity to your hand at the end of your turn. If that Pokémon attacks and does damage to the Defending Pokémon, you may reduce that damage by any amount (rounded to the nearest 10).",
+      "textIt": "Assegna Carità al tuo Pokémon attivo. Alla fine del turno riprendila in mano, a meno che quel Pokémon non sia stato messo KO. Se il suo attacco infligge danni al Pokémon difensore, puoi ridurli di quanto vuoi, arrotondando alla decina più vicina.",
+      "textFr": "Attachez Charité à votre Pokémon Actif. À la fin de votre tour, reprenez-la en main sauf si ce Pokémon a été mis K.O. Si son attaque inflige des dégâts au Pokémon Défenseur, vous pouvez les réduire du montant de votre choix, arrondi à la dizaine la plus proche."
+    },
+    {
+      "text": "This card stays in play when you play it. Discard this card if another Stadium card comes into play. A player must discard 2 cards from his or her hand in order to play an Energy Removal or Super Energy Removal card.",
+      "textIt": "Questa carta rimane in gioco. Scartala se entra in gioco un’altra carta Stadio. Per giocare Rimozione di Energia o Super Rimozione di Energia, ciascun giocatore deve scartare due carte dalla propria mano.",
+      "textFr": "Cette carte reste en jeu. Défaussez-la si une autre carte Stade entre en jeu. Pour jouer Suppression d’Énergie ou Super Suppression d’Énergie, chaque joueur doit défausser deux cartes de sa main."
+    },
+    {
+      "text": "This card stays in play when you play it. Discard this card if another Stadium card comes into play. Each player pays Colorless more to retreat his or her Active Pokémon.",
+      "textIt": "Questa carta rimane in gioco. Scartala se entra in gioco un’altra carta Stadio. Il costo di ritirata del Pokémon attivo di ciascun giocatore aumenta di un’Energia Incolore.",
+      "textFr": "Cette carte reste en jeu. Défaussez-la si une autre carte Stade entre en jeu. Le Coût de Retraite du Pokémon Actif de chaque joueur augmente d’une Énergie Incolore."
+    },
+    {
+      "text": "Search your deck for a Basic Pokémon or Evolution card with Brock in its name. Show that card to your opponent, then put it into your hand. Shuffle your deck afterward.",
+      "textIt": "Cerca nel tuo mazzo un Pokémon Base o una carta Evoluzione con Brock nel nome. Mostra la carta al tuo avversario e aggiungila alle carte che hai in mano. Poi rimischia il mazzo.",
+      "textFr": "Cherchez dans votre deck un Pokémon de base ou une carte Évolution dont le nom contient Pierre. Montrez cette carte à votre adversaire et ajoutez-la à votre main. Mélangez ensuite votre deck."
+    },
+    {
+      "text": "This card stays in play when you play it. Discard this card if another Stadium card comes into play. During each player's turn, that player may choose to discard an Energy card attached to 1 of his or her Pokémon with Erika in its name. If that player does so, that Pokémon is no longer Asleep, Confused, Paralyzed, or Poisoned.",
+      "textIt": "Questa carta rimane in gioco. Scartala se entra in gioco un’altra carta Stadio. Durante il proprio turno, ciascun giocatore può scartare una carta Energia assegnata a uno dei suoi Pokémon con Erika nel nome. Se lo fa, quel Pokémon non è più addormentato, confuso, paralizzato o avvelenato.",
+      "textFr": "Cette carte reste en jeu. Défaussez-la si une autre carte Stade entre en jeu. Pendant son tour, chaque joueur peut défausser une carte Énergie attachée à l’un de ses Pokémon dont le nom contient Erika. Dans ce cas, ce Pokémon n’est plus Endormi, Confus, Paralysé ou Empoisonné."
+    },
+    {
+      "text": "This card stays in play when you play it. Discard this card if another Stadium card comes into play. Each player pays Colorless less to retreat his or her Pokémon if it has Misty in its name.",
+      "textIt": "Questa carta rimane in gioco. Scartala se entra in gioco un’altra carta Stadio. Il costo di ritirata dei Pokémon di entrambi i giocatori con Misty nel nome diminuisce di un’Energia Incolore.",
+      "textFr": "Cette carte reste en jeu. Défaussez-la si une autre carte Stade entre en jeu. Le Coût de Retraite des Pokémon des deux joueurs dont le nom contient Ondine diminue d’une Énergie Incolore."
+    },
+    {
+      "text": "Trade 2 of the other cards in your hand for up to 2 Basic Pokémon and/or Evolution cards with Erika in their names from your deck. Show those cards to your opponent, then put them into your hand. Shuffle your deck afterward.",
+      "textIt": "Scambia due altre carte che hai in mano con un massimo di due carte del tuo mazzo tra Pokémon Base e carte Evoluzione con Erika nel nome. Mostra le carte scelte al tuo avversario e aggiungile alle carte che hai in mano. Poi rimischia il mazzo.",
+      "textFr": "Échangez deux autres cartes de votre main contre un maximum de deux cartes de votre deck parmi les Pokémon de base et les cartes Évolution dont le nom contient Erika. Montrez-les à votre adversaire et ajoutez-les à votre main. Mélangez ensuite votre deck."
+    },
+    {
+      "text": "Look at your opponent's hand. If he or she has any Basic Pokémon cards there, you may put any number of them onto your opponent's Bench (as long as there's room).",
+      "textIt": "Guarda le carte che il tuo avversario ha in mano. Puoi mettere nella sua panchina quanti Pokémon Base vuoi fra quelle carte, finché c’è spazio.",
+      "textFr": "Regardez la main de votre adversaire. Vous pouvez placer autant de Pokémon de base de sa main que vous le souhaitez sur son Banc, dans la limite des places disponibles."
+    },
+    {
+      "text": "In order to play this card, you can't have any Basic Pokémon cards in your hand. Show your hand to your opponent, then search your deck for a Basic Pokémon card, show it to your opponent, and put it into your hand. Shuffle your deck afterward.",
+      "textIt": "Puoi giocare questa carta solo se non hai Pokémon Base in mano. Mostra la tua mano al tuo avversario, poi cerca nel mazzo un Pokémon Base, mostralo al tuo avversario e aggiungilo alla tua mano. Rimischia il mazzo.",
+      "textFr": "Vous ne pouvez jouer cette carte que si vous n’avez aucun Pokémon de base en main. Montrez votre main à votre adversaire, puis cherchez un Pokémon de base dans votre deck, montrez-le à votre adversaire et ajoutez-le à votre main. Mélangez votre deck."
+    },
+    {
+      "text": "Flip 2 coins. If both of them are heads, choose 1 of your opponent's Benched Pokémon and return it and all cards attached to it to his or her hand. If 1 or both of them are tails, your turn ends immediately (you can't attack this turn).",
+      "textIt": "Lancia due monete. Se esce due volte testa, scegli un Pokémon nella panchina del tuo avversario e fagli riprendere in mano quel Pokémon e tutte le carte a esso assegnate. Se esce almeno una croce, il tuo turno termina subito e non puoi attaccare.",
+      "textFr": "Lancez deux pièces. Si les deux donnent face, choisissez un Pokémon du Banc adverse et renvoyez-le avec toutes les cartes qui lui sont attachées dans la main de votre adversaire. Si vous obtenez au moins un côté pile, votre tour se termine immédiatement sans que vous puissiez attaquer."
+    },
+    {
+      "text": "This card stays in play when you play it. Discard this card if another Stadium card comes into play. Don't apply Resistance to any attacks made by Pokémon with Brock in their names.",
+      "textIt": "Questa carta rimane in gioco. Scartala se entra in gioco un’altra carta Stadio. Non applicare la resistenza agli attacchi dei Pokémon con Brock nel nome.",
+      "textFr": "Cette carte reste en jeu. Défaussez-la si une autre carte Stade entre en jeu. N’appliquez pas la Résistance aux attaques des Pokémon dont le nom contient Pierre."
+    },
+    {
+      "text": "For your attack this turn, your Active Pokémon can use any attack from its Basic Pokémon card or any Evolution card attached to it. (You still have to pay for that attack's Energy cost.)",
+      "textIt": "In questo turno il tuo Pokémon attivo può usare come attacco un qualsiasi attacco della sua carta Pokémon Base o di una carta Evoluzione a esso assegnata. Devi comunque pagarne il costo in Energia.",
+      "textFr": "Pour votre attaque de ce tour, votre Pokémon Actif peut utiliser une attaque de sa carte Pokémon de base ou de toute carte Évolution qui lui est attachée. Vous devez toujours payer le coût en Énergie de cette attaque."
+    },
+    {
+      "text": "Attach Sabrina's ESP to 1 of your Pokémon with Sabrina in its name. At the end of your turn, discard Sabrina's ESP. If that Pokémon uses and attack that involves flipping coins, Sabrina's ESP lets you re-flip those coins once. If you do, re-flip all the coins.",
+      "textIt": "Assegna questa carta a uno dei tuoi Pokémon con Sabrina nel nome e scartala alla fine del tuo turno. Se quel Pokémon usa un attacco che richiede di lanciare delle monete, puoi ripetere il lancio una volta. In tal caso devi rilanciare tutte le monete.",
+      "textFr": "Attachez cette carte à l’un de vos Pokémon dont le nom contient Morgane et défaussez-la à la fin de votre tour. Si ce Pokémon utilise une attaque qui demande de lancer des pièces, vous pouvez relancer ces pièces une fois. Dans ce cas, relancez-les toutes."
+    },
+    {
+      "text": "Flip a coin. If heads, your opponent sets aside all the cards in his or her hand face down. Nobody may look at those cards. At the end of your opponent's next turn, your opponent puts those cards back into his or her hand. If tails, your turn ends immediately (you can't attack this turn).",
+      "textIt": "Lancia una moneta. Se esce testa, il tuo avversario mette da parte a faccia in giù tutte le carte che ha in mano. Nessuno può guardarle. Le riprende in mano alla fine del suo prossimo turno. Se esce croce, il tuo turno termina subito e non puoi attaccare.",
+      "textFr": "Lancez une pièce. Si c’est face, votre adversaire met toutes les cartes de sa main de côté, face cachée. Personne ne peut les regarder. Votre adversaire les reprend en main à la fin de son prochain tour. Si c’est pile, votre tour se termine immédiatement sans que vous puissiez attaquer."
+    },
+    {
+      "text": "This card stays in play when you play it. Discard this card if another Stadium card comes into play. Whenever a player attacks with a Pokémon with Lt. Surge in its name, he or she may flip a coin. If heads, and if that Pokémon's attack does damage to the Defending Pokémon (after applying Weakness and Resistance), that attack does 10 more damage to the Defending Pokémon. If tails, the attacking Pokémon does 10 damage to itself in addition to whatever its attack usually does.",
+      "textIt": "Questa carta rimane in gioco. Scartala se entra in gioco un’altra carta Stadio. Quando un giocatore attacca con un Pokémon con Lt. Surge nel nome, può lanciare una moneta. Se esce testa e l’attacco infligge danni al Pokémon difensore dopo aver applicato debolezza e resistenza, gli infligge 10 danni in più. Se esce croce, oltre ai normali effetti dell’attacco il Pokémon attaccante infligge 10 danni a se stesso.",
+      "textFr": "Cette carte reste en jeu. Défaussez-la si une autre carte Stade entre en jeu. Lorsqu’un joueur attaque avec un Pokémon dont le nom contient Major Bob, il peut lancer une pièce. Si c’est face et que l’attaque inflige des dégâts au Pokémon Défenseur après application de la Faiblesse et de la Résistance, elle lui inflige 10 dégâts supplémentaires. Si c’est pile, en plus des effets habituels de l’attaque, le Pokémon attaquant s’inflige 10 dégâts."
+    },
+    {
+      "text": "You and your opponent play a game of Rock-Paper-Scissors. The winner shuffles his or her hand into his or her deck and draws a new hand of 5 cards. (If you don't know how to play Rock-Paper-Scissors, flip a coin to decide who's the winner.)",
+      "textIt": "Giocate a sasso, carta, forbici. Chi vince rimischia la propria mano nel mazzo e pesca cinque carte. Se non sapete giocare, decidete il vincitore lanciando una moneta.",
+      "textFr": "Jouez à pierre-feuille-ciseaux. Le gagnant mélange sa main avec son deck et pioche cinq cartes. Si vous ne connaissez pas ce jeu, lancez une pièce pour désigner le gagnant."
+    },
+    {
+      "text": "This card stays in play when you play it. Discard this card if another Stadium card comes into play. No player may have more than 4 Pokémon on his or her Bench. When this card is played, if a player has 5 Pokémon on his or her Bench, that player chooses 1 of them and returns it and all cards attached to it to his or her hand. (If both players have to return a Pokémon, your opponent returns a Pokémon first.)",
+      "textIt": "Questa carta rimane in gioco. Scartala se entra in gioco un’altra carta Stadio. Nessun giocatore può avere più di quattro Pokémon in panchina. Quando entra in gioco questa carta, chi ha cinque Pokémon in panchina ne sceglie uno e lo riprende in mano con tutte le carte a esso assegnate. Se entrambi dovete farlo, inizia il tuo avversario.",
+      "textFr": "Cette carte reste en jeu. Défaussez-la si une autre carte Stade entre en jeu. Chaque joueur ne peut avoir que quatre Pokémon au maximum sur son Banc. Quand cette carte est jouée, chaque joueur qui a cinq Pokémon sur son Banc en choisit un et le reprend en main avec toutes les cartes qui lui sont attachées. Si les deux joueurs doivent le faire, votre adversaire commence."
+    },
+    {
+      "text": "During this turn, instead of attaching your free Energy card, you may instead attach 2 Fire Energy cards to 1 of your Pokémon with Blaine in its name. (Playing additional copies of this card this turn has no effect.)",
+      "textIt": "In questo turno, al posto della normale assegnazione di Energia, puoi assegnare due carte Energia Fuoco a uno dei tuoi Pokémon con Blaine nel nome. Giocare altre copie di questa carta nello stesso turno non ha effetto.",
+      "textFr": "Pendant ce tour, au lieu de votre attribution habituelle d’Énergie, vous pouvez attacher deux cartes Énergie Feu à l’un de vos Pokémon dont le nom contient Auguste. Jouer d’autres exemplaires de cette carte ce tour-ci est sans effet."
+    },
+    {
+      "text": "Choose 1 of your Pokémon in play with Giovanni in its name. For the rest of your turn, you may evolve that Pokémon even if you just played or evolved it this turn or if this is your first turn. This effect also applies to the Pokémon it evolves into.",
+      "textIt": "Scegli uno dei tuoi Pokémon in gioco con Giovanni nel nome. Per il resto del turno puoi farlo evolvere anche se l’hai appena giocato o fatto evolvere in questo turno, o se è il tuo primo turno. Questo effetto si applica anche ai Pokémon in cui si evolve.",
+      "textFr": "Choisissez l’un de vos Pokémon en jeu dont le nom contient Giovanni. Pour le reste de votre tour, vous pouvez le faire évoluer même si vous venez de le jouer ou de le faire évoluer ce tour-ci, ou si c’est votre premier tour. Cet effet s’applique aussi aux Pokémon en lesquels il évolue."
+    },
+    {
+      "text": "If an attack from a Pokémon with Koga in its name does damage to a Defending Pokémon this turn, that Pokémon is then Poisoned.",
+      "textIt": "Se in questo turno un attacco di un Pokémon con Koga nel nome infligge danni a un Pokémon difensore, quel Pokémon difensore viene avvelenato.",
+      "textFr": "Si une attaque d’un Pokémon dont le nom contient Koga inflige des dégâts à un Pokémon Défenseur ce tour-ci, ce dernier est alors Empoisonné."
+    },
+    {
+      "text": "Take all Energy cards attached to 1 of your Pokémon with Sabrina in its name and attach them to another 1 of your Pokémon with Sabrina in its name.",
+      "textIt": "Sposta tutte le carte Energia assegnate a uno dei tuoi Pokémon con Sabrina nel nome su un altro dei tuoi Pokémon con Sabrina nel nome.",
+      "textFr": "Déplacez toutes les cartes Énergie attachées à l’un de vos Pokémon dont le nom contient Morgane vers un autre de vos Pokémon dont le nom contient Morgane."
+    },
+    {
+      "text": "Attach Brock's Protection to 1 of your Pokémon with Brock in its name. Energy cards attached to that Pokémon can't be removed by your opponent's attacks or Trainer cards. (This doesn't stop the rest of the attack or Trainer card from working normally.)",
+      "textIt": "Assegna questa carta a uno dei tuoi Pokémon con Brock nel nome. Le carte Energia assegnate a quel Pokémon non possono essere rimosse dagli attacchi o dalle carte Allenatore del tuo avversario. Gli altri effetti si applicano normalmente.",
+      "textFr": "Attachez cette carte à l’un de vos Pokémon dont le nom contient Pierre. Les attaques et les cartes Dresseur de votre adversaire ne peuvent pas retirer les cartes Énergie attachées à ce Pokémon. Les autres effets s’appliquent normalement."
+    },
+    {
+      "text": "This card stays in play after being played. Discard this card if another Stadium card comes into play. Whenever a player plays a Trainer card other than a Stadium card, he or she flips a coin. If heads, that player plays that card normally. If tails, the player can't play that card. If the card isn't put into play, the player's opponent may use that card instead, if he or she does everything required in order to play that card (like discarding cards). Either way, the card goes to its owner's discard pile.",
+      "textIt": "Questa carta rimane in gioco. Scartala se entra in gioco un’altra carta Stadio. Questa carta rimane in gioco. Scartala se entra in gioco un’altra carta Stadio. Ogni volta che un giocatore gioca una carta Allenatore diversa da una carta Stadio, lancia una moneta. Se esce testa, la gioca normalmente. Se esce croce, non può giocarla. Se la carta non entra in gioco, l’avversario può usarla al suo posto se soddisfa tutti i requisiti, come scartare carte. In entrambi i casi la carta finisce nella pila degli scarti del proprietario.",
+      "textFr": "Cette carte reste en jeu. Défaussez-la si une autre carte Stade entre en jeu. Cette carte reste en jeu. Défaussez-la si une autre carte Stade entre en jeu. Chaque fois qu’un joueur joue une carte Dresseur autre qu’une carte Stade, il lance une pièce. Si c’est face, il joue la carte normalement. Si c’est pile, il ne peut pas la jouer. Si elle n’entre pas en jeu, son adversaire peut l’utiliser à sa place en remplissant toutes les conditions requises, comme défausser des cartes. Dans les deux cas, la carte rejoint la pile de défausse de son propriétaire."
+    },
+    {
+      "text": "Remove 2 damage counters from each Pokémon (yours and your opponent's) with any damage counters on it. If a Pokémon has just 1 damage counter, remove it.",
+      "textIt": "Rimuovi due segnalini danno da ogni Pokémon in gioco, tuo e del tuo avversario, che ha segnalini danno. Se ne ha uno solo, rimuovi quello.",
+      "textFr": "Retirez deux marqueurs de dégâts de chaque Pokémon en jeu, les vôtres et ceux de votre adversaire, qui a des marqueurs de dégâts. S’il n’en a qu’un, retirez-le."
+    },
+    {
+      "text": "Remove all damage counters from 1 of your Pokémon with Giovanni in its name. Then discard your hand.",
+      "textIt": "Rimuovi tutti i segnalini danno da uno dei tuoi Pokémon con Giovanni nel nome. Poi scarta tutte le carte che hai in mano.",
+      "textFr": "Retirez tous les marqueurs de dégâts de l’un de vos Pokémon dont le nom contient Giovanni. Défaussez ensuite votre main."
+    },
+    {
+      "text": "Put 1 card from your hand face down onto your Bench. (You can't play this card if your Bench is full.) Treat that card as a Basic Pokémon as long as it's face down. Flip the card if either player needs to know what it is in order to use an attack, a Pokémon Power, or a Trainer card. Flip the card if it ever uses an attack or Pokémon Power, evolves, retreats, is damaged by an attack, or is otherwise affected by an attack. At any time during your turn, you may flip the card over. When you flip that card over, if it isn't a Basic Pokémon, discard it and all cards attached to it.",
+      "textIt": "Metti una carta dalla tua mano a faccia in giù nella tua panchina, se c’è spazio. Finché è coperta, trattala come un Pokémon Base. Girala se uno dei giocatori deve conoscerne l’identità per usare un attacco, un Potere Pokémon o una carta Allenatore. Girala anche se usa un attacco o un Potere Pokémon, si evolve, si ritira, subisce danni o altri effetti di un attacco. Puoi girarla in qualsiasi momento durante il tuo turno. Quando la giri, se non è un Pokémon Base, scartala insieme a tutte le carte a essa assegnate.",
+      "textFr": "Placez une carte de votre main face cachée sur votre Banc, s’il reste de la place. Tant qu’elle est face cachée, traitez-la comme un Pokémon de base. Retournez-la si un joueur doit connaître son identité pour utiliser une attaque, un Pouvoir Pokémon ou une carte Dresseur. Retournez-la également si elle utilise une attaque ou un Pouvoir Pokémon, évolue, bat en retraite ou subit des dégâts ou d’autres effets d’une attaque. Vous pouvez la retourner à tout moment pendant votre tour. Si ce n’est pas un Pokémon de base lorsque vous la retournez, défaussez-la avec toutes les cartes qui lui sont attachées."
+    },
+    {
+      "text": "Look at 1 of your Prize cards. Then, ask your opponent if you may switch that card with 1 of the cards in your hand. If your opponent accepts and if you have any other cards in your hand, switch those cards. If your opponent declines, return the Prize card face down and draw a card.",
+      "textIt": "Guarda una delle tue carte Premio. Chiedi al tuo avversario se puoi scambiarla con una carta che hai in mano. Se accetta e hai altre carte in mano, effettua lo scambio. Se rifiuta, rimetti la carta Premio a faccia in giù e pesca una carta.",
+      "textFr": "Regardez l’une de vos cartes Récompense. Demandez à votre adversaire si vous pouvez l’échanger contre une carte de votre main. S’il accepte et que vous avez d’autres cartes en main, effectuez l’échange. S’il refuse, replacez la carte Récompense face cachée et piochez une carte."
+    },
+    {
+      "text": "This card stays in play after being played. Discard this card if another Stadium card comes into play. Each Pokémon's Resistance is reduced by 20. (If a Pokémon's Resistance is -30, it becomes -10.)",
+      "textIt": "Questa carta rimane in gioco. Scartala se entra in gioco un’altra carta Stadio. Questa carta rimane in gioco. Scartala se entra in gioco un’altra carta Stadio. La resistenza di ogni Pokémon è ridotta di 20. Ad esempio, una resistenza di −30 diventa −10.",
+      "textFr": "Cette carte reste en jeu. Défaussez-la si une autre carte Stade entre en jeu. Cette carte reste en jeu. Défaussez-la si une autre carte Stade entre en jeu. La Résistance de chaque Pokémon est réduite de 20. Par exemple, une Résistance de −30 devient −10."
+    },
+    {
+      "text": "Put a card from your hand face down in front of you. Your opponent guesses whether it is an Energy card, a Trainer card, or a Pokémon (Basic or Evolution) card. Flip the card over. If your opponent guessed right, he or she draws 2 cards. If your opponent guessed wrong, you draw 2 cards. Either way, return the card to your hand.",
+      "textIt": "Metti una carta dalla tua mano a faccia in giù davanti a te. Il tuo avversario prova a indovinare se è una carta Energia, Allenatore o Pokémon, Base o Evoluzione. Gira la carta. Se ha indovinato, pesca due carte, altrimenti pescane due tu. In entrambi i casi riprendi la carta in mano.",
+      "textFr": "Posez une carte de votre main face cachée devant vous. Votre adversaire tente de deviner s’il s’agit d’une carte Énergie, Dresseur ou Pokémon, de base ou Évolution. Retournez la carte. Si votre adversaire a deviné juste, il pioche deux cartes. Sinon, piochez-en deux. Dans les deux cas, reprenez la carte en main."
+    },
+    {
+      "text": "Put a Basic or Evolution card from your hand face down in front of you and tell your opponent the name of an attack of that card. Your opponent guesses the name of that card. Flip the card over. If your opponent guessed right, he or she draws 3 cards. If your opponent guessed wrong, you draw 3 cards. Either way, return the card to your hand.",
+      "textIt": "Metti un Pokémon Base o una carta Evoluzione dalla tua mano a faccia in giù davanti a te e comunica il nome di un suo attacco. Il tuo avversario prova a indovinare il nome della carta. Girala. Se ha indovinato, pesca tre carte, altrimenti pescane tre tu. In entrambi i casi riprendi la carta in mano.",
+      "textFr": "Posez un Pokémon de base ou une carte Évolution de votre main face cachée devant vous et annoncez le nom d’une de ses attaques. Votre adversaire tente de deviner le nom de la carte. Retournez-la. Si votre adversaire a deviné juste, il pioche trois cartes. Sinon, piochez-en trois. Dans les deux cas, reprenez la carte en main."
+    },
+    {
+      "text": "This card stays in play after being played. Discard this card if another Stadium card comes into play. Ignore Weakness when a Water Pokémon does damage to a Pokémon with Blaine in its name.",
+      "textIt": "Questa carta rimane in gioco. Scartala se entra in gioco un’altra carta Stadio. Questa carta rimane in gioco. Scartala se entra in gioco un’altra carta Stadio. Ignora la debolezza quando un Pokémon di tipo Acqua infligge danni a un Pokémon con Blaine nel nome.",
+      "textFr": "Cette carte reste en jeu. Défaussez-la si une autre carte Stade entre en jeu. Cette carte reste en jeu. Défaussez-la si une autre carte Stade entre en jeu. Ignorez la Faiblesse lorsqu’un Pokémon Eau inflige des dégâts à un Pokémon dont le nom contient Auguste."
+    },
+    {
+      "text": "This card stays in play after being played. Discard this card if another Stadium card comes into play. Once during each player's turn (before attacking), that player may flip a coin. If heads, that player may shuffle 1 of his or her Pokémon in play with Koga in its name and any cards attached to it into his or her deck.",
+      "textIt": "Questa carta rimane in gioco. Scartala se entra in gioco un’altra carta Stadio. Questa carta rimane in gioco. Scartala se entra in gioco un’altra carta Stadio. Una volta durante il proprio turno, prima di attaccare, ciascun giocatore può lanciare una moneta. Se esce testa, può rimischiare nel proprio mazzo uno dei suoi Pokémon in gioco con Koga nel nome e tutte le carte a esso assegnate.",
+      "textFr": "Cette carte reste en jeu. Défaussez-la si une autre carte Stade entre en jeu. Cette carte reste en jeu. Défaussez-la si une autre carte Stade entre en jeu. Une fois pendant son tour, avant d’attaquer, chaque joueur peut lancer une pièce. Si c’est face, il peut mélanger avec son deck l’un de ses Pokémon en jeu dont le nom contient Koga et toutes les cartes qui lui sont attachées."
+    },
+    {
+      "text": "Attach Koga's Ninja Trick to your Active Pokémon with Koga in its name. If this Pokémon goes to your Bench, discard this card. When your opponent attacks, you may switch this Pokémon with 1 of your Benched Pokémon (before damage or other effects of attacks).",
+      "textIt": "Assegna questa carta al tuo Pokémon attivo con Koga nel nome. Se quel Pokémon va in panchina, scarta questa carta. Quando il tuo avversario attacca, prima di applicare i danni o gli altri effetti dell’attacco puoi scambiare questo Pokémon con uno dei tuoi Pokémon in panchina.",
+      "textFr": "Attachez cette carte à votre Pokémon Actif dont le nom contient Koga. Si ce Pokémon rejoint votre Banc, défaussez cette carte. Quand votre adversaire attaque, vous pouvez échanger ce Pokémon contre l’un de vos Pokémon de Banc avant d’appliquer les dégâts ou les autres effets de l’attaque."
+    },
+    {
+      "text": "Look at 7 cards from the top of your deck. You may choose a Basic Pokémon or Evolution card from those cards, show it to your opponent, then put it into your hand. Shuffle the rest into your deck.",
+      "textIt": "Guarda le prime sette carte del tuo mazzo. Puoi scegliere fra queste un Pokémon Base o una carta Evoluzione, mostrarla al tuo avversario e aggiungerla alle carte che hai in mano. Rimischia le altre carte nel mazzo.",
+      "textFr": "Regardez les sept premières cartes de votre deck. Vous pouvez choisir parmi elles un Pokémon de base ou une carte Évolution, montrer la carte à votre adversaire et l’ajouter à votre main. Mélangez les autres cartes avec votre deck."
+    },
+    {
+      "text": "Discard 2 Energy cards from your hand in order to put 1 Basic Pokémon from your discard pile onto your Bench. (You can't play Max Revive if your Bench is full.)",
+      "textIt": "Scarta due carte Energia dalla tua mano per mettere in panchina un Pokémon Base dalla tua pila degli scarti. Non puoi giocare questa carta se la tua panchina è piena.",
+      "textFr": "Défaussez deux cartes Énergie de votre main pour placer sur votre Banc un Pokémon de base de votre pile de défausse. Vous ne pouvez pas jouer cette carte si votre Banc est plein."
+    },
+    {
+      "text": "Discard 1 of the other cards in your hand in order to search your deck for up to 2 Water Energy cards. Show those cards to your opponent, then put them into your hand. Shuffle your deck afterward.",
+      "textIt": "Scarta un’altra carta dalla tua mano per cercare nel tuo mazzo fino a due carte Energia Acqua. Mostrale al tuo avversario e aggiungile alle carte che hai in mano. Poi rimischia il mazzo.",
+      "textFr": "Défaussez une autre carte de votre main pour chercher dans votre deck jusqu’à deux cartes Énergie Eau. Montrez-les à votre adversaire et ajoutez-les à votre main. Mélangez ensuite votre deck."
+    },
+    {
+      "text": "This card stays in play after being played. Discard this card if another Stadium card comes into play. Whenever a player puts a Basic Pokémon onto his or her Bench from his or her hand, he or she flips a coin. If tails, put damage counters on that Pokémon.",
+      "textIt": "Questa carta rimane in gioco. Scartala se entra in gioco un’altra carta Stadio. Questa carta rimane in gioco. Scartala se entra in gioco un’altra carta Stadio. Ogni volta che un giocatore mette in panchina un Pokémon Base dalla propria mano, lancia una moneta. Se esce croce, metti dei segnalini danno su quel Pokémon.",
+      "textFr": "Cette carte reste en jeu. Défaussez-la si une autre carte Stade entre en jeu. Cette carte reste en jeu. Défaussez-la si une autre carte Stade entre en jeu. Chaque fois qu’un joueur place un Pokémon de base de sa main sur son Banc, il lance une pièce. Si c’est pile, placez des marqueurs de dégâts sur ce Pokémon."
+    },
+    {
+      "text": "Flip a coin. If heads, search your deck for any card and put it into your hand. Shuffle your deck afterward. If tails, you can't play Trainer cards until the end of your next turn.",
+      "textIt": "Lancia una moneta. Se esce testa, cerca nel tuo mazzo una carta qualsiasi e aggiungila alle carte che hai in mano. Poi rimischia il mazzo. Se esce croce, non puoi giocare carte Allenatore fino alla fine del tuo prossimo turno.",
+      "textFr": "Lancez une pièce. Si c’est face, cherchez la carte de votre choix dans votre deck et ajoutez-la à votre main. Mélangez ensuite votre deck. Si c’est pile, vous ne pouvez pas jouer de cartes Dresseur jusqu’à la fin de votre prochain tour."
+    },
+    {
+      "text": "Flip a coin. If heads, choose a Trainer card in your opponent's discard pile that isn't put in play (like PlusPower or Mysterious Fossil). You may use that card as if it were in your hand, if you do everything required in order to play that card (like discarding cards). The card stays in your opponent's discard pile.",
+      "textIt": "Lancia una moneta. Se esce testa, scegli dalla pila degli scarti del tuo avversario una carta Allenatore che non venga messa in gioco, escludendo quindi carte come PlusPotenza o Fossile Misterioso. Puoi usarla come se fosse nella tua mano se soddisfi tutti i requisiti, come scartare carte. La carta resta nella pila degli scarti del tuo avversario.",
+      "textFr": "Lancez une pièce. Si c’est face, choisissez dans la pile de défausse de votre adversaire une carte Dresseur qui ne se met pas en jeu, ce qui exclut par exemple PlusPower et Fossile Mystérieux. Vous pouvez l’utiliser comme si elle était dans votre main à condition de remplir toutes les conditions requises, comme défausser des cartes. Elle reste dans la pile de défausse de votre adversaire."
+    },
+    {
+      "text": "This card stays in play after being played. Discard this card if another Stadium card comes into play. As often as each player like during his or her turn (before attacking), that player may return 1 basic Energy card attached to 1 of his or her Pokémon with Sabrina in its name to his or her hand.",
+      "textIt": "Questa carta rimane in gioco. Scartala se entra in gioco un’altra carta Stadio. Questa carta rimane in gioco. Scartala se entra in gioco un’altra carta Stadio. Durante il proprio turno, prima di attaccare, ciascun giocatore può riprendere in mano una carta Energia base assegnata a uno dei suoi Pokémon con Sabrina nel nome tutte le volte che vuole.",
+      "textFr": "Cette carte reste en jeu. Défaussez-la si une autre carte Stade entre en jeu. Cette carte reste en jeu. Défaussez-la si une autre carte Stade entre en jeu. Pendant son tour, avant d’attaquer, chaque joueur peut reprendre en main une carte Énergie de base attachée à l’un de ses Pokémon dont le nom contient Morgane, aussi souvent qu’il le souhaite."
+    },
+    {
+      "text": "This card stays in play after being played. Discard this card if another Stadium card comes into play. Whenever a Pokémon with Giovanni in its name evolves, its owner removes 2 damage counters from that Pokémon (or 1 if it only has 1).",
+      "textIt": "Questa carta rimane in gioco. Scartala se entra in gioco un’altra carta Stadio. Questa carta rimane in gioco. Scartala se entra in gioco un’altra carta Stadio. Ogni volta che un Pokémon con Giovanni nel nome si evolve, il suo proprietario rimuove da quel Pokémon due segnalini danno, o uno se ne ha uno solo.",
+      "textFr": "Cette carte reste en jeu. Défaussez-la si une autre carte Stade entre en jeu. Cette carte reste en jeu. Défaussez-la si une autre carte Stade entre en jeu. Chaque fois qu’un Pokémon dont le nom contient Giovanni évolue, son propriétaire lui retire deux marqueurs de dégâts, ou un seul s’il n’en a qu’un."
+    },
+    {
+      "text": "Show the top 3 cards of your deck to all players. Put any Fire Energy cards there into your hand and discard the rest.",
+      "textIt": "Mostra a tutti i giocatori le prime tre carte del tuo mazzo. Aggiungi alla tua mano tutte le carte Energia Fuoco fra queste e scarta le altre.",
+      "textFr": "Montrez les trois premières cartes de votre deck à tous les joueurs. Ajoutez à votre main toutes les cartes Énergie Feu qui s’y trouvent et défaussez les autres."
+    },
+    {
+      "text": "If your opponent has any Benched Pokémon, he or she chooses 1 of them and switches it with his or her Active Pokémon, then, if you have any Benched Pokémon, you switch 1 of them with your Active Pokémon.",
+      "textIt": "Se il tuo avversario ha Pokémon in panchina, ne sceglie uno e lo scambia con il suo Pokémon attivo. Poi, se hai Pokémon in panchina, scambiane uno con il tuo Pokémon attivo.",
+      "textFr": "Si votre adversaire a des Pokémon sur son Banc, il en choisit un et l’échange contre son Pokémon Actif. Ensuite, si vous avez des Pokémon sur votre Banc, échangez-en un contre votre Pokémon Actif."
+    }
+  ]
+}
