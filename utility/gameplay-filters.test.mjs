@@ -109,3 +109,23 @@ test('Gym Heroes e Gym Challenge hanno tutte le traduzioni degli Allenatori',asy
       assert.ok(records[index[id]][field]?.trim(),id+' '+field);
   }
 });
+
+test('Allenatori Pokémon con effetto inglese hanno anche italiano e francese e conservano le differenze tra ristampe',async()=>{
+  await import('../public/pokemon-trainers.js');
+  const {records,index}=globalThis.ATLAS_TRAINERS;
+  for(const [id,i] of Object.entries(index)){
+    const record=records[i];
+    if(!record.text)continue;
+    for(const field of ['textIt','textFr'])assert.ok(record[field]?.trim(),id+' '+field);
+  }
+  const italian=id=>records[index['pk-'+id]].textIt;
+  assert.match(italian('neo1-83'),/almeno due hanno lo stesso nome/);
+  assert.match(italian('cc_ex-hidden-legends-92'),/più di sette carte/);
+  assert.match(italian('cc_ex-power-keepers-83'),/almeno sette carte/);
+  assert.match(italian('cc_ex-sandstorm-90'),/anziché come carta Allenatore/);
+  assert.match(italian('cc_ex-legend-maker-78'),/oltre che come carta Allenatore/);
+  assert.match(italian('cc_legends-awakened-138'),/se viene messo KO conta come Pokémon messo KO/);
+  const fossils=records.filter(x=>x.name==='Mysterious Fossil');
+  assert.ok(fossils.some(x=>x.textIt?.includes('addormentato, confuso')));
+  assert.ok(fossils.some(x=>x.textIt?.includes('condizioni speciali') && x.textFr?.includes('États Spéciaux')));
+});

@@ -37,13 +37,24 @@ const setAliases=new Map([['scarletviolet151','151'],['megaevolutionbaseset','me
 for(const name of ['teammagmavsteamaqua','fireredleafgreen','crystalguardians','rubysapphire','unseenforces','powerkeepers','deltaspecies','dragonfrontiers','teamrocketreturns','emerald','deoxys','hiddenlegends','legendmaker','holonphantoms','sandstorm','dragon'])setAliases.set('ex'+name,name);
 const namedPrints=[...byName.values()].flat().filter(r=>/^(Professor's Research|Boss's Orders) \(.+\)$/i.test(r.name.en));
 const index={},records=[],unique=new Map();
+// Catalog titles sometimes omit the printed equipment designation.
+const aliases=new Map([
+  ['Thought Wave Machine',"Thought Wave Machine (Rocket's Secret Machine)"],
+  ['Rapid Strike Scroll of Skies','Rapid Strike Scroll of the Skies'],
+  ...['Target Whistle','Battle Compressor','Robo Substitute'].map(n=>[n,n+' Team Flare Gear']),
+  ...['Jamming Net','Head Ringer'].map(n=>[n,n+' Team Flare Hyper Gear'])
+]);
 for(const c of cards){
   if(c.game!=='pokemon'||c.category!=='Trainer')continue;
-  const rows=byName.get(norm(c.name))||[];
+  const title=aliases.get(c.name)||c.name;
+  const candidates=byName.get(norm(title))||[];
+  // The Prism Star symbol is significant even though norm removes punctuation.
+  const rows=candidates.filter(r=>r.name.en.includes('◇')===title.includes('◇'));
   const set=sets.get(c.productVersions?.[0]?.productId)||norm(c.setId);
   const number=numberKey(c.number);
   const subset={TG:"trainergallery",GG:"galariangallery",SV:"shinyvault",RC:"radiantcollection"}[number.match(/^[A-Z]+/)?.[0]];
-  const sourceSet=subset && rows.some(r=>r.set===set+subset && r.number===number) ? set+subset : setAliases.get(set) || set;
+  const sourceSet=c.id==='pk-cc_me-black-star-promos-028'?'mepblackstarpromos':
+    subset && rows.some(r=>r.set===set+subset && r.number===number) ? set+subset : setAliases.get(set) || set;
   let exact=rows.filter(r=>r.set===sourceSet&&r.number===number);
   // Alternate lettered prints reuse the base rules in the same expansion.
   if(!exact.length && /^\d+[AB]$/.test(number))exact=rows.filter(r=>r.set===sourceSet&&r.number===number.slice(0,-1));
@@ -70,10 +81,10 @@ for(const c of cards){
     }
   }
   // Editorial fallbacks never overwrite localized source text. Match the entire rule.
-  const label=editorial.names[c.name];
+  const label=Object.hasOwn(editorial.names,c.name)?editorial.names[c.name]:null;
   const rule=effects.get(result.text);
   for(const [language,suffix] of [['it','It'],['fr','Fr']]){
-    if(label?.[language] && rows.some(r=>r.name.en===c.name))result['name'+suffix]??=label[language];
+    if(label?.[language])result['name'+suffix]??=label[language];
     if(rule?.['text'+suffix])result['text'+suffix]??=rule['text'+suffix];
   }
   if(!result.nameIt&&!result.nameFr&&!result.text)continue;

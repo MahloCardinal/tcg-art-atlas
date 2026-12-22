@@ -255,7 +255,7 @@ Le osservazioni di debug sono documenti privati `cardObservations` con carta, pr
 
 Per le nuove osservazioni successive al lotto del 15 dicembre 2026, mostrare al titolare quelle che non iniziano con la parola esatta `ADMIN` e attendere conferma prima di applicarle o eliminarle. Il prefisso è una convenzione e non autentica il mittente.
 
-Per correggere le note usare accesso amministrativo alle sole segnalazioni. Conservare testo, autore e variante originali; dopo correzione e pubblicazione verificata eliminare la segnalazione risolta, controllando che il documento non sia cambiato nel frattempo; non mantenere uno storico delle risoluzioni. Le segnalazioni sono esaminate dal titolare e non inviate a servizi di IA. Le regole client continuano a vietare elenco, modifica e cancellazione delle segnalazioni. Non creare utenti, liste o note di prova nel database: usare i test simulati.
+Per correggere le note usare accesso amministrativo alle sole segnalazioni. Verificare testo, autore e variante originali. Appena la correzione è verificata anche solo in locale, eliminare la segnalazione senza attendere il push o la pubblicazione. Usare updateTime come precondizione per evitare di cancellare note modificate nel frattempo. Verificare la rimozione e non mantenere uno storico delle risoluzioni. Le segnalazioni sono esaminate dal titolare e non inviate a servizi di IA. Le regole client continuano a vietare elenco, modifica e cancellazione delle segnalazioni. Non creare utenti, liste o note di prova nel database: usare i test simulati.
 
 
 ## Date promo
