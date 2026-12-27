@@ -1,6 +1,7 @@
 """python utility/pokemon-italian.py temp/tcgdex.zip"""
 import re, json, zipfile, sys, collections
 from pathlib import Path
+from pokemon_sources import apply_sources
 z=zipfile.ZipFile(sys.argv[1])
 root=Path(__file__).resolve().parents[1]/'public'
 (root/'tcgdex-license.txt').write_bytes(z.read('cards-database-master/LICENSE'))
@@ -496,5 +497,6 @@ for f in root.glob('pokemon-game-*.js'):
                     if not translated and lang=='it' and src=='effect':translated=legacy_effect_it(move.get(dest))
                     if translated:move[key]=translated
                     if move.get(key):counts[key]+=1
+    apply_sources(records)
     f.write_text(prefix+']='+json.dumps(records,ensure_ascii=False,separators=(',',':'))+';\n',encoding='utf8')
 print(counts)

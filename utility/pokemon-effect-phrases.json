@@ -118,5 +118,161 @@
   "Draw cards until you have {n} cards in your hand.": [
     "Pesca fino ad avere {n} carte in mano.",
     "Piochez jusqu’à avoir {n} cartes en main."
+  ],
+  "Move an Energy card attached to the Defending Pokémon to another of your opponent's Pokémon.": [
+    "Sposta una carta Energia assegnata al Pokémon difensore su un altro Pokémon del tuo avversario.",
+    "Déplacez une carte Énergie attachée au Pokémon Défenseur sur un autre des Pokémon de votre adversaire."
+  ],
+  "This attack's damage isn't affected by Weakness, Resistance, Pokémon Powers, or any other effects on the Defending Pokémon.": [
+    "I danni di questo attacco non sono influenzati da debolezza, resistenza, Poteri Pokémon o altri effetti presenti sul Pokémon difensore.",
+    "Les dégâts de cette attaque ne sont pas affectés par la Faiblesse, la Résistance, les Pouvoirs Pokémon ou tout autre effet en action sur le Pokémon Défenseur."
+  ],
+  "Flip a coin. If heads, the Defending Pokémon is now Paralyzed and Poisoned.": [
+    "Lancia una moneta. Se esce testa, il Pokémon difensore viene paralizzato e avvelenato.",
+    "Lancez une pièce. Si c'est face, le Pokémon Défenseur est maintenant Paralysé et Empoisonné."
+  ],
+  "Put any 1 card from your discard pile into your hand.": [
+    "Prendi una carta a tua scelta dalla tua pila degli scarti e aggiungila alle carte che hai in mano.",
+    "Placez n'importe quelle carte de votre pile de défausse dans votre main."
+  ],
+  "The Defending Pokémon is now Asleep and Poisoned.": [
+    "Il Pokémon difensore viene addormentato e avvelenato.",
+    "Le Pokémon Défenseur est maintenant Endormi et Empoisonné."
+  ],
+  "Remove 2 damage counters from 1 of your Pokémon.": [
+    "Rimuovi due segnalini danno da uno dei tuoi Pokémon.",
+    "Retirez 2 marqueurs de dégâts de l’un de vos Pokémon."
+  ],
+  "Before doing damage, discard all Trainer cards attached to the Defending Pokémon.": [
+    "Prima di infliggere danni, scarta tutte le carte Allenatore assegnate al Pokémon difensore.",
+    "Avant d'infliger les dégâts, défaussez toutes les cartes Dresseur attachées au Pokémon Défenseur."
+  ],
+  "Flip a coin. If heads, the Defending Pokémon can't attack or retreat during your opponent's next turn.": [
+    "Lancia una moneta. Se esce testa, durante il prossimo turno del tuo avversario il Pokémon difensore non può attaccare né ritirarsi.",
+    "Lancez une pièce. Si c’est face, le Pokémon Défenseur ne peut ni attaquer ni battre en retraite pendant le prochain tour de votre adversaire."
+  ],
+  "Your opponent switches the Defending Pokémon with 1 of his or her Benched Pokémon, if any. (Do the damage before switching the Pokémon.)": [
+    "Il tuo avversario scambia il Pokémon difensore con uno dei suoi Pokémon in panchina, se ne ha. Infliggi i danni prima di scambiare i Pokémon.",
+    "Votre adversaire échange le Pokémon Défenseur avec l’un de ses Pokémon de Banc, s’il en a. Appliquez les dégâts avant l’échange."
+  ],
+  "Flip a coin. If tails, this attack does nothing. If heads, during your opponent's next turn, prevent all damage from and effects of attacks done to this Pokémon.": [
+    "Lancia una moneta. Se esce croce, questo attacco non ha effetto. Se esce testa, durante il prossimo turno del tuo avversario, previeni sia i danni che gli effetti degli attacchi inflitti a questo Pokémon.",
+    "Lancez une pièce. Si c’est pile, cette attaque ne fait rien. Si c’est face, pendant le prochain tour de votre adversaire, évitez tous les dégâts et effets d’attaques infligés à ce Pokémon."
+  ],
+  "Put this Pokémon and all attached cards into your hand.": [
+    "Riprendi in mano questo Pokémon e tutte le carte a esso assegnate.",
+    "Reprenez ce Pokémon et toutes les cartes qui lui sont attachées dans votre main."
+  ],
+  "Discard all energy from this Pokémon. This attack does 100 damage for each card you discarded in this way.": [
+    "Scarta tutte le Energie da questo Pokémon. Questo attacco infligge 100 danni per ogni carta scartata in questo modo.",
+    "Défaussez toutes les Énergies de ce Pokémon. Cette attaque inflige 100 dégâts pour chaque carte défaussée de cette façon."
+  ],
+  "If this Pokémon is in the Active Spot and is damaged by an attack from your opponent's Pokémon (even if this Pokémon is Knocked Out), the Attacking Pokémon is now Poisoned.": [
+    "Se questo Pokémon è in posizione attiva e viene danneggiato da un attacco di un Pokémon del tuo avversario, anche se viene messo KO, il Pokémon attaccante viene avvelenato.",
+    "Si ce Pokémon est sur le Poste Actif et subit les dégâts d’une attaque d’un Pokémon de votre adversaire (même si ce Pokémon est mis K.O.), le Pokémon Attaquant est maintenant Empoisonné."
+  ],
+  "Put 1 damage counter on 1 of your opponent's Pokémon.": [
+    "Metti un segnalino danno su uno dei Pokémon del tuo avversario.",
+    "Placez un marqueur de dégâts sur l’un des Pokémon de votre adversaire."
+  ],
+  "You may discard any amount of basic Fire Energy or any amount of basic Lightning Energy from this Pokémon. This attack does 80 more damage for each card you discarded in this way.": [
+    "Puoi scartare tutte le Energie base Fire o tutte le Energie base Lightning che vuoi da questo Pokémon. Questo attacco infligge 80 danni in più per ogni carta che hai scartato in questo modo.",
+    "Vous pouvez défausser autant d’Énergies de base Feu ou autant d’Énergies de base Électrique que vous le souhaitez de ce Pokémon. Cette attaque inflige 80 dégâts supplémentaires pour chaque carte défaussée de cette façon."
+  ],
+  "Each Defending Pokémon is now Asleep.": [
+    "Tutti i Pokémon difensori vengono addormentati.",
+    "Chaque Pokémon Défenseur est maintenant Endormi."
+  ],
+  "Flip a coin. If tails, this attack does nothing. If heads, the Defending Pokémon is now Paralyzed.": [
+    "Lancia una moneta. Se esce croce, questo attacco non ha effetto. Se esce testa, il Pokémon difensore viene paralizzato.",
+    "Lancez une pièce. Si c’est pile, cette attaque ne fait rien. Si c’est face, le Pokémon Défenseur est maintenant Paralysé."
+  ],
+  "Flip a coin. If heads, the Defending Pokémon is now Paralyzed and discard an Energy card attached to the Defending Pokémon.": [
+    "Lancia una moneta. Se esce testa, il Pokémon difensore viene paralizzato e devi scartare una carta Energia a esso assegnata.",
+    "Lancez une pièce. Si c’est face, le Pokémon Défenseur est maintenant Paralysé et vous défaussez une carte Énergie qui lui est attachée."
+  ],
+  "Search your deck for a Fire Energy card and attach it to this Pokémon. Shuffle your deck afterward.": [
+    "Cerca nel tuo mazzo una carta Energia Fuoco e assegnala a questo Pokémon. Poi rimischia le carte del tuo mazzo.",
+    "Cherchez dans votre deck une carte Énergie Feu et attachez-la à ce Pokémon. Mélangez ensuite votre deck."
+  ],
+  "Choose 1 card from your opponent's hand without looking. Look at that card you chose, then have your opponent shuffle that card into his or her deck.": [
+    "Scegli una carta dalla mano del tuo avversario senza guardare. Guarda la carta scelta, poi chiedi al tuo avversario di rimischiarla nel suo mazzo.",
+    "Choisissez une carte de la main de votre adversaire sans regarder. Regardez la carte choisie, puis demandez à votre adversaire de la mélanger dans son deck."
+  ],
+  "Does 10 damage plus 10 more damage for each damage counter on the Defending Pokémon.": [
+    "Questo attacco infligge 10 danni più altri 10 per ogni segnalino danno sul Pokémon difensore.",
+    "Cette attaque inflige 10 dégâts plus 10 dégâts supplémentaires pour chaque marqueur de dégâts sur le Pokémon Défenseur."
+  ],
+  "Does 10 damage to each of your own Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)": [
+    "Questo attacco infligge 10 danni a ciascuno dei tuoi Pokémon in panchina. Non applicare debolezza e resistenza ai Pokémon in panchina.",
+    "Cette attaque inflige 10 dégâts à chacun de vos Pokémon de Banc. N’appliquez ni la Faiblesse ni la Résistance aux Pokémon de Banc."
+  ],
+  "Flip 2 coins. This attack does 30 times the number of heads.": [
+    "Lancia 2 monete. Questo attacco infligge 30 danni ogni volta che esce testa.",
+    "Lancez 2 pièces. Cette attaque inflige 30 dégâts pour chaque côté face."
+  ],
+  "During your next turn, if an attack does damage to the Defending Pokémon (after applying Weakness and Resistance), that attack does 30 more damage.": [
+    "Durante il tuo prossimo turno, se un attacco infligge danni al Pokémon difensore dopo aver applicato debolezza e resistenza, infligge 30 danni in più.",
+    "Pendant votre prochain tour, si une attaque inflige des dégâts au Pokémon Défenseur après application de la Faiblesse et de la Résistance, elle inflige 30 dégâts supplémentaires."
+  ],
+  "During your opponent's next turn, prevent all damage done to this Pokémon by attacks if that damage is 40 or less.": [
+    "Durante il prossimo turno del tuo avversario, previeni tutti i danni inflitti a questo Pokémon da un attacco se sono pari o inferiori a 40.",
+    "Pendant le prochain tour de votre adversaire, évitez tous les dégâts infligés à ce Pokémon par une attaque si ces dégâts sont inférieurs ou égaux à 40."
+  ],
+  "Choose 1 of your opponent's Pokémon. This attack does 20 damage to that Pokémon. Don't apply Weakness and Resistance for this attack. (Any other effects that would happen after applying Weakness and Resistance still happen.)": [
+    "Scegli uno dei Pokémon del tuo avversario. Questo attacco gli infligge 20 danni. Non applicare debolezza e resistenza. Gli altri effetti che si verificherebbero dopo averle applicate si verificano comunque.",
+    "Choisissez l’un des Pokémon de votre adversaire. Cette attaque lui inflige 20 dégâts. N’appliquez ni la Faiblesse ni la Résistance. Les autres effets qui se produiraient après leur application ont quand même lieu."
+  ],
+  "Choose 1 of your opponent's Pokémon. This attack does 10 damage to that Pokémon. Don't apply Weakness and Resistance for this attack. (Any other effects that would happen after applying Weakness and Resistance still happen.)": [
+    "Scegli uno dei Pokémon del tuo avversario. Questo attacco gli infligge 10 danni. Non applicare debolezza e resistenza. Gli altri effetti che si verificherebbero dopo averle applicate si verificano comunque.",
+    "Choisissez l’un des Pokémon de votre adversaire. Cette attaque lui inflige 10 dégâts. N’appliquez ni la Faiblesse ni la Résistance. Les autres effets qui se produiraient après leur application ont quand même lieu."
+  ],
+  "Flip 2 coins. This attack does 20 times the number of heads.": [
+    "Lancia 2 monete. Questo attacco infligge 20 danni ogni volta che esce testa.",
+    "Lancez 2 pièces. Cette attaque inflige 20 dégâts pour chaque côté face."
+  ],
+  "Does 10 damage times the amount of Energy attached to the Defending Pokémon.": [
+    "Questo attacco infligge 10 danni per ogni Energia assegnata al Pokémon difensore.",
+    "Cette attaque inflige 10 dégâts pour chaque Énergie attachée au Pokémon Défenseur."
+  ],
+  "During your next turn, if an attack does damage to the Defending Pokémon (after applying Weakness and Resistance), that attack does 40 more damage.": [
+    "Durante il tuo prossimo turno, se un attacco infligge danni al Pokémon difensore dopo aver applicato debolezza e resistenza, infligge 40 danni in più.",
+    "Pendant votre prochain tour, si une attaque inflige des dégâts au Pokémon Défenseur après application de la Faiblesse et de la Résistance, elle inflige 40 dégâts supplémentaires."
+  ],
+  "Does 40 damage plus 10 more damage for each damage counter on the Defending Pokémon.": [
+    "Questo attacco infligge 40 danni più altri 10 per ogni segnalino danno sul Pokémon difensore.",
+    "Cette attaque inflige 40 dégâts plus 10 dégâts supplémentaires pour chaque marqueur de dégâts sur le Pokémon Défenseur."
+  ],
+  "Does 30 damage times the number of your Pokémon that have the Round attack.": [
+    "Questo attacco infligge 30 danni per ogni tuo Pokémon che ha l’attacco Coro.",
+    "Cette attaque inflige 30 dégâts pour chacun de vos Pokémon ayant l’attaque Chant Canon."
+  ],
+  "Does 50 damage plus 10 more damage for each damage counter on the Defending Pokémon.": [
+    "Questo attacco infligge 50 danni più altri 10 per ogni segnalino danno sul Pokémon difensore.",
+    "Cette attaque inflige 50 dégâts plus 10 dégâts supplémentaires pour chaque marqueur de dégâts sur le Pokémon Défenseur."
+  ],
+  "Choose 1 of your opponent's Pokémon. This attack does 30 damage to that Pokémon. Don't apply Weakness and Resistance for this attack. (Any other effects that would happen after applying Weakness and Resistance still happen.)": [
+    "Scegli uno dei Pokémon del tuo avversario. Questo attacco gli infligge 30 danni. Non applicare debolezza e resistenza. Gli altri effetti che si verificherebbero dopo averle applicate si verificano comunque.",
+    "Choisissez l’un des Pokémon de votre adversaire. Cette attaque lui inflige 30 dégâts. N’appliquez ni la Faiblesse ni la Résistance. Les autres effets qui se produiraient après leur application ont quand même lieu."
+  ],
+  "Does 60 damage plus 10 more damage for each damage counter on the Defending Pokémon.": [
+    "Questo attacco infligge 60 danni più altri 10 per ogni segnalino danno sul Pokémon difensore.",
+    "Cette attaque inflige 60 dégâts plus 10 dégâts supplémentaires pour chaque marqueur de dégâts sur le Pokémon Défenseur."
+  ],
+  "Does 70 damage plus 10 more damage for each damage counter on the Defending Pokémon.": [
+    "Questo attacco infligge 70 danni più altri 10 per ogni segnalino danno sul Pokémon difensore.",
+    "Cette attaque inflige 70 dégâts plus 10 dégâts supplémentaires pour chaque marqueur de dégâts sur le Pokémon Défenseur."
+  ],
+  "Does 20 damage times the amount of Energy attached to the Defending Pokémon.": [
+    "Questo attacco infligge 20 danni per ogni Energia assegnata al Pokémon difensore.",
+    "Cette attaque inflige 20 dégâts pour chaque Énergie attachée au Pokémon Défenseur."
+  ],
+  "During your next turn, if an attack does damage to the Defending Pokémon (after applying Weakness and Resistance), that attack does 20 more damage.": [
+    "Durante il tuo prossimo turno, se un attacco infligge danni al Pokémon difensore dopo aver applicato debolezza e resistenza, infligge 20 danni in più.",
+    "Pendant votre prochain tour, si une attaque inflige des dégâts au Pokémon Défenseur après application de la Faiblesse et de la Résistance, elle inflige 20 dégâts supplémentaires."
+  ],
+  "Once during your turn (before your attack), you may search your deck for another Deoxys ex and switch it with Deoxys ex. (Any cards attached to Deoxys ex, damage counters, Special Conditions, and effects on it are now on the new Pokémon.) If you do, put Deoxys ex on top of your deck. Shuffle your deck afterward. You can't use more than 1 Form Change Poké-Power each turn.": [
+    "Una sola volta durante il tuo turno, prima di attaccare, puoi cercare nel tuo mazzo un altro Deoxys ex e scambiarlo con Deoxys ex. Tutte le carte assegnate a Deoxys ex, i segnalini danno, le condizioni speciali e gli effetti presenti su di esso passano al nuovo Pokémon. Se lo fai, metti Deoxys ex in cima al tuo mazzo. Poi rimischia le carte del tuo mazzo. Non puoi usare più di un Poké-Power Cambio di forma per turno.",
+    "Une seule fois pendant votre tour, avant votre attaque, vous pouvez chercher dans votre deck un autre Deoxys ex et l’échanger contre Deoxys ex. Toutes les cartes attachées à Deoxys ex, les marqueurs de dégâts, les États Spéciaux et les effets qui l’affectent sont transférés au nouveau Pokémon. Dans ce cas, placez Deoxys ex sur le dessus de votre deck. Mélangez ensuite votre deck. Vous ne pouvez utiliser qu’un seul Poké-Power Changement de forme par tour."
   ]
 }

@@ -1,4 +1,14 @@
 import {parseUsd,serializeUsd} from './tcgplayer.mjs';
+import {readFile} from 'node:fs/promises';
+test('PRB conserva il prodotto inglese sulle ristampe verificate',async()=>{
+ const bindings=JSON.parse(await readFile(new URL('./optcg/tcg-bindings.json',import.meta.url),'utf8'));
+ for(const [id,product] of [
+  ['op-optcg-op04-089-bartolomeo-p4',586602],
+  ['op-OP06-003_p3',593483],
+  ['op-complete-ja-OP06-003_p2',593483],
+  ['op-optcg-op06-047-charlotte-pudding-alt',654142]
+ ])assert.equal(bindings[id][0],product,id);
+});
 const usd={date:'2026-12-15',quotes:{demo:[123,4]}};
 import{test}from'node:test';import assert from'node:assert/strict';import{gunzipSync}from'node:zlib';import{pricePlan,PRICE_FILES}from'./price-publisher.mjs';import{REPOSITORY_ID,makePlan}from'./hosting.mjs';
 import {verifyPublishedPrices} from './price-publisher.mjs';

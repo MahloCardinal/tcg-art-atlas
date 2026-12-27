@@ -1,12 +1,12 @@
 (()=>{
-  // In una PWA Android _blank può aprire una Custom Tab. Mantieni href HTTPS
+  // Cardmarket usa la scheda integrata del browser. Solo TCGplayer richiede Chrome
   // per copia, menu contestuale e fallback se Chrome non è disponibile.
   document.addEventListener('click',event=>{
     if(event.defaultPrevented || event.button!==0 || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey)return;
     const link=event.target.closest?.('#card-dialog a.price-reference[href]');
     if(!link || !/Android/i.test(navigator.userAgent) || !matchMedia('(display-mode: standalone)').matches)return;
     const url=new URL(link.href);
-    if(!['https://www.cardmarket.com','https://www.tcgplayer.com'].includes(url.origin) || url.username || url.password)return;
+    if(url.origin!=='https://www.tcgplayer.com' || url.username || url.password)return;
     const target=url.host+url.pathname+url.search;
     event.preventDefault();
     location.assign('intent://'+target+'#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url='+encodeURIComponent(url.href)+';end');
@@ -220,8 +220,6 @@
     const op=c.game==='onepiece';
     await Promise.allSettled(op?[load('onepiece-game'),load('onepiece-usd')]:[load('pokemon-game'),load('pokemon-usd'),load('onepiece-usd')]);
     if(!slot.isConnected||request!==slot.request)return;
-    const plot=slot.parentElement.querySelector('.history-plot');
-    const data=op?globalThis.ATLAS_USD:{...globalThis.PK_USD,fx:globalThis.ATLAS_USD?.fx};
     slot.updateRules=async()=>{
       const key=JSON.stringify([lang(),op?c.id:globalThis.PK_INDEX?.[c.id]||c.id]);
       if(slot.ruleKey===key)return;
@@ -234,10 +232,20 @@
       slot.ruleKey=key;
     };
     slot.updateRules();
+    renderUsd(slot.parentElement,c,language);
+  };
+  globalThis.atlasVariantPrice=async(row,c,language)=>{
+    await Promise.allSettled(c.game==='onepiece'?[load('onepiece-usd')]:[load('pokemon-usd'),load('onepiece-usd')]);
+    if(row.isConnected)renderUsd(row,c,language);
+  };
+  function renderUsd(container,c,language){
+    const op=c.game==='onepiece';
+    const plot=container.querySelector('.history-plot');
+    const data=op?globalThis.ATLAS_USD:{...globalThis.PK_USD,fx:globalThis.ATLAS_USD?.fx};
     const price=language==='en'&&data?.quotes?.[c.id];
     if(plot){Object.assign(plot,{usdReady:true,usd:data,product:price,dual:language==='en'});trendChart(plot)}
     {
-      const panel=slot.parentElement.querySelector('.usd-value');
+      const panel=container.querySelector('.usd-value');
       if(panel){
         const value=el(price?'a':'span',price?.[1]>0?'$ '+price[1].toFixed(2):'—','price-reference');
         if(price){

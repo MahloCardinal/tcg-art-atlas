@@ -11,7 +11,7 @@ if(!products?.some(p=>p.name.includes('OP18-'))||!Number.isFinite(Date.parse(cre
 const normalize=s=>s.toUpperCase().replace(/[^A-Z0-9]/g,'');
 const index=products.map(p=>({...p,key:normalize(p.name)}));
 const checkedAt=createdAt.slice(0,10);
-for(const [id,edition] of Object.entries({ST37:null,ST38:null,EB06:null,PCC_BS7:5267,PCC_BS2:6625})){
+for(const [id,edition] of Object.entries({ST37:7006,ST38:7005,EB06:null,PCC_BS7:5267,PCC_BS2:6625})){
   const market=markets[id];
   const scope=edition?index.filter(p=>p.idExpansion===edition):index;
   if(!scope.length)throw Error('Edizione assente '+edition);
@@ -25,7 +25,9 @@ for(const [id,edition] of Object.entries({ST37:null,ST38:null,EB06:null,PCC_BS7:
       const matches=scope.filter(p=>p.key.includes(normalize(code)));
       if(matches.length){
         console.log(id,code,language,matches.map(p=>p.idProduct));
-        if(row.reason?.startsWith('Nessun prodotto con il codice'))row.reason='Verificare la stampa nel nuovo listino.';
+        if(row.reason?.startsWith('Nessun prodotto con il codice')||row.reason?.startsWith('Verificare la stampa nel nuovo listino')){
+          row.reason='Verificare la stampa nel nuovo listino del '+checkedAt+' (ID '+matches.map(p=>p.idProduct).join(', ')+'). Confermare lingua e finitura.';
+        }
       }else{
         cardIds.push(row.cardId);
         row.reason=reason;

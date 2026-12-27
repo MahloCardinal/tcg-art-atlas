@@ -1,6 +1,7 @@
 """python utility/pokemon-effects.py temp/pkdata.zip (PokemonTCG/pokemon-tcg-data master archive)."""
 import collections, json, re, sys, unicodedata, zipfile
 from pathlib import Path
+from pokemon_sources import apply_sources
 root=Path(__file__).resolve().parents[1]/'public'
 def norm(s):
     return re.sub('[^a-z0-9]','',unicodedata.normalize('NFKD',str(s).lower().replace('♀','female').replace('♂','male')))
@@ -8,6 +9,47 @@ def read(path):
     return json.loads(z.read('pokemon-tcg-data-master/'+path+'.json'))
 def payload(path):
     return json.loads((root/path).read_text(encoding='utf-8-sig').strip().split(']=',1)[1][:-1])
+def moves(row,kind):
+    value=row.get(kind,[])
+    return [value] if isinstance(value,dict) else value
+
+def preserve_translations(records, previous):
+    # Keep translations out of gameplay signatures. Reuse only unchanged source text.
+    for key, record in records.items():
+        old=previous.get(key,{})
+        if record.get('rules') and record['rules']==old.get('rules'):
+            for field in ('rulesIt','rulesFr'):
+                if old.get(field) and not record.get(field):
+                    record[field]=old[field]
+        for kind in ('attacks','abilities','ancientTrait'):
+            for move in moves(record,kind):
+                matches=[m for m in moves(old,kind) if (m.get('name'),m.get('text',''))==(move.get('name'),move.get('text',''))]
+                if len(matches)!=1:continue
+                for field in ('nameIt','textIt','nameFr','textFr'):
+                    if not move.get(field) and matches[0].get(field):
+                        move[field]=matches[0][field]
+
+def complete_reprints(parts):
+    # Two passes prevent newly filled values from becoming evidence.
+    def fields():
+        for records in parts.values():
+            for record in records.values():
+                for lang in ('It','Fr'):
+                    if record.get('rules'):
+                        yield record,'rules'+lang,tuple(record['rules'])
+                    for kind in ('attacks','abilities','ancientTrait'):
+                        for move in moves(record,kind):
+                            for field in ('name','text'):
+                                if move.get(field):yield move,field+lang,move[field]
+    translations=collections.defaultdict(set)
+    for row,key,source in fields():
+        value=row.get(key)
+        if value and (not isinstance(value,list) or all(value)):
+            translations[key,source].add(tuple(value) if isinstance(value,list) else value)
+    for row,key,source in fields():
+        options=translations.get((key,source))
+        if not row.get(key) and options and len(options)==1:
+            row[key]=next(iter(options))
 z=zipfile.ZipFile(sys.argv[1])
 sets=read('sets/en')
 catalog=json.loads((root/'catalog.js').read_text(encoding='utf-8-sig').strip().split('=',1)[1][:-1])
@@ -81,10 +123,20 @@ out=[sorted(g) for g in groups.values() if len(g)>1]
 print('Matched records',hits,'cross-art groups',len(out),'artworks',sum(map(len,out)))
 
 # Additional verified printings. A direct upstream match takes precedence.
+def fix_drilbur(records):
+    # McDonald's 2012 #8 shows two separate attacks in the scan.
+    card=records.get('pk-cc_mcdonald-s-collection-2012-8',{})
+    if [m['name'] for m in card.get('attacks',[])]==['Hone ClawsScratch']:
+        card['attacks']=[
+            dict(card['attacks'][0],name='Hone Claws',cost=['Colorless'],convertedEnergyCost=1,damage=''),
+            dict(name='Scratch',cost=['Fighting'],convertedEnergyCost=1,damage='10',text='')
+        ]
+fix_drilbur(rules)
 supplement=json.loads(Path(__file__).with_name('pokemon-supplement.json').read_text(encoding='utf8'))
 for c in all_cards:
-    if c['id'] in supplement and c.get('category')=='Pokemon':
-        rules.setdefault(c['id'],supplement[c['id']]['rule'])
+    entry=supplement.get(c['id'])
+    if entry and 'rule' in entry and c.get('category')=='Pokemon':
+        rules.setdefault(c['id'],entry['rule'])
 
 # Resolve paired scans without inferring gameplay from the name alone.
 parts=collections.defaultdict(dict)
@@ -99,6 +151,11 @@ sources=collections.defaultdict(dict)
 for c in all_cards:
     linked={by_image[v['image']] for v in c.get('imageVersions',[]) if v['image'] in by_image}
     ref=c['id'] if c['id'] in rules else next(iter(linked)) if len(linked)==1 else None
+    # Verified reprints can share a rules record without merging artwork or prices.
+    if not ref and c.get('category')=='Pokemon':
+        ref=supplement.get(c['id'],{}).get('ruleRef')
+        if ref and ref not in rules:
+            raise ValueError(f"Missing rule source {ref} for {c['id']}")
     if not ref:continue
     known[c['id']]=ref
     sources[group(c)].setdefault(json.dumps(rules[ref],sort_keys=True),ref)
@@ -135,5 +192,10 @@ def write(name,variable,data):
     (root/(name+'.js')).write_text(variable+'='+json.dumps(data,ensure_ascii=False,separators=(',',':'))+';\n',encoding='utf8')
 write('pokemon-game','globalThis.PK_INDEX',index)
 for part,data in parts.items():
+    path=root/f'pokemon-game-{part}.js'
+    if path.exists():preserve_translations(data,payload(path))
+complete_reprints(parts)
+for part,data in parts.items():
+    apply_sources(data)
     write('pokemon-game-'+str(part),'(globalThis.PK_RULES ||= {})['+str(part)+']',data)
 print('Pokemon rules',len(rules),'linked records',len(index))

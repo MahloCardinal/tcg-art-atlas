@@ -38,7 +38,14 @@ const groups={BASE_SET:604,BASE_SET_2:605,JUNGLE:635,FOSSIL:630,TEAM_ROCKET:1373
  'cc_black-bolt':24325,
  'cc_white-flare':24326,
  'cc_sv-black-star-promos':22872,
- 'cc_scarlet-violet-energies':24382};
+ 'cc_scarlet-violet-energies':24382,
+ 'cc_mega-evolution-base-set':24380,'cc_phantasmal-flames':24448,
+ 'cc_ascended-heroes':24541,'cc_perfect-order':24587,'cc_chaos-rising':24655,
+ 'cc_pitch-black':24688,'cc_delta-reign':24831,'cc_me-black-star-promos':24451,
+ 'cc_xy-black-star-promos':1451,
+ 'cc_pop-series-1':1422,'cc_pop-series-2':1447,'cc_pop-series-3':1442,
+ 'cc_pop-series-4':1452,'cc_pop-series-5':1439,'cc_pop-series-6':1432,
+ 'cc_pop-series-7':1414,'cc_pop-series-8':1450,'cc_pop-series-9':1446};
 const subgroups=[
  ['cc_hidden-fates',2594,'SV'],['cc_shining-fates',2781,'SV'],
  ['cc_brilliant-stars',3020,'TG'],['cc_astral-radiance',3068,'TG'],
@@ -104,8 +111,8 @@ for(const [set,id,prefix] of feeds){
  for(const c of catalog.cards){
   if(bindings[c.id]||c.game!=='pokemon'||c.imageLanguage!=='en')continue;
   const alternate=id===1938||id===1539;
-  const promo=id===1861||id===2545||id===22872;
-  const cover=String(c.number).match(/^(SM|SWSH)?0*1$/)&&norm(c.variantLabel||'')===norm((c.productVersions?.[0]?.productId||'').replace(/^cc_/,''));
+  const promo=[1451,1861,2545,22872,24451].includes(id);
+  const cover=String(c.number).match(/^(SM|SWSH|XY)?0*1$/)&&norm(c.variantLabel||'')===norm((c.productVersions?.[0]?.productId||'').replace(/^cc_/,''));
   const uniqueNumber=promo||cover;
   const source=c.productVersions?.[0]?.productId||c.setId;
   if(alternate){
@@ -116,7 +123,7 @@ for(const [set,id,prefix] of feeds){
     if((String(c.number).match(/^(SV|GG|TG)\d/i)?.[1]||'')!==(prefix||''))continue;
   }
   const sm=id>=1863&&id<=2534;
-  const modern=alternate||id>=1861;
+  const modern=alternate||promo||id>=1861;
   const energy=modern&&(!c.number||/unnumbered$/i.test(c.number))&&/ Energy\b/.test(c.name);
   const hgss=[1402,1399,1403,1381,1415].includes(id);
   const shiny=/^SH(?:[1-9]|1[0-2])$/i.test(c.number);
@@ -138,7 +145,7 @@ for(const [set,id,prefix] of feeds){
      const base=p.name.replace(/ \[Professor \w+\]/,'').replace(/ \((?:Prerelease|Cosmos? Holo|World Championships? 20\d\d|Illustration Contest 2024)\)$/,'');
      return norm(base.replace(/(?: - ?| )\d+(?:\/\d+)?$/,''))===norm(c.name);
    }
-   if(promo)return norm(p.name.replace(/ - (?:SM|SWSH)\d+[a-z]?(?: \((?:Prerelease|Let's Play, Eevee!|Cosmos Holo|Holiday Calendar)\))?$/i,''))===norm(c.name);
+   if(promo)return norm(p.name.replace(/ - (?:SM|SWSH|XY)\d+[a-z]?(?: \((?:Prerelease|Let's Play, Eevee!|Cosmos Holo|Holiday Calendar)\))?$/i,''))===norm(c.name);
    // Sun & Moon full arts and secrets have their own collector numbers.
    // Preserve alternate letter suffixes and require an unambiguous product.
    const name=modern?p.name
@@ -156,6 +163,7 @@ for(const [set,id,prefix] of feeds){
   const standardHolo=id>=22872&&rows.some(r=>r.subTypeName==='Holofoil')&&rows.every(r=>['Holofoil','Reverse Holofoil'].includes(r.subTypeName));
   const price=pref||(standardHolo?rows.find(r=>r.subTypeName==='Holofoil'):null)||(pid===211520?{subTypeName:'Reverse Holofoil'}:null)||(modern&&rows.length===1&&rows[0].subTypeName==='Holofoil'&&(uniqueNumber||c.finishes?.includes('holo'))?rows[0]:null);
   if(!price)continue;
+  if((id===24451||id===24541||id===1451)&&price.subTypeName==='Holofoil'&&!c.finishes?.includes('holo'))continue;
   bindings[c.id]=[pid,id,price.subTypeName];
   quotes[c.id]=[pid,price.marketPrice||null,price.subTypeName];
  }

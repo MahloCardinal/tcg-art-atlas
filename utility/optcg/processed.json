@@ -3066,26 +3066,32 @@
   {
     "id": "op-optcg-op12-031-tashigi-17",
     "source": "4f81440da2ac0b283b85d332a8f8c21d93dd3494247ffbb82a528f25b2eb3b41",
-    "result": "5876a5048a4cb4e9b96cf33524d0f8283549af356ac1c35694aee2a568616544",
-    "reference": null,
+    "result": "c3b57409f7374005b3b208b25565552ad0588b2bbd409ebb59698bcd4b70fc71",
+    "reference": "https://tcgplayer-cdn.tcgplayer.com/product/656646_in_1000x1000.jpg",
     "mae": null,
-    "sample": 1.573
+    "sample": null,
+    "previousResult": "5876a5048a4cb4e9b96cf33524d0f8283549af356ac1c35694aee2a568616544",
+    "method": "full"
   },
   {
     "id": "op-optcg-op12-031-tashigi-29",
     "source": "7395a457fecb032435c835f6003f273543b0e9d0877f1fb63dcdcfc1ac6888a6",
-    "result": "d200f4e9d880177f01aca95fe233f5e4182085546c6bb7be53cb49f6f30b87b9",
-    "reference": null,
+    "result": "c3b57409f7374005b3b208b25565552ad0588b2bbd409ebb59698bcd4b70fc71",
+    "reference": "https://tcgplayer-cdn.tcgplayer.com/product/656646_in_1000x1000.jpg",
     "mae": null,
-    "sample": 1.576
+    "sample": null,
+    "previousResult": "d200f4e9d880177f01aca95fe233f5e4182085546c6bb7be53cb49f6f30b87b9",
+    "method": "full"
   },
   {
     "id": "op-optcg-op12-031-tashigi-41",
     "source": "f065629edb6f3e4ee8a100a6d33e5b4504f80a9616d49c131c440590ec67c67e",
-    "result": "f99d10a6b53bed916cf6bc4f228b00225b671a9bd77eee921cf52add8850b271",
-    "reference": null,
+    "result": "c3b57409f7374005b3b208b25565552ad0588b2bbd409ebb59698bcd4b70fc71",
+    "reference": "https://tcgplayer-cdn.tcgplayer.com/product/656646_in_1000x1000.jpg",
     "mae": null,
-    "sample": 1.578
+    "sample": null,
+    "previousResult": "f99d10a6b53bed916cf6bc4f228b00225b671a9bd77eee921cf52add8850b271",
+    "method": "full"
   },
   {
     "id": "op-optcg-op12-031-tashigi-8",
@@ -3434,10 +3440,12 @@
   {
     "id": "op-optcg-op14-083-ms-wednesday-op",
     "source": "6e6aa803f53b1db67bbcee87d6569030412dc0571e1194bec1736ca1d91bb91e",
-    "result": "83734aa8c60fe357092882d037cfa6acbe405ea4ca1add40e16e294a2a50daf8",
-    "reference": null,
+    "result": "4c985d02f6ff0ebdca7bd5c2f925e9afef55b24b9506261f61675d31edaabf55",
+    "reference": "https://tcgplayer-cdn.tcgplayer.com/product/738747_in_1000x1000.jpg",
     "mae": null,
-    "sample": 1.586
+    "sample": null,
+    "previousResult": "83734aa8c60fe357092882d037cfa6acbe405ea4ca1add40e16e294a2a50daf8",
+    "method": "full"
   },
   {
     "id": "op-optcg-op14-083-ms-wednesday-win",
@@ -4316,10 +4324,12 @@
   {
     "id": "op-optcg-op17-027-benn-beckman-op",
     "source": "5534e0559f8bed018d5949c92d138f183038789c4f98a78cd71e06b96f050338",
-    "result": "a84b16afcb0ed7af331e19994a0fc71b48c48fa12d8af26328698cb17e08bfb8",
-    "reference": null,
+    "result": "999a56d092a31a2640952a61fd04e3e50e44467320adcd62e6635eb6e1aa3a10",
+    "reference": "https://tcgplayer-cdn.tcgplayer.com/product/739649_in_1000x1000.jpg",
     "mae": null,
-    "sample": 2.256
+    "sample": null,
+    "previousResult": "a84b16afcb0ed7af331e19994a0fc71b48c48fa12d8af26328698cb17e08bfb8",
+    "method": "full"
   },
   {
     "id": "op-optcg-op17-027-benn-beckman-tc",
@@ -5078,10 +5088,12 @@
   {
     "id": "op-optcg-p-043-monkey-d-luffy-2nd-anniv-tournament",
     "source": "7e8c66283eb06236c38805f1b6ade32e13c45b85ad09dde0d4ccc7825cae5466",
-    "result": "bd4166389a7405c628d42c2cd0e6a5c9e45d15986c4f4b71bc3f5ebeaa1fb20c",
-    "reference": null,
+    "result": "1987b1a6fd1d9c77db913237c87d7a9aad9b72bd078dd0fc2badf7d6b46c0023",
+    "reference": "https://tcgplayer-cdn.tcgplayer.com/product/603076_in_1000x1000.jpg",
     "mae": null,
-    "sample": 0.037
+    "sample": null,
+    "previousResult": "bd4166389a7405c628d42c2cd0e6a5c9e45d15986c4f4b71bc3f5ebeaa1fb20c",
+    "method": "full"
   },
   {
     "id": "op-optcg-p-043-monkey-d-luffy-foil",
@@ -6034,10 +6046,12 @@
   {
     "id": "op-optcg-st37-002-usopp-alt",
     "source": "3a3880721099c5e0116108b7da778d9f6cbacac7ceac389457249f4434a2fc43",
-    "result": "d8ee59d13116d85096fc4892d7b616668c4e4a04e0786b639d505a4632f8defa",
-    "reference": null,
+    "result": "61940bd9698be76b7af20a71c74246c68de8b0be53eda4f77d50b299e5c2c2f0",
+    "reference": "https://tcgplayer-cdn.tcgplayer.com/product/739357_in_1000x1000.jpg",
     "mae": null,
-    "sample": 2.376
+    "sample": null,
+    "previousResult": "d8ee59d13116d85096fc4892d7b616668c4e4a04e0786b639d505a4632f8defa",
+    "method": "full"
   },
   {
     "id": "op-optcg-st37-003-sanji",
@@ -6052,10 +6066,12 @@
   {
     "id": "op-optcg-st37-003-sanji-alt",
     "source": "67c7120fd3014ed36c6247c83b4fa028020a681da92f064780517a9475c4aea4",
-    "result": "7a7c48b07ae340acd3cde8acac72e7a0676556d0a3aa2a584df54dbf285db13d",
-    "reference": null,
+    "result": "230612830d7b68933fe52320323b9dd40ffca41248c4ddbd8209b015366a6b4d",
+    "reference": "https://tcgplayer-cdn.tcgplayer.com/product/739358_in_1000x1000.jpg",
     "mae": null,
-    "sample": 1.924
+    "sample": null,
+    "previousResult": "7a7c48b07ae340acd3cde8acac72e7a0676556d0a3aa2a584df54dbf285db13d",
+    "method": "full"
   },
   {
     "id": "op-optcg-st37-004-tony-tony-chopper",
@@ -6070,10 +6086,12 @@
   {
     "id": "op-optcg-st37-004-tony-tony-chopper-alt",
     "source": "932b88c338d84fc60ae49b38845f94714d6fc506917786f8e75b5995d7907ee5",
-    "result": "490a3afbfaaa8b58d877fcc44e861a1c91028730473539532cd4a83dbcf5c09f",
-    "reference": null,
+    "result": "a24e643013eba1968105452436071ce08dad2f9607ff9d969bc866eb54442aef",
+    "reference": "https://tcgplayer-cdn.tcgplayer.com/product/739359_in_1000x1000.jpg",
     "mae": null,
-    "sample": 1.8
+    "sample": null,
+    "previousResult": "490a3afbfaaa8b58d877fcc44e861a1c91028730473539532cd4a83dbcf5c09f",
+    "method": "full"
   },
   {
     "id": "op-optcg-st37-005-nami",
@@ -6088,10 +6106,12 @@
   {
     "id": "op-optcg-st37-005-nami-alt",
     "source": "5ee606211181ff537fed23665301a2a59c34696a5af44e2af2274802249bf495",
-    "result": "691a297239c5a07f9d5df02d6bb18d0f8c7e66a298b779afb3d7a1ad2753166e",
-    "reference": null,
+    "result": "36d377e4ee6aac5e0e0e93bfa26d9d7ec10cee7846ad3f208a991f2c802a800a",
+    "reference": "https://tcgplayer-cdn.tcgplayer.com/product/739360_in_1000x1000.jpg",
     "mae": null,
-    "sample": 1.32
+    "sample": null,
+    "previousResult": "691a297239c5a07f9d5df02d6bb18d0f8c7e66a298b779afb3d7a1ad2753166e",
+    "method": "full"
   },
   {
     "id": "op-optcg-st37-006-portgas-d-ace",
@@ -6106,10 +6126,12 @@
   {
     "id": "op-optcg-st37-006-portgas-d-ace-alt",
     "source": "464deac44082ceb1ebd390008fbdb01e8c301f0e8a9df37497a9c8cb8eefe5c1",
-    "result": "646c1ef43542ea398fe4e9528e91d2992fc921a80739ff701534dd60eb3e27a0",
-    "reference": null,
+    "result": "ce78f07e104203edddd788bd273b59355611aea835bed2e9e10bad2083f7b4ca",
+    "reference": "https://tcgplayer-cdn.tcgplayer.com/product/739361_in_1000x1000.jpg",
     "mae": null,
-    "sample": 1.933
+    "sample": null,
+    "previousResult": "646c1ef43542ea398fe4e9528e91d2992fc921a80739ff701534dd60eb3e27a0",
+    "method": "full"
   },
   {
     "id": "op-optcg-st37-007-monkey-d-luffy",
@@ -6124,10 +6146,12 @@
   {
     "id": "op-optcg-st37-007-monkey-d-luffy-alt",
     "source": "c31f9c0914ed473adb482b71b7b42e938dbd5df34fd3bd28cec08a03a8976a15",
-    "result": "7de544b45970da45a38a685bb80055ce0b79d509dd625ca9471353fbda4e136c",
-    "reference": null,
+    "result": "b94c82b78a83467672c1c831cfe739c02785a43e14d37133ac92e6293ffb75cb",
+    "reference": "https://tcgplayer-cdn.tcgplayer.com/product/739362_in_1000x1000.jpg",
     "mae": null,
-    "sample": 2.058
+    "sample": null,
+    "previousResult": "7de544b45970da45a38a685bb80055ce0b79d509dd625ca9471353fbda4e136c",
+    "method": "full"
   },
   {
     "id": "op-optcg-st37-008-roronoa-zoro",
@@ -6142,10 +6166,12 @@
   {
     "id": "op-optcg-st37-008-roronoa-zoro-alt",
     "source": "899449b3b54043ffcf6c89d948ec9760ab479638bec605c7f70a3e1f60e9e493",
-    "result": "a2abb8fcc70edf83d26257c99fe0be2cbd6465582d7c1985a0be6916aebbb4a4",
-    "reference": null,
+    "result": "ae330eed07c3286038ba918645c709a9b7d19dbbd46c5afe5d54742eb63607e5",
+    "reference": "https://tcgplayer-cdn.tcgplayer.com/product/739363_in_1000x1000.jpg",
     "mae": null,
-    "sample": 2.372
+    "sample": null,
+    "previousResult": "a2abb8fcc70edf83d26257c99fe0be2cbd6465582d7c1985a0be6916aebbb4a4",
+    "method": "full"
   },
   {
     "id": "op-optcg-st37-009-igaram",
@@ -6160,10 +6186,12 @@
   {
     "id": "op-optcg-st37-009-igaram-alt",
     "source": "e01c6e051f19bf44db28a2f821d8d8980e80155f8668ceee02b8d05b5abdd788",
-    "result": "7ecbca925ab662600118bee335bcbe85b1d5bbf85b2c46a1bdf1569a178bd5bd",
-    "reference": null,
+    "result": "4d21d9c196fc84e13eb406f1e90358f7e59a450548f34dbc94cf552745cbd202",
+    "reference": "https://tcgplayer-cdn.tcgplayer.com/product/739364_in_1000x1000.jpg",
     "mae": null,
-    "sample": 1.97
+    "sample": null,
+    "previousResult": "7ecbca925ab662600118bee335bcbe85b1d5bbf85b2c46a1bdf1569a178bd5bd",
+    "method": "full"
   },
   {
     "id": "op-optcg-st37-010-koza",
@@ -6178,10 +6206,12 @@
   {
     "id": "op-optcg-st37-010-koza-alt",
     "source": "e9a38c4db1854b8f79c6fdad2ca72c4a9f6b1ef8d74a8fa1f02a3fe29b47cdf2",
-    "result": "43bedc6406efc7b1c55c7418bf80a11d7cad5282536b5242dfb30547b8eeccad",
-    "reference": null,
+    "result": "51c74932727b3191e82b1db19001b0e65f28589fe38f053190464a47286b2bfe",
+    "reference": "https://tcgplayer-cdn.tcgplayer.com/product/739365_in_1000x1000.jpg",
     "mae": null,
-    "sample": 2.088
+    "sample": null,
+    "previousResult": "43bedc6406efc7b1c55c7418bf80a11d7cad5282536b5242dfb30547b8eeccad",
+    "method": "full"
   },
   {
     "id": "op-optcg-st37-011-smoker",
@@ -6196,10 +6226,12 @@
   {
     "id": "op-optcg-st37-011-smoker-alt",
     "source": "e114ef5f757561725ad372bb457a77f5b660c8e18c738ed69c24c6a025202ac4",
-    "result": "d1c638f5903611c4f28a21e41f449683a05734ea1a7ce4ec75ad83cb291bb172",
-    "reference": null,
+    "result": "7cbe4d31b83f0192f11ba83f3ea498564b2a79fe1da206308b29d9d2e6da15dd",
+    "reference": "https://tcgplayer-cdn.tcgplayer.com/product/739366_in_1000x1000.jpg",
     "mae": null,
-    "sample": 1.194
+    "sample": null,
+    "previousResult": "d1c638f5903611c4f28a21e41f449683a05734ea1a7ce4ec75ad83cb291bb172",
+    "method": "full"
   },
   {
     "id": "op-optcg-st37-012-chaka-pell",
@@ -6214,10 +6246,12 @@
   {
     "id": "op-optcg-st37-012-chaka-pell-alt",
     "source": "e2d8ff5b0f15492a903f4bf46cbb91bbb6605129e816505bb4037c473740d21d",
-    "result": "68618a2ed039017f01a5dafd9685615c8efaf4c115ecf898991d17cd5beff885",
-    "reference": null,
+    "result": "992c2c1261d3c4ebf0764d527aac056ab9d08c61ba7c0d984eeb6e0a68d17c41",
+    "reference": "https://tcgplayer-cdn.tcgplayer.com/product/739367_in_1000x1000.jpg",
     "mae": null,
-    "sample": 1.44
+    "sample": null,
+    "previousResult": "68618a2ed039017f01a5dafd9685615c8efaf4c115ecf898991d17cd5beff885",
+    "method": "full"
   },
   {
     "id": "op-optcg-st37-013-nefeltari-vivi-karoo",
@@ -6232,10 +6266,12 @@
   {
     "id": "op-optcg-st37-013-nefeltari-vivi-karoo-alt",
     "source": "ce475e0a56d6a345e4b8eff7b5a3509b07cf2632761aa05842331cd93bf21c4a",
-    "result": "429cae32d5d6057de972cda8d42b09b587bed0cfe823ca4f6fc41bf51d7ef127",
-    "reference": null,
+    "result": "6192a5633e0f982056b55f72910c5130a76ec92116befb0d6a8959af4c9f633c",
+    "reference": "https://tcgplayer-cdn.tcgplayer.com/product/739369_in_1000x1000.jpg",
     "mae": null,
-    "sample": 1.156
+    "sample": null,
+    "previousResult": "429cae32d5d6057de972cda8d42b09b587bed0cfe823ca4f6fc41bf51d7ef127",
+    "method": "full"
   },
   {
     "id": "op-optcg-st37-014-eyelashes",
@@ -6250,10 +6286,12 @@
   {
     "id": "op-optcg-st37-014-eyelashes-alt",
     "source": "eed9194def3631e1d0b10d6fa2f70fa72fb39920476a93a863a1a86a43efd9be",
-    "result": "6b3673004a870175a97b762f396a46e944e1228cb83a26f67054a942de8727fd",
-    "reference": null,
+    "result": "f52966b5e0a0dadbf824534c68972195f49db24c5eaff42079fff4d6c0eaf413",
+    "reference": "https://tcgplayer-cdn.tcgplayer.com/product/739370_in_1000x1000.jpg",
     "mae": null,
-    "sample": 1.697
+    "sample": null,
+    "previousResult": "6b3673004a870175a97b762f396a46e944e1228cb83a26f67054a942de8727fd",
+    "method": "full"
   },
   {
     "id": "op-optcg-st37-015-you-re-the-one-who-s-a-minnow",
@@ -6268,10 +6306,12 @@
   {
     "id": "op-optcg-st37-015-you-re-the-one-who-s-a-minnow-alt",
     "source": "274effdb9d46eb114e2943bf311e87127136dec70cf18012d8dd2baa82d5c145",
-    "result": "5e85ce19dcff10ccb1ea41f9c99cb0d69d8528f90b0926e88b2416d884a1c186",
-    "reference": null,
+    "result": "70ff5f7015ed4fb92c7edb700e62b45908ee1537b6013e1418dc16fa9ceab4e9",
+    "reference": "https://tcgplayer-cdn.tcgplayer.com/product/739371_in_1000x1000.jpg",
     "mae": null,
-    "sample": 1.419
+    "sample": null,
+    "previousResult": "5e85ce19dcff10ccb1ea41f9c99cb0d69d8528f90b0926e88b2416d884a1c186",
+    "method": "full"
   },
   {
     "id": "op-optcg-st37-016-you-still-don-t-get-it",
@@ -6286,10 +6326,12 @@
   {
     "id": "op-optcg-st37-016-you-still-don-t-get-it-alt",
     "source": "65da1638a30bded1cefe52929da235dfaad988dfd262e2439566ec927b70db87",
-    "result": "9c7f9d28906cd3266166ef504c5b0c9d917504357dbd27aa1cd8a822f9d66537",
-    "reference": null,
+    "result": "d7e86607fb4e9dc166fc2b974e119c5b0319bd6dff41ca9d32f96a845ba77a60",
+    "reference": "https://tcgplayer-cdn.tcgplayer.com/product/739372_in_1000x1000.jpg",
     "mae": null,
-    "sample": 1.256
+    "sample": null,
+    "previousResult": "9c7f9d28906cd3266166ef504c5b0c9d917504357dbd27aa1cd8a822f9d66537",
+    "method": "full"
   },
   {
     "id": "op-optcg-st37-017-i-m-gonna-defeat-you",
@@ -6304,10 +6346,12 @@
   {
     "id": "op-optcg-st37-017-i-m-gonna-defeat-you-alt",
     "source": "4d1dec6281877dc584e11b9a0a8a140ad04e6b764db5854e2b43d9e2724618a4",
-    "result": "cc1391f2133474cf1d7028895975560092dcf31786837f170fee1a8f6b4e63a2",
-    "reference": null,
+    "result": "fdb57e9f5bc6f6afdecb84977a0c2a7fd00f605d7d9fcc688b65e482aed8849f",
+    "reference": "https://tcgplayer-cdn.tcgplayer.com/product/739373_in_1000x1000.jpg",
     "mae": null,
-    "sample": 1.036
+    "sample": null,
+    "previousResult": "cc1391f2133474cf1d7028895975560092dcf31786837f170fee1a8f6b4e63a2",
+    "method": "full"
   },
   {
     "id": "op-optcg-st38-001-mr-0-crocodile",
@@ -6348,10 +6392,12 @@
   {
     "id": "op-optcg-st38-002-ms-wednesday-alt",
     "source": "2c8f4b4b641ab43ffa21e7df43ecb4d9f38d344d6d4b45fd8ed55e51c88a014a",
-    "result": "9d355ab9ec226348a9c9b516bdb11bf02832c742050496d7d6119e59eea1cc9c",
-    "reference": null,
+    "result": "a9d6896fe21a10cee61c91aca46d569afb24208a99be354eae12f4e66889f6b8",
+    "reference": "https://tcgplayer-cdn.tcgplayer.com/product/739375_in_1000x1000.jpg",
     "mae": null,
-    "sample": 1.542
+    "sample": null,
+    "previousResult": "9d355ab9ec226348a9c9b516bdb11bf02832c742050496d7d6119e59eea1cc9c",
+    "method": "full"
   },
   {
     "id": "op-optcg-st38-003-ms-all-sunday",
@@ -6366,10 +6412,12 @@
   {
     "id": "op-optcg-st38-003-ms-all-sunday-alt",
     "source": "0ea202625fddeb9d07e0f20861ff59f6c61e0ab787ba0974c1d69db8a70e2b46",
-    "result": "a72c007c3b1863ae29b1cd7edefc096295b28f8877cfeea71227d97260915a42",
-    "reference": null,
+    "result": "f0f413ce7ae1a2f9209e26fd061b696dc88b250bfca68a625af2754d4f28a15b",
+    "reference": "https://tcgplayer-cdn.tcgplayer.com/product/739376_in_1000x1000.jpg",
     "mae": null,
-    "sample": 1.576
+    "sample": null,
+    "previousResult": "a72c007c3b1863ae29b1cd7edefc096295b28f8877cfeea71227d97260915a42",
+    "method": "full"
   },
   {
     "id": "op-optcg-st38-004-miss-goldenweek-marianne",
@@ -6384,10 +6432,12 @@
   {
     "id": "op-optcg-st38-004-miss-goldenweek-marianne-alt",
     "source": "057226d16a3be171e64947a83d7772990c5b4c052fd8849ff1023e9aa543757c",
-    "result": "f56ac2636ae756cf37159f0e3b16bee782ea2da48878be200c937ab27e5ec6e5",
-    "reference": null,
+    "result": "3a5c6c311e7db06f640da0eeec5b8e0f81ca921f40c0885b5eecb960680a0d36",
+    "reference": "https://tcgplayer-cdn.tcgplayer.com/product/739377_in_1000x1000.jpg",
     "mae": null,
-    "sample": 1.888
+    "sample": null,
+    "previousResult": "f56ac2636ae756cf37159f0e3b16bee782ea2da48878be200c937ab27e5ec6e5",
+    "method": "full"
   },
   {
     "id": "op-optcg-st38-005-miss-doublefinger-zala",
@@ -6402,10 +6452,12 @@
   {
     "id": "op-optcg-st38-005-miss-doublefinger-zala-alt",
     "source": "bbac573268ff90ff9f094c287efa44f34edb8cd9b6cb3c66f70e821cabd304b7",
-    "result": "6e7e15344c254f9940318782aa178bbee93d40dbc53da8053fc28d7ad69b68a9",
-    "reference": null,
+    "result": "a7f18c631e2b55d2b6a0f9d45989dd4cae042e0ed4f05489b9bc11881bbd1a4c",
+    "reference": "https://tcgplayer-cdn.tcgplayer.com/product/739378_in_1000x1000.jpg",
     "mae": null,
-    "sample": 1.9
+    "sample": null,
+    "previousResult": "6e7e15344c254f9940318782aa178bbee93d40dbc53da8053fc28d7ad69b68a9",
+    "method": "full"
   },
   {
     "id": "op-optcg-st38-006-miss-valentine-mikita",
@@ -6420,10 +6472,12 @@
   {
     "id": "op-optcg-st38-006-miss-valentine-mikita-alt",
     "source": "ed1ab7c30fb91e52673e55a1c61ec9edf023dffa082558b17fa722131b2dd5ca",
-    "result": "92fa8d3998f6bb444c34db6b4c1814f5051dcbe6a33780c9a05e7db082e73512",
-    "reference": null,
+    "result": "0d3e90ff6d113ce45d0b5178dd8459a8985a32cc1db5e125813eb3d2b8ed62f9",
+    "reference": "https://tcgplayer-cdn.tcgplayer.com/product/739379_in_1000x1000.jpg",
     "mae": null,
-    "sample": 1.269
+    "sample": null,
+    "previousResult": "92fa8d3998f6bb444c34db6b4c1814f5051dcbe6a33780c9a05e7db082e73512",
+    "method": "full"
   },
   {
     "id": "op-optcg-st38-007-miss-merrychristmas-drophy",
@@ -6438,10 +6492,12 @@
   {
     "id": "op-optcg-st38-007-miss-merrychristmas-drophy-alt",
     "source": "5267c83c776203bec07fcd3f07583374a913d399ec9518aff14e4f37d1144c3a",
-    "result": "ba21d4a23a247ba4194a500aeb7ee9e930a517baebb0bc0d188e0aa8b80ce8df",
-    "reference": null,
+    "result": "da8c129b73f18ea7aa6bb24f59e5c5fc732b3a48ec6e82049181b0cf980e6c64",
+    "reference": "https://tcgplayer-cdn.tcgplayer.com/product/739380_in_1000x1000.jpg",
     "mae": null,
-    "sample": 1.718
+    "sample": null,
+    "previousResult": "ba21d4a23a247ba4194a500aeb7ee9e930a517baebb0bc0d188e0aa8b80ce8df",
+    "method": "full"
   },
   {
     "id": "op-optcg-st38-008-mr-0-crocodile",
@@ -6456,10 +6512,12 @@
   {
     "id": "op-optcg-st38-008-mr-0-crocodile-alt",
     "source": "979c2d1cc1ba9f186af244a90e93cedce082a4c5aacfa0c5e8124987e38f3e37",
-    "result": "509874cd041d8ec9601061ee71b5dd6e0ed2287b0652f0ec2903eba4c420df41",
-    "reference": null,
+    "result": "b85bb5fa15e5c5cff5f11640bf8eaf4c63964c839c95de44332a7f022b20b557",
+    "reference": "https://tcgplayer-cdn.tcgplayer.com/product/739381_in_1000x1000.jpg",
     "mae": null,
-    "sample": 1.911
+    "sample": null,
+    "previousResult": "509874cd041d8ec9601061ee71b5dd6e0ed2287b0652f0ec2903eba4c420df41",
+    "method": "full"
   },
   {
     "id": "op-optcg-st38-009-mr-1-daz-bonez",
@@ -6474,10 +6532,12 @@
   {
     "id": "op-optcg-st38-009-mr-1-daz-bonez-alt",
     "source": "62a2e475b64e9c80974facf11096b3105015c68af61861a073e50d4e8b4eb733",
-    "result": "f3260af5d4b01a370f54e433c73599cefdeb02b96bb7d68773441bf1254fdcf8",
-    "reference": null,
+    "result": "003eeeff91c26392fbc42d4d34ceca7f70ae0c483ee55fa36c93e979642d677b",
+    "reference": "https://tcgplayer-cdn.tcgplayer.com/product/739382_in_1000x1000.jpg",
     "mae": null,
-    "sample": 2.364
+    "sample": null,
+    "previousResult": "f3260af5d4b01a370f54e433c73599cefdeb02b96bb7d68773441bf1254fdcf8",
+    "method": "full"
   },
   {
     "id": "op-optcg-st38-010-mr-2-bon-kurei-bentham",
@@ -6492,10 +6552,12 @@
   {
     "id": "op-optcg-st38-010-mr-2-bon-kurei-bentham-alt",
     "source": "7fe5571e524f6b28c0d04e5a4dd1c3842ad491a32268095d4d27e290c14bb4b0",
-    "result": "39476dd189b07a4ed4779fe52b4b981b42534f1ebd8ec3759245671f16204f18",
-    "reference": null,
+    "result": "46c390d5aeaaa511b1e1cd692b5bb213add60f86d9d7c5f2b2ec05a011128d04",
+    "reference": "https://tcgplayer-cdn.tcgplayer.com/product/739383_in_1000x1000.jpg",
     "mae": null,
-    "sample": 1.374
+    "sample": null,
+    "previousResult": "39476dd189b07a4ed4779fe52b4b981b42534f1ebd8ec3759245671f16204f18",
+    "method": "full"
   },
   {
     "id": "op-optcg-st38-011-mr-3-galdino",
@@ -6510,10 +6572,12 @@
   {
     "id": "op-optcg-st38-011-mr-3-galdino-alt",
     "source": "49526f357793e4bdecb7ea0cc50a226062ec5a384589696b9f036fd477c98e48",
-    "result": "e1f06683b1f4afc47300d03c27f23ac027a020cec8276a929a3a604138d3eb74",
-    "reference": null,
+    "result": "c19b9ed0ecefd0d35d8a56ed36ab01503c2b201be8607d58134868c0488ea471",
+    "reference": "https://tcgplayer-cdn.tcgplayer.com/product/739384_in_1000x1000.jpg",
     "mae": null,
-    "sample": 1.41
+    "sample": null,
+    "previousResult": "e1f06683b1f4afc47300d03c27f23ac027a020cec8276a929a3a604138d3eb74",
+    "method": "full"
   },
   {
     "id": "op-optcg-st38-012-mr-4-babe",
@@ -6528,10 +6592,12 @@
   {
     "id": "op-optcg-st38-012-mr-4-babe-alt",
     "source": "5fcaee172d66ea19e720d5d8059c53cb72070354b48193ee326269c551c3acfc",
-    "result": "a3ef158d9a8e500d8ed0eef8630f0b6806eb9719122c427f0484cb6e96940c46",
-    "reference": null,
+    "result": "6478037df9866100209e02d7d12abb9c1b9a57715e60560232c7163ac5f93618",
+    "reference": "https://tcgplayer-cdn.tcgplayer.com/product/739385_in_1000x1000.jpg",
     "mae": null,
-    "sample": 2.14
+    "sample": null,
+    "previousResult": "a3ef158d9a8e500d8ed0eef8630f0b6806eb9719122c427f0484cb6e96940c46",
+    "method": "full"
   },
   {
     "id": "op-optcg-st38-013-mr-5-gem",
@@ -6546,10 +6612,12 @@
   {
     "id": "op-optcg-st38-013-mr-5-gem-alt",
     "source": "7f1af512ba99e5f72bcbc71332fec360359a1cb4bc6d089fb6d0f6b8743a9222",
-    "result": "6a9df1c14ec6e0b7b8acaef3609dad87ac0f0bbd991651a99d57e318e4d46aeb",
-    "reference": null,
+    "result": "b9f3709486d1a8b0876b4661b78655a61ab2197f01df4251639d2fd2a05460cd",
+    "reference": "https://tcgplayer-cdn.tcgplayer.com/product/739386_in_1000x1000.jpg",
     "mae": null,
-    "sample": 1.838
+    "sample": null,
+    "previousResult": "6a9df1c14ec6e0b7b8acaef3609dad87ac0f0bbd991651a99d57e318e4d46aeb",
+    "method": "full"
   },
   {
     "id": "op-optcg-st38-014-mr-9",
@@ -6564,10 +6632,12 @@
   {
     "id": "op-optcg-st38-014-mr-9-alt",
     "source": "8ba51b0e316c9262b53eb255c4f4c03dadfd9d2c92b97dc9b890bc552ea796b7",
-    "result": "3c2d32e8286f4232a59f48568f6f6978a17393ca60d2b41977950bcdf8c31bfc",
-    "reference": null,
+    "result": "83493730afc790ac7f9fb28e5ede236b5be4345b6b00580aa393a09e270b2761",
+    "reference": "https://tcgplayer-cdn.tcgplayer.com/product/739391_in_1000x1000.jpg",
     "mae": null,
-    "sample": 1.787
+    "sample": null,
+    "previousResult": "3c2d32e8286f4232a59f48568f6f6978a17393ca60d2b41977950bcdf8c31bfc",
+    "method": "full"
   },
   {
     "id": "op-optcg-st38-015-don-t-be-so-full-of-yourself-fish-bait",
@@ -6582,10 +6652,12 @@
   {
     "id": "op-optcg-st38-015-don-t-be-so-full-of-yourself-fish-bait-alt",
     "source": "3142a84b136ca70b3be19025a70e5c4029026e7418ac39bf4510a83be378beb7",
-    "result": "b7e9a14c6473a05a86f9722b5cb60d45239539587396240fc754afb04bf8bdcd",
-    "reference": null,
+    "result": "c168008c318af8982ce56b71daab6932e318fba8b3227ea5b34953b76e0ab5ee",
+    "reference": "https://tcgplayer-cdn.tcgplayer.com/product/739388_in_1000x1000.jpg",
     "mae": null,
-    "sample": 0.853
+    "sample": null,
+    "previousResult": "b7e9a14c6473a05a86f9722b5cb60d45239539587396240fc754afb04bf8bdcd",
+    "method": "full"
   },
   {
     "id": "op-optcg-st38-016-do-you-realize-who-i-am",
@@ -6600,10 +6672,12 @@
   {
     "id": "op-optcg-st38-016-do-you-realize-who-i-am-alt",
     "source": "aecdb1f60642f263de05778dd8a1ece59e95fd928f5f0a30d28db53473799b64",
-    "result": "899361a411bc2c984e7fb7cace111f90364bf39d98b4a60508a23490aa23d81d",
-    "reference": null,
+    "result": "9c2d66b097c54137768efbc08394a1735ce59f3890b8420e573d2396816982f8",
+    "reference": "https://tcgplayer-cdn.tcgplayer.com/product/739389_in_1000x1000.jpg",
     "mae": null,
-    "sample": 1.582
+    "sample": null,
+    "previousResult": "899361a411bc2c984e7fb7cace111f90364bf39d98b4a60508a23490aa23d81d",
+    "method": "full"
   },
   {
     "id": "op-optcg-st38-017-i-ve-won-soon-the-poison-will-start-to-take-effect",
@@ -6618,9 +6692,11 @@
   {
     "id": "op-optcg-st38-017-i-ve-won-soon-the-poison-will-start-to-take-effect-alt",
     "source": "1d0c4bb449967fe87c2db12a74e53e8ba06c6d185d3ecd229c0d23e1a923d14a",
-    "result": "bdb24e61f88c965f0693972b1b70334b0d2fc50af0e84f88eb4927ef2f375b83",
-    "reference": null,
+    "result": "cf6f1bf9198c31c3b36eae084ea612edc79b823b7f62a638f8ccfe9d3b2f38fc",
+    "reference": "https://tcgplayer-cdn.tcgplayer.com/product/739390_in_1000x1000.jpg",
     "mae": null,
-    "sample": 1.413
+    "sample": null,
+    "previousResult": "bdb24e61f88c965f0693972b1b70334b0d2fc50af0e84f88eb4927ef2f375b83",
+    "method": "full"
   }
 ]

@@ -23,6 +23,17 @@ test('TCGplayer distingue suffissi, Shiny Vault e collezioni TG/GG per prodotto 
  auditUsd(guide,map);
  for(const [key,[,,finish]] of Object.entries(map))assert.equal(guide.quotes[key][2],finish,key);
  for(const [key,id,group] of [
+   ['sun-moon-123-v-reverse-holo-league-cup-stamp',131740,1539],
+   ['sun-moon-123-v-reverse-holo-staff-league-cup-stamp',131739,1539],
+   ['celestial-storm-24-v-reverse-holo-3rd-place-league-challenge-stamp',174507,1539],
+   ['ultra-prism-88-v-cosmos-holo-ultra-prism-stamp',212993,1938],
+   ['scarlet-violet-166-v-reverse-holo-regional-championships-stamp',499381,1539],
+   ['scarlet-violet-166-v-reverse-holo-staff-regional-championships-stamp',499385,1539],
+   ['scarlet-violet-181-v-reverse-holo-staff-championships-europe-stamp',557105,1539],
+   ['scarlet-violet-181-v-reverse-holo-staff-championships-north-america-stamp',557107,1539],
+   ['mega-evolution-base-set-001',654340,24380],['ascended-heroes-001',675813,24541],
+   ['me-black-star-promos-017',663193,24451],['xy-black-star-promos-xy05',90670,1451],
+   ['pop-series-1-1',83905,1422],
    ['team-up-152',183954,2377],['team-up-152a',211520,1539],['team-up-152b',216702,1938],
    ['hidden-fates-sv67',197821,2594],['shining-fates-sv122',232518,2781],
    ['brilliant-stars-tg30',264234,3020],['astral-radiance-tg30',272502,3068],

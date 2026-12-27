@@ -46,7 +46,7 @@ const aliases=new Map([
 ]);
 for(const c of cards){
   if(c.game!=='pokemon'||c.category!=='Trainer')continue;
-  const title=aliases.get(c.name)||c.name;
+  const title=c.id==='pk-BASE_SET_2-102'?'Impostor Professor Oak':aliases.get(c.name)||c.name;
   const candidates=byName.get(norm(title))||[];
   // The Prism Star symbol is significant even though norm removes punctuation.
   const rows=candidates.filter(r=>r.name.en.includes('◇')===title.includes('◇'));
@@ -81,16 +81,40 @@ for(const c of cards){
     }
   }
   // Editorial fallbacks never overwrite localized source text. Match the entire rule.
+  const localTitle=editorial.titlesIt[c.id];
+  if(localTitle){
+    if(localTitle.en!==c.name)throw Error('Verificare il titolo della stampa '+c.id);
+    result.nameIt??=localTitle.name;
+  }
   const label=Object.hasOwn(editorial.names,c.name)?editorial.names[c.name]:null;
   const rule=effects.get(result.text);
   for(const [language,suffix] of [['it','It'],['fr','Fr']]){
     if(label?.[language])result['name'+suffix]??=label[language];
     if(rule?.['text'+suffix])result['text'+suffix]??=rule['text'+suffix];
   }
+  if(c.id==='pk-BASE_SET_2-102')result.name=c.name;
+  const print=editorial.prints[c.id];
+  if(print){
+    if(print.source!==c.image || (result.text && norm(result.text)!==norm(print.text)))
+      throw Error('Ricontrollare la scansione '+c.id);
+    for(const field of ['text','textIt','textFr'])result[field]=print[field];
+  }
+  const scan=editorial.scansIt[c.id];
+  if(scan){
+    if(result.text!==scan.text)throw Error('Testo originale cambiato per '+c.id);
+    result.textIt=scan.textIt;
+    if(scan.nameIt)result.nameIt=scan.nameIt;
+  }
   if(!result.nameIt&&!result.nameFr&&!result.text)continue;
   const key=JSON.stringify(result);
   if(!unique.has(key))unique.set(key,records.push(result)-1);
   index[c.id]=unique.get(key);
+}
+for(const [id,print] of Object.entries(editorial.prints)){
+  if(!print.reference)continue;
+  const original=records[index[print.reference]];
+  if(!original || ['text','textIt','textFr'].some(field=>original[field]!==print[field]))
+    throw Error('Ristampa non allineata alla fonte '+id);
 }
 writeFileSync('public/pokemon-trainers.js','// TCGdex cards-database · public/tcgdex-license.txt\nglobalThis.ATLAS_TRAINERS='+JSON.stringify({index,records})+';\n');
 console.log(Object.keys(index).length,Object.fromEntries(['nameIt','nameFr','textIt','textFr'].map(k=>[k,Object.values(index).filter(i=>records[i][k]).length])));

@@ -7,7 +7,7 @@ import {parseHTML} from 'linkedom';
 
 import {appSource as source} from './app-source.mjs';
 
-test('La PWA Android apre i mercati in Chrome e conserva il link HTTPS',async()=>{
+test('La PWA lascia Cardmarket al browser e richiede Chrome solo per TCGplayer',async()=>{
   const {document,Event}=parseHTML('<dialog id="card-dialog"><a class="price-reference"><span>€</span></a></dialog>');
   const anchor=document.querySelector('a'),calls=[],navigator={userAgent:'Android'};
   let standalone=true;
@@ -22,7 +22,11 @@ test('La PWA Android apre i mercati in Chrome e conserva il link HTTPS',async()=
     return event.defaultPrevented;
   }
   const product='https://www.tcgplayer.com/product/123';
-  for(const href of [product,'https://www.cardmarket.com/en/Pokemon/Products/Search?searchString=Mr.%20Mime&language=1']){
+  assert.ok(!click('https://www.cardmarket.com/en/Pokemon/Products/Search?searchString=Mr.%20Mime&language=1'));
+  assert.ok(!click('https://www.cardmarket.com/it/OnePiece/Products/Singles/Test'));
+  assert.equal(calls.length,0);
+  {
+    const href=product;
     assert.ok(click(href));
     assert.equal(calls.pop(),href.replace('https:','intent:')+'#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url='+encodeURIComponent(href)+';end');
   }
@@ -605,7 +609,7 @@ test('Tutti i mazzi ST e le loro lingue caricano il popup con un solo caricatore
     ...context,getCatalog:()=>context,savedPrint:()=>null,onClose(){}
   });
   const products=catalog.products.filter(p=>p.game==='onepiece'&&/^ST\d{2}$/.test(p.id));
-  let tested=0,withoutVariants=0;
+  let tested=0,withoutVariants=0,checkedPrices=false;
   for(const product of products)for(const card of catalog.cards.filter(c=>c.game==='onepiece'&&c.productVersions.some(v=>v.productId===product.id)))for(const view of runInContext('cardProductImages',context)(card,product.id)){
     dialog.hidden=true;dialog.dispatchEvent(new document.defaultView.Event('close'));
     open(card.id,'card',product.id,view.language);
@@ -623,6 +627,19 @@ test('Tutti i mazzi ST e le loro lingue caricano il popup con un solo caricatore
     assert.equal(main.dataset.src,source,card.id+':'+product.id+':'+view.language);
     assert.equal([...observers].filter(o=>o.targets.has(main)).length,1,'Un solo caricatore deve gestire la principale: '+card.id);
     if(!dialog.querySelector('.detail-variants'))withoutVariants++;
+    else if(!checkedPrices){
+      const rows=dialog.querySelectorAll('.variant-row');
+      assert.ok(rows.length>1);
+      assert.equal(dialog.querySelectorAll('.variant-row .history-plot').length,0);
+      dialog.showVariantPrices();
+      const observer=dialog.priceObserver;
+      observer.callback([{target:rows[0],isIntersecting:true}],observer);
+      assert.equal(rows[0].querySelectorAll('.market').length,2);
+      assert.equal(rows[0].querySelectorAll('.history-plot').length,1);
+      assert.equal(rows[1].querySelector('.history-plot'),null);
+      observer.disconnect();
+      checkedPrices=true;
+    }
     for(const observer of [...observers])observer.callback([...observer.targets].map(target=>({target,isIntersecting:true})));
     for(const image of dialog.querySelectorAll('img[src]')){assert.notEqual(image.getAttribute('src'),'undefined');image.dispatchEvent(new document.defaultView.Event('load'));}
     assert.equal(main.getAttribute('src'),source);assert.equal(main.className,'');
@@ -632,7 +649,7 @@ test('Tutti i mazzi ST e le loro lingue caricano il popup con un solo caricatore
     assert.equal(dialog.querySelector('#detail-image'),main);assert.equal(main.className,'');assert.equal(main.getAttribute('src'),source);
     tested++;
   }
-  assert.ok(products.length>=36);assert.ok(tested>=1300);assert.ok(withoutVariants>0);
+  assert.ok(checkedPrices);assert.ok(products.length>=36);assert.ok(tested>=1300);assert.ok(withoutVariants>0);
   console.log(`Popup ST verificati: ${products.length} mazzi, ${tested} combinazioni carta/prodotto/lingua; ${withoutVariants} senza pannello varianti.`);
 });
 function popup(image,selected,label='Caption'){
@@ -696,7 +713,7 @@ test('Le varianti linguistiche non richiedono coppie di immagini',()=>{
  assert.deepEqual(Array.from(lists.get('en'),v=>v.id),['1']);
 });
 
-test('Swipe mobile limitato alle schede sorelle, esclusi quaderno e gesti verticali',()=>{
+test('Swipe mobile limitato alle schede sorelle, esclusi quaderno e gesti verticali',async()=>{
   const {document,Event}=parseHTML('<html><body><nav class="mobile-subnav"><button>Prima</button><button aria-current="page">Seconda</button></nav><div class="layout"><div id="gallery"></div></div></body></html>');
   const state={view:'catalog'},grid=document.querySelector('#gallery');
   const context=createContext({document,state,innerWidth:390,mobileFilterMedia:{matches:true},$:()=>({value:'book'})});
@@ -716,4 +733,39 @@ test('Swipe mobile limitato alle schede sorelle, esclusi quaderno e gesti vertic
   state.view='favorites';
   swipe(300,110);
   assert.equal(clicks,1);
+  state.view='catalog';
+  context.matchMedia=()=>({matches:false});
+  document.startViewTransition=callback=>{
+    assert.equal(document.documentElement.dataset.slide,'previous');
+    callback();
+    return {finished:Promise.resolve()};
+  };
+  swipe(230,110);
+  await Promise.resolve();
+  assert.equal(clicks,2);
+  assert.equal(document.documentElement.dataset.slide,undefined);
+});
+
+test('Il ripristino della carta propaga errori di caricamento invece di lasciare la schermata iniziale',async()=>{
+  const {document,context}=fixture();
+  document.body.innerHTML='<main id="card-dialog" hidden></main>';
+  const card={id:'pk-test',game:'pokemon'};
+  const cardsById=new Map([[card.id,card]]);
+  const {openCard}=runInContext('createCardDialog',context)({
+    $:s=>document.querySelector(s), getCatalog:()=>({cardsById,catalogLoader:{ready:()=>false}}),
+    requestCards:async()=>{throw Error('offline')}
+  });
+  assert.equal(openCard('missing','restore'),false);
+  await assert.rejects(openCard(card.id,'restore'),/offline/);
+});
+
+test('Un blocco catalogo sospeso termina con errore e non resta in attesa',()=>{
+  let fire,errors=0;
+  const script={onload:()=>assert.fail(),onerror:()=>errors++};
+  const ctx=createContext({document:{head:{append(){}}},setTimeout:f=>{fire=f},clearTimeout(){}});
+  runInContext(source.slice(source.indexOf('function appendCatalogScript'),source.indexOf('function loadCatalogFile')),ctx);
+  ctx.appendCatalogScript(script);
+  fire();
+  assert.equal(errors,1);
+  assert.equal(script.onload,null);
 });

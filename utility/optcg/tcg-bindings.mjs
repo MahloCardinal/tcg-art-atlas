@@ -17,6 +17,18 @@ for(const g of read('groups').results){
 }
 const bindings={},used=new Set();
 const cards=(await loadCatalog()).cards.filter(c=>c.game==='onepiece'&&(c.imageLanguage==='en'||c.imageVersions?.some(v=>v.language==='en')));
+// Preserve prices of secondary prints expanded by catalogPrints in the browser.
+// Only retain existing links with a matching product, language and card number.
+for(const c of cards){
+ for(const v of c.productVersions||[]){
+  const id=c.id+'@'+v.productId;
+  const row=previous[id];
+  if(!row||!v.languages.includes('en'))continue;
+  const product=products.get(row[0]);
+  if(product?.code!==c.code||row[2]!==c.code||row[1]!==product.group||product.set!==v.setId)throw Error('Verificare ristampa '+id);
+  add({...c,id},product,'existing');
+ }
+}
 function add(c,p,method){
   if(p?.code!==c.code||used.has(p.id)&&method!=='existing')return;
   bindings[c.id]=[p.id,p.group,c.code,previous[c.id]?.[0]===p.id?previous[c.id][3]:method];used.add(p.id);
@@ -136,7 +148,37 @@ for(const list of proposals.values()){
  if(new Set(list.map(([c])=>printKey(c))).size!==1)continue;
  add(...(list.find(([c])=>c.imageLanguage==='en')||list[0]));
 }
+// Reviewed PRB scans stored under different filenames. Never infer foil from a thumbnail.
+const verifiedPrb=new Map([
+ ['op-optcg-op06-047-charlotte-pudding-alt',654142],
+ ['op-optcg-op06-036-ryuma-p4',593490],
+ ['op-optcg-op04-089-bartolomeo-p4',586602],
+ ['op-optcg-op06-065-vinsmoke-niji-p4',593508],
+ ['op-optcg-op06-067-vinsmoke-yonji-p4',587236],
+ ['op-optcg-op03-057-three-thousand-worlds-p3',586598]
+]);
+for(const c of cards){
+ const product=products.get(verifiedPrb.get(c.id));
+ if(!product)continue;
+ if(product.set!==c.setId||product.code!==c.code||!used.has(product.id))throw Error('Verificare copia PRB '+c.id);
+ bindings[c.id]=[product.id,product.group,c.code,'shared-prb'];
+}
+const prbMarkets=new Map();
+for(const [set,market] of Object.entries(JSON.parse(fs.readFileSync('utility/cardmarket-bindings.json')))){
+ if(!/^PRB\d\d$/.test(set))continue;
+ for(const [id,lang,product] of market.bindings)if(lang==='en')prbMarkets.set(set+':'+id,product);
+}
 for(const rows of Map.groupBy(cards,printKey).values()){
+ const set=rows[0].setId;
+ if(/^PRB\d\d$/.test(set)&&rows[0].code!=='DON!!'){
+  const ids=new Set(rows.map(c=>bindings[c.id]?.[0]).filter(Boolean));
+  const marketIds=new Set(rows.map(c=>prbMarkets.get(set+':'+c.id)).filter(Boolean));
+  const product=products.get([...ids][0]);
+  if(ids.size===1&&marketIds.size<=1&&product?.set===set){
+   for(const c of rows)bindings[c.id]??=[product.id,product.group,c.code,'shared-en-print'];
+  }
+  continue;
+ }
  if(rows.length!==2||new Set(rows.map(c=>c.imageLanguage)).size!==2)continue;
  const primary=rows.find(c=>c.imageLanguage==='en'&&bindings[c.id]);
  if(!primary)continue;

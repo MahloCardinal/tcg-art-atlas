@@ -15483,5 +15483,943 @@
     "Mega Evolution ex Rule: When your Mega Evolution Pokémon ex is Knocked Out, your opponent takes 3 Prize cards."
    ]
   }
+ },
+ "pk-cc_mcdonald-s-match-battle-2023-002": {
+  "source": "cards/pokemon/MCDONALD_S_MATCH_BATTLE_2023/002.webp",
+  "ruleRef": "pk-cc_scarlet-violet-036"
+ },
+ "pk-cc_mcdonald-s-match-battle-2023-003": {
+  "source": "cards/pokemon/MCDONALD_S_MATCH_BATTLE_2023/003.webp",
+  "ruleRef": "pk-cc_scarlet-violet-052"
+ },
+ "pk-cc_mcdonald-s-match-battle-2023-004": {
+  "source": "cards/pokemon/MCDONALD_S_MATCH_BATTLE_2023/004.webp",
+  "ruleRef": "pk-cc_scarlet-violet-059"
+ },
+ "pk-cc_mcdonald-s-match-battle-2023-005": {
+  "source": "cards/pokemon/MCDONALD_S_MATCH_BATTLE_2023/005.webp",
+  "ruleRef": "pk-cc_scarlet-violet-060"
+ },
+ "pk-cc_mcdonald-s-match-battle-2023-006": {
+  "source": "cards/pokemon/MCDONALD_S_MATCH_BATTLE_2023/006.webp",
+  "ruleRef": "pk-cc_paldea-evolved-062"
+ },
+ "pk-cc_mcdonald-s-match-battle-2023-007": {
+  "source": "cards/pokemon/MCDONALD_S_MATCH_BATTLE_2023/007.webp",
+  "ruleRef": "pk-cc_scarlet-violet-074"
+ },
+ "pk-cc_mcdonald-s-match-battle-2023-008": {
+  "source": "cards/pokemon/MCDONALD_S_MATCH_BATTLE_2023/008.webp",
+  "ruleRef": "pk-cc_scarlet-violet-079"
+ },
+ "pk-cc_mcdonald-s-match-battle-2023-009": {
+  "source": "cards/pokemon/MCDONALD_S_MATCH_BATTLE_2023/009.webp",
+  "ruleRef": "pk-cc_scarlet-violet-100"
+ },
+ "pk-cc_mcdonald-s-match-battle-2023-010": {
+  "source": "cards/pokemon/MCDONALD_S_MATCH_BATTLE_2023/010.webp",
+  "ruleRef": "pk-cc_scarlet-violet-120"
+ },
+ "pk-cc_mcdonald-s-match-battle-2023-011": {
+  "source": "cards/pokemon/MCDONALD_S_MATCH_BATTLE_2023/011.webp",
+  "ruleRef": "pk-cc_scarlet-violet-122"
+ },
+ "pk-cc_mcdonald-s-match-battle-2023-012": {
+  "source": "cards/pokemon/MCDONALD_S_MATCH_BATTLE_2023/012.webp",
+  "ruleRef": "pk-cc_scarlet-violet-145"
+ },
+ "pk-cc_mcdonald-s-match-battle-2023-013": {
+  "source": "cards/pokemon/MCDONALD_S_MATCH_BATTLE_2023/013.webp",
+  "ruleRef": "pk-cc_scarlet-violet-160"
+ },
+ "pk-cc_mcdonald-s-match-battle-2023-014": {
+  "source": "cards/pokemon/MCDONALD_S_MATCH_BATTLE_2023/014.webp",
+  "ruleRef": "pk-cc_scarlet-violet-164"
+ },
+ "pk-cc_mcdonald-s-match-battle-2023-015": {
+  "source": "cards/pokemon/MCDONALD_S_MATCH_BATTLE_2023/015.webp",
+  "ruleRef": "pk-cc_scarlet-violet-085"
+ },
+ "pk-cc_mcdonald-s-collection-2024-002": {
+  "source": "cards/pokemon/MCDONALD_S_COLLECTION_2024/002.webp",
+  "ruleRef": "pk-cc_scarlet-violet-151-025"
+ },
+ "pk-cc_mcdonald-s-collection-2024-003": {
+  "source": "cards/pokemon/MCDONALD_S_COLLECTION_2024/003.webp",
+  "ruleRef": "pk-cc_scarlet-violet-080"
+ },
+ "pk-cc_mcdonald-s-collection-2024-004": {
+  "source": "cards/pokemon/MCDONALD_S_COLLECTION_2024/004.webp",
+  "ruleRef": "pk-cc_fusion-strike-110"
+ },
+ "pk-cc_mcdonald-s-collection-2024-005": {
+  "source": "cards/pokemon/MCDONALD_S_COLLECTION_2024/005.webp",
+  "ruleRef": "pk-cc_champion-s-path-018"
+ },
+ "pk-cc_mcdonald-s-collection-2024-006": {
+  "source": "cards/pokemon/MCDONALD_S_COLLECTION_2024/006.webp",
+  "ruleRef": "pk-cc_silver-tempest-089"
+ },
+ "pk-cc_mcdonald-s-collection-2024-007": {
+  "source": "cards/pokemon/MCDONALD_S_COLLECTION_2024/007.webp",
+  "ruleRef": "pk-cc_vivid-voltage-084"
+ },
+ "pk-cc_mcdonald-s-collection-2024-008": {
+  "source": "cards/pokemon/MCDONALD_S_COLLECTION_2024/008.webp",
+  "ruleRef": "pk-cc_scarlet-violet-124"
+ },
+ "pk-cc_mcdonald-s-collection-2024-009": {
+  "source": "cards/pokemon/MCDONALD_S_COLLECTION_2024/009.webp",
+  "ruleRef": "pk-cc_swsh-black-star-promos-swsh129"
+ },
+ "pk-cc_mcdonald-s-collection-2024-010": {
+  "source": "cards/pokemon/MCDONALD_S_COLLECTION_2024/010.webp",
+  "ruleRef": "pk-cc_paldea-evolved-140"
+ },
+ "pk-cc_mcdonald-s-collection-2024-011": {
+  "source": "cards/pokemon/MCDONALD_S_COLLECTION_2024/011.webp",
+  "ruleRef": "pk-cc_prismatic-evolutions-065"
+ },
+ "pk-cc_mcdonald-s-collection-2024-012": {
+  "source": "cards/pokemon/MCDONALD_S_COLLECTION_2024/012.webp",
+  "ruleRef": "pk-jp_pokemon-card-151-149"
+ },
+ "pk-cc_mcdonald-s-collection-2024-013": {
+  "source": "cards/pokemon/MCDONALD_S_COLLECTION_2024/013.webp",
+  "ruleRef": "pk-cc_fusion-strike-205"
+ },
+ "pk-cc_mcdonald-s-collection-2024-014": {
+  "source": "cards/pokemon/MCDONALD_S_COLLECTION_2024/014.webp",
+  "ruleRef": "pk-cc_swsh-black-star-promos-swsh029"
+ },
+ "pk-cc_mcdonald-s-collection-2024-015": {
+  "source": "cards/pokemon/MCDONALD_S_COLLECTION_2024/015.webp",
+  "ruleRef": "pk-cc_temporal-forces-184"
+ },
+ "pk-cc_mcdonald-s-collection-2026-002": {
+  "source": "cards/pokemon/MCDONALD_S_COLLECTION_2026/002.webp",
+  "ruleRef": "pk-cc_obsidian-flames-038"
+ },
+ "pk-cc_mcdonald-s-collection-2026-003": {
+  "source": "cards/pokemon/MCDONALD_S_COLLECTION_2026/003.webp",
+  "ruleRef": "pk-cc_obsidian-flames-062"
+ },
+ "pk-cc_mcdonald-s-collection-2026-004": {
+  "source": "cards/pokemon/MCDONALD_S_COLLECTION_2026/004.webp",
+  "ruleRef": "pk-cc_temporal-forces-051"
+ },
+ "pk-cc_mcdonald-s-collection-2026-005": {
+  "source": "cards/pokemon/MCDONALD_S_COLLECTION_2026/005.webp",
+  "ruleRef": "pk-cc_phantasmal-flames-042"
+ },
+ "pk-cc_mcdonald-s-collection-2026-006": {
+  "source": "cards/pokemon/MCDONALD_S_COLLECTION_2026/006.webp",
+  "ruleRef": "pk-cc_scarlet-violet-114"
+ },
+ "pk-cc_mcdonald-s-collection-2026-007": {
+  "source": "cards/pokemon/MCDONALD_S_COLLECTION_2026/007.webp",
+  "ruleRef": "pk-cc_scarlet-violet-118"
+ },
+ "pk-cc_mcdonald-s-collection-2026-008": {
+  "source": "cards/pokemon/MCDONALD_S_COLLECTION_2026/008.webp",
+  "ruleRef": "pk-cc_paldea-evolved-135"
+ },
+ "pk-cc_mcdonald-s-collection-2026-009": {
+  "source": "cards/pokemon/MCDONALD_S_COLLECTION_2026/009.webp",
+  "ruleRef": "pk-cc_shrouded-fable-030"
+ },
+ "pk-cc_mcdonald-s-collection-2026-010": {
+  "source": "cards/pokemon/MCDONALD_S_COLLECTION_2026/010.webp",
+  "ruleRef": "pk-cc_white-flare-062"
+ },
+ "pk-cc_mcdonald-s-collection-2026-011": {
+  "source": "cards/pokemon/MCDONALD_S_COLLECTION_2026/011.webp",
+  "ruleRef": "pk-cc_temporal-forces-115"
+ },
+ "pk-cc_mcdonald-s-collection-2026-012": {
+  "source": "cards/pokemon/MCDONALD_S_COLLECTION_2026/012.webp",
+  "ruleRef": "pk-cc_stellar-crown-098"
+ },
+ "pk-cc_mcdonald-s-collection-2026-013": {
+  "source": "cards/pokemon/MCDONALD_S_COLLECTION_2026/013.webp",
+  "ruleRef": "pk-cc_shrouded-fable-050"
+ },
+ "pk-cc_mcdonald-s-collection-2026-014": {
+  "source": "cards/pokemon/MCDONALD_S_COLLECTION_2026/014.webp",
+  "ruleRef": "pk-cc_twilight-masquerade-136"
+ },
+ "pk-cc_mcdonald-s-collection-2026-015": {
+  "source": "cards/pokemon/MCDONALD_S_COLLECTION_2026/015.webp",
+  "ruleRef": "pk-cc_stellar-crown-124"
+ },
+ "pk-cc_pikachu-world-collection-pikachu": {
+  "source": "cards/pokemon/PIKACHU_WORLD_COLLECTION/PIKACHU.webp",
+  "translations": {
+   "it": "cards/pokemon/PIKACHU_WORLD_COLLECTION/PIKACHU_ITA.webp",
+   "fr": "cards/pokemon/PIKACHU_WORLD_COLLECTION/PIKACHU_FRA.webp"
+  },
+  "rule": {
+   "subtypes": [
+    "Basic"
+   ],
+   "types": [
+    "Lightning"
+   ],
+   "hp": "50",
+   "attacks": [
+    {
+     "name": "Hello!",
+     "nameIt": "Ciao!",
+     "nameFr": "Bonjour !",
+     "cost": [
+      "Colorless"
+     ],
+     "convertedEnergyCost": 1,
+     "damage": "",
+     "text": "Greet your opponent. Then, each player draws a card.",
+     "textIt": "Saluta il tuo avversario. Poi ogni giocatore pesca una carta.",
+     "textFr": "Saluez votre adversaire. Ensuite, chaque joueur pioche une carte."
+    },
+    {
+     "name": "Thunderbolt",
+     "nameIt": "Fulmine",
+     "nameFr": "Tonnerre",
+     "cost": [
+      "Lightning",
+      "Lightning",
+      "Colorless"
+     ],
+     "convertedEnergyCost": 3,
+     "damage": "60",
+     "text": "Discard all Energy attached to Pikachu.",
+     "textIt": "Scarta tutte le Energie assegnate a Pikachu.",
+     "textFr": "Défaussez toutes les cartes Énergie attachées à Pikachu."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fighting",
+     "value": "×2"
+    }
+   ],
+   "resistances": [
+    {
+     "type": "Metal",
+     "value": "-20"
+    }
+   ],
+   "convertedRetreatCost": 1
+  }
+ },
+ "pk-jp_pikachu-world-collection-pikachu-en": {
+  "source": "cards/pokemon/PIKACHU_WORLD_COLLECTION_JP/PIKACHU.webp",
+  "ruleRef": "pk-cc_pikachu-world-collection-pikachu"
+ },
+ "pk-cc_pikachu-world-collection-pikachu-it": {
+  "source": "cards/pokemon/PIKACHU_WORLD_COLLECTION/PIKACHU_ITA.webp",
+  "ruleRef": "pk-cc_pikachu-world-collection-pikachu"
+ },
+ "pk-cc_pikachu-world-collection-pikachu-ko": {
+  "source": "cards/pokemon/PIKACHU_WORLD_COLLECTION/PIKACHU_KOR.webp",
+  "ruleRef": "pk-cc_pikachu-world-collection-pikachu"
+ },
+ "pk-cc_pikachu-world-collection-pikachu-es": {
+  "source": "cards/pokemon/PIKACHU_WORLD_COLLECTION/PIKACHU_SPA.webp",
+  "ruleRef": "pk-cc_pikachu-world-collection-pikachu"
+ },
+ "pk-cc_pikachu-world-collection-pikachu-ja": {
+  "source": "cards/pokemon/PIKACHU_WORLD_COLLECTION/PIKACHU_BLUE_JAP.webp",
+  "ruleRef": "pk-cc_pikachu-world-collection-pikachu"
+ },
+ "pk-cc_pikachu-world-collection-pikachu-de": {
+  "source": "cards/pokemon/PIKACHU_WORLD_COLLECTION/PIKACHU_GER.webp",
+  "ruleRef": "pk-cc_pikachu-world-collection-pikachu"
+ },
+ "pk-cc_pikachu-world-collection-pikachu-fr": {
+  "source": "cards/pokemon/PIKACHU_WORLD_COLLECTION/PIKACHU_FRA.webp",
+  "ruleRef": "pk-cc_pikachu-world-collection-pikachu"
+ },
+ "pk-cc_pikachu-world-collection-pikachu-pl": {
+  "source": "cards/pokemon/PIKACHU_WORLD_COLLECTION/PIKACHU_POL.webp",
+  "ruleRef": "pk-cc_pikachu-world-collection-pikachu"
+ },
+ "pk-cc_pikachu-world-collection-pikachu-pt": {
+  "source": "cards/pokemon/PIKACHU_WORLD_COLLECTION/PIKACHU_POR.webp",
+  "ruleRef": "pk-cc_pikachu-world-collection-pikachu"
+ },
+ "pk-jp_pikachu-world-collection-pikachu-it": {
+  "source": "cards/pokemon/PIKACHU_WORLD_COLLECTION_JP/PIKACHU_ITA.webp",
+  "ruleRef": "pk-cc_pikachu-world-collection-pikachu"
+ },
+ "pk-jp_pikachu-world-collection-pikachu-ko": {
+  "source": "cards/pokemon/PIKACHU_WORLD_COLLECTION_JP/PIKACHU_KOR.webp",
+  "ruleRef": "pk-cc_pikachu-world-collection-pikachu"
+ },
+ "pk-jp_pikachu-world-collection-pikachu-es": {
+  "source": "cards/pokemon/PIKACHU_WORLD_COLLECTION_JP/PIKACHU_SPA.webp",
+  "ruleRef": "pk-cc_pikachu-world-collection-pikachu"
+ },
+ "pk-jp_pikachu-world-collection-pikachu-v1": {
+  "source": "cards/pokemon/PIKACHU_WORLD_COLLECTION_JP/PIKACHU_BLUE_JAP.webp",
+  "ruleRef": "pk-cc_pikachu-world-collection-pikachu"
+ },
+ "pk-jp_pikachu-world-collection-pikachu-v2": {
+  "source": "cards/pokemon/PIKACHU_WORLD_COLLECTION_JP/PIKACHU_GREEN_JAP.webp",
+  "ruleRef": "pk-cc_pikachu-world-collection-pikachu"
+ },
+ "pk-jp_pikachu-world-collection-pikachu-de": {
+  "source": "cards/pokemon/PIKACHU_WORLD_COLLECTION_JP/PIKACHU_GER.webp",
+  "ruleRef": "pk-cc_pikachu-world-collection-pikachu"
+ },
+ "pk-jp_pikachu-world-collection-pikachu-fr": {
+  "source": "cards/pokemon/PIKACHU_WORLD_COLLECTION_JP/PIKACHU_FRA.webp",
+  "ruleRef": "pk-cc_pikachu-world-collection-pikachu"
+ },
+ "pk-jp_pikachu-world-collection-pikachu-pl": {
+  "source": "cards/pokemon/PIKACHU_WORLD_COLLECTION_JP/PIKACHU_POL.webp",
+  "ruleRef": "pk-cc_pikachu-world-collection-pikachu"
+ },
+ "pk-jp_pikachu-world-collection-pikachu-pt": {
+  "source": "cards/pokemon/PIKACHU_WORLD_COLLECTION_JP/PIKACHU_POR.webp",
+  "ruleRef": "pk-cc_pikachu-world-collection-pikachu"
+ },
+ "pk-cc_pikachu-world-collection-2000-24": {
+  "source": "cards/pokemon/PIKACHU_WORLD_COLLECTION_2000/024.webp",
+  "ruleRef": "pk-cc_wizards-black-star-promos-24"
+ },
+ "pk-cc_pikachu-world-collection-2000-26": {
+  "source": "cards/pokemon/PIKACHU_WORLD_COLLECTION_2000/026_SPA.webp",
+  "ruleRef": "pk-cc_wizards-black-star-promos-26"
+ },
+ "pk-cc_pikachu-world-collection-2000-4": {
+  "source": "cards/pokemon/PIKACHU_WORLD_COLLECTION_2000/004_NLD.webp",
+  "ruleRef": "pk-cc_wizards-black-star-promos-4"
+ },
+ "pk-cc_pikachu-world-collection-2000-27": {
+  "source": "cards/pokemon/PIKACHU_WORLD_COLLECTION_2000/027_ITA.webp",
+  "ruleRef": "pk-cc_wizards-black-star-promos-27"
+ },
+ "pk-cc_mcdonald-s-black-white-2011-1": {
+  "source": "cards/pokemon/MCDONALD_S_BLACK_WHITE_2011/001.webp",
+  "ruleRef": "pk-cc_bw-black-star-promos-bw01"
+ },
+ "pk-cc_mcdonald-s-black-white-2011-3": {
+  "source": "cards/pokemon/MCDONALD_S_BLACK_WHITE_2011/003.webp",
+  "ruleRef": "pk-cc_bw-black-star-promos-bw02"
+ },
+ "pk-cc_mcdonald-s-black-white-2011-4": {
+  "source": "cards/pokemon/MCDONALD_S_BLACK_WHITE_2011/004.webp",
+  "ruleRef": "pk-cc_bw-black-star-promos-bw03"
+ },
+ "pk-cc_mcdonald-s-black-white-2011-6": {
+  "source": "cards/pokemon/MCDONALD_S_BLACK_WHITE_2011/006.webp",
+  "reference": "https://api.tcgdex.net/v2/en/cards/2011bw-6",
+  "rule": {
+   "subtypes": [
+    "Basic"
+   ],
+   "types": [
+    "Lightning"
+   ],
+   "hp": "60",
+   "attacks": [
+    {
+     "name": "Quick Attack",
+     "cost": [
+      "Lightning",
+      "Colorless"
+     ],
+     "convertedEnergyCost": 2,
+     "damage": "10+",
+     "text": "Flip a coin. If heads, this attack does 20 more damage.",
+     "nameIt": "Attacco Rapido",
+     "nameFr": "Vive-Attaque",
+     "textIt": "Lancia una moneta. Se esce testa, questo attacco infligge 20 danni in più.",
+     "textFr": "Lancez une pièce. Si c'est face, cette attaque inflige 20 dégâts supplémentaires."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fighting",
+     "value": "×2"
+    }
+   ],
+   "convertedRetreatCost": 1
+  }
+ },
+ "pk-cc_mcdonald-s-black-white-2011-7": {
+  "source": "cards/pokemon/MCDONALD_S_BLACK_WHITE_2011/007.webp",
+  "reference": "https://api.tcgdex.net/v2/en/cards/2011bw-7",
+  "rule": {
+   "subtypes": [
+    "Basic"
+   ],
+   "types": [
+    "Psychic"
+   ],
+   "hp": "60",
+   "attacks": [
+    {
+     "name": "Yawn",
+     "cost": [
+      "Psychic"
+     ],
+     "convertedEnergyCost": 1,
+     "damage": "",
+     "text": "The Defending Pokémon is now Asleep.",
+     "nameIt": "Sbadiglio",
+     "nameFr": "Bâillement",
+     "textIt": "Il Pokémon Difensore è Addormentato.",
+     "textFr": "Le Pokémon Défenseur est maintenant Endormi."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Psychic",
+     "value": "×2"
+    }
+   ],
+   "convertedRetreatCost": 1
+  }
+ },
+ "pk-cc_mcdonald-s-black-white-2011-8": {
+  "source": "cards/pokemon/MCDONALD_S_BLACK_WHITE_2011/008.webp",
+  "reference": "https://api.tcgdex.net/v2/en/cards/2011bw-8",
+  "rule": {
+   "subtypes": [
+    "Basic"
+   ],
+   "types": [
+    "Fighting"
+   ],
+   "hp": "70",
+   "attacks": [
+    {
+     "name": "Sand Tomb",
+     "cost": [
+      "Fighting",
+      "Colorless",
+      "Colorless"
+     ],
+     "convertedEnergyCost": 3,
+     "damage": "30",
+     "text": "The Defending Pokémon can’t retreat during your opponent’s next turn.",
+     "nameIt": "Sabbiotomba",
+     "nameFr": "Tourbi-Sable",
+     "textIt": "Durante il prossimo turno del tuo avversario, il Pokémon difensore non può ritirarsi.",
+     "textFr": "Le Pokémon Défenseur ne peut pas battre en retraite durant le prochain tour de votre adversaire."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Water",
+     "value": "×2"
+    }
+   ],
+   "convertedRetreatCost": 2
+  }
+ },
+ "pk-cc_mcdonald-s-black-white-2011-9": {
+  "source": "cards/pokemon/MCDONALD_S_BLACK_WHITE_2011/009.webp",
+  "reference": "https://api.tcgdex.net/v2/en/cards/2011bw-9",
+  "rule": {
+   "subtypes": [
+    "Basic"
+   ],
+   "types": [
+    "Darkness"
+   ],
+   "hp": "50",
+   "attacks": [
+    {
+     "name": "Scratch",
+     "cost": [
+      "Colorless"
+     ],
+     "convertedEnergyCost": 1,
+     "damage": "10",
+     "text": "",
+     "nameIt": "Graffio",
+     "nameFr": "Griffe"
+    },
+    {
+     "name": "Fury Swipes",
+     "cost": [
+      "Darkness",
+      "Colorless"
+     ],
+     "convertedEnergyCost": 2,
+     "damage": "10×",
+     "text": "Flip 3 coins. This attack does 10 damage times the number of heads.",
+     "nameIt": "Sfuriate",
+     "nameFr": "Combo-Griffe",
+     "textIt": "Lancia tre volte una moneta. Questo attacco infligge 10 danni ogni volta che esce testa.",
+     "textFr": "Lancez 3 pièces. Cette attaque inflige 10 dégâts multipliés par le nombre de côtés face."
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fighting",
+     "value": "×2"
+    }
+   ],
+   "convertedRetreatCost": 1,
+   "resistances": [
+    {
+     "type": "Psychic",
+     "value": "-20"
+    }
+   ]
+  }
+ },
+ "pk-cc_mcdonald-s-black-white-2011-10": {
+  "source": "cards/pokemon/MCDONALD_S_BLACK_WHITE_2011/010.webp",
+  "reference": "https://api.tcgdex.net/v2/en/cards/2011bw-10",
+  "rule": {
+   "subtypes": [
+    "Basic"
+   ],
+   "types": [
+    "Metal"
+   ],
+   "hp": "50",
+   "attacks": [
+    {
+     "name": "Charge Beam",
+     "cost": [
+      "Metal"
+     ],
+     "convertedEnergyCost": 1,
+     "damage": "10",
+     "text": "Flip a coin. If heads, attach an Energy card from your discard pile to this Pokémon.",
+     "nameIt": "Raggioscossa",
+     "nameFr": "Rayon Chargé",
+     "textIt": "Lancia una moneta. Se esce testa, assegna a questo Pokémon una carta Energia dalla tua pila degli scarti.",
+     "textFr": "Lancez une pièce. Si c'est face, cherchez une carte Énergie dans votre pile de défausse et attachez-la à ce Pokémon."
+    },
+    {
+     "name": "Irongrip",
+     "cost": [
+      "Metal",
+      "Colorless"
+     ],
+     "convertedEnergyCost": 2,
+     "damage": "20",
+     "text": "",
+     "nameIt": "Presa",
+     "nameFr": "Poigne de Fer"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fire",
+     "value": "×2"
+    }
+   ],
+   "convertedRetreatCost": 1,
+   "resistances": [
+    {
+     "type": "Psychic",
+     "value": "-20"
+    }
+   ]
+  }
+ },
+ "pk-cc_mcdonald-s-black-white-2011-11": {
+  "source": "cards/pokemon/MCDONALD_S_BLACK_WHITE_2011/011.webp",
+  "reference": "https://api.tcgdex.net/v2/en/cards/2011bw-11",
+  "rule": {
+   "subtypes": [
+    "Basic"
+   ],
+   "types": [
+    "Colorless"
+   ],
+   "hp": "40",
+   "attacks": [
+    {
+     "name": "Growl",
+     "cost": [
+      "Colorless"
+     ],
+     "convertedEnergyCost": 1,
+     "damage": "",
+     "text": "During your opponent’s next turn, any damage done by attacks from the Defending Pokémon is reduced by 20 (before applying Weakness and Resistance).",
+     "nameIt": "Ruggito",
+     "nameFr": "Rugissement",
+     "textIt": "Durante il prossimo turno del tuo avversario, i danni inflitti dagli attacchi del Pokémon difensore sono ridotti di 20, prima di aver applicato debolezza e resistenza.",
+     "textFr": "Lors du prochain tour de votre adversaire, les dégâts infligés par les attaques du Pokémon Défenseur sont réduits de 20 (avant application de la Faiblesse et de la Résistance)."
+    },
+    {
+     "name": "Gust",
+     "cost": [
+      "Colorless"
+     ],
+     "convertedEnergyCost": 1,
+     "damage": "10",
+     "text": "",
+     "nameIt": "Raffica",
+     "nameFr": "Tornade"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Lightning",
+     "value": "×2"
+    }
+   ],
+   "convertedRetreatCost": 1,
+   "resistances": [
+    {
+     "type": "Fighting",
+     "value": "-20"
+    }
+   ]
+  }
+ },
+ "pk-cc_2022-world-championships-deck-adp-006": {
+  "source": "cards/pokemon/2022_WORLD_CHAMPIONSHIPS_DECK_ADP/006.webp",
+  "ruleRef": "pk-cc_celebrations-006"
+ },
+ "pk-cc_battle-academy-2022-007": {
+  "source": "cards/pokemon/BATTLE_ACADEMY_2022/007.webp",
+  "ruleRef": "pk-cc_champion-s-path-007"
+ },
+ "pk-cc_xy-trainer-kit-sylveon-1": {
+  "source": "cards/pokemon/XY_TRAINER_KIT_SYLVEON/001.webp",
+  "ruleRef": "pk-cc_mcdonald-s-xy-2014-11"
+ },
+ "pk-cc_xy-trainer-kit-wigglytuff-1": {
+  "source": "cards/pokemon/XY_TRAINER_KIT_WIGGLYTUFF/001.webp",
+  "ruleRef": "pk-cc_kalos-starter-set-24"
+ },
+ "pk-cc_xy-base-set-17-vivillon-high-plains-orange": {
+  "source": "cards/pokemon/XY_BASE_SET/17_VIVILLON_HIGH_PLAINS_ORANGE.webp",
+  "ruleRef": "pk-cc_xy-base-set-17-vivillon"
+ },
+ "pk-cc_aquapolis-50a": {
+  "source": "cards/pokemon/AQUAPOLIS/50A.webp",
+  "reference": "https://github.com/tcgdex/cards-database/blob/master/data/E-Card/Aquapolis/50a.ts",
+  "rule": {
+   "subtypes": [
+    "Stage 1"
+   ],
+   "types": [
+    "Water"
+   ],
+   "hp": "70",
+   "attacks": [
+    {
+     "name": "Slash",
+     "nameFr": "Tranche",
+     "text": "",
+     "nameIt": "Lacerazione",
+     "cost": [
+      "Colorless",
+      "Colorless"
+     ],
+     "convertedEnergyCost": 2,
+     "damage": "20"
+    },
+    {
+     "name": "Distortion Beam",
+     "nameFr": "Rayon de distorsion",
+     "text": "Flip a coin. If heads, the Defending Pokémon is now Asleep. If tails, the Defending Pokémon is now Confused.",
+     "textFr": "Lancez une pièce. Si c'est face, le Pokémon Défenseur est maintenant Endormi. Si c'est pile, le Pokémon Défenseur est maintenant Confus.",
+     "nameIt": "Manipolaraggio",
+     "textIt": "Lancia una moneta. Se esce testa, il Pokémon Difensore è Addormentato. Se esce croce, il Pokémon Difensore è Confuso.",
+     "cost": [
+      "Psychic",
+      "Colorless",
+      "Colorless"
+     ],
+     "convertedEnergyCost": 3,
+     "damage": "30"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Lightning",
+     "value": "×2"
+    }
+   ],
+   "convertedRetreatCost": 1,
+   "evolvesFrom": "Psyduck"
+  }
+ },
+ "pk-cc_aquapolis-50b": {
+  "source": "cards/pokemon/AQUAPOLIS/50B.webp",
+  "ruleRef": "pk-cc_aquapolis-50a"
+ },
+ "pk-cc_aquapolis-74a": {
+  "source": "cards/pokemon/AQUAPOLIS/74A.webp",
+  "reference": "https://github.com/tcgdex/cards-database/blob/master/data/E-Card/Aquapolis/74a.ts",
+  "rule": {
+   "subtypes": [
+    "Basic"
+   ],
+   "types": [
+    "Psychic"
+   ],
+   "hp": "50",
+   "attacks": [
+    {
+     "name": "Sleep Inducer",
+     "nameFr": "Poussododo",
+     "text": "Flip a coin. If heads, choose 1 of your opponent's Benched Pokémon and switch the Defending Pokémon with it. The new Defending Pokémon is now Asleep.",
+     "textFr": "Lancez une pièce. Si c'est face, choisissez un des Pokémon du Banc de votre adversaire et échangez-le contre le Pokémon Défenseur. Le nouveau Pokémon Défenseur est maintenant Endormi.",
+     "nameIt": "Induci-Sonno",
+     "cost": [
+      "Psychic"
+     ],
+     "convertedEnergyCost": 1,
+     "damage": ""
+    },
+    {
+     "name": "Tackle",
+     "nameFr": "Charge",
+     "text": "",
+     "nameIt": "Azione",
+     "cost": [
+      "Colorless",
+      "Colorless"
+     ],
+     "convertedEnergyCost": 2,
+     "damage": "20"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Psychic",
+     "value": "×2"
+    }
+   ],
+   "convertedRetreatCost": 1
+  }
+ },
+ "pk-cc_aquapolis-74b": {
+  "source": "cards/pokemon/AQUAPOLIS/74B.webp",
+  "ruleRef": "pk-cc_aquapolis-74a"
+ },
+ "pk-cc_aquapolis-95a": {
+  "source": "cards/pokemon/AQUAPOLIS/95A.webp",
+  "reference": "https://github.com/tcgdex/cards-database/blob/master/data/E-Card/Aquapolis/95a.ts",
+  "rule": {
+   "subtypes": [
+    "Basic"
+   ],
+   "types": [
+    "Psychic"
+   ],
+   "hp": "50",
+   "attacks": [
+    {
+     "name": "Mind Shock",
+     "nameFr": "Choc mémoriel",
+     "text": "Don't apply Weakness and Resistance.",
+     "textFr": "N'appliquez ni la Faiblesse, ni la Résistance.",
+     "nameIt": "Shock Mentale",
+     "textIt": "Non applicare Debolezza e Resistenza.",
+     "cost": [
+      "Psychic",
+      "Colorless"
+     ],
+     "convertedEnergyCost": 2,
+     "damage": "20"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Psychic",
+     "value": "×2"
+    }
+   ],
+   "convertedRetreatCost": 1,
+   "abilities": [
+    {
+     "name": "Energy Barrier",
+     "nameFr": "Barrière d'énergie",
+     "text": "If Mr. Mime would be damaged by an attack, reduce that damage by 10 for each basic Energy card attached to Mr. Mime. The maximum amount of damage that can be reduced by Energy Barrier is 20.",
+     "textFr": "Si M. Mime devait subir les dégâts d'une attaque, réduisez ces dégâts de 10 pour chaque carte Énergie de base attachée à M. Mime. La quantité maximum de dégâts pouvant être réduits par la Barrière d'énergie est 20.",
+     "type": "Poké-Body"
+    }
+   ]
+  }
+ },
+ "pk-cc_aquapolis-95b": {
+  "source": "cards/pokemon/AQUAPOLIS/95B.webp",
+  "ruleRef": "pk-cc_aquapolis-95a"
+ },
+ "pk-cc_aquapolis-103a": {
+  "source": "cards/pokemon/AQUAPOLIS/103A.webp",
+  "reference": "https://github.com/tcgdex/cards-database/blob/master/data/E-Card/Aquapolis/103a.ts",
+  "rule": {
+   "subtypes": [
+    "Basic"
+   ],
+   "types": [
+    "Colorless"
+   ],
+   "hp": "40",
+   "attacks": [
+    {
+     "name": "Data Sort",
+     "nameFr": "Tri de données",
+     "text": "Flip a coin. If heads, choose a Trainer card from your discard pile, show it to your opponent, and then shuffle it into your deck.",
+     "textFr": "Lancez une pièce. Si c'est face, choisissez une carte Dresseur de votre pile de défausse, montrez-la à votre adversaire, et mélangez-la ensuite dans votre deck.",
+     "cost": [
+      "Colorless"
+     ],
+     "convertedEnergyCost": 1,
+     "damage": ""
+    },
+    {
+     "name": "Peck",
+     "nameFr": "Koud'bec",
+     "text": "",
+     "nameIt": "Beccata",
+     "cost": [
+      "Colorless"
+     ],
+     "convertedEnergyCost": 1,
+     "damage": "10"
+    }
+   ],
+   "weaknesses": [
+    {
+     "type": "Fighting",
+     "value": "×2"
+    }
+   ],
+   "convertedRetreatCost": 1
+  }
+ },
+ "pk-cc_aquapolis-103b": {
+  "source": "cards/pokemon/AQUAPOLIS/103B.webp",
+  "ruleRef": "pk-cc_aquapolis-103a"
+ },
+ "pk-jp_the-town-on-no-map-021": {
+  "source": "cards/pokemon/THE_TOWN_ON_NO_MAP_JP/021_JAP.webp",
+  "ruleRef": "pk-cc_aquapolis-50a"
+ },
+ "pk-jp_the-town-on-no-map-021-v-unlimited-non-holo": {
+  "source": "cards/pokemon/THE_TOWN_ON_NO_MAP_JP/021_UNLIMITED_NON_HOLO_JAP.webp",
+  "ruleRef": "pk-cc_aquapolis-50a"
+ },
+ "pk-jp_the-town-on-no-map-040": {
+  "source": "cards/pokemon/THE_TOWN_ON_NO_MAP_JP/040_JAP.webp",
+  "ruleRef": "pk-cc_aquapolis-74a"
+ },
+ "pk-jp_the-town-on-no-map-040-v-unlimited-non-holo": {
+  "source": "cards/pokemon/THE_TOWN_ON_NO_MAP_JP/040_UNLIMITED_NON_HOLO_JAP.webp",
+  "ruleRef": "pk-cc_aquapolis-74a"
+ },
+ "pk-jp_the-town-on-no-map-043": {
+  "source": "cards/pokemon/THE_TOWN_ON_NO_MAP_JP/043_JAP.webp",
+  "ruleRef": "pk-cc_aquapolis-95a"
+ },
+ "pk-jp_the-town-on-no-map-043-v-unlimited-non-holo": {
+  "source": "cards/pokemon/THE_TOWN_ON_NO_MAP_JP/043_UNLIMITED_NON_HOLO_JAP.webp",
+  "ruleRef": "pk-cc_aquapolis-95a"
+ },
+ "pk-jp_the-town-on-no-map-059": {
+  "source": "cards/pokemon/THE_TOWN_ON_NO_MAP_JP/059_JAP.webp",
+  "ruleRef": "pk-cc_aquapolis-103a"
+ },
+ "pk-cc_swsh-black-star-promos-swsh299": {
+  "source": "cards/pokemon/SWSH_BLACK_STAR_PROMOS/SWSH299.webp",
+  "ruleRef": "pk-cc_astral-radiance-170"
+ },
+ "pk-cc_sv-black-star-promos-189": {
+  "source": "cards/pokemon/SV_BLACK_STAR_PROMOS/189.webp",
+  "ruleRef": "pk-cc_ascended-heroes-136"
+ },
+ "pk-cc_sv-black-star-promos-203": {
+  "source": "cards/pokemon/SV_BLACK_STAR_PROMOS/203.webp",
+  "ruleRef": "pk-cc_destined-rivals-082"
+ },
+ "pk-cc_me-black-star-promos-010": {
+  "source": "cards/pokemon/ME_BLACK_STAR_PROMOS/010.webp",
+  "ruleRef": "pk-cc_mega-evolution-base-set-076"
+ },
+ "pk-cc_me-black-star-promos-009": {
+  "source": "cards/pokemon/ME_BLACK_STAR_PROMOS/009.webp",
+  "ruleRef": "pk-cc_me-black-star-promos-003"
+ },
+ "pk-cc_me-black-star-promos-070": {
+  "source": "cards/pokemon/ME_BLACK_STAR_PROMOS/070.webp",
+  "ruleRef": "pk-cc_perfect-order-044"
+ },
+ "pk-cc_me-black-star-promos-080": {
+  "source": "cards/pokemon/ME_BLACK_STAR_PROMOS/080.webp",
+  "ruleRef": "pk-cc_chaos-rising-011-v-reverse-holo-30th-anniversary-stamp"
+ },
+ "pk-cc_me-black-star-promos-088": {
+  "source": "cards/pokemon/ME_BLACK_STAR_PROMOS/088.webp",
+  "ruleRef": "pk-cc_pitch-black-056"
+ },
+ "pk-cc_me-black-star-promos-117": {
+  "source": "cards/pokemon/ME_BLACK_STAR_PROMOS/117.webp",
+  "ruleRef": "pk-cc_delta-reign-026"
+ },
+ "pk-jp_time-gazer-025": {
+  "source": "cards/pokemon/TIME_GAZER_JP/025_JAP.webp",
+  "ruleRef": "pk-cc_astral-radiance-170"
+ },
+ "pk-jp_battle-partners-108": {
+  "source": "cards/pokemon/BATTLE_PARTNERS_JP/108_JAP.webp",
+  "ruleRef": "pk-cc_ascended-heroes-136"
+ },
+ "pk-jp_the-glory-of-team-rocket-103": {
+  "source": "cards/pokemon/THE_GLORY_OF_TEAM_ROCKET_JP/103_JAP.webp",
+  "ruleRef": "pk-cc_destined-rivals-082"
+ },
+ "pk-jp_mega-brave-068": {
+  "source": "cards/pokemon/MEGA_BRAVE_JP/068_JAP.webp",
+  "ruleRef": "pk-cc_mega-evolution-base-set-076"
+ },
+ "pk-jp_mega-symphonia-071": {
+  "source": "cards/pokemon/MEGA_SYMPHONIA_JP/071_JAP.webp",
+  "ruleRef": "pk-cc_me-black-star-promos-003"
+ },
+ "pk-jp_nihil-zero-089": {
+  "source": "cards/pokemon/NIHIL_ZERO_JP/089_JAP.webp",
+  "ruleRef": "pk-cc_perfect-order-044"
+ },
+ "pk-jp_ninja-spinner-085": {
+  "source": "cards/pokemon/NINJA_SPINNER_JP/085_JAP.webp",
+  "ruleRef": "pk-cc_chaos-rising-011-v-reverse-holo-30th-anniversary-stamp"
+ },
+ "pk-jp_abyss-eye-090": {
+  "source": "cards/pokemon/ABYSS_EYE_JP/090_JAP.webp",
+  "ruleRef": "pk-cc_pitch-black-056"
+ },
+ "pk-jp_storm-emeralda-080": {
+  "source": "cards/pokemon/STORM_EMERALDA_JP/080_JAP.webp",
+  "ruleRef": "pk-cc_delta-reign-026"
+ },
+ "pk-cc_bw-trainer-kit-excadrill-17": {
+  "source": "cards/pokemon/BW_TRAINER_KIT_EXCADRILL/017.webp",
+  "ruleRef": "pk-cc_emerging-powers-56"
+ },
+ "pk-cc_bw-trainer-kit-zoroark-17": {
+  "source": "cards/pokemon/BW_TRAINER_KIT_ZOROARK/017.webp",
+  "ruleRef": "pk-cc_emerging-powers-67"
+ },
+ "pk-cc_xy-trainer-kit-sylveon-15": {
+  "source": "cards/pokemon/XY_TRAINER_KIT_SYLVEON/015.webp",
+  "ruleRef": "pk-cc_xy-black-star-promos-xy04"
+ },
+ "pk-cc_xy-trainer-kit-latios-13": {
+  "source": "cards/pokemon/XY_TRAINER_KIT_LATIOS/013.webp",
+  "ruleRef": "pk-cc_xy-black-star-promos-xy65"
+ },
+ "pk-cc_sm-trainer-kit-alolan-raichu-14": {
+  "source": "cards/pokemon/SM_TRAINER_KIT_ALOLAN_RAICHU/014.webp",
+  "ruleRef": "pk-cc_sm-black-star-promos-sm86"
+ },
+ "pk-cc_sm-trainer-kit-alolan-raichu-17": {
+  "source": "cards/pokemon/SM_TRAINER_KIT_ALOLAN_RAICHU/017.webp",
+  "ruleRef": "pk-cc_sm-black-star-promos-sm65"
  }
 }

@@ -4046,5 +4046,882 @@
       "textIt": "Una volta durante il proprio turno, ciascun giocatore può curare 10 danni da ciascuno dei propri Pokémon. Se cura dei danni in questo modo, il suo turno termina.",
       "textFr": "Une fois pendant son tour, chaque joueur peut soigner 10 dégâts de chacun de ses Pokémon. S’il soigne des dégâts de cette façon, son tour se termine."
     }
-  ]
+  ],
+  "prints": {
+    "pk-cc_crimson-invasion-120": {
+      "source": "cards/pokemon/CRIMSON_INVASION/120.webp",
+      "translations": [
+        "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/SM4/SM4_IT_120.png",
+        "https://assets.pokemon.com/assets/cms2-fr-fr/img/cards/web/SM4/SM4_FR_120.png"
+      ],
+      "text": "You can play this card only if you have more Prize cards remaining than your opponent.\n\nSwitch 1 of your opponent’s Benched Pokémon with their Active Pokémon.",
+      "textIt": "Puoi giocare questa carta solo se hai più carte Premio rimanenti del tuo avversario.\n\nScambia uno dei Pokémon nella panchina del tuo avversario con il suo Pokémon attivo.",
+      "textFr": "Vous pouvez jouer cette carte seulement s’il vous reste plus de cartes Récompense que votre adversaire.\n\nÉchangez l’un des Pokémon de Banc de votre adversaire avec son Pokémon Actif."
+    },
+    "pk-cc_shining-legends-67": {
+      "source": "cards/pokemon/SHINING_LEGENDS/067.webp",
+      "translations": [
+        "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/SM35/SM35_IT_67.png",
+        "https://assets.pokemon.com/assets/cms2-fr-fr/img/cards/web/SM35/SM35_FR_67.png"
+      ],
+      "text": "Switch your Active Pokémon with 1 of your Benched Pokémon.",
+      "textIt": "Scambia il tuo Pokémon attivo con uno dei tuoi Pokémon in panchina.",
+      "textFr": "Échangez votre Pokémon Actif avec l’un de vos Pokémon de Banc."
+    },
+    "pk-cc_cosmic-eclipse-190": {
+      "source": "cards/pokemon/COSMIC_ECLIPSE/190.webp",
+      "translations": [
+        "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/SM12/SM12_IT_190.png",
+        "https://assets.pokemon.com/assets/cms2-fr-fr/img/cards/web/SM12/SM12_FR_190.png"
+      ],
+      "text": "If the Pokémon this card is attached to has the Dragon Claw attack, it can use the GX attack on this card. (You still need the necessary Energy to use this attack.)\n\nDestructive Drake GX 80×\nDiscard all basic Energy from this Pokémon. This attack does 80 damage for each card you discarded in this way. (You can’t use more than 1 GX attack in a game.)",
+      "textIt": "Se il Pokémon a cui è assegnata questa carta ha l’attacco Dragartigli, può usare l’attacco GX di questa carta. Devi comunque avere l’Energia necessaria per usare questo attacco.\n\nDragoschianto Fatale GX 80×\nScarta tutte le Energie base assegnate a questo Pokémon. Questo attacco infligge 80 danni per ogni carta che hai scartato in questo modo. Non puoi usare più di un attacco GX a partita.",
+      "textFr": "Si le Pokémon auquel cette carte est attachée a l’attaque Dracogriffe, il peut utiliser l’attaque GX sur cette carte. (Vous avez toujours besoin de l’Énergie nécessaire pour utiliser cette attaque.)\n\nDestruction Draconique GX 80×\nDéfaussez toute l’Énergie de base de ce Pokémon. Cette attaque inflige 80 dégâts pour chaque carte défaussée de cette façon. (Vous ne pouvez utiliser qu’une attaque GX par partie.)"
+    },
+    "pk-cc_2022-world-championships-deck-the-shape-of-mew-064": {
+      "source": "cards/pokemon/2022_WORLD_CHAMPIONSHIPS_DECK_THE_SHAPE_OF_MEW/064.webp",
+      "reference": "pk-cc_champion-s-path-064",
+      "translations": [
+        "cards/pokemon/CHAMPION_S_PATH/064.webp"
+      ],
+      "text": "Look at the top 5 cards of your deck, choose 1 of them, and shuffle the other cards back into your deck. Then, put the card you chose on top of your deck.",
+      "textIt": "Guarda le prime cinque carte del tuo mazzo, scegline una e rimischia le altre carte nel tuo mazzo. Poi metti la carta che hai scelto in cima al tuo mazzo.",
+      "textFr": "Regardez les 5 cartes du dessus de votre deck, choisissez l'une d'elles, puis mélangez les autres cartes avec votre deck. Ensuite, placez la carte que vous avez choisie sur le dessus de votre deck."
+    },
+    "pk-cc_hs-trainer-kit-raichu-1": {
+      "source": "cards/pokemon/HS_TRAINER_KIT_RAICHU/001.webp",
+      "reference": "pk-cc_heartgold-soulsilver-94",
+      "translations": [
+        "cards/pokemon/HEARTGOLD_SOULSILVER/094.webp",
+        "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/HGSS1/HGSS1_IT_94.png"
+      ],
+      "text": "Choose 1 of your Pokémon. Flip 2 coins. For each heads, remove 3 damage counters from that Pokémon.",
+      "textIt": "Scegli 1 dei tuoi Pokémon. Lancia 2 volte una moneta. Per ogni testa, togli 3 segnalini danno da quel Pokémon.",
+      "textFr": "Choisissez l’un de vos Pokémon. Lancez 2 pièces. Pour chaque face, retirez 3 marqueurs de dégâts de ce Pokémon."
+    },
+    "pk-cc_me-black-star-promos-092": {
+      "source": "cards/pokemon/ME_BLACK_STAR_PROMOS/092.webp",
+      "reference": "pk-cc_sv-black-star-promos-224",
+      "translations": [
+        "cards/pokemon/SV_BLACK_STAR_PROMOS/224.webp"
+      ],
+      "text": "The Retreat Cost of each Psyduck in play (both yours and your opponent's) is {C} less.",
+      "textIt": "Il costo di ritirata di ciascuno Psyduck in gioco, sia tuo che del tuo avversario, è ridotto di {C}.",
+      "textFr": "Le Coût de Retraite de chacun des Psykokwak en jeu (les vôtres et ceux de votre adversaire) est diminué de {C}."
+    }
+  },
+  "titlesIt": {
+    "pk-ecard1-139": {
+      "en": "Dual Ball",
+      "name": "Palla Doppia",
+      "source": "https://wiki.pokemoncentral.it/Expedition_(GCC)"
+    },
+    "pk-ecard1-140": {
+      "en": "Energy Removal 2",
+      "name": "Distruzione di Energia 2",
+      "source": "https://wiki.pokemoncentral.it/Expedition_(GCC)"
+    },
+    "pk-ecard1-141": {
+      "en": "Energy Restore",
+      "name": "Ripristina Energia",
+      "source": "https://wiki.pokemoncentral.it/Expedition_(GCC)"
+    },
+    "pk-ecard1-146": {
+      "en": "Pokémon Reversal",
+      "name": "Contropiede Pokémon",
+      "source": "https://wiki.pokemoncentral.it/Expedition_(GCC)"
+    },
+    "pk-ecard1-148": {
+      "en": "Professor Elm's Training Method",
+      "name": "Metodo d'addestramento del Professor Elm",
+      "source": "https://wiki.pokemoncentral.it/Expedition_(GCC)"
+    },
+    "pk-ecard1-149": {
+      "en": "Professor Oak's Research",
+      "name": "La ricerca del Professor Oak",
+      "source": "https://wiki.pokemoncentral.it/Expedition_(GCC)"
+    },
+    "pk-ecard1-150": {
+      "en": "Strength Charm",
+      "name": "Frammento della Forza",
+      "source": "https://wiki.pokemoncentral.it/Expedition_(GCC)"
+    },
+    "pk-ecard1-152": {
+      "en": "Warp Point",
+      "name": "Punto di Curvatura",
+      "source": "https://wiki.pokemoncentral.it/Expedition_(GCC)"
+    },
+    "pk-ecard1-154": {
+      "en": "Full Heal",
+      "name": "Recupero Totale",
+      "source": "https://wiki.pokemoncentral.it/Expedition_(GCC)"
+    },
+    "pk-ecard1-156": {
+      "en": "Potion",
+      "name": "Pozione Magica",
+      "source": "https://wiki.pokemoncentral.it/Expedition_(GCC)"
+    },
+    "pk-cc_skyridge-119": {
+      "en": "Ancient Ruins",
+      "name": "Rovine Antiche",
+      "source": "https://wiki.pokemoncentral.it/Skyridge_(GCC)"
+    },
+    "pk-cc_skyridge-120": {
+      "en": "Relic Hunter",
+      "name": "Cacciatore di Reliquie",
+      "source": "https://wiki.pokemoncentral.it/Skyridge_(GCC)"
+    },
+    "pk-cc_skyridge-122": {
+      "en": "Crystal Shard",
+      "name": "Frammento Cristallino",
+      "source": "https://wiki.pokemoncentral.it/Skyridge_(GCC)"
+    },
+    "pk-cc_skyridge-123": {
+      "en": "Desert Shaman",
+      "name": "Shamano del Deserto",
+      "source": "https://wiki.pokemoncentral.it/Skyridge_(GCC)"
+    },
+    "pk-cc_skyridge-124": {
+      "en": "Fast Ball",
+      "name": "Palla Rapida",
+      "source": "https://wiki.pokemoncentral.it/Skyridge_(GCC)"
+    },
+    "pk-cc_skyridge-129": {
+      "en": "Miracle Sphere α",
+      "name": "Sfera Miracolosa α",
+      "source": "https://wiki.pokemoncentral.it/Skyridge_(GCC)"
+    },
+    "pk-cc_skyridge-130": {
+      "en": "Miracle Sphere β",
+      "name": "Sfera Miracolosa β",
+      "source": "https://wiki.pokemoncentral.it/Skyridge_(GCC)"
+    },
+    "pk-cc_skyridge-131": {
+      "en": "Miracle Sphere γ",
+      "name": "Sfera Miracolosa γ",
+      "source": "https://wiki.pokemoncentral.it/Skyridge_(GCC)"
+    },
+    "pk-cc_skyridge-132": {
+      "en": "Mirage Stadium",
+      "name": "Stadio Miraggio",
+      "source": "https://wiki.pokemoncentral.it/Skyridge_(GCC)"
+    },
+    "pk-cc_skyridge-133": {
+      "en": "Mystery Plate α",
+      "name": "Piatto Misterioso α",
+      "source": "https://wiki.pokemoncentral.it/Skyridge_(GCC)"
+    },
+    "pk-cc_skyridge-134": {
+      "en": "Mystery Plate β",
+      "name": "Piatto Misterioso β",
+      "source": "https://wiki.pokemoncentral.it/Skyridge_(GCC)"
+    },
+    "pk-cc_skyridge-135": {
+      "en": "Mystery Plate γ",
+      "name": "Piatto Misterioso γ",
+      "source": "https://wiki.pokemoncentral.it/Skyridge_(GCC)"
+    },
+    "pk-cc_skyridge-136": {
+      "en": "Mystery Plate δ",
+      "name": "Piatto Misterioso δ",
+      "source": "https://wiki.pokemoncentral.it/Skyridge_(GCC)"
+    },
+    "pk-cc_skyridge-137": {
+      "en": "Mystery Zone",
+      "name": "Zona del Mistero",
+      "source": "https://wiki.pokemoncentral.it/Skyridge_(GCC)"
+    },
+    "pk-cc_skyridge-139": {
+      "en": "Star Piece",
+      "name": "Pezzo di Stella",
+      "source": "https://wiki.pokemoncentral.it/Skyridge_(GCC)"
+    },
+    "pk-cc_skyridge-141": {
+      "en": "Underground Lake",
+      "name": "Lago Sotterraneo",
+      "source": "https://wiki.pokemoncentral.it/Skyridge_(GCC)"
+    },
+    "pk-FOSSIL-60": {
+      "en": "Gambler",
+      "name": "Gioco d'Azzardo",
+      "source": "https://wiki.pokemoncentral.it/Fossil_(GCC)"
+    },
+    "pk-TEAM_ROCKET-16": {
+      "en": "Rocket's Sneak Attack",
+      "name": "Attacco a Sorpresa del Team Rocket",
+      "source": "https://wiki.pokemoncentral.it/Team_Rocket_(GCC)"
+    },
+    "pk-TEAM_ROCKET-72": {
+      "en": "Rocket's Sneak Attack",
+      "name": "Attacco a Sorpresa del Team Rocket",
+      "source": "https://wiki.pokemoncentral.it/Team_Rocket_(GCC)"
+    },
+    "pk-TEAM_ROCKET-73": {
+      "en": "The Boss's Way",
+      "name": "Alla Maniera del Capo",
+      "source": "https://wiki.pokemoncentral.it/Team_Rocket_(GCC)"
+    },
+    "pk-TEAM_ROCKET-75": {
+      "en": "Digger",
+      "name": "Scavatrappole",
+      "source": "https://wiki.pokemoncentral.it/Team_Rocket_(GCC)"
+    },
+    "pk-TEAM_ROCKET-76": {
+      "en": "Imposter Oak's Revenge",
+      "name": "La Vendetta del Professor Oak, l'Impostore",
+      "source": "https://wiki.pokemoncentral.it/Team_Rocket_(GCC)"
+    },
+    "pk-TEAM_ROCKET-77": {
+      "en": "Nightly Garbage Run",
+      "name": "Raccolta Notturna della Spazzatura",
+      "source": "https://wiki.pokemoncentral.it/Team_Rocket_(GCC)"
+    },
+    "pk-TEAM_ROCKET-78": {
+      "en": "Goop Gas Attack",
+      "name": "Gas stupidifero",
+      "source": "https://wiki.pokemoncentral.it/Team_Rocket_(GCC)"
+    },
+    "pk-neo1-85": {
+      "en": "Energy Charge",
+      "name": "Carica Energia",
+      "source": "https://wiki.pokemoncentral.it/Neo_Genesis_(GCC)"
+    },
+    "pk-neo3-60": {
+      "en": "Balloon Berry",
+      "name": "Bacca Pallone",
+      "source": "https://wiki.pokemoncentral.it/Neo_Revelation_(GCC)"
+    },
+    "pk-neo4-100": {
+      "en": "Lucky Stadium",
+      "name": "Stadio Fortuna",
+      "source": "https://wiki.pokemoncentral.it/Neo_Destiny_(GCC)"
+    },
+    "pk-cc_ex-ruby-sapphire-81": {
+      "en": "Energy Restore",
+      "name": "Ripristina Energia",
+      "source": "https://wiki.pokemoncentral.it/EX_Rubino_%26_Zaffiro_(GCC)"
+    },
+    "pk-cc_ex-ruby-sapphire-87": {
+      "en": "Pokémon Reversal",
+      "name": "Contropiede Pokémon",
+      "source": "https://wiki.pokemoncentral.it/EX_Rubino_%26_Zaffiro_(GCC)"
+    },
+    "pk-cc_ex-ruby-sapphire-91": {
+      "en": "Potion",
+      "name": "Pozione Magica",
+      "source": "https://wiki.pokemoncentral.it/EX_Rubino_%26_Zaffiro_(GCC)"
+    },
+    "pk-cc_ex-sandstorm-86": {
+      "en": "Double Full Heal",
+      "name": "Doppio Recupero Totale",
+      "source": "https://wiki.pokemoncentral.it/EX_Tempesta_di_Sabbia_(GCC)"
+    },
+    "pk-cc_ex-sandstorm-90": {
+      "en": "Claw Fossil",
+      "name": "Artiglio Fossile",
+      "source": "https://wiki.pokemoncentral.it/EX_Tempesta_di_Sabbia_(GCC)"
+    },
+    "pk-cc_ex-sandstorm-92": {
+      "en": "Root Fossil",
+      "name": "Radice Fossile",
+      "source": "https://wiki.pokemoncentral.it/EX_Tempesta_di_Sabbia_(GCC)"
+    },
+    "pk-cc_ex-dragon-82": {
+      "en": "Balloon Berry",
+      "name": "Bacca Pallone",
+      "source": "https://wiki.pokemoncentral.it/EX_Drago_(GCC)"
+    },
+    "pk-cc_ex-team-magma-vs-team-aqua-72": {
+      "en": "Dual Ball",
+      "name": "Palla Doppia",
+      "source": "https://wiki.pokemoncentral.it/EX_Team_Magma_vs_Team_Idro_(GCC)"
+    },
+    "pk-cc_ex-team-magma-vs-team-aqua-74": {
+      "en": "Strength Charm",
+      "name": "Malia della Forza",
+      "source": "https://wiki.pokemoncentral.it/EX_Team_Magma_vs_Team_Idro_(GCC)"
+    },
+    "pk-cc_ex-team-magma-vs-team-aqua-75": {
+      "en": "Team Aqua Ball",
+      "name": "Sfera del Team Idro",
+      "source": "https://wiki.pokemoncentral.it/EX_Team_Magma_vs_Team_Idro_(GCC)"
+    },
+    "pk-cc_ex-team-magma-vs-team-aqua-80": {
+      "en": "Team Magma Ball",
+      "name": "Sfera del Team Magma",
+      "source": "https://wiki.pokemoncentral.it/EX_Team_Magma_vs_Team_Idro_(GCC)"
+    },
+    "pk-cc_ex-team-magma-vs-team-aqua-85": {
+      "en": "Warp Point",
+      "name": "Punto di Curvatura",
+      "source": "https://wiki.pokemoncentral.it/EX_Team_Magma_vs_Team_Idro_(GCC)"
+    },
+    "pk-cc_ex-firered-leafgreen-88": {
+      "en": "Celio's Network",
+      "name": "Network di Celio",
+      "source": "https://wiki.pokemoncentral.it/EX_RossoFuoco_e_VerdeFoglia_(GCC)"
+    },
+    "pk-cc_ex-firered-leafgreen-97": {
+      "en": "Pokémon Reversal",
+      "name": "Contropiede Pokémon",
+      "source": "https://wiki.pokemoncentral.it/EX_RossoFuoco_e_VerdeFoglia_(GCC)"
+    },
+    "pk-cc_ex-firered-leafgreen-101": {
+      "en": "Potion",
+      "name": "Pozione Magica",
+      "source": "https://wiki.pokemoncentral.it/EX_RossoFuoco_e_VerdeFoglia_(GCC)"
+    },
+    "pk-cc_ex-deoxys-84": {
+      "en": "Balloon Berry",
+      "name": "Bacca Pallone",
+      "source": "https://wiki.pokemoncentral.it/EX_Deoxys_(GCC)"
+    },
+    "pk-cc_ex-deoxys-85": {
+      "en": "Crystal Shard",
+      "name": "Frammento Cristallino",
+      "source": "https://wiki.pokemoncentral.it/EX_Deoxys_(GCC)"
+    },
+    "pk-cc_ex-deoxys-86": {
+      "en": "Energy Charge",
+      "name": "Carica Energetica",
+      "source": "https://wiki.pokemoncentral.it/EX_Deoxys_(GCC)"
+    },
+    "pk-cc_ex-deoxys-92": {
+      "en": "Strength Charm",
+      "name": "Malia della Forza",
+      "source": "https://wiki.pokemoncentral.it/EX_Deoxys_(GCC)"
+    },
+    "pk-cc_ex-emerald-76": {
+      "en": "Double Full Heal",
+      "name": "Doppio Recupero Totale",
+      "source": "https://wiki.pokemoncentral.it/EX_Smeraldo_(GCC)"
+    },
+    "pk-cc_ex-unseen-forces-88": {
+      "en": "Pokémon Reversal",
+      "name": "Contropiede Pokémon",
+      "source": "https://wiki.pokemoncentral.it/EX_Forze_Segrete_(GCC)"
+    },
+    "pk-cc_ex-unseen-forces-89": {
+      "en": "Professor Elm's Training Method",
+      "name": "Sistema d'Allenamento del Prof. Elm",
+      "source": "https://wiki.pokemoncentral.it/EX_Forze_Segrete_(GCC)"
+    },
+    "pk-cc_ex-unseen-forces-93": {
+      "en": "Warp Point",
+      "name": "Punto di Curvatura",
+      "source": "https://wiki.pokemoncentral.it/EX_Forze_Segrete_(GCC)"
+    },
+    "pk-cc_ex-delta-species-89": {
+      "en": "Dual Ball",
+      "name": "Palla Doppia",
+      "source": "https://wiki.pokemoncentral.it/EX_Specie_Delta_(GCC)"
+    },
+    "pk-cc_ex-delta-species-101": {
+      "en": "Potion",
+      "name": "Pozione Magica",
+      "source": "https://wiki.pokemoncentral.it/EX_Specie_Delta_(GCC)"
+    },
+    "pk-cc_ex-legend-maker-78": {
+      "en": "Claw Fossil",
+      "name": "Artiglio Fossile",
+      "source": "https://wiki.pokemoncentral.it/EX_La_Leggenda_di_Mew_(GCC)"
+    },
+    "pk-cc_ex-legend-maker-80": {
+      "en": "Root Fossil",
+      "name": "Radice Fossile",
+      "source": "https://wiki.pokemoncentral.it/EX_La_Leggenda_di_Mew_(GCC)"
+    },
+    "pk-cc_ex-holon-phantoms-91": {
+      "en": "Claw Fossil",
+      "name": "Artiglio Fossile",
+      "source": "https://wiki.pokemoncentral.it/EX_Fantasmi_di_Holon_(GCC)"
+    },
+    "pk-cc_ex-holon-phantoms-93": {
+      "en": "Root Fossil",
+      "name": "Radice Fossile",
+      "source": "https://wiki.pokemoncentral.it/EX_Fantasmi_di_Holon_(GCC)"
+    },
+    "pk-cc_ex-crystal-guardians-73": {
+      "en": "Celio's Network",
+      "name": "Network di Celio",
+      "source": "https://wiki.pokemoncentral.it/EX_Guardiani_dei_Cristalli_(GCC)"
+    },
+    "pk-cc_ex-crystal-guardians-76": {
+      "en": "Crystal Shard",
+      "name": "Frammento Cristallino",
+      "source": "https://wiki.pokemoncentral.it/EX_Guardiani_dei_Cristalli_(GCC)"
+    },
+    "pk-cc_ex-crystal-guardians-77": {
+      "en": "Double Full Heal",
+      "name": "Doppio Recupero Totale",
+      "source": "https://wiki.pokemoncentral.it/EX_Guardiani_dei_Cristalli_(GCC)"
+    },
+    "pk-cc_ex-crystal-guardians-78": {
+      "en": "Dual Ball",
+      "name": "Palla Doppia",
+      "source": "https://wiki.pokemoncentral.it/EX_Guardiani_dei_Cristalli_(GCC)"
+    },
+    "pk-cc_ex-crystal-guardians-84": {
+      "en": "Warp Point",
+      "name": "Punto di Curvatura",
+      "source": "https://wiki.pokemoncentral.it/EX_Guardiani_dei_Cristalli_(GCC)"
+    },
+    "pk-cc_ex-crystal-guardians-87": {
+      "en": "Potion",
+      "name": "Pozione Magica",
+      "source": "https://wiki.pokemoncentral.it/EX_Guardiani_dei_Cristalli_(GCC)"
+    },
+    "pk-cc_ex-dragon-frontiers-79": {
+      "en": "Professor Elm's Training Method",
+      "name": "Sistema d'Allenamento del Prof. Elm",
+      "source": "https://wiki.pokemoncentral.it/EX_L%27Isola_dei_Draghi_(GCC)"
+    },
+    "pk-cc_ex-dragon-frontiers-80": {
+      "en": "Professor Oak's Research",
+      "name": "La Ricerca del Professor Oak",
+      "source": "https://wiki.pokemoncentral.it/EX_L%27Isola_dei_Draghi_(GCC)"
+    },
+    "pk-cc_ex-dragon-frontiers-81": {
+      "en": "Strength Charm",
+      "name": "Malia della Forza",
+      "source": "https://wiki.pokemoncentral.it/EX_L%27Isola_dei_Draghi_(GCC)"
+    },
+    "pk-cc_ex-power-keepers-84": {
+      "en": "Claw Fossil",
+      "name": "Artiglio Fossile",
+      "source": "https://wiki.pokemoncentral.it/EX_Power_Keepers_(GCC)"
+    },
+    "pk-cc_ex-power-keepers-86": {
+      "en": "Root Fossil",
+      "name": "Radice Fossile",
+      "source": "https://wiki.pokemoncentral.it/EX_Power_Keepers_(GCC)"
+    },
+    "pk-cc_nintendo-black-star-promos-026": {
+      "en": "Tropical Wind",
+      "name": "Vento Tropicale",
+      "source": "https://wiki.pokemoncentral.it/Nintendo_Black_Star_Promos_(GCC)"
+    },
+    "pk-cc_nintendo-black-star-promos-027": {
+      "en": "Tropical Tidal Wave",
+      "name": "Cavallone Tropicale",
+      "source": "https://wiki.pokemoncentral.it/Nintendo_Black_Star_Promos_(GCC)"
+    },
+    "pk-cc_nintendo-black-star-promos-036": {
+      "en": "Tropical Tidal Wave",
+      "name": "Cavallone Tropicale",
+      "source": "https://wiki.pokemoncentral.it/Nintendo_Black_Star_Promos_(GCC)"
+    },
+    "pk-cc_diamond-pearl-105": {
+      "en": "Double Full Heal",
+      "name": "Doppio Recupero Totale",
+      "source": "https://wiki.pokemoncentral.it/Diamante_%26_Perla_(GCC)"
+    },
+    "pk-cc_diamond-pearl-106": {
+      "en": "Energy Restore",
+      "name": "Ripristina Energia",
+      "source": "https://wiki.pokemoncentral.it/Diamante_%26_Perla_(GCC)"
+    },
+    "pk-cc_diamond-pearl-116": {
+      "en": "Warp Point",
+      "name": "Punto di Curvatura",
+      "source": "https://wiki.pokemoncentral.it/Diamante_%26_Perla_(GCC)"
+    },
+    "pk-cc_diamond-pearl-118": {
+      "en": "Potion",
+      "name": "Pozione Magica",
+      "source": "https://wiki.pokemoncentral.it/Diamante_%26_Perla_(GCC)"
+    },
+    "pk-cc_secret-wonders-127": {
+      "en": "Potion",
+      "name": "Pozione Magica",
+      "source": "https://wiki.pokemoncentral.it/Prodigi_Segreti_(GCC)"
+    },
+    "pk-cc_majestic-dawn-88": {
+      "en": "Warp Point",
+      "name": "Punto di Curvatura",
+      "source": "https://wiki.pokemoncentral.it/Alba_Suprema_(GCC)"
+    },
+    "pk-cc_majestic-dawn-81": {
+      "en": "Energy Restore",
+      "name": "Ripristina Energia",
+      "source": "https://wiki.pokemoncentral.it/Alba_Suprema_(GCC)"
+    },
+    "pk-cc_legends-awakened-138": {
+      "en": "Claw Fossil",
+      "name": "Artiglio Fossile",
+      "source": "https://wiki.pokemoncentral.it/Il_Risveglio_dei_Miti_(GCC)"
+    },
+    "pk-cc_legends-awakened-139": {
+      "en": "Root Fossil",
+      "name": "Radice Fossile",
+      "source": "https://wiki.pokemoncentral.it/Il_Risveglio_dei_Miti_(GCC)"
+    },
+    "pk-cc_stormfront-92": {
+      "en": "Potion",
+      "name": "Pozione Magica",
+      "source": "https://wiki.pokemoncentral.it/Fronte_di_Tempesta_(GCC)"
+    },
+    "pk-cc_dp-black-star-promos-dp05": {
+      "en": "Tropical Wind",
+      "name": "Vento Tropicale",
+      "source": "https://wiki.pokemoncentral.it/DP_Black_Star_Promos_(GCC)"
+    },
+    "pk-cc_dp-black-star-promos-dp25": {
+      "en": "Tropical Wind",
+      "name": "Vento Tropicale",
+      "source": "https://wiki.pokemoncentral.it/DP_Black_Star_Promos_(GCC)"
+    },
+    "pk-cc_dp-black-star-promos-dp48": {
+      "en": "Tropical Wind",
+      "name": "Vento Tropicale",
+      "source": "https://wiki.pokemoncentral.it/DP_Black_Star_Promos_(GCC)"
+    },
+    "pk-cc_heartgold-soulsilver-93": {
+      "en": "Full Heal",
+      "name": "Recupero Totale",
+      "source": "https://wiki.pokemoncentral.it/HeartGold_%26_SoulSilver_(GCC)"
+    },
+    "pk-cc_heartgold-soulsilver-99": {
+      "en": "Pokémon Reversal",
+      "name": "Contropiede Pokémon",
+      "source": "https://wiki.pokemoncentral.it/HeartGold_%26_SoulSilver_(GCC)"
+    },
+    "pk-cc_unleashed-72": {
+      "en": "Dual Ball",
+      "name": "Palla Doppia",
+      "source": "https://wiki.pokemoncentral.it/Forze_Scatenate_(GCC)"
+    },
+    "pk-cc_call-of-legends-78": {
+      "en": "Dual Ball",
+      "name": "Palla Doppia",
+      "source": "https://wiki.pokemoncentral.it/Richiamo_delle_Leggende_(GCC)"
+    },
+    "pk-cc_ex-ruby-sapphire-89": {
+      "en": "Professor Birch",
+      "name": "Prof. Birch",
+      "source": "https://wiki.pokemoncentral.it/EX_Rubino_%26_Zaffiro_(GCC)"
+    },
+    "pk-cc_ex-emerald-82": {
+      "en": "Professor Birch",
+      "name": "Prof. Birch",
+      "source": "https://wiki.pokemoncentral.it/EX_Smeraldo_(GCC)"
+    },
+    "pk-cc_ex-power-keepers-80": {
+      "en": "Professor Birch",
+      "name": "Prof. Birch",
+      "source": "https://wiki.pokemoncentral.it/EX_Power_Keepers_(GCC)"
+    },
+    "pk-cc_ex-emerald-82-v-holo-professor-program-stamp": {
+      "en": "Professor Birch",
+      "name": "Prof. Birch",
+      "source": "https://wiki.pokemoncentral.it/EX_Smeraldo_(GCC)"
+    }
+  },
+  "scansIt": {
+    "pk-cc_heartgold-soulsilver-89": {
+      "source": "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/HGSS1/HGSS1_IT_89.png",
+      "text": "You can play only one Supporter card each turn. When you play this card, put it next to your Active Pokémon. When your turn ends, discard this card. Draw 2 cards.",
+      "textIt": "Puoi giocare solo una carta Supporter per ogni turno. Quando giochi questa carta, mettila vicino al tuo Pokémon Attivo. Alla fine del tuo turno, scarta questa carta. Pesca 2 carte."
+    },
+    "pk-cc_heartgold-soulsilver-90": {
+      "source": "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/HGSS1/HGSS1_IT_90.png",
+      "text": "You can play only one Supporter card each turn. When you play this card, put it next to your Active Pokémon. When your turn ends, discard this card. Shuffle your hand into your deck. Then, draw a number of cards equal to the number of cards in your opponent's hand.",
+      "textIt": "Puoi giocare solo una carta Supporter per ogni turno. Quando giochi questa carta, mettila vicino al tuo Pokémon Attivo. Alla fine del tuo turno, scarta questa carta. Metti le carte che hai in mano nel tuo mazzo e rimischialo. Poi pesca un numero di carte pari al numero di carte che il tuo avversario ha in mano."
+    },
+    "pk-cc_heartgold-soulsilver-90-v-crosshatch-holo-league": {
+      "source": "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/HGSS1/HGSS1_IT_90.png",
+      "text": "You can play only one Supporter card each turn. When you play this card, put it next to your Active Pokémon. When your turn ends, discard this card. Shuffle your hand into your deck. Then, draw a number of cards equal to the number of cards in your opponent's hand.",
+      "textIt": "Puoi giocare solo una carta Supporter per ogni turno. Quando giochi questa carta, mettila vicino al tuo Pokémon Attivo. Alla fine del tuo turno, scarta questa carta. Metti le carte che hai in mano nel tuo mazzo e rimischialo. Poi pesca un numero di carte pari al numero di carte che il tuo avversario ha in mano."
+    },
+    "pk-cc_heartgold-soulsilver-91": {
+      "source": "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/HGSS1/HGSS1_IT_91.png",
+      "text": "Move a basic Energy card attached 1 of your Pokémon to another of your Pokémon.",
+      "textIt": "Sposta una carta Energia base assegnata a 1 dei tuoi Pokémon su un altro dei tuoi Pokémon."
+    },
+    "pk-cc_heartgold-soulsilver-92": {
+      "source": "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/HGSS1/HGSS1_IT_92.png",
+      "text": "You can play only one Supporter card each turn. When you play this card, put it next to your Active Pokémon. When your turn ends, discard this card. Search your discard pile for 4 basic Energy cards, show them to your opponent, and put them into your hand.",
+      "textIt": "Puoi giocare solo una carta Supporter per ogni turno. Quando giochi questa carta, mettila vicino al tuo Pokémon Attivo. Alla fine del tuo turno, scarta questa carta. Cerca nella tua pila degli scarti 4 carte Energia base, mostrale al tuo avversario e aggiungile alle carte che hai in mano."
+    },
+    "pk-cc_heartgold-soulsilver-93": {
+      "source": "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/HGSS1/HGSS1_IT_93.png",
+      "text": "Remove all Special Conditions from your Active Pokémon.",
+      "textIt": "Rimuovi tutte le Condizioni Speciali dal tuo Pokémon Attivo."
+    },
+    "pk-cc_heartgold-soulsilver-94": {
+      "source": "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/HGSS1/HGSS1_IT_94.png",
+      "text": "Choose 1 of your Pokémon. Flip 2 coins. For each heads, remove 3 damage counters from that Pokémon.",
+      "textIt": "Scegli 1 dei tuoi Pokémon. Lancia 2 volte una moneta. Per ogni testa, togli 3 segnalini danno da quel Pokémon."
+    },
+    "pk-cc_heartgold-soulsilver-95": {
+      "source": "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/HGSS1/HGSS1_IT_95.png",
+      "text": "Flip a coin. If heads, search your deck for a Pokémon, show it to your opponent, and put it into your hand. Shuffle your deck afterward.",
+      "textIt": "Lancia una moneta. Se esce testa, cerca nel tuo mazzo un Pokémon, mostralo al tuo avversario e aggiungilo alle carte che hai in mano. Poi rimischia le carte del tuo mazzo."
+    },
+    "pk-cc_heartgold-soulsilver-96": {
+      "source": "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/HGSS1/HGSS1_IT_96.png",
+      "text": "Look at the top 7 cards of your deck. Choose a Supporter card you find there, show it to your opponent, and put it into your hand. Shuffle the other cards back into your deck.",
+      "textIt": "Guarda le prime 7 carte del tuo mazzo. Scegli una carta Supporter presente tra queste carte, mostrala al tuo avversario e aggiungila alle carte che hai in mano. Poi rimischia le altre carte nel tuo mazzo.",
+      "nameIt": "Pokégear 3.0"
+    },
+    "pk-cc_heartgold-soulsilver-97": {
+      "source": "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/HGSS1/HGSS1_IT_97.png",
+      "text": "You can play only one Supporter card each turn. When you play this card, put it next to your Active Pokémon. When your turn ends, discard this card. Search your deck for up to 3 Basic Pokémon, show them to your opponent, and put them into your hand. Shuffle your deck afterward.",
+      "textIt": "Puoi giocare solo una carta Supporter per ogni turno. Quando giochi questa carta, mettila vicino al tuo Pokémon Attivo. Alla fine del tuo turno, scarta questa carta. Cerca nel tuo mazzo fino a 3 Pokémon Base, mostrali al tuo avversario, e aggiungili alle carte che hai in mano. Poi rimischia le carte del tuo mazzo."
+    },
+    "pk-cc_heartgold-soulsilver-97-v-crosshatch-holo-league": {
+      "source": "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/HGSS1/HGSS1_IT_97.png",
+      "text": "You can play only one Supporter card each turn. When you play this card, put it next to your Active Pokémon. When your turn ends, discard this card. Search your deck for up to 3 Basic Pokémon, show them to your opponent, and put them into your hand. Shuffle your deck afterward.",
+      "textIt": "Puoi giocare solo una carta Supporter per ogni turno. Quando giochi questa carta, mettila vicino al tuo Pokémon Attivo. Alla fine del tuo turno, scarta questa carta. Cerca nel tuo mazzo fino a 3 Pokémon Base, mostrali al tuo avversario, e aggiungili alle carte che hai in mano. Poi rimischia le carte del tuo mazzo."
+    },
+    "pk-cc_heartgold-soulsilver-98": {
+      "source": "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/HGSS1/HGSS1_IT_98.png",
+      "text": "Choose 1 Pokémon in your hand, show it to your opponent, and put it on top of your deck. If you do, search your deck for a Pokémon, show it to your opponent, and put it into your hand. Shuffle your deck afterward.",
+      "textIt": "Scegli 1 Pokémon presente tra le carte che hai in mano, mostralo al tuo avversario e mettilo in cima al tuo mazzo. Se lo fai, cerca nel tuo mazzo un Pokémon, mostralo al tuo avversario e aggiungilo alle carte che hai in mano. Poi rimischia le carte del tuo mazzo."
+    },
+    "pk-cc_heartgold-soulsilver-98-v-crosshatch-holo-league": {
+      "source": "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/HGSS1/HGSS1_IT_98.png",
+      "text": "Choose 1 Pokémon in your hand, show it to your opponent, and put it on top of your deck. If you do, search your deck for a Pokémon, show it to your opponent, and put it into your hand. Shuffle your deck afterward.",
+      "textIt": "Scegli 1 Pokémon presente tra le carte che hai in mano, mostralo al tuo avversario e mettilo in cima al tuo mazzo. Se lo fai, cerca nel tuo mazzo un Pokémon, mostralo al tuo avversario e aggiungilo alle carte che hai in mano. Poi rimischia le carte del tuo mazzo."
+    },
+    "pk-cc_heartgold-soulsilver-99": {
+      "source": "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/HGSS1/HGSS1_IT_99.png",
+      "text": "Flip a coin. If heads, choose 1 of your opponent's Benched Pokémon, and switch it with your opponent's Active Pokémon.",
+      "textIt": "Lancia una moneta. Se esce testa, scegli 1 Pokémon nella Panchina del tuo avversario e scambialo con il suo Pokémon Attivo."
+    },
+    "pk-cc_heartgold-soulsilver-100": {
+      "source": "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/HGSS1/HGSS1_IT_100.png",
+      "text": "You can play only one Supporter card each turn. When you play this card, put it next to your Active Pokémon. When your turn ends, discard this card. Search your deck for an Evolution card, show it to your opponent, and put it into your hand. Shuffle your deck afterward.",
+      "textIt": "Puoi giocare solo una carta Supporter per ogni turno. Quando giochi questa carta, mettila vicino al tuo Pokémon Attivo. Alla fine del tuo turno, scarta questa carta. Cerca nel tuo mazzo una carta Evoluzione, mostrala al tuo avversario e aggiungila alle carte che hai in mano. Poi rimischia le carte del tuo mazzo.",
+      "nameIt": "Sistema d’Allenamento del Prof. Elm"
+    },
+    "pk-cc_heartgold-soulsilver-101": {
+      "source": "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/HGSS1/HGSS1_IT_101.png",
+      "text": "You can play only one Supporter card each turn. When you play this card, put it next to your Active Pokémon. When your turn ends, discard this card. Shuffle your hand into your deck. Then, draw 6 cards.",
+      "textIt": "Puoi giocare solo una carta Supporter per ogni turno. Quando giochi questa carta, mettila vicino al tuo Pokémon Attivo. Alla fine del tuo turno, scarta questa carta. Metti le carte che hai in mano nel tuo mazzo e rimischialo. Poi pesca 6 carte."
+    },
+    "pk-cc_heartgold-soulsilver-102": {
+      "source": "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/HGSS1/HGSS1_IT_102.png",
+      "text": "Switch 1 of your Active Pokémon with 1 of your Benched Pokémon.",
+      "textIt": "Scambia 1 dei tuoi Pokémon Attivi con 1 dei tuoi Pokémon in Panchina."
+    },
+    "pk-cc_unleashed-71": {
+      "source": "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/HGSS2/HGSS2_IT_71.png",
+      "text": "You can play only one Supporter card each turn. When you play this card, put it next to your Active Pokémon. When your turn ends, discard this card. Draw 3 cards. Your opponent may draw a card.",
+      "textIt": "Puoi giocare solo una carta Supporter per ogni turno. Quando giochi questa carta, mettila vicino al tuo Pokémon Attivo. Alla fine del tuo turno, scarta questa carta. Pesca 3 carte. Il tuo avversario può pescare una carta."
+    },
+    "pk-cc_unleashed-72": {
+      "source": "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/HGSS2/HGSS2_IT_72.png",
+      "text": "Flip 2 coins. For each heads, search your deck for a Basic Pokémon, show it to your opponent, and put it into your hand. If you do, shuffle your deck afterward.",
+      "textIt": "Lancia 2 volte una moneta. Ogni volta che esce testa, cerca nel tuo mazzo un Pokémon Base, mostralo al tuo avversario e aggiungilo alle carte che hai in mano. Se lo fai, poi rimischia le carte del tuo mazzo."
+    },
+    "pk-cc_unleashed-73": {
+      "source": "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/HGSS2/HGSS2_IT_73.png",
+      "text": "You can play only one Supporter card each turn. When you play this card, put it next to your Active Pokémon. When your turn ends, discard this card. Flip a coin. If heads, draw 3 cards. If tails, draw 2 cards.",
+      "textIt": "Puoi giocare solo una carta Supporter per ogni turno. Quando giochi questa carta, mettila vicino al tuo Pokémon Attivo. Alla fine del tuo turno, scarta questa carta. Lancia una moneta. Se esce testa, pesca 3 carte. Se esce croce, pesca 2 carte."
+    },
+    "pk-cc_unleashed-74": {
+      "source": "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/HGSS2/HGSS2_IT_74.png",
+      "text": "Search your discard pile for 4 basic Energy cards, show them to your opponent, and shuffle them into your deck.",
+      "textIt": "Cerca nella tua pila degli scarti 4 carte Energia Base, mostrale al tuo avversario, e rimischiale nel tuo mazzo."
+    },
+    "pk-cc_unleashed-75": {
+      "source": "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/HGSS2/HGSS2_IT_75.png",
+      "text": "You can play only one Supporter card each turn. When you play this card, put it next to your Active Pokémon. When your turn ends, discard this card. Discard an Energy card from your hand. Then, draw 4 cards.",
+      "textIt": "Puoi giocare solo una carta Supporter per ogni turno. Quando giochi questa carta, mettila vicino al tuo Pokémon Attivo. Alla fine del tuo turno, scarta questa carta. Scarta una carta Energia dalla tua mano. Poi, pesca 4 carte."
+    },
+    "pk-cc_unleashed-76": {
+      "source": "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/HGSS2/HGSS2_IT_76.png",
+      "text": "Flip a coin. If heads, search your discard pile for a Pokémon, show it to your opponent, and put it on top of your deck. If tails, search your discard pile for a Trainer card, show it to your opponent, and put it on top of your deck.",
+      "textIt": "Lancia una moneta. Se esce testa, cerca nella tua pila degli scarti un Pokémon, mostralo al tuo avversario e mettilo in cima al tuo mazzo. Se esce croce, cerca nella tua pila degli scarti una carta Trainer, mostrala al tuo avversario e mettila in cima al tuo mazzo."
+    },
+    "pk-cc_unleashed-77": {
+      "source": "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/HGSS2/HGSS2_IT_77.png",
+      "text": "You can play only one Supporter card each turn. When you play this card, put it next to your Active Pokémon. When your turn ends, discard this card. Look at the top 8 cards of your deck. Choose as many Energy cards as you like, show them to your opponent, and put them into your hand. Shuffle the other cards back into your deck.",
+      "textIt": "Puoi giocare solo una carta Supporter per ogni turno. Quando giochi questa carta, mettila vicino al tuo Pokémon Attivo. Alla fine del tuo turno, scarta questa carta. Guarda le prime 8 carte del tuo mazzo. Scegli quante carte Energia vuoi, mostrale al tuo avversario e aggiungile alla tua mano. Poi rimischia le altre carte nel tuo mazzo."
+    },
+    "pk-cc_unleashed-78": {
+      "source": "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/HGSS2/HGSS2_IT_78.png",
+      "text": "You can play only one Supporter card each turn. When you play this card, put it next to your Active Pokémon. When your turn ends, discard this card. Each player shuffles his or her hand into his or her deck and draws 4 cards.",
+      "textIt": "Puoi giocare solo una carta Supporter per ogni turno. Quando giochi questa carta, mettila vicino al tuo Pokémon Attivo. Alla fine del tuo turno, scarta questa carta. Ogni giocatore rimischia le carte in mano nel proprio mazzo e poi pesca 4 carte."
+    },
+    "pk-cc_unleashed-79": {
+      "source": "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/HGSS2/HGSS2_IT_79.png",
+      "text": "Flip a coin. If heads, choose 1 of your Pokémon, and remove all Special Conditions and 6 damage counters from that Pokémon (all if there are less than 6).",
+      "textIt": "Lancia una moneta. Se esce testa, scegli 1 dei tuoi Pokémon, e rimuovi tutte le Condizioni Speciali e togli 6 segnalini danno da quel Pokémon (tutti se ce ne sono meno di 6)."
+    },
+    "pk-cc_unleashed-80": {
+      "source": "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/HGSS2/HGSS2_IT_80.png",
+      "text": "Attach PlusPower to 1 of your Pokémon. Discard this card at the end of your turn. If the Pokémon PlusPower is attached to attacks, the attack does 10 more damage to the Defending Pokémon (before applying Weakness and Resistance).",
+      "textIt": "Assegna PlusPotenza ad 1 dei tuoi Pokémon. Alla fine del tuo turno, scarta questa carta. Se il Pokémon a cui è assegnato PlusPotenza attacca, l’attacco infligge altri 10 danni al Pokémon Attivo (prima di applicare Debolezza e Resistenza)."
+    },
+    "pk-cc_unleashed-81": {
+      "source": "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/HGSS2/HGSS2_IT_81.png",
+      "text": "Your opponent switches his or her Active Pokémon with 1 of his or her Benched Pokémon.",
+      "textIt": "Il tuo avversario scambia il suo Pokémon Attivo con 1 dei suoi Pokémon in Panchina."
+    },
+    "pk-cc_unleashed-82": {
+      "source": "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/HGSS2/HGSS2_IT_82.png",
+      "text": "Choose 1 of your Basic Pokémon in play. If you have a Stage 1 or Stage 2 card that evolves from that Pokémon in your hand, put that card on the Basic Pokémon. (This counts as evolving that Pokémon.) If you choose a Stage 2 Pokémon in your hand, put that Pokémon on the Basic Pokémon instead of on a Stage 1 Pokémon.",
+      "textIt": "Scegli 1 dei tuoi Pokémon Base in gioco. Se tra le carte in mano hai una carta Fase 1 o Fase 2 che evolve da quel Pokémon, metti quella carta sul Pokémon Base. (Conta come un’evoluzione di quel Pokémon.) (Se hai scelto un Pokémon di Fase 2 presente tra le carte che hai in mano, metti quel Pokémon sul Pokémon Base anziché su un Pokémon di Fase 1.)"
+    },
+    "pk-cc_unleashed-82-v-crosshatch-holo-league": {
+      "source": "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/HGSS2/HGSS2_IT_82.png",
+      "text": "Choose 1 of your Basic Pokémon in play. If you have a Stage 1 or Stage 2 card that evolves from that Pokémon in your hand, put that card on the Basic Pokémon. (This counts as evolving that Pokémon.) If you choose a Stage 2 Pokémon in your hand, put that Pokémon on the Basic Pokémon instead of on a Stage 1 Pokémon.",
+      "textIt": "Scegli 1 dei tuoi Pokémon Base in gioco. Se tra le carte in mano hai una carta Fase 1 o Fase 2 che evolve da quel Pokémon, metti quella carta sul Pokémon Base. (Conta come un’evoluzione di quel Pokémon.) (Se hai scelto un Pokémon di Fase 2 presente tra le carte che hai in mano, metti quel Pokémon sul Pokémon Base anziché su un Pokémon di Fase 1.)"
+    },
+    "pk-cc_unleashed-83": {
+      "source": "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/HGSS2/HGSS2_IT_83.png",
+      "text": "Flip a coin. If heads, return 1 of your Pokémon and all cards attached to it to your hand.",
+      "textIt": "Lancia una moneta. Se esce testa, riprendi in mano 1 dei tuoi Pokémon e tutte le carte a lui assegnate."
+    },
+    "pk-cc_unleashed-83-v-crosshatch-holo-league": {
+      "source": "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/HGSS2/HGSS2_IT_83.png",
+      "text": "Flip a coin. If heads, return 1 of your Pokémon and all cards attached to it to your hand.",
+      "textIt": "Lancia una moneta. Se esce testa, riprendi in mano 1 dei tuoi Pokémon e tutte le carte a lui assegnate."
+    },
+    "pk-cc_undaunted-71": {
+      "source": "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/HGSS3/HGSS3_IT_71.png",
+      "text": "This card stays in play when you play it. Discard this card if another Stadium card comes into play. If another card with the same name is in play, you can't play this card. Once during each player's turn, that player may flip a coin. If heads, the player searches his or her discard pile for a basic Energy card, shows it to his or her opponent, and put it into his or her hand.",
+      "textIt": "Una volta giocata, questa carta rimane in gioco. Scarta questa carta se un’altra carta Stadio entra in gioco. Se c’è in gioco un’altra carta con lo stesso nome, non puoi giocare questa carta. Una sola volta durante il turno di ciascun giocatore, quel giocatore può lanciare una moneta. Se esce testa, il giocatore cerca nella propria pila degli scarti una carta Energia base, la mostra al suo avversario, e la aggiunge alle carte che ha in mano."
+    },
+    "pk-cc_undaunted-72": {
+      "source": "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/HGSS3/HGSS3_IT_72.png",
+      "text": "Attach Defender to 1 of your Pokémon. Discard this card at the end of your opponent's next turn. Any damage done to the Pokémon Defender is attached to by an opponent's attack is reduced by 20 (after applying Weakness and Resistance).",
+      "textIt": "Assegna Difensore a 1 dei tuoi Pokémon. Scarta questa carta alla fine del prossimo turno del tuo avversario. Qualsiasi danno inflitto da un attacco dell’avversario al Pokémon a cui è assegnato Difensore è ridotto di 20 (dopo aver applicato Debolezza e Resistenza)."
+    },
+    "pk-cc_undaunted-73": {
+      "source": "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/HGSS3/HGSS3_IT_73.png",
+      "text": "Choose an Energy card from your hand, show it to your opponent, and put it on top of your deck. Search your deck for an Energy card, show it to your opponent, and put it into your hand. Shuffle your deck afterward.",
+      "textIt": "Scegli una carta Energia presente tra le carte che hai in mano, mostrala al tuo avversario, e mettila in cima al tuo mazzo. Cerca nel tuo mazzo una carta Energia, mostrala al tuo avversario, e aggiungila alle carte che hai in mano. Poi rimischia le carte del tuo mazzo."
+    },
+    "pk-cc_undaunted-74": {
+      "source": "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/HGSS3/HGSS3_IT_74.png",
+      "text": "You can play only one Supporter card each turn. When you play this card, put it next to your Active Pokémon. When your turn ends, discard this card. Search your discard pile for 3 Pokémon and 3 basic Energy cards. Show them to your opponent and shuffle them into your deck.",
+      "textIt": "Puoi giocare solo una carta Supporter per ogni turno. Quando giochi questa carta, mettila vicino al tuo Pokémon Attivo. Alla fine del tuo turno, scarta questa carta. Cerca nella tua pila degli scarti 3 Pokémon e 3 carte Energia base. Mostrale al tuo avversario e rimischiale nel tuo mazzo."
+    },
+    "pk-cc_undaunted-75": {
+      "source": "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/HGSS3/HGSS3_IT_75.png",
+      "text": "Reveal the top 10 cards of your deck. If you reveal both halves of a Pokémon LEGEND, put those cards onto your Bench and attach all revealed Energy cards to that Pokémon LEGEND. Shuffle the other cards back into your deck. (You can play only 1 Pokémon LEGEND in this way.)",
+      "textIt": "Scopri le prime 10 carte del tuo mazzo. Se scopri entrambe le metà di un Pokémon LEGGENDA, metti quelle carte nella tua Panchina e assegna a quel Pokémon LEGGENDA tutte le carte Energia scoperte. Rimischia le altre carte nel tuo mazzo. (Puoi giocare in questo modo solo 1 Pokémon LEGGENDA)."
+    },
+    "pk-cc_undaunted-76": {
+      "source": "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/HGSS3/HGSS3_IT_76.png",
+      "text": "This card stays in play when you play it. Discard this card if another Stadium card comes into play. If another card with the same name is in play, you can't play this card. Each Pokémon in play has no Resistance.",
+      "textIt": "Una volta giocata, questa carta rimane in gioco. Scarta questa carta se un’altra carta Stadio entra in gioco. Se c’è in gioco un’altra carta con lo stesso nome, non puoi giocare questa carta. Ogni Pokémon in gioco non ha Resistenza."
+    },
+    "pk-cc_undaunted-77": {
+      "source": "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/HGSS3/HGSS3_IT_77.png",
+      "text": "You can play only one Supporter card each turn. When you play this card, put it next to your Active Pokémon. When your turn ends, discard this card. Look at the top 5 cards of your deck. Choose any 2 cards you find there and put them into your hand. Discard the other cards.",
+      "textIt": "Puoi giocare solo una carta Supporter per ogni turno. Quando giochi questa carta, mettila vicino al tuo Pokémon Attivo. Alla fine del tuo turno, scarta questa carta. Guarda le prime 5 carte del tuo mazzo. Scegli 2 carte qualsiasi presenti tra quelle carte, e aggiungile alle carte che hai in mano. Scarta le altre carte."
+    },
+    "pk-cc_undaunted-78": {
+      "source": "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/HGSS3/HGSS3_IT_78.png",
+      "text": "You can play only one Supporter card each turn. When you play this card, put it next to your Active Pokémon. When your turn ends, discard this card. Draw 2 cards. Then, your opponent discards a card from his or her hand.",
+      "textIt": "Puoi giocare solo una carta Supporter per ogni turno. Quando giochi questa carta, mettila vicino al tuo Pokémon Attivo. Alla fine del tuo turno, scarta questa carta. Pesca 2 carte. Il tuo avversario scarta una delle carte che ha in mano."
+    },
+    "pk-cc_triumphant-85": {
+      "source": "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/HGSS4/HGSS4_IT_85.png",
+      "text": "You can play only one Supporter card each turn. When you play this card, put it next to your Active Pokémon. When your turn ends, discard this card. You may use this card only if you have more Prize cards left than your opponent. During this turn, each of your Active Pokémon's attacks does 40 more damage to your opponent's Active Pokémon (before applying Weakness and Resistance).",
+      "textIt": "Puoi giocare solo una carta Supporter per ogni turno. Quando giochi questa carta, mettila vicino al tuo Pokémon Attivo. Alla fine del tuo turno, scarta questa carta. Puoi usare questa carta solo se hai più carte Premio rimaste rispetto al tuo avversario. Durante questo turno, ciascuno degli attacchi dei tuoi Pokémon Attivi infligge altri 40 danni ai Pokémon Attivi del tuo avversario (prima di applicare Debolezza e Resistenza)."
+    },
+    "pk-cc_triumphant-85-v-crosshatch-holo-league": {
+      "source": "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/HGSS4/HGSS4_IT_85.png",
+      "text": "You can play only one Supporter card each turn. When you play this card, put it next to your Active Pokémon. When your turn ends, discard this card. You may use this card only if you have more Prize cards left than your opponent. During this turn, each of your Active Pokémon's attacks does 40 more damage to your opponent's Active Pokémon (before applying Weakness and Resistance).",
+      "textIt": "Puoi giocare solo una carta Supporter per ogni turno. Quando giochi questa carta, mettila vicino al tuo Pokémon Attivo. Alla fine del tuo turno, scarta questa carta. Puoi usare questa carta solo se hai più carte Premio rimaste rispetto al tuo avversario. Durante questo turno, ciascuno degli attacchi dei tuoi Pokémon Attivi infligge altri 40 danni ai Pokémon Attivi del tuo avversario (prima di applicare Debolezza e Resistenza)."
+    },
+    "pk-cc_triumphant-86": {
+      "source": "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/HGSS4/HGSS4_IT_86.png",
+      "text": "This card stays in play when you play it. Discard this card if another Stadium card comes into play. If another card with the same name is in play, you can't play this card. Each Pokémon LEGEND in play (both yours and your opponent's) gets +30 HP.",
+      "textIt": "Una volta giocata, questa carta rimane in gioco. Scarta questa carta se un’altra carta Stadio entra in gioco. Se c’è in gioco un’altra carta con lo stesso nome, non puoi giocare questa carta. Ogni Pokémon LEGGENDA in gioco (sia i tuoi che quelli del tuo avversario) prende +30 PV."
+    },
+    "pk-cc_triumphant-87": {
+      "source": "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/HGSS4/HGSS4_IT_87.png",
+      "text": "Discard 2 cards from your hand. Search your discard pile for a Trainer card, show it to your opponent, and put it into your hand. You can't choose Junk Arm with the effect of this card.",
+      "textIt": "Scarta 2 delle carte che hai in mano. Cerca nella tua pila degli scarti una carta Trainer, mostrala al tuo avversario e aggiungila alle carte che hai in mano. Non puoi scegliere Braccioscarto con l’effetto di questa carta."
+    },
+    "pk-cc_triumphant-87-v-crosshatch-holo-league": {
+      "source": "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/HGSS4/HGSS4_IT_87.png",
+      "text": "Discard 2 cards from your hand. Search your discard pile for a Trainer card, show it to your opponent, and put it into your hand. You can't choose Junk Arm with the effect of this card.",
+      "textIt": "Scarta 2 delle carte che hai in mano. Cerca nella tua pila degli scarti una carta Trainer, mostrala al tuo avversario e aggiungila alle carte che hai in mano. Non puoi scegliere Braccioscarto con l’effetto di questa carta."
+    },
+    "pk-cc_triumphant-88": {
+      "source": "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/HGSS4/HGSS4_IT_88.png",
+      "text": "You can play only one Supporter card each turn. When you play this card, put it next to your Active Pokémon. When your turn ends, discard this card. Each player returns 1 of his or her Benched Pokémon and all cards attached to it to his or her hand. (You return your Pokémon first.)",
+      "textIt": "Puoi giocare solo una carta Supporter per ogni turno. Quando giochi questa carta, mettila vicino al tuo Pokémon Attivo. Alla fine del tuo turno, scarta questa carta. Ogni giocatore riprende in mano 1 dei suoi Pokémon in Panchina e tutte le carte a lui assegnate. (Tu riprendi il tuo Pokémon per primo)."
+    },
+    "pk-cc_triumphant-88-v-crosshatch-holo-league": {
+      "source": "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/HGSS4/HGSS4_IT_88.png",
+      "text": "You can play only one Supporter card each turn. When you play this card, put it next to your Active Pokémon. When your turn ends, discard this card. Each player returns 1 of his or her Benched Pokémon and all cards attached to it to his or her hand. (You return your Pokémon first.)",
+      "textIt": "Puoi giocare solo una carta Supporter per ogni turno. Quando giochi questa carta, mettila vicino al tuo Pokémon Attivo. Alla fine del tuo turno, scarta questa carta. Ogni giocatore riprende in mano 1 dei suoi Pokémon in Panchina e tutte le carte a lui assegnate. (Tu riprendi il tuo Pokémon per primo)."
+    },
+    "pk-cc_triumphant-89": {
+      "source": "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/HGSS4/HGSS4_IT_89.png",
+      "text": "You can play only one Supporter card each turn. When you play this card, put it next to your Active Pokémon. When your turn ends, discard this card. You may use this card only if you have more Prize cards left than your opponent. Search your deck for any 2 cards and put them into your hand. Shuffle your deck afterward.",
+      "textIt": "Puoi giocare solo una carta Supporter per ogni turno. Quando giochi questa carta, mettila vicino al tuo Pokémon Attivo. Alla fine del tuo turno, scarta questa carta. Puoi usare questa carta solo se hai più carte Premio rimaste rispetto al tuo avversario. Cerca nel tuo mazzo 2 carte qualsiasi e aggiungile a quelle che hai in mano. Poi rimischia le carte del tuo mazzo."
+    },
+    "pk-cc_call-of-legends-76": {
+      "source": "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/COL1/COL1_IT_76.png",
+      "text": "You can play only one Supporter card each turn. When you play this card, put it next to your Active Pokémon. When your turn ends, discard this card. Draw 3 cards. Your opponent may draw a card.",
+      "textIt": "Puoi giocare solo una carta Supporter per ogni turno. Quando giochi questa carta, mettila vicino al tuo Pokémon Attivo. Alla fine del tuo turno, scarta questa carta. Pesca 3 carte. Il tuo avversario può pescare una carta."
+    },
+    "pk-cc_call-of-legends-77": {
+      "source": "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/COL1/COL1_IT_77.png",
+      "text": "You can play only one Supporter card each turn. When you play this card, put it next to your Active Pokémon. When your turn ends, discard this card. Shuffle your hand into your deck. Then, draw a number of cards equal to the number of cards in your opponent's hand.",
+      "textIt": "Puoi giocare solo una carta Supporter per ogni turno. Quando giochi questa carta, mettila vicino al tuo Pokémon Attivo. Alla fine del tuo turno, scarta questa carta. Metti le carte che hai in mano nel tuo mazzo e rimischialo. Poi pesca un numero di carte pari al numero di carte che il tuo avversario ha in mano."
+    },
+    "pk-cc_call-of-legends-78": {
+      "source": "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/COL1/COL1_IT_78.png",
+      "text": "Flip 2 coins. For each heads, search your deck for a Basic Pokémon, show it to your opponent, and put it into your hand. If you do, shuffle your deck afterward.",
+      "textIt": "Lancia 2 volte una moneta. Ogni volta che esce testa, cerca nel tuo mazzo un Pokémon Base, mostralo al tuo avversario e aggiungilo alle carte che hai in mano. Se lo fai, poi rimischia le carte del tuo mazzo."
+    },
+    "pk-cc_call-of-legends-79": {
+      "source": "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/COL1/COL1_IT_79.png",
+      "text": "You can play only one Supporter card each turn. When you play this card, put it next to your Active Pokémon. When your turn ends, discard this card. Look at the top 8 cards of your deck. Choose as many Energy cards as you like, show them to your opponent, and put them into your hand. Shuffle the other cards back into your deck.",
+      "textIt": "Puoi giocare solo una carta Supporter per ogni turno. Quando giochi questa carta, mettila vicino al tuo Pokémon Attivo. Alla fine del tuo turno, scarta questa carta. Guarda le prime 8 carte del tuo mazzo. Scegli quante carte Energia vuoi, mostrale al tuo avversario e aggiungile alla tua mano. Poi rimischia le altre carte nel tuo mazzo."
+    },
+    "pk-cc_call-of-legends-80": {
+      "source": "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/COL1/COL1_IT_80.png",
+      "text": "Put 1 Special Energy card attached to 1 of your opponent's Pokémon in the Lost Zone.",
+      "textIt": "Metti 1 carta Energia Speciale assegnata a 1 dei Pokémon del tuo avversario nell’Area Perduta."
+    },
+    "pk-cc_call-of-legends-81": {
+      "source": "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/COL1/COL1_IT_81.png",
+      "text": "This card stays in play when you play it. Discard this card if another Stadium card comes into play. If another card with the same name is in play, you can't play this card. Once during each player's turn, if that player's opponent has 6 or more Pokémon in the Lost Zone, the player may choose to win the game.",
+      "textIt": "Una volta giocata, questa carta rimane in gioco. Scarta questa carta se un’altra carta Stadio entra in gioco. Se c’è in gioco un’altra carta con lo stesso nome, non puoi giocare questa carta. Una sola volta durante il turno di ciascun giocatore, se l’avversario di quel giocatore ha 6 o più Pokémon nell’Area Perduta, il giocatore può scegliere di vincere la partita."
+    },
+    "pk-cc_call-of-legends-82": {
+      "source": "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/COL1/COL1_IT_82.png",
+      "text": "You can play only one Supporter card each turn. When you play this card, put it next to your Active Pokémon. When your turn ends, discard this card. Search your deck for an Evolution card, show it to your opponent, and put it into your hand. Shuffle your deck afterward.",
+      "textIt": "Puoi giocare solo una carta Supporter per ogni turno. Quando giochi questa carta, mettila vicino al tuo Pokémon Attivo. Alla fine del tuo turno, scarta questa carta. Cerca nel tuo mazzo una carta Evoluzione, mostrala al tuo avversario e aggiungila alle carte che hai in mano. Poi rimischia le carte del tuo mazzo.",
+      "nameIt": "Sistema d’Allenamento del Prof. Elm"
+    },
+    "pk-cc_call-of-legends-83": {
+      "source": "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/COL1/COL1_IT_83.png",
+      "text": "You can play only one Supporter card each turn. When you play this card, put it next to your Active Pokémon. When your turn ends, discard this card. Shuffle your hand into your deck. Then, draw 6 cards.",
+      "textIt": "Puoi giocare solo una carta Supporter per ogni turno. Quando giochi questa carta, mettila vicino al tuo Pokémon Attivo. Alla fine del tuo turno, scarta questa carta. Metti le carte che hai in mano nel tuo mazzo e rimischialo. Poi pesca 6 carte."
+    },
+    "pk-cc_call-of-legends-84": {
+      "source": "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/COL1/COL1_IT_84.png",
+      "text": "Look at the top 4 cards of your deck and put as many of them as you like back on top of your deck in any order. Then, put the remaining cards on the bottom of your deck in any order.",
+      "textIt": "Guarda le prime 4 carte del tuo mazzo e rimetti quelle che vuoi in cima al tuo mazzo nell’ordine che preferisci. Quindi, metti le carte rimanenti in fondo al tuo mazzo nell’ordine che preferisci."
+    },
+    "pk-cc_call-of-legends-85": {
+      "source": "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/COL1/COL1_IT_85.png",
+      "text": "You can play only one Supporter card each turn. When you play this card, put it next to your Active Pokémon. When your turn ends, discard this card. Look at the top 5 cards of your deck. Choose any 2 cards you find there and put them into your hand. Discard the other cards.",
+      "textIt": "Puoi giocare solo una carta Supporter per ogni turno. Quando giochi questa carta, mettila vicino al tuo Pokémon Attivo. Alla fine del tuo turno, scarta questa carta. Guarda le prime 5 carte del tuo mazzo. Scegli 2 carte qualsiasi presenti tra quelle carte, e aggiungile alle carte che hai in mano. Scarta le altre carte."
+    },
+    "pk-cc_diamond-pearl-111": {
+      "source": "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/DP1/DP1_IT_111.png",
+      "text": "Look at the top 2 cards of your deck, choose 1 of them, and put it into your hand. Put the other card on the bottom of your deck.",
+      "nameIt": "Pokédex HANDY910is",
+      "textIt": "Guarda le prime 2 carte del tuo mazzo, scegline 1, e aggiungila alle carte che hai in mano. Metti l'altra carta in fondo al tuo mazzo."
+    },
+    "pk-cc_platinum-114": {
+      "source": "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/PL1/PL1_IT_114.png",
+      "text": "Look at the top 2 cards of your deck, choose 1 of them, and put it into your hand. Put the other card on the bottom of your deck.",
+      "nameIt": "Pokédex HANDY910is",
+      "textIt": "Guarda le prime 2 carte del tuo mazzo, scegline 1, e aggiungila alle carte che hai in mano. Metti l'altra carta in fondo al tuo mazzo."
+    }
+  }
 }

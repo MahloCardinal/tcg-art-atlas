@@ -80,7 +80,7 @@ html:not([data-view=home]) .home-page, html[data-view=home] .layout { display: n
 .language-switch button[aria-pressed=false] svg { opacity:.62; }
 .language-switch button[aria-pressed=true] { border-color:var(--accent); background:#a9345840; }
 .language-switch button:focus-visible { border-color:var(--text); outline:none; }
-.detail-variants .variant-list { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 8px; overflow: visible; padding: 2px; }
+.detail-variants .variant-list { display: grid; grid-template-columns: minmax(0,1fr); gap: 12px; overflow: visible; padding: 2px; }
 .cardmarket-price-value { display: flex; flex-direction: column; align-items: flex-end; gap: 5px; }
 .price-reference { display: flex; align-items: center; justify-content: flex-end; gap: 6px; min-height: 20px; }
 .price-reference a { display: inline-flex; align-items: center; justify-content: center; width: 18px; height: 18px; }
@@ -211,9 +211,11 @@ body:not(.legal-page) { min-height: 100svh; display: flex; flex-direction: colum
 #route-loading img { object-fit:contain; }
 #route-loading::after { content:''; width:24px; height:24px; border:2px solid #a9345832; border-top-color:var(--accent); border-radius:50%; animation:boot-spin .9s linear infinite; }
 .toast>span { display:block; }
+.card-tile a[data-open-card]{color:inherit;text-decoration:none}
 .card-actions>[data-actions]{padding:0;font:0/1 sans-serif;position:relative}
 .card-actions>[data-actions]::before,.card-actions>[data-actions]::after{content:'';position:absolute;inset:50% auto auto 50%;width:12px;height:2px;transform:translate(-50%,-50%);background:currentColor}
-.card-actions>[data-actions][aria-expanded=false]::after{transform:translate(-50%,-50%) rotate(90deg)}
+.card-actions>[data-actions]::after{width:2px;height:12px}
+.card-actions>[data-actions][aria-expanded=true]::after{display:none}
 .detail-facts>.cardmarket-price-row{display:grid;grid-template-columns:max-content minmax(0,1fr)}
 .cardmarket-price-value{display:contents}
 .cardmarket-price-value>.price-reference{grid-column:2;justify-self:start}
@@ -649,7 +651,7 @@ html[data-app-loading=true] .app-loading::after,#route-loading::after{order:-1}
 .play-details .kw-trigger {background:#ffdb46;color:#191609}
 .play-details .kw-ability {background:#b35422}
 .play-details .kw-turn {background:#2355a1}
-#card-dialog .variant-list {max-width:none;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+#card-dialog .variant-list {max-width:none}
 #card-dialog .variant-thumb.selected {background:#a934581a;box-shadow:0 0 0 2px #a9345832}
 @media(max-width:700px){
 
@@ -1003,8 +1005,8 @@ html:not([data-view=home]) body:not(.legal-page) {
 #filters .rank-symbol.pastel,#card-dialog .rarity-mark.pastel {background-image:linear-gradient(90deg,#aa3760 50%,#167365 50%)}
 #filters [aria-pressed=true] .rank-symbol.pastel {background:none;color:inherit}
 @media(prefers-reduced-motion:no-preference) {
-  :is(.facet-buttons button,.home-game,.primary-button,.card-actions button,.mobile-dock button) {transition:background-color .15s,color .15s,border-color .15s,transform .15s var(--ease-out)}
-  :is(.facet-buttons button,.primary-button,.card-actions button,.mobile-dock button):enabled:active {transform:scale(.96)}
+  :is(.facet-buttons button,.home-game,.primary-button,.card-actions button:not([data-actions]),.mobile-dock button) {transition:background-color .15s,color .15s,border-color .15s,transform .15s var(--ease-out)}
+  :is(.facet-buttons button,.primary-button,.card-actions button:not([data-actions]),.mobile-dock button):enabled:active {transform:scale(.96)}
   .home-game:active {transform:scale(.985)}
   @media(hover:hover) {.home-game:hover {transform:translateY(-2px)}}
 }
@@ -1044,8 +1046,11 @@ html:not([data-view=home]) body:not(.legal-page) {
   .app-header-inner>.site-menu {width:100%;border-top:1px solid #ffffff20;padding-top:10px;margin:0}
   .app-header-inner>.site-menu summary>span:last-child {display:block}
   .app-header-inner #site-menu .menu-toggle:after {content:'›';font-size:20px;margin-left:auto}
-  .app-header-inner>.site-menu .site-menu-panel {top:auto;bottom:0;left:calc(100% + 24px);right:auto;color:var(--text);max-height:calc(100dvh - 50px);overflow-y:auto}
-  .app-header-inner>.site-menu .site-menu-panel:before {display:none}
+  .app-header-inner>.site-menu .site-menu-panel {top:auto;bottom:0;left:calc(100% + 13px);right:auto;color:var(--text);transform-origin:left calc(100% - 22px);box-shadow:0 10px 32px #29172924}
+  .app-header-inner>.site-menu .site-menu-panel::before {left:var(--tip-offset);top:auto;bottom:16px;transform:rotate(-45deg)}
+  .app-header-inner #site-menu[open] .menu-toggle {background:#f1b3c5;color:#362030}
+  .app-header-inner #site-menu[open] .menu-toggle:after {opacity:0}
+  .app-header-inner .account-menu-content {max-height:calc(100dvh - 50px);border-radius:inherit}
   .app-header-inner #home-link:hover {background:transparent}
   .app-header-inner #site-menu .menu-toggle svg,.app-header-inner .view-tabs svg {width:18px;height:18px}
   #route-loading:not([hidden]) {left:calc(50% + var(--rail)/2)}
@@ -1131,10 +1136,9 @@ body:has(#card-dialog:not([hidden])) > :is(.layout,#home-page,#competitive-page,
 #card-dialog .detail-navigation .detail-close {grid-column:1;justify-self:start;width:auto;color:var(--accent);display:flex;gap:4px;background:none}
 #card-dialog :is(.language-switch,.pk-languages,.mobile-print) button[aria-pressed=true] {opacity:1;color:white;background:var(--accent);border-color:var(--accent)}
 .detail-sections {
- display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch;gap:3px;padding:4px;margin-bottom:18px;
+ display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;gap:3px;padding:4px;margin-bottom:18px;
  background:#3727350d;border-radius:13px;
 }
-.detail-sections:has([data-section=variants][hidden]) {grid-template-columns:repeat(2,minmax(0,1fr))}
 .detail-sections button {
  display:flex;align-items:center;justify-content:center;gap:6px;flex:1 1 auto;
  padding:9px 5px;border:0;border-radius:10px;background:transparent;
@@ -1156,10 +1160,29 @@ body:has(#card-dialog:not([hidden])) > :is(.layout,#home-page,#competitive-page,
  .detail-sections button {transition:background-color .16s,color .16s,box-shadow .16s}
 }
 #card-dialog:not([data-section=prices]) .market-wrap,
-#card-dialog:not([data-section=variants]) .detail-variants,
+#card-dialog:not([data-section=prices]) .detail-variants,
 #card-dialog:not([data-section=info]) :is(.card-extras,.card-observation-form),
 #card-dialog[data-section=prices] .detail-facts>div:not(.market-wrap),
-#card-dialog[data-section=variants] .detail-facts {display:none!important}
+#card-dialog[data-section=prices]:has(.detail-variants) .detail-facts {display:none!important}
+.detail-variants {container-type:inline-size}
+@container (max-width:649px){.variant-row:has(.variant-prices:empty)::after {content:"";grid-column:1/-1;height:152px}}
+#card-dialog .variant-row {
+  display:grid;grid-template-columns:100px minmax(0,1fr);align-items:center;gap:12px;
+  padding:10px;border:1px solid var(--line);border-radius:12px;background:var(--ink);min-height:180px;
+}
+.variant-row .variant-prices,.variant-row .market-wrap {display:contents}
+#card-dialog .variant-row dd {margin:0;min-width:0}
+#card-dialog .variant-row .markets {grid-template-columns:minmax(0,1fr)}
+#card-dialog .variant-row .market-history {grid-column:1/-1}
+@container (min-width:650px){
+  #card-dialog .variant-row {grid-template-columns:100px 220px minmax(0,1fr)}
+  #card-dialog .variant-row .market-history {grid-column:3}
+}
+@container (max-width:380px){
+  #card-dialog .variant-row {grid-template-columns:25% minmax(0,1fr);gap:8px;padding:6px}
+  #card-dialog .variant-row .market h3 img {display:none}
+}
+
 @media(min-width:701px) and (max-width:999px){#card-dialog .detail-art {top:130px}}
 @media(max-width:700px){
  #card-dialog {padding:10px}
@@ -1191,7 +1214,15 @@ html[data-app-loading=true] .app-loading::after,#route-loading::after {display:n
 #gallery .card-tile .card-actions.expanded {height:87px}
 #gallery .card-actions:has([aria-pressed=true])>[data-actions] {background:#98284f;color:white}
 #gallery .card-actions:has([aria-pressed=true]) {border-color:#96254d}
-#favorites-heading {border-bottom:none;padding-bottom:0;margin-bottom:12px}
+#favorites-heading {border-bottom:none;padding-bottom:0;margin-bottom:18px}
+#favorites-heading #library-status {grid-column:1/-1;margin:0}
+.catalog-toolbar:has(.list-mode):not(.pinned) {background:var(--panel);box-shadow:0 0 0 1px var(--line);border-radius:12px}
+.catalog-toolbar:has(.list-mode) {padding:9px}
+@media(max-width:700px){
+  .catalog-toolbar:has(.list-mode) {padding:8px 6px}
+  #favorites-heading {margin-bottom:12px}
+  #favorites-heading #owned-summary {margin-top:7px}
+}
 #owned-summary {position:relative;max-width:620px}
 #owned-summary .owned-totals {grid-template-columns:1fr 2fr;max-width:none;margin-bottom:14px}
 #owned-summary .owned-totals>div:last-child {grid-column-end:-1}
@@ -1222,7 +1253,7 @@ html[data-app-loading=true] .app-loading::after,#route-loading::after {display:n
 #favorites-heading .list-toolbar,#favorites-heading .favorites-settings {grid-column:1;margin:0}
 #favorites-heading .auto-save-label {font-size:12px}
 #owned-summary {grid-column:2;grid-row:2/4;width:100%;justify-self:end}
-#owned-summary .owned-totals {margin:0;gap:6px}
+#owned-summary .owned-totals {margin:0;gap:0;align-items:stretch;background:var(--surface);border:1px solid var(--line);border-radius:12px}
 #owned-summary .owned-totals>div {padding:8px 10px}
 #owned-summary .owned-totals dt {min-height:0;font-size:11px}
 #owned-summary .owned-totals>div:last-child dt {min-height:0}
@@ -1332,10 +1363,13 @@ html[data-app-loading=true] .app-loading::after,#route-loading::after {display:n
 }
 #album-view {width:auto;padding:3px}
 #owned-summary .owned-totals>div:last-child :is(dt,dd) {padding-right:0}
-#owned-summary .owned-totals>div {background:var(--panel);border:1px solid var(--line);border-radius:9px;box-shadow:none}
+#owned-summary .owned-totals>div {background:none;border:none;border-radius:0;box-shadow:none}
+#owned-summary .owned-totals>div:not([hidden])+div {border-inline-start:1px solid var(--line)}
+#owned-summary #owned-value {color:var(--accent)}
+#owned-summary dt {font-weight:650}
 #toolbar-top {display:none}
 @media(min-width:701px){
- #favorites-heading:not([hidden]) {grid-template-columns:minmax(0,460px) minmax(270px,370px);column-gap:12px}
+ #favorites-heading:not([hidden]) {grid-template-columns:minmax(0,460px) minmax(285px,370px);column-gap:clamp(16px,3vw,40px)}
  #owned-summary {justify-self:start;width:fit-content;max-width:100%}
  #owned-summary .owned-totals {grid-template-columns:minmax(94px,auto) minmax(155px,auto)}
  #owned-summary .owned-totals:has(>div:first-child[hidden]) {grid-template-columns:minmax(190px,auto)}
@@ -1359,7 +1393,7 @@ html[data-app-loading=true] .app-loading::after,#route-loading::after {display:n
  #album-view,.list-mode .segments {padding:2px}
  #owned-summary .owned-totals>div:last-child dd:not(.owned-valuation-note){padding-right:0}
 }
-#gallery .card-tile .card-actions {width:34px;height:34px;padding:2px;gap:2px;border-radius:18px;background:#fffaf6;align-items:center}
+#gallery .card-tile .card-actions {width:34px;height:34px;grid-auto-rows:28px;padding:2px;gap:2px;border-radius:18px;background:#fffaf6;align-items:center}
 #gallery .card-tile .card-actions.expanded {height:94px}
 #gallery .card-tile .card-actions button {width:28px;height:28px;border-radius:50%;display:grid;place-items:center;padding:3px}
 #gallery .card-tile .card-actions:has([aria-pressed=true]):not(.expanded) {background:#98284f;border-color:#98284f}
@@ -1429,6 +1463,23 @@ html[data-app-loading=true] .app-loading::after,#route-loading::after {display:n
 .book #gallery .inside-cover {background:linear-gradient(90deg,#ffffff06,#ffffff09 92%,#0002),#392f3d;box-shadow:inset 0 0 0 5px #312733,inset 0 0 0 6px #ffffff18,inset -8px 0 18px #0003}
 #owned-summary .owned-totals #owned-missing {min-height:1.4em;line-height:1.4}
 @media(min-width:701px){
- #owned-summary {align-self:start}
- #owned-summary .owned-totals>div:last-child {min-width:195px}
+ #favorites-heading #library-status {grid-row:4}
+ #owned-summary {align-self:center}
+ #owned-summary .owned-totals>div:last-child {min-width:0}
 }
+
+/* Only the content moves. Keep navigation separate from the viewport snapshot. */
+@media(max-width:700px) and (prefers-reduced-motion:no-preference){
+  html[data-slide] {--slide-direction:1}
+  html[data-slide=previous] {--slide-direction:-1}
+  html[data-slide] .app-header {view-transition-name:slide-header}
+  html[data-slide] .mobile-dock {view-transition-name:slide-dock}
+  html[data-slide] .mobile-subnav:not([hidden]) {view-transition-name:slide-tabs}
+  html[data-slide]::view-transition {pointer-events:auto}
+  html[data-slide]::view-transition-group(root) {animation:none}
+  html[data-slide]::view-transition-old(root),
+  html[data-slide]::view-transition-new(root) {height:100%;object-fit:cover;object-position:top;mix-blend-mode:normal;animation:section-enter .18s cubic-bezier(.2,.7,.25,1) both}
+  html[data-slide]::view-transition-old(root) {animation-name:section-leave}
+}
+@keyframes section-enter {from{transform:translateX(calc(100% * var(--slide-direction)))}}
+@keyframes section-leave {to{transform:translateX(calc(-100% * var(--slide-direction)))}}

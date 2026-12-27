@@ -119,6 +119,12 @@ test('Allenatori Pokémon con effetto inglese hanno anche italiano e francese e 
     for(const field of ['textIt','textFr'])assert.ok(record[field]?.trim(),id+' '+field);
   }
   const italian=id=>records[index['pk-'+id]].textIt;
+  assert.equal(records[index['pk-cc_heartgold-soulsilver-100']].nameIt,'Sistema d’Allenamento del Prof. Elm');
+  for(const id of ['ex-ruby-sapphire-89','ex-emerald-82','ex-emerald-82-v-holo-professor-program-stamp','ex-power-keepers-80'])
+    assert.equal(records[index['pk-cc_'+id]].nameIt,'Prof. Birch');
+  assert.equal(records[index['pk-ecard1-148']].nameIt,"Metodo d'addestramento del Professor Elm");
+  assert.equal(records[index['pk-cc_ex-unseen-forces-89']].nameIt,"Sistema d'Allenamento del Prof. Elm");
+  assert.equal(records[index['pk-TEAM_ROCKET-78']].nameIt,'Gas stupidifero');
   assert.match(italian('neo1-83'),/almeno due hanno lo stesso nome/);
   assert.match(italian('cc_ex-hidden-legends-92'),/più di sette carte/);
   assert.match(italian('cc_ex-power-keepers-83'),/almeno sette carte/);

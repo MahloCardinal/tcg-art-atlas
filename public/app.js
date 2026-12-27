@@ -810,6 +810,7 @@ document.addEventListener('touchmove',event=>{
 },{passive:true});
 // Navigate only between adjacent tabs of the visible mobile section.
 let sectionSwipe;
+let sectionTransition;
 document.addEventListener('touchstart',event=>{
   sectionSwipe=null;
   if(!mobileFilterMedia.matches || event.touches.length!==1 ||
@@ -837,11 +838,24 @@ document.addEventListener('touchend',event=>{
      !start.current.hasAttribute('aria-current'))return;
   const end=event.changedTouches[0];
   const dx=end.clientX-start.x,dy=end.clientY-start.y;
-  if(end.identifier!==start.identifier || Math.abs(dx)<Math.max(60,2*Math.abs(dy)))return;
+  if(end.identifier!==start.identifier || Math.abs(dx)<Math.max(44,2*Math.abs(dy)))return;
   const next=dx<0?start.current.nextElementSibling:start.current.previousElementSibling;
   if(!next)return;
   if(event.cancelable)event.preventDefault();
-  next.click();
+  if(!document.startViewTransition || matchMedia('(prefers-reduced-motion: reduce)').matches ||
+     (next.dataset.view==='collection' && !libraryStore?.scope?.uid)){
+    next.click();
+    return;
+  }
+  sectionTransition?.skipTransition();
+  const root=document.documentElement;
+  root.dataset.slide=dx<0?'next':'previous';
+  const transition=sectionTransition=document.startViewTransition(()=>next.click());
+  transition.finished.finally(()=>{
+    if(sectionTransition!==transition)return;
+    delete root.dataset.slide;
+    sectionTransition=null;
+  });
 },{passive:false});
 let dockTap;
 dock.addEventListener('touchstart',event=>{
@@ -1028,8 +1042,10 @@ function readRoute() {
     requestListCards([key]).then(()=>{
       if(location.hash!==hash)return;
       if(cardsById.get(key)?.game!==game)return fallback();
-      openCard(key,'scan',printing,language);
-    }).catch(fallback);
+      return openCard(key,'restore',printing,language);
+    }).then(opened=>{if(opened===false)fallback()}).catch(error=>{
+      if(location.hash===hash)showCatalogError(error);
+    });
     return;
   }
   openCard.request=(openCard.request||0)+1;
@@ -1148,8 +1164,9 @@ function tile(card) {
   const list = ownedView() ? activeList() : null;
   const {image,product}=displayedPrint(card,list?.prints?.[card.id]);
   const subtitle = previewCode(card,product);
+  const href=['#carta',card.game,encodeURIComponent(card.id),encodeURIComponent(product||''),image.language].join('/');
   const purchase = list ? `<div class="purchase-price"><label for="price-${esc(card.id)}">Prezzo di acquisto</label><div class="purchase-price-controls"><div class="purchase-price-field"><input id="price-${esc(card.id)}" type="text" inputmode="decimal" lang="it" maxlength="9" data-purchase-price="${esc(card.id)}" aria-label="Prezzo di acquisto: ${esc(card.name)}"/><span class="purchase-currency" aria-hidden="true">€</span></div><button type="button" class="icon-button" data-confirm-price aria-label="Conferma prezzo" title="Conferma prezzo" disabled>${icon('check')}</button></div></div>` : '';
-  return `<article class="card-tile" style="--tile-tint:${traitColors[cardTraits(card)[0]] || traitColors.Unknown}" data-card-game="${card.game}"><div class="card-art"><button class="art-open" data-open-card="${esc(card.id)}" aria-label="Apri ${esc(card.name)} — ${esc(card.code)} — ${esc(card.variantLabel)}"><img src="${image.image}" loading="lazy" alt="${esc(card.name)} — ${esc(card.variantLabel)}" width="${card.imageWidth}" height="${card.imageHeight}" decoding="async"/></button>${favoriteMarkup(card,false,product,image.language)}</div><div class="card-caption"><button class="card-name" data-open-card="${esc(card.id)}" title="${esc(card.name)}">${esc(card.name)}</button><p class="card-subtitle" title="${esc(subtitle)}">${esc(subtitle)}</p>${purchase}</div></article>`;
+  return `<article class="card-tile" style="--tile-tint:${traitColors[cardTraits(card)[0]] || traitColors.Unknown}" data-card-game="${card.game}"><div class="card-art"><a class="art-open" href="${esc(href)}" draggable="false" data-open-card="${esc(card.id)}" aria-label="Apri ${esc(card.name)} — ${esc(card.code)} — ${esc(card.variantLabel)}"><img src="${image.image}" loading="lazy" alt="${esc(card.name)} — ${esc(card.variantLabel)}" width="${card.imageWidth}" height="${card.imageHeight}" decoding="async"/></a>${favoriteMarkup(card,false,product,image.language)}</div><div class="card-caption"><a class="card-name" href="${esc(href)}" draggable="false" data-open-card="${esc(card.id)}" title="${esc(card.name)}">${esc(card.name)}</a><p class="card-subtitle" title="${esc(subtitle)}">${esc(subtitle)}</p>${purchase}</div></article>`;
 }
 function syncHeaderGame(game = state.game) {
   $$('#game-picker [data-game]').forEach(button => {
@@ -1991,6 +2008,7 @@ function leaveCard(){
 function selectCardSection(section){
   const page=$('#card-dialog');
   page.dataset.section=section;
+  if(section==='prices')page.showVariantPrices?.();
   for(const tab of page.querySelectorAll('[data-section]'))tab.setAttribute('aria-pressed',String(tab.dataset.section===section));
 }
 const cardDialog = createCardDialog({
@@ -2004,6 +2022,7 @@ const cardDialog = createCardDialog({
     if(entering)cardOrigin={hash:location.hash,top:window.scrollY,trigger:document.activeElement};
     const hash=['#carta',card.game,encodeURIComponent(card.id),encodeURIComponent(product||''),language].join('/');
     if(hash!==location.hash)history[entering?'pushState':'replaceState'](null,'',hash);
+    $('#route-loading').hidden=true;
     delete document.documentElement.dataset.appLoading;
     selectCardSection(page.dataset.section);
     if(!preservePosition)window.scrollTo({top:0,behavior:'instant'});
@@ -2091,7 +2110,13 @@ document.addEventListener('click', event => {
   if (homeGame && !(event.ctrlKey || event.metaKey || event.shiftKey || event.altKey)) {
     viewFilterMemory.delete('catalog:'+homeGame.dataset.homeGame);
   }
-  const expansion = event.target.closest('a[data-open-set]');
+  const cardLink=event.target.closest('a[data-open-card]');
+  if(cardLink){
+    if(event.defaultPrevented || event.button || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey)return;
+    event.preventDefault();
+    return openCard(cardLink.dataset.openCard);
+  }
+  const expansion = event.target.closest('a[data-open-set],a.expansion-tile');
   if (expansion) {
     const selection = window.getSelection();
     if (event.detail && selection && !selection.isCollapsed && selection.containsNode(expansion, true)) {
@@ -2100,7 +2125,7 @@ document.addEventListener('click', event => {
     }
     if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
-    navigate('catalog', expansion.dataset.setGame, expansion.dataset.openSet);
+    navigateHash(expansion.hash);
     return;
   }
   const button = event.target.closest('button');
@@ -2137,7 +2162,6 @@ document.addEventListener('click', event => {
   if (button.dataset.favorite) return toggleFavorite(button.dataset.favorite);
   if (button.dataset.imageLanguage) return selectPopupLanguage(button.dataset.imageLanguage);
   if (button.dataset.variant) return openCard(button.dataset.variant, 'variant', button.dataset.variantSet);
-  if (button.dataset.openCard) return openCard(button.dataset.openCard);
   if (button.dataset.step) return stepCard(Number(button.dataset.step));
   if (button.id === 'reset-filters' || button.dataset.action === 'reset') return resetFilters();
   if (button.hasAttribute('data-new-list')) return openListName('create');
@@ -2531,12 +2555,25 @@ function warmHomeImages() {
     stopHomeImages = preloadHomeImages(Array.from({length:8},(_,i)=>urls.flatMap(game=>game[i] ? [game[i]] : [] )).flat());
   },150);
 }
+function appendCatalogScript(script){
+  // Android may suspend a pending script without firing load or error.
+  const timeout=setTimeout(()=>script.onerror?.(),25000);
+  for(const name of ['onload','onerror']){
+    const finish=script[name];
+    script[name]=()=>{
+      clearTimeout(timeout);
+      script.onload=script.onerror=null;
+      finish();
+    };
+  }
+  document.head.append(script);
+}
 function loadCatalogFile(file) {
   return new Promise((resolve,reject)=>{
     const script=document.createElement('script');script.async=true;script.src=new URL(file.file,assetBase).href;
     script.onload=()=>{const cards=globalThis.TCG_CATALOG_CHUNKS?.[file.key];if(globalThis.TCG_CATALOG_CHUNKS)delete globalThis.TCG_CATALOG_CHUNKS[file.key];script.remove();resolve(cards);};
     script.onerror=()=>{script.remove();reject(new Error('Blocco catalogo non disponibile'));};
-    document.head.append(script);
+    appendCatalogScript(script);
   });
 }
 let productsById;
@@ -2584,6 +2621,7 @@ function showCatalogError(error) {
   $('#route-loading').hidden=true;
   if (state.view !== 'home') {
     for (const id of ['expansions-page','illustrators-page','filters']) $('#'+id).hidden=true;
+    $('.layout').hidden=false;$('#home-page').hidden=true;
     $('#cards-page').hidden=false;$('#empty-state').hidden=false;
     $('#empty-state').innerHTML='<p>Impossibile caricare il catalogo.</p><button class="secondary-button" data-reload-catalog>Riprova</button>';
     delete document.documentElement.dataset.appLoading;
@@ -2598,7 +2636,7 @@ function requestCatalog() {
     script.fetchPriority = state.view === 'home' ? 'low' : 'high';
     script.onload = () => { const data = globalThis.TCG_ART_ATLAS_CATALOG; delete globalThis.TCG_ART_ATLAS_CATALOG; script.remove(); data?.cards && data?.sets ? resolve(data) : reject(new Error('Catalogo non valido')); };
     script.onerror = () => { script.remove(); reject(new Error('Catalogo non disponibile')); };
-    document.head.append(script);
+    appendCatalogScript(script);
   });
   catalogRequest = loaded.then(data => { catalogData = data; initialize(); return catalog; }).catch(error => {
     catalogRequest = null;
@@ -2659,8 +2697,7 @@ function initialize() {
     readRoute();
     routeReady = true;
   } catch (error) {
-    $('#cards-page').hidden = false; $('#expansions-page').hidden = true; $('#empty-state').hidden = false;
-    $('#empty-state').innerHTML = '<p>Impossibile leggere il catalogo. Riapri index.html dalla cartella public di TCG Art Atlas.</p>'; console.error(error);
+    showCatalogError(error);
   } finally { if (catalog && cardGamesForView(state.view,state.game).every(game=>catalogLoader.ready(game)) && !['catalog','favorites','illustrator'].includes(state.view)) delete document.documentElement.dataset.appLoading; }
 }
 if (catalogData) { initialize(); catalogRequest = Promise.resolve(catalog); }

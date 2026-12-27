@@ -21997,7 +21997,7 @@
       [
         "op-OP06-021",
         "en",
-        760340,
+        760342,
         1
       ],
       [
@@ -22009,7 +22009,7 @@
       [
         "op-OP06-021_p1",
         "en",
-        760342,
+        760340,
         2
       ],
       [
@@ -67574,27 +67574,27 @@
       {
         "cardId": "op-TCG587229",
         "language": "ja",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16 per la sola edizione 6625. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-27 per la sola edizione 6625. Da ricontrollare al prossimo aggiornamento."
       },
       {
         "cardId": "op-TCG587231",
         "language": "ja",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16 per la sola edizione 6625. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-27 per la sola edizione 6625. Da ricontrollare al prossimo aggiornamento."
       },
       {
         "cardId": "op-TCG587227",
         "language": "ja",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16 per la sola edizione 6625. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-27 per la sola edizione 6625. Da ricontrollare al prossimo aggiornamento."
       },
       {
         "cardId": "op-TCG587232",
         "language": "ja",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16 per la sola edizione 6625. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-27 per la sola edizione 6625. Da ricontrollare al prossimo aggiornamento."
       },
       {
         "cardId": "op-TCG587228",
         "language": "ja",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16 per la sola edizione 6625. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-27 per la sola edizione 6625. Da ricontrollare al prossimo aggiornamento."
       }
     ],
     "externalProducts": {
@@ -67812,8 +67812,8 @@
       {
         "origin": "product-list",
         "language": "ja",
-        "checkedAt": "2026-12-16",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16 per la sola edizione 6625. Da ricontrollare al prossimo aggiornamento.",
+        "checkedAt": "2026-12-27",
+        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-27 per la sola edizione 6625. Da ricontrollare al prossimo aggiornamento.",
         "sources": [
           "https://downloads.s3.cardmarket.com/productCatalog/productList/products_singles_18.json"
         ],
@@ -69522,7 +69522,8 @@
     },
     "scopedCardIds": [
       "op-complete-ja-P-100",
-      "op-TCG727895"
+      "op-TCG727895",
+      "op-complete-en-P-107"
     ],
     "bindings": [
       [
@@ -69535,6 +69536,12 @@
         "op-TCG727895",
         "en",
         923865,
+        1
+      ],
+      [
+        "op-complete-en-P-107",
+        "en",
+        858539,
         1
       ]
     ],
@@ -69774,221 +69781,175 @@
       {
         "cardId": "op-optcg-st37-001-monkey-d-luffy",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928817). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st37-001-monkey-d-luffy-alt",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928817). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st37-002-usopp",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928818). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st37-002-usopp-alt",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928818). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st37-003-sanji",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928819). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st37-003-sanji-alt",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928819). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st37-004-tony-tony-chopper",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928820). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st37-004-tony-tony-chopper-alt",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928820). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st37-005-nami",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928821). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st37-005-nami-alt",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928821). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st37-006-portgas-d-ace",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928822). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st37-006-portgas-d-ace-alt",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928822). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st37-007-monkey-d-luffy",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928823). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st37-007-monkey-d-luffy-alt",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928823). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st37-008-roronoa-zoro",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928824). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st37-008-roronoa-zoro-alt",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928824). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st37-009-igaram",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928825). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st37-009-igaram-alt",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928825). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st37-010-koza",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928826). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st37-010-koza-alt",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928826). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st37-011-smoker",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928827). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st37-011-smoker-alt",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928827). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st37-012-chaka-pell",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928828). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st37-012-chaka-pell-alt",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928828). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st37-013-nefeltari-vivi-karoo",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928829). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st37-013-nefeltari-vivi-karoo-alt",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928829). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st37-014-eyelashes",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928830). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st37-014-eyelashes-alt",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928830). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st37-015-you-re-the-one-who-s-a-minnow",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928831). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st37-015-you-re-the-one-who-s-a-minnow-alt",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928831). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st37-016-you-still-don-t-get-it",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928832). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st37-016-you-still-don-t-get-it-alt",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928832). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st37-017-i-m-gonna-defeat-you",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928833). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st37-017-i-m-gonna-defeat-you-alt",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928833). Confermare lingua e finitura."
       }
     ],
-    "exclusionReviews": [
-      {
-        "origin": "product-list",
-        "language": "en",
-        "checkedAt": "2026-12-16",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento.",
-        "sources": [
-          "https://downloads.s3.cardmarket.com/productCatalog/productList/products_singles_18.json"
-        ],
-        "cardIds": [
-          "op-optcg-st37-001-monkey-d-luffy",
-          "op-optcg-st37-001-monkey-d-luffy-alt",
-          "op-optcg-st37-002-usopp",
-          "op-optcg-st37-002-usopp-alt",
-          "op-optcg-st37-003-sanji",
-          "op-optcg-st37-003-sanji-alt",
-          "op-optcg-st37-004-tony-tony-chopper",
-          "op-optcg-st37-004-tony-tony-chopper-alt",
-          "op-optcg-st37-005-nami",
-          "op-optcg-st37-005-nami-alt",
-          "op-optcg-st37-006-portgas-d-ace",
-          "op-optcg-st37-006-portgas-d-ace-alt",
-          "op-optcg-st37-007-monkey-d-luffy",
-          "op-optcg-st37-007-monkey-d-luffy-alt",
-          "op-optcg-st37-008-roronoa-zoro",
-          "op-optcg-st37-008-roronoa-zoro-alt",
-          "op-optcg-st37-009-igaram",
-          "op-optcg-st37-009-igaram-alt",
-          "op-optcg-st37-010-koza",
-          "op-optcg-st37-010-koza-alt",
-          "op-optcg-st37-011-smoker",
-          "op-optcg-st37-011-smoker-alt",
-          "op-optcg-st37-012-chaka-pell",
-          "op-optcg-st37-012-chaka-pell-alt",
-          "op-optcg-st37-013-nefeltari-vivi-karoo",
-          "op-optcg-st37-013-nefeltari-vivi-karoo-alt",
-          "op-optcg-st37-014-eyelashes",
-          "op-optcg-st37-014-eyelashes-alt",
-          "op-optcg-st37-015-you-re-the-one-who-s-a-minnow",
-          "op-optcg-st37-015-you-re-the-one-who-s-a-minnow-alt",
-          "op-optcg-st37-016-you-still-don-t-get-it",
-          "op-optcg-st37-016-you-still-don-t-get-it-alt",
-          "op-optcg-st37-017-i-m-gonna-defeat-you",
-          "op-optcg-st37-017-i-m-gonna-defeat-you-alt"
-        ]
-      }
-    ]
+    "exclusionReviews": []
   },
   "ST38": {
     "editions": {},
@@ -69997,221 +69958,175 @@
       {
         "cardId": "op-optcg-st38-001-mr-0-crocodile",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928834). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st38-001-mr-0-crocodile-alt",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928834). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st38-002-ms-wednesday",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928835). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st38-002-ms-wednesday-alt",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928835). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st38-003-ms-all-sunday",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928836). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st38-003-ms-all-sunday-alt",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928836). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st38-004-miss-goldenweek-marianne",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928837). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st38-004-miss-goldenweek-marianne-alt",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928837). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st38-005-miss-doublefinger-zala",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928838). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st38-005-miss-doublefinger-zala-alt",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928838). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st38-006-miss-valentine-mikita",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928839). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st38-006-miss-valentine-mikita-alt",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928839). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st38-007-miss-merrychristmas-drophy",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928840). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st38-007-miss-merrychristmas-drophy-alt",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928840). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st38-008-mr-0-crocodile",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928841). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st38-008-mr-0-crocodile-alt",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928841). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st38-009-mr-1-daz-bonez",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928842). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st38-009-mr-1-daz-bonez-alt",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928842). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st38-010-mr-2-bon-kurei-bentham",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928843). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st38-010-mr-2-bon-kurei-bentham-alt",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928843). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st38-011-mr-3-galdino",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928844). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st38-011-mr-3-galdino-alt",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928844). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st38-012-mr-4-babe",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928845). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st38-012-mr-4-babe-alt",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928845). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st38-013-mr-5-gem",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928846). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st38-013-mr-5-gem-alt",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928846). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st38-014-mr-9",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928847). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st38-014-mr-9-alt",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928847). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st38-015-don-t-be-so-full-of-yourself-fish-bait",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928848). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st38-015-don-t-be-so-full-of-yourself-fish-bait-alt",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928848). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st38-016-do-you-realize-who-i-am",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928849). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st38-016-do-you-realize-who-i-am-alt",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928849). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st38-017-i-ve-won-soon-the-poison-will-start-to-take-effect",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928850). Confermare lingua e finitura."
       },
       {
         "cardId": "op-optcg-st38-017-i-ve-won-soon-the-poison-will-start-to-take-effect-alt",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Verificare la stampa nel nuovo listino del 2026-12-27 (ID 928850). Confermare lingua e finitura."
       }
     ],
-    "exclusionReviews": [
-      {
-        "origin": "product-list",
-        "language": "en",
-        "checkedAt": "2026-12-16",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento.",
-        "sources": [
-          "https://downloads.s3.cardmarket.com/productCatalog/productList/products_singles_18.json"
-        ],
-        "cardIds": [
-          "op-optcg-st38-001-mr-0-crocodile",
-          "op-optcg-st38-001-mr-0-crocodile-alt",
-          "op-optcg-st38-002-ms-wednesday",
-          "op-optcg-st38-002-ms-wednesday-alt",
-          "op-optcg-st38-003-ms-all-sunday",
-          "op-optcg-st38-003-ms-all-sunday-alt",
-          "op-optcg-st38-004-miss-goldenweek-marianne",
-          "op-optcg-st38-004-miss-goldenweek-marianne-alt",
-          "op-optcg-st38-005-miss-doublefinger-zala",
-          "op-optcg-st38-005-miss-doublefinger-zala-alt",
-          "op-optcg-st38-006-miss-valentine-mikita",
-          "op-optcg-st38-006-miss-valentine-mikita-alt",
-          "op-optcg-st38-007-miss-merrychristmas-drophy",
-          "op-optcg-st38-007-miss-merrychristmas-drophy-alt",
-          "op-optcg-st38-008-mr-0-crocodile",
-          "op-optcg-st38-008-mr-0-crocodile-alt",
-          "op-optcg-st38-009-mr-1-daz-bonez",
-          "op-optcg-st38-009-mr-1-daz-bonez-alt",
-          "op-optcg-st38-010-mr-2-bon-kurei-bentham",
-          "op-optcg-st38-010-mr-2-bon-kurei-bentham-alt",
-          "op-optcg-st38-011-mr-3-galdino",
-          "op-optcg-st38-011-mr-3-galdino-alt",
-          "op-optcg-st38-012-mr-4-babe",
-          "op-optcg-st38-012-mr-4-babe-alt",
-          "op-optcg-st38-013-mr-5-gem",
-          "op-optcg-st38-013-mr-5-gem-alt",
-          "op-optcg-st38-014-mr-9",
-          "op-optcg-st38-014-mr-9-alt",
-          "op-optcg-st38-015-don-t-be-so-full-of-yourself-fish-bait",
-          "op-optcg-st38-015-don-t-be-so-full-of-yourself-fish-bait-alt",
-          "op-optcg-st38-016-do-you-realize-who-i-am",
-          "op-optcg-st38-016-do-you-realize-who-i-am-alt",
-          "op-optcg-st38-017-i-ve-won-soon-the-poison-will-start-to-take-effect",
-          "op-optcg-st38-017-i-ve-won-soon-the-poison-will-start-to-take-effect-alt"
-        ]
-      }
-    ]
+    "exclusionReviews": []
   },
   "EB06": {
     "editions": {},
@@ -70220,90 +70135,90 @@
       {
         "cardId": "op-optcg-eb06-001-monkey-d-luffy",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-27. Da ricontrollare al prossimo aggiornamento."
       },
       {
         "cardId": "op-optcg-eb06-003-shanks",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-27. Da ricontrollare al prossimo aggiornamento."
       },
       {
         "cardId": "op-optcg-eb06-007-yasopp",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-27. Da ricontrollare al prossimo aggiornamento."
       },
       {
         "cardId": "op-optcg-eb06-008-lucky-roux",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-27. Da ricontrollare al prossimo aggiornamento."
       },
       {
         "cardId": "op-optcg-eb06-009-roronoa-zoro",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-27. Da ricontrollare al prossimo aggiornamento."
       },
       {
         "cardId": "op-optcg-eb06-013-alvida",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-27. Da ricontrollare al prossimo aggiornamento."
       },
       {
         "cardId": "op-optcg-eb06-016-kuro",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-27. Da ricontrollare al prossimo aggiornamento."
       },
       {
         "cardId": "op-optcg-eb06-017-makino",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-27. Da ricontrollare al prossimo aggiornamento."
       },
       {
         "cardId": "op-optcg-eb06-024-buggy",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-27. Da ricontrollare al prossimo aggiornamento."
       },
       {
         "cardId": "op-optcg-eb06-033-kaya-merry",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-27. Da ricontrollare al prossimo aggiornamento."
       },
       {
         "cardId": "op-optcg-eb06-037-smoker",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-27. Da ricontrollare al prossimo aggiornamento."
       },
       {
         "cardId": "op-optcg-eb06-042-usopp-s-pirate-crew",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-27. Da ricontrollare al prossimo aggiornamento."
       },
       {
         "cardId": "op-optcg-eb06-045-nami",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-27. Da ricontrollare al prossimo aggiornamento."
       },
       {
         "cardId": "op-optcg-eb06-052-ushiano",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-27. Da ricontrollare al prossimo aggiornamento."
       },
       {
         "cardId": "op-optcg-eb06-055-dracule-mihawk",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-27. Da ricontrollare al prossimo aggiornamento."
       },
       {
         "cardId": "op-optcg-eb06-058-monkey-d-dragon",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-27. Da ricontrollare al prossimo aggiornamento."
       }
     ],
     "exclusionReviews": [
       {
         "origin": "product-list",
         "language": "en",
-        "checkedAt": "2026-12-16",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16. Da ricontrollare al prossimo aggiornamento.",
+        "checkedAt": "2026-12-27",
+        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-27. Da ricontrollare al prossimo aggiornamento.",
         "sources": [
           "https://downloads.s3.cardmarket.com/productCatalog/productList/products_singles_18.json"
         ],
@@ -70335,60 +70250,60 @@
       {
         "cardId": "op-optcg-op16-011-vista-premium-card-collection-best-selection-vol7",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16 per la sola edizione 5267. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-27 per la sola edizione 5267. Da ricontrollare al prossimo aggiornamento."
       },
       {
         "cardId": "op-optcg-op15-023-arlong-premium-card-collection-best-selection-vol7",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16 per la sola edizione 5267. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-27 per la sola edizione 5267. Da ricontrollare al prossimo aggiornamento."
       },
       {
         "cardId": "op-optcg-op15-076-lightning-beast-kiten-premium-card-collection-best-selection-vol7",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16 per la sola edizione 5267. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-27 per la sola edizione 5267. Da ricontrollare al prossimo aggiornamento."
       },
       {
         "cardId": "op-optcg-op15-040-viola-premium-card-collection-best-selection-vol7",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16 per la sola edizione 5267. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-27 per la sola edizione 5267. Da ricontrollare al prossimo aggiornamento."
       },
       {
         "cardId": "op-optcg-op16-110-vasco-shot-premium-card-collection-best-selection-vol7",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16 per la sola edizione 5267. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-27 per la sola edizione 5267. Da ricontrollare al prossimo aggiornamento."
       },
       {
         "cardId": "op-optcg-op16-027-jinbe-premium-card-collection-best-selection-vol7",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16 per la sola edizione 5267. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-27 per la sola edizione 5267. Da ricontrollare al prossimo aggiornamento."
       },
       {
         "cardId": "op-optcg-op16-091-nami-premium-card-collection-best-selection-vol7",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16 per la sola edizione 5267. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-27 per la sola edizione 5267. Da ricontrollare al prossimo aggiornamento."
       },
       {
         "cardId": "op-optcg-op16-096-yamato-premium-card-collection-best-selection-vol7",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16 per la sola edizione 5267. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-27 per la sola edizione 5267. Da ricontrollare al prossimo aggiornamento."
       },
       {
         "cardId": "op-optcg-op15-067-shura-premium-card-collection-best-selection-vol7",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16 per la sola edizione 5267. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-27 per la sola edizione 5267. Da ricontrollare al prossimo aggiornamento."
       },
       {
         "cardId": "op-optcg-op16-054-mr-1-daz-bonez-premium-card-collection-best-selection-vol7",
         "language": "en",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16 per la sola edizione 5267. Da ricontrollare al prossimo aggiornamento."
+        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-27 per la sola edizione 5267. Da ricontrollare al prossimo aggiornamento."
       }
     ],
     "exclusionReviews": [
       {
         "origin": "product-list",
         "language": "en",
-        "checkedAt": "2026-12-16",
-        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-16 per la sola edizione 5267. Da ricontrollare al prossimo aggiornamento.",
+        "checkedAt": "2026-12-27",
+        "reason": "Nessun prodotto con il codice della carta nel catalogo Cardmarket del 2026-12-27 per la sola edizione 5267. Da ricontrollare al prossimo aggiornamento.",
         "sources": [
           "https://downloads.s3.cardmarket.com/productCatalog/productList/products_singles_18.json"
         ],
