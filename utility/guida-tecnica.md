@@ -87,7 +87,9 @@ La destinazione è [tcg-art-atlas.web.app](https://tcg-art-atlas.web.app), proge
 
 Su entrambi i domini Hosting, `public/auth.js` usa il dominio della pagina come `authDomain`. Conserva autorizzati in Firebase Authentication i due domini e nel client OAuth Google i relativi URL `/__/auth/handler`. Nella web app installata il login usa il redirect. Nel browser normale usa il popup. Dopo un deploy, verifica il ritorno dal login su un iPhone con l’app aperta dalla schermata Home.
 
-Scan è in `public/scan.js`. Carica su richiesta Tesseract WASM 0.11.0 e il modello `eng` di tessdata_fast 4.1.0, entrambi serviti da `public/scan/` con licenze incluse. Le foto restano nel browser. La lettura usa i caratteri latini per i nomi e i codici di entrambi i giochi, e riconosce le stampe attraverso il catalogo locale.
+La scansione parte da `public/scan.js` e carica l’interfaccia in `public/scan/ui.js` su richiesta. Su HTTPS o localhost la guida permette di allineare i quattro angoli. Un worker rettifica la foto e confronta luminosità, dettagli dell’illustrazione e colori con il solo indice del gioco selezionato. Se la somiglianza è debole, usa anche Tesseract WASM 0.11.0 con il modello `eng` di tessdata_fast 4.1.0 per codici e testo latino. Le foto restano sul dispositivo. Stampe visivamente indistinguibili richiedono la scelta dell’utente.
+
+Dopo modifiche alle immagini, ai percorsi delle carte o alla firma visiva, l’assistente deve eseguire `npm.cmd ci --prefix utility/optcg` se manca Sharp, quindi `npm.cmd run scan:indice` e `node --test utility/scan.test.mjs`. Includere nel commit gli indici aggiornati `public/scan/onepiece.bin` e `public/scan/pokemon.bin`.
 
 Gli strumenti amministrativi possono usare una Firebase CLI temporanea impostando `TCG_FIREBASE_TOOLS_MODULE` al percorso del modulo `firebase-tools`, in alternativa all’installazione globale. Non salvare la sessione o i dati personali delle osservazioni nel repository.
 

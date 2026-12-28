@@ -228,8 +228,21 @@
     <div class="dialog-heading"><h2 id="scan-title" data-no-i18n><span id="scan-game"></span></h2><button class="icon-button" data-close="scan-dialog" aria-label="Chiudi"><span data-icon="close"></span></button></div>
     <p class="secondary-text">Fotografa la carta da vicino, includendo il codice. La foto viene elaborata sul dispositivo.</p>
     <div class="scan-sources">
-      <label class="primary-button import-button scan-camera-button"><span data-icon="scan"></span>Scatta foto<input type="file" id="scan-camera" accept="image/*" capture="environment" aria-label="Scatta foto"/></label>
+      <button type="button" class="primary-button scan-camera-button" id="scan-live"><span data-icon="scan"></span>Scatta foto</button><input type="file" id="scan-camera" accept="image/*" capture="environment" hidden/>
       <label class="secondary-button import-button"><span data-icon="upload"></span>Scegli foto<input type="file" id="scan-image" accept="image/*" aria-label="Scegli foto"/></label>
+    </div>
+    <div id="scan-preview" hidden>
+      <div id="scan-frame">
+        <video playsinline muted autoplay hidden></video>
+        <canvas hidden></canvas>
+        <svg aria-hidden="true" viewBox="0 0 100 100" preserveAspectRatio="none"><polygon/></svg>
+      </div>
+      <p class="secondary-text" id="scan-hint">Trascina gli angoli sui bordi della carta.</p>
+      <div class="scan-sources">
+        <button type="button" class="secondary-button" id="scan-rotate">Ruota</button>
+        <button type="button" class="primary-button" id="scan-capture">Scatta foto</button>
+        <button type="button" class="primary-button" id="scan-read">Riconosci</button>
+      </div>
     </div>
     <p id="scan-status" role="status"></p><ul id="scan-results"></ul>
   </dialog>

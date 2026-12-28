@@ -35,60 +35,10 @@ function scanMatches(cards, text, game, number) {
   return [...exact,...byName].map(result=>result.card);
 }
 
-async function recognizeCardImage(file, game, createClient) {
-  const bitmap=await createImageBitmap(file);
-  let ocr;
-  try {
-    const canvas=document.createElement('canvas');
-    const ctx=canvas.getContext('2d',{willReadFrequently:true});
-    ocr=await createClient();
-    const recognize=async (left,top,width,height,limit)=>{
-      const scale=Math.min(3,limit/Math.max(width,height));
-      canvas.width=Math.max(1,Math.round(width*scale));
-      canvas.height=Math.max(1,Math.round(height*scale));
-      ctx.drawImage(bitmap,left,top,width,height,0,0,canvas.width,canvas.height);
-      await ocr.loadImage(ctx.getImageData(0,0,canvas.width,canvas.height));
-      return ocr.getText();
-    };
-    const full=await recognize(0,0,bitmap.width,bitmap.height,1500);
-    if(scanCodes(full,game).length)return full;
-    const bottom=Math.floor(bitmap.height*.84);
-    const left=game==='onepiece'?Math.floor(bitmap.width*.48):0;
-    const width=bitmap.width-left;
-    return full+'\n'+await recognize(left,bottom,width,bitmap.height-bottom,1200);
-  } finally { bitmap.close(); }
-}
 
-function bindScanner(document, catalog) {
-  const dialog=document.getElementById('scan-dialog'), status=document.getElementById('scan-status');
-  const results=document.getElementById('scan-results');
-  let job=0, game, worker;
-  const dispose = promise => { promise?.then(ocr=>ocr.destroy()).catch(()=>{}); };
-  function getWorker() {
-    return worker ||= import('./scan/lib.js').then(async ({OCRClient})=>{
-      const base=new URL('./scan/',location.href);
-      const ocr=new OCRClient({workerURL:new URL('tesseract-worker.js',base).href});
-      try { await ocr.loadModel(new URL('eng.traineddata',base).href); return ocr; }
-      catch(error) { await ocr.destroy(); throw error; }
-    });
-  }
-  function reset() { job++; results.replaceChildren(); status.textContent=''; dispose(worker); worker=undefined; }
-  async function search(text, request) {
-    status.textContent='Ricerca nel catalogo…';
-    const cards=await catalog.load(game);
-    if(request!==job || !dialog.open)return;
-    const matches=scanMatches(cards,text,game,catalog.number);
-    status.textContent=matches.length?'Seleziona la stampa che corrisponde alla tua carta.':'Nessun risultato. Riprova con una foto in cui il codice sia leggibile.';
-    for(const card of matches) {
-      const row=document.createElement('li'), button=document.createElement('button'), image=document.createElement('img'), label=document.createElement('span');
-      button.type='button';
-      image.loading='lazy'; image.src=card.image; image.alt='';
-      label.dataset.noI18n='';
-      label.textContent=[card.name,catalog.number(card),card.variantLabel || card.setName].filter(Boolean).join(' · ');
-      button.append(image,label); row.append(button); results.append(row);
-      button.addEventListener('click',()=>catalog.open(card));
-    }
-  }
+function bindScanner(document,catalog){
+  const dialog=document.getElementById('scan-dialog');
+  let game,controller;
   function updateScanTitle() {
     const title = document.getElementById('scan-title');
     const label = document.getElementById('scan-game');
@@ -108,28 +58,26 @@ function bindScanner(document, catalog) {
     updateScanTitle();
     dialog.showModal();
   });
-  dialog.addEventListener('close',reset);
-  for(const id of ['scan-camera','scan-image'])document.getElementById(id).addEventListener('change',async event=>{
-    const input=event.currentTarget,file=input.files[0];
-    input.value='';
-    if(!file)return;
-    const request=++job, oldWorker=worker;
-    worker=undefined;
-    dispose(oldWorker);
-    results.replaceChildren();
-    if(file.size > 25 * 1024 * 1024 || (file.type && !/^image\/(jpeg|png|webp|avif|heic|heif|bmp|gif)$/i.test(file.type))) {
-      status.textContent='Scegli una foto in formato compatibile fino a 25 MB.';
-      return;
-    }
-    status.textContent='Lettura della foto…';
+
+  async function start(file){
+    const active=game;
     try{
-      const text=await recognizeCardImage(file,game,()=>{
-        if(request!==job || !dialog.open)throw new Error('Scan chiuso');
-        return getWorker();
-      });
-      if(request!==job || !dialog.open)return;
-      await search(text,request).catch(()=>{if(request===job)status.textContent='Catalogo non disponibile. Riprova.';});
-    }catch{if(request===job)status.textContent='Impossibile leggere la foto. Riprova con un’altra foto.';}
+      const {scanner}=await import('./scan/ui.js');
+      if(!dialog.open||game!==active)return;
+      controller ||= scanner(dialog,catalog,{scanCodes,scanMatches,scanCodeKey});
+      if(file)await controller.photo(file,game);
+      else await controller.camera(game);
+    }catch{document.getElementById('scan-status').textContent='Impossibile leggere la foto. Riprova con un’altra foto.'}
+  }
+  dialog.addEventListener('close',()=>controller?.reset());
+  document.getElementById('scan-live').addEventListener('click',()=>{
+    if(!navigator.mediaDevices?.getUserMedia)document.getElementById('scan-camera').click();
+    else start();
+  });
+  for(const id of ['scan-camera','scan-image'])document.getElementById(id).addEventListener('change',event=>{
+    const file=event.target.files?.[0];
+    event.target.value='';
+    if(file)start(file);
   });
 }
 if(typeof document!=='undefined')bindScanner(document,globalThis.TCG_SCAN_CATALOG);

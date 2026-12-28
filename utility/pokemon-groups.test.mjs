@@ -4,6 +4,23 @@ import {readFile} from 'node:fs/promises';
 import {loadCatalog} from './catalog.mjs';
 import '../public/pokemon-game.js';
 import '../public/pokemon-effects.js';
+test('Le schede VS e Vending rispettano i valori della stampa giapponese',async()=>{
+ const rule=async id=>{
+  const [part,key]=PK_INDEX[id];
+  await import('../public/pokemon-game-'+part+'.js');
+  return PK_RULES[part][key];
+ };
+ const agility=(await rule('pk-jp-VS1-005')).attacks[1];
+ assert.equal(agility.damage,'20');
+ assert.equal(agility.cost.length,3);
+ assert.deepEqual((await rule('pk-jp-VS1-084')).types,['Metal']);
+ for(const name of ['064-kadabra','093-haunter']){
+  const key='pk-jp_vending-sheet-3-no-'+name+'-v';
+  const first=await rule(key+'1'),second=await rule(key+'2');
+  assert.deepEqual([first.hp,second.hp],['60','70']);
+  assert.notEqual(first.attacks[0].name,second.attacks[0].name);
+ }
+});
 test('Le traduzioni con fonte restano associate alla stampa e alla mossa originali',async()=>{
  const refs=JSON.parse(await readFile(new URL('./pokemon-sourced.json',import.meta.url),'utf8'));
  for(const part of new Set(Object.values(PK_INDEX).map(ref=>ref[0])))await import('../public/pokemon-game-'+part+'.js');

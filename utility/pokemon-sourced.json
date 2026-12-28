@@ -61607,5 +61607,1975 @@
         "https://api.tcgdex.net/v2/fr/cards/2011bw-11"
       ]
     }
+  },
+  "pk-jp-VS1-014": {
+    "Doubleslap": {
+      "text": "Flip 2 coins. This attack does 20 damage times the number of heads.",
+      "nameFr": [
+        "Torgnoles",
+        "https://www.pokepedia.fr/%E3%82%A2%E3%82%AB%E3%83%8D%E3%81%AE%E3%83%94%E3%82%AF%E3%82%B7%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_014%29"
+      ],
+      "textFr": [
+        "Lancez 2 pièces. Cette attaque inflige 20 dégâts multipliés par le nombre de faces.",
+        "https://www.pokepedia.fr/%E3%82%A2%E3%82%AB%E3%83%8D%E3%81%AE%E3%83%94%E3%82%AF%E3%82%B7%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_014%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-015": {
+    "Slap": {
+      "text": "",
+      "nameFr": [
+        "Gifle",
+        "https://www.pokepedia.fr/%E3%82%A2%E3%82%AB%E3%83%8D%E3%81%AE%E3%83%97%E3%82%AF%E3%83%AA%E3%83%B3_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_015%29"
+      ]
+    },
+    "Inflate": {
+      "text": "Flip a coin. If heads and if the Defending Pokémon attacks Whitney's Wigglytuff during your opponent's next turn, any damage done by the attack is reduced by 20 (after applying Weakness and Resistance.) (Benching either Pokémon ends this effect.)",
+      "nameFr": [
+        "Gonfler",
+        "https://www.pokepedia.fr/%E3%82%A2%E3%82%AB%E3%83%8D%E3%81%AE%E3%83%97%E3%82%AF%E3%83%AA%E3%83%B3_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_015%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est face et si le Pokémon Défenseur attaque Grodoudou de Blanche pendant le prochain tour de votre adversaire, tous dégâts causés par l'attaque sont réduits de 20 (après application de la Faiblesse et de la Résistance). (Si l'un des deux Pokémon bat en retraite, cet effet prend fin.)",
+        "https://www.pokepedia.fr/%E3%82%A2%E3%82%AB%E3%83%8D%E3%81%AE%E3%83%97%E3%82%AF%E3%83%AA%E3%83%B3_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_015%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-017": {
+    "Lick": {
+      "text": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed.",
+      "nameFr": [
+        "Lèche",
+        "https://www.pokepedia.fr/%E3%82%A2%E3%82%AB%E3%83%8D%E3%81%AE%E3%83%99%E3%83%AD%E3%83%AA%E3%83%B3%E3%82%AC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_017%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est face, le Pokémon Défenseur est maintenant Paralysé.",
+        "https://www.pokepedia.fr/%E3%82%A2%E3%82%AB%E3%83%8D%E3%81%AE%E3%83%99%E3%83%AD%E3%83%AA%E3%83%B3%E3%82%AC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_017%29"
+      ]
+    },
+    "Tail Slap": {
+      "text": "",
+      "nameFr": [
+        "Coud'keu",
+        "https://www.pokepedia.fr/%E3%82%A2%E3%82%AB%E3%83%8D%E3%81%AE%E3%83%99%E3%83%AD%E3%83%AA%E3%83%B3%E3%82%AC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_017%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-018": {
+    "Scratch": {
+      "text": "",
+      "nameFr": [
+        "Griffe",
+        "https://www.pokepedia.fr/%E3%82%A2%E3%82%AB%E3%83%8D%E3%81%AE%E3%82%AA%E3%82%AA%E3%82%BF%E3%83%81_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_018%29"
+      ]
+    },
+    "Slam": {
+      "text": "Flip 2 coins. This attack does 20 damage times the number of heads.",
+      "nameFr": [
+        "Souplesse",
+        "https://www.pokepedia.fr/%E3%82%A2%E3%82%AB%E3%83%8D%E3%81%AE%E3%82%AA%E3%82%AA%E3%82%BF%E3%83%81_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_018%29"
+      ],
+      "textFr": [
+        "Lancez 2 pièces. Cette attaque inflige 20 dégâts multipliés par le nombre de faces.",
+        "https://www.pokepedia.fr/%E3%82%A2%E3%82%AB%E3%83%8D%E3%81%AE%E3%82%AA%E3%82%AA%E3%82%BF%E3%83%81_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_018%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-019": {
+    "Defense Curl": {
+      "text": "Flip a coin. If heads, prevent all damage done to Whitney's Miltank during your opponent's next turn. (Any other effects of attacks still happen.)",
+      "nameFr": [
+        "Boul'armure",
+        "https://www.pokepedia.fr/%E3%82%A2%E3%82%AB%E3%83%8D%E3%81%AE%E3%83%9F%E3%83%AB%E3%82%BF%E3%83%B3%E3%82%AF_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_019%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est face, prévenez tous les dégâts infligés à Écrémeuh de Blanche pendant le prochain tour de votre adversaire.",
+        "https://www.pokepedia.fr/%E3%82%A2%E3%82%AB%E3%83%8D%E3%81%AE%E3%83%9F%E3%83%AB%E3%82%BF%E3%83%B3%E3%82%AF_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_019%29"
+      ]
+    },
+    "Rollout": {
+      "text": "",
+      "nameFr": [
+        "Roulade",
+        "https://www.pokepedia.fr/%E3%82%A2%E3%82%AB%E3%83%8D%E3%81%AE%E3%83%9F%E3%83%AB%E3%82%BF%E3%83%B3%E3%82%AF_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_019%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-100": {
+    "Slam": {
+      "text": "Flip 2 coins. This attack does 30 damage times the number of heads.",
+      "nameFr": [
+        "Souplesse",
+        "https://www.pokepedia.fr/%E3%83%AF%E3%82%BF%E3%83%AB%E3%81%AE%E3%82%AB%E3%82%A4%E3%83%AA%E3%83%A5%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_100%29"
+      ],
+      "textFr": [
+        "Lancez 2 pièces. Cette attaque inflige 30 dégâts multipliés par le nombre de faces.",
+        "https://www.pokepedia.fr/%E3%83%AF%E3%82%BF%E3%83%AB%E3%81%AE%E3%82%AB%E3%82%A4%E3%83%AA%E3%83%A5%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_100%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-007": {
+    "Peck": {
+      "text": "",
+      "nameFr": [
+        "Picpic",
+        "https://www.pokepedia.fr/%E3%83%8F%E3%83%A4%E3%83%88%E3%81%AE%E3%82%A8%E3%82%A2%E3%83%BC%E3%83%A0%E3%83%89_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_007%29"
+      ]
+    },
+    "Wing Cutter": {
+      "text": "Flip a coin. If tails, this attack does nothing.",
+      "nameFr": [
+        "Ailes tranchantes",
+        "https://www.pokepedia.fr/%E3%83%8F%E3%83%A4%E3%83%88%E3%81%AE%E3%82%A8%E3%82%A2%E3%83%BC%E3%83%A0%E3%83%89_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_007%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est pile, cette attaque ne fait rien.",
+        "https://www.pokepedia.fr/%E3%83%8F%E3%83%A4%E3%83%88%E3%81%AE%E3%82%A8%E3%82%A2%E3%83%BC%E3%83%A0%E3%83%89_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_007%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-013": {
+    "Slash": {
+      "text": "",
+      "nameFr": [
+        "Tranche",
+        "https://www.pokepedia.fr/%E3%83%84%E3%82%AF%E3%82%B7%E3%81%AE%E3%83%8F%E3%83%83%E3%82%B5%E3%83%A0_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_013%29"
+      ]
+    },
+    "Steel Headbutt": {
+      "text": "Flip a coin. If heads, this attack does 20 damage plus 10 more damage. If tails, this attack does 20 damage.",
+      "nameFr": [
+        "Coup d'boule d'acier",
+        "https://www.pokepedia.fr/%E3%83%84%E3%82%AF%E3%82%B7%E3%81%AE%E3%83%8F%E3%83%83%E3%82%B5%E3%83%A0_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_013%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est face, cette attaque inflige 20 dégâts plus 10 dégâts supplémentaires.",
+        "https://www.pokepedia.fr/%E3%83%84%E3%82%AF%E3%82%B7%E3%81%AE%E3%83%8F%E3%83%83%E3%82%B5%E3%83%A0_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_013%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-032": {
+    "Bind": {
+      "text": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed.",
+      "nameFr": [
+        "Étreinte",
+        "https://www.pokepedia.fr/%E3%83%9F%E3%82%AB%E3%83%B3%E3%81%AE%E3%83%8F%E3%82%AC%E3%83%8D%E3%83%BC%E3%83%AB_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_032%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est face, le Pokémon Défenseur est maintenant Paralysé.",
+        "https://www.pokepedia.fr/%E3%83%9F%E3%82%AB%E3%83%B3%E3%81%AE%E3%83%8F%E3%82%AC%E3%83%8D%E3%83%BC%E3%83%AB_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_032%29"
+      ]
+    },
+    "Iron Tail": {
+      "text": "Flip a coin until you get tails. This attack does 20 damage times the number of heads.",
+      "nameFr": [
+        "Queue de fer",
+        "https://www.pokepedia.fr/%E3%83%9F%E3%82%AB%E3%83%B3%E3%81%AE%E3%83%8F%E3%82%AC%E3%83%8D%E3%83%BC%E3%83%AB_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_032%29"
+      ],
+      "textFr": [
+        "Lancez une pièce jusqu'à obtenir pile. Cette attaque inflige 20 dégâts multipliés par le nombre de faces.",
+        "https://www.pokepedia.fr/%E3%83%9F%E3%82%AB%E3%83%B3%E3%81%AE%E3%83%8F%E3%82%AC%E3%83%8D%E3%83%BC%E3%83%AB_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_032%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-084": {
+    "Headbutt": {
+      "text": "",
+      "nameFr": [
+        "Coup d'boule",
+        "https://www.pokepedia.fr/%E3%82%B7%E3%83%90%E3%81%AE%E3%83%8F%E3%82%AC%E3%83%8D%E3%83%BC%E3%83%AB_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_084%29"
+      ]
+    },
+    "Rock Smash": {
+      "text": "Flip a coin. If heads, this attack does 20 damage plus 20 more damage.",
+      "nameFr": [
+        "Éclate-roc",
+        "https://www.pokepedia.fr/%E3%82%B7%E3%83%90%E3%81%AE%E3%83%8F%E3%82%AC%E3%83%8D%E3%83%BC%E3%83%AB_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_084%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est face, cette attaque inflige 10 dégâts plus 20 dégâts supplémentaires.",
+        "https://www.pokepedia.fr/%E3%82%B7%E3%83%90%E3%81%AE%E3%83%8F%E3%82%AC%E3%83%8D%E3%83%BC%E3%83%AB_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_084%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-001": {
+    "Whirlwind": {
+      "text": "If your opponent has any Benched Pokémon, he or she chooses 1 of them and switches it with the Defending Pokémon. (Do the damage before switching the Pokémon.)",
+      "nameFr": [
+        "Cyclone",
+        "https://www.pokepedia.fr/%E3%83%8F%E3%83%A4%E3%83%88%E3%81%AE%E3%83%94%E3%82%B8%E3%83%A7%E3%83%83%E3%83%88_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_001%29"
+      ],
+      "textFr": [
+        "Votre adversaire choisit un Pokémon sur son Banc et le remplace par le Pokémon Défenseur. (Cet effet disparaît si l'adversaire n'a pas de Pokémon de Banc.)",
+        "https://www.pokepedia.fr/%E3%83%8F%E3%83%A4%E3%83%88%E3%81%AE%E3%83%94%E3%82%B8%E3%83%A7%E3%83%83%E3%83%88_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_001%29"
+      ]
+    },
+    "Quick Turn": {
+      "text": "Flip 2 coins. This attack does 20 damage times the number of heads.",
+      "nameFr": [
+        "Tour rapide",
+        "https://www.pokepedia.fr/%E3%83%8F%E3%83%A4%E3%83%88%E3%81%AE%E3%83%94%E3%82%B8%E3%83%A7%E3%83%83%E3%83%88_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_001%29"
+      ],
+      "textFr": [
+        "Lancez 2 pièces. Cette attaque inflige 20 dégâts multipliés par le nombre de faces.",
+        "https://www.pokepedia.fr/%E3%83%8F%E3%83%A4%E3%83%88%E3%81%AE%E3%83%94%E3%82%B8%E3%83%A7%E3%83%83%E3%83%88_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_001%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-002": {
+    "Drill Peck": {
+      "text": "",
+      "nameFr": [
+        "Bec Vrille",
+        "https://www.pokepedia.fr/%E3%83%8F%E3%83%A4%E3%83%88%E3%81%AE%E3%82%AA%E3%83%8B%E3%83%89%E3%83%AA%E3%83%AB_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_002%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-003": {
+    "Tackle": {
+      "text": "",
+      "nameFr": [
+        "Bataille",
+        "https://www.pokepedia.fr/%E3%83%8F%E3%83%A4%E3%83%88%E3%81%AE%E3%82%AB%E3%83%A2%E3%83%8D%E3%82%AE_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_003%29"
+      ]
+    },
+    "Gust": {
+      "text": "",
+      "nameFr": [
+        "Tornade",
+        "https://www.pokepedia.fr/%E3%83%8F%E3%83%A4%E3%83%88%E3%81%AE%E3%82%AB%E3%83%A2%E3%83%8D%E3%82%AE_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_003%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-004": {
+    "Triple Headbutt": {
+      "text": "Flip 3 coins. This attack does 20 damage times the number of heads.",
+      "nameFr": [
+        "Triple coup d'boule",
+        "https://www.pokepedia.fr/%E3%83%8F%E3%83%A4%E3%83%88%E3%81%AE%E3%83%89%E3%83%BC%E3%83%89%E3%83%AA%E3%82%AA_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_004%29"
+      ],
+      "textFr": [
+        "Lancez 3 pièces. Cette attaque inflige 20 dégâts multipliés par le nombre de faces.",
+        "https://www.pokepedia.fr/%E3%83%8F%E3%83%A4%E3%83%88%E3%81%AE%E3%83%89%E3%83%BC%E3%83%89%E3%83%AA%E3%82%AA_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_004%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-006": {
+    "Ram": {
+      "text": "",
+      "nameFr": [
+        "Charge",
+        "https://www.pokepedia.fr/%E3%83%8F%E3%83%A4%E3%83%88%E3%81%AE%E3%83%87%E3%83%AA%E3%83%90%E3%83%BC%E3%83%89_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_006%29"
+      ]
+    },
+    "Reaching Out": {
+      "text": "Discard all Energy cards attached to Falkner's Delibird in order for you to use this attack. Search your deck for any Trainer card and show the card to your opponent. Put the card into your hand. Shuffle your deck afterwards.",
+      "nameFr": [
+        "Livraison",
+        "https://www.pokepedia.fr/%E3%83%8F%E3%83%A4%E3%83%88%E3%81%AE%E3%83%87%E3%83%AA%E3%83%90%E3%83%BC%E3%83%89_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_006%29"
+      ],
+      "textFr": [
+        "Mettez Cadoizo d'Albert et les cartes qui lui sont attachées au dessus de votre deck. Cherchez une carte Dresseur dans votre deck et montrez-la à votre adversaire. Mélangez ensuite votre deck. (Cette attaque ne peut pas être effectuée si vous n'avez pas de Pokémon de Banc.)",
+        "https://www.pokepedia.fr/%E3%83%8F%E3%83%A4%E3%83%88%E3%81%AE%E3%83%87%E3%83%AA%E3%83%90%E3%83%BC%E3%83%89_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_006%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-049": {
+    "Body Slam": {
+      "text": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed.",
+      "nameFr": [
+        "Plaquage",
+        "https://www.pokepedia.fr/%E3%82%A4%E3%83%96%E3%82%AD%E3%81%AE%E3%82%AB%E3%82%A4%E3%83%AA%E3%83%A5%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_049%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est face, le Pokémon Défenseur est maintenant Paralysé.",
+        "https://www.pokepedia.fr/%E3%82%A4%E3%83%96%E3%82%AD%E3%81%AE%E3%82%AB%E3%82%A4%E3%83%AA%E3%83%A5%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_049%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-025": {
+    "Taunt": {
+      "text": "If your opponent has any Benched Pokémon, choose 1 of them and switch it with the Defending Pokémon. The Defending Pokémon is now Asleep.",
+      "nameFr": [
+        "Inviter",
+        "https://www.pokepedia.fr/%E3%83%9E%E3%83%84%E3%83%90%E3%81%AE%E3%83%A4%E3%83%9F%E3%82%AB%E3%83%A9%E3%82%B9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_025%29"
+      ],
+      "textFr": [
+        "Si votre adversaire possède des Pokémon de Banc, en remplacer un par le Pokémon Défenseur. Le Pokémon Défenseur est maintenant Endormi.",
+        "https://www.pokepedia.fr/%E3%83%9E%E3%83%84%E3%83%90%E3%81%AE%E3%83%A4%E3%83%9F%E3%82%AB%E3%83%A9%E3%82%B9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_025%29"
+      ]
+    },
+    "Clutch": {
+      "text": "During your opponent's next turn, the Defending Pokémon can't retreat. (Benching or evolving either Pokémon ends this effect.)",
+      "nameFr": [
+        "Serre",
+        "https://www.pokepedia.fr/%E3%83%9E%E3%83%84%E3%83%90%E3%81%AE%E3%83%A4%E3%83%9F%E3%82%AB%E3%83%A9%E3%82%B9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_025%29"
+      ],
+      "textFr": [
+        "Le Pokémon Défenseur ne peut pas battre en retraite pendant le prochain tour de votre adversaire.",
+        "https://www.pokepedia.fr/%E3%83%9E%E3%83%84%E3%83%90%E3%81%AE%E3%83%A4%E3%83%9F%E3%82%AB%E3%83%A9%E3%82%B9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_025%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-043": {
+    "Scratch": {
+      "text": "",
+      "nameFr": [
+        "Griffe",
+        "https://www.pokepedia.fr/%E3%83%A4%E3%83%8A%E3%82%AE%E3%81%AE%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%A9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_043%29"
+      ]
+    },
+    "Ice Claw": {
+      "text": "Flip a coin. If heads, this attack does 20 damage plus 10 more damage and the Defending Pokémon is now Asleep.",
+      "nameFr": [
+        "Griffes de glace",
+        "https://www.pokepedia.fr/%E3%83%A4%E3%83%8A%E3%82%AE%E3%81%AE%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%A9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_043%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est face, cette attaque inflige 20 dégâts plus 10 dégâts. Le Pokémon Défenseur est maintenant Endormi.",
+        "https://www.pokepedia.fr/%E3%83%A4%E3%83%8A%E3%82%AE%E3%81%AE%E3%83%8B%E3%83%A5%E3%83%BC%E3%83%A9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_043%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-090": {
+    "Stomp": {
+      "text": "Flip a coin. If heads, this attack does 10 damage plus 10 more damage.",
+      "nameFr": [
+        "Écrasement",
+        "https://www.pokepedia.fr/%E3%82%AB%E3%83%AA%E3%83%B3%E3%81%AE%E3%83%90%E3%83%B3%E3%82%AE%E3%83%A9%E3%82%B9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_090%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est face, cette attaque inflige 10 dégâts plus 10 dégâts supplémentaires.",
+        "https://www.pokepedia.fr/%E3%82%AB%E3%83%AA%E3%83%B3%E3%81%AE%E3%83%90%E3%83%B3%E3%82%AE%E3%83%A9%E3%82%B9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_090%29"
+      ]
+    },
+    "Fling": {
+      "text": "Your opponent switches the Defending Pokémon with 1 of his or her Benched Pokémon, if any. (Do the damage before switching the Pokémon.)",
+      "nameFr": [
+        "Lancer",
+        "https://www.pokepedia.fr/%E3%82%AB%E3%83%AA%E3%83%B3%E3%81%AE%E3%83%90%E3%83%B3%E3%82%AE%E3%83%A9%E3%82%B9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_090%29"
+      ],
+      "textFr": [
+        "Votre adversaire choisit un Pokémon sur son Banc et le remplace par le Pokémon Défenseur. (Cet effet disparaît si l'adversaire n'a pas de Pokémon de Banc.)",
+        "https://www.pokepedia.fr/%E3%82%AB%E3%83%AA%E3%83%B3%E3%81%AE%E3%83%90%E3%83%B3%E3%82%AE%E3%83%A9%E3%82%B9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_090%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-091": {
+    "Paralyzing Gaze": {
+      "text": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed.",
+      "nameFr": [
+        "Groz'yeux",
+        "https://www.pokepedia.fr/%E3%82%AB%E3%83%AA%E3%83%B3%E3%81%AE%E3%83%96%E3%83%A9%E3%83%83%E3%82%AD%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_091%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est face, le Pokémon Défenseur est maintenant Paralysé.",
+        "https://www.pokepedia.fr/%E3%82%AB%E3%83%AA%E3%83%B3%E3%81%AE%E3%83%96%E3%83%A9%E3%83%83%E3%82%AD%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_091%29"
+      ]
+    },
+    "Gouge": {
+      "text": "Flip a coin. If heads, this attack does 20 damage plus 10 more damage.",
+      "nameFr": [
+        "Griffes rétractiles",
+        "https://www.pokepedia.fr/%E3%82%AB%E3%83%AA%E3%83%B3%E3%81%AE%E3%83%96%E3%83%A9%E3%83%83%E3%82%AD%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_091%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est face, cette attaque inflige 10 dégâts plus 10 dégâts supplémentaires.",
+        "https://www.pokepedia.fr/%E3%82%AB%E3%83%AA%E3%83%B3%E3%81%AE%E3%83%96%E3%83%A9%E3%83%83%E3%82%AD%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_091%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-005": {
+    "Healing Touch": {
+      "text": "Flip a coin. If heads, choose 1 of your Benched Pokémon and remove 3 damage counters from it. Then switch Falkner's Togetic with that Pokémon.",
+      "nameFr": [
+        "Toucher curatif",
+        "https://www.pokepedia.fr/%E3%83%8F%E3%83%A4%E3%83%88%E3%81%AE%E3%83%88%E3%82%B2%E3%83%81%E3%83%83%E3%82%AF_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_005%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est face, retirez 3 marqueurs de dégâts à un Pokémon de votre Banc, puis échangez-le avec Togetic d'Albert.",
+        "https://www.pokepedia.fr/%E3%83%8F%E3%83%A4%E3%83%88%E3%81%AE%E3%83%88%E3%82%B2%E3%83%81%E3%83%83%E3%82%AF_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_005%29"
+      ]
+    },
+    "Agility": {
+      "text": "Flip a coin. If heads, prevent all effects of an attack, including damage, done to Falkner's Togetic during your opponent's next turn.",
+      "nameFr": [
+        "Hâte",
+        "https://www.pokepedia.fr/%E3%83%8F%E3%83%A4%E3%83%88%E3%81%AE%E3%83%88%E3%82%B2%E3%83%81%E3%83%83%E3%82%AF_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_005%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est face, prévenez tous les effets d'une attaque, dégâts inclus, infligés à Togetic d'Albert lors du prochain tour de votre adversaire.",
+        "https://www.pokepedia.fr/%E3%83%8F%E3%83%A4%E3%83%88%E3%81%AE%E3%83%88%E3%82%B2%E3%83%81%E3%83%83%E3%82%AF_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_005%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-016": {
+    "Scratch": {
+      "text": "",
+      "nameFr": [
+        "Griffe",
+        "https://www.pokepedia.fr/%E3%82%A2%E3%82%AB%E3%83%8D%E3%81%AE%E3%83%9A%E3%83%AB%E3%82%B7%E3%82%A2%E3%83%B3_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_016%29"
+      ]
+    },
+    "Fury Swipes": {
+      "text": "Flip 3 coins. This attack does 20 damage times the number of heads.",
+      "nameFr": [
+        "Combo-griffe",
+        "https://www.pokepedia.fr/%E3%82%A2%E3%82%AB%E3%83%8D%E3%81%AE%E3%83%9A%E3%83%AB%E3%82%B7%E3%82%A2%E3%83%B3_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_016%29"
+      ],
+      "textFr": [
+        "Lancez 3 pièces. Cette attaque inflige 20 dégâts multipliés par le nombre de faces.",
+        "https://www.pokepedia.fr/%E3%82%A2%E3%82%AB%E3%83%8D%E3%81%AE%E3%83%9A%E3%83%AB%E3%82%B7%E3%82%A2%E3%83%B3_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_016%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-024": {
+    "Scan": {
+      "text": "Look at your opponent's hand.",
+      "nameFr": [
+        "Main Transparente",
+        "https://www.pokepedia.fr/%E3%83%9E%E3%83%84%E3%83%90%E3%81%AE%E3%83%A8%E3%83%AB%E3%83%8E%E3%82%BA%E3%82%AF_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_024%29"
+      ],
+      "textFr": [
+        "Votre adversaire dévoile sa main.",
+        "https://www.pokepedia.fr/%E3%83%9E%E3%83%84%E3%83%90%E3%81%AE%E3%83%A8%E3%83%AB%E3%83%8E%E3%82%BA%E3%82%AF_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_024%29"
+      ]
+    },
+    "Double Headbutt": {
+      "text": "Flip 2 coins. This attack does 20 damage times the number of heads.",
+      "nameFr": [
+        "Double Picpic",
+        "https://www.pokepedia.fr/%E3%83%9E%E3%83%84%E3%83%90%E3%81%AE%E3%83%A8%E3%83%AB%E3%83%8E%E3%82%BA%E3%82%AF_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_024%29"
+      ],
+      "textFr": [
+        "Lancez 2 pièces. Cette attaque inflige 20 dégâts pour chaque côté face.",
+        "https://www.pokepedia.fr/%E3%83%9E%E3%83%84%E3%83%90%E3%81%AE%E3%83%A8%E3%83%AB%E3%83%8E%E3%82%BA%E3%82%AF_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_024%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-036": {
+    "Tackle": {
+      "text": "",
+      "nameFr": [
+        "Charge",
+        "https://www.pokepedia.fr/%E3%82%B7%E3%82%B8%E3%83%9E%E3%81%AE%E3%82%B1%E3%83%B3%E3%82%BF%E3%83%AD%E3%82%B9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_036%29"
+      ]
+    },
+    "Take Down": {
+      "text": "Chuck's Tauros does 20 damage to itself.",
+      "nameFr": [
+        "Bélier",
+        "https://www.pokepedia.fr/%E3%82%B7%E3%82%B8%E3%83%9E%E3%81%AE%E3%82%B1%E3%83%B3%E3%82%BF%E3%83%AD%E3%82%B9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_036%29"
+      ],
+      "textFr": [
+        "Tauros de Chuck s'inflige 20 dégâts.",
+        "https://www.pokepedia.fr/%E3%82%B7%E3%82%B8%E3%83%9E%E3%81%AE%E3%82%B1%E3%83%B3%E3%82%BF%E3%83%AD%E3%82%B9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_036%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-037": {
+    "Roar": {
+      "text": "If your opponent has any Benched Pokémon, he or she chooses 1 of them and switches it with the Defending Pokémon.",
+      "nameFr": [
+        "Hurlement",
+        "https://www.pokepedia.fr/%E3%82%B7%E3%82%B8%E3%83%9E%E3%81%AE%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%96%E3%83%AB_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_037%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est face, votre adversaire choisit un des Pokémon sur son Banc et l'échange contre le Pokémon Défenseur.",
+        "https://www.pokepedia.fr/%E3%82%B7%E3%82%B8%E3%83%9E%E3%81%AE%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%96%E3%83%AB_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_037%29"
+      ]
+    },
+    "Chomp": {
+      "text": "Flip a number of coins equal to the number of damage counters on Chuck's Granbull. This attack does 10 damage plus 10 more damage for each heads.",
+      "nameFr": [
+        "Croc",
+        "https://www.pokepedia.fr/%E3%82%B7%E3%82%B8%E3%83%9E%E3%81%AE%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%96%E3%83%AB_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_037%29"
+      ],
+      "textFr": [
+        "Lancez un nombre de pièces égal au nombre de marqueurs de dégâts sur Granbull de Chuck. Cette attaque inflige 10 dégâts plus 10 dégâts supplémentaires pour chaque face.",
+        "https://www.pokepedia.fr/%E3%82%B7%E3%82%B8%E3%83%9E%E3%81%AE%E3%82%B0%E3%83%A9%E3%83%B3%E3%83%96%E3%83%AB_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_037%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-085": {
+    "Light Punch": {
+      "text": "",
+      "nameFr": [
+        "Poing léger",
+        "https://www.pokepedia.fr/%E3%82%B7%E3%83%90%E3%81%AE%E3%83%AA%E3%83%B3%E3%82%B0%E3%83%9E_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_085%29"
+      ]
+    },
+    "Headlock": {
+      "text": "Flip a coin. If heads, this attack does 10 damage plus 20 more damage and the Defending Pokémon is now Paralyzed.",
+      "nameFr": [
+        "Prise de tête",
+        "https://www.pokepedia.fr/%E3%82%B7%E3%83%90%E3%81%AE%E3%83%AA%E3%83%B3%E3%82%B0%E3%83%9E_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_085%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est face, cette attaque inflige 20 dégâts supplémentaires. Si c'est pile, le Pokémon Actif de votre adversaire est maintenant Paralysé.",
+        "https://www.pokepedia.fr/%E3%82%B7%E3%83%90%E3%81%AE%E3%83%AA%E3%83%B3%E3%82%B0%E3%83%9E_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_085%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-093": {
+    "Clumsy Attack": {
+      "text": "Flip a coin. If tails, this attack does nothing and does 30 damage to 1 of your Pokémon. (Don't apply Weakness or Resistance.)",
+      "nameFr": [
+        "Attaque maladroite",
+        "https://www.pokepedia.fr/R%E5%9B%A3%E3%81%AE%E3%82%BD%E3%83%BC%E3%83%8A%E3%83%B3%E3%82%B9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_093%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est pile, infligez les dégâts de cette attaque à l'un de vos Pokémon. (N'appliquez ni la Faiblesse ni la Résistance.)",
+        "https://www.pokepedia.fr/R%E5%9B%A3%E3%81%AE%E3%82%BD%E3%83%BC%E3%83%8A%E3%83%B3%E3%82%B9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_093%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-094": {
+    "Rising Thunder": {
+      "text": "Flip a coin. If heads, this attack does 20 damage to 1 of your opponent's Benched Pokémon. If tails, this attack does 20 damage to 1 of your Benched Pokémon. (Don't apply Weakness or Resistance for Benched Pokémon.)",
+      "nameFr": [
+        "Tonnerre ascendant",
+        "https://www.pokepedia.fr/R%E5%9B%A3%E3%81%AE%E3%83%A9%E3%82%A4%E3%82%B3%E3%82%A6_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_094%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est face, cette attaque inflige 20 dégâts à 1 des Pokémon de Banc de votre adversaire. Si c'est pile, cette attaque inflige 20 dégâts à 1 de vos Pokémon de Banc. (N'appliquez pas la Faiblesse ou la Résistance aux Pokémon de Banc.)",
+        "https://www.pokepedia.fr/R%E5%9B%A3%E3%81%AE%E3%83%A9%E3%82%A4%E3%82%B3%E3%82%A6_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_094%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-095": {
+    "Burning Tackle": {
+      "text": "Discard 1 Energy card attached to Rocket's Entei. Rocket's Entei does 10 damage to itself.",
+      "nameFr": [
+        "Charge brûlante",
+        "https://www.pokepedia.fr/R%E5%9B%A3%E3%81%AE%E3%82%A8%E3%83%B3%E3%83%86%E3%82%A4_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_095%29"
+      ],
+      "textFr": [
+        "Défaussez 1 carte Énergie attachée à Entei de Rocket. Entei de Rocket s'inflige 10 dégâts.",
+        "https://www.pokepedia.fr/R%E5%9B%A3%E3%81%AE%E3%82%A8%E3%83%B3%E3%83%86%E3%82%A4_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_095%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-096": {
+    "Quick Stream": {
+      "text": "Unless you have no Benched Pokémon, flip a coin. If tails, shuffle Rocket's Suicune and all Energy cards attached to it into your deck. (Discard all other cards attached to Rocket's Suicune.)",
+      "nameFr": [
+        "Courant rapide",
+        "https://www.pokepedia.fr/R%E5%9B%A3%E3%81%AE%E3%82%B9%E3%82%A4%E3%82%AF%E3%83%B3_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_096%29"
+      ],
+      "textFr": [
+        "À moins que vous n'ayez aucun Pokémon de Banc, lancez une pièce. Si c'est pile, mélangez Suicune de Rocket et toutes les cartes Énergie qui lui sont attachées dans votre deck. (Défaussez toutes les autres cartes attachées à Suicune de Rocket.)",
+        "https://www.pokepedia.fr/R%E5%9B%A3%E3%81%AE%E3%82%B9%E3%82%A4%E3%82%AF%E3%83%B3_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_096%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-008": {
+    "Whirlwind": {
+      "text": "Flip a coin. If heads and if your opponent has any Benched Pokémon, your opponent chooses 1 of them and switches it with the Defending Pokémon.",
+      "nameFr": [
+        "Cyclone",
+        "https://www.pokepedia.fr/%E3%83%84%E3%82%AF%E3%82%B7%E3%81%AE%E3%83%90%E3%82%BF%E3%83%95%E3%83%AA%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_008%29"
+      ],
+      "textFr": [
+        "Votre adversaire choisit un Pokémon sur son Banc et le remplace par le Pokémon Défenseur. (Cet effet disparaît si l'adversaire n'a pas de Pokémon de Banc.)",
+        "https://www.pokepedia.fr/%E3%83%84%E3%82%AF%E3%82%B7%E3%81%AE%E3%83%90%E3%82%BF%E3%83%95%E3%83%AA%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_008%29"
+      ]
+    },
+    "Psybeam": {
+      "text": "Flip a coin. If heads, the Defending Pokémon is now Confused.",
+      "nameFr": [
+        "Rafale psy",
+        "https://www.pokepedia.fr/%E3%83%84%E3%82%AF%E3%82%B7%E3%81%AE%E3%83%90%E3%82%BF%E3%83%95%E3%83%AA%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_008%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est face, le Pokémon Défenseur est maintenant Confus.",
+        "https://www.pokepedia.fr/%E3%83%84%E3%82%AF%E3%82%B7%E3%81%AE%E3%83%90%E3%82%BF%E3%83%95%E3%83%AA%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_008%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-009": {
+    "Fury Attack": {
+      "text": "Flip 2 coins. This attack does 10 damage times the number of heads.",
+      "nameFr": [
+        "Furie",
+        "https://www.pokepedia.fr/%E3%83%84%E3%82%AF%E3%82%B7%E3%81%AE%E3%82%B9%E3%83%94%E3%82%A2%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_009%29"
+      ],
+      "textFr": [
+        "Lancez 2 pièces. Cette attaque inflige 10 dégâts multipliés par le nombre de faces.",
+        "https://www.pokepedia.fr/%E3%83%84%E3%82%AF%E3%82%B7%E3%81%AE%E3%82%B9%E3%83%94%E3%82%A2%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_009%29"
+      ]
+    },
+    "Twineedle": {
+      "text": "Flip 2 coins. This attack does 30 damage times the number heads.",
+      "nameFr": [
+        "Double-Dard",
+        "https://www.pokepedia.fr/%E3%83%84%E3%82%AF%E3%82%B7%E3%81%AE%E3%82%B9%E3%83%94%E3%82%A2%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_009%29"
+      ],
+      "textFr": [
+        "Lancez 2 pièces. Cette attaque inflige 30 dégâts multipliés par le nombre de faces.",
+        "https://www.pokepedia.fr/%E3%83%84%E3%82%AF%E3%82%B7%E3%81%AE%E3%82%B9%E3%83%94%E3%82%A2%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_009%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-010": {
+    "ViceGrip": {
+      "text": "",
+      "nameFr": [
+        "Force poigne",
+        "https://www.pokepedia.fr/%E3%83%84%E3%82%AF%E3%82%B7%E3%81%AE%E3%82%AB%E3%82%A4%E3%83%AD%E3%82%B9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_010%29"
+      ]
+    },
+    "Double Slash": {
+      "text": "Flip 2 coins. This attack does 20 damage times the number heads.",
+      "nameFr": [
+        "Coup double",
+        "https://www.pokepedia.fr/%E3%83%84%E3%82%AF%E3%82%B7%E3%81%AE%E3%82%AB%E3%82%A4%E3%83%AD%E3%82%B9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_010%29"
+      ],
+      "textFr": [
+        "Lancez 2 pièces. Cette attaque inflige 20 dégâts multipliés par le nombre de faces.",
+        "https://www.pokepedia.fr/%E3%83%84%E3%82%AF%E3%82%B7%E3%81%AE%E3%82%AB%E3%82%A4%E3%83%AD%E3%82%B9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_010%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-011": {
+    "Tackle": {
+      "text": "",
+      "nameFr": [
+        "Charge",
+        "https://www.pokepedia.fr/%E3%83%84%E3%82%AF%E3%82%B7%E3%81%AE%E3%83%AC%E3%83%87%E3%82%A3%E3%82%A2%E3%83%B3_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_011%29"
+      ]
+    },
+    "Comet Punch": {
+      "text": "Flip 4 coins. This attack does 10 damage times the number heads.",
+      "nameFr": [
+        "Poing comète",
+        "https://www.pokepedia.fr/%E3%83%84%E3%82%AF%E3%82%B7%E3%81%AE%E3%83%AC%E3%83%87%E3%82%A3%E3%82%A2%E3%83%B3_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_011%29"
+      ],
+      "textFr": [
+        "Lancez 4 pièces. Cette attaque inflige 10 dégâts multipliés par le nombre de faces.",
+        "https://www.pokepedia.fr/%E3%83%84%E3%82%AF%E3%82%B7%E3%81%AE%E3%83%AC%E3%83%87%E3%82%A3%E3%82%A2%E3%83%B3_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_011%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-012": {
+    "Supersonic": {
+      "text": "Flip a coin. If heads, the Defending Pokémon is now Confused.",
+      "nameFr": [
+        "Ultrason",
+        "https://www.pokepedia.fr/%E3%83%84%E3%82%AF%E3%82%B7%E3%81%AE%E3%83%A4%E3%83%B3%E3%83%A4%E3%83%B3%E3%83%9E_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_012%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est face, le Pokémon Défenseur est maintenant Confus.",
+        "https://www.pokepedia.fr/%E3%83%84%E3%82%AF%E3%82%B7%E3%81%AE%E3%83%A4%E3%83%B3%E3%83%A4%E3%83%B3%E3%83%9E_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_012%29"
+      ]
+    },
+    "SonicBoom": {
+      "text": "Don't apply Weakness or Resistance for this attack. (Any other effects that would normally happen after applying Weakness and Resistance still happen.)",
+      "nameFr": [
+        "Sonicboom",
+        "https://www.pokepedia.fr/%E3%83%84%E3%82%AF%E3%82%B7%E3%81%AE%E3%83%A4%E3%83%B3%E3%83%A4%E3%83%B3%E3%83%9E_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_012%29"
+      ],
+      "textFr": [
+        "Les dégâts de cette attaque ne sont pas affectés par la Faiblesse ou la Résistance.",
+        "https://www.pokepedia.fr/%E3%83%84%E3%82%AF%E3%82%B7%E3%81%AE%E3%83%A4%E3%83%B3%E3%83%A4%E3%83%B3%E3%83%9E_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_012%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-020": {
+    "Gather Fire": {
+      "text": "Flip 3 coins. For each heads, choose 1 Fire Energy card from your discard pile and put it in your hand.",
+      "nameFr": [
+        "Appel du feu follet",
+        "https://www.pokepedia.fr/%E3%83%9E%E3%83%84%E3%83%90%E3%81%AE%E3%82%AD%E3%83%A5%E3%82%A6%E3%82%B3%E3%83%B3_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_020%29"
+      ],
+      "textFr": [
+        "Lancez 3 pièces. Pour chaque face, si vous avez une carte Énergie {R} dans votre pile de défausse, montrez la à votre adversaire et ajoutez-la à votre main.",
+        "https://www.pokepedia.fr/%E3%83%9E%E3%83%84%E3%83%90%E3%81%AE%E3%82%AD%E3%83%A5%E3%82%A6%E3%82%B3%E3%83%B3_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_020%29"
+      ]
+    },
+    "Soothing Flame": {
+      "text": "The Defending Pokémon is now Asleep.",
+      "nameFr": [
+        "Flammes vacillantes",
+        "https://www.pokepedia.fr/%E3%83%9E%E3%83%84%E3%83%90%E3%81%AE%E3%82%AD%E3%83%A5%E3%82%A6%E3%82%B3%E3%83%B3_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_020%29"
+      ],
+      "textFr": [
+        "Le Pokémon Défenseur est maintenant Endormi.",
+        "https://www.pokepedia.fr/%E3%83%9E%E3%83%84%E3%83%90%E3%81%AE%E3%82%AD%E3%83%A5%E3%82%A6%E3%82%B3%E3%83%B3_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_020%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-021": {
+    "Hypnosis": {
+      "text": "The Defending Pokémon is now Asleep.",
+      "nameFr": [
+        "Hypnose",
+        "https://www.pokepedia.fr/%E3%83%9E%E3%83%84%E3%83%90%E3%81%AE%E3%82%B2%E3%83%B3%E3%82%AC%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_021%29"
+      ],
+      "textFr": [
+        "Le Pokémon Défenseur est maintenant Endormi.",
+        "https://www.pokepedia.fr/%E3%83%9E%E3%83%84%E3%83%90%E3%81%AE%E3%82%B2%E3%83%B3%E3%82%AC%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_021%29"
+      ]
+    },
+    "Pain Transfer": {
+      "text": "If Morty's Gengar has any damage counters on it, move 1 damage counter from Morty's Gengar onto the Defending Pokémon.",
+      "nameFr": [
+        "Transfert de douleur",
+        "https://www.pokepedia.fr/%E3%83%9E%E3%83%84%E3%83%90%E3%81%AE%E3%82%B2%E3%83%B3%E3%82%AC%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_021%29"
+      ],
+      "textFr": [
+        "Déplacez 1 marqueur de dégât d'1 de vos Pokémon sur des Pokémon de votre adversaire.",
+        "https://www.pokepedia.fr/%E3%83%9E%E3%83%84%E3%83%90%E3%81%AE%E3%82%B2%E3%83%B3%E3%82%AC%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_021%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-022": {
+    "Pound": {
+      "text": "",
+      "nameFr": [
+        "Écras'face",
+        "https://www.pokepedia.fr/%E3%83%9E%E3%83%84%E3%83%90%E3%81%AE%E3%82%B9%E3%83%AA%E3%83%BC%E3%83%91%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_022%29"
+      ]
+    },
+    "Night Shade": {
+      "text": "If your opponent has any Benched Pokémon, choose 1 of them and this attack does 10 damage to that Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)",
+      "nameFr": [
+        "Ténèbres",
+        "https://www.pokepedia.fr/%E3%83%9E%E3%83%84%E3%83%90%E3%81%AE%E3%82%B9%E3%83%AA%E3%83%BC%E3%83%91%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_022%29"
+      ],
+      "textFr": [
+        "Inflige 10 dégâts à 1 des Pokémon de Banc de votre adversaire. (Vous ne pouvez pas appliquer la Faiblesse et la Résistance aux Pokémon de Banc.)",
+        "https://www.pokepedia.fr/%E3%83%9E%E3%83%84%E3%83%90%E3%81%AE%E3%82%B9%E3%83%AA%E3%83%BC%E3%83%91%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_022%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-023": {
+    "Bone Rush": {
+      "text": "Flip a coin until you get tails. This attack does 20 damage times the number of heads.",
+      "nameFr": [
+        "Charge-os",
+        "https://www.pokepedia.fr/%E3%83%9E%E3%83%84%E3%83%90%E3%81%AE%E3%82%AC%E3%83%A9%E3%82%AC%E3%83%A9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_023%29"
+      ],
+      "textFr": [
+        "Lancez une pièce jusqu'à obtenir pile. Cette attaque inflige 20 dégâts multipliés par le nombre de faces.",
+        "https://www.pokepedia.fr/%E3%83%9E%E3%83%84%E3%83%90%E3%81%AE%E3%82%AC%E3%83%A9%E3%82%AC%E3%83%A9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_023%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-026": {
+    "Hypnosis": {
+      "text": "The Defending Pokémon is now Asleep.",
+      "nameFr": [
+        "Cauchemar",
+        "https://www.pokepedia.fr/%E3%83%9E%E3%83%84%E3%83%90%E3%81%AE%E3%83%A0%E3%82%A6%E3%83%9E_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_026%29"
+      ],
+      "textFr": [
+        "Le Pokémon Défenseur est maintenant Endormi.",
+        "https://www.pokepedia.fr/%E3%83%9E%E3%83%84%E3%83%90%E3%81%AE%E3%83%A0%E3%82%A6%E3%83%9E_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_026%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-027": {
+    "Tail Slap": {
+      "text": "",
+      "nameFr": [
+        "Coud'keu",
+        "https://www.pokepedia.fr/%E3%83%9F%E3%82%AB%E3%83%B3%E3%81%AE%E3%83%A9%E3%82%A4%E3%83%81%E3%83%A5%E3%82%A6_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_027%29"
+      ]
+    },
+    "Thunderbolt": {
+      "text": "Discard all Energy cards attached to Jasmine's Raichu.",
+      "nameFr": [
+        "Tonnerre",
+        "https://www.pokepedia.fr/%E3%83%9F%E3%82%AB%E3%83%B3%E3%81%AE%E3%83%A9%E3%82%A4%E3%83%81%E3%83%A5%E3%82%A6_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_027%29"
+      ],
+      "textFr": [
+        "Défaussez-vous de toutes les cartes Énergie attachées à Raichu de Jasmine.",
+        "https://www.pokepedia.fr/%E3%83%9F%E3%82%AB%E3%83%B3%E3%81%AE%E3%83%A9%E3%82%A4%E3%83%81%E3%83%A5%E3%82%A6_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_027%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-028": {
+    "Sonicboom": {
+      "text": "Don't apply Weakness and Resistance for this attack (Any other effects that would happen after applying Weakness and Resistance still happen.)",
+      "nameFr": [
+        "Sonicboom",
+        "https://www.pokepedia.fr/%E3%83%9F%E3%82%AB%E3%83%B3%E3%81%AE%E3%83%AC%E3%82%A2%E3%82%B3%E3%82%A4%E3%83%AB_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_028%29"
+      ],
+      "textFr": [
+        "Les dégâts de cette attaque ne sont pas affectés par la Faiblesse ou la Résistance.",
+        "https://www.pokepedia.fr/%E3%83%9F%E3%82%AB%E3%83%B3%E3%81%AE%E3%83%AC%E3%82%A2%E3%82%B3%E3%82%A4%E3%83%AB_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_028%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-029": {
+    "Punch": {
+      "text": "",
+      "nameFr": [
+        "Koud'poing",
+        "https://www.pokepedia.fr/%E3%83%9F%E3%82%AB%E3%83%B3%E3%81%AE%E3%82%A8%E3%83%AC%E3%83%96%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_029%29"
+      ]
+    },
+    "Thunder Jolt": {
+      "text": "Flip a coin. If tails, Jasmine's Electabuzz does 10 damage to itself.",
+      "nameFr": [
+        "Secousse tonnerre",
+        "https://www.pokepedia.fr/%E3%83%9F%E3%82%AB%E3%83%B3%E3%81%AE%E3%82%A8%E3%83%AC%E3%83%96%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_029%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est pile, Élektek de Jasmine s'inflige 10 dégâts.",
+        "https://www.pokepedia.fr/%E3%83%9F%E3%82%AB%E3%83%B3%E3%81%AE%E3%82%A8%E3%83%AC%E3%83%96%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_029%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-030": {
+    "Swift": {
+      "text": "This attack's damage isn't affected by Weakness, Resistance, Poké-Powers, Poké-Bodies, or any other effect on the Defending Pokémon.",
+      "nameFr": [
+        "Météores",
+        "https://www.pokepedia.fr/%E3%83%9F%E3%82%AB%E3%83%B3%E3%81%AE%E3%82%B5%E3%83%B3%E3%83%80%E3%83%BC%E3%82%B9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_030%29"
+      ],
+      "textFr": [
+        "Les dégâts de cette attaque ne sont pas affectés par la Faiblesse, la Résistance, les capacités spéciales ou tout autre effet en action sur le Pokémon Défenseur.",
+        "https://www.pokepedia.fr/%E3%83%9F%E3%82%AB%E3%83%B3%E3%81%AE%E3%82%B5%E3%83%B3%E3%83%80%E3%83%BC%E3%82%B9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_030%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-031": {
+    "Thunderpunch": {
+      "text": "Flip a coin. If heads, this attack does 30 damage plus 20 more damage. If tails, Jasmine's Ampharos does 20 damage to itself.",
+      "nameFr": [
+        "Poing-Éclair",
+        "https://www.pokepedia.fr/%E3%83%9F%E3%82%AB%E3%83%B3%E3%81%AE%E3%83%87%E3%83%B3%E3%83%AA%E3%83%A5%E3%82%A6_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_031%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est face, cette attaque inflige 30 dégâts plus 20 dégâts supplémentaires ; si c'est pile, ce Pokémon s'inflige 20 dégâts.",
+        "https://www.pokepedia.fr/%E3%83%9F%E3%82%AB%E3%83%B3%E3%81%AE%E3%83%87%E3%83%B3%E3%83%AA%E3%83%A5%E3%82%A6_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_031%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-033": {
+    "Scratch": {
+      "text": "",
+      "nameFr": [
+        "Griffe",
+        "https://www.pokepedia.fr/%E3%82%B7%E3%82%B8%E3%83%9E%E3%81%AE%E3%82%AA%E3%82%B3%E3%83%AA%E3%82%B6%E3%83%AB_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_033%29"
+      ]
+    },
+    "Rage Kick": {
+      "text": "Flip a coin. If heads, this attack does 20 damage plus 10 more damage for each damage counter on Chuck's Primeape.",
+      "nameFr": [
+        "Coup de pied Ikari",
+        "https://www.pokepedia.fr/%E3%82%B7%E3%82%B8%E3%83%9E%E3%81%AE%E3%82%AA%E3%82%B3%E3%83%AA%E3%82%B6%E3%83%AB_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_033%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est face, cette attaque inflige 20 dégâts plus 10 dégâts pour chaque marqueur de dégâts présent sur Colossinge de Chuck.",
+        "https://www.pokepedia.fr/%E3%82%B7%E3%82%B8%E3%83%9E%E3%81%AE%E3%82%AA%E3%82%B3%E3%83%AA%E3%82%B6%E3%83%AB_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_033%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-034": {
+    "Mega Punch": {
+      "text": "Don't apply Weakness or Resistance. (Any other effects that would happen after applying Weakness and Resistance still happen.)",
+      "nameFr": [
+        "Coup de poing puissant",
+        "https://www.pokepedia.fr/%E3%82%B7%E3%82%B8%E3%83%9E%E3%81%AE%E3%83%8B%E3%83%A7%E3%83%AD%E3%83%9C%E3%83%B3_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_034%29"
+      ],
+      "textFr": [
+        "N'appliquez ni la Faiblesse ni la Résistance pour cette attaque.",
+        "https://www.pokepedia.fr/%E3%82%B7%E3%82%B8%E3%83%9E%E3%81%AE%E3%83%8B%E3%83%A7%E3%83%AD%E3%83%9C%E3%83%B3_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_034%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-035": {
+    "Horn Drill": {
+      "text": "If your opponent has any Benched Pokémon, flip a coin. If heads, choose 1 of them and this attack does 20 damage to it. (Don't apply Weakness and Resistance for Benched Pokémon.)",
+      "nameFr": [
+        "Corne de forage",
+        "https://www.pokepedia.fr/%E3%82%B7%E3%82%B8%E3%83%9E%E3%81%AE%E3%82%B5%E3%82%A4%E3%83%89%E3%83%B3_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_035%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est face, cette attaque inflige 20 dégâts à un Pokémon de Banc. (N'appliquez ni la Faiblesse ni la Résistance aux Pokémon du Banc.)",
+        "https://www.pokepedia.fr/%E3%82%B7%E3%82%B8%E3%83%9E%E3%81%AE%E3%82%B5%E3%82%A4%E3%83%89%E3%83%B3_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_035%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-038": {
+    "Fury Attack": {
+      "text": "Flip 2 coins. This attack does 10 damage times the number of heads.",
+      "nameFr": [
+        "Furie",
+        "https://www.pokepedia.fr/%E3%82%B7%E3%82%B8%E3%83%9E%E3%81%AE%E3%83%89%E3%83%B3%E3%83%95%E3%82%A1%E3%83%B3_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_038%29"
+      ],
+      "textFr": [
+        "Lancez 2 pièces. Cette attaque inflige 10 dégâts multipliés par le nombre de faces.",
+        "https://www.pokepedia.fr/%E3%82%B7%E3%82%B8%E3%83%9E%E3%81%AE%E3%83%89%E3%83%B3%E3%83%95%E3%82%A1%E3%83%B3_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_038%29"
+      ]
+    },
+    "Overrun": {
+      "text": "If your opponent has any Benched Pokémon, flip a coin. If heads, choose 1 of them and this attack does 20 damage to it. (Don't apply Weakness and Resistance for Benched Pokémon.)",
+      "nameFr": [
+        "Dépassement",
+        "https://www.pokepedia.fr/%E3%82%B7%E3%82%B8%E3%83%9E%E3%81%AE%E3%83%89%E3%83%B3%E3%83%95%E3%82%A1%E3%83%B3_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_038%29"
+      ],
+      "textFr": [
+        "Si votre adversaire a des Pokémon sur son Banc, lancez une pièce. Si c'est face, choisissez-en un et cette attaque lui inflige 20 dégâts. (N'appliquez ni la Faiblesse ni la Résistance aux Pokémon du Banc.)",
+        "https://www.pokepedia.fr/%E3%82%B7%E3%82%B8%E3%83%9E%E3%81%AE%E3%83%89%E3%83%B3%E3%83%95%E3%82%A1%E3%83%B3_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_038%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-039": {
+    "Tail Rap": {
+      "text": "Flip 2 coins. This attack does 10 damage times the number of heads.",
+      "nameFr": [
+        "Frap'keu",
+        "https://www.pokepedia.fr/%E3%83%A4%E3%83%8A%E3%82%AE%E3%81%AE%E3%82%B8%E3%83%A5%E3%82%B4%E3%83%B3_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_039%29"
+      ],
+      "textFr": [
+        "Lancez 2 pièces. Cette attaque inflige 10 dégâts multipliés par le nombre de faces.",
+        "https://www.pokepedia.fr/%E3%83%A4%E3%83%8A%E3%82%AE%E3%81%AE%E3%82%B8%E3%83%A5%E3%82%B4%E3%83%B3_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_039%29"
+      ]
+    },
+    "Ice Beam": {
+      "text": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed.",
+      "nameFr": [
+        "Laser glace",
+        "https://www.pokepedia.fr/%E3%83%A4%E3%83%8A%E3%82%AE%E3%81%AE%E3%82%B8%E3%83%A5%E3%82%B4%E3%83%B3_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_039%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est face, le Pokémon Défenseur est maintenant Paralysé.",
+        "https://www.pokepedia.fr/%E3%83%A4%E3%83%8A%E3%82%AE%E3%81%AE%E3%82%B8%E3%83%A5%E3%82%B4%E3%83%B3_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_039%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-040": {
+    "Clamp": {
+      "text": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed.",
+      "nameFr": [
+        "Carap'attrape",
+        "https://www.pokepedia.fr/%E3%83%A4%E3%83%8A%E3%82%AE%E3%81%AE%E3%83%91%E3%83%AB%E3%82%B7%E3%82%A7%E3%83%B3_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_040%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est face, le Pokémon Défenseur est maintenant Paralysé.",
+        "https://www.pokepedia.fr/%E3%83%A4%E3%83%8A%E3%82%AE%E3%81%AE%E3%83%91%E3%83%AB%E3%82%B7%E3%82%A7%E3%83%B3_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_040%29"
+      ]
+    },
+    "Shell Attack": {
+      "text": "",
+      "nameFr": [
+        "Carap'attaque",
+        "https://www.pokepedia.fr/%E3%83%A4%E3%83%8A%E3%82%AE%E3%81%AE%E3%83%91%E3%83%AB%E3%82%B7%E3%82%A7%E3%83%B3_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_040%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-041": {
+    "Sing": {
+      "text": "Flip a coin. If heads, the Defending Pokémon is now Asleep.",
+      "nameFr": [
+        "Berceuse",
+        "https://www.pokepedia.fr/%E3%83%A4%E3%83%8A%E3%82%AE%E3%81%AE%E3%83%A9%E3%83%97%E3%83%A9%E3%82%B9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_041%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est face, le Pokémon Défenseur est maintenant Endormi.",
+        "https://www.pokepedia.fr/%E3%83%A4%E3%83%8A%E3%82%AE%E3%81%AE%E3%83%A9%E3%83%97%E3%83%A9%E3%82%B9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_041%29"
+      ]
+    },
+    "Tsunami": {
+      "text": "Flip a coin. If heads, this attack does 10 damage to each of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)",
+      "nameFr": [
+        "Tsunami",
+        "https://www.pokepedia.fr/%E3%83%A4%E3%83%8A%E3%82%AE%E3%81%AE%E3%83%A9%E3%83%97%E3%83%A9%E3%82%B9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_041%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est face, cette attaque inflige 10 dégâts à chaque Pokémon du Banc de votre adversaire. (Ne pas appliquer la Faiblesse et la Résistance aux Pokémon du Banc.)",
+        "https://www.pokepedia.fr/%E3%83%A4%E3%83%8A%E3%82%AE%E3%81%AE%E3%83%A9%E3%83%97%E3%83%A9%E3%82%B9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_041%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-042": {
+    "Icy Wind": {
+      "text": "The Defending Pokémon is now Asleep.",
+      "nameFr": [
+        "Vent glace",
+        "https://www.pokepedia.fr/%E3%83%A4%E3%83%8A%E3%82%AE%E3%81%AE%E3%83%95%E3%83%AA%E3%83%BC%E3%82%B6%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_042%29"
+      ],
+      "textFr": [
+        "Le Pokémon Défenseur est maintenant Endormi.",
+        "https://www.pokepedia.fr/%E3%83%A4%E3%83%8A%E3%82%AE%E3%81%AE%E3%83%95%E3%83%AA%E3%83%BC%E3%82%B6%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_042%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-044": {
+    "Frostbite": {
+      "text": "Flip a coin. If heads, this attack does 10 damage to each of your opponent's Pokémon. Don't apply Weakness and Resistance.",
+      "nameFr": [
+        "Vent super glacial",
+        "https://www.pokepedia.fr/%E3%83%A4%E3%83%8A%E3%82%AE%E3%81%AE%E3%82%A4%E3%83%8E%E3%83%A0%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_044%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est face, cette attaque inflige 10 dégâts à chaque Pokémon du Banc de votre adversaire. (Ne pas appliquer la Faiblesse et la Résistance aux Pokémon du Banc.)",
+        "https://www.pokepedia.fr/%E3%83%A4%E3%83%8A%E3%82%AE%E3%81%AE%E3%82%A4%E3%83%8E%E3%83%A0%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_044%29"
+      ]
+    },
+    "Take Down": {
+      "text": "Pryce's Piloswine does 10 damage to itself.",
+      "nameFr": [
+        "Bélier",
+        "https://www.pokepedia.fr/%E3%83%A4%E3%83%8A%E3%82%AE%E3%81%AE%E3%82%A4%E3%83%8E%E3%83%A0%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_044%29"
+      ],
+      "textFr": [
+        "Cochignon de Frédo s'inflige 10 dégâts.",
+        "https://www.pokepedia.fr/%E3%83%A4%E3%83%8A%E3%82%AE%E3%81%AE%E3%82%A4%E3%83%8E%E3%83%A0%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_044%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-045": {
+    "Ice Toss": {
+      "text": "For each of your opponent's Pokémon, flip a coin. If heads, this attack does 10 damage to that Pokémon. Don't Apply Weakness and Resistance.",
+      "nameFr": [
+        "Jet de glace",
+        "https://www.pokepedia.fr/%E3%83%A4%E3%83%8A%E3%82%AE%E3%81%AE%E3%83%87%E3%83%AA%E3%83%90%E3%83%BC%E3%83%89_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_045%29"
+      ],
+      "textFr": [
+        "Lancez une pièce pour chaque Pokémon du Banc de votre adversaire. Pour chaque face, cette attaque inflige 10 dégâts. (N'appliquez ni la Faiblesse ni la Résistance.)",
+        "https://www.pokepedia.fr/%E3%83%A4%E3%83%8A%E3%82%AE%E3%81%AE%E3%83%87%E3%83%AA%E3%83%90%E3%83%BC%E3%83%89_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_045%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-046": {
+    "Hydro Blast": {
+      "text": "Flip a coin for each Water Energy attached to Clair's Blastoise. This attack does 20 damage plus 10 more damage for each heads.",
+      "nameFr": [
+        "Hydroblast",
+        "https://www.pokepedia.fr/%E3%82%A4%E3%83%96%E3%82%AD%E3%81%AE%E3%82%AB%E3%83%A1%E3%83%83%E3%82%AF%E3%82%B9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_046%29"
+      ],
+      "textFr": [
+        "Lancez un nombre de pièces équivalent au nombre d'Énergies {W} attachées à Tortank de Sandra. Cette attaque inflige 20 dégâts plus 10 dégâts supplémentaires pour chaque face.",
+        "https://www.pokepedia.fr/%E3%82%A4%E3%83%96%E3%82%AD%E3%81%AE%E3%82%AB%E3%83%A1%E3%83%83%E3%82%AF%E3%82%B9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_046%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-047": {
+    "Pound": {
+      "text": "",
+      "nameFr": [
+        "Écras'face",
+        "https://www.pokepedia.fr/%E3%82%A4%E3%83%96%E3%82%AD%E3%81%AE%E3%83%AB%E3%83%BC%E3%82%B8%E3%83%A5%E3%83%A9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_047%29"
+      ]
+    },
+    "Strange Kiss": {
+      "text": "Flip a coin. If heads, this attack does 10 damage plus 10 more damage and the Defending Pokémon is now Confused.",
+      "nameFr": [
+        "Baiser suspect",
+        "https://www.pokepedia.fr/%E3%82%A4%E3%83%96%E3%82%AD%E3%81%AE%E3%83%AB%E3%83%BC%E3%82%B8%E3%83%A5%E3%83%A9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_047%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est face, cette attaque inflige 10 dégâts plus 10 dégâts supplémentaires et le Pokémon Défenseur est maintenant Confus.",
+        "https://www.pokepedia.fr/%E3%82%A4%E3%83%96%E3%82%AD%E3%81%AE%E3%83%AB%E3%83%BC%E3%82%B8%E3%83%A5%E3%83%A9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_047%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-048": {
+    "Paralyzing Gaze": {
+      "text": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed.",
+      "nameFr": [
+        "Groz'yeux",
+        "https://www.pokepedia.fr/%E3%82%A4%E3%83%96%E3%82%AD%E3%81%AE%E3%82%AE%E3%83%A3%E3%83%A9%E3%83%89%E3%82%B9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_048%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est face, le Pokémon Défenseur est maintenant Paralysé.",
+        "https://www.pokepedia.fr/%E3%82%A4%E3%83%96%E3%82%AD%E3%81%AE%E3%82%AE%E3%83%A3%E3%83%A9%E3%83%89%E3%82%B9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_048%29"
+      ]
+    },
+    "Thrash": {
+      "text": "Flip a coin. If heads, this attack does 30 damage plus 10 more damage. If tails, Clair's Gyarados does 10 damage to itself.",
+      "nameFr": [
+        "Mania",
+        "https://www.pokepedia.fr/%E3%82%A4%E3%83%96%E3%82%AD%E3%81%AE%E3%82%AE%E3%83%A3%E3%83%A9%E3%83%89%E3%82%B9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_048%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est face, cette attaque inflige 20 dégâts plus 10 dégâts supplémentaires. Si c'est pile, Léviator de Sandra s'inflige 10 dégâts.",
+        "https://www.pokepedia.fr/%E3%82%A4%E3%83%96%E3%82%AD%E3%81%AE%E3%82%AE%E3%83%A3%E3%83%A9%E3%83%89%E3%82%B9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_048%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-050": {
+    "Leapfrog": {
+      "text": "Flip a coin. If heads, this attack does 20 damage plus 20 more damage.",
+      "nameFr": [
+        "Bond de grenouille",
+        "https://www.pokepedia.fr/%E3%82%A4%E3%83%96%E3%82%AD%E3%81%AE%E3%83%8B%E3%83%A7%E3%83%AD%E3%83%88%E3%83%8E_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_050%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est face, cette attaque inflige 20 dégâts plus 20 dégâts supplémentaires.",
+        "https://www.pokepedia.fr/%E3%82%A4%E3%83%96%E3%82%AD%E3%81%AE%E3%83%8B%E3%83%A7%E3%83%AD%E3%83%88%E3%83%8E_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_050%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-051": {
+    "Tackle": {
+      "text": "",
+      "nameFr": [
+        "Charge",
+        "https://www.pokepedia.fr/%E3%82%A4%E3%83%96%E3%82%AD%E3%81%AE%E3%83%9E%E3%83%B3%E3%82%BF%E3%82%A4%E3%83%B3_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_051%29"
+      ]
+    },
+    "Surf": {
+      "text": "",
+      "nameFr": [
+        "Éclaboussure",
+        "https://www.pokepedia.fr/%E3%82%A4%E3%83%96%E3%82%AD%E3%81%AE%E3%83%9E%E3%83%B3%E3%82%BF%E3%82%A4%E3%83%B3_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_051%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-052": {
+    "Ram": {
+      "text": "",
+      "nameFr": [
+        "Collision",
+        "https://www.pokepedia.fr/%E3%82%A4%E3%83%96%E3%82%AD%E3%81%AE%E3%82%AD%E3%83%B3%E3%82%B0%E3%83%89%E3%83%A9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_052%29"
+      ]
+    },
+    "Torrent": {
+      "text": "Flip 2 coins. This attack does 30 damage plus 10 more damage for each heads.",
+      "nameFr": [
+        "Torrent",
+        "https://www.pokepedia.fr/%E3%82%A4%E3%83%96%E3%82%AD%E3%81%AE%E3%82%AD%E3%83%B3%E3%82%B0%E3%83%89%E3%83%A9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_052%29"
+      ],
+      "textFr": [
+        "Lancez deux pièces. Cette attaque inflige 30 dégâts plus 10 dégâts supplémentaires pour chaque face.",
+        "https://www.pokepedia.fr/%E3%82%A4%E3%83%96%E3%82%AD%E3%81%AE%E3%82%AD%E3%83%B3%E3%82%B0%E3%83%89%E3%83%A9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_052%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-053": {
+    "Gnaw": {
+      "text": "",
+      "nameFr": [
+        "Rogne",
+        "https://www.pokepedia.fr/%E3%83%9E%E3%83%81%E3%82%B9%E3%81%AE%E3%83%A9%E3%82%A4%E3%83%81%E3%83%A5%E3%82%A6_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_053%29"
+      ]
+    },
+    "Thundershock": {
+      "text": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed.",
+      "nameFr": [
+        "Éclair",
+        "https://www.pokepedia.fr/%E3%83%9E%E3%83%81%E3%82%B9%E3%81%AE%E3%83%A9%E3%82%A4%E3%83%81%E3%83%A5%E3%82%A6_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_053%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est face, le Pokémon Défenseur est maintenant Paralysé.",
+        "https://www.pokepedia.fr/%E3%83%9E%E3%83%81%E3%82%B9%E3%81%AE%E3%83%A9%E3%82%A4%E3%83%81%E3%83%A5%E3%82%A6_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_053%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-054": {
+    "Spark": {
+      "text": "If your opponent has any Benched Pokémon, choose 1 of them and this attack does 10 damage to it. (Don't apply Weakness or Resistance for Benched Pokémon.)",
+      "nameFr": [
+        "Étincelle",
+        "https://www.pokepedia.fr/%E3%83%9E%E3%83%81%E3%82%B9%E3%81%AE%E3%83%A9%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%B3_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_054%29"
+      ],
+      "textFr": [
+        "Inflige 10 dégâts à 1 des Pokémon de Banc de votre adversaire. (Vous ne pouvez pas appliquer la Faiblesse et la Résistance aux Pokémon de Banc.)",
+        "https://www.pokepedia.fr/%E3%83%9E%E3%83%81%E3%82%B9%E3%81%AE%E3%83%A9%E3%83%B3%E3%82%BF%E3%83%BC%E3%83%B3_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_054%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-055": {
+    "Teleport": {
+      "text": "Switch Sabrina's Xatu with 1 of your Benched Pokémon, if any.",
+      "nameFr": [
+        "Téléport",
+        "https://www.pokepedia.fr/%E3%83%8A%E3%83%84%E3%83%A1%E3%81%AE%E3%83%8D%E3%82%A4%E3%83%86%E3%82%A3%E3%82%AA_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_055%29"
+      ],
+      "textFr": [
+        "Échangez Xatu de Morgane contre l'un des Pokémon de votre Banc, si vous en avez.",
+        "https://www.pokepedia.fr/%E3%83%8A%E3%83%84%E3%83%A1%E3%81%AE%E3%83%8D%E3%82%A4%E3%83%86%E3%82%A3%E3%82%AA_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_055%29"
+      ]
+    },
+    "Sharp Beak": {
+      "text": "Flip a coin. If heads, this attack does 10 damage plus 30 more damage.",
+      "nameFr": [
+        "Bec Pointu",
+        "https://www.pokepedia.fr/%E3%83%8A%E3%83%84%E3%83%A1%E3%81%AE%E3%83%8D%E3%82%A4%E3%83%86%E3%82%A3%E3%82%AA_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_055%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est face, cette attaque inflige 10 dégâts plus 30 dégâts supplémentaires.",
+        "https://www.pokepedia.fr/%E3%83%8A%E3%83%84%E3%83%A1%E3%81%AE%E3%83%8D%E3%82%A4%E3%83%86%E3%82%A3%E3%82%AA_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_055%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-056": {
+    "Sun Flash": {
+      "text": "If the Defending Pokémon tries to attack during your opponent's next turn, your opponent flips a coin. If tails, that attack does nothing.",
+      "nameFr": [
+        "Éblouissement solaire",
+        "https://www.pokepedia.fr/%E3%83%8A%E3%83%84%E3%83%A1%E3%81%AE%E3%82%A8%E3%83%BC%E3%83%95%E3%82%A3_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_056%29"
+      ],
+      "textFr": [
+        "Si le Pokémon Défenseur essaie d'attaquer pendant le prochain tour de votre adversaire, votre adversaire lance une pièce. Si c'est pile, cette attaque ne fait rien.",
+        "https://www.pokepedia.fr/%E3%83%8A%E3%83%84%E3%83%A1%E3%81%AE%E3%82%A8%E3%83%BC%E3%83%95%E3%82%A3_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_056%29"
+      ]
+    },
+    "Psywave": {
+      "text": "Does 10 damage times the number of Energy cards on the Defending Pokémon.",
+      "nameFr": [
+        "Vague Psy",
+        "https://www.pokepedia.fr/%E3%83%8A%E3%83%84%E3%83%A1%E3%81%AE%E3%82%A8%E3%83%BC%E3%83%95%E3%82%A3_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_056%29"
+      ],
+      "textFr": [
+        "Inflige 10 dégâts multipliés par le nombre de cartes Énergie attachées au Pokémon Défenseur.",
+        "https://www.pokepedia.fr/%E3%83%8A%E3%83%84%E3%83%A1%E3%81%AE%E3%82%A8%E3%83%BC%E3%83%95%E3%82%A3_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_056%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-057": {
+    "Healing Song": {
+      "text": "Flip a coin. If heads, remove 1 damage counter from each of your Pokémon that has any.",
+      "nameFr": [
+        "Mélodie Apaisante",
+        "https://www.pokepedia.fr/%E3%82%AB%E3%82%B9%E3%83%9F%E3%81%AE%E3%83%A9%E3%83%97%E3%83%A9%E3%82%B9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_057%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est face, retirez un marqueur de dégât à chacun de vos Pokémon.",
+        "https://www.pokepedia.fr/%E3%82%AB%E3%82%B9%E3%83%9F%E3%81%AE%E3%83%A9%E3%83%97%E3%83%A9%E3%82%B9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_057%29"
+      ]
+    },
+    "Giant Wave": {
+      "text": "Misty's Lapras can't attack during your next turn.",
+      "nameFr": [
+        "Vague géante",
+        "https://www.pokepedia.fr/%E3%82%AB%E3%82%B9%E3%83%9F%E3%81%AE%E3%83%A9%E3%83%97%E3%83%A9%E3%82%B9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_057%29"
+      ],
+      "textFr": [
+        "Lokhlass d'Ondine ne peut pas attaquer lors de votre prochain tour.",
+        "https://www.pokepedia.fr/%E3%82%AB%E3%82%B9%E3%83%9F%E3%81%AE%E3%83%A9%E3%83%97%E3%83%A9%E3%82%B9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_057%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-058": {
+    "Headbutt": {
+      "text": "",
+      "nameFr": [
+        "Coup d'boule",
+        "https://www.pokepedia.fr/%E3%82%AB%E3%82%B9%E3%83%9F%E3%81%AE%E3%83%8C%E3%82%AA%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_058%29"
+      ]
+    },
+    "Cling": {
+      "text": "Flip a coin. If heads, the Defending Pokémon can't retreat during your opponent's next turn.",
+      "nameFr": [
+        "Hug",
+        "https://www.pokepedia.fr/%E3%82%AB%E3%82%B9%E3%83%9F%E3%81%AE%E3%83%8C%E3%82%AA%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_058%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est face, le Pokémon Défenseur ne pourra pas battre en retraite lors du prochain tour de votre adversaire.",
+        "https://www.pokepedia.fr/%E3%82%AB%E3%82%B9%E3%83%9F%E3%81%AE%E3%83%8C%E3%82%AA%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_058%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-059": {
+    "Flower Cutter": {
+      "text": "Flip 3 coins. This attack does 30 damage times the number of heads.",
+      "nameFr": [
+        "Coupe-fleurs",
+        "https://www.pokepedia.fr/%E3%82%A8%E3%83%AA%E3%82%AB%E3%81%AE%E3%82%AD%E3%83%AC%E3%82%A4%E3%83%8F%E3%83%8A_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_059%29"
+      ],
+      "textFr": [
+        "Lancez 3 pièces. Cette attaque inflige 30 dégâts multipliés par le nombre de faces.",
+        "https://www.pokepedia.fr/%E3%82%A8%E3%83%AA%E3%82%AB%E3%81%AE%E3%82%AD%E3%83%AC%E3%82%A4%E3%83%8F%E3%83%8A_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_059%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-060": {
+    "Cotton Absorb": {
+      "text": "Flip 2 coins. This attack does 10 damage times the number of heads. Then, remove a number of damage counters from Erika's Jumpluff equal to the damage done to the Defending Pokémon (after applying Weakness and Resistance). If Erika's Jumpluff has fewer damage counters than that, remove all of them.",
+      "nameFr": [
+        "Coton absorbant",
+        "https://www.pokepedia.fr/%E3%82%A8%E3%83%AA%E3%82%AB%E3%81%AE%E3%83%AF%E3%82%BF%E3%83%83%E3%82%B3_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_060%29"
+      ],
+      "textFr": [
+        "Lancez 2 pièces. Cette attaque inflige 10 dégâts multipliés par le nombre de faces. Retirez ensuite autant de marqueurs de dégâts à Cotovol d'Erika que de dégâts infligés par cette attaque.",
+        "https://www.pokepedia.fr/%E3%82%A8%E3%83%AA%E3%82%AB%E3%81%AE%E3%83%AF%E3%82%BF%E3%83%83%E3%82%B3_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_060%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-061": {
+    "Agility": {
+      "text": "Flip a coin. If heads, during your next turn, prevent all effects of attacks, including damage, done to Janine's Beedrill.",
+      "nameFr": [
+        "Hâte",
+        "https://www.pokepedia.fr/%E3%82%A2%E3%83%B3%E3%82%BA%E3%81%AE%E3%82%B9%E3%83%94%E3%82%A2%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_061%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est face, pendant le prochain tour de votre adversaire, prévenez tous les effets d'attaques, y compris les dégâts, infligés à Dardargnan de Jeannine.",
+        "https://www.pokepedia.fr/%E3%82%A2%E3%83%B3%E3%82%BA%E3%81%AE%E3%82%B9%E3%83%94%E3%82%A2%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_061%29"
+      ]
+    },
+    "Poison Sting": {
+      "text": "Flip a coin. If heads, the Defending Pokémon is now Poisoned.",
+      "nameFr": [
+        "Dard-venin",
+        "https://www.pokepedia.fr/%E3%82%A2%E3%83%B3%E3%82%BA%E3%81%AE%E3%82%B9%E3%83%94%E3%82%A2%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_061%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est face, le Pokémon Défenseur est maintenant Empoisonné.",
+        "https://www.pokepedia.fr/%E3%82%A2%E3%83%B3%E3%82%BA%E3%81%AE%E3%82%B9%E3%83%94%E3%82%A2%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_061%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-062": {
+    "Wrap": {
+      "text": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed.",
+      "nameFr": [
+        "Ligotage",
+        "https://www.pokepedia.fr/%E3%82%A2%E3%83%B3%E3%82%BA%E3%81%AE%E3%82%A2%E3%83%BC%E3%83%9C%E3%83%83%E3%82%AF_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_062%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est face, le Pokémon Défenseur est maintenant Paralysé.",
+        "https://www.pokepedia.fr/%E3%82%A2%E3%83%B3%E3%82%BA%E3%81%AE%E3%82%A2%E3%83%BC%E3%83%9C%E3%83%83%E3%82%AF_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_062%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-063": {
+    "Magic Dust": {
+      "text": "Flip a coin. If heads, the Defending Pokémon is now either Asleep, Confused, Paralyzed, or Poisoned (your choice).",
+      "nameFr": [
+        "Poussière magique",
+        "https://www.pokepedia.fr/%E3%82%A2%E3%83%B3%E3%82%BA%E3%81%AE%E3%83%A2%E3%83%AB%E3%83%95%E3%82%A9%E3%83%B3_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_063%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est face, le Pokémon Défenseur est Endormi, Confus, Paralysé ou Empoisonné (selon votre choix).",
+        "https://www.pokepedia.fr/%E3%82%A2%E3%83%B3%E3%82%BA%E3%81%AE%E3%83%A2%E3%83%AB%E3%83%95%E3%82%A9%E3%83%B3_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_063%29"
+      ]
+    },
+    "Razor Wind": {
+      "text": "Flip a coin. If tails, this attack does nothing.",
+      "nameFr": [
+        "Coupe-vent",
+        "https://www.pokepedia.fr/%E3%82%A2%E3%83%B3%E3%82%BA%E3%81%AE%E3%83%A2%E3%83%AB%E3%83%95%E3%82%A9%E3%83%B3_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_063%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est pile, cette attaque ne fait rien.",
+        "https://www.pokepedia.fr/%E3%82%A2%E3%83%B3%E3%82%BA%E3%81%AE%E3%83%A2%E3%83%AB%E3%83%95%E3%82%A9%E3%83%B3_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_063%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-064": {
+    "Smog": {
+      "text": "Flip a coin. If heads, the Defending Pokémon is now Poisoned.",
+      "nameFr": [
+        "Purédpois",
+        "https://www.pokepedia.fr/%E3%82%A2%E3%83%B3%E3%82%BA%E3%81%AE%E3%83%9E%E3%82%BF%E3%83%89%E3%82%AC%E3%82%B9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_064%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est face, le Pokémon Défenseur est maintenant Empoisonné.",
+        "https://www.pokepedia.fr/%E3%82%A2%E3%83%B3%E3%82%BA%E3%81%AE%E3%83%9E%E3%82%BF%E3%83%89%E3%82%AC%E3%82%B9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_064%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-065": {
+    "String Shot": {
+      "text": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed.",
+      "nameFr": [
+        "Sécrétion",
+        "https://www.pokepedia.fr/%E3%82%A2%E3%83%B3%E3%82%BA%E3%81%AE%E3%82%A2%E3%83%AA%E3%82%A2%E3%83%89%E3%82%B9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_065%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est face, le Pokémon Défenseur est maintenant Paralysé.",
+        "https://www.pokepedia.fr/%E3%82%A2%E3%83%B3%E3%82%BA%E3%81%AE%E3%82%A2%E3%83%AA%E3%82%A2%E3%83%89%E3%82%B9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_065%29"
+      ]
+    },
+    "Poison Fang": {
+      "text": "The Defending Pokémon is now Poisoned.",
+      "nameFr": [
+        "Croc-poison",
+        "https://www.pokepedia.fr/%E3%82%A2%E3%83%B3%E3%82%BA%E3%81%AE%E3%82%A2%E3%83%AA%E3%82%A2%E3%83%89%E3%82%B9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_065%29"
+      ],
+      "textFr": [
+        "Le Pokémon Défenseur est maintenant Empoisonné.",
+        "https://www.pokepedia.fr/%E3%82%A2%E3%83%B3%E3%82%BA%E3%81%AE%E3%82%A2%E3%83%AA%E3%82%A2%E3%83%89%E3%82%B9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_065%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-066": {
+    "Supersonic": {
+      "text": "Flip a coin. If heads, the Defending Pokémon is now Confused.",
+      "nameFr": [
+        "Ultrason",
+        "https://www.pokepedia.fr/%E3%82%A2%E3%83%B3%E3%82%BA%E3%81%AE%E3%82%AF%E3%83%AD%E3%83%90%E3%83%83%E3%83%88_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_066%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est face, le Pokémon Défenseur est maintenant Confus.",
+        "https://www.pokepedia.fr/%E3%82%A2%E3%83%B3%E3%82%BA%E3%81%AE%E3%82%AF%E3%83%AD%E3%83%90%E3%83%83%E3%83%88_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_066%29"
+      ]
+    },
+    "Spiral Dive": {
+      "text": "Does 10 damage to each of your opponent's Pokémon. Don't apply Weakness or Resistance.",
+      "nameFr": [
+        "Flip volant",
+        "https://www.pokepedia.fr/%E3%82%A2%E3%83%B3%E3%82%BA%E3%81%AE%E3%82%AF%E3%83%AD%E3%83%90%E3%83%83%E3%83%88_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_066%29"
+      ],
+      "textFr": [
+        "Cette attaque inflige 10 dégâts à chacun des Pokémon de votre adversaire. (N'appliquez ni la Faiblesse ni la Résistance aux Pokémon de Banc.)",
+        "https://www.pokepedia.fr/%E3%82%A2%E3%83%B3%E3%82%BA%E3%81%AE%E3%82%AF%E3%83%AD%E3%83%90%E3%83%83%E3%83%88_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_066%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-067": {
+    "Headbutt": {
+      "text": "",
+      "nameFr": [
+        "Coup d'boule",
+        "https://www.pokepedia.fr/%E3%82%A2%E3%83%B3%E3%82%BA%E3%81%AE%E3%83%84%E3%83%9C%E3%83%84%E3%83%9C_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_067%29"
+      ]
+    },
+    "Sludge": {
+      "text": "Flip a coin. If heads, the Defending Pokémon is now Poisoned.",
+      "nameFr": [
+        "Détritus",
+        "https://www.pokepedia.fr/%E3%82%A2%E3%83%B3%E3%82%BA%E3%81%AE%E3%83%84%E3%83%9C%E3%83%84%E3%83%9C_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_067%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est face, le Pokémon Défenseur est maintenant Empoisonné.",
+        "https://www.pokepedia.fr/%E3%82%A2%E3%83%B3%E3%82%BA%E3%81%AE%E3%83%84%E3%83%9C%E3%83%84%E3%83%9C_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_067%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-068": {
+    "Tentacle Stretch": {
+      "text": "If your opponent has any Benched Pokémon, choose 1 of them and switch it with the Defending Pokémon.",
+      "nameFr": [
+        "Tentacule extensible",
+        "https://www.pokepedia.fr/%E3%82%BF%E3%82%B1%E3%82%B7%E3%81%AE%E3%82%AA%E3%83%A0%E3%82%B9%E3%82%BF%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_068%29"
+      ],
+      "textFr": [
+        "Si votre adversaire possède des Pokémon de Banc, choisissez-en un et remplacez-le par le Pokémon Défenseur.",
+        "https://www.pokepedia.fr/%E3%82%BF%E3%82%B1%E3%82%B7%E3%81%AE%E3%82%AA%E3%83%A0%E3%82%B9%E3%82%BF%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_068%29"
+      ]
+    },
+    "Poison Tentacle": {
+      "text": "Flip a coin. If heads, the Defending Pokémon is now Poisoned.",
+      "nameFr": [
+        "Tentacule poison",
+        "https://www.pokepedia.fr/%E3%82%BF%E3%82%B1%E3%82%B7%E3%81%AE%E3%82%AA%E3%83%A0%E3%82%B9%E3%82%BF%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_068%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est face, le Pokémon Défenseur est maintenant Empoisonné.",
+        "https://www.pokepedia.fr/%E3%82%BF%E3%82%B1%E3%82%B7%E3%81%AE%E3%82%AA%E3%83%A0%E3%82%B9%E3%82%BF%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_068%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-069": {
+    "Vacuum Cut": {
+      "text": "Don't apply Weakness or Resistance. If the Defending Pokémon has Fighting Resistance, this attack does 40 damage instead of 20.",
+      "nameFr": [
+        "Aéro-lames",
+        "https://www.pokepedia.fr/%E3%82%BF%E3%82%B1%E3%82%B7%E3%81%AE%E3%82%AB%E3%83%96%E3%83%88%E3%83%97%E3%82%B9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_069%29"
+      ],
+      "textFr": [
+        "N'appliquez ni la Faiblesse ni la Résistance pour cette attaque. Si l'adversaire a une Résistance {F} cette attaque inflige 40 dégâts.",
+        "https://www.pokepedia.fr/%E3%82%BF%E3%82%B1%E3%82%B7%E3%81%AE%E3%82%AB%E3%83%96%E3%83%88%E3%83%97%E3%82%B9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_069%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-070": {
+    "Claw Swipe": {
+      "text": "",
+      "nameFr": [
+        "Combo-serres",
+        "https://www.pokepedia.fr/%E3%82%AB%E3%83%84%E3%83%A9%E3%81%AE%E3%83%90%E3%82%AF%E3%83%95%E3%83%BC%E3%83%B3_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_070%29"
+      ]
+    },
+    "Hot Air": {
+      "text": "Discard 1 Energy card attached to Blaine's Typhlosion. Your opponent switches the Defending Pokémon with 1 of his or her Benched Pokémon, if any. (Do the damage before switching the Pokémon.)",
+      "nameFr": [
+        "Air chaud",
+        "https://www.pokepedia.fr/%E3%82%AB%E3%83%84%E3%83%A9%E3%81%AE%E3%83%90%E3%82%AF%E3%83%95%E3%83%BC%E3%83%B3_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_070%29"
+      ],
+      "textFr": [
+        "Défaussez une Énergie {R} à Typhlosion d'Auguste. Si l'adversaire possède des Pokémon de Banc, il en choisit un et l'échange avec le Pokémon Défenseur.",
+        "https://www.pokepedia.fr/%E3%82%AB%E3%83%84%E3%83%A9%E3%81%AE%E3%83%90%E3%82%AF%E3%83%95%E3%83%BC%E3%83%B3_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_070%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-071": {
+    "Firebreathing": {
+      "text": "Flip a coin. If heads, this attack does 10 damage plus 10 more damage.",
+      "nameFr": [
+        "Souffle-feu",
+        "https://www.pokepedia.fr/%E3%82%AB%E3%83%84%E3%83%A9%E3%81%AE%E3%83%9E%E3%82%B0%E3%82%AB%E3%83%AB%E3%82%B4_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_071%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est face, cette attaque inflige 10 dégâts plus 10 dégâts supplémentaires.",
+        "https://www.pokepedia.fr/%E3%82%AB%E3%83%84%E3%83%A9%E3%81%AE%E3%83%9E%E3%82%B0%E3%82%AB%E3%83%AB%E3%82%B4_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_071%29"
+      ]
+    },
+    "Body Slam": {
+      "text": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed.",
+      "nameFr": [
+        "Plaquage",
+        "https://www.pokepedia.fr/%E3%82%AB%E3%83%84%E3%83%A9%E3%81%AE%E3%83%9E%E3%82%B0%E3%82%AB%E3%83%AB%E3%82%B4_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_071%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est face, le Pokémon Défenseur est maintenant Paralysé.",
+        "https://www.pokepedia.fr/%E3%82%AB%E3%83%84%E3%83%A9%E3%81%AE%E3%83%9E%E3%82%B0%E3%82%AB%E3%83%AB%E3%82%B4_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_071%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-072": {
+    "Amnesia": {
+      "text": "Choose 1 of the Defending Pokémon's attacks. That Pokémon can't use that attack during your opponent's next turn.",
+      "nameFr": [
+        "Amnésie",
+        "https://www.pokepedia.fr/%E3%82%A4%E3%83%84%E3%82%AD%E3%81%AE%E3%83%A4%E3%83%89%E3%83%A9%E3%83%B3_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_072%29"
+      ],
+      "textFr": [
+        "Choisissez 1 des attaques du Pokémon Défenseur. Ce Pokémon ne peut pas utiliser cette attaque lors du prochain tour de votre adversaire.",
+        "https://www.pokepedia.fr/%E3%82%A4%E3%83%84%E3%82%AD%E3%81%AE%E3%83%A4%E3%83%89%E3%83%A9%E3%83%B3_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_072%29"
+      ]
+    },
+    "Body Slam": {
+      "text": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed.",
+      "nameFr": [
+        "Plaquage",
+        "https://www.pokepedia.fr/%E3%82%A4%E3%83%84%E3%82%AD%E3%81%AE%E3%83%A4%E3%83%89%E3%83%A9%E3%83%B3_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_072%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est face, le Pokémon Défenseur est maintenant Paralysé.",
+        "https://www.pokepedia.fr/%E3%82%A4%E3%83%84%E3%82%AD%E3%81%AE%E3%83%A4%E3%83%89%E3%83%A9%E3%83%B3_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_072%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-073": {
+    "Egg Bomb": {
+      "text": "Flip a coin. If tails, this attack does nothing and Will's Exeggutor does 20 damage to itself.",
+      "nameFr": [
+        "Bomb'œuf",
+        "https://www.pokepedia.fr/%E3%82%A4%E3%83%84%E3%82%AD%E3%81%AE%E3%83%8A%E3%83%83%E3%82%B7%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_073%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est pile, cette attaque ne fait rien et Noadkoko de Clément s'inflige 20 dégâts.",
+        "https://www.pokepedia.fr/%E3%82%A4%E3%83%84%E3%82%AD%E3%81%AE%E3%83%8A%E3%83%83%E3%82%B7%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_073%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-074": {
+    "Hypnosis": {
+      "text": "The Defending Pokémon is now Asleep.",
+      "nameFr": [
+        "Hypnose",
+        "https://www.pokepedia.fr/%E3%82%A4%E3%83%84%E3%82%AD%E3%81%AE%E3%83%AB%E3%83%BC%E3%82%B8%E3%83%A5%E3%83%A9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_074%29"
+      ],
+      "textFr": [
+        "Le Pokémon Défenseur est maintenant Endormi.",
+        "https://www.pokepedia.fr/%E3%82%A4%E3%83%84%E3%82%AD%E3%81%AE%E3%83%AB%E3%83%BC%E3%82%B8%E3%83%A5%E3%83%A9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_074%29"
+      ]
+    },
+    "Meditate": {
+      "text": "Does 10 damage plus 10 more damage for each damage counter on the Defending Pokémon.",
+      "nameFr": [
+        "Yoga",
+        "https://www.pokepedia.fr/%E3%82%A4%E3%83%84%E3%82%AD%E3%81%AE%E3%83%AB%E3%83%BC%E3%82%B8%E3%83%A5%E3%83%A9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_074%29"
+      ],
+      "textFr": [
+        "Cette attaque inflige 10 dégâts plus 10 dégâts supplémentaires pour chaque marqueur de dégâts sur le Pokémon Défenseur.",
+        "https://www.pokepedia.fr/%E3%82%A4%E3%83%84%E3%82%AD%E3%81%AE%E3%83%AB%E3%83%BC%E3%82%B8%E3%83%A5%E3%83%A9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_074%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-075": {
+    "Peck": {
+      "text": "",
+      "nameFr": [
+        "Picpic",
+        "https://www.pokepedia.fr/%E3%82%A4%E3%83%84%E3%82%AD%E3%81%AE%E3%83%8D%E3%82%A4%E3%83%86%E3%82%A3%E3%82%AA_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_075%29"
+      ]
+    },
+    "Pain Amplifier": {
+      "text": "Put a damage counter on each of your opponent's Pokémon that already has any damage counters on it.",
+      "nameFr": [
+        "Amplificateur de douleur",
+        "https://www.pokepedia.fr/%E3%82%A4%E3%83%84%E3%82%AD%E3%81%AE%E3%83%8D%E3%82%A4%E3%83%86%E3%82%A3%E3%82%AA_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_075%29"
+      ],
+      "textFr": [
+        "Placez 1 marqueur de dégât sur chaque Pokémon de votre adversaire qui possède déjà des marqueurs de dégât.",
+        "https://www.pokepedia.fr/%E3%82%A4%E3%83%84%E3%82%AD%E3%81%AE%E3%83%8D%E3%82%A4%E3%83%86%E3%82%A3%E3%82%AA_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_075%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-076": {
+    "Tail Slap": {
+      "text": "",
+      "nameFr": [
+        "Coud'keu",
+        "https://www.pokepedia.fr/%E3%82%A4%E3%83%84%E3%82%AD%E3%81%AE%E3%82%A8%E3%83%BC%E3%83%95%E3%82%A3_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_076%29"
+      ]
+    },
+    "Psybeam": {
+      "text": "Flip a coin. If heads, the Defending Pokémon is now Confused.",
+      "nameFr": [
+        "Rafale psy",
+        "https://www.pokepedia.fr/%E3%82%A4%E3%83%84%E3%82%AD%E3%81%AE%E3%82%A8%E3%83%BC%E3%83%95%E3%82%A3_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_076%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est face, le Pokémon Défenseur est maintenant Confus.",
+        "https://www.pokepedia.fr/%E3%82%A4%E3%83%84%E3%82%AD%E3%81%AE%E3%82%A8%E3%83%BC%E3%83%95%E3%82%A3_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_076%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-077": {
+    "Tackle": {
+      "text": "",
+      "nameFr": [
+        "Charge",
+        "https://www.pokepedia.fr/%E3%82%A4%E3%83%84%E3%82%AD%E3%81%AE%E3%83%A4%E3%83%89%E3%82%AD%E3%83%B3%E3%82%B0_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_077%29"
+      ]
+    },
+    "Telekinesis": {
+      "text": "Choose 1 of your opponent's Pokémon. This attack does 30 damage to that Pokémon. Don't apply Weakness and Resistance for this attack. (Any other effects that would happen after applying Weakness and Resistance still happen.)",
+      "nameFr": [
+        "Lévikinésie",
+        "https://www.pokepedia.fr/%E3%82%A4%E3%83%84%E3%82%AD%E3%81%AE%E3%83%A4%E3%83%89%E3%82%AD%E3%83%B3%E3%82%B0_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_077%29"
+      ],
+      "textFr": [
+        "Choisissez 1 des Pokémon de votre adversaire. Cette attaque inflige 30 dégâts à ce Pokémon. N'appliquez pas la Faiblesse et la Résistance. (Tous les autres effets ayant lieu après application de la Faiblesse et de la Résistance subsistent.)",
+        "https://www.pokepedia.fr/%E3%82%A4%E3%83%84%E3%82%AD%E3%81%AE%E3%83%A4%E3%83%89%E3%82%AD%E3%83%B3%E3%82%B0_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_077%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-078": {
+    "Gnaw": {
+      "text": "",
+      "nameFr": [
+        "Rogne",
+        "https://www.pokepedia.fr/%E3%82%A4%E3%83%84%E3%82%AD%E3%81%AE%E3%82%AD%E3%83%AA%E3%83%B3%E3%83%AA%E3%82%AD_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_078%29"
+      ]
+    },
+    "Psyshock": {
+      "text": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed.",
+      "nameFr": [
+        "Choc mental",
+        "https://www.pokepedia.fr/%E3%82%A4%E3%83%84%E3%82%AD%E3%81%AE%E3%82%AD%E3%83%AA%E3%83%B3%E3%83%AA%E3%82%AD_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_078%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est face, le Pokémon Défenseur est maintenant Paralysé.",
+        "https://www.pokepedia.fr/%E3%82%A4%E3%83%84%E3%82%AD%E3%81%AE%E3%82%AD%E3%83%AA%E3%83%B3%E3%83%AA%E3%82%AD_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_078%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-079": {
+    "Wing Attack": {
+      "text": "",
+      "nameFr": [
+        "Cru-aile",
+        "https://www.pokepedia.fr/%E3%82%AD%E3%83%A7%E3%82%A6%E3%81%AE%E3%82%AF%E3%83%AD%E3%83%90%E3%83%83%E3%83%88_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_079%29"
+      ]
+    },
+    "Poison Bite": {
+      "text": "If this attack damages the Defending Pokémon, the Defending Pokémon is now Poisoned and you remove a number of damage counters from Koga's Crobat equal to half that damage (rounded up to the nearest 10). If Koga's Crobat has fewer damage counters than that, remove all of them.",
+      "nameFr": [
+        "Morsure empoisonnée",
+        "https://www.pokepedia.fr/%E3%82%AD%E3%83%A7%E3%82%A6%E3%81%AE%E3%82%AF%E3%83%AD%E3%83%90%E3%83%83%E3%83%88_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_079%29"
+      ],
+      "textFr": [
+        "Si cette attaque inflige des dégâts au Pokémon Défenseur, le Pokémon Défenseur est maintenant Empoisonné et vous retirez de Nostenfer de Koga un nombre de marqueurs de dégâts égal à la moitié de ces dégâts (arrondi à la dizaine la plus proche). Si Nostenfer de Koga a moins de marqueurs de dégâts que cela, retirez-les tous.",
+        "https://www.pokepedia.fr/%E3%82%AD%E3%83%A7%E3%82%A6%E3%81%AE%E3%82%AF%E3%83%AD%E3%83%90%E3%83%83%E3%83%88_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_079%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-080": {
+    "Tackle": {
+      "text": "",
+      "nameFr": [
+        "Charge",
+        "https://www.pokepedia.fr/%E3%82%AD%E3%83%A7%E3%82%A6%E3%81%AE%E3%83%95%E3%82%A9%E3%83%AC%E3%83%88%E3%82%B9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_080%29"
+      ]
+    },
+    "Double-edge": {
+      "text": "Koga's Forretress does 20 damage to itself.",
+      "nameFr": [
+        "Damoclès",
+        "https://www.pokepedia.fr/%E3%82%AD%E3%83%A7%E3%82%A6%E3%81%AE%E3%83%95%E3%82%A9%E3%83%AC%E3%83%88%E3%82%B9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_080%29"
+      ],
+      "textFr": [
+        "Foretress de Koga s'inflige 20 dégâts.",
+        "https://www.pokepedia.fr/%E3%82%AD%E3%83%A7%E3%82%A6%E3%81%AE%E3%83%95%E3%82%A9%E3%83%AC%E3%83%88%E3%82%B9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_080%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-081": {
+    "Double Lairat": {
+      "text": "Flip 2 coins. This attack does 50 damage times the number of heads.",
+      "nameFr": [
+        "Double lasso",
+        "https://www.pokepedia.fr/%E3%82%B7%E3%83%90%E3%81%AE%E3%82%AB%E3%82%A4%E3%83%AA%E3%82%AD%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_081%29"
+      ],
+      "textFr": [
+        "Lancez 2 pièces. Cette attaque inflige 50 dégâts multipliés par le nombre de faces.",
+        "https://www.pokepedia.fr/%E3%82%B7%E3%83%90%E3%81%AE%E3%82%AB%E3%82%A4%E3%83%AA%E3%82%AD%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_081%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-082": {
+    "Kick": {
+      "text": "",
+      "nameFr": [
+        "Koud'pied",
+        "https://www.pokepedia.fr/%E3%82%B7%E3%83%90%E3%81%AE%E3%82%B5%E3%83%AF%E3%83%A0%E3%83%A9%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_082%29"
+      ]
+    },
+    "Fast Kick": {
+      "text": "Don't apply Weakness or Resistance.",
+      "nameFr": [
+        "Coup rapide",
+        "https://www.pokepedia.fr/%E3%82%B7%E3%83%90%E3%81%AE%E3%82%B5%E3%83%AF%E3%83%A0%E3%83%A9%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_082%29"
+      ],
+      "textFr": [
+        "N'appliquez ni la Faiblesse ni la Résistance pour cette attaque.",
+        "https://www.pokepedia.fr/%E3%82%B7%E3%83%90%E3%81%AE%E3%82%B5%E3%83%AF%E3%83%A0%E3%83%A9%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_082%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-083": {
+    "Comet Punch": {
+      "text": "Flip 4 coins. This attack does 10 damage times the number of heads.",
+      "nameFr": [
+        "Poing comète",
+        "https://www.pokepedia.fr/%E3%82%B7%E3%83%90%E3%81%AE%E3%82%A8%E3%83%93%E3%83%AF%E3%83%A9%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_083%29"
+      ],
+      "textFr": [
+        "Lancez 4 pièces. Cette attaque inflige 10 dégâts multipliés par le nombre de faces.",
+        "https://www.pokepedia.fr/%E3%82%B7%E3%83%90%E3%81%AE%E3%82%A8%E3%83%93%E3%83%AF%E3%83%A9%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_083%29"
+      ]
+    },
+    "Lucky Punch": {
+      "text": "Flip a coin. If heads, this attack does 20 damage plus 30 more damage.",
+      "nameFr": [
+        "Poing chance",
+        "https://www.pokepedia.fr/%E3%82%B7%E3%83%90%E3%81%AE%E3%82%A8%E3%83%93%E3%83%AF%E3%83%A9%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_083%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est face, cette attaque inflige 30 dégâts supplémentaires.",
+        "https://www.pokepedia.fr/%E3%82%B7%E3%83%90%E3%81%AE%E3%82%A8%E3%83%93%E3%83%AF%E3%83%A9%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_083%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-086": {
+    "Quick Rotation": {
+      "text": "During your next turn, Bruno's Hitmontop's Spinning Head attack's base damage is 40 instead of 20.",
+      "nameFr": [
+        "Rotation rapide",
+        "https://www.pokepedia.fr/%E3%82%B7%E3%83%90%E3%81%AE%E3%82%AB%E3%83%9D%E3%82%A8%E3%83%A9%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_086%29"
+      ],
+      "textFr": [
+        "Lors de votre prochain tour, l'attaque Tête tournante de Kapoera d'Aldo infligera 40 dégâts.",
+        "https://www.pokepedia.fr/%E3%82%B7%E3%83%90%E3%81%AE%E3%82%AB%E3%83%9D%E3%82%A8%E3%83%A9%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_086%29"
+      ]
+    },
+    "Spinning Head": {
+      "text": "If you have any Benched Pokémon, flip a coin. If heads, switch Bruno's Hitmontop with 1 of your Benched Pokémon.",
+      "nameFr": [
+        "Tête tournante",
+        "https://www.pokepedia.fr/%E3%82%B7%E3%83%90%E3%81%AE%E3%82%AB%E3%83%9D%E3%82%A8%E3%83%A9%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_086%29"
+      ],
+      "textFr": [
+        "Si vous avez des Pokémon de Banc, lancez une pièce. Si c'est face, choisissez un de vos Pokémon de Banc et remplacez-le par Kapoera d'Aldo.",
+        "https://www.pokepedia.fr/%E3%82%B7%E3%83%90%E3%81%AE%E3%82%AB%E3%83%9D%E3%82%A8%E3%83%A9%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_086%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-087": {
+    "Smash Kick": {
+      "text": "",
+      "nameFr": [
+        "Ruade",
+        "https://www.pokepedia.fr/%E3%82%AB%E3%83%AA%E3%83%B3%E3%81%AE%E3%82%AE%E3%83%A3%E3%83%AD%E3%83%83%E3%83%97_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_087%29"
+      ]
+    },
+    "Agility": {
+      "text": "Flip a coin. If heads, prevent all effects of attack, including damage, done to Karen's Rapidash during your opponent's next turn.",
+      "nameFr": [
+        "Hâte",
+        "https://www.pokepedia.fr/%E3%82%AB%E3%83%AA%E3%83%B3%E3%81%AE%E3%82%AE%E3%83%A3%E3%83%AD%E3%83%83%E3%83%97_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_087%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est face, pendant le prochain tour de votre adversaire, prévenez tous les effets d'attaques, y compris les dégâts, infligés à Galopa de Marion.",
+        "https://www.pokepedia.fr/%E3%82%AB%E3%83%AA%E3%83%B3%E3%81%AE%E3%82%AE%E3%83%A3%E3%83%AD%E3%83%83%E3%83%97_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_087%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-088": {
+    "Beat": {
+      "text": "",
+      "nameFr": [
+        "Pichenette",
+        "https://www.pokepedia.fr/%E3%82%AB%E3%83%AA%E3%83%B3%E3%81%AE%E3%83%96%E3%83%BC%E3%83%90%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_088%29"
+      ]
+    },
+    "Ember": {
+      "text": "Discard a Fire Energy card attached to Karen's Magmar in order to use this attack.",
+      "nameFr": [
+        "Flammèche",
+        "https://www.pokepedia.fr/%E3%82%AB%E3%83%AA%E3%83%B3%E3%81%AE%E3%83%96%E3%83%BC%E3%83%90%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_088%29"
+      ],
+      "textFr": [
+        "Défaussez-vous d'une carte Énergie {R} attachée à Reptincel.",
+        "https://www.pokepedia.fr/%E3%82%AB%E3%83%AA%E3%83%B3%E3%81%AE%E3%83%96%E3%83%BC%E3%83%90%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_088%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-089": {
+    "Flare": {
+      "text": "",
+      "nameFr": [
+        "Flamboiement",
+        "https://www.pokepedia.fr/%E3%82%AB%E3%83%AA%E3%83%B3%E3%81%AE%E3%83%96%E3%83%BC%E3%82%B9%E3%82%BF%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_089%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-092": {
+    "Roar": {
+      "text": "If your opponent has any Benched Pokémon, flip a coin. If heads, he or she switches the Defending Pokémon with 1 of them.",
+      "nameFr": [
+        "Hurlement",
+        "https://www.pokepedia.fr/%E3%82%AB%E3%83%AA%E3%83%B3%E3%81%AE%E3%83%98%E3%83%AB%E3%82%AC%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_092%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est face, l'adversaire choisit une des Pokémon de son Banc et le remplace par le Pokémon Défenseur.",
+        "https://www.pokepedia.fr/%E3%82%AB%E3%83%AA%E3%83%B3%E3%81%AE%E3%83%98%E3%83%AB%E3%82%AC%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_092%29"
+      ]
+    },
+    "Burning Breath": {
+      "text": "Flip a coin. If heads, discard 1 Fire Energy card attached to Karen's Houndoom and this attack does 20 damage plus 20 more damage.",
+      "nameFr": [
+        "Souffle de feu",
+        "https://www.pokepedia.fr/%E3%82%AB%E3%83%AA%E3%83%B3%E3%81%AE%E3%83%98%E3%83%AB%E3%82%AC%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_092%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est face, défaussez-vous d'une carte Énergie {R} attachée à Démolosse de Marion et cette attaque inflige 20 dégâts plus 20 dégâts supplémentaires.",
+        "https://www.pokepedia.fr/%E3%82%AB%E3%83%AA%E3%83%B3%E3%81%AE%E3%83%98%E3%83%AB%E3%82%AC%E3%83%BC_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_092%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-097": {
+    "Flamethrower": {
+      "text": "Discard 1 Fire Energy card attached to Lance's Charizard in order to use this attack.",
+      "nameFr": [
+        "Lance-flamme",
+        "https://www.pokepedia.fr/%E3%83%AF%E3%82%BF%E3%83%AB%E3%81%AE%E3%83%AA%E3%82%B6%E3%83%BC%E3%83%89%E3%83%B3_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_097%29"
+      ],
+      "textFr": [
+        "Défaussez 1 carte Énergie {R} attachée à Dracaufeu de Peter.",
+        "https://www.pokepedia.fr/%E3%83%AF%E3%82%BF%E3%83%AB%E3%81%AE%E3%83%AA%E3%82%B6%E3%83%BC%E3%83%89%E3%83%B3_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_097%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-098": {
+    "Wrap": {
+      "text": "Flip a coin. If heads, the Defending Pokémon is now Paralyzed.",
+      "nameFr": [
+        "Ligotage",
+        "https://www.pokepedia.fr/%E3%83%AF%E3%82%BF%E3%83%AB%E3%81%AE%E3%82%AE%E3%83%A3%E3%83%A9%E3%83%89%E3%82%B9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_098%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est face, le Pokémon Défenseur est maintenant Paralysé.",
+        "https://www.pokepedia.fr/%E3%83%AF%E3%82%BF%E3%83%AB%E3%81%AE%E3%82%AE%E3%83%A3%E3%83%A9%E3%83%89%E3%82%B9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_098%29"
+      ]
+    },
+    "Dragon Storm": {
+      "text": "Flip a coin. If heads, this attack does 10 damage to each of your opponent's Benched Pokémon. (Don't apply Weakness or Resistance for Benched Pokémon.)",
+      "nameFr": [
+        "Tempête de dragon",
+        "https://www.pokepedia.fr/%E3%83%AF%E3%82%BF%E3%83%AB%E3%81%AE%E3%82%AE%E3%83%A3%E3%83%A9%E3%83%89%E3%82%B9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_098%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est face, cette attaque inflige 10 dégâts à chacun des Pokémon de Banc de votre adversaire (N'appliquez pas la Faiblesse ou la Résistance aux Pokémon de Banc.)",
+        "https://www.pokepedia.fr/%E3%83%AF%E3%82%BF%E3%83%AB%E3%81%AE%E3%82%AE%E3%83%A3%E3%83%A9%E3%83%89%E3%82%B9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_098%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-099": {
+    "Wing Attack": {
+      "text": "",
+      "nameFr": [
+        "Cru-aile",
+        "https://www.pokepedia.fr/%E3%83%AF%E3%82%BF%E3%83%AB%E3%81%AE%E3%83%97%E3%83%86%E3%83%A9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_099%29"
+      ]
+    },
+    "Swoop": {
+      "text": "Flip a coin. If tails, Lance's Aerodactyl does 20 damage to itself. (Don't apply Weakness or Resistance.)",
+      "nameFr": [
+        "Descendre en piqué",
+        "https://www.pokepedia.fr/%E3%83%AF%E3%82%BF%E3%83%AB%E3%81%AE%E3%83%97%E3%83%86%E3%83%A9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_099%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est pile, Ptéra de Peter s'inflige 20 dégâts. (N'appliquez pas la Faiblesse ou la Résistance.)",
+        "https://www.pokepedia.fr/%E3%83%AF%E3%82%BF%E3%83%AB%E3%81%AE%E3%83%97%E3%83%86%E3%83%A9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_099%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-101": {
+    "Tackle": {
+      "text": "",
+      "nameFr": [
+        "Charge",
+        "https://www.pokepedia.fr/%E3%83%AF%E3%82%BF%E3%83%AB%E3%81%AE%E3%83%87%E3%83%B3%E3%83%AA%E3%83%A5%E3%82%A6_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_101%29"
+      ]
+    },
+    "Hyper Beam": {
+      "text": "Flip a coin. If heads, discard 1 Energy card attached to the Defending Pokémon.",
+      "nameFr": [
+        "Ultralaser",
+        "https://www.pokepedia.fr/%E3%83%AF%E3%82%BF%E3%83%AB%E3%81%AE%E3%83%87%E3%83%B3%E3%83%AA%E3%83%A5%E3%82%A6_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_101%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est face, défaussez 1 carte Énergie attachée au Pokémon Défenseur.",
+        "https://www.pokepedia.fr/%E3%83%AF%E3%82%BF%E3%83%AB%E3%81%AE%E3%83%87%E3%83%B3%E3%83%AA%E3%83%A5%E3%82%A6_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_101%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-102": {
+    "Headbutt": {
+      "text": "",
+      "nameFr": [
+        "Coup d'boule",
+        "https://www.pokepedia.fr/%E3%83%AF%E3%82%BF%E3%83%AB%E3%81%AE%E3%82%AD%E3%83%B3%E3%82%B0%E3%83%89%E3%83%A9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_102%29"
+      ]
+    },
+    "Aqua Wave": {
+      "text": "Flip 2 coins. This attack does 20 damage plus 20 more damage for each heads.",
+      "nameFr": [
+        "Aqua-vague",
+        "https://www.pokepedia.fr/%E3%83%AF%E3%82%BF%E3%83%AB%E3%81%AE%E3%82%AD%E3%83%B3%E3%82%B0%E3%83%89%E3%83%A9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_102%29"
+      ],
+      "textFr": [
+        "Lancez 2 pièces. Cette attaque inflige 20 dégâts supplémentaires pour chaque face.",
+        "https://www.pokepedia.fr/%E3%83%AF%E3%82%BF%E3%83%AB%E3%81%AE%E3%82%AD%E3%83%B3%E3%82%B0%E3%83%89%E3%83%A9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_102%29"
+      ]
+    }
+  },
+  "pk-jp-VS1-142": {
+    "Destroy Beam": {
+      "text": "Flip a coin. If heads, discard 1 Energy card attached to the Defending Pokémon, if any.",
+      "nameFr": [
+        "Rayon destructeur",
+        "https://www.pokepedia.fr/R%E5%9B%A3%E3%81%AE%E3%83%90%E3%83%B3%E3%82%AE%E3%83%A9%E3%82%B9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_142%29"
+      ],
+      "textFr": [
+        "Lancez une pièce. Si c'est face, défaussez une Énergie attachée au Pokémon Défenseur.",
+        "https://www.pokepedia.fr/R%E5%9B%A3%E3%81%AE%E3%83%90%E3%83%B3%E3%82%AE%E3%83%A9%E3%82%B9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_142%29"
+      ]
+    },
+    "Slam": {
+      "text": "Flip 2 coins. This attack does 30 damage times the number of heads.",
+      "nameFr": [
+        "Souplesse",
+        "https://www.pokepedia.fr/R%E5%9B%A3%E3%81%AE%E3%83%90%E3%83%B3%E3%82%AE%E3%83%A9%E3%82%B9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_142%29"
+      ],
+      "textFr": [
+        "Lancez 2 pièces. Cette attaque inflige 30 dégâts multipliés par le nombre de faces.",
+        "https://www.pokepedia.fr/R%E5%9B%A3%E3%81%AE%E3%83%90%E3%83%B3%E3%82%AE%E3%83%A9%E3%82%B9_%28%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E2%98%85VS_142%29"
+      ]
+    }
   }
 }

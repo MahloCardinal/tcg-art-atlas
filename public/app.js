@@ -2533,7 +2533,7 @@ globalThis.TCG_SCAN_CATALOG = {
     return catalog.cards.filter(card=>card.game===game);
   },
   number:cardExportCode,
-  open:card=>openCard(card.id,'scan',card.productVersions?.[0]?.productId || card.setId,card.imageLanguage),
+  open:(card,language)=>openCard(card.id,'scan',card.productVersions?.[0]?.productId || card.setId,language || card.imageLanguage),
 };
 globalThis.TCG_PURGE_LIBRARY = async (uid,...args) => {
   if(!libraryStore) throw new Error('Attendi la sincronizzazione delle liste e riprova.');
