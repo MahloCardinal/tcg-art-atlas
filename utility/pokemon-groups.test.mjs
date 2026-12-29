@@ -3,7 +3,28 @@ import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {loadCatalog} from './catalog.mjs';
 import '../public/pokemon-game.js';
-import '../public/pokemon-effects.js';
+test('Le promo e i mazzi giapponesi conservano danni e costi della stampa',async()=>{
+ const rule=async id=>{
+  const [part,key]=PK_INDEX[id];
+  await import('../public/pokemon-game-'+part+'.js');
+  return PK_RULES[part][key];
+ };
+ const deck='pk-jp_everyone-s-exciting-battle-';
+ for(let i=1;i<=40;i++)assert.ok(PK_INDEX[deck+String(i).padStart(3,'0')]);
+ assert.equal((await rule(deck+'001')).attacks[0].damage,'30');
+ assert.equal((await rule(deck+'007')).attacks[1].damage,'100');
+ assert.deepEqual((await rule(deck+'024')).attacks[1].cost,['Psychic','Psychic','Colorless']);
+ const lugia=await rule('pk-jp_p-promos-047');
+ assert.equal(lugia.attacks[0].damage,'30+');
+ assert.match(lugia.attacks[0].text,/30 damage plus 20/);
+ assert.equal((await rule('pk-jp_play-promos-007')).attacks[1].damage,'30');
+ assert.deepEqual(PK_INDEX['pk-jp_inferno-x-049'],PK_INDEX['pk-cc_me-black-star-promos-021']);
+ assert.equal((await rule('pk-cc_sv-black-star-promos-no-500')).attacks[0].damage,'100×');
+ for(const [number,weakness] of [['043','Water'],['045','Metal'],['046','Lightning']]){
+  assert.equal((await rule('pk-jp-web1-'+number)).weaknesses[0].type,weakness);
+ }
+ assert.equal((await rule('pk-jp-web1-039')).attacks[0].damage,'10×');
+});
 test('Le schede VS e Vending rispettano i valori della stampa giapponese',async()=>{
  const rule=async id=>{
   const [part,key]=PK_INDEX[id];
@@ -43,6 +64,25 @@ test('Le traduzioni con fonte restano associate alla stampa e alla mossa origina
   }
  }
 });
+test('Le formule adattate hanno mosse di riferimento e cedono il posto alle traduzioni documentate',async()=>{
+ const refs=JSON.parse(await readFile(new URL('./pokemon-formulas.json',import.meta.url),'utf8'));
+ const sources=JSON.parse(await readFile(new URL('./pokemon-sourced.json',import.meta.url),'utf8'));
+ for(const part of new Set(Object.values(PK_INDEX).map(ref=>ref[0])))await import('../public/pokemon-game-'+part+'.js');
+ const records=Object.assign({},...Object.values(PK_RULES));
+ const moves=id=>[...records[id].attacks||[],...records[id].abilities||[],records[id].ancientTrait].filter(Boolean);
+ for(const [id,entries] of Object.entries(refs)){
+  for(const [name,{text,...fields}] of Object.entries(entries)){
+   const matching=moves(id).filter(m=>m.name===name&&(m.text||'')===text);
+   assert.equal(matching.length,1,id+' '+name);
+   for(const [field,[value,origins]] of Object.entries(fields)){
+    assert.match(field,/^(name|text)(It|Fr)$/);
+    assert.ok(value&&origins.length);
+    for(const [ref,move] of origins)assert.ok(moves(ref).some(m=>m.name===move&&m[field]),ref+' '+move+' '+field);
+    assert.equal(matching[0][field],sources[id]?.[name]?.[field]?.[0]??value,id+' '+name+' '+field);
+   }
+  }
+ }
+});
 test('Le ristampe verificate condividono la scheda originale, mantenendo la propria immagine',async()=>{
  const refs=JSON.parse(await readFile(new URL('./pokemon-supplement.json',import.meta.url),'utf8'));
  const {cards}=await loadCatalog();
@@ -51,14 +91,43 @@ test('Le ristampe verificate condividono la scheda originale, mantenendo la prop
  assert.ok(links.length>=64);
  for(const [id,{ruleRef,source}] of links){
   assert.equal(catalog.get(id)?.image,source,id);
-  const suffix=({
+  const suffix=id.startsWith('pk-jp_corocoro-comics-') && catalog.get(id).name.endsWith(' (Snap)') ? ' (Snap)' : ({
    'pk-cc_pikachu-world-collection-2000-24':' (Birthday Pikachu)',
+   'pk-jp_how-i-became-a-pokemon-card-s-pikachu-birthday-pikachu':' (Birthday Pikachu)',
    'pk-cc_xy-base-set-17-vivillon-high-plains-orange':' (High Plains (Orange))'
   })[id]??'';
-  assert.equal(catalog.get(id).name,catalog.get(ruleRef).name+suffix,id);
+  const name=catalog.get(ruleRef).name;
+  const expected=id.startsWith('pk-jp_') ? name.replace(/^Unown \[([A-Z])\]$/,'Unown $1') : name;
+  assert.equal(catalog.get(id).name,expected+suffix,id);
   assert.equal(PK_INDEX[id]?.[1],ruleRef,id);
   assert.deepEqual(PK_INDEX[id],PK_INDEX[ruleRef],id);
  }
+});
+test('Le promo giapponesi conservano effetti e statistiche della stampa',async()=>{
+ const rule=async id=>{
+  const [part,key]=PK_INDEX[id];
+  await import('../public/pokemon-game-'+part+'.js');
+  return PK_RULES[part][key];
+ };
+ const zorua=await rule('pk-jp_legend-promos-no-500');
+ assert.match(zorua.attacks[0].text,/in play/);
+ assert.equal(await rule('pk-jp_legend-promos-no-510'),zorua);
+ assert.equal((await rule('pk-jp_platinum-promos-009')).weaknesses[0].value,'+10');
+ const fury=(await rule('pk-jp_platinum-promos-032')).attacks[1];
+ assert.equal(fury.damage,'20×');
+ assert.match(fury.text,/20 damage/);
+ const smoochum=await rule('pk-jp_corocoro-comics-no-238');
+ assert.deepEqual(smoochum.types,['Water']);
+ assert.equal(smoochum.attacks[0].name,'Blown Kiss');
+ const doduo=await rule('pk-jp-PMCG6-no-084-imakuni-s-doduo');
+ assert.equal(doduo.resistances[0].value,'-30');
+ assert.equal((await rule('pk-cc_evolutions-112')).resistances[0].value,'-20');
+ const flying=await rule('pk-jp_miscellaneous-promos-flying-pikachu-55ad60');
+ assert.equal(flying.attacks[0].damage,'20');
+ assert.equal((await rule('pk-cc_wizards-black-star-promos-25')).attacks[0].damage,'10');
+ const heatran=await rule('pk-jp_mega-evolution-promos-169');
+ assert.deepEqual(heatran.attacks[0].cost,['Metal','Metal','Metal']);
+ assert.equal(heatran.abilities[0].name,'High Density Armor');
 });
 test('Le schede conservano le traduzioni e i due attacchi di Drilbur 8',async()=>{
  for(const part of new Set(Object.values(PK_INDEX).map(ref=>ref[0])))await import('../public/pokemon-game-'+part+'.js');
@@ -73,16 +142,15 @@ test('Le schede conservano le traduzioni e i due attacchi di Drilbur 8',async()=
   for(const r of records)if(r.rules?.length)assert.equal(r['rules'+lang]?.filter(Boolean).length,r.rules.length);
  }
 });
-test('Tutte le alternative Pokémon ereditano la scheda disponibile nel gruppo',async()=>{
- const aliases=new Map(PK_EFFECT_GROUPS.flatMap(g=>g.map(k=>[k,g[0]])));
+test('Ogni stampa Pokémon ha una scheda di gioco raggiungibile, anche senza alternative',async()=>{
  const {cards}=await loadCatalog();
- const groups=Map.groupBy(cards.filter(c=>c.game==='pokemon'&&c.category==='Pokemon'),c=>{
-  const k='pokemon:'+(c.artworkGroup||c.code);
-  return aliases.get(k)||k;
- });
- for(const group of groups.values()){
-  if(!group.some(c=>PK_INDEX[c.id]))continue;
-  for(const c of group)assert.ok(PK_INDEX[c.id],c.id);
+ const pokemon=cards.filter(c=>c.game==='pokemon'&&c.category==='Pokemon');
+ assert.equal(Object.keys(PK_INDEX).length,pokemon.length);
+ for(const part of new Set(Object.values(PK_INDEX).map(([p])=>p)))await import('../public/pokemon-game-'+part+'.js');
+ for(const {id} of pokemon){
+  assert.ok(PK_INDEX[id],id);
+  const [part,key]=PK_INDEX[id];
+  assert.ok(PK_RULES[part][key],id);
  }
 });
 test('Blissey di Aquapolis e le quattro stampe giapponesi hanno attacchi e abilità tradotti',async()=>{

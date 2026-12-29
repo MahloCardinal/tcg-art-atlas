@@ -7,6 +7,21 @@ import {referenceIndex,primaryIndex,imageDistance,printingDistance} from './card
 
 const catalog=await loadCatalog();
 
+test('Perona Base Shop è solo giapponese e le tre promo PRB mantengono entrambe le quotazioni',async()=>{
+  const perona=catalog.cards.find(c=>c.id==='op-complete-ja-OP06-021_p3');
+  assert.deepEqual(perona.productVersions.flatMap(p=>p.languages),['ja']);
+  assert.ok(SET_MARKETS.OTHER.bindings.some(([id,lang,product])=>id===perona.id&&lang==='ja'&&product===869910));
+  assert.ok(!catalog.cards.some(c=>c.id==='op-unverified-OP06-021AA1'));
+  const usd=JSON.parse(await readFile(new URL('./optcg/tcg-bindings.json',import.meta.url),'utf8'));
+  for(const product of [586808,587236,593508]){
+    const ids=Object.keys(usd).filter(id=>usd[id][0]===product);
+    assert.deepEqual(ids,['op-TCG'+product]);
+    const card=catalog.cards.find(c=>c.id===ids[0]);
+    assert.deepEqual(card.imageVersions.map(v=>v.language).sort(),['en','ja']);
+    assert.deepEqual(SET_MARKETS.PRB01.bindings.filter(row=>row[0]===card.id).map(row=>row[1]).sort(),['en','ja']);
+  }
+});
+
 test('Le ristampe One Piece richiedono la scansione del prodotto e della regione corretti',()=>{
   const market=SET_MARKETS.OP01;
   const id='op-OP01-033_p4';
@@ -121,7 +136,7 @@ test('Le verifiche negative documentate restano distinte dai casi incerti e dall
   const report=missingReport(catalog,'families');
   const decks=report.entries.filter(e=>['ST37','ST38'].includes(e.productId));
   assert.equal(decks.length,68);
-  assert.equal(report.byStatus.unlisted,61+decks.length);
+  assert.equal(report.byStatus.unlisted,59+decks.length);
   assert.equal(report.byStatus.unverified,0);
   assert.equal(report.byStatus.no_product,110);
   for(const rows of Map.groupBy(decks,e=>e.code).values()){

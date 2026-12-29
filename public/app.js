@@ -247,7 +247,12 @@ const shapes = {
   expand: '<path d="M8 3H3v5M16 3h5v5M3 16v5h5m13-5v5h-5"/>',
 };
 const icon = name => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${shapes[name] || shapes.cards}</svg>`;
-$$('[data-icon]').forEach(el => { el.innerHTML = icon(el.dataset.icon); });
+$$('[data-icon]').forEach(el => {
+  if (el.matches('.view-tabs [data-icon], .mobile-dock > button > [data-icon], .menu-toggle > [data-icon]')) {
+    el.classList.add('nav-pixel');
+    el.setAttribute('aria-hidden','true');
+  } else el.innerHTML = icon(el.dataset.icon);
+});
 
 let savedGame;
 try { savedGame = savedDeviceGame(localStorage); } catch {}
@@ -1169,6 +1174,7 @@ function tile(card) {
   return `<article class="card-tile" style="--tile-tint:${traitColors[cardTraits(card)[0]] || traitColors.Unknown}" data-card-game="${card.game}"><div class="card-art"><a class="art-open" href="${esc(href)}" draggable="false" data-open-card="${esc(card.id)}" aria-label="Apri ${esc(card.name)} — ${esc(card.code)} — ${esc(card.variantLabel)}"><img src="${image.image}" loading="lazy" alt="${esc(card.name)} — ${esc(card.variantLabel)}" width="${card.imageWidth}" height="${card.imageHeight}" decoding="async"/></a>${favoriteMarkup(card,false,product,image.language)}</div><div class="card-caption"><a class="card-name" href="${esc(href)}" draggable="false" data-open-card="${esc(card.id)}" title="${esc(card.name)}">${esc(card.name)}</a><p class="card-subtitle" title="${esc(subtitle)}">${esc(subtitle)}</p>${purchase}</div></article>`;
 }
 function syncHeaderGame(game = state.game) {
+  document.documentElement.dataset.navGame = game;
   $$('#game-picker [data-game]').forEach(button => {
     const active = button.dataset.game === game;
     button.classList.toggle('active', active);

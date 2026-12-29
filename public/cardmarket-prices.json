@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "game": "onepiece",
-  "scope": "ANNIV_1,EB01,EB02,EB03,EB04,EB05,EB06,EVENT_PACK_2,EVENT_PACK_3,EVENT_PACK_8,EVENT_PACK_CS_25_26,OP01,OP02,OP03,OP04,OP05,OP06,OP07,OP08,OP09,OP10,OP11,OP12,OP13,OP14,OP15,OP16,OP17,OP18,P,PCC_BS1,PCC_BS2,PCC_BS3,PCC_BS4,PCC_BS5,PCC_BS6,PCC_BS7,PRB01,PRB02,PROMO_JP,SD01,SPECIAL_TOURNAMENTS,ST01,ST01_PRE,ST02,ST02_PRE,ST03,ST03_PRE,ST04,ST04_PRE,ST05,ST06,ST07,ST08,ST09,ST10,ST11,ST12,ST13,ST14,ST15,ST16,ST17,ST18,ST19,ST20,ST21,ST22,ST23,ST24,ST25,ST26,ST27,ST28,ST29,ST30,ST31,ST32,ST33,ST34,ST35,ST36,ST37,ST38,TREASURE_3,TREASURE_4",
+  "scope": "ANNIV_1,EB01,EB02,EB03,EB04,EB05,EB06,EVENT_PACK_2,EVENT_PACK_3,EVENT_PACK_8,EVENT_PACK_CS_25_26,OP01,OP02,OP03,OP04,OP05,OP06,OP07,OP08,OP09,OP10,OP11,OP12,OP13,OP14,OP15,OP16,OP17,OP18,OTHER,P,PCC_BS1,PCC_BS2,PCC_BS3,PCC_BS4,PCC_BS5,PCC_BS6,PCC_BS7,PRB01,PRB02,PROMO_JP,SD01,SPECIAL_TOURNAMENTS,ST01,ST01_PRE,ST02,ST02_PRE,ST03,ST03_PRE,ST04,ST04_PRE,ST05,ST06,ST07,ST08,ST09,ST10,ST11,ST12,ST13,ST14,ST15,ST16,ST17,ST18,ST19,ST20,ST21,ST22,ST23,ST24,ST25,ST26,ST27,ST28,ST29,ST30,ST31,ST32,ST33,ST34,ST35,ST36,ST37,ST38,TREASURE_3,TREASURE_4",
   "currency": "EUR",
   "metric": "trend-or-low",
   "createdAt": "2026-12-20T02:41:26+0100",
@@ -109111,32 +109111,6 @@
       "avg30": 3.34
     },
     {
-      "cardId": "op-complete-ja-OP04-112_p3",
-      "productId": "PRB01",
-      "language": "ja",
-      "idProduct": 781091,
-      "idExpansion": 5804,
-      "trend": 9.88,
-      "low": 8.5,
-      "avg": 9.98,
-      "avg1": 9.99,
-      "avg7": 10.27,
-      "avg30": 13.1
-    },
-    {
-      "cardId": "op-complete-ja-OP04-112_p3",
-      "productId": "PRB01",
-      "language": "en",
-      "idProduct": 799294,
-      "idExpansion": 5805,
-      "trend": 50.45,
-      "low": 35,
-      "avg": 49.96,
-      "avg1": 35.15,
-      "avg7": 51.21,
-      "avg30": 52.53
-    },
-    {
       "cardId": "op-complete-ja-OP05-006_p2",
       "productId": "PRB01",
       "language": "ja",
@@ -109865,19 +109839,6 @@
       "avg30": 4.48
     },
     {
-      "cardId": "op-complete-ja-OP06-065_p3",
-      "productId": "PRB01",
-      "language": "en",
-      "idProduct": 799371,
-      "idExpansion": 5805,
-      "trend": 6.62,
-      "low": 3.99,
-      "avg": 7.89,
-      "avg1": 7.89,
-      "avg7": 6.83,
-      "avg30": 6.47
-    },
-    {
       "cardId": "op-complete-ja-OP06-066_p1",
       "productId": "PRB01",
       "language": "ja",
@@ -109928,19 +109889,6 @@
       "avg1": 1,
       "avg7": 1.27,
       "avg30": 1.31
-    },
-    {
-      "cardId": "op-complete-ja-OP06-067_p3",
-      "productId": "PRB01",
-      "language": "en",
-      "idProduct": 799376,
-      "idExpansion": 5805,
-      "trend": 3.66,
-      "low": 2.5,
-      "avg": 3.45,
-      "avg1": 4.39,
-      "avg7": 3.53,
-      "avg30": 4.25
     },
     {
       "cardId": "op-complete-ja-OP06-068_p1",
@@ -113753,19 +113701,6 @@
       "avg30": 1.57
     },
     {
-      "cardId": "op-complete-ja-OP06-065_p3",
-      "productId": "PRB01",
-      "language": "ja",
-      "idProduct": 781147,
-      "idExpansion": 5804,
-      "trend": 1.04,
-      "low": 0.7,
-      "avg": 0.8,
-      "avg1": 0.75,
-      "avg7": 1.01,
-      "avg30": 1.41
-    },
-    {
       "cardId": "op-complete-ja-OP06-066_p1",
       "productId": "PRB01",
       "language": "en",
@@ -113790,19 +113725,6 @@
       "avg1": 0.98,
       "avg7": 1.22,
       "avg30": 1.35
-    },
-    {
-      "cardId": "op-complete-ja-OP06-067_p3",
-      "productId": "PRB01",
-      "language": "ja",
-      "idProduct": 781152,
-      "idExpansion": 5804,
-      "trend": 1.1,
-      "low": 0.45,
-      "avg": 1.39,
-      "avg1": 0.97,
-      "avg7": 1.4,
-      "avg30": 1.13
     },
     {
       "cardId": "op-complete-ja-OP06-068_p1",
@@ -130060,6 +129982,19 @@
       "avg1": 59,
       "avg7": 84.43,
       "avg30": 100.36
+    },
+    {
+      "cardId": "op-complete-ja-OP06-021_p3",
+      "productId": "OTHER",
+      "language": "ja",
+      "idProduct": 869910,
+      "idExpansion": 5510,
+      "trend": 4.95,
+      "low": 4,
+      "avg": 4.69,
+      "avg1": 4.93,
+      "avg7": 5,
+      "avg30": 4.94
     }
   ]
 }

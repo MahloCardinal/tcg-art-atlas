@@ -2428,22 +2428,6 @@
     "sample": 2.426
   },
   {
-    "id": "op-optcg-op06-065-vinsmoke-niji-p4",
-    "source": "083e5aabf5df8d653ec8a343333bda6451e0d17c8bfeffddaf1c8fe0e13c3538",
-    "result": "0543ebeaee958621e6dbba8341d51bf417ae33468850c8b9b56baf68436b7e2a",
-    "reference": "cards/onepiece/PRB01/OP06_065_A02.webp",
-    "mae": 1.86,
-    "sample": 2.205
-  },
-  {
-    "id": "op-optcg-op06-067-vinsmoke-yonji-p4",
-    "source": "9df3f1a9c5f7cc50122207273b85d86658132381756f3a2b46ac303193c3101f",
-    "result": "6051e2af971cdc4af25cf10d01a0edf5674fcfe2f021a33f07a3e46ff88144a6",
-    "reference": "cards/onepiece/PRB01/OP06_067_A02.webp",
-    "mae": 1.6,
-    "sample": 1.78
-  },
-  {
     "id": "op-optcg-op06-092-brook-10-top-player-pack",
     "source": "007cb5a319a12da18de60ecdd2bb8cf0e8e3734feb39d0fcf6c8fc418fd1c4ed",
     "result": "4e221e529a7fa5d8a882198ba477ff24231b515aaa2e370d0d16029674e667fd",

@@ -25811,6 +25811,12 @@
     "P-027",
     "pack"
   ],
+  "op-optcg-p-027-general-franky-04-event-pack-finalist-ver": [
+    539556,
+    17675,
+    "P-027",
+    "promo-source"
+  ],
   "op-TCG523782": [
     523782,
     17675,
@@ -25828,6 +25834,12 @@
     17675,
     "P-028",
     "pack"
+  ],
+  "op-optcg-p-028-portgas-d-ace-05-event-pack-finalist-ver": [
+    539553,
+    17675,
+    "P-028",
+    "promo-source"
   ],
   "op-complete-en-P-029_r2": [
     594238,
@@ -25859,6 +25871,12 @@
     "P-029",
     "scan"
   ],
+  "op-optcg-p-029-bartolomeo-06-event-pack-finalist-ver": [
+    539557,
+    17675,
+    "P-029",
+    "promo-source"
+  ],
   "op-TCG525301": [
     525301,
     17675,
@@ -25889,6 +25907,12 @@
     "P-030",
     "scan"
   ],
+  "op-optcg-p-030-jinbe-07-event-pack-finalist-ver": [
+    539555,
+    17675,
+    "P-030",
+    "promo-source"
+  ],
   "op-TCG525302": [
     525302,
     17675,
@@ -25907,6 +25931,12 @@
     "P-031",
     "pack"
   ],
+  "op-optcg-p-031-uta-08-event-pack-finalist-ver": [
+    539550,
+    17675,
+    "P-031",
+    "promo-source"
+  ],
   "op-TCG525303": [
     525303,
     17675,
@@ -25918,6 +25948,12 @@
     17675,
     "P-032",
     "pack"
+  ],
+  "op-optcg-p-032-sengoku-09-event-pack-finalist-ver": [
+    539548,
+    17675,
+    "P-032",
+    "promo-source"
   ],
   "op-TCG525304": [
     525304,
@@ -25931,6 +25967,12 @@
     "P-033",
     "pack"
   ],
+  "op-optcg-p-033-monkey-d-luffy-10-event-pack-finalist-ver": [
+    539554,
+    17675,
+    "P-033",
+    "promo-source"
+  ],
   "op-TCG525305": [
     525305,
     17675,
@@ -25942,6 +25984,12 @@
     17675,
     "P-034",
     "pack"
+  ],
+  "op-optcg-p-034-sanji-11-event-pack-finalist-ver": [
+    539551,
+    17675,
+    "P-034",
+    "promo-source"
   ],
   "op-TCG497406": [
     497406,
@@ -26086,6 +26134,13 @@
     17675,
     "P-043",
     "scan"
+  ],
+  "op-optcg-p-043-monkey-d-luffy-foil": [
+    552131,
+    17675,
+    "P-043",
+    "promo-source",
+    "Foil"
   ],
   "op-complete-en-P-044": [
     656163,
@@ -26393,12 +26448,6 @@
     "OP04-104",
     "shared-en-print"
   ],
-  "op-complete-ja-OP04-112_p3": [
-    586808,
-    23496,
-    "OP04-112",
-    "shared-en-print"
-  ],
   "op-complete-ja-OP05-006_p2": [
     586189,
     23496,
@@ -26603,12 +26652,6 @@
     "OP06-064",
     "shared-en-print"
   ],
-  "op-complete-ja-OP06-065_p3": [
-    593508,
-    23496,
-    "OP06-065",
-    "shared-en-print"
-  ],
   "op-complete-ja-OP06-066_p1": [
     593553,
     23496,
@@ -26619,12 +26662,6 @@
     593554,
     23496,
     "OP06-066",
-    "shared-en-print"
-  ],
-  "op-complete-ja-OP06-067_p3": [
-    587236,
-    23496,
-    "OP06-067",
     "shared-en-print"
   ],
   "op-complete-ja-OP06-068_p1": [
@@ -43241,18 +43278,6 @@
     "OP04-089",
     "shared-prb"
   ],
-  "op-optcg-op06-065-vinsmoke-niji-p4": [
-    593508,
-    23496,
-    "OP06-065",
-    "shared-prb"
-  ],
-  "op-optcg-op06-067-vinsmoke-yonji-p4": [
-    587236,
-    23496,
-    "OP06-067",
-    "shared-prb"
-  ],
   "op-optcg-op03-057-three-thousand-worlds-p1": [
     586598,
     23496,
@@ -45173,6 +45198,12 @@
     "P-152",
     "scan"
   ],
+  "op-optcg-op01-052-raizo-01-event-pack-finalist-ver": [
+    539552,
+    17675,
+    "OP01-052",
+    "promo-source"
+  ],
   "op-optcg-op05-067-zoro-juurou-01": [
     649618,
     17675,
@@ -45203,6 +45234,12 @@
     "OP02-106",
     "scan"
   ],
+  "op-optcg-op02-106-tsuru-03-event-pack-finalist-ver": [
+    539549,
+    17675,
+    "OP02-106",
+    "promo-source"
+  ],
   "op-optcg-op01-041-kouzuki-momonosuke-1": [
     580042,
     17675,
@@ -45215,6 +45252,42 @@
     "P-154",
     "scan"
   ],
+  "op-optcg-st21-017-gum-gum-mole-pistol": [
+    712852,
+    17675,
+    "ST21-017",
+    "promo-source"
+  ],
+  "op-optcg-op12-084-emporio-ivankov-winner": [
+    712847,
+    17675,
+    "OP12-084",
+    "promo-source"
+  ],
+  "op-optcg-eb04-022-issho-winner": [
+    712841,
+    17675,
+    "EB04-022",
+    "promo-source"
+  ],
+  "op-optcg-op12-037-demon-aura-nine-sword-style-asura-blades-drawn-dead-man-s-game-winner": [
+    712849,
+    17675,
+    "OP12-037",
+    "promo-source"
+  ],
+  "op-optcg-op11-074-streusen-winner": [
+    712845,
+    17675,
+    "OP11-074",
+    "promo-source"
+  ],
+  "op-optcg-op10-108-scratchmen-apoo-winner": [
+    712843,
+    17675,
+    "OP10-108",
+    "promo-source"
+  ],
   "op-complete-en-P-155": [
     710803,
     17675,
@@ -45226,6 +45299,42 @@
     17675,
     "P-157",
     "existing"
+  ],
+  "op-optcg-op12-084-emporio-ivankov-participation": [
+    712846,
+    17675,
+    "OP12-084",
+    "promo-source"
+  ],
+  "op-optcg-op10-108-scratchmen-apoo-participation": [
+    712842,
+    17675,
+    "OP10-108",
+    "promo-source"
+  ],
+  "op-optcg-eb04-022-issho-participation": [
+    712840,
+    17675,
+    "EB04-022",
+    "promo-source"
+  ],
+  "op-optcg-op11-074-streusen-participation": [
+    712844,
+    17675,
+    "OP11-074",
+    "promo-source"
+  ],
+  "op-optcg-op12-037-demon-aura-nine-sword-style-asura-blades-drawn-dead-man-s-game-participation": [
+    712848,
+    17675,
+    "OP12-037",
+    "promo-source"
+  ],
+  "op-optcg-st21-017-gum-gum-mole-pistol-participation": [
+    712851,
+    17675,
+    "ST21-017",
+    "promo-source"
   ],
   "op-optcg-op14-087-miss-valentine-mikita-5": [
     672377,
@@ -45286,5 +45395,89 @@
     17675,
     "P-161",
     "existing"
+  ],
+  "op-optcg-op13-012-nefeltari-vivi-07": [
+    711492,
+    17675,
+    "OP13-012",
+    "promo-source"
+  ],
+  "op-optcg-op12-071-charlotte-pudding-03": [
+    711488,
+    17675,
+    "OP12-071",
+    "promo-source"
+  ],
+  "op-optcg-op12-093-morley-04": [
+    711487,
+    17675,
+    "OP12-093",
+    "promo-source"
+  ],
+  "op-optcg-op13-024-gordon-08": [
+    711491,
+    17675,
+    "OP13-024",
+    "promo-source"
+  ],
+  "op-optcg-op12-106-trafalgar-law-05": [
+    711490,
+    17675,
+    "OP12-106",
+    "promo-source"
+  ],
+  "op-optcg-op12-027-koushirou-02": [
+    711495,
+    17675,
+    "OP12-027",
+    "promo-source"
+  ],
+  "op-optcg-op12-017-color-of-observation-haki-01": [
+    711497,
+    17675,
+    "OP12-017",
+    "promo-source"
+  ],
+  "op-optcg-op12-112-baby-5-06": [
+    711493,
+    17675,
+    "OP12-112",
+    "promo-source"
+  ],
+  "op-optcg-op04-087-trafalgar-law-2": [
+    599744,
+    17675,
+    "OP04-087",
+    "promo-source"
+  ],
+  "op-optcg-op05-030-donquixote-rosinante-6": [
+    599735,
+    17675,
+    "OP05-030",
+    "promo-source"
+  ],
+  "op-optcg-op05-105-satori-5": [
+    599736,
+    17675,
+    "OP05-105",
+    "promo-source"
+  ],
+  "op-optcg-op05-004-emporio-ivankov-3": [
+    599737,
+    17675,
+    "OP05-004",
+    "promo-source"
+  ],
+  "op-optcg-op05-070-fra-nosuke-1": [
+    599739,
+    17675,
+    "OP05-070",
+    "promo-source"
+  ],
+  "op-optcg-op05-042-issho-4": [
+    599748,
+    17675,
+    "OP05-042",
+    "promo-source"
   ]
 }

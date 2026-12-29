@@ -57,13 +57,17 @@ export async function refresh(cached){
    if(!rows?.length)throw Error('Gruppo vuoto '+g);
    for(const {productId,marketPrice,subTypeName} of rows){
     const key=g+'-'+productId;
+    prices.set(key+'-'+subTypeName,marketPrice>0?marketPrice:null);
     if(!prices.has(key)||subTypeName==='Normal')prices.set(key,marketPrice>0?marketPrice:null);
    }
   }
  }));
  if(date!==await stamp())throw Error('Cambio giornata TCGCSV durante il download');
  const quotes={};
- for(const [key,[id,g]] of Object.entries(map))quotes[key]=[id,prices.get(g+'-'+id)??null];
+ for(const [key,[id,g,,,finish]] of Object.entries(map)){
+  const lookup=g+'-'+id+(finish?'-'+finish:'');
+  quotes[key]=[id,prices.get(lookup)??null];
+ }
  let fx={};
  try{fx=ecbRates(await get('ecb','ecb.xml'))}
  catch(error){console.warn('::warning::Cambio BCE non disponibile. Mantengo i tassi precedenti.',error.message)}

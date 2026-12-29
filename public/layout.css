@@ -156,6 +156,19 @@ body:not(.legal-page) { min-height: 100svh; display: flex; flex-direction: colum
 .app-header::before { content:''; position:absolute; inset:0; z-index:-1; pointer-events:none; backdrop-filter:blur(14px); background:#f2ede8f5; }
 .app-header-inner { gap: 20px; }
 .picker-chevron { background: transparent; width: 22px; }
+/* Navigation sprite, 320px square windows in the original 1717 × 916 sheet. */
+.nav-pixel {display:grid;place-items:center;flex:none;width:26px;height:26px;--row:1.35%}
+html[data-nav-game=onepiece] .nav-pixel {--row:52%}
+.nav-pixel::before {content:"";display:block;width:100%;height:100%;background:url("./logos/navigation.png") var(--col,2.8%) var(--row) / 536.5625% 286.25% no-repeat}
+.nav-pixel[data-icon=layers] {--col:26.8%}
+.nav-pixel[data-icon=trophy] {--col:49.75%}
+.nav-pixel[data-icon=artists] {--col:72.8%}
+#mobile-cards .nav-pixel {--col:97%}
+html .nav-pixel:is([data-icon=heart],[data-icon=collection],[data-icon=scan],[data-icon=account]) {--row:100.6%}
+.nav-pixel[data-icon=collection] {--col:26.8%}
+#mobile-lists .nav-pixel {--col:49.75%}
+.nav-pixel[data-icon=scan] {--col:72.8%}
+.nav-pixel[data-icon=account] {--col:97%}
 .app-header-inner>.view-tabs { border-left: 0; padding-left: 12px; gap: 4px; }
 .app-header-inner>.view-tabs button { position: relative; height: 44px; padding-inline: 12px; border-radius: 0; background: transparent; }
 .app-header-inner>.view-tabs button.active::after { content: ''; position: absolute; bottom: 1px; left: 12px; right: 12px; height: 2px; border-radius: 2px; background: var(--accent); }
@@ -374,7 +387,11 @@ html[data-app-loading=true] .app-loading::after,#route-loading::after{order:-1}
   .mobile-dock #game-picker .game-options { --tip-fill:var(--panel); top:auto; bottom:calc(100% + 9px); right:0; left:auto; width:clamp(128px,38vw,180px); border:var(--tip-border) solid var(--menu-outline); }
   .mobile-dock .game-options button { transition:none; }
   .mobile-dock .dock-scan-icon { display:grid; place-items:center; position:absolute; top:calc(-1 * var(--scan-rise)); width:44px; height:44px; border-radius:50%; color:white; background:var(--accent); box-shadow:0 0 0 var(--scan-outline) var(--dock-surface); }
-  .mobile-dock .dock-scan>span:last-child { padding-top:30px; }
+  .mobile-dock :is(#site-menu>summary,#mobile-cards,#mobile-lists,[data-view=competitive],.dock-scan)>span:last-child {
+    position:absolute; inset-inline:0; top:calc(50% + 7px); line-height:14px; text-align:center;
+  }
+  .mobile-dock .nav-pixel:not(.dock-scan-icon) {position:absolute;top:calc(50% - 23px);width:29px;height:29px}
+  .mobile-dock .dock-scan-icon::before {width:35px;height:35px}
   .mobile-dock .site-menu-panel { top:auto; bottom:calc(100% + 9px); right:0; width:min(260px,calc(100vw - 20px)); padding:0; }
   .account-menu-content { max-height:calc(100dvh - var(--dock-height) - 25px); }
   .mobile-dock .logout-confirm { top:auto; bottom:calc(100% + 8px); }
@@ -584,7 +601,7 @@ html[data-app-loading=true] .app-loading::after,#route-loading::after{order:-1}
 .play-details b {padding:1px 5px;background:#215675;color:white;border-radius:4px;font-size:.92em}
 #card-dialog .card-observation-form {margin:10px 0 0}
 #card-dialog .observation-fields :is(textarea,button) {min-height:44px;height:44px;padding-block:3px;border-radius:7px}
-#card-dialog .observation-fields textarea {background:var(--surface)}
+#card-dialog .observation-fields textarea {background:var(--surface);height:42px;min-height:42px;border-radius:0}
 
 #card-dialog .variant-thumb {background:var(--tile);border-radius:9px}
 #card-dialog .variant-thumb:hover {border-color:var(--accent)}
@@ -894,7 +911,7 @@ html[data-app-loading=true] .app-loading::after,#route-loading::after{order:-1}
 #mobile-account-links :is(#google-logout,#delete-account) {width:100%;margin:0;padding:8px;justify-content:flex-start;background:transparent;border:0;text-align:left;border-radius:7px;font:inherit;font-size:13px}
 #mobile-account-links #delete-account {color:#ba263c}
 #mobile-account-links :is(#google-logout,#delete-account):hover {background:#3727350d}
-.app-header .view-tabs button:hover,.app-header .site-menu>summary:hover,.app-header #home-link:hover {background:var(--accent-soft);border-radius:8px}
+.app-header .site-menu>summary:hover,.app-header #home-link:hover {background:var(--accent-soft);border-radius:8px}
 
 #card-dialog .detail-facts>div:not(.market-wrap) dd:has(.expansion-reference) {max-height:none;overflow:visible}
 #card-dialog .origin-picker {position:relative}
@@ -1026,22 +1043,23 @@ html:not([data-view=home]) body:not(.legal-page) {
   .app-header-inner>.view-tabs button {padding-inline:6px;gap:4px}
 }
 @media(min-width:701px) and (max-width:775px) {
-  .app-header-inner>.view-tabs [data-icon] {display:none}
+  .app-header-inner>.view-tabs .nav-pixel {width:18px;height:18px}
 }
 @media(min-width:1000px){
   body:not(.legal-page) {--rail:clamp(182px,15vw,218px);padding-left:var(--rail)}
   .app-header {position:fixed;inset:0 auto auto 0;width:var(--rail);height:0;border:0}
   .app-header:before {display:none}
-  .app-header-inner {margin:14px 0 14px 14px;width:calc(100% - 14px);height:calc(100dvh - 28px);min-height:0;flex-flow:column nowrap;align-items:stretch;gap:0;padding:24px 12px 12px;border-radius:22px;background:#302b35;color:#f8f2ed;box-shadow:0 12px 26px #3a213014}
+  .app-header-inner {margin:14px 0 14px 14px;width:calc(100% - 14px);height:calc(100dvh - 28px);min-height:0;flex-flow:column nowrap;align-items:stretch;gap:0;padding:24px 12px 12px;border-radius:22px;background:linear-gradient(160deg,#433644,#302b35 46%,#292631);color:#f8f2ed;box-shadow:0 12px 26px #3a21301f}
   .app-header-inner h1 {justify-content:center;height:auto;padding-bottom:24px}
   .app-header-inner .site-logo {width:106px;height:53px}
   .app-header-inner>.view-tabs {display:flex;flex-flow:column nowrap;flex:1;order:0;justify-content:flex-start;padding:0 0 10px;overflow:auto;scrollbar-width:thin;gap:4px}
   .rail-section {display:block;text-transform:uppercase;color:#c5b7c3;font-size:10px;font-weight:700;letter-spacing:.15em;padding:14px 12px 8px}
   .rail-section:not(:first-child) {margin-top:12px;border-top:1px solid #ffffff20;padding-top:22px}
-  .app-header-inner>.view-tabs button,.app-header-inner #site-menu .menu-toggle {display:flex;align-items:center;justify-content:flex-start;flex:none;width:100%;gap:10px;height:44px;padding:0 11px;color:#f1e9ed;border-radius:12px;font-size:13px;font-weight:600;letter-spacing:-.01em;background:transparent}
+  .app-header-inner>.view-tabs button,.app-header-inner #site-menu .menu-toggle {display:flex;align-items:center;justify-content:flex-start;flex:none;width:100%;gap:9px;height:46px;padding:0 9px;color:#f1e9ed;border-radius:12px;font-size:13px;font-weight:600;letter-spacing:-.01em;background:transparent}
   .app-header-inner>.view-tabs button.active:after {display:none}
-  .app-header-inner>.view-tabs button.active {background:#f1b3c5;color:#362030;font-weight:800}
-  .app-header-inner>.view-tabs button:not(.active):hover,.app-header-inner #site-menu:is(:hover,[open]) .menu-toggle {color:#ffd2df;background:#ffffff14}
+  .app-header-inner>.view-tabs button:is(.active,:hover) {background:#f1b3c5;color:#362030;border-radius:12px}
+  .app-header-inner>.view-tabs button.active {font-weight:800}
+  .app-header-inner #site-menu:is(:hover,[open]) .menu-toggle {color:#ffd2df;background:#ffffff14}
   .app-header-inner :is(button,summary,a):focus-visible {outline-color:#f6b8ce;outline-offset:-2px}
   .app-header-inner>.site-menu {width:100%;border-top:1px solid #ffffff20;padding-top:10px;margin:0}
   .app-header-inner>.site-menu summary>span:last-child {display:block}
@@ -1201,7 +1219,6 @@ html[data-app-loading=true] .app-loading,#route-loading:not([hidden]){
 html[data-app-loading=true] .app-loading::after,#route-loading::after {display:none}
 @media(min-width:1000px){
   html[data-app-loading=true] .app-loading,#route-loading:not([hidden]){left:calc(var(--rail) + 4vw)}
-  .app-header-inner>.view-tabs button:not(.active):hover {background:#f1b3c5;color:#362030}
 }
 #back-to-top {background:#462d40;color:white;border:1px solid #fff9;box-shadow:0 3px 14px #30162e44}
 #back-to-top:hover {background:#883051;color:white}

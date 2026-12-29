@@ -23607,11 +23607,6 @@
         "reason": "Scansione inglese, edizione e finitura Cardmarket da verificare"
       },
       {
-        "cardId": "op-unverified-OP06-021AA1",
-        "language": "en",
-        "reason": "Scansione inglese, edizione e finitura Cardmarket da verificare"
-      },
-      {
         "cardId": "op-unverified-OP06-025AA1",
         "language": "en",
         "reason": "Scansione inglese, edizione e finitura Cardmarket da verificare"
@@ -54606,18 +54601,6 @@
         null
       ],
       [
-        "op-complete-ja-OP04-112_p3",
-        "ja",
-        781091,
-        1
-      ],
-      [
-        "op-complete-ja-OP04-112_p3",
-        "en",
-        799294,
-        2
-      ],
-      [
         "op-complete-ja-OP05-006_p2",
         "ja",
         781092,
@@ -54954,12 +54937,6 @@
         3
       ],
       [
-        "op-complete-ja-OP06-065_p3",
-        "en",
-        799371,
-        4
-      ],
-      [
         "op-complete-ja-OP06-066_p1",
         "ja",
         781148,
@@ -54982,12 +54959,6 @@
         "ja",
         781151,
         null
-      ],
-      [
-        "op-complete-ja-OP06-067_p3",
-        "en",
-        799376,
-        4
       ],
       [
         "op-complete-ja-OP06-068_p1",
@@ -56754,12 +56725,6 @@
         null
       ],
       [
-        "op-complete-ja-OP06-065_p3",
-        "ja",
-        781147,
-        3
-      ],
-      [
         "op-complete-ja-OP06-066_p1",
         "en",
         818052,
@@ -56770,12 +56735,6 @@
         "ja",
         781149,
         2
-      ],
-      [
-        "op-complete-ja-OP06-067_p3",
-        "ja",
-        781152,
-        3
       ],
       [
         "op-complete-ja-OP06-068_p1",
@@ -57723,17 +57682,7 @@
         "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
       },
       {
-        "cardId": "op-optcg-op06-065-vinsmoke-niji-p4",
-        "language": "en",
-        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
-      },
-      {
         "cardId": "op-optcg-op03-089-brannew-p5",
-        "language": "en",
-        "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
-      },
-      {
-        "cardId": "op-optcg-op06-067-vinsmoke-yonji-p4",
         "language": "en",
         "reason": "Stampa distinta censita da OP.TCG. Prodotto Cardmarket specifico da verificare."
       },
@@ -58009,7 +57958,6 @@
       "781091": {
         "cardIds": [
           "op-OP04-112",
-          "op-complete-ja-OP04-112_p3",
           "op-TCG586808"
         ],
         "reason": "Stessa stampa base/foil rappresentata anche da una ristampa o scheda sorgente del catalogo; conservati gli ID locali."
@@ -58347,13 +58295,6 @@
         ],
         "reason": "Scansioni/anteprime della stessa illustrazione e finitura, confrontate con l’immagine originale CardMarket nella stessa edizione e lingua. Gli ID locali vengono conservati."
       },
-      "781147": {
-        "cardIds": [
-          "op-complete-ja-OP06-065_p3",
-          "op-TCG593508"
-        ],
-        "reason": "Scansioni/anteprime della stessa illustrazione e finitura, confrontate con l’immagine originale CardMarket nella stessa edizione e lingua. Gli ID locali vengono conservati."
-      },
       "781148": {
         "cardIds": [
           "op-OP06-066",
@@ -58375,13 +58316,6 @@
           "op-complete-ja-OP06-067_p1"
         ],
         "reason": "Stessa stampa base/foil rappresentata anche da una ristampa o scheda sorgente del catalogo; conservati gli ID locali."
-      },
-      "781152": {
-        "cardIds": [
-          "op-complete-ja-OP06-067_p3",
-          "op-TCG587236"
-        ],
-        "reason": "Scansioni/anteprime della stessa illustrazione e finitura, confrontate con l’immagine originale CardMarket nella stessa edizione e lingua. Gli ID locali vengono conservati."
       },
       "781153": {
         "cardIds": [
@@ -58882,13 +58816,6 @@
         ],
         "reason": "Stessa stampa base/foil rappresentata anche da una ristampa o scheda sorgente del catalogo; conservati gli ID locali."
       },
-      "799294": {
-        "cardIds": [
-          "op-complete-ja-OP04-112_p3",
-          "op-TCG586808"
-        ],
-        "reason": "Scansioni/anteprime della stessa illustrazione e finitura, confrontate con l’immagine originale CardMarket nella stessa edizione e lingua. Gli ID locali vengono conservati."
-      },
       "799296": {
         "cardIds": [
           "op-complete-ja-OP05-006_p2",
@@ -59157,24 +59084,10 @@
         ],
         "reason": "Stessa stampa base/foil rappresentata anche da una ristampa o scheda sorgente del catalogo; conservati gli ID locali."
       },
-      "799371": {
-        "cardIds": [
-          "op-complete-ja-OP06-065_p3",
-          "op-TCG593508"
-        ],
-        "reason": "Stessa stampa base/foil rappresentata anche da una ristampa o scheda sorgente del catalogo; conservati gli ID locali."
-      },
       "799373": {
         "cardIds": [
           "op-complete-ja-OP06-066_p2",
           "op-TCG593554"
-        ],
-        "reason": "Stessa stampa base/foil rappresentata anche da una ristampa o scheda sorgente del catalogo; conservati gli ID locali."
-      },
-      "799376": {
-        "cardIds": [
-          "op-complete-ja-OP06-067_p3",
-          "op-TCG587236"
         ],
         "reason": "Stessa stampa base/foil rappresentata anche da una ristampa o scheda sorgente del catalogo; conservati gli ID locali."
       },
@@ -70404,5 +70317,22 @@
     "references": {
       "en": "https://en.onepiece-cardgame.com/cardlist/?series=569801"
     }
+  },
+  "OTHER": {
+    "editions": {
+      "ja": 5510
+    },
+    "scopedCardIds": [
+      "op-complete-ja-OP06-021_p3"
+    ],
+    "bindings": [
+      [
+        "op-complete-ja-OP06-021_p3",
+        "ja",
+        869910,
+        1
+      ]
+    ],
+    "unlisted": []
   }
 }

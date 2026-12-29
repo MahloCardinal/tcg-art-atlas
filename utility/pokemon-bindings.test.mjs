@@ -21,6 +21,8 @@ test('TCGplayer distingue suffissi, Shiny Vault e collezioni TG/GG per prodotto 
  const map=JSON.parse(await readFile(new URL('./pokemon-usd-bindings.json',import.meta.url),'utf8'));
  const guide=parseUsd(await readFile(new URL('../public/pokemon-usd.js',import.meta.url),'utf8'));
  auditUsd(guide,map);
+ assert.deepEqual(map['pk-cc_sv-black-star-promos-no-500'],[595035,1528,'Holofoil']);
+ assert.deepEqual(map['pk-cc_miscellaneous-promos-shadow-lugia'],[127168,1528,'Normal']);
  for(const [key,[,,finish]] of Object.entries(map))assert.equal(guide.quotes[key][2],finish,key);
  for(const [key,id,group] of [
    ['sun-moon-123-v-reverse-holo-league-cup-stamp',131740,1539],

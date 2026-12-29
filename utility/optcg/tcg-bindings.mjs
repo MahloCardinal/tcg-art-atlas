@@ -88,13 +88,26 @@ for(const prints of editions.values()){
 }
 // Match the printed edition, never just the last unassigned product for a code.
 const proposals=new Map();
+// The generic variant label omits the pack volume and sometimes the prize tier.
+const promoEditions=new Map([
+ ['CHAMP_PACK:2023 Championship Finals Event Pack Finalist Ver.', 'CS 2023 Event Pack Finalist Ver.'],
+ ['JUDGE:Judge Compensation Judge Pack Vol.8', 'Judge Pack Vol. 8'],
+ ['OTHER_PACK:Participation Welcome Pack Vol.1 From December 2024', 'Welcome Pack Vol. 1'],
+ ['WINNER_PACK:Beginners Deck Party [ST-31]～[ST-36] Winner Pack', 'Beginners Deck Party [ST-31] - [ST-36]'],
+ ['EVENT_PACK:Beginners Deck Party 2026 · Participation', 'Beginners Deck Party [ST-31] - [ST-36]'],
+ ['MISC_PROMO:Convention Con Promo 2024', 'Convention Promo 2024'],
+]);
 for(const c of cards){
  if(bindings[c.id])continue;
  const label=c.variantLabel||'',set=c.setId,origin=c.code.split('-')[0];
  const pool=index.get(c.code)||[];
  let options=[],method='edition';
  const don=c.id.match(/^op-don-(\d+)$/);
- if(don&&c.code==='DON!!'){
+ const promo=promoEditions.get(set+':'+c.sourceLabel);
+ if(promo){
+  const suffix='('+promo+')'+(set==='WINNER_PACK'?' (Winner)':'');
+  options=pool.filter(p=>p.group===17675&&p.name.endsWith(suffix));method='promo-source';
+ }else if(don&&c.code==='DON!!'){
   options=pool.filter(p=>p.id===Number(don[1]));method='don-id';
  }else if(c.code==='DON!!')continue;
  else if(/^PR_OP\d\d$/.test(set)&&label.startsWith('PR:')){
@@ -153,8 +166,6 @@ const verifiedPrb=new Map([
  ['op-optcg-op06-047-charlotte-pudding-alt',654142],
  ['op-optcg-op06-036-ryuma-p4',593490],
  ['op-optcg-op04-089-bartolomeo-p4',586602],
- ['op-optcg-op06-065-vinsmoke-niji-p4',593508],
- ['op-optcg-op06-067-vinsmoke-yonji-p4',587236],
  ['op-optcg-op03-057-three-thousand-worlds-p3',586598]
 ]);
 for(const c of cards){
@@ -187,6 +198,9 @@ for(const rows of Map.groupBy(cards,printKey).values()){
 }
 
 
+// TCGplayer lists both finishes under one product. Never use the normal price here.
+const conventionFoil=bindings['op-optcg-p-043-monkey-d-luffy-foil'];
+if(conventionFoil?.[0]===552131)conventionFoil[4]='Foil';
 for(const id in globalThis.ATLAS_USD.quotes)if(!bindings[id])throw Error('Missing binding '+id);
 console.log(Object.entries(Object.groupBy(Object.values(bindings),v=>v[3])).map(([k,v])=>[k,v.length]));
 if(process.argv.includes('--apply'))fs.writeFileSync('utility/optcg/tcg-bindings.json',JSON.stringify(bindings,null,2)+'\n');

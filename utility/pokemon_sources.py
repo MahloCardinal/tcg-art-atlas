@@ -3,17 +3,25 @@ import json
 from pathlib import Path
 
 sources = json.loads(Path(__file__).with_name('pokemon-sourced.json').read_text(encoding='utf8'))
+formulas = json.loads(Path(__file__).with_name('pokemon-formulas.json').read_text(encoding='utf8'))
 
 
 def apply_sources(records):
     for card_id, card in records.items():
-        entries = sources.get(card_id)
-        if not entries:
+        entries = sources.get(card_id, {})
+        adapted = formulas.get(card_id, {})
+        if not entries and not adapted:
             continue
         moves = card.get('abilities', []) + card.get('attacks', [])
         if card.get('ancientTrait'):
             moves.append(card['ancientTrait'])
         for move in moves:
+            # A matching printed translation always takes precedence over an adaptation.
+            template = adapted.get(move['name'])
+            if template and template['text'] == move.get('text', ''):
+                for field, value in template.items():
+                    if field != 'text' and not move.get(field):
+                        move[field] = value[0]
             ref = entries.get(move['name'])
             if not ref or ref['text'] != move.get('text', ''):
                 continue
