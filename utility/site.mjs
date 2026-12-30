@@ -289,6 +289,10 @@ async function test(){
   assert.ok(!cards.some(c=>c.game==='onepiece'&&['P','PR'].includes(c.rarity)));
   const promoNumbers=cards.filter(c=>c.game==='onepiece'&&/^P-\d+$/.test(c.code)).map(c=>Number(c.code.slice(2)));assert.deepEqual(promoNumbers,[...promoNumbers].sort((a,b)=>a-b));
   const alakazam=cards.filter(c=>c.game==='pokemon'&&/alakazam/i.test(c.name)&&c.releaseDate<'2012-01-01');assert.ok(api.visibleCardResults(alakazam,'all').length<alakazam.length);
+  const expedition=[by.get('pk-ecard1-1'),by.get('pk-ecard1-33')];
+  assert.equal(api.visibleCardResults(expedition,'standard',['en']).length,1);
+  assert.equal(api.visibleCardResults(expedition,'all',['en']).length,2);
+  assert.equal(api.visibleCardResults(expedition,'all',['ja']).length,1);
   assert.equal(api.cardVariants(cards,base).length,3);assert.notEqual(api.cardArtworkKey(by.get('pk-TEAM_ROCKET-17')),api.cardArtworkKey(by.get('pk-jp_champion-road-066')),'Distinguere le illustrazioni diverse di Rainbow Energy');
   for(const game of ['pokemon','onepiece'])assert.equal(api.groupExpansionSets(catalog.sets.filter(s=>s.game===game)).flatMap(g=>g.sets).length,catalog.sets.filter(s=>s.game===game).length);
   assert.equal(api.expansionTiles(catalog.sets).length,catalog.sets.length);assert.deepEqual(Array.from(api.catalogSetSelections('onepiece','DP03',catalog.sets,catalog.setAliases)),['onepiece:DOUBLE_PACKS']);
@@ -317,8 +321,11 @@ async function test(){
 
   assert.equal(api.canonicalRarity('Amazing Rare (A)','pokemon'),'Amazing Rare');assert.ok(cards.some(c=>c.game==='pokemon'&&c.rarity==='Amazing Rare'));
   for(const card of cards.filter(card=>card.game==='pokemon')) { assert.ok(!Object.hasOwn(card,'isAlternative'));assert.notEqual(card.variantLabel,'Standard');assert.ok(!/\s+\([^()]+\)$/.test(card.rarity));for(const rarity of card.rarities||[])assert.ok(!/\s+\([^()]+\)$/.test(rarity)); }
-  assert.equal(api.defaultCatalogFilters('pokemon').art,'all');
-  assert.equal(api.filterCards(cards,{game:'pokemon',art:'standard'}).length,api.filterCards(cards,{game:'pokemon',art:'alternative'}).length);
+  for(const game of ['pokemon','onepiece']){
+    const filters=api.defaultCatalogFilters(game);
+    assert.equal(filters.art,'standard');
+    assert.equal(filters.imageLanguages.join(','),'en,ja');
+  }
   assert.ok(api.filterCards(cards,{game:'onepiece',art:'standard'}).length < api.filterCards(cards,{game:'onepiece',art:'all'}).length);
   const fire=by.get('pk-cc_ex-emerald-102'),fireVersions=api.cardPopupVersions(cards,fire,catalog.sets,catalog.products);assert.equal(fireVersions.length,2);assert.equal(new Set(fireVersions.map(v=>v.productId)).size,2);assert.ok(fireVersions.every(v=>v.imageVersions.length===2));
   const popupGroups=new Map();for(const card of cards){const key=api.cardArtworkKey(card);if(!popupGroups.has(key))popupGroups.set(key,[]);popupGroups.get(key).push(card);}

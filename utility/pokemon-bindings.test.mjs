@@ -21,10 +21,38 @@ test('TCGplayer distingue suffissi, Shiny Vault e collezioni TG/GG per prodotto 
  const map=JSON.parse(await readFile(new URL('./pokemon-usd-bindings.json',import.meta.url),'utf8'));
  const guide=parseUsd(await readFile(new URL('../public/pokemon-usd.js',import.meta.url),'utf8'));
  auditUsd(guide,map);
+ assert.deepEqual(map['pk-cc_my-first-battle-pikachu'],[524061,23330,'Normal']);
+ assert.deepEqual(map['pk-cc_nintendo-black-star-promos-016'],[153316,1423,'Normal']);
+ assert.deepEqual(map['pk-cc_bw-black-star-promos-bw29'],[90355,1407,'Holofoil']);
+ assert.deepEqual(map['pk-cc_poke-card-creator-pack-1'],[162268,2214,'']);
+ assert.deepEqual(map['pk-cc_skyridge-h1'],[83498,1372,'']);
+ assert.deepEqual(map['pk-cc_30th-celebration-009-vulpix'],[716443,24722,'Holofoil']);
+ assert.deepEqual(map['pk-cc_30th-celebration-009-basic-grass-energy'],[713248,24461,'Holofoil']);
+ assert.deepEqual(map['pk-cc_mega-evolution-basic-energy-001'],[656263,24461,'Normal']);
+ assert.deepEqual(map['pk-cc_southern-islands-1'],[46466,648,'Reverse Holofoil']);
+ assert.deepEqual(map['pk-cc_2023-world-championships-deck-psychic-elegance-005'],[542054,2282,'Normal']);
+ assert.deepEqual(map['pk-cc_ex-dragon-15-v-cosmos-holo-winner-stamp'],[240133,1539,'Holofoil']);
+ assert.deepEqual(map['pk-cc_noble-victories-11-v-crosshatch-holo-staff-regional-championships-stamp'],[126199,1539,'Reverse Holofoil']);
+ for(const [i,place] of ['1st','2nd','3rd','4th'].entries()){
+   assert.deepEqual(map['pk-cc_dark-explorers-4-v-crosshatch-holo-'+place+'-place-league-challenge-stamp'],[212988+i,1539,'Reverse Holofoil']);
+ }
+ assert.deepEqual(map['pk-cc_ex-delta-species-41'],[84905,1429,'Normal']);
+ assert.deepEqual(map['pk-cc_generations-rc1'],[113742,1729,'Normal']);
+ for(const [color,pid] of Object.entries({r:717607,g:717608,b:717609})){
+   assert.deepEqual(map['pk-cc_30th-celebration-'+color],[pid,24722,'Holofoil']);
+ }
  assert.deepEqual(map['pk-cc_sv-black-star-promos-no-500'],[595035,1528,'Holofoil']);
  assert.deepEqual(map['pk-cc_miscellaneous-promos-shadow-lugia'],[127168,1528,'Normal']);
  for(const [key,[,,finish]] of Object.entries(map))assert.equal(guide.quotes[key][2],finish,key);
  for(const [key,id,group] of [
+   ['temporal-forces-119-v-cosmos-holo-ebgames-stamp',550633,2374],
+   ['temporal-forces-119-v-cosmos-holo-gamestop-stamp',543954,2374],
+   ['twilight-masquerade-146-v-reverse-cosmos-holo-professor-program-stamp',718143,2332],
+   ['twilight-masquerade-146-v-reverse-cosmos-holo-top-8-professor-program-stamp',718146,2332],
+   ['stellar-crown-132-v-reverse-holo-regional-championships-stamp',617800,1539],
+   ['stellar-crown-132-v-reverse-holo-staff-regional-championships-stamp',617801,1539],
+   ['surging-sparks-187-v-reverse-holo-regional-championships-stamp',617802,1539],
+   ['surging-sparks-187-v-reverse-holo-staff-regional-championships-stamp',617803,1539],
    ['sun-moon-123-v-reverse-holo-league-cup-stamp',131740,1539],
    ['sun-moon-123-v-reverse-holo-staff-league-cup-stamp',131739,1539],
    ['celestial-storm-24-v-reverse-holo-3rd-place-league-challenge-stamp',174507,1539],

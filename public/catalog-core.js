@@ -62,7 +62,7 @@ function orderedTraits(values, game) {
   return [...new Set(values.filter(value => value && value !== 'DON!!'))].sort((a,b) => rank(a)-rank(b) || (traitNames[a] || a).localeCompare(traitNames[b] || b,'it'));
 }
 function hasCatalogFilters(filters) {
-  return !!(activeSearchQuery(filters.query) || ['sets','categories','rarities','traits','attributes','counters','blocks','costs','powers'].some(key=>filters[key]?.length) || (filters.game === 'onepiece' && (hasPlayFilters(filters) || filters.art && filters.art !== 'all')));
+  return !!(activeSearchQuery(filters.query) || ['sets','categories','rarities','traits','attributes','counters','blocks','costs','powers'].some(key=>filters[key]?.length) || filters.imageLanguages?.length===1 || filters.art==='all' || (filters.game === 'onepiece' && hasPlayFilters(filters)));
 }
 function catalogSortOptions(game) {
   return [['recent','Uscita più recente'],['oldest','Uscita meno recente'],...(game !== 'pokemon' ? [['index','Numero crescente'],['index-desc','Numero decrescente']] : []),['name','Nome A–Z'],['name-desc','Nome Z–A'],['price-desc','Più costose'],['price','Meno costose']];
@@ -85,7 +85,7 @@ function filterDefaultLabel(key, game) {
   return {costs:'Ogni costo',attributes:'Ogni attributo',counters:'Ogni counter',blocks:'Ogni blocco',sets:'Ogni espansione',categories:'Ogni tipo',rarities:'Ogni rarità',traits:game === 'pokemon' ? 'Ogni tipo' : 'Ogni colore'}[key];
 }
 const defaultCatalogSort = () => 'recent';
-const defaultCatalogFilters = game => ({query:'',sets:[],categories:[],rarities:[],traits:[],attributes:[],counters:[],blocks:[],costs:[],powers:[],art:'all',sort:defaultCatalogSort(game)});
+const defaultCatalogFilters = game => ({query:'',facetOrder:[],sets:[],categories:[],rarities:[],traits:[],attributes:[],counters:[],blocks:[],costs:[],powers:[],art:'standard',imageLanguages:['en','ja'],sort:defaultCatalogSort(game)});
 const defaultExpansionFilters = game => ({expansionQuery:'',expansionLanguage:game === 'onepiece' ? 'all' : 'en',expansionCategory:game === 'onepiece' ? 'all' : 'expansion'});
 
 function rememberViewFilters(memory, state) {
@@ -223,6 +223,27 @@ function orderedFilterCards(cards, filters) {
   }
   return cache.get(key);
 }
+// Stable passes leave ties in the chosen classic order. First enabled facet wins.
+function orderByFacets(cards,order) {
+  if(!order?.length)return cards;
+  const rows=cards.map(card=>({card,data:cardFilterData(card)}));
+  for(let i=order.length-1;i>=0;i--){
+    const {key,values,descending}=order[i];
+    const ranks=new Map(values.map((v,n)=>[v,descending?values.length-1-n:n]));
+    for(const row of rows){
+      const {card,data}=row;
+      let fields=key==='categories'?[card.category]:data[key];
+      if(!fields){
+        const game=globalThis.ATLAS_GAME,r=game?.byCard?.[card.id]||game?.rules?.[card.code]||{};
+        fields=key==='attributes'?String(r.attribute||'').split('/').map(x=>x.trim()):
+          [String(key==='blocks'?game?.prints?.[card.id]||r.block:key==='counters'?Number(r.counter)||'none':key==='powers'?r.power:r.cost).replace(/\s/g,'')];
+      }
+      row.rank=Math.min(values.length,...fields.map(v=>ranks.get(v)??values.length));
+    }
+    rows.sort((a,b)=>a.rank-b.rank);
+  }
+  return rows.map(row=>row.card);
+}
 function hasPlayFilters(filters) {
   return ['attributes','counters','blocks','costs','powers'].some(k=>filters[k]?.length) ||
     ['powerMin','powerMax'].some(k=>filters[k]!=null && filters[k]!=='');
@@ -246,6 +267,7 @@ function matchesPlayFilters(card,f) {
   return true;
 }
 function filterCards(cards, filters, favorites = []) {
+  const languages=filters.imageLanguages;
   const filterPlay=filters.game==='onepiece'&&hasPlayFilters(filters);
   const matchesSearch = searchMatcher(filters.query);
   const favoriteSet = favorites instanceof Set ? favorites : new Set(favorites);
@@ -258,11 +280,15 @@ function filterCards(cards, filters, favorites = []) {
   const standardCodes = filters.game !== 'pokemon' && filters.art === 'standard' ? new Set(cards.filter(card=>card.game === 'onepiece' && !card.isAlternative && matchesAny(selectedRarities,cardFilterData(card).rarities) && (card.category !== 'DON!!' || matchesAny(selectedSets,cardFilterData(card).sets))).map(cardArtworkKey)) : null;
   return orderedFilterCards(cards,filters).filter(card => {
     const data = cardFilterData(card);
+    if(languages?.length){
+      data.imageLanguages ??= languageImages(card).map(v=>v.language).filter(lang=>!card.productVersions?.length || card.productVersions.some(p=>!p.languages || p.languages.includes(lang)));
+      if(!data.imageLanguages.some(lang=>languages.includes(lang)))return false;
+    }
     if (card.game === 'onepiece' && card.category === 'DON!!' && !includeDon) return false;
     if (artist && !data.artists.includes(artist) || !matchesAny(filters.categories,[card.category]) || !matchesAny(selectedSets,data.sets) || !matchesAny(selectedRarities,data.rarities) || !matchesAny(filters.traits,data.traits) || filters.onlyFavorites && !favoriteSet.has(card.id)) return false;
-    if(card.artVersion && filters.art && filters.art!=='all'){
-      if((card.artVersion===1)!==(filters.art==='standard'))return false;
-    } else if (card.game !== 'pokemon' && filters.art && filters.art !== 'all' && card.isAlternative !== (filters.art === 'alternative') && !(filters.art === 'standard' && !standardCodes.has(cardArtworkKey(card)))) return false;
+    if (filters.art==='standard' && card.game==='onepiece') {
+      if (card.artVersion ? card.artVersion!==1 : card.isAlternative && standardCodes.has(cardArtworkKey(card))) return false;
+    }
     if (filterPlay&&!matchesPlayFilters(card,filters))return false;
     if (!matchesSearch) return true;
     return matchesSearch(searchableCardText(card,filters.expansionNames,filters.searchExpansions,filters.effectLanguage));
@@ -292,12 +318,29 @@ function catalogPrints(card, products) {
 function printScope(card) {
   return card.productVersions?.[0]?.productId || card.productId || card.setId;
 }
+// The same verified gameplay index is shared by the worker and card details.
+const effectGroups=new Map();
+function popupKey(card){
+  const key=cardArtworkKey(card);
+  if(card.game!=='pokemon')return key;
+  if(card.battleKey)return card.battleKey;
+  if(!effectGroups.size && globalThis.PK_EFFECT_GROUPS){
+    for(const group of PK_EFFECT_GROUPS)for(const member of group)effectGroups.set(member,group);
+  }
+  const member=globalThis.PK_EFFECT_OVERRIDES?.[card.id.split('@')[0]]||key;
+  return effectGroups.get(member)?.[0]||member;
+}
+function battleGroup(card) {
+  if (card.game !== 'pokemon') return;
+  const key = popupKey(card);
+  if (card.battleKey || card.artworkGroup || effectGroups.has(key) || key !== cardArtworkKey(card)) return key;
+}
 function groupCardResults(cards) {
   const groups = new Map();
   for (const card of cards) {
-    const key = cardArtworkKey(card)+':'+printScope(card);
+    const key = battleGroup(card) || cardArtworkKey(card)+':'+printScope(card);
     const previous = groups.get(key);
-    if (!previous || (card.game === 'onepiece' && previous.isAlternative && !card.isAlternative)) groups.set(key, card);
+    if (!previous || (card.game==='pokemon' && previous.imageLanguage!=='en' && card.imageLanguage==='en') || (card.game === 'onepiece' && previous.isAlternative && !card.isAlternative)) groups.set(key, card);
   }
   const regions = new Set();
   return [...groups.values()].filter(card=>{
@@ -308,7 +351,7 @@ function groupCardResults(cards) {
     return true;
   });
 }
-function visibleCardResults(cards, art = 'standard') {
+function visibleCardResults(cards, art = 'standard', imageLanguages) {
   if(cards.some(c=>c.artVersion)){
     const representatives=new Map();
     for(const c of cards){
@@ -316,7 +359,7 @@ function visibleCardResults(cards, art = 'standard') {
       const previous=representatives.get(key);
       if(!previous||previous.imageLanguage!=='en'&&c.imageLanguage==='en')representatives.set(key,c);
     }
-    const pokemon=new Set(visibleCardResults(cards.filter(c=>!c.artVersion),art));
+    const pokemon=new Set(visibleCardResults(cards.filter(c=>!c.artVersion),art,imageLanguages));
     return [...representatives.values()].filter(c=>c.artVersion||pokemon.has(c));
   }
   if (art === 'standard') return groupCardResults(cards);
@@ -341,11 +384,14 @@ function visibleCardResults(cards, art = 'standard') {
     // Shared scans and verified translations have one tile; popup editions remain intact.
     const translation = translationKeys.get(card.id);
     const origin = printScope(card);
-    const key = translation || (card.game === 'pokemon' ? cardArtworkKey(card)+':'+origin : JSON.stringify([card.code,origin,card.image,card.printOrigin]));
+    // Different English prints can point to the very same Japanese scan.
+    const scan = imageLanguages?.length===1 ? card.imageVersions?.find(v=>v.language===imageLanguages[0])?.image : card.image;
+    const pokemonKey = imageLanguages ? scan || card.image : cardArtworkKey(card);
+    const key = translation || (card.game === 'pokemon' ? pokemonKey+':'+origin : JSON.stringify([card.code,origin,card.image,card.printOrigin]));
     const previous = illustrations.get(key);
     const preferEnglish = previous?.imageLanguage !== 'en' && card.imageLanguage === 'en';
     const moreLanguages = previous?.imageLanguage===card.imageLanguage && (card.imageVersions?.length||1)>(previous?.imageVersions?.length||1);
-    if (!previous || translation && (preferEnglish || moreLanguages)) illustrations.set(key,card);
+    if (!previous || (translation || card.game==='pokemon') && (preferEnglish || moreLanguages)) illustrations.set(key,card);
   }
   return [...illustrations.values()];
 }
@@ -404,11 +450,12 @@ function formatSetName(name, game) {
   }).join('');
 }
 function prereleaseSetCode(set) {
+  if(set.game==='onepiece' && /^PR_OP\d+$/.test(set.id))return set.id.slice(3);
   return set.game === 'onepiece' ? /^(OP\d{2}|ST\d{2}|EB\d{2}|PRB\d{2})_(?:PRE|RELEASE)$/.exec(set.id)?.[1] : undefined;
 }
 function setPreviewTitle(set) {
   const prerelease = prereleaseSetCode(set);
-  if (prerelease) return `[${prerelease}] ${set.name.replace(/\s*\([^)]*\)\s*$/, '')} (Prerelease)`;
+  if (prerelease) return `(Pre-release) ${prerelease} ${set.name.replace(/^PR:\s*/i,'').replace(/\s*\([^)]*\)\s*$/, '')}`;
   if (set.game !== 'onepiece' || /^PCC_BS\d+$/.test(set.id)) return set.name;
   let name = set.name.replace(/^(?:Extra|Premium)\s+Booster\b\s*[:–-]?\s*/i, '');
   if (/^ST\d{2}(?:_PRE)?$/.test(set.id)) name = name.replace(/^(?:(?:red|green|blue|purple|black|yellow)(?:\/(?:red|green|blue|purple|black|yellow))*)\s+/i, '');
@@ -577,9 +624,10 @@ function createCatalogLoader(metadata, loadFile, transform = card => card) {
 }
 function filterCardProjection(card) {
   const result = {};
+  if(card.game==='pokemon')result.battleKey=battleGroup(card);
   for (const key of ['id','game','name','code','codes','number','numbers','printedNumber','illustrator','category','rarity','rarities','types','colors','isAlternative','artworkGroup','image','imageLanguage','releaseDate','productId','setId','setIds','printOrigin','artVersion','seriesName','sourceLabel']) if (Object.hasOwn(card,key)) result[key]=card[key];
   if (card.imageVersions) result.imageVersions=card.imageVersions.map(({image,language})=>({image,language}));
-  if (card.productVersions) result.productVersions=card.productVersions.map(({productId,setId,translationGroup,printGroup})=>({productId,setId,translationGroup,printGroup}));
+  if (card.productVersions) result.productVersions=card.productVersions.map(({productId,setId,translationGroup,printGroup,languages})=>({productId,setId,translationGroup,printGroup,languages}));
   return result;
 }
 function createCardFilterWorker(url, {Worker: WorkerClass = globalThis.Worker} = {}) {

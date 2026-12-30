@@ -22,12 +22,6 @@ function pokemonPrintTypes(card) {
 }
 
 // A new array is produced whenever another catalog chunk becomes available.
-const effectGroups=new Map();
-for(const group of globalThis.PK_EFFECT_GROUPS||[])for(const key of group)effectGroups.set(key,group);
-function popupKey(card){
- const key=cardArtworkKey(card);
- return effectGroups.get(key)?.[0]||key;
-}
 const variantsByCatalog = new WeakMap();
 function cardVariants(cards, card) {
   let groups = variantsByCatalog.get(cards);
@@ -300,6 +294,7 @@ function createCardDialog({
   function openCard(id, mode = 'card', productSetId, preferredLanguage) {
     const {catalog, cardsById, catalogLoader, results} = getCatalog();
     const listId=id;
+    if(['card','step'].includes(mode) && state.view==='catalog' && state.imageLanguages?.length===1)preferredLanguage ||= state.imageLanguages[0];
     const listed=cardsById.get(id);
     const saved = ['card','step'].includes(mode) ? savedPrint(id) : null;
     if(listed?.basePrintId){
@@ -309,7 +304,8 @@ function createCardDialog({
     productSetId ||= saved?.product;
     let card = cardsById.get(id);
     if (!card) return false;
-    const selection={group:cardArtworkKey(card),groups:effectGroups.get(cardArtworkKey(card))};
+    const key=popupKey(card);
+    const selection={group:cardArtworkKey(card),groups:effectGroups.get(key)?.map(k=>k.split('#')[0])};
     if(catalogLoader && !catalogLoader.ready(card.game,selection)){
       const request=openCard.request=(openCard.request||0)+1;
       return requestCards([card.game],selection).then(()=>{

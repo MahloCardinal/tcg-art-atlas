@@ -219,6 +219,9 @@ const $ = (selector, root = document) => root.querySelector(selector);
 const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
 const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const shapes = {
+  order:'<path d="M4 5h11M4 10h8M4 15h5M18 5v14m-4-4 4 4 4-4"/>',
+  unfold:'<path d="M6 9l6-6 6 6M6 15l6 6 6-6"/>',
+  collapse:'<path d="M6 3l6 6 6-6M6 21l6-6 6 6"/>',
   cards: '<rect x="3" y="5" width="14" height="16" rx="2"/><path d="M7 2h12a2 2 0 0 1 2 2v13M6 15h8M6 18h5"/><circle cx="10" cy="10" r="2.5"/>',
   layers: '<rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/>',
   heart: '<path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0l-1 1-1-1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8Z"/>',
@@ -324,7 +327,7 @@ function returnToTop() {
   window.scrollTo({top:0,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'});
 }
 bindBackToTop(backTop, {activate:returnToTop, position:positionBackTop, stopMomentum:()=>window.scrollTo({top:window.scrollY,behavior:'instant'})});
-window.addEventListener('resize', () => syncBackToTop());
+
 const languageName = code => ({ en: 'Inglese', ja: 'Giapponese', it: 'Italiano', de: 'Tedesco', fr: 'Francese', es: 'Spagnolo', pt: 'Portoghese', ko: 'Coreano', pl: 'Polacco', nl: 'Olandese', 'zh-hant': 'Cinese tradizionale' }[code] || code.toUpperCase());
 const gameName = value => value === 'pokemon' ? 'Pokémon' : 'One Piece';
 const dateLabel = date => printedDateLabel(date);
@@ -384,7 +387,33 @@ function persist() {
   try { if (libraryStore) libraryStore.save(collection); else localStorage.setItem(STORAGE_KEY, JSON.stringify(collection)); storageAvailable = true; }
   catch { storageAvailable = false; toast('Salvataggio non disponibile. Esporta un backup prima di chiudere.'); }
 }
+const groupedSets=new Map();
+function catalogSetOptions(sets,cards){
+  groupedSets.clear();
+  if(state.game==='pokemon')return sets.map(set=>['pokemon:'+set.id,setFilterLabel(set,setLabels)]);
+  const present=catalogLoader.ready('onepiece')?new Set(cards.flatMap(c=>cardFilterData(c).sets)):null;
+  const options=[];
+  for(const {name,sets:items} of groupExpansionSets(sets)){
+    const available=items.filter(s=>!present||present.has('onepiece:'+s.id));
+    if(!available.length)continue;
+    if(['Espansioni classiche','Extra Booster','Premium Booster','Mazzi Starter','Pre-Release'].includes(name)){
+      for(const set of available)options.push(['onepiece:'+set.id,setFilterLabel(set,setLabels)]);
+    }else{
+      const key='group:'+name;
+      groupedSets.set(key,available.map(s=>'onepiece:'+s.id));
+      options.push([key,name]);
+    }
+  }
+  return options;
+}
+function includeAlternativeOnlySet(){
+  if(state.game!=='onepiece'||state.art!=='standard'||!state.sets.length||!catalogLoader.ready(state.game,{sets:state.sets}))return;
+  const keys=new Set(state.sets);
+  if(!catalog.cards.some(card=>card.game==='onepiece' && card.artVersion===1 &&
+      cardFilterData(card).sets.some(key=>keys.has(key))))state.art='all';
+}
 function populateFilters() {
+  includeAlternativeOnlySet();
   const sets = groupExpansionSets(catalog.sets.filter(set => !set.directoryParent && set.game === state.game)).flatMap(group => group.sets);
   const cards = catalog.cards.filter(card => card.game === state.game);
   const rarities = orderedRarities(cards.flatMap(cardRarities), state.game);
@@ -399,7 +428,7 @@ function populateFilters() {
     ['powers-filter','powers',Array.from({length:13},(_,i)=>[String((i+1)*1000),(i+1)+'k'])],
     ['costs-filter','costs',Array.from({length:11},(_,n)=>[String(n),String(n)])],
     ['blocks-filter','blocks',['1','2','3','4','5','X'].map(n=>[n,n])],
-    ['set-filter', 'sets', sets.map(set => [`${set.game}:${set.id}`, setFilterLabel(set, setLabels)])],
+    ['set-filter', 'sets', catalogSetOptions(sets,cards)],
     ['category-filter', 'categories', Object.entries(categoryNames).filter(([value]) => cards.some(card => card.category === value))],
     ['rarity-filter', 'rarities', rarities.map(value => [value, state.game === 'onepiece' && onepieceRarityNames[value] ? `${onepieceRarityNames[value]} (${value})` : value])],
     ['type-filter', 'traits', traits.map(value => [value, traitNames[value] || 'Non indicato'])],
@@ -429,13 +458,23 @@ function populateFilters() {
       return '<button type="button" data-facet="'+key+'" value="'+esc(v)+'" aria-pressed="false" title="'+esc(label)+'" aria-label="'+esc(label)+'"'+(key==='traits'?' style="--trait-color:'+traitColors[v]+'"':'')+(key==='rarities'?' data-no-i18n':'')+'>'+esc(short)+'</button>';
     }).join('');
   }
+  for(const facet of $$('#filters :is(.base-filters,#game-filters) .facet')){
+    const key=$('[data-facet]',facet)?.dataset.facet;
+    if(!key)continue;
+    const label=$('.facet-title',facet);
+    if(!$('.facet-sort',facet))label.after(markupNode('<button type="button" class="facet-sort" data-order="'+key+'">'+icon('order')+'</button>'));
+  }
   $('#type-filter-label').textContent = state.game === 'pokemon' ? 'Tipo' : 'Colore';
   $('#category-filter').hidden = state.game !== 'onepiece';
   $('#type-filter .facet-buttons').setAttribute('aria-label', state.game === 'pokemon' ? 'Tipi Pokémon' : 'Colori One Piece');
-  syncFilters();
-  $('#art-filter').closest('label').hidden = state.game === 'pokemon';
-  $('#art-filter').value = state.art;
   $('#search').value = state.query;
+  if(state.game==='onepiece' && state.sets.length===1 && !$$('#set-filter input').some(i=>i.value===state.sets[0])){
+    const key=state.sets[0];
+    const label=catalog.products.find(p=>p.game==='onepiece' && 'onepiece:'+p.id===key)?.name || setLabels.get(key) || key.split(':')[1];
+    $('#search').value=label;
+    $('#search').dataset.subgroup=key;
+  }else delete $('#search').dataset.subgroup;
+  syncFilters();
 }
 function listOrderKey(){
   return JSON.stringify(['atlas-order',libraryStore?.scope?.uid||'guest',activeList().id,collectionRoute()]);
@@ -464,19 +503,33 @@ function currentSortKey() {
   return collectionRoute() ? 'ownedSort' : state.view === 'favorites' ? 'favoriteSort' : 'sort';
 }
 function syncFilters() {
-  for(const button of document.querySelectorAll('[data-facet]'))button.setAttribute('aria-pressed',String(state[button.dataset.facet]?.includes(button.getAttribute("value"))));
+  state.facetOrder=(state.facetOrder||[]).filter(rule=>state[rule.key].length>=2);
+  for(const button of $$('[data-facet]')){
+    const k=button.dataset.facet,value=button.getAttribute('value');
+    const active=k==='imageLanguages'?(state.imageLanguages.length===2?value==='all':state.imageLanguages.includes(value)):k==='art'?state.art===value:state[k]?.includes(value);
+    button.setAttribute('aria-pressed',String(active));
+  }
+  for(const button of $$('.facet-sort')){
+    const key=button.dataset.order;
+    const rule=state.facetOrder.find(r=>r.key===key);
+    button.disabled=state[key].length<2;
+    button.dataset.direction=rule?rule.descending?'desc':'asc':'off';
+    button.setAttribute('aria-pressed',String(!!rule));
+    button.setAttribute('aria-label',button.previousElementSibling.textContent+' · '+(rule?(rule.descending?'↓':'↑'):'↕'));
+    if(rule)rule.values=$$('[data-facet="'+key+'"]').map(b=>b.value).filter(v=>state[key].includes(v));
+  }
   {
     const key='sets',root=document.getElementById('set-filter');
-    const selected = key==='sets' ? state.sets.map(catalogParentKey) : state[key];
+    const keys=new Set(state.sets);
+    for(const [key,sets] of groupedSets)if(sets.every(k=>keys.has(k))){
+      sets.forEach(k=>keys.delete(k));
+      keys.add(key);
+    }
+    const selected=[...keys];
     $$('input', root).forEach(input => { input.checked = input.value === 'all' ? !selected.length : selected.includes(input.value); });
-    const count = state[key].length;
-    const masculine = !['sets','rarities'].includes(key);
-    const suffix = masculine ? count === 1 ? 'o' : 'i' : count === 1 ? 'a' : 'e';
-    const nouns = {costs:['costo','costi'],attributes:['attributo','attributi'],blocks:['blocco','blocchi'],counters:['counter','counter'],sets:['espansione','espansioni'],categories:['tipo','tipi'],rarities:['rarità','rarità'],traits:state.game==='pokemon'?['tipo','tipi']:['colore','colori']};
+    const count = selected.length===1 && $('#search')?.dataset.subgroup ? 0 : selected.length;
     const selectedLabel = count === 1 ? $$('input',root).find(input => input.value === selected[0])?.closest('label')?.querySelector('span')?.textContent : null;
-    const display=selectedLabel && key==='costs'?'Costo '+selectedLabel:selectedLabel && selected[0]!=='none' && key==='blocks'?'Blocco '+selectedLabel:
-      selectedLabel && selected[0]!=='none' && key==='counters'?'Counter '+selectedLabel:selectedLabel;
-    $('.filter-value', root).textContent = display || (count ? `${count} ${nouns[key][count===1?0:1]} selezionat${suffix}` : filterDefaultLabel(key,state.game));
+    $('.filter-value',root).textContent=selectedLabel || (count ? count+' espansioni selezionate' : filterDefaultLabel(key,state.game));
     root.classList.toggle('has-selection', count > 0);
   }
 }
@@ -496,7 +549,7 @@ function positionCatalogSearch(){
 desktopFilters.addEventListener('change',positionCatalogSearch);
 positionCatalogSearch();
 $('#account-language-row').after($('#game-picker'));
-$('#delete-account').before($('.logout-control'));
+
 $('#account-mobile-controls').prepend($('.account-menu'));
 $('#account-language-row').append($('#site-language'));
 $('#site-language').open=true;
@@ -614,11 +667,11 @@ function positionChoicePanel(choice) {
     if (opening) choice.options.showPopover();
   }
 }
-for (const id of ['sort','art-filter','expansion-category','card-size','favorite-list','default-favorite-list','purchase-list']) {
+for (const id of ['sort','expansion-category','card-size','favorite-list','default-favorite-list','purchase-list']) {
   const select = document.getElementById(id);
   const label = select.getAttribute('aria-label') || select.labels[0]?.querySelector('span')?.textContent || 'Opzioni';
   const root = document.createElement('div');
-  const always = ['sort','art-filter','card-size','favorite-list','default-favorite-list','purchase-list'].includes(id);
+  const always = ['sort','card-size','favorite-list','default-favorite-list','purchase-list'].includes(id);
   root.className = 'choice-select' + (always ? ' choice-always' : ''); root.dataset.select = id;
   root.innerHTML = `<button type="button" class="choice-trigger" aria-haspopup="listbox" aria-expanded="false" aria-controls="choice-${id}-options"></button><div id="choice-${id}-options" class="choice-options filter-options" role="listbox" aria-label="${esc(label)}" hidden></div>`;
   select.classList.add(always ? 'choice-native-always' : 'mobile-native-select'); select.after(root);
@@ -789,7 +842,7 @@ $('#site-menu').addEventListener('toggle', () => {
   if (open) setMobileFiltersOpen(false);
   else syncMobileFilters();
 });
-bindOutsideMenuDismiss($('#site-menu'), document, event => !$('#logout-confirm').hidden || !!event.target.closest('.mobile-dock'));
+bindOutsideMenuDismiss($('#site-menu'), document, event => desktopFilters.matches || !$('#logout-confirm').hidden || !!event.target.closest('.mobile-dock'));
 // Durante lo scorrimento inerziale il browser può consumare il click nativo.
 const dock=$('.mobile-dock');
 function syncKeyboard(){
@@ -898,12 +951,66 @@ window.addEventListener('scroll', event => {
 }, true);
 $('#toolbar-top').addEventListener('click',returnToTop);
 window.addEventListener('resize',syncBackToTop);
+const orderPairs=[
+  ['Data di uscita','oldest','recent'],['Numero','index','index-desc'],
+  ['Nome','name','name-desc'],['Prezzo','price','price-desc'],['Personalizzato','custom']
+];
+function syncDesktopDisplay(){
+  const sort=$('#sort'),size=$('#card-size'),root=$('.catalog-tools .desktop-display');
+  const pairs=orderPairs.filter(([,a])=>sort.querySelector('option[value="'+a+'"]'));
+  const current=pairs.find(pair=>pair.includes(sort.value));
+  if(!current)return;
+  const desc=current[2]===sort.value;
+  const choices=[...size.options].filter(o=>!o.hidden);
+  const signature=JSON.stringify([pairs,choices.map(o=>o.value),sort.value,size.value,document.documentElement.lang]);
+  if(root.dataset.signature!==signature){
+    root.dataset.signature=signature;
+    root.innerHTML='<div class="order-control"><label><span>Ordina per</span><select data-criterion>'+
+      pairs.map(([label,asc,reverse])=>'<option value="'+(desc&&reverse||asc)+'" '+(current[1]===asc?'selected':'')+'>'+label+'</option>').join('')+
+      '</select></label><button type="button" aria-label="'+(desc?'Decrescente':'Crescente')+'" data-flip="'+(desc?current[1]:current[2]||'')+'" data-direction="'+(desc?'desc':'asc')+'" '+(!current[2]?'disabled':'')+'>'+icon('order')+'</button></div>'+
+      '<div class="size-control"><span>Dimensione</span><div class="switch-group">'+choices.map(o=>'<button type="button" title="'+esc(o.textContent)+'" aria-label="'+esc(o.textContent)+'" data-grid="'+o.value+'" aria-pressed="'+(o.selected)+'"></button>').join('')+'</div></div>';
+  }
+  const bar=$('#scroll-tools');
+  if(bar.dataset.signature!==signature){
+    $('.desktop-display',bar)?.remove();
+    bar.append(root.cloneNode(true));
+    bar.dataset.signature=signature;
+  }
+}
+function changeDisplay(id,value){
+  const field=document.getElementById(id);
+  if(!value||field.value===value)return;
+  field.value=value;
+  field.dispatchEvent(new Event('change',{bubbles:true}));
+  syncDesktopDisplay();
+}
+document.addEventListener('change',e=>{
+  if(e.target.matches('[data-criterion]'))changeDisplay('sort',e.target.value);
+});
+document.addEventListener('click',e=>{
+  const button=e.target.closest('[data-grid],[data-flip]');
+  if(button)changeDisplay(button.dataset.grid?'card-size':'sort',button.dataset.grid||button.dataset.flip);
+});
+let clippedPage;
 function syncBackToTop() {
-  const toolbar=$('.catalog-toolbar');
-  const pin=innerWidth>700 && toolbar.offsetWidth>0 && $('#toolbar-anchor').getBoundingClientRect().top<21 && $('#album-frame').getBoundingClientRect().bottom>toolbar.offsetHeight;
-  toolbar.classList.toggle('pinned',pin);
-  if(innerWidth>700 && toolbar.offsetWidth>0){backTop.hidden=true;return}
-
+  const bar=$('#scroll-tools');
+  const directory=state.view==='expansions'||state.view==='illustrators';
+  const page=directory?$('#'+state.view+'-page'):$('#cards-page');
+  const visible=desktopFilters.matches && !page.hidden && $('#card-dialog').hidden &&
+    !['home','competitive'].includes(state.view) && (directory?scrollY>180:$('#toolbar-anchor').getBoundingClientRect().top<16);
+  if(clippedPage && (!visible||page!==clippedPage)){
+    clippedPage.style.clipPath='';
+    clippedPage=null;
+  }
+  bar.hidden=!visible;
+  if(visible){
+    bar.classList.toggle('no-display',directory||!!$('.book-mode'));
+    const rect=page.getBoundingClientRect();
+    bar.style.left=rect.left+'px';bar.style.width=rect.width+'px';
+    page.style.clipPath='inset('+Math.max(0,bar.getBoundingClientRect().bottom-rect.top)+'px -24px -24px)';
+    clippedPage=page;
+  }
+  if(desktopFilters.matches){backTop.hidden=true;return}
   const empty = state.view === 'expansions' ? $('#expansions-empty') : state.view === 'illustrators' ? $('#illustrators-empty') : null;
   backTop.hidden = ['competitive','home'].includes(state.view) || window.scrollY < 240 || (empty ? !empty.hidden : !results.length || $('.catalog-toolbar').getBoundingClientRect().bottom > 0);
   if (!backTop.hidden) positionBackTop();
@@ -927,9 +1034,9 @@ function renderIllustrators() {
 function expansionDatesMarkup(set) {
   return releaseDateRows(set).map(row => `<span class="regional-date">${set.id==='ANNIV_4'?'<span>Prevista</span> ':''}${row.region ? `<span class="region-code">${esc(row.region)}:</span>` : ''}${row.date ? `<time datetime="${esc(row.date)}" title="${esc(dateLabel(row.date)+(set.releaseDateDayDefault?' — giorno 1 convenzionale':''))}">${shortDateLabel(row.date, '2-digit')}</time>` : '<span>N.D.</span>'}</span>`).join('');
 }
-$('#compact-sets').addEventListener('click', event => {
-  const compact = $('#expansions-grid').classList.toggle('compact-sets');
-  event.currentTarget.setAttribute('aria-pressed',String(compact));
+for(const button of $$('[data-density]'))button.addEventListener('click',()=>{
+  $('#expansions-grid').classList.toggle('compact-sets',button.dataset.density==='compact');
+  for(const item of $$('[data-density]'))item.setAttribute('aria-pressed',String(item===button));
 });
 function renderExpansions() {
   const section = prepareSection();
@@ -1102,6 +1209,7 @@ function readRoute() {
   if (state.view === 'home') { delete document.documentElement.dataset.appLoading; render(); window.scrollTo({top:0}); return; }
   if (!catalog) { showRouteLoading(); requestCatalog(); return; }
   try { state.illustrator = state.view === 'illustrator' ? illustratorSectionName(decodeURIComponent(route.rawIllustrator)) : ''; } catch { state.illustrator = ''; }
+  if (state.view!=='illustrator') collapsedArtists.clear();
   let setId;
   try { setId = decodeURIComponent(route.rawSet); } catch { setId = ''; }
   const selectedSets = catalogSetSelections(state.game, setId, catalog.sets, catalog.setAliases);
@@ -1154,7 +1262,8 @@ function displayedPrint(card,saved) {
   const print=savedPrint || card;
   const product=print.productVersions?.find(v=>v.productId===saved?.product)?.productId || print.productVersions?.find(v=>v.setId===displaySet || v.productId===displaySet)?.productId || displaySet;
   const images=cardProductImages(print,product);
-  const image=images.find(image=>image.language===(saved?.language || card.imageLanguage)) || images[0];
+  const selected=state.view==='catalog' && state.imageLanguages?.length===1 ? state.imageLanguages[0] : null;
+  const image=images.find(image=>image.language===(saved?.language || selected || card.imageLanguage)) || images[0];
   return {product,language:image.language,image};
 }
 // Keep official print codes intact. For reprints, identify the actual product separately.
@@ -1185,6 +1294,7 @@ function syncHeaderGame(game = state.game) {
   if(badge)badge.textContent=gameName(game);
 }
 function render(loading = false) {
+  syncBackToTop();
   const home = state.view === 'home';
   document.documentElement.dataset.view = state.view;
   $('#home-page').hidden = !home;
@@ -1259,7 +1369,7 @@ function renderCardResults() {
   if(effectLanguage)filters.effectLanguage=effectLanguage;
   const commit = cards => {
   if (!cards || request !== renderCardResults.version || state.view !== view) return;
-  results = cards;
+  results = artist ? [...cards.filter(c=>c.game==='pokemon'),...cards.filter(c=>c.game==='onepiece')] : cards;
   $('#gallery').removeAttribute('aria-busy');
   $('#gallery').inert = false;
   delete document.documentElement.dataset.appLoading;
@@ -1283,7 +1393,8 @@ function renderCardResults() {
     $('#gallery').setAttribute('aria-busy','true');
     const savedPrints = ownedView() ? activeList().prints : null;
     const guides = [...new Set(cards.map(card=>card.game))].map(async game=>[game,await loadCardmarketPrices(game).catch(()=>null)]);
-    Promise.all(guides).then(entries=>{
+    const gameplay=filters.facetOrder?.length && hasPlayFilters(filters) ? prepareSearch(cards).catch(console.warn) : null;
+    Promise.all([Promise.all(guides),gameplay]).then(([entries])=>{
       if (request !== renderCardResults.version || state.view !== view) return;
       const byGame = new Map(entries);
       const sorted=sortByMarketPrice(cards,filters.sort,card=>{
@@ -1292,8 +1403,8 @@ function renderCardResults() {
         const metric = marketPriceMetric(price);
         return metric ? price[metric] : null;
       });
-      const grouped=favorites?sorted:visibleCardResults(sorted,filters.art);
-      commit(view==='catalog' && filters.game==='onepiece' ? withDonLast(grouped) : grouped);
+      const grouped=favorites?sorted:visibleCardResults(sorted,filters.art,filters.imageLanguages);
+      commit(orderByFacets(view==='catalog' && filters.game==='onepiece'?withDonLast(grouped):grouped,filters.facetOrder));
     });
   };
   if (favorites) {
@@ -1340,17 +1451,31 @@ function renderCardResults() {
     }
     return;
   }
-  const fallback = async () => { if(effectLanguage||hasPlayFilters(filters))await prepareSearch(catalog.cards.filter(c=>filters.game==='all'||c.game===filters.game)).catch(console.warn); if (request === renderCardResults.version && state.view === view) {const hits=filterCards(catalog.cards,filters);drawResults(priceSort(filters.sort)?hits:visibleCardResults(hits,filters.art))}; };
+  const fallback = async () => { if(effectLanguage||hasPlayFilters(filters))await prepareSearch(catalog.cards.filter(c=>filters.game==='all'||c.game===filters.game)).catch(console.warn); if (request === renderCardResults.version && state.view === view) {const hits=filterCards(catalog.cards,filters);drawResults(priceSort(filters.sort)?hits:orderByFacets(visibleCardResults(hits,filters.art,filters.imageLanguages),filters.facetOrder))}; };
   if (typeof filterEngine !== 'undefined' && filterEngine) {
     $('#gallery').setAttribute('aria-busy','true');$('#gallery').inert=true;
     filterEngine.search(filters).then(ids=>{if(request!==renderCardResults.version)return; if(ids?.length && !ids.some(id=>cardsById.has(id)) || !ids)return fallback();drawResults(ids.map(id=>cardsById.get(id)).filter(Boolean));}).catch(()=>{filterEngine?.close();filterEngine=null;fallback();});
   } else fallback();
 }
+const collapsedArtists=new Set();
+$('#gallery').addEventListener('click',event=>{
+  const btn=event.target.closest('[data-artist-game]');
+  if(!btn)return;
+  const key=btn.dataset.artistGame;
+  if(collapsedArtists.has(key))collapsedArtists.delete(key);else collapsedArtists.add(key);
+  appendCardBatch(false);
+  $('#gallery [data-artist-game="'+key+'"]')?.focus({preventScroll:true});
+});
 function appendCardBatch(extend = true) {
   if (extend) visibleCount = Math.min(results.length,visibleCount + 100);
   const list = state.view === 'favorites' && ownedView() ? activeList() : null;
   const book=typeof album!=='undefined' && state.view==='favorites' && album.side;
-  const batch=book ? [] : results.slice(0,visibleCount);
+  const grouped=state.view==='illustrator' && results.length && results[0].game!==results.at(-1).game;
+  const sections=grouped?['pokemon','onepiece'].map(game=>{
+    const closed=collapsedArtists.has(game);
+    return {game,closed,cards:closed?[]:results.filter(c=>c.game===game)};
+  }):null;
+  const batch=book ? [] : sections?sections.flatMap(s=>s.cards.slice(0,visibleCount)):results.slice(0,visibleCount);
   const items = batch.map(card=>{
     const {image,product}=displayedPrint(card,list?.prints?.[card.id]);
     return {key:`${card.id}:${product}:${image.image}:${list?'collection':''}`,card};
@@ -1360,7 +1485,16 @@ function appendCardBatch(extend = true) {
   else {
     const gallery=$('#gallery');
     if(gallery.firstElementChild?.classList.contains('album-sheet'))gallery.replaceChildren();
-    reconcileChildren(gallery,items,item=>markupNode(tile(item.card)));
+    if(grouped){
+      let last=0;
+      for(const {game,closed,cards} of sections){
+        items.splice(last,0,{key:'group-'+game+closed,game,closed});
+        last+=1+Math.min(cards.length,visibleCount);
+      }
+    }
+    reconcileChildren(gallery,items,item=>markupNode(item.game?
+      '<h3 class="expansion-group-title artist-group"><button class="expansion-group-toggle" data-artist-game="'+item.game+'" aria-expanded="'+!item.closed+'">'+icon('up')+'<span class="expansion-group-name">'+gameName(item.game)+'</span></button></h3>':
+      tile(item.card)));
   }
   syncFavoriteButtons($('#gallery'));
   if(list)for(const input of $('#gallery').querySelectorAll('[data-purchase-price]'))showPurchase(input,list.purchases[input.dataset.purchasePrice]??1);
@@ -1368,7 +1502,7 @@ function appendCardBatch(extend = true) {
   syncCardSize();
   stopGalleryImages = loadVisibleImages($('#gallery'));
   if(typeof album!=='undefined')album.decorate();
-  const more = !book && visibleCount < results.length;
+  const more = !book && (sections?sections.some(s=>s.cards.length>visibleCount):visibleCount<results.length);
   $('#gallery-more').hidden = !more;
   $('#gallery-more').disabled = false;
   galleryObserver?.disconnect();
@@ -1388,7 +1522,8 @@ $('#gallery-more').addEventListener('click',()=>appendCardBatch());
 function resetFilters() {
   if (!hasCatalogFilters(state)) return;
   Object.assign(state, defaultCatalogFilters(state.game));
-  syncFilters(); $('#art-filter').value = state.art; $('#sort').value = state.sort; $('#search').value = state.query; renderCardResults();
+  delete $('#search').dataset.subgroup;
+  syncFilters(); $('#sort').value = state.sort;syncDesktopDisplay(); $('#search').value = state.query; renderCardResults();
 }
 function collectionRoute(){return state.view==='favorites' && location.hash.split('/')[0]==='#collezione';}
 function ownedView(){return collectionRoute() && !!libraryStore?.scope?.uid;}
@@ -1744,6 +1879,7 @@ function syncCardSize() {
   select.querySelector('option[value=small]').hidden = owned;
   select.value = owned ? ownedSize : state.size;
   $('#gallery').dataset.size = select.value;
+  syncDesktopDisplay();
   syncChoiceSelects();
 }
 let listCardLocations;
@@ -1987,13 +2123,9 @@ function openPurchaseDialog(button) {
   }
   const dialog=$('#purchase-dialog'), select=$('#purchase-list');
   Object.assign(dialog.dataset,{card:id,product:button.dataset.product,language:button.dataset.language,owner:libraryStore.scope.uid});
-  select.innerHTML='<option value="">Scegli una collezione</option>'+personalLists().map(list=>`<option value="${esc(list.id)}">${esc(listDisplayName(list))}</option>`).join('');
-  // A default collection is a suggestion, not a confirmed choice.
-  if(target){
-    const preferred=[...select.options].find(option=>option.value===target);
-    if(preferred)select.options[0].after(preferred);
-  }
-  select.value='';
+  select.innerHTML=personalLists().map(list=>`<option value="${esc(list.id)}">${esc(listDisplayName(list))}</option>`).join('');
+  if(target && [...select.options].some(option=>option.value===target))select.value=target;
+  else select.selectedIndex=0;
   $('#purchase-list-field').hidden=false;
   syncChoiceSelects();
   $('#owned-amount').value='';
@@ -2018,7 +2150,8 @@ function selectCardSection(section){
   for(const tab of page.querySelectorAll('[data-section]'))tab.setAttribute('aria-pressed',String(tab.dataset.section===section));
 }
 const cardDialog = createCardDialog({
-  getCatalog: () => ({catalog, cardsById, catalogLoader, results}),
+  getCatalog: () => ({catalog, cardsById, catalogLoader, results:state.view==='illustrator' && collapsedArtists.size &&
+    results[0]?.game!==results.at(-1)?.game ? results.filter(card=>!collapsedArtists.has(card.game)):results}),
   savedPrint: id => ownedView() ? activeList().prints?.[id] : null,
   state, requestCards, reviewDrafts, $, esc, icon, languageName, dateLabel, shortDateLabel,
   favoriteMarkup, renderCardmarketPrice, toast,
@@ -2156,8 +2289,25 @@ document.addEventListener('click', event => {
   }
   if (!catalog) return;
   if (libraryLoading && button.matches('[data-favorite],[data-new-list],#rename-list,#clear-list,#delete-list,#confirm-clear-list,#confirm-delete-list')) return;
+  if(button.dataset.order){
+    const key=button.dataset.order,rule=state.facetOrder.find(r=>r.key===key);
+    if(state[key].length<2)return;
+    if(!rule)state.facetOrder.push({key,descending:false});
+    else if(!rule.descending)rule.descending=true;
+    else state.facetOrder=state.facetOrder.filter(r=>r!==rule);
+    syncFilters();renderCardResults();return;
+  }
   if(button.dataset.facet){
     const key=button.dataset.facet,value=button.value;
+    if(key==='art'){
+      if(state.art===value)return;
+      state.art=value;
+      syncFilters();renderCardResults();return;
+    }
+    if(key==='imageLanguages'){
+      state.imageLanguages=value==='all'?['en','ja']:[value];
+      syncFilters();renderCardResults();return;
+    }
     const values=button.dataset.family?.split('|')||[value];
     state[key]=state[key].includes(value)?state[key].filter(x=>!values.includes(x)):[...new Set([...state[key],...values])];
     syncFilters();renderCardResults();return;
@@ -2219,7 +2369,13 @@ function syncCollapseButton(){
   button.disabled=!controls.length;
   const collapse=controls.some(item=>item.getAttribute('aria-expanded')==='true');
   button.dataset.collapse=String(collapse);
-  button.textContent=collapse?'Comprimi tutto':'Espandi tutto';
+  const mark=button.firstElementChild;
+  const action=collapse?'collapse':'unfold';
+  if(mark.dataset.icon!==action) {
+    mark.dataset.icon=action;
+    mark.innerHTML=icon(action);
+  }
+  button.lastElementChild.textContent=collapse?'Comprimi tutto':'Espandi tutto';
 }
 $('#collapse-sets').addEventListener('click',event=>{
   const collapse=event.currentTarget.dataset.collapse==='true';
@@ -2246,6 +2402,12 @@ $('#expansion-category').addEventListener('change', event => {
   }
   renderExpansions();
 });
+$('#search').addEventListener('input',()=>{
+  if(!$('#search').dataset.subgroup)return;
+  delete $('#search').dataset.subgroup;
+  state.sets=[];syncFilters();
+  if(!$('#search').value)renderCardResults();
+});
 bindSearchInput($('#search'), state, 'query', renderCardResults, {delay:160,active:()=>state.view==='catalog'});
 bindSearchInput($('#owned-search'), ownedFilters, 'query', renderCardResults, {active:()=>state.view==='favorites'});
 $('.app-header').addEventListener('click',event=>{
@@ -2253,7 +2415,7 @@ $('.app-header').addEventListener('click',event=>{
   else if(event.target.closest('#home-link')){event.preventDefault();navigate('home');}
 });
 $('.skip-link').addEventListener('click', event => { event.preventDefault(); const target = state.view === 'home' ? $('#home-page') : $('#gallery'); target.focus({preventScroll:true}); target.scrollIntoView({block:'start'}); });
-for (const [id, filterKey] of [['art-filter', 'art'], ['sort', 'sort'], ['card-size', 'size']]) {
+for (const [id, filterKey] of [['sort', 'sort'], ['card-size', 'size']]) {
   document.getElementById(id).addEventListener('change', event => {
     if (id === 'card-size') {
       if (collectionRoute()) ownedSize = event.target.value === 'large' ? 'large' : 'medium';
@@ -2274,7 +2436,11 @@ document.addEventListener('change', event => {
   if (input.dataset.filter) {
     const key = input.dataset.filter;
     if (!['sets', 'categories', 'rarities', 'traits','attributes','counters','blocks','costs'].includes(key)) return;
-    state[key] = input.value === 'all' ? [] : input.checked ? [...new Set([...state[key], input.value])] : state[key].filter(value => (key==='sets' ? catalogParentKey(value) : value) !== input.value);
+    const targets=groupedSets.get(input.value)||[input.value];
+    const search=$('#search');
+    if(search.dataset.subgroup){state.sets=[];search.value='';delete search.dataset.subgroup;}
+    state.sets=input.value==='all'?[]:input.checked?[...new Set([...state.sets,...targets])]:state.sets.filter(v=>!targets.includes(v));
+    includeAlternativeOnlySet();
     syncFilters(); renderCardResults();
   }
 });

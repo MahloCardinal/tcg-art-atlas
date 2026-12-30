@@ -1,5 +1,5 @@
 """python utility/pokemon-effects.py temp/pkdata.zip (PokemonTCG/pokemon-tcg-data master archive)."""
-import collections, json, re, sys, unicodedata, zipfile
+import collections, json, re, subprocess, sys, unicodedata, zipfile
 from pathlib import Path
 from pokemon_sources import apply_sources
 root=Path(__file__).resolve().parents[1]/'public'
@@ -119,7 +119,6 @@ groups=collections.defaultdict(list)
 for key,sigs in signatures.items():
     if len(sigs)==1 and len(names[key])==1:groups[next(iter(sigs))].append(key)
 out=[sorted(g) for g in groups.values() if len(g)>1]
-(root/'pokemon-effects.js').write_text('globalThis.PK_EFFECT_GROUPS='+json.dumps(sorted(out),separators=(',',':'))+';\n',encoding='utf8')
 print('Matched records',hits,'cross-art groups',len(out),'artworks',sum(map(len,out)))
 
 # Additional verified printings. A direct upstream match takes precedence.
@@ -199,3 +198,4 @@ for part,data in parts.items():
     apply_sources(data)
     write('pokemon-game-'+str(part),'(globalThis.PK_RULES ||= {})['+str(part)+']',data)
 print('Pokemon rules',len(rules),'linked records',len(index))
+subprocess.run(['node', str(Path(__file__).with_name('pokemon-battle.mjs'))], check=True)

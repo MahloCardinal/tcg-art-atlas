@@ -7,6 +7,25 @@ import {referenceIndex,primaryIndex,imageDistance,printingDistance} from './card
 
 const catalog=await loadCatalog();
 
+test('DON!! Gold separati per set e Jolly Roger distinti dalle textured PRB01',async()=>{
+  const usd=JSON.parse(await readFile(new URL('./optcg/tcg-bindings.json',import.meta.url),'utf8'));
+  const products=new Set();
+  for(const [set,group] of [['PRB01',23496],['PRB02',24305]]){
+    const gold=catalog.cards.filter(c=>c.setId===set&&c.code==='DON!!'&&c.imageLanguage==='en'&&c.id.endsWith('-gold'));
+    assert.equal(gold.length,30);
+    for(const c of gold){
+      const [id,g,code,,finish]=usd[c.id];
+      assert.deepEqual([g,code,finish],[group,'DON!!','Foil']);
+      products.add(id);
+    }
+  }
+  assert.equal(products.size,60);
+  assert.equal(usd['op-optcg-op04-036-donquixote-family-r'][0],593430);
+  assert.equal(usd['op-complete-en-OP04-036_p3'][0],593891);
+  assert.equal(usd['op-optcg-op02-117-ice-age-r'][0],593302);
+  assert.equal(usd['op-TCG593885'][0],593885);
+});
+
 test('Perona Base Shop è solo giapponese e le tre promo PRB mantengono entrambe le quotazioni',async()=>{
   const perona=catalog.cards.find(c=>c.id==='op-complete-ja-OP06-021_p3');
   assert.deepEqual(perona.productVersions.flatMap(p=>p.languages),['ja']);
@@ -135,15 +154,23 @@ test('Blaze Slice ST28 corregge il codice CM e il DON prerelease mantiene la V.2
 test('Le verifiche negative documentate restano distinte dai casi incerti e dalle quotazioni mancanti',()=>{
   const report=missingReport(catalog,'families');
   const decks=report.entries.filter(e=>['ST37','ST38'].includes(e.productId));
-  assert.equal(decks.length,68);
-  assert.equal(report.byStatus.unlisted,59+decks.length);
+  assert.equal(decks.length,0);
+  assert.equal(report.byStatus.unlisted,59);
   assert.equal(report.byStatus.unverified,0);
   assert.equal(report.byStatus.no_product,110);
-  for(const rows of Map.groupBy(decks,e=>e.code).values()){
-    assert.equal(rows.length,2);
-    assert.ok(rows.every(e=>e.status==='unlisted'&&e.language==='en'));
-    assert.match(rows[0].reason,/ID \d+/);
-    assert.equal(rows[0].reason,rows[1].reason);
+  for(const set of ['ST37','ST38']){
+    const {bindings}=SET_MARKETS[set];
+    assert.equal(bindings.length,34);
+    assert.equal(new Set(bindings.map(row=>row[2])).size,34);
+    const bases=bindings.filter(row=>row[3]===1);
+    assert.equal(bases.length,17);
+    for(const [id,lang,product] of bases){
+      assert.equal(lang,'en');
+      const alt=bindings.find(row=>row[0]===id+'-alt');
+      assert.equal(alt[1],'en');
+      assert.equal(alt[3],2);
+      assert.notEqual(alt[2],product);
+    }
   }
   for(const entry of report.entries){
     if(entry.status==='unlisted'){assert.ok(entry.cardId.startsWith('op-optcg-'));assert.ok(entry.reason);continue;}

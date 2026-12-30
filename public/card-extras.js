@@ -247,11 +247,14 @@
     {
       const panel=container.querySelector('.usd-value');
       if(panel){
-        const value=el(price?'a':'span',price?.[1]>0?'$ '+price[1].toFixed(2):'—','price-reference');
-        if(price){
-          value.href='https://www.tcgplayer.com/product/'+price[0];value.target='_blank';value.rel='noopener noreferrer';
-          value.append(' ↗');
-        }
+        const value=el('a',price?.[1]>0?'$ '+price[1].toFixed(2):'—','price-reference');
+        const query=[c.name,op?c.code:c.printedNumber||c.number,language==='ja'?'Japanese':''].filter(Boolean).join(' ');
+        value.href=price?'https://www.tcgplayer.com/product/'+price[0]:
+          'https://www.tcgplayer.com/search/all/product?view=grid&q='+encodeURIComponent(query);
+        value.target='_blank';
+        value.rel='noopener noreferrer';
+        if(!price)value.replaceChildren(el('span','Cerca su TCGplayer'));
+        value.append(' ↗');
         const stamp=price&&data.date?data.date.split('-').reverse().join('/'):'—';
         const line=el('div','','market-line');
         line.append(value,el('small',price?.[2]&&!op?price[2]:'Market Price'));

@@ -252,13 +252,32 @@ test('I prezzi preferiscono minimo e Trend, poi la media più recente, senza mes
   assert.match(document.querySelector('a').title,/ADV Expansion Pack/);assert.match(document.querySelector('a').getAttribute('aria-label'),/ADV Expansion Pack/);
 });
 
+test('I filtri delle immagini rispettano la lingua della stampa e raggruppano le varianti Pokémon solo in Base',()=>{
+  const {context}=fixture();
+  const api=runInContext('({filterCards,visibleCardResults,defaultCatalogFilters,hasCatalogFilters})',context);
+  for(const game of ['pokemon','onepiece']){
+    const filters={game,...api.defaultCatalogFilters(game)};
+    const card={game,id:'base',name:'A',code:'001',setId:'A',image:'en',imageLanguage:'en',imageVersions:[{image:'en',language:'en'},{image:'ja',language:'ja'}],productVersions:[{productId:'A',languages:['en','ja']}]};
+    const cards=[card,{...card,id:'second',image:'other',imageVersions:[{image:'other',language:'en'}],isAlternative:true},
+      {...card,id:'limited',productVersions:[{productId:'B',languages:['en']}]}];
+    assert.equal(api.hasCatalogFilters(filters),false);
+    filters.imageLanguages=['ja'];
+    assert.equal(api.hasCatalogFilters(filters),true);
+    assert.deepEqual(Array.from(api.filterCards(cards,filters),c=>c.id),['base']);
+    filters.imageLanguages=['en'];
+    assert.equal(api.visibleCardResults(api.filterCards(cards,filters),filters.art,filters.imageLanguages).length,2);
+    filters.art='all';
+    assert.equal(api.visibleCardResults(api.filterCards(cards,filters),filters.art,filters.imageLanguages).length,3);
+  }
+});
+
 test('Il filtro OP18 non promuove le alternative di Loki ad artwork standard',async()=>{
   const {context}=fixture(),catalog=await loadCatalog();
   const filter=runInContext('filterCards',context),cards=catalog.cards.filter(card=>card.game==='onepiece');
   const standard=filter(cards,{game:'onepiece',art:'standard'}),standardIds=new Set(standard.map(card=>card.id));
   const selected=filter(cards,{game:'onepiece',art:'standard',sets:['onepiece:OP18']});
   assert.ok(standardIds.has('op-OP17-119'));assert.ok(selected.filter(card=>card.category!=='DON!!').every(card=>standardIds.has(card.id)));
-  for(const id of ['op-OP17-119_p2','op-TCG712889']){assert.ok(!selected.some(card=>card.id===id));assert.ok(filter(cards,{game:'onepiece',art:'alternative',sets:['onepiece:OP18']}).some(card=>card.id===id));}
+  for(const id of ['op-OP17-119_p2','op-TCG712889']){assert.ok(!selected.some(card=>card.id===id));assert.ok(filter(cards,{game:'onepiece',art:'all',sets:['onepiece:OP18']}).some(card=>card.id===id));}
 });
 
 test('Gli artwork DON!! restano separati anche nel catalogo standard e nei filtri espansione',async()=>{
@@ -487,10 +506,37 @@ test('Un caricamento concorrente non invalida l’indirizzo delle carte senza va
   stops.forEach(stop=>stop());
 });
 
+test('Ordina per priorità di attivazione, poi conserva le parità del criterio classico',()=>{
+  const {context}=fixture();
+  const order=runInContext('orderByFacets',context);
+  const cards=['a','b','c','d'].map((id,i)=>({id,game:'onepiece',name:id,category:i===2?'EVENT':'CHARACTER',rarity:i===1?'C':'R'}));
+  const primary={key:'rarities',values:['C','R'],descending:true};
+  const secondary={key:'categories',values:['EVENT','CHARACTER']};
+  assert.equal(order(cards,[primary,secondary]).map(c=>c.id).join(''),'cadb');
+  primary.descending=false;
+  assert.equal(order(cards,[primary,secondary]).map(c=>c.id).join(''),'bcad');
+  assert.equal(order(cards,[secondary,primary]).map(c=>c.id).join(''),'cbad');
+  assert.equal(cards.map(c=>c.id).join(''),'abcd');
+});
+test('La scheda Pokémon unisce effetti identici, distingue le ristampe modificate e mantiene gli artwork',()=>{
+  const {context}=fixture();
+  context.PK_EFFECT_GROUPS=[['pokemon:first','pokemon:second']];
+  context.PK_EFFECT_OVERRIDES={changed:'pokemon:first#1'};
+  const api=runInContext('({cardVariants,visibleCardResults,filterCardProjection})',context);
+  const cards=['first','second','first'].map((artworkGroup,i)=>({game:'pokemon',id:['one','two','changed'][i],setId:String(i),artworkGroup,image:artworkGroup,imageLanguage:'en'}));
+  assert.equal(api.cardVariants(cards,cards[0]).length,2);
+  assert.equal(api.visibleCardResults(cards,'standard').length,2);
+  assert.equal(api.visibleCardResults(cards.map(api.filterCardProjection),'standard').length,2);
+  assert.equal(api.visibleCardResults(cards,'all',['en']).length,3);
+  const codes=cards.map(card=>({...card,code:card.artworkGroup,artworkGroup:undefined}));
+  assert.equal(api.visibleCardResults(codes,'standard').length,2);
+  assert.equal(api.visibleCardResults(codes.map(api.filterCardProjection),'standard').length,2);
+});
 test('Il filtro espansione conserva il nome e i pulsanti indicano la selezione',()=>{
   const {document,context}=fixture();
   document.body.innerHTML='<details id="set-filter"><summary><span class="filter-value"></span></summary><label><input value="chosen"><span>Romance Dawn · OP01</span></label></details><button data-facet="traits" value="Black"></button>';
   Object.assign(context,{state:{game:'onepiece',sets:['chosen'],traits:['Black']},$: (s,root=document)=>root.querySelector(s),$$:(s,root=document)=>[...root.querySelectorAll(s)]});
+  context.groupedSets=new Map();
   new Script(source.slice(source.indexOf('function syncFilters()'),source.indexOf('const mobileFilterMedia'))).runInContext(context);
   runInContext('syncFilters()',context);
   assert.equal(document.querySelector('.filter-value').textContent,'Romance Dawn · OP01');

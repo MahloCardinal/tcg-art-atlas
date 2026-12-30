@@ -4,6 +4,16 @@ test('PRB conserva il prodotto inglese sulle ristampe verificate',async()=>{
  const bindings=JSON.parse(await readFile(new URL('./optcg/tcg-bindings.json',import.meta.url),'utf8'));
  for(const [id,product] of [
   ['op-optcg-op04-089-bartolomeo-p4',586602],
+  ['op-complete-en-OP04-089_p2',586603],
+  ['op-complete-ja-OP04-089_p1',586603],
+  ['op-complete-en-OP04-100_p3',594350],
+  ['op-optcg-op04-100-capone-gang-bege-p3',586483],
+  ['op-complete-en-OP05-015_p3',594346],
+  ['op-optcg-op05-015-belo-betty-p3',586192],
+  ['op-complete-en-OP05-034_p3',594343],
+  ['op-optcg-op05-034-baby-5-p3',586899],
+  ['op-complete-en-OP05-076_p2',641243],
+  ['op-complete-en-OP05-076_p3',641244],
   ['op-OP06-003_p3',593483],
   ['op-complete-ja-OP06-003_p2',593483],
   ['op-optcg-op06-047-charlotte-pudding-alt',654142]

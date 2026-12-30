@@ -49064,14 +49064,14 @@
    ],
    "attacks": [
     {
-     "name": "なかよしこよし",
+     "name": "Best Friends",
      "cost": [
       "Metal",
       "Colorless"
      ],
      "convertedEnergyCost": 2,
      "damage": "40",
-     "text": "自分のベンチに「ポキィ」がいるなら、このポケモンのHPを「40」回復する。"
+     "text": "If Pokey is on your Bench, heal 40 damage from this Pokémon."
     }
    ],
    "convertedRetreatCost": 2,
@@ -49090,12 +49090,22 @@
    "abilities": [
     {
      "type": "Poké-Power",
-     "name": "あまえんぼ",
-     "text": "自分の番に、このカードを場に出したとき、1回使える。自分の山札の「イシハラの奥の手」を1枚、相手に見せてから、手札に加える。そして山札を切る。"
+     "name": "Attention Seeker",
+     "text": "Once during your turn, when you put this card into play, you may search your deck for an Ishihara's Trump Card, show it to your opponent, and put it into your hand. Shuffle your deck afterward."
     }
    ]
   },
-  "reference": "https://www.wikidex.net/wiki/Jeekun_(Creatures_Inc._JTCG)"
+  "reference": "https://www.wikidex.net/wiki/Jeekun_(Creatures_Inc._JTCG)",
+  "englishAdaptation": {
+   "Best Friends": [
+    "なかよしこよし",
+    "自分のベンチに「ポキィ」がいるなら、このポケモンのHPを「40」回復する。"
+   ],
+   "Attention Seeker": [
+    "あまえんぼ",
+    "自分の番に、このカードを場に出したとき、1回使える。自分の山札の「イシハラの奥の手」を1枚、相手に見せてから、手札に加える。そして山札を切る。"
+   ]
+  }
  },
  "pk-jp_miscellaneous-promos-pokey": {
   "source": "cards/pokemon/MISCELLANEOUS_PROMOS_JP/POKEY_JAP.webp",
@@ -49109,14 +49119,14 @@
    ],
    "attacks": [
     {
-     "name": "ポキィのほうこう",
+     "name": "Pokey's Roar",
      "cost": [
       "Darkness",
       "Colorless"
      ],
      "convertedEnergyCost": 2,
      "damage": "60",
-     "text": "このポケモンを使うプレイヤーが「石原氏」でないなら、このワザは失敗。"
+     "text": "If the player using this Pokémon is not Mr. Ishihara, this attack does nothing."
     }
    ],
    "convertedRetreatCost": 1,
@@ -49135,12 +49145,22 @@
    "abilities": [
     {
      "type": "Poké-Body",
-     "name": "やんちゃ",
-     "text": "相手のロストゾーンにカードがあるなら、このポケモンが使うワザのダメージは「+60」される。"
+     "name": "Mischief",
+     "text": "If there are any cards in your opponent's Lost Zone, this Pokémon's attacks do 60 more damage."
     }
    ]
   },
-  "reference": "https://www.wikidex.net/wiki/Poky_(Creatures_Inc._JTCG)"
+  "reference": "https://www.wikidex.net/wiki/Poky_(Creatures_Inc._JTCG)",
+  "englishAdaptation": {
+   "Pokey's Roar": [
+    "ポキィのほうこう",
+    "このポケモンを使うプレイヤーが「石原氏」でないなら、このワザは失敗。"
+   ],
+   "Mischief": [
+    "やんちゃ",
+    "相手のロストゾーンにカードがあるなら、このポケモンが使うワザのダメージは「+60」される。"
+   ]
+  }
  },
  "pk-jp_super-legend-set-xerneas-ex-yveltal-ex-001": {
   "source": "cards/pokemon/SUPER_LEGEND_SET_XERNEAS_EX_YVELTAL_EX_JP/001_JAP.webp",

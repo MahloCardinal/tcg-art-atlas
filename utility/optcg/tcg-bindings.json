@@ -12269,6 +12269,69 @@
     "DON!!",
     "don-id"
   ],
+  "op-don-OP04": [
+    517476,
+    23024,
+    "DON!!",
+    "don-scan",
+    "Foil"
+  ],
+  "op-don-OP05": [
+    529792,
+    23213,
+    "DON!!",
+    "don-scan",
+    "Foil"
+  ],
+  "op-don-OP06": [
+    541671,
+    23272,
+    "DON!!",
+    "don-scan",
+    "Foil"
+  ],
+  "op-don-OP07": [
+    555894,
+    23387,
+    "DON!!",
+    "don-scan",
+    "Foil"
+  ],
+  "op-don-OP08": [
+    577568,
+    23462,
+    "DON!!",
+    "don-scan",
+    "Foil"
+  ],
+  "op-don-OP09": [
+    604246,
+    23589,
+    "DON!!",
+    "don-scan",
+    "Foil"
+  ],
+  "op-don-OP11": [
+    636742,
+    24241,
+    "DON!!",
+    "don-scan",
+    "Foil"
+  ],
+  "op-don-OP12": [
+    646574,
+    24302,
+    "DON!!",
+    "don-scan",
+    "Foil"
+  ],
+  "op-don-OP13": [
+    660744,
+    24303,
+    "DON!!",
+    "don-scan",
+    "Foil"
+  ],
   "op-OP18-preview-OP18-001": [
     718692,
     24833,
@@ -23105,6 +23168,12 @@
     "OP04-056",
     "scan"
   ],
+  "op-complete-en-OP04-089_p2": [
+    586603,
+    23496,
+    "OP04-089",
+    "optcg-finish"
+  ],
   "op-complete-en-OP04-095_p2": [
     593432,
     23496,
@@ -23116,6 +23185,12 @@
     23496,
     "OP04-095",
     "scan"
+  ],
+  "op-complete-en-OP04-100_p3": [
+    594350,
+    23496,
+    "OP04-100",
+    "optcg-finish"
   ],
   "op-complete-en-OP04-100_p4": [
     593433,
@@ -23129,11 +23204,23 @@
     "OP05-010",
     "scan"
   ],
+  "op-complete-en-OP05-015_p3": [
+    594346,
+    23496,
+    "OP05-015",
+    "optcg-finish"
+  ],
   "op-complete-en-OP05-015_p4": [
     593436,
     23496,
     "OP05-015",
     "scan"
+  ],
+  "op-complete-en-OP05-034_p3": [
+    594343,
+    23496,
+    "OP05-034",
+    "optcg-finish"
   ],
   "op-complete-en-OP05-034_p4": [
     586898,
@@ -23165,6 +23252,12 @@
     "OP05-074",
     "scan"
   ],
+  "op-complete-en-OP05-081_p2": [
+    586592,
+    23496,
+    "OP05-081",
+    "optcg-finish"
+  ],
   "op-complete-en-OP05-081_p3": [
     593469,
     23496,
@@ -23176,6 +23269,12 @@
     23496,
     "OP05-082",
     "scan"
+  ],
+  "op-complete-en-OP05-105_p2": [
+    594332,
+    23496,
+    "OP05-105",
+    "optcg-finish"
   ],
   "op-complete-en-OP05-105_p3": [
     593476,
@@ -23231,6 +23330,12 @@
     "OP06-003",
     "scan"
   ],
+  "op-complete-en-OP06-003_r1": [
+    593483,
+    23496,
+    "OP06-003",
+    "optcg-finish"
+  ],
   "op-complete-en-OP06-023_p2": [
     586889,
     23496,
@@ -23242,6 +23347,12 @@
     23496,
     "OP06-035",
     "unique-finish"
+  ],
+  "op-complete-en-OP06-035_r1": [
+    593488,
+    23496,
+    "OP06-035",
+    "optcg-finish"
   ],
   "op-complete-en-OP06-036_p2": [
     586559,
@@ -23303,6 +23414,12 @@
     "OP06-064",
     "scan"
   ],
+  "op-complete-en-OP06-064_r1": [
+    593506,
+    23496,
+    "OP06-064",
+    "optcg-finish"
+  ],
   "op-complete-en-OP06-065_p2": [
     587233,
     23496,
@@ -23320,6 +23437,12 @@
     23496,
     "OP06-066",
     "scan"
+  ],
+  "op-complete-en-OP06-066_r1": [
+    593553,
+    23496,
+    "OP06-066",
+    "optcg-finish"
   ],
   "op-complete-en-OP06-067_p2": [
     587235,
@@ -23339,6 +23462,12 @@
     "OP06-068",
     "scan"
   ],
+  "op-complete-en-OP06-068_r1": [
+    593558,
+    23496,
+    "OP06-068",
+    "optcg-finish"
+  ],
   "op-complete-en-OP06-079_p2": [
     587575,
     23496,
@@ -23357,17 +23486,35 @@
     "OP06-091",
     "scan"
   ],
+  "op-complete-en-OP06-091_r1": [
+    593562,
+    23496,
+    "OP06-091",
+    "optcg-finish"
+  ],
   "op-complete-en-OP06-100_p2": [
     593564,
     23496,
     "OP06-100",
     "scan"
   ],
+  "op-complete-en-OP06-100_r1": [
+    593564,
+    23496,
+    "OP06-100",
+    "optcg-finish"
+  ],
   "op-complete-en-OP06-110_p3": [
     593567,
     23496,
     "OP06-110",
     "scan"
+  ],
+  "op-complete-en-OP06-110_r1": [
+    593567,
+    23496,
+    "OP06-110",
+    "optcg-finish"
   ],
   "op-complete-en-OP06-114_p2": [
     593569,
@@ -23380,6 +23527,12 @@
     23496,
     "OP06-114",
     "scan"
+  ],
+  "op-complete-en-OP06-114_r1": [
+    593570,
+    23496,
+    "OP06-114",
+    "optcg-finish"
   ],
   "op-complete-en-OP06-118_r1": [
     587964,
@@ -23465,6 +23618,12 @@
     "ST01-006",
     "scan"
   ],
+  "op-complete-en-ST01-006_r1": [
+    593575,
+    23496,
+    "ST01-006",
+    "optcg-finish"
+  ],
   "op-complete-en-ST01-014_p2": [
     593576,
     23496,
@@ -23494,6 +23653,12 @@
     23496,
     "ST02-004",
     "scan"
+  ],
+  "op-complete-en-ST02-004_r1": [
+    593579,
+    23496,
+    "ST02-004",
+    "optcg-finish"
   ],
   "op-complete-en-ST03-005_p4": [
     593580,
@@ -23537,6 +23702,12 @@
     "ST03-013",
     "scan"
   ],
+  "op-complete-en-ST03-013_r1": [
+    593586,
+    23496,
+    "ST03-013",
+    "optcg-finish"
+  ],
   "op-complete-en-ST04-005_p3": [
     593587,
     23496,
@@ -23548,6 +23719,12 @@
     23496,
     "ST04-005",
     "scan"
+  ],
+  "op-complete-en-ST04-005_r1": [
+    593588,
+    23496,
+    "ST04-005",
+    "optcg-finish"
   ],
   "op-complete-en-ST04-016_p2": [
     593589,
@@ -25319,6 +25496,12 @@
     "ST01-011",
     "scan"
   ],
+  "op-complete-en-ST01-011_p5": [
+    564251,
+    17675,
+    "ST01-011",
+    "promo-source"
+  ],
   "op-complete-en-ST01-013_p1": [
     504480,
     17675,
@@ -25510,6 +25693,12 @@
     17675,
     "OP05-076",
     "scan"
+  ],
+  "op-complete-en-OP05-076_p3": [
+    641244,
+    17675,
+    "OP05-076",
+    "promo-source"
   ],
   "op-complete-en-OP06-063_p3": [
     668422,
@@ -26430,6 +26619,12 @@
     "OP04-056",
     "shared-en-print"
   ],
+  "op-complete-ja-OP04-089_p1": [
+    586603,
+    23496,
+    "OP04-089",
+    "shared-en-print"
+  ],
   "op-complete-ja-OP04-089_p2": [
     593431,
     23496,
@@ -26466,6 +26661,12 @@
     "OP05-010",
     "shared-en-print"
   ],
+  "op-complete-ja-OP05-015_p2": [
+    594346,
+    23496,
+    "OP05-015",
+    "shared-en-print"
+  ],
   "op-complete-ja-OP05-015_p3": [
     593436,
     23496,
@@ -26476,6 +26677,12 @@
     586193,
     23496,
     "OP05-015",
+    "shared-en-print"
+  ],
+  "op-complete-ja-OP05-034_p2": [
+    594343,
+    23496,
+    "OP05-034",
     "shared-en-print"
   ],
   "op-complete-ja-OP05-034_p3": [
@@ -26542,6 +26749,12 @@
     593472,
     23496,
     "OP05-082",
+    "shared-en-print"
+  ],
+  "op-complete-ja-OP05-105_p1": [
+    594332,
+    23496,
+    "OP05-105",
     "shared-en-print"
   ],
   "op-complete-ja-OP05-105_p2": [
@@ -27738,6 +27951,12 @@
     "P-071",
     "scan"
   ],
+  "op-complete-en-P-073": [
+    656209,
+    24305,
+    "P-073",
+    "optcg-finish"
+  ],
   "op-TCG626674": [
     626674,
     17675,
@@ -27756,6 +27975,18 @@
     "P-073",
     "prb-finish"
   ],
+  "op-optcg-p-073-sabo": [
+    656938,
+    24305,
+    "P-073",
+    "optcg-finish"
+  ],
+  "op-complete-en-P-074": [
+    656212,
+    24305,
+    "P-074",
+    "optcg-finish"
+  ],
   "op-TCG626675": [
     626675,
     17675,
@@ -27767,6 +27998,18 @@
     17675,
     "P-074",
     "existing"
+  ],
+  "op-optcg-p-074-portgas-d-ace": [
+    656939,
+    24305,
+    "P-074",
+    "optcg-finish"
+  ],
+  "op-complete-en-P-075": [
+    656216,
+    24305,
+    "P-075",
+    "optcg-finish"
   ],
   "op-TCG627095": [
     627095,
@@ -27785,6 +28028,12 @@
     24305,
     "P-075",
     "prb-finish"
+  ],
+  "op-optcg-p-075-monkey-d-luffy": [
+    656940,
+    24305,
+    "P-075",
+    "optcg-finish"
   ],
   "op-complete-en-P-076": [
     548444,
@@ -35088,6 +35337,12 @@
     "P-100",
     "scan"
   ],
+  "op-complete-en-P-101": [
+    668173,
+    17675,
+    "P-101",
+    "promo-source"
+  ],
   "op-TCG627696": [
     627696,
     17675,
@@ -36209,6 +36464,12 @@
     17675,
     "OP07-021",
     "exact"
+  ],
+  "op-complete-en-P-105": [
+    668179,
+    17675,
+    "P-105",
+    "promo-source"
   ],
   "op-TCG681245": [
     681245,
@@ -42876,6 +43137,426 @@
     "OP02-096",
     "shared-en-print"
   ],
+  "op-don-prb01-uta-gold": [
+    586181,
+    23496,
+    "DON!!",
+    "don-gold",
+    "Foil"
+  ],
+  "op-don-prb01-sakazuki-gold": [
+    586188,
+    23496,
+    "DON!!",
+    "don-gold",
+    "Foil"
+  ],
+  "op-don-prb01-ivankov-gold": [
+    586191,
+    23496,
+    "DON!!",
+    "don-gold",
+    "Foil"
+  ],
+  "op-don-prb01-oden-gold": [
+    586202,
+    23496,
+    "DON!!",
+    "don-gold",
+    "Foil"
+  ],
+  "op-don-prb01-katakuri-gold": [
+    586481,
+    23496,
+    "DON!!",
+    "don-gold",
+    "Foil"
+  ],
+  "op-don-prb01-magellan-gold": [
+    586482,
+    23496,
+    "DON!!",
+    "don-gold",
+    "Foil"
+  ],
+  "op-don-prb01-rebecca-gold": [
+    586550,
+    23496,
+    "DON!!",
+    "don-gold",
+    "Foil"
+  ],
+  "op-don-prb01-kaido-gold": [
+    586552,
+    23496,
+    "DON!!",
+    "don-gold",
+    "Foil"
+  ],
+  "op-don-prb01-crocodile-gold": [
+    586553,
+    23496,
+    "DON!!",
+    "don-gold",
+    "Foil"
+  ],
+  "op-don-prb01-vivi-gold": [
+    586554,
+    23496,
+    "DON!!",
+    "don-gold",
+    "Foil"
+  ],
+  "op-don-prb01-king-gold": [
+    586556,
+    23496,
+    "DON!!",
+    "don-gold",
+    "Foil"
+  ],
+  "op-don-prb01-eustass_captain_kid-gold": [
+    586557,
+    23496,
+    "DON!!",
+    "don-gold",
+    "Foil"
+  ],
+  "op-don-prb01-rob_lucci-gold": [
+    586558,
+    23496,
+    "DON!!",
+    "don-gold",
+    "Foil"
+  ],
+  "op-don-prb01-trafalgar_law-gold": [
+    586723,
+    23496,
+    "DON!!",
+    "don-gold",
+    "Foil"
+  ],
+  "op-don-prb01-yamato-gold": [
+    586810,
+    23496,
+    "DON!!",
+    "don-gold",
+    "Foil"
+  ],
+  "op-don-prb01-sabo-gold": [
+    586884,
+    23496,
+    "DON!!",
+    "don-gold",
+    "Foil"
+  ],
+  "op-don-prb01-gecko_moria-gold": [
+    586885,
+    23496,
+    "DON!!",
+    "don-gold",
+    "Foil"
+  ],
+  "op-don-prb01-perona-gold": [
+    586886,
+    23496,
+    "DON!!",
+    "don-gold",
+    "Foil"
+  ],
+  "op-don-prb01-iceberg-gold": [
+    586887,
+    23496,
+    "DON!!",
+    "don-gold",
+    "Foil"
+  ],
+  "op-don-prb01-hody_jones-gold": [
+    586888,
+    23496,
+    "DON!!",
+    "don-gold",
+    "Foil"
+  ],
+  "op-don-prb01-rosinante-gold": [
+    587191,
+    23496,
+    "DON!!",
+    "don-gold",
+    "Foil"
+  ],
+  "op-don-prb01-zoro-gold": [
+    587192,
+    23496,
+    "DON!!",
+    "don-gold",
+    "Foil"
+  ],
+  "op-don-prb01-donquixote_doflamingo-gold": [
+    587237,
+    23496,
+    "DON!!",
+    "don-gold",
+    "Foil"
+  ],
+  "op-don-prb01-queen-gold": [
+    587399,
+    23496,
+    "DON!!",
+    "don-gold",
+    "Foil"
+  ],
+  "op-don-prb01-reiju-gold": [
+    587573,
+    23496,
+    "DON!!",
+    "don-gold",
+    "Foil"
+  ],
+  "op-don-prb01-enel-gold": [
+    587705,
+    23496,
+    "DON!!",
+    "don-gold",
+    "Foil"
+  ],
+  "op-don-prb01-luffy-gold": [
+    587706,
+    23496,
+    "DON!!",
+    "don-gold",
+    "Foil"
+  ],
+  "op-don-prb01-big_mom-gold": [
+    587954,
+    23496,
+    "DON!!",
+    "don-gold",
+    "Foil"
+  ],
+  "op-don-prb01-whitebeard-gold": [
+    587955,
+    23496,
+    "DON!!",
+    "don-gold",
+    "Foil"
+  ],
+  "op-don-prb01-ace-gold": [
+    587957,
+    23496,
+    "DON!!",
+    "don-gold",
+    "Foil"
+  ],
+  "op-don-prb02-marco-gold": [
+    655111,
+    24305,
+    "DON!!",
+    "don-gold",
+    "Foil"
+  ],
+  "op-don-prb02-bonney-gold": [
+    655112,
+    24305,
+    "DON!!",
+    "don-gold",
+    "Foil"
+  ],
+  "op-don-prb02-dragon-gold": [
+    655115,
+    24305,
+    "DON!!",
+    "don-gold",
+    "Foil"
+  ],
+  "op-don-prb02-boa_hancock-gold": [
+    655116,
+    24305,
+    "DON!!",
+    "don-gold",
+    "Foil"
+  ],
+  "op-don-prb02-gear5_luffy-gold": [
+    655118,
+    24305,
+    "DON!!",
+    "don-gold",
+    "Foil"
+  ],
+  "op-don-prb02-rob_lucci-gold": [
+    655121,
+    24305,
+    "DON!!",
+    "don-gold",
+    "Foil"
+  ],
+  "op-don-prb02-hannyabal-gold": [
+    655123,
+    24305,
+    "DON!!",
+    "don-gold",
+    "Foil"
+  ],
+  "op-don-prb02-shanks-gold": [
+    655124,
+    24305,
+    "DON!!",
+    "don-gold",
+    "Foil"
+  ],
+  "op-don-prb02-teach-gold": [
+    655126,
+    24305,
+    "DON!!",
+    "don-gold",
+    "Foil"
+  ],
+  "op-don-prb02-koby-gold": [
+    655129,
+    24305,
+    "DON!!",
+    "don-gold",
+    "Foil"
+  ],
+  "op-don-prb02-buggy-gold": [
+    655131,
+    24305,
+    "DON!!",
+    "don-gold",
+    "Foil"
+  ],
+  "op-don-prb02-smoker-gold": [
+    655132,
+    24305,
+    "DON!!",
+    "don-gold",
+    "Foil"
+  ],
+  "op-don-prb02-jinbe-gold": [
+    655134,
+    24305,
+    "DON!!",
+    "don-gold",
+    "Foil"
+  ],
+  "op-don-prb02-yamato-gold": [
+    655137,
+    24305,
+    "DON!!",
+    "don-gold",
+    "Foil"
+  ],
+  "op-don-prb02-carrot-gold": [
+    655138,
+    24305,
+    "DON!!",
+    "don-gold",
+    "Foil"
+  ],
+  "op-don-prb02-pudding-gold": [
+    655141,
+    24305,
+    "DON!!",
+    "don-gold",
+    "Foil"
+  ],
+  "op-don-prb02-vegapunk-gold": [
+    655481,
+    24305,
+    "DON!!",
+    "don-gold",
+    "Foil"
+  ],
+  "op-don-prb02-lim-gold": [
+    655483,
+    24305,
+    "DON!!",
+    "don-gold",
+    "Foil"
+  ],
+  "op-don-prb02-caesar_clown-gold": [
+    655486,
+    24305,
+    "DON!!",
+    "don-gold",
+    "Foil"
+  ],
+  "op-don-prb02-foxy-gold": [
+    655487,
+    24305,
+    "DON!!",
+    "don-gold",
+    "Foil"
+  ],
+  "op-don-prb02-shirahoshi-gold": [
+    655514,
+    24305,
+    "DON!!",
+    "don-gold",
+    "Foil"
+  ],
+  "op-don-prb02-sugar-gold": [
+    655516,
+    24305,
+    "DON!!",
+    "don-gold",
+    "Foil"
+  ],
+  "op-don-prb02-kalgara-gold": [
+    655740,
+    24305,
+    "DON!!",
+    "don-gold",
+    "Foil"
+  ],
+  "op-don-prb02-kyros-gold": [
+    655743,
+    24305,
+    "DON!!",
+    "don-gold",
+    "Foil"
+  ],
+  "op-don-prb02-gear_4_luffy-gold": [
+    655896,
+    24305,
+    "DON!!",
+    "don-gold",
+    "Foil"
+  ],
+  "op-don-prb02-nami-gold": [
+    655899,
+    24305,
+    "DON!!",
+    "don-gold",
+    "Foil"
+  ],
+  "op-don-prb02-usopp-gold": [
+    655911,
+    24305,
+    "DON!!",
+    "don-gold",
+    "Foil"
+  ],
+  "op-don-prb02-chopper-gold": [
+    655914,
+    24305,
+    "DON!!",
+    "don-gold",
+    "Foil"
+  ],
+  "op-don-prb02-sanji-gold": [
+    655915,
+    24305,
+    "DON!!",
+    "don-gold",
+    "Foil"
+  ],
+  "op-don-prb02-robin-gold": [
+    655918,
+    24305,
+    "DON!!",
+    "don-gold",
+    "Foil"
+  ],
   "op-don-735289": [
     735289,
     24833,
@@ -43128,6 +43809,13 @@
     "OP18-119",
     "scan"
   ],
+  "op-optcg-don-card-don-op15": [
+    686651,
+    24637,
+    "DON!!",
+    "don-scan",
+    "Foil"
+  ],
   "op-optcg-op02-009-squard-p1": [
     483096,
     17698,
@@ -43260,11 +43948,47 @@
     "ST13-014",
     "prb-reprint"
   ],
+  "op-optcg-op03-060-kalifa-p2": [
+    593309,
+    23496,
+    "OP03-060",
+    "optcg-finish"
+  ],
+  "op-optcg-op01-041-kouzuki-momonosuke-p3": [
+    586590,
+    23496,
+    "OP01-041",
+    "optcg-finish"
+  ],
   "op-optcg-op01-016-nami-p8": [
     587966,
     23496,
     "OP01-016",
     "scan"
+  ],
+  "op-optcg-op02-106-tsuru-p4": [
+    593299,
+    23496,
+    "OP02-106",
+    "optcg-finish"
+  ],
+  "op-optcg-op03-060-kalifa-p1": [
+    594329,
+    23496,
+    "OP03-060",
+    "optcg-finish"
+  ],
+  "op-optcg-op02-106-tsuru-p3": [
+    594323,
+    23496,
+    "OP02-106",
+    "optcg-finish"
+  ],
+  "op-optcg-op03-113-charlotte-perospero-p2": [
+    594337,
+    23496,
+    "OP03-113",
+    "optcg-finish"
   ],
   "op-optcg-op06-036-ryuma-p4": [
     593490,
@@ -43272,11 +43996,101 @@
     "OP06-036",
     "shared-prb"
   ],
+  "op-optcg-op03-003-izo-p3": [
+    594328,
+    23496,
+    "OP03-003",
+    "optcg-finish"
+  ],
   "op-optcg-op04-089-bartolomeo-p4": [
     586602,
     23496,
     "OP04-089",
     "shared-prb"
+  ],
+  "op-optcg-op01-006-otama-p2": [
+    594291,
+    23496,
+    "OP01-006",
+    "optcg-finish"
+  ],
+  "op-optcg-op03-003-izo-p6": [
+    586186,
+    23496,
+    "OP03-003",
+    "optcg-finish"
+  ],
+  "op-optcg-op05-082-shirahoshi-p2": [
+    586606,
+    23496,
+    "OP05-082",
+    "optcg-finish"
+  ],
+  "op-optcg-op05-034-baby-5-p3": [
+    586899,
+    23496,
+    "OP05-034",
+    "optcg-finish"
+  ],
+  "op-optcg-op02-018-marco-p3": [
+    594319,
+    23496,
+    "OP02-018",
+    "optcg-finish"
+  ],
+  "op-optcg-op02-018-marco-p4": [
+    586183,
+    23496,
+    "OP02-018",
+    "optcg-finish"
+  ],
+  "op-optcg-op03-089-brannew-p5": [
+    586719,
+    23496,
+    "OP03-089",
+    "optcg-finish"
+  ],
+  "op-optcg-op03-110-charlotte-smoothie-p2": [
+    594335,
+    23496,
+    "OP03-110",
+    "optcg-finish"
+  ],
+  "op-optcg-op05-015-belo-betty-p3": [
+    586192,
+    23496,
+    "OP05-015",
+    "optcg-finish"
+  ],
+  "op-optcg-op01-033-izo-p4": [
+    593284,
+    23496,
+    "OP01-033",
+    "optcg-finish"
+  ],
+  "op-optcg-op04-100-capone-gang-bege-p3": [
+    586483,
+    23496,
+    "OP04-100",
+    "optcg-finish"
+  ],
+  "op-optcg-op03-110-charlotte-smoothie-p3": [
+    586595,
+    23496,
+    "OP03-110",
+    "optcg-finish"
+  ],
+  "op-optcg-op05-105-satori-p2": [
+    586805,
+    23496,
+    "OP05-105",
+    "optcg-finish"
+  ],
+  "op-optcg-op03-108-charlotte-cracker-p2": [
+    594333,
+    23496,
+    "OP03-108",
+    "optcg-finish"
   ],
   "op-optcg-op03-057-three-thousand-worlds-p1": [
     586598,
@@ -43284,11 +44098,71 @@
     "OP03-057",
     "unique-finish"
   ],
+  "op-optcg-op03-089-brannew-p3": [
+    594331,
+    23496,
+    "OP03-089",
+    "optcg-finish"
+  ],
+  "op-optcg-op03-089-brannew-p4": [
+    586718,
+    23496,
+    "OP03-089",
+    "optcg-finish"
+  ],
   "op-optcg-op03-057-three-thousand-worlds-p3": [
     586598,
     23496,
     "OP03-057",
     "shared-prb"
+  ],
+  "op-optcg-op03-056-sanji-s-pilaf-r": [
+    586201,
+    23496,
+    "OP03-056",
+    "optcg-finish"
+  ],
+  "op-optcg-op05-115-two-hundred-million-volts-amaru-r": [
+    586807,
+    23496,
+    "OP05-115",
+    "optcg-finish"
+  ],
+  "op-optcg-op04-036-donquixote-family-r": [
+    593430,
+    23496,
+    "OP04-036",
+    "optcg-finish"
+  ],
+  "op-optcg-op02-117-ice-age-r": [
+    593302,
+    23496,
+    "OP02-117",
+    "optcg-finish"
+  ],
+  "op-optcg-op03-057-three-thousand-worlds-r": [
+    586599,
+    23496,
+    "OP03-057",
+    "optcg-finish"
+  ],
+  "op-optcg-op04-056-gum-gum-red-roc-r": [
+    586198,
+    23496,
+    "OP04-056",
+    "optcg-finish"
+  ],
+  "op-optcg-op05-057-hound-blaze-r": [
+    586601,
+    23496,
+    "OP05-057",
+    "optcg-finish"
+  ],
+  "op-optcg-op02-089-judgment-of-hell-r": [
+    587190,
+    23496,
+    "OP02-089",
+    "optcg-finish"
   ],
   "op-optcg-st38-001-mr-0-crocodile": [
     738552,
@@ -45078,6 +45952,13 @@
     "OP01-006",
     "scan"
   ],
+  "op-optcg-don-card-9": [
+    635475,
+    17675,
+    "DON!!",
+    "don-scan",
+    "Foil"
+  ],
   "op-TCG690672": [
     690672,
     17675,
@@ -45113,6 +45994,216 @@
     17675,
     "P-139",
     "existing"
+  ],
+  "op-optcg-don-card-op16-don-dp11-01": [
+    698315,
+    24664,
+    "DON!!",
+    "don-scan",
+    "Foil"
+  ],
+  "op-optcg-don-card-op14-don-op14-2": [
+    672736,
+    24537,
+    "DON!!",
+    "don-scan",
+    "Foil"
+  ],
+  "op-optcg-don-card-op16-don-dp11-02": [
+    698316,
+    24664,
+    "DON!!",
+    "don-scan",
+    "Foil"
+  ],
+  "op-optcg-don-card-op06-don-op6-1": [
+    542684,
+    23272,
+    "DON!!",
+    "don-scan",
+    "Foil"
+  ],
+  "op-optcg-don-card-op14-don-op14-1": [
+    672738,
+    24537,
+    "DON!!",
+    "don-scan",
+    "Foil"
+  ],
+  "op-optcg-don-card-op18-don-dp13-01": [
+    735286,
+    24833,
+    "DON!!",
+    "don-scan",
+    "Foil"
+  ],
+  "op-optcg-don-card-op17-don-dp12-02": [
+    715681,
+    24736,
+    "DON!!",
+    "don-scan",
+    "Foil"
+  ],
+  "op-optcg-don-card-op11-don-op11-1": [
+    636744,
+    24241,
+    "DON!!",
+    "don-scan",
+    "Foil"
+  ],
+  "op-optcg-don-card-op07-don-op7-1": [
+    557080,
+    23387,
+    "DON!!",
+    "don-scan",
+    "Foil"
+  ],
+  "op-optcg-don-card-op07-don-op7-2": [
+    557078,
+    23387,
+    "DON!!",
+    "don-scan",
+    "Foil"
+  ],
+  "op-optcg-don-card-op18-don-dp13-02": [
+    735287,
+    24833,
+    "DON!!",
+    "don-scan",
+    "Foil"
+  ],
+  "op-optcg-don-card-op17-don-dp12-01": [
+    715682,
+    24736,
+    "DON!!",
+    "don-scan",
+    "Foil"
+  ],
+  "op-optcg-don-card-op12-don-op12-2": [
+    651174,
+    24302,
+    "DON!!",
+    "don-scan",
+    "Foil"
+  ],
+  "op-optcg-don-card-op15-don-dp10-02": [
+    689811,
+    24637,
+    "DON!!",
+    "don-scan",
+    "Foil"
+  ],
+  "op-optcg-don-card-devil-fruits-collection-vol-1-2": [
+    525668,
+    17675,
+    "DON!!",
+    "don-scan",
+    "Foil"
+  ],
+  "op-optcg-don-gold-extra-box-eb-03-don-eb03-box-gold": [
+    710746,
+    24545,
+    "DON!!",
+    "don-scan",
+    "Foil"
+  ],
+  "op-optcg-don-card-op12-don-op12-1": [
+    651175,
+    24302,
+    "DON!!",
+    "don-scan",
+    "Foil"
+  ],
+  "op-optcg-don-card-i-love-you-dp01-01": [
+    517477,
+    23024,
+    "DON!!",
+    "don-scan",
+    "Foil"
+  ],
+  "op-optcg-don-card-op11-don-op11-2": [
+    636745,
+    24241,
+    "DON!!",
+    "don-scan",
+    "Foil"
+  ],
+  "op-optcg-don-card-op09-don-op9-1": [
+    605126,
+    23589,
+    "DON!!",
+    "don-scan",
+    "Foil"
+  ],
+  "op-optcg-don-card-preorder-dp01-02": [
+    517478,
+    23024,
+    "DON!!",
+    "don-scan",
+    "Foil"
+  ],
+  "op-optcg-don-card-op15-don-dp10-01": [
+    689810,
+    24637,
+    "DON!!",
+    "don-scan",
+    "Foil"
+  ],
+  "op-optcg-don-card-op05-don-op5-1": [
+    530120,
+    23213,
+    "DON!!",
+    "don-scan",
+    "Foil"
+  ],
+  "op-optcg-don-card-devil-fruits-collection-vol-2-2": [
+    593449,
+    17675,
+    "DON!!",
+    "don-scan",
+    "Foil"
+  ],
+  "op-optcg-don-card-devil-fruits-collection-vol-2-1": [
+    593448,
+    17675,
+    "DON!!",
+    "don-scan",
+    "Foil"
+  ],
+  "op-optcg-don-card-op08-don-op8-1": [
+    576484,
+    23462,
+    "DON!!",
+    "don-scan",
+    "Foil"
+  ],
+  "op-optcg-don-card-op06-don-op6-2": [
+    542683,
+    23272,
+    "DON!!",
+    "don-scan",
+    "Foil"
+  ],
+  "op-optcg-don-card-op08-don-op8-2": [
+    576485,
+    23462,
+    "DON!!",
+    "don-scan",
+    "Foil"
+  ],
+  "op-optcg-don-dodgers-don-dodgers": [
+    696699,
+    17675,
+    "DON!!",
+    "don-scan",
+    "Foil"
+  ],
+  "op-optcg-don-card-op05-don-op5-2": [
+    530119,
+    23213,
+    "DON!!",
+    "don-scan",
+    "Foil"
   ],
   "op-optcg-op14-083-ms-wednesday-win": [
     738764,
@@ -45246,6 +46337,13 @@
     "OP01-041",
     "scan"
   ],
+  "op-optcg-don-card-01": [
+    483146,
+    17675,
+    "DON!!",
+    "don-scan",
+    "Normal"
+  ],
   "op-complete-en-P-154": [
     717034,
     17675,
@@ -45287,6 +46385,13 @@
     17675,
     "OP10-108",
     "promo-source"
+  ],
+  "op-optcg-don-card-event-distribution-01-tournament-pack-vol2": [
+    483145,
+    17675,
+    "DON!!",
+    "don-scan",
+    "Normal"
   ],
   "op-complete-en-P-155": [
     710803,

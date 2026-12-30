@@ -42,11 +42,26 @@ const groups={BASE_SET:604,BASE_SET_2:605,JUNGLE:635,FOSSIL:630,TEAM_ROCKET:1373
  'cc_mega-evolution-base-set':24380,'cc_phantasmal-flames':24448,
  'cc_ascended-heroes':24541,'cc_perfect-order':24587,'cc_chaos-rising':24655,
  'cc_pitch-black':24688,'cc_delta-reign':24831,'cc_me-black-star-promos':24451,
+ 'cc_30th-celebration':24722,
+ 'cc_mega-evolution-basic-energy':24461,
+ 'cc_southern-islands':648,
+ 'cc_ex-trainer-kit-latias':1543,'cc_ex-trainer-kit-2-minun':1542,
+ 'cc_dragon-vault':1426,'cc_pokemon-rumble':1433,'cc_kalos-starter-set':1522,'cc_my-first-battle':23330,
+ 'cc_wizards-black-star-promos':1418,'cc_nintendo-black-star-promos':1423,
+ 'cc_dp-black-star-promos':1421,'cc_hgss-black-star-promos':1453,'cc_bw-black-star-promos':1407,
+ 'cc_mcdonald-s-black-white-2011':1401,'cc_mcdonald-s-collection-2012':1427,
+ 'cc_mcdonald-s-xy-2014':1692,'cc_mcdonald-s-collection-2015':1694,
+ 'cc_mcdonald-s-collection-2016':3087,'cc_mcdonald-s-sun-moon-2017':2148,
+ 'cc_mcdonald-s-collection-2018':2364,'cc_mcdonald-s-collection-2019':2555,
+ 'cc_mcdonald-s-25th-anniversary-2021':2782,'cc_mcdonald-s-match-battle-2022':3150,
+ 'cc_mcdonald-s-match-battle-2023':23306,'cc_mcdonald-s-collection-2024':24163,
+ 'cc_mcdonald-s-collection-2026':24938,
  'cc_xy-black-star-promos':1451,
  'cc_pop-series-1':1422,'cc_pop-series-2':1447,'cc_pop-series-3':1442,
  'cc_pop-series-4':1452,'cc_pop-series-5':1439,'cc_pop-series-6':1432,
  'cc_pop-series-7':1414,'cc_pop-series-8':1450,'cc_pop-series-9':1446};
 const subgroups=[
+ ['cc_generations',1729,'RC'],['cc_legendary-treasures',1465,'RC'],
  ['cc_hidden-fates',2594,'SV'],['cc_shining-fates',2781,'SV'],
  ['cc_brilliant-stars',3020,'TG'],['cc_astral-radiance',3068,'TG'],
  ['cc_lost-origin',3172,'TG'],['cc_silver-tempest',17674,'TG'],['cc_crown-zenith',17689,'GG'],
@@ -103,24 +118,32 @@ for(const [set,id,prefix] of feeds){
    finishes.get(row.productId).push(row);
  }
  for(const {key,pid,finish} of linked){
-   const match=finishes.get(pid)?.find(p=>p.subTypeName===finish);
+   // A verified, separately stamped product can predate its first price row.
+   // For those links an empty finish accepts only a single unambiguous quote.
+   const available=finishes.get(pid)||[];
+   const match=finish?available.find(p=>p.subTypeName===finish):available.length===1?available[0]:null;
    quotes[key]=[pid,match?.marketPrice||null,finish];
  }
  if(!expand || !set || selected.size && !selected.has(id))continue;
  const products=await read('products');
+ const legacyPromo=[1418,1423,1421,1453,1407,1451].includes(id);
+ const exclusiveFinish=legacyPromo||set?.startsWith('cc_mcdonald-s-')||[648,1728,1729,1465,1525,1426,1433,1522].includes(id);
+ const byNumber=Object.groupBy(products,p=>numberKey(p.extendedData.find(x=>x.name==='Number')?.value.split('/')[0]||''));
  for(const c of catalog.cards){
   if(bindings[c.id]||c.game!=='pokemon'||c.imageLanguage!=='en')continue;
   const alternate=id===1938||id===1539;
   const promo=[1451,1861,2545,22872,24451].includes(id);
-  const cover=String(c.number).match(/^(SM|SWSH|XY)?0*1$/)&&norm(c.variantLabel||'')===norm((c.productVersions?.[0]?.productId||'').replace(/^cc_/,''));
+  const cover=String(c.number).match(/^(SM|SWSH|XY|DP|HGSS|BW|RC)?0*1$/)&&norm(c.variantLabel||'')===norm((c.productVersions?.[0]?.productId||'').replace(/^cc_/,''));
   const uniqueNumber=promo||cover;
   const source=c.productVersions?.[0]?.productId||c.setId;
   if(alternate){
     if(!suffixSets.has(source)||!/^\d+[ab]$/i.test(c.number))continue;
     if(id===1938&&c.variantLabel)continue;
   }else{
-    if((c.setId!==set&&!c.productVersions?.some(v=>v.productId===set))||(c.variantLabel&&!cover)||c.id.includes('-v-'))continue;
-    if((String(c.number).match(/^(SV|GG|TG)\d/i)?.[1]||'')!==(prefix||''))continue;
+    const anniversaryEnergy=id===24461&&source==='cc_30th-celebration'&&/^Basic .+ Energy$/.test(c.name);
+    const pairedDeck=id===1543&&source==='cc_ex-trainer-kit-latios'||id===1542&&source==='cc_ex-trainer-kit-2-plusle';
+    if((!anniversaryEnergy&&!pairedDeck&&c.setId!==set&&!c.productVersions?.some(v=>v.productId===set))||(c.variantLabel&&!cover)||c.id.includes('-v-'))continue;
+    if((String(c.number).match(/^(SV|GG|TG|RC)\d/i)?.[1]||'')!==(prefix||''))continue;
   }
   const sm=id>=1863&&id<=2534;
   const modern=alternate||promo||id>=1861;
@@ -134,10 +157,56 @@ for(const [set,id,prefix] of feeds){
     :set==='cc_platinum'&&c.number==='127'?c.name+' (Sky Forme)'
     :set==='cc_arceus'&&/^AR[1-9]$/i.test(c.number)?c.name+' ('+c.number+')'
     :set==='cc_rising-rivals'&&['99','100'].includes(c.number)?c.name+' (Special)':c.name;
-  const matches=products.filter(p=>{
+  const candidates=id===1418?(byNumber[numberKey(c.number)]||[]).filter(p=>p.extendedData.find(x=>x.name==='Number')?.value.endsWith('/53'))
+    :id===1423?(byNumber[numberKey(c.number)]||[]).filter(p=>/^\d{3}$/.test(p.extendedData.find(x=>x.name==='Number')?.value))
+    :id===23330?products.filter(p=>norm(p.name.replace(/ \(Blue Border\)$/,''))===norm(c.name))
+    :energy?products:byNumber[numberKey(c.number)]||[];
+  if(id===23330&&candidates.length!==1)continue;
+  if(legacyPromo&&candidates.length!==1)continue;
+  const matches=candidates.filter(p=>{
    const number=p.extendedData.find(x=>x.name==='Number')?.value.split('/')[0];
+   if(id===23330)return p.name===c.name;
    if(energy)return !number&&norm(p.name)===norm(c.name+(id===1863?' (2017 Unnumbered)':''));
    if(!number||numberKey(number)!==numberKey(c.number))return false;
+   if(id===1398&&c.name==='Unown')return number===c.number&&p.name==='Unown ('+c.number+')';
+   if(id===1397||id===1372){
+    const title=p.name.replace(/ \(H?\d+[ab]?\)$/i,'');
+    return norm(title)===norm(c.name.replace('α','Alpha').replace('β','Beta').replace('γ','Gamma').replace('δ','Delta'));
+   }
+   if(id===1542||id===1543){
+    const deck=source.split('-').at(-1);
+    const tag=p.name.match(/ \((Latias|Latios|Plusle|Minun)\)$/);
+    return tag?tag[1].toLowerCase()===deck&&norm(p.name.slice(0,-tag[0].length))===norm(c.name):norm(p.name)===norm(c.name);
+   }
+   if([1413,1382,1370,1409,1509,1534,1576,1780,1408,1412,1394,1386,1464,1661,1494,1701,1387,1481,1815,1842].includes(id)){
+    const title=p.name.replace(/ \(\d+(?: Full Art| Secret Rare| Delta| Full Art Secret Rare)?\)$/i,'')
+      .replace(/ \((?:Team Plasma|Full Art|Secret|Alpha|Omega|Shiny Full Art)\)$/i,'').replace(/ - \d+\/\d+$/,'');
+    if(norm(title)===norm(c.name))return true;
+   }
+   if(id===1423)return norm(p.name.replace(/ - \d{3} \([^)]+\)$/,'').replace(' (Delta Species)',''))===norm(c.name);
+   if(id===1418)return norm(p.name.replace(/ \((?:\d+|Movie Promo|SNAP Promo|Rocket's Secret Machine|JR East Stamp Rally)\)$/,''))===norm(c.name);
+   if(legacyPromo)return norm(p.name.replace(/ - (?:XY|BW|HGSS|DP)?\d+[a-z]?$/i,''))===norm(c.name);
+   if(prefix==='RC')return norm(p.name.replace(/ \(Full Art\)$/,''))===norm(c.name);
+   if(id===24722){
+    // Basic Energies reuse numbers from the main set. Keep the printed denominator.
+    const printed=p.extendedData.find(x=>x.name==='Number').value;
+    if(/^[RGB]$/.test(c.number))return c.name==='Mew'&&p.name==='Mew - '+c.number+'/RGB';
+    if(!printed.endsWith('/128'))return false;
+   }
+   if(id===24461){
+    const suffix=source==='cc_30th-celebration'?' (30th Celebration)':'';
+    return p.name===c.name+' - '+String(c.number).padStart(3,'0')+suffix;
+   }
+   if([1411,1379,1429,1395,1383,1439,1428,1404,1398,1378].includes(id)){
+    const title=p.name.replace(/ - \d+\/\d+/,'');
+    if(c.name==='δ Rainbow Energy')return title==='Delta Rainbow Energy';
+    if(id===1429&&c.name==='Ditto')return /^Ditto( \((Bulbasaur|Charmander|Mr\. Mime|Pikachu|Squirtle|Geodude)\))?$/.test(title);
+    if(/^(Darkness|Metal) Energy$/.test(c.name)&&title===c.name+' (Special)')return true;
+    if(/[δ☆]/.test(c.name)){
+     const named=title.replace(/ \(Delta Species(?: - (Attack|Defense|Normal|Speed) Forme)?\)$/,' δ');
+     return named===c.name.replace('☆','Star');
+    }
+   }
    if(id===1539&&!matchesStamp(c,p))return false;
    if(alternate)return norm(p.name.split(' - ')[0].replace(' (Pokemon League)',''))===norm(c.name);
    if(id>=22872){
@@ -161,9 +230,11 @@ for(const [set,id,prefix] of feeds){
   const pref=(shiny||rotom||id===1539)?rows.find(p=>p.subTypeName==='Reverse Holofoil'):rows.find(p=>p.subTypeName===(foil?'Unlimited Holofoil':'Unlimited'))||rows.find(p=>p.subTypeName===(foil?'Holofoil':'Normal'));
   // The Oceania Staff promo has a product page but no quoted finish in the feed.
   const standardHolo=id>=22872&&rows.some(r=>r.subTypeName==='Holofoil')&&rows.every(r=>['Holofoil','Reverse Holofoil'].includes(r.subTypeName));
-  const price=pref||(standardHolo?rows.find(r=>r.subTypeName==='Holofoil'):null)||(pid===211520?{subTypeName:'Reverse Holofoil'}:null)||(modern&&rows.length===1&&rows[0].subTypeName==='Holofoil'&&(uniqueNumber||c.finishes?.includes('holo'))?rows[0]:null);
+  // Some older imports use "normal" even when the only printing is foil.
+  const onlyFinish=exclusiveFinish&&rows.length===1&&(rows[0].subTypeName==='Holofoil'||id===648&&rows[0].subTypeName==='Reverse Holofoil');
+  const price=pref||(onlyFinish?rows[0]:null)||(standardHolo?rows.find(r=>r.subTypeName==='Holofoil'):null)||(pid===211520?{subTypeName:'Reverse Holofoil'}:null)||(modern&&rows.length===1&&rows[0].subTypeName==='Holofoil'&&(uniqueNumber||c.finishes?.includes('holo'))?rows[0]:null);
   if(!price)continue;
-  if((id===24451||id===24541||id===1451)&&price.subTypeName==='Holofoil'&&!c.finishes?.includes('holo'))continue;
+  if((id===24451||id===24541)&&price.subTypeName==='Holofoil'&&!c.finishes?.includes('holo'))continue;
   bindings[c.id]=[pid,id,price.subTypeName];
   quotes[c.id]=[pid,price.marketPrice||null,price.subTypeName];
  }

@@ -25,11 +25,11 @@ export async function priceCommit(previous,commit,guides,readOnline){
   // serving application's commit label; require identical online bindings.
   return baseline;
 }
-export function pricePlan(previous,files,commit,guides,keepUsd=false){
+export function pricePlan(previous,files,commit,guides,keepOnline=false){
   if(previous.labels?.github_commit!==commit||previous.labels?.github_repository!==REPOSITORY_ID)throw Error('Pubblicare prima il commit del sito: i prezzi devono usare gli abbinamenti online.');
   const updated={...files},payloads=new Map(),contentHashes=new Map(),changed=[];let bytes=0;
   for(let i=0;i<PRICE_FILES.length;i++){
-    if(i>=2&&(keepUsd===true||keepUsd?.has?.(i)))continue;
+    if((i>=2&&keepOnline===true)||keepOnline?.has?.(i))continue;
     const raw=Buffer.from(encode(i,guides[i])+'\n'),packed=gzipSync(raw,{level:9}),digest=createHash('sha256').update(packed).digest('hex');
     contentHashes.set(PRICE_FILES[i],createHash('sha256').update(raw).digest('hex'));
     if(files[PRICE_FILES[i]]!==digest){updated[PRICE_FILES[i]]=digest;payloads.set(digest,packed);changed.push(PRICE_FILES[i]);bytes+=raw.length;}
@@ -78,19 +78,24 @@ async function main(){
   if(!process.argv.includes('--apply')){console.log(JSON.stringify({files:PRICE_FILES,entries:guides.map(g=>g.entries?.length??Object.keys(g.quotes).length),databasePermissionsRequired:false}));return;}
   const commit=execFileSync('git',['rev-parse','HEAD'],{encoding:'utf8'}).trim(),api=await hostingApi(),previous=await live(api,{statistics:true}),files=await manifest(api,previous);
   const baseline=await priceCommit(previous,commit,guides,async file=>{const response=await fetch('https://'+SITE+'.web.app'+file,{cache:'no-store',signal:AbortSignal.timeout(60000)});if(!response.ok)throw Error('Listino online non disponibile: '+response.status);return response.text();});
-  const keepUsd=new Set();
-  if(process.env.KEEP_USD==='true')keepUsd.add(2);
-  if(process.env.KEEP_PK_USD==='true')keepUsd.add(3);
+  const keepOnline=new Set();
+  if(process.env.KEEP_USD==='true')keepOnline.add(2);
+  if(process.env.KEEP_PK_USD==='true')keepOnline.add(3);
   for(const [i,guide] of guides.entries()){
-    if(i>=2&&(keepUsd===true||keepUsd?.has?.(i)))continue;
+    if(keepOnline.has(i))continue;
     const response=await fetch('https://'+SITE+'.web.app'+PRICE_FILES[i],{cache:'no-store'});
     if(!response.ok)throw Error('Storico prezzi non disponibile: '+response.status);
     if(i>=2){
       const old=parseUsd(await response.text());
-      if(old.date>guide.date)keepUsd.add(i);else mergeUsdHistory(guide,old);
+      if(old.date>guide.date)keepOnline.add(i);else mergeUsdHistory(guide,old);
       continue;
     }
     const previousGuide=await response.json();
+    if(Date.parse(previousGuide.createdAt)>Date.parse(guide.createdAt)){
+      console.warn('::warning::Listino Cardmarket meno recente, mantengo online '+PRICE_FILES[i]);
+      keepOnline.add(i);
+      continue;
+    }
     const history=previousGuide.history || (guide.createdAt.slice(0,10)<='2027-01-10' ? JSON.parse(await readFile(path.join(root,'public/data/history_'+guide.game+'.json'),'utf8')) : {});
     for(const snapshot of [previousGuide,guide]){
       const date=snapshot.createdAt.slice(0,10), rows={};
@@ -100,7 +105,7 @@ async function main(){
     const cutoff=Date.parse(guide.createdAt.slice(0,10))-32*86400000;
     guide.history=Object.fromEntries(Object.entries(history).filter(([date])=>Date.parse(date)>=cutoff));
   }
-  const {plan,payloads,contentHashes}=pricePlan(previous,files,baseline,guides,keepUsd);
+  const {plan,payloads,contentHashes}=pricePlan(previous,files,baseline,guides,keepOnline);
   await configureUploads(api);
   const result=await publish(api,plan,{
     readPayload:digest=>payloads.get(digest),

@@ -1,4 +1,29 @@
 import {test} from 'node:test';
+import {reconcilePrices,samePriceBindings as bindingsMatch} from './hosting.mjs';
+import {parseUsd} from './tcgplayer.mjs';
+
+test('Un push conserva i prezzi Cardmarket più recenti per prodotto e lo storico online',()=>{
+  const local=JSON.stringify({game:'onepiece',createdAt:'2026-12-20',entries:[
+    {cardId:'nuova',idProduct:8,trend:1,avg:2},{cardId:'cambiata',idProduct:9,trend:5}]});
+  const online=JSON.stringify({game:'onepiece',createdAt:'2026-12-29',history:{'2026-12-28':{}},
+    entries:[{cardId:'precedente',idProduct:8,trend:4,low:3}]});
+  const result=reconcilePrices('/cardmarket-prices.json',Buffer.from(local),online);
+  assert.ok(bindingsMatch(local,result));
+  const {entries,history,createdAt}=JSON.parse(result);
+  assert.equal(createdAt,'2026-12-29');
+  assert.deepEqual(history,{'2026-12-28':{}});
+  assert.deepEqual(entries.map(r=>[r.trend,r.low,r.avg]),[[4,3,null],[null,null,null]]);
+  assert.equal(JSON.parse(reconcilePrices('/cardmarket-prices.json',online,local)).entries[0].trend,4);
+});
+
+test('Il deploy USD distingue le finiture e conserva cambi e storico',()=>{
+  const usd=g=>'globalThis.PK_USD='+JSON.stringify(g)+';';
+  const local=usd({date:'2026-12-26',quotes:{a:[1,3,'Holofoil'],b:[1,1,'Normal']}});
+  const online=usd({date:'2026-12-29',quotes:{a:[1,6,'Normal']},fx:{'2026-12-28':1.2},history:{'2026-12-28':{1:5}}});
+  const result=reconcilePrices('/pokemon-usd.js',Buffer.from(local),online);
+  assert.ok(bindingsMatch(local,result));
+  assert.deepEqual(parseUsd(result),{...parseUsd(online),quotes:{a:[1,null,'Holofoil'],b:[1,6,'Normal']}});
+});
 import assert from 'node:assert/strict';
 import {gzipSync} from 'node:zlib';
 import {createHash} from 'node:crypto';

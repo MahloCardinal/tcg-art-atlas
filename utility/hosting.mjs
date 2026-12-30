@@ -21,6 +21,34 @@ export const blobHash=bytes=>createHash('sha1').update('blob '+bytes.length+'\0'
 const textFile=name=>/\.(?:html|js|json|css|svg|txt|xml|webmanifest)$/.test(name);
 export const matchesBlob=(bytes,oid,name)=>blobHash(bytes)===oid||(textFile(name)&&blobHash(Buffer.from(bytes.toString('utf8').replace(/\r\n/g,'\n')))===oid);
 export const managedPriceFile=name=>['/cardmarket-prices.json','/cardmarket-pokemon-prices.json','/onepiece-usd.js','/pokemon-usd.js'].includes(name);
+// Git owns the associations. Daily releases can have newer quotes than the Git snapshot.
+export function reconcilePrices(name,local,online){
+  const usd=name.endsWith('-usd.js'),parse=usd?parseUsd:JSON.parse;
+  const next=parse(local),live=parse(online);
+  const date=g=>Date.parse(usd?g.date:g.createdAt);
+  assert.ok(Number.isFinite(date(next))&&Number.isFinite(date(live)),'Data listino non valida: '+name);
+  if(usd){
+    if(date(live)>date(next)){
+      const byProduct=new Map(Object.values(live.quotes).map(([id,value,finish])=>[JSON.stringify([id,finish]),value]));
+      for(const row of Object.values(next.quotes))row[1]=byProduct.get(JSON.stringify([row[0],row[2]]))??null;
+      next.date=live.date;
+    }
+    next.fx={...next.fx,...live.fx};
+  }else{
+    assert.equal(next.game,live.game);
+    if(date(live)>date(next)){
+      const byProduct=new Map(live.entries.map(row=>[row.idProduct,row]));
+      for(const row of next.entries){
+        const quote=byProduct.get(row.idProduct);
+        for(const field of ['trend','low','avg','avg1','avg7','avg30'])row[field]=quote?.[field]??null;
+      }
+      next.createdAt=live.createdAt;
+    }
+  }
+  if(live.history)next.history={...next.history,...live.history};
+  const prefix=usd?String(local).split('=',1)[0]+'=':'';
+  return Buffer.from(prefix+JSON.stringify(next)+(usd?';':'')+'\n');
+}
 export function samePriceBindings(local,online){
   try{
     if(/^globalThis\.(ATLAS|PK)_USD=/.test(String(local))){
@@ -177,7 +205,13 @@ export async function prepare(api,{target,readBlob=changedBlob,savePayload=async
   }
   await mapLimit(plan.changed,32,async name=>{
     const extracted = bulk && name.startsWith('/cards/');
-    const bytes = extracted ? await readFile(path.join(root,'public',name.slice(1))) : await readBlob(currentTree[name],name,target);
+    let bytes = extracted ? await readFile(path.join(root,'public',name.slice(1))) : await readBlob(currentTree[name],name,target);
+    if(managedPriceFile(name)&&previousFiles[name]){
+      const response=await fetch('https://'+SITE+'.web.app'+name+'?baseline='+previous.name.split('/').at(-1),{cache:'no-store',signal:AbortSignal.timeout(60000)});
+      assert.ok(response.ok,'Listino online non disponibile: '+name+' HTTP '+response.status);
+      bytes=reconcilePrices(name,bytes,await response.text());
+      (plan.priceHashes??={})[name]=hash(bytes);
+    }
     if (extracted) assert.equal(blobHash(bytes),currentTree[name],'Scansione diversa dal commit: '+name);
     changedBytes+=bytes.length;
     if(name.endsWith('.webp')){assert.equal(bytes.toString('ascii',0,4),'RIFF',name);assert.equal(bytes.toString('ascii',8,12),'WEBP',name);assert.equal(bytes.readUInt32LE(4)+8,bytes.length,name);}
@@ -312,9 +346,12 @@ async function verifyOnline(plan,api){
   assert.deepEqual(await manifest(api,await live(api)),plan.files,'Inventario online diverso dal piano');
   const names=[...new Set(['/index.html','/app.js','/catalog.js',...plan.changed.filter(name=>!name.endsWith('.webp'))])];
   await mapLimit(names,6,async name=>{
-    const response=await fetch('https://'+SITE+'.web.app'+name.split('/').map(encodeURIComponent).join('/'),{cache:'no-store',signal:AbortSignal.timeout(60000)});
+    const version=plan.priceHashes?.[name]?'?price='+plan.priceHashes[name]:'';
+    const response=await fetch('https://'+SITE+'.web.app'+name.split('/').map(encodeURIComponent).join('/')+version,{cache:'no-store',signal:AbortSignal.timeout(60000)});
     assert.ok(response.ok,'File online non disponibile: '+name);
-    const bytes=Buffer.from(await response.arrayBuffer());assert.ok(matchesBlob(bytes,tree[name],name),'File online diverso dal commit: '+name);
+    const bytes=Buffer.from(await response.arrayBuffer());
+    if(managedPriceFile(name)&&plan.priceHashes?.[name])assert.equal(hash(bytes),plan.priceHashes[name],'Listino online diverso dal piano: '+name);
+    else assert.ok(matchesBlob(bytes,tree[name],name),'File online diverso dal commit: '+name);
   });
   await mapLimit(plan.removed,6,async name=>{
     const response=await fetch('https://'+SITE+'.web.app'+name.split('/').map(encodeURIComponent).join('/'),{cache:'no-store',signal:AbortSignal.timeout(60000)});

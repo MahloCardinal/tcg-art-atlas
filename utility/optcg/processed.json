@@ -572,34 +572,42 @@
   {
     "id": "op-optcg-eb06-008-lucky-roux",
     "source": "a8c166d74925eded7e18c6536268ce22d990b19934764b97f1d7b462561ae129",
-    "result": "3587992894f41af8ab88806e25d266c1643e4baef9fb49a1817aedc5ac4e59e8",
-    "reference": null,
+    "result": "3c2408bd6e03d24d3e5fd2887e2e612ab8febe47e9bd94d98c751c6898f829d6",
+    "reference": "https://cdn.exburst.dev/cards/opcg/EB06-008-ddda13cbc4a3fdca.webp",
     "mae": null,
-    "sample": 1.478
+    "sample": 1.478,
+    "method": "full",
+    "previousResult": "3587992894f41af8ab88806e25d266c1643e4baef9fb49a1817aedc5ac4e59e8"
   },
   {
     "id": "op-optcg-eb06-009-roronoa-zoro",
     "source": "69659fde28cb9c5b29cb68b6eac8ffc971ce4280f98dc97f80924771e75897ca",
-    "result": "6f60962883e4bc474e62f46e1090a79554c3220d7f00e5b67dc9ddd81070d61f",
-    "reference": null,
+    "result": "627035ac715157bab5031da2df4bfdafbfc053c25b5fbe5d730c082d10b9b466",
+    "reference": "https://cdn.exburst.dev/cards/opcg/EB06-009-31cf959588f5a174.webp",
     "mae": null,
-    "sample": 1.74
+    "sample": 1.74,
+    "method": "full",
+    "previousResult": "6f60962883e4bc474e62f46e1090a79554c3220d7f00e5b67dc9ddd81070d61f"
   },
   {
     "id": "op-optcg-eb06-013-alvida",
     "source": "2c324802bc30891fc9b651692b1cc767c075500ff276a46df342d9ce00866201",
-    "result": "2d18da28f62e49d885fd84bf44162f4659f121584a2c4bc2ca78661aa405b018",
-    "reference": null,
+    "result": "dc262e469f57b0991f88e28b1b673ef1ef70e126d9ae7c4357edf84c0589b248",
+    "reference": "https://cdn.exburst.dev/cards/opcg/EB06-013-786ebad62d1add39.webp",
     "mae": null,
-    "sample": 1.499
+    "sample": 1.499,
+    "method": "full",
+    "previousResult": "2d18da28f62e49d885fd84bf44162f4659f121584a2c4bc2ca78661aa405b018"
   },
   {
     "id": "op-optcg-eb06-016-kuro",
     "source": "051296c359c546e10b26db06f51d1d9042036d6289ca5b070e247e0fbbf6afce",
-    "result": "45b673bf41e7b7ebbfb507183e590f72bd5cd0a91059a419c3c9e622b0c28911",
-    "reference": null,
+    "result": "74cc8774e8103c584ac2d733fa1ab384c67822afe095291ec3759f461559dc23",
+    "reference": "https://cdn.exburst.dev/cards/opcg/EB06-016-346a0190b77d164e.webp",
     "mae": null,
-    "sample": 1.483
+    "sample": 1.483,
+    "method": "full",
+    "previousResult": "45b673bf41e7b7ebbfb507183e590f72bd5cd0a91059a419c3c9e622b0c28911"
   },
   {
     "id": "op-optcg-eb06-017-makino",
@@ -652,10 +660,12 @@
   {
     "id": "op-optcg-eb06-037-smoker",
     "source": "0959b27dc7ed1bbe13090ba18d06b158ae2396a5045e2dd81174caffbd2fb1b8",
-    "result": "56854d741c7d84ec0ce5e5e2bbd734ba10a87e28fd3640120687c08d3c71306c",
-    "reference": null,
+    "result": "3b23f4fd54fd6ca31a0ad92d3bb17fde8df47c90b58d477a2974fbd2dc0691f4",
+    "reference": "https://cdn.exburst.dev/cards/opcg/EB06-037-d5ba5487cdb85381.webp",
     "mae": null,
-    "sample": 1.819
+    "sample": 1.819,
+    "method": "full",
+    "previousResult": "56854d741c7d84ec0ce5e5e2bbd734ba10a87e28fd3640120687c08d3c71306c"
   },
   {
     "id": "op-optcg-eb06-042-usopp-s-pirate-crew",
@@ -676,10 +686,12 @@
   {
     "id": "op-optcg-eb06-045-nami",
     "source": "df4e11762e33f14c3a67c7a31dba002b9286c96aa99b2bfcc7b6ee5eed7b3c9c",
-    "result": "5f6181d31b17430a29b6309328c8f9ecd8460f3c3f6fd15c7fc18c2b9ec621ee",
-    "reference": null,
+    "result": "6383a9794af0e3f2a0420eed23d21c7937d9e9db60f863989f92569b12b7aed8",
+    "reference": "https://cdn.exburst.dev/cards/opcg/EB06-045-fc735ce51a3d248f.webp",
     "mae": null,
-    "sample": 1.422
+    "sample": 1.422,
+    "method": "full",
+    "previousResult": "5f6181d31b17430a29b6309328c8f9ecd8460f3c3f6fd15c7fc18c2b9ec621ee"
   },
   {
     "id": "op-optcg-eb06-052-ushiano",
@@ -700,18 +712,22 @@
   {
     "id": "op-optcg-eb06-055-dracule-mihawk",
     "source": "eebb6337a622c33d1c492bc8dfd3e9d80b0cab071b05bced409e8b2628a178bc",
-    "result": "8984830ac2fff6d50e60283fe193551d49f009fdc05fe367b282cbb53f6cfaec",
-    "reference": null,
+    "result": "2da9dbaf5ba9938130b7c78e6f3379d92c19f91b17c0e8a79a483e3dba6e5670",
+    "reference": "https://cdn.exburst.dev/cards/opcg/EB06-055-36702ce287dab6aa.webp",
     "mae": null,
-    "sample": 1.965
+    "sample": 1.965,
+    "method": "full",
+    "previousResult": "8984830ac2fff6d50e60283fe193551d49f009fdc05fe367b282cbb53f6cfaec"
   },
   {
     "id": "op-optcg-eb06-058-monkey-d-dragon",
     "source": "50a02a762ae7e9b65560ec11957e23bd521ad1534eed683128ab5cd63228afaa",
-    "result": "feddfa09fb28cdfe1db3fbd0f47b303a7b75e3a4e94e6d76219597dcb20612c7",
-    "reference": null,
+    "result": "7533a2718f42d72b60bdb914b98a6da7d289b787b6caea7d4a595e895ef9ed54",
+    "reference": "https://cdn.exburst.dev/cards/opcg/EB06-058-47cd0b073a3d1269.webp",
     "mae": null,
-    "sample": 2.52
+    "sample": 2.52,
+    "method": "full",
+    "previousResult": "feddfa09fb28cdfe1db3fbd0f47b303a7b75e3a4e94e6d76219597dcb20612c7"
   },
   {
     "id": "op-optcg-monkey-d-luffy-1",

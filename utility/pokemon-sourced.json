@@ -2322,6 +2322,10 @@
       "textFr": [
         "Tant que ce Pokémon est sur votre Banc, le Coût de Retraite de votre Pokémon Actif est diminué de {C} {C}.",
         "https://www.pokepedia.fr/Zoroark_(30e_Anniversaire_096)"
+      ],
+      "textIt": [
+        "Fintanto che questo Pokémon è nella tua panchina, il costo di ritirata del tuo Pokémon attivo è ridotto di {C}{C}.",
+        "https://img.cardcorpus.com/s1/960/1fbe3b6a4fc90815d5e844ee4d422efa.avif"
       ]
     }
   },
@@ -11754,6 +11758,13 @@
         "Cerca nel tuo mazzo una carta Stadio, mostrala al tuo avversario, e aggiungila alla tua mano. Poi rimischia le carte del tuo mazzo. Se c'è una carta Stadio in gioco, scartala.",
         "https://wiki.pokemoncentral.it/Palkia_(Incontri_Leggendari_26)"
       ]
+    },
+    "Roar of Time": {
+      "text": "Search your discard pile for 3 Pokémon, show them to your opponent, and put them on top of your deck. Shuffle your deck afterward. (If you don't have 3 Pokémon in your discard pile, this attack does nothing.)",
+      "nameIt": [
+        "Fragortempo",
+        "https://wiki.pokemoncentral.it/Darkrai_%28DP_Promo_24%29"
+      ]
     }
   },
   "pk-cc_dp-black-star-promos-dp26": {
@@ -12078,6 +12089,13 @@
       "textFr": [
         "Une seule fois lors de votre tour (avant votre attaque), lorsque vous placez Carchacrok NIV.X de votre main sur votre Carchacrok Actif, vous pouvez retirer à chacun de vos Pokémon SP tous leurs marqueurs de dégât.",
         "https://github.com/tcgdex/cards-database/blob/eb3a58d4f7d1c2bf08a08106d2ff04b81fc11560/data/Platinum/Supreme%20Victors/145.ts"
+      ]
+    },
+    "Dragon Rush": {
+      "text": "Discard 2 Energy attached to Garchomp C. Choose 1 of your opponent's Pokémon. This attack does 80 damage to that Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.) Garchomp C can't use Dragon Rush during your next turn.",
+      "nameIt": [
+        "Dragofuria",
+        "https://wiki.pokemoncentral.it/Dragofuria"
       ]
     }
   },
@@ -15253,6 +15271,13 @@
         "Une seule fois lors de votre tour (avant votre attaque), vous pouvez chercher dans votre deck une autre Deoxys ex et l'échanger avec Deoxys ex. (Toutes les cartes attachées à Deoxys ex, marqueurs de dégât, États Spéciaux et autres effets se trouvent maintenant sur le nouveau Pokémon.) Placez alors Deoxys ex au dessus de votre deck. Ensuite, mélangez votre deck. Vous ne pouvez pas utiliser plus d'1 Poké-Power Changement de forme par tour.",
         "https://github.com/tcgdex/cards-database/blob/eb3a58d4f7d1c2bf08a08106d2ff04b81fc11560/data/EX/Deoxys/97.ts"
       ]
+    },
+    "Energy Burst": {
+      "text": "Does 10 damage plus 10 more damage for each Energy attached to Deoxys ex and the Defending Pokémon.",
+      "textIt": [
+        "Infligge 10 danni più altri 10 danni per ogni Energia assegnata al Pokémon Difensore e a Deoxys ex.",
+        "https://img.cardcorpus.com/s1/960/72f06d8e5dba51c79b57a3fdee1f335f.avif"
+      ]
     }
   },
   "pk-cc_ex-deoxys-98": {
@@ -15389,6 +15414,10 @@
       "text": "Does 10 damage times the amount of Energy attached to all of your Pokémon (including Magneton).",
       "nameIt": [
         "Magnetoforza",
+        "https://img.cardcorpus.com/s1/960/025a085ea4c0f0b65af151afad380a69.avif"
+      ],
+      "textIt": [
+        "Infligge 10 danni per ogni Energia assegnata a tutti i tuoi Pokémon (incluso Magneton).",
         "https://img.cardcorpus.com/s1/960/025a085ea4c0f0b65af151afad380a69.avif"
       ]
     }
@@ -16763,6 +16792,10 @@
       "nameIt": [
         "Splendisole",
         "https://img.cardcorpus.com/s1/960/ceca730083b673c31a46010600584a98.avif"
+      ],
+      "textIt": [
+        "Cerca nella tua pila degli scarti una carta Stadio, mostrala al tuo avversario e aggiungila alla tua mano.",
+        "https://img.cardcorpus.com/s1/960/ceca730083b673c31a46010600584a98.avif"
       ]
     }
   },
@@ -16935,6 +16968,10 @@
       "nameIt": [
         "Posienergia",
         "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/PL2/PL2_IT_45.png"
+      ],
+      "textIt": [
+        "Lancia una moneta. Se esce testa, assegna una carta Energia {L} dalla tua mano a uno dei tuoi Pokémon.",
+        "https://img.cardcorpus.com/s1/960/19cdb47b8125c013be766d1b77506ec7.avif"
       ]
     }
   },
@@ -17273,6 +17310,10 @@
       "nameIt": [
         "Tanfo",
         "https://img.cardcorpus.com/s1/960/fa4d6bc2fbbfe28b48935a8359324f2d.avif"
+      ],
+      "textIt": [
+        "Fintanto che Muk è il tuo Pokémon Attivo, i Pokémon di ciascun giocatore non possono usare nessun Poké-Power.",
+        "https://img.cardcorpus.com/s1/960/fa4d6bc2fbbfe28b48935a8359324f2d.avif"
       ]
     }
   },
@@ -17394,6 +17435,10 @@
       "text": "Return an Energy card attached to Misdreavus to your hand. The Defending Pokémon is now Asleep.",
       "nameIt": [
         "Trance di Ritorno",
+        "https://img.cardcorpus.com/s1/960/9240fbdb1ecbb8ad6b53534c4692bf53.avif"
+      ],
+      "textIt": [
+        "Riprendi in mano una carta Energia assegnata a Misdreavus. Il Pokémon Difensore è Addormentato.",
         "https://img.cardcorpus.com/s1/960/9240fbdb1ecbb8ad6b53534c4692bf53.avif"
       ]
     }
@@ -17518,6 +17563,13 @@
       "nameIt": [
         "Aura Glaciale",
         "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/PL2/PL2_IT_27.png"
+      ]
+    },
+    "Ice Throw": {
+      "text": "If the Defending Pokémon is a Fighting Pokémon, this attack's base damage is 120 instead of 80.",
+      "textIt": [
+        "Se il Pokémon Difensore è un Pokémon {F}, il danno base di questo attacco è 120 anziché 80.",
+        "https://img.cardcorpus.com/s1/960/b01d2ed7bd6286fcbed1f6da91121d50.avif"
       ]
     }
   },
@@ -19897,6 +19949,10 @@
       "textIt": [
         "Lancia una moneta. Se esce testa, questo attacco infligge 40 danni più altri 40 danni al Pokémon Difensore e scarta tutte le carte Energia {L} assegnate a Raichu.",
         "https://wiki.pokemoncentral.it/Raichu_(EX_Team_Magma_vs_Team_Idro_13)"
+      ],
+      "nameIt": [
+        "Kerzap",
+        "https://img.cardcorpus.com/s1/960/ec3a3f90c9fd37be3b9f4bd82db7edf7.avif"
       ]
     }
   },
@@ -22342,6 +22398,13 @@
         "Raccogli Potere",
         "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/PL2/PL2_IT_47.png"
       ]
+    },
+    "Rear Spark": {
+      "text": "Does 20 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)",
+      "nameIt": [
+        "Retroscintilla",
+        "https://img.cardcorpus.com/s1/960/6f8787de6316bac4c6bc5ee58dde6381.avif"
+      ]
     }
   },
   "pk-cc_ex-trainer-kit-latias-3": {
@@ -22968,7 +23031,7 @@
   },
   "pk-cc_furious-fists-4": {
     "Giga Power": {
-      "text": "You may do 40 more damage. If you do, this Pokémon does 20 damage to itself. | When a Pokémon-EX has been Knocked Out, your opponent takes 2 Prize cards.",
+      "text": "You may do 40 more damage. If you do, this Pokémon does 20 damage to itself.",
       "textFr": [
         "Vous pouvez infliger 40 dégâts supplémentaires. Dans ce cas, ce Pokémon s'inflige 20 dégâts. | Lorsqu'un Pokémon-EX est mis K.O., l'adversaire récupère 2 cartes Récompense.",
         "https://assets.pokemon.com/assets/cms2-fr-fr/img/cards/web/XY3/XY3_FR_4.png"
@@ -22976,6 +23039,10 @@
       "nameFr": [
         "Giga Pouvoir",
         "https://assets.pokemon.com/assets/cms2-fr-fr/img/cards/web/XY3/XY3_FR_4.png"
+      ],
+      "textIt": [
+        "Puoi infliggere 40 danni in più. Se lo fai, questo Pokémon infligge 20 danni a se stesso.",
+        "https://img.cardcorpus.com/s1/960/8910e06458d9b8dfff0395ffbb585803.avif"
       ]
     }
   },
@@ -25779,6 +25846,13 @@
         "Tonnerre",
         "https://github.com/tcgdex/cards-database/blob/eb3a58d4f7d1c2bf08a08106d2ff04b81fc11560/data/HeartGold%20%26%20SoulSilver/HGSS%20Black%20Star%20Promos/HGSS03.ts"
       ]
+    },
+    "Recharge": {
+      "text": "Flip a coin. If heads, search your deck for a Lightning Energy card and attach it to Pikachu. Shuffle your deck afterward.",
+      "textIt": [
+        "Lancia una moneta. Se esce testa, cerca nel tuo mazzo una carta Energia {L} e assegnala a Pikachu. Poi rimischia le carte del tuo mazzo.",
+        "https://img.cardcorpus.com/s1/960/628447d6e6b890b26a5cb8b60c1ba188.avif"
+      ]
     }
   },
   "pk-cc_hgss-black-star-promos-hgss07": {
@@ -28473,6 +28547,10 @@
       "textIt": [
         "Una sola volta durante il tuo turno (prima del tuo attacco), se Unown ? è nella tua Panchina, puoi scegliere un Pokémon tra quelli che hai in mano e metterlo a faccia in giù. Il tuo avversario indovina il tipo di quel Pokémon. Scopri quella carta. Se il tuo avversario ha sbagliato, pesca una carta. Quindi, riprendi in mano quella carta.",
         "https://wiki.pokemoncentral.it/Unown_%3F_(Il_Risveglio_dei_Miti_82)"
+      ],
+      "nameIt": [
+        "?",
+        "https://img.cardcorpus.com/s1/960/062059d009cd03467e1453eb055012c9.avif"
       ]
     },
     "Hidden Power": {
@@ -28857,6 +28935,10 @@
       "textFr": [
         "Tant que ce Pokémon est sur votre Banc, les Pokémon ◇ (Prisme Étoile) en jeu (les vôtres et ceux de votre adversaire) ne peuvent pas attaquer et n'ont pas de talent.",
         "https://assets.pokemon.com/assets/cms2-fr-fr/img/cards/web/SM8/SM8_FR_93.png"
+      ],
+      "textIt": [
+        "Fintanto che questo Pokémon è nella tua panchina, i Pokémon ◇ (stella prisma) in gioco, sia tuoi che del tuo avversario, non possono attaccare e le loro abilità non hanno effetto.",
+        "https://img.cardcorpus.com/s1/960/6fc8d14a28a85e01356cadc0b0cf73f0.avif"
       ]
     }
   },
@@ -37234,6 +37316,13 @@
         "Qualsiasi danno inflitto a Pelipper dagli attacchi di Pokémon di Fase 2 (sia i tuoi che quelli del tuo avversario) è ridotto di 30 (dopo aver applicato Debolezza e Resistenza).",
         "https://wiki.pokemoncentral.it/Pelipper_%CE%B4_(POP_Serie_5_14)"
       ]
+    },
+    "Lightning Wing": {
+      "text": "Does 10 damage to 1 of your Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)",
+      "nameIt": [
+        "Alafulmine",
+        "https://img.cardcorpus.com/s1/960/94081301ae4a1cc74da9ea344decd349.avif"
+      ]
     }
   },
   "pk-cc_pop-series-5-16": {
@@ -37793,6 +37882,10 @@
       "text": "If you have Buizel in play, this attack does 10 damage to each of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)",
       "nameIt": [
         "Increspatura",
+        "https://img.cardcorpus.com/s1/960/ef21db00a9483fbdc36d2df60f349316.avif"
+      ],
+      "textIt": [
+        "Se hai Buizel in gioco, questo attacco infligge 10 danni a ciascuno dei Pokémon nella Panchina del tuo avversario. (Non applicare Debolezza e Resistenza ai Pokémon in Panchina.)",
         "https://img.cardcorpus.com/s1/960/ef21db00a9483fbdc36d2df60f349316.avif"
       ]
     }
@@ -44529,6 +44622,13 @@
         "Tonnerre",
         "https://github.com/tcgdex/cards-database/blob/eb3a58d4f7d1c2bf08a08106d2ff04b81fc11560/data/Sun%20%26%20Moon/SM%20Black%20Star%20Promos/SM108.ts"
       ]
+    },
+    "I Choose You!": {
+      "text": "Search your deck for a Pokémon, reveal it, and put it into your hand. Then, shuffle your deck.",
+      "nameIt": [
+        "Scelgo te!",
+        "https://img.cardcorpus.com/s1/960/5be2101f8060f6a77daca8ae67330ad8.avif"
+      ]
     }
   },
   "pk-cc_sm-black-star-promos-sm110": {
@@ -47389,6 +47489,10 @@
       "textIt": [
         "I danni degli attacchi di questo Pokémon non sono influenzati da alcun effetto presente sul Pokémon attivo del tuo avversario.",
         "https://images.pokedata.ovh/it/xybsp/"
+      ],
+      "nameIt": [
+        "Dotazione Affilata",
+        "https://img.cardcorpus.com/s1/960/308fc3e29f225af6e7b826e9dc4102ac.avif"
       ]
     }
   },
@@ -51771,6 +51875,10 @@
       "textFr": [
         "Une fois durant votre tour (avant votre attaque), vous pouvez tirer une carte. Si vous tirez une carte, choisissez-en une de votre main et placez-la sur le dessus de votre deck. Ce pouvoir ne peut être utilisé si Dragonite est Endormi, Confus ou Paralysé.",
         "https://github.com/tcgdex/cards-database/blob/eb3a58d4f7d1c2bf08a08106d2ff04b81fc11560/data/Base/Wizards%20Black%20Star%20Promos/5.ts"
+      ],
+      "textIt": [
+        "Una volta durante il tuo turno (prima di attaccare) puoi prendere una carta. In tal caso, scegli una carta tra quelle che hai in mano e mettila in cima al mazzo. Questo potere non può essere usato se Dragonite è Addormentato, Confuso o Paralizzato.",
+        "https://img.cardcorpus.com/s1/960/bb9caf04a52ce5cac6e91965f3f7a37b.avif"
       ]
     },
     "Supersonic Flight": {
@@ -52152,6 +52260,10 @@
       "textFr": [
         "Choisissez le type {G}, {R}, {W}, {L}, {P}, {F}, {D}, {M}, Fairy ou Dragon. Jusqu'à la fin de votre prochain tour, ce Pokémon est de ce type.",
         "https://github.com/tcgdex/cards-database/blob/eb3a58d4f7d1c2bf08a08106d2ff04b81fc11560/data/XY/XY%20Black%20Star%20Promos/XY116.ts"
+      ],
+      "textIt": [
+        "Scegli uno dei seguenti tipi: {G}, {R}, {W}, {L}, {P}, {F}, {D}, {M}, {Y} o {N}. Questo Pokémon è di quel tipo fino alla fine del tuo prossimo turno.",
+        "https://img.cardcorpus.com/s1/960/8b6a94765d4c3b8adbaa5c0da38a2cde.avif"
       ]
     }
   },
@@ -65701,6 +65813,10 @@
       "nameFr": [
         "Prisme Psy",
         "https://github.com/tcgdex/cards-database/blob/eb3a58d4f7d1c2bf08a08106d2ff04b81fc11560/data/Trainer%20kits/XY%20trainer%20Kit%20%28Latias%29/14.ts"
+      ],
+      "nameIt": [
+        "Psicoprisma",
+        "https://img.cardcorpus.com/s1/960/0c420967427bd7713a0b57ad74052311.avif"
       ]
     }
   },
@@ -65710,6 +65826,10 @@
       "nameFr": [
         "Soin Douillet",
         "https://github.com/tcgdex/cards-database/blob/eb3a58d4f7d1c2bf08a08106d2ff04b81fc11560/data/Mega%20Evolution/MEP%20Black%20Star%20Promos/019.ts"
+      ],
+      "nameIt": [
+        "Batuffocura",
+        "https://img.cardcorpus.com/s1/960/ffc6c15987f980f0f5f67ed463197cf0.avif"
       ]
     },
     "U-turn": {
@@ -65734,6 +65854,10 @@
       "textFr": [
         "Lancez une pièce. Si c'est face, cette attaque inflige 30 dégâts supplémentaires et le Pokémon Actif de votre adversaire est maintenant Confus.",
         "https://github.com/tcgdex/cards-database/blob/eb3a58d4f7d1c2bf08a08106d2ff04b81fc11560/data/Trainer%20kits/XY%20trainer%20Kit%20%28Noivern%29/13.ts"
+      ],
+      "nameIt": [
+        "Sonibazooka",
+        "https://img.cardcorpus.com/s1/960/12906f2d590d30a0a16bf7f8c06c2a3f.avif"
       ]
     },
     "Second Bite": {
@@ -69884,6 +70008,13 @@
         "Lancez une pièce. Si c'est pile, cette attaque ne fait rien.",
         "https://github.com/tcgdex/cards-database/blob/eb3a58d4f7d1c2bf08a08106d2ff04b81fc11560/data/Base/Wizards%20Black%20Star%20Promos/5.ts"
       ]
+    },
+    "Special Delivery": {
+      "text": "Once during your turn (before your attack), you may draw a card. If you do, choose a card from your hand and put it on top of your deck. This power can't be used if Dragonite is Asleep, Confused, or Paralyzed.",
+      "textIt": [
+        "Una volta durante il tuo turno (prima di attaccare) puoi prendere una carta. In tal caso, scegli una carta tra quelle che hai in mano e mettila in cima al mazzo. Questo potere non può essere usato se Dragonite è Addormentato, Confuso o Paralizzato.",
+        "https://img.cardcorpus.com/s1/960/bb9caf04a52ce5cac6e91965f3f7a37b.avif"
+      ]
     }
   },
   "pk-jp_mcdonald-s-pokemon-e-minimum-pack-009": {
@@ -69960,6 +70091,13 @@
       "textIt": [
         "Cerca nel tuo mazzo una carta Energia, mostrala al tuo avversario, e aggiungila alle carte che hai in mano. Poi rimischia le carte del tuo mazzo.",
         "https://assets.pokemon.com/assets/cms2-it-it/img/cards/web/DP5/DP5_IT_53.png"
+      ]
+    },
+    "Front Spark": {
+      "text": "Does 10 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)",
+      "nameIt": [
+        "Frontalscintilla",
+        "https://img.cardcorpus.com/s1/960/b8540d0e40b15e27a982bf13de992498.avif"
       ]
     }
   },
@@ -73139,6 +73277,13 @@
         "Visione Notturna",
         "https://img.cardcorpus.com/s1/960/81499557fd97045231a5332268662a28.avif"
       ]
+    },
+    "Limitation": {
+      "text": "Your opponent can't play any Supporter Cards from his or her hand during your opponent's next turn.",
+      "textIt": [
+        "Il tuo avversario non può giocare carte Supporter dalla sua mano durante il suo prossimo turno.",
+        "https://img.cardcorpus.com/s1/960/81499557fd97045231a5332268662a28.avif"
+      ]
     }
   },
   "pk-cc_ex-deoxys-24": {
@@ -73215,6 +73360,10 @@
       "text": "If Magcargo has at least 2 Fire Energy attached to it, the Defending Pokémon is now Burned.",
       "nameIt": [
         "Sfera Ardente",
+        "https://img.cardcorpus.com/s1/960/4737820b9ad90a0908980b4078904c1c.avif"
+      ],
+      "textIt": [
+        "Se Magcargo ha almeno 2 Energie {R} assegnate a sé, il Pokémon Difensore è Bruciato.",
         "https://img.cardcorpus.com/s1/960/4737820b9ad90a0908980b4078904c1c.avif"
       ]
     }
@@ -73392,6 +73541,10 @@
       "nameIt": [
         "Metalcolpo",
         "https://img.cardcorpus.com/s1/960/5b5e2992d7aa9d6d338432ef20ee9632.avif"
+      ],
+      "textIt": [
+        "Se il Pokémon Difensore ha un Poké-Body, questo attacco infligge 20 danni più altri 30 danni.",
+        "https://img.cardcorpus.com/s1/960/5b5e2992d7aa9d6d338432ef20ee9632.avif"
       ]
     }
   },
@@ -73485,6 +73638,10 @@
       "nameIt": [
         "Pestaggio Reattivo",
         "https://img.cardcorpus.com/s1/960/d7c4fa31d8d8fe7ab73d171af9125d89.avif"
+      ],
+      "textIt": [
+        "Se Shiftry ha carte Energia Reazione assegnate, il Pokémon Difensore è Confuso.",
+        "https://img.cardcorpus.com/s1/960/d7c4fa31d8d8fe7ab73d171af9125d89.avif"
       ]
     }
   },
@@ -73565,6 +73722,13 @@
       "text": "As long as you have Lunatone in play, each player's Colorless Pokémon (excluding Pokémon-ex) can't use any Poké-Powers.",
       "nameIt": [
         "Ombra Luna",
+        "https://img.cardcorpus.com/s1/960/848bd1dd79d6ed9e21656a5d7090acf8.avif"
+      ]
+    },
+    "Call for Family": {
+      "text": "Search your deck for a Lunatone and put it onto your Bench. Shuffle your deck afterward.",
+      "textIt": [
+        "Cerca nel tuo mazzo un Lunatone e mettilo nella tua Panchina. Poi rimescola il tuo mazzo.",
         "https://img.cardcorpus.com/s1/960/848bd1dd79d6ed9e21656a5d7090acf8.avif"
       ]
     }
@@ -73663,6 +73827,10 @@
       "nameIt": [
         "Bi-Bomba",
         "https://img.cardcorpus.com/s1/960/d0bf2e88adc42c2167c1b3828382af11.avif"
+      ],
+      "textIt": [
+        "Se Vibrava ha carte Energia Reazione assegnate, questo attacco infligge 20 danni più altri 20 danni.",
+        "https://img.cardcorpus.com/s1/960/d0bf2e88adc42c2167c1b3828382af11.avif"
       ]
     }
   },
@@ -73671,6 +73839,10 @@
       "text": "If Lileep has any React Energy cards attached to it, remove 2 damage counters from Lileep.",
       "nameIt": [
         "Tentacoli Morbidi",
+        "https://img.cardcorpus.com/s1/960/a97c46b662fdeba605380e0a94e3358d.avif"
+      ],
+      "textIt": [
+        "Se Lileep ha carte Energia Reazione assegnate, togli 2 segnalini danno da Lileep.",
         "https://img.cardcorpus.com/s1/960/a97c46b662fdeba605380e0a94e3358d.avif"
       ]
     }
@@ -73939,6 +74111,10 @@
       "nameIt": [
         "Occhiofango",
         "https://img.cardcorpus.com/s1/960/9099bb56bfdb9843bd4a95af090f29e8.avif"
+      ],
+      "textIt": [
+        "Infligge 10 danni per ogni carta Energia base assegnata a Claydol e al Pokémon Difensore.",
+        "https://img.cardcorpus.com/s1/960/9099bb56bfdb9843bd4a95af090f29e8.avif"
       ]
     },
     "Primal Pull": {
@@ -74063,6 +74239,10 @@
       "nameIt": [
         "Stella Arcobaleno",
         "https://img.cardcorpus.com/s1/960/b0806bdb67120929c596b1b99f4c3af9.avif"
+      ],
+      "textIt": [
+        "Infligge 50 danni più altri 10 danni per ogni tipo di Energia base assegnata al Pokémon Difensore.",
+        "https://img.cardcorpus.com/s1/960/b0806bdb67120929c596b1b99f4c3af9.avif"
       ]
     }
   },
@@ -74115,6 +74295,10 @@
       "nameIt": [
         "Marchio dell'Antichità",
         "https://img.cardcorpus.com/s1/960/2928a26a42c87bc4fada75e65576af4b.avif"
+      ],
+      "textIt": [
+        "Fintanto che Groudon ex è il tuo Pokémon Attivo, Kyogre ex e Rayquaza ex di ogni giocatore non possono attaccare.",
+        "https://img.cardcorpus.com/s1/960/2928a26a42c87bc4fada75e65576af4b.avif"
       ]
     }
   },
@@ -74123,6 +74307,13 @@
       "text": "You may show your hand to your opponent. If you do, this attack does 50 damage plus 10 more damage for each Energy card in your hand. After doing damage, shuffle the Energy cards back into your deck.",
       "nameIt": [
         "Super Maremoto",
+        "https://img.cardcorpus.com/s1/960/3af526042f77921b0f9e41266a5a6771.avif"
+      ]
+    },
+    "Mark of Antiquity": {
+      "text": "As long as Kyogre ex is your Active Pokémon, each player's Groudon ex and Rayquaza ex can't attack.",
+      "textIt": [
+        "Fintanto che Kyogre ex è il tuo Pokémon Attivo, Groudon ex e Rayquaza ex di ogni giocatore non possono attaccare.",
         "https://img.cardcorpus.com/s1/960/3af526042f77921b0f9e41266a5a6771.avif"
       ]
     }
@@ -74248,6 +74439,10 @@
       "nameIt": [
         "Recupero Dati",
         "https://img.cardcorpus.com/s1/960/f66d80a20f5b12b935417e5928f75919.avif"
+      ],
+      "textIt": [
+        "Se hai meno di 8 carte in mano, pesca fino ad avere 8 carte in mano.",
+        "https://img.cardcorpus.com/s1/960/f66d80a20f5b12b935417e5928f75919.avif"
       ]
     },
     "Scramble Trip": {
@@ -74326,6 +74521,10 @@
       "nameIt": [
         "Granfioritura",
         "https://img.cardcorpus.com/s1/960/23a48011045b8ddd27a1f95a52556a6c.avif"
+      ],
+      "textIt": [
+        "Se hai almeno 3 Bellossom in gioco, questo attacco infligge 50 danni più altri 50 danni.",
+        "https://img.cardcorpus.com/s1/960/23a48011045b8ddd27a1f95a52556a6c.avif"
       ]
     },
     "Green Dance": {
@@ -74392,6 +74591,13 @@
       "text": "Put 3 damage counters on the Defending Pokémon at the end of your opponent's next turn.",
       "nameIt": [
         "Spinarmatura",
+        "https://img.cardcorpus.com/s1/960/74691108ef534bb7efc99195ff029e17.avif"
+      ]
+    },
+    "Pop": {
+      "text": "Put 7 damage counters on Forretress. Move all Energy cards attached to Forretress to your Benched Pokémon in any way you like. (Ignore this effect if you don't have any Benched Pokémon.)",
+      "nameIt": [
+        "Schiocco",
         "https://img.cardcorpus.com/s1/960/74691108ef534bb7efc99195ff029e17.avif"
       ]
     }
@@ -74507,6 +74713,13 @@
         "Contronda",
         "https://img.cardcorpus.com/s1/960/7699cec2a4bf1ade647013eab4b76d83.avif"
       ]
+    },
+    "Delta Search": {
+      "text": "Search your deck for a Holon Energy card and attach it to Vaporeon. Shuffle your deck afterward.",
+      "textIt": [
+        "Cerca nel tuo mazzo una carta Energia Holon e assegnala a Vaporeon. Poi rimischia le carte del tuo mazzo.",
+        "https://img.cardcorpus.com/s1/960/7699cec2a4bf1ade647013eab4b76d83.avif"
+      ]
     }
   },
   "pk-cc_ex-delta-species-2": {
@@ -74532,6 +74745,10 @@
       "text": "If the Defending Pokémon is Pokémon-ex, that Pokémon can't attack during your opponent's next turn.",
       "nameIt": [
         "Zanna Delta",
+        "https://img.cardcorpus.com/s1/960/734bc724e87d850d55dd7a3dcff55ef2.avif"
+      ],
+      "textIt": [
+        "Se il Pokémon Difensore è un Pokémon-ex, quel Pokémon non può attaccare durante il prossimo turno del tuo avversario.",
         "https://img.cardcorpus.com/s1/960/734bc724e87d850d55dd7a3dcff55ef2.avif"
       ]
     },
@@ -74638,6 +74855,13 @@
         "Controbruciatura",
         "https://img.cardcorpus.com/s1/960/78e0c6d69dc2e401380b772645998528.avif"
       ]
+    },
+    "Delta Search": {
+      "text": "Search your deck for a Holon Energy card and attach it to Flareon. Shuffle your deck afterward.",
+      "textIt": [
+        "Cerca nel tuo mazzo una carta Energia Holon e assegnala a Flareon. Poi rimischia le carte del tuo mazzo.",
+        "https://img.cardcorpus.com/s1/960/78e0c6d69dc2e401380b772645998528.avif"
+      ]
     }
   },
   "pk-cc_ex-delta-species-56": {
@@ -74663,6 +74887,13 @@
       "text": "You may return an Energy card attached to Jolteon to your hand. If you do, this attack does 20 damage to 1 of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)",
       "nameIt": [
         "Controscintilla",
+        "https://img.cardcorpus.com/s1/960/6533b6831bcb0267287165ede1d6e568.avif"
+      ]
+    },
+    "Delta Search": {
+      "text": "Search your deck for a Holon Energy card and attach it to Jolteon. Shuffle your deck afterward.",
+      "textIt": [
+        "Cerca nel tuo mazzo una carta Energia Holon e assegnala a Jolteon. Poi rimischia le carte del tuo mazzo.",
         "https://img.cardcorpus.com/s1/960/6533b6831bcb0267287165ede1d6e568.avif"
       ]
     }
@@ -74694,6 +74925,13 @@
         "Velo di Holon",
         "https://img.cardcorpus.com/s1/960/4840edbb880cc3a006a2294e3eae6c01.avif"
       ]
+    },
+    "Delta Circle": {
+      "text": "Does 20 damage plus 10 more damage for each Pokémon you have in play that has δ on its card.",
+      "textIt": [
+        "Infligge 20 danni più altri 10 danni per ogni Pokémon con δ sulla sua carta che hai in gioco.",
+        "https://img.cardcorpus.com/s1/960/4840edbb880cc3a006a2294e3eae6c01.avif"
+      ]
     }
   },
   "pk-cc_ex-dragon-frontiers-10": {
@@ -74701,6 +74939,10 @@
       "text": "As long as Snorlax remains Asleep between turns, put 2 damage counters on 1 of the Defending Pokémon.",
       "nameIt": [
         "Assonnato",
+        "https://img.cardcorpus.com/s1/960/7818cb3da85aea2e018426a6eb03e067.avif"
+      ],
+      "textIt": [
+        "Fintanto che Snorlax resta Addormentato tra un turno e l'altro, metti 2 segnalini danno su 1 dei Pokémon Difensori.",
         "https://img.cardcorpus.com/s1/960/7818cb3da85aea2e018426a6eb03e067.avif"
       ]
     }
@@ -74926,6 +75168,13 @@
         "Caricamica",
         "https://img.cardcorpus.com/s1/960/8432b57ff5fd54ca6fb5bc6fc7f744a9.avif"
       ]
+    },
+    "Power Crush": {
+      "text": "If the Defending Pokémon is Knocked Out by this attack, discard 2 Fire Energy attached to Latias ex.",
+      "nameIt": [
+        "Sgretolapotere",
+        "https://img.cardcorpus.com/s1/960/8432b57ff5fd54ca6fb5bc6fc7f744a9.avif"
+      ]
     }
   },
   "pk-cc_ex-dragon-frontiers-99": {
@@ -75041,6 +75290,13 @@
         "Metti 2 segnalini danno su ogni Pokémon Difensore.",
         "https://img.cardcorpus.com/s1/960/11ba8627ec98ec3369347a707683f2ac.avif"
       ]
+    },
+    "Backspin": {
+      "text": "After your attack, you may discard 1 Energy card attached to Forretress. If you do, switch Forretress with 1 of your Benched Pokémon.",
+      "nameIt": [
+        "Retroeffetto",
+        "https://img.cardcorpus.com/s1/960/11ba8627ec98ec3369347a707683f2ac.avif"
+      ]
     }
   },
   "pk-cc_ex-dragon-3": {
@@ -75059,6 +75315,13 @@
         "Energidoccia",
         "https://img.cardcorpus.com/s1/960/7d0e69b4566ac6a226d07f55c7650db8.avif"
       ]
+    },
+    "Rainbow Burn": {
+      "text": "Does 30 damage plus 10 more damage for each type of basic Energy card attached to Flygon.",
+      "textIt": [
+        "Infliggi 30 danni più altri 10 danni per ogni tipo di carta Energia Base, se ne ha, assegnata a Flygon.",
+        "https://img.cardcorpus.com/s1/960/7d0e69b4566ac6a226d07f55c7650db8.avif"
+      ]
     }
   },
   "pk-cc_ex-dragon-5": {
@@ -75066,6 +75329,10 @@
       "text": "Does 20 damage plus 10 more damage for each damage counter on all of your Active Pokémon.",
       "nameIt": [
         "Vendicaroccia",
+        "https://img.cardcorpus.com/s1/960/47c6bdd2bf3178503edc813d5edbc487.avif"
+      ],
+      "textIt": [
+        "Infliggi 20 danni più altri 10 danni per ogni segnalino danno presente su tutti i tuoi Pokémon Attivi.",
         "https://img.cardcorpus.com/s1/960/47c6bdd2bf3178503edc813d5edbc487.avif"
       ]
     }
@@ -75143,6 +75410,10 @@
       "nameIt": [
         "Montagna Fusa",
         "https://img.cardcorpus.com/s1/960/c45e02d920a1eb2192bf01107dda0e72.avif"
+      ],
+      "textIt": [
+        "Scarta la prima carta dalla cima del tuo mazzo. Se quella carta è una carta Energia Base, assegnala a Magcargo ex.",
+        "https://img.cardcorpus.com/s1/960/c45e02d920a1eb2192bf01107dda0e72.avif"
       ]
     }
   },
@@ -75161,6 +75432,10 @@
       "nameIt": [
         "Spirale",
         "https://img.cardcorpus.com/s1/960/0f51c9f92fb8041c97178f46deab4149.avif"
+      ],
+      "textIt": [
+        "Fintanto che Poliwrath è il tuo Pokémon Attivo, i Pokémon Confusi del tuo avversario non possono ritirarsi.",
+        "https://img.cardcorpus.com/s1/960/0f51c9f92fb8041c97178f46deab4149.avif"
       ]
     }
   },
@@ -75178,6 +75453,10 @@
       "text": "You may move any number of Lightning Energy cards attached to Raichu to another of your Pokémon.",
       "nameIt": [
         "Tuonoriflesso",
+        "https://img.cardcorpus.com/s1/960/c8685388a137e102952e6010a9d4517f.avif"
+      ],
+      "textIt": [
+        "Puoi spostare un qualsiasi numero di carte Energia {L} assegnate a Raichu su un altro dei tuoi Pokémon.",
         "https://img.cardcorpus.com/s1/960/c8685388a137e102952e6010a9d4517f.avif"
       ]
     }
@@ -75259,6 +75538,10 @@
       "text": "If you have less than 4 cards in your hand, draw cards until you have 4 cards in your hand.",
       "nameIt": [
         "Recupero Dati",
+        "https://img.cardcorpus.com/s1/960/fad98d1b6eedb59b5e1d0bbc919f0047.avif"
+      ],
+      "textIt": [
+        "Se hai meno di 4 carte in mano, pesca delle carte finché non hai 4 carte in mano.",
         "https://img.cardcorpus.com/s1/960/fad98d1b6eedb59b5e1d0bbc919f0047.avif"
       ]
     }
@@ -75417,6 +75700,13 @@
         "Ozonofiammata",
         "https://img.cardcorpus.com/s1/960/0988fa63831bbf01d7fc33dd5f18c4ba.avif"
       ]
+    },
+    "Delta Search": {
+      "text": "Search your deck for a Holon Energy card and attach it to Rayquaza. Shuffle your deck afterward.",
+      "textIt": [
+        "Cerca nel tuo mazzo una carta Energia Holon e assegnala a Rayquaza. Poi rimescola il tuo mazzo.",
+        "https://img.cardcorpus.com/s1/960/0988fa63831bbf01d7fc33dd5f18c4ba.avif"
+      ]
     }
   },
   "pk-cc_ex-holon-phantoms-19": {
@@ -75542,6 +75832,10 @@
       "nameIt": [
         "Corpodipiuma",
         "https://img.cardcorpus.com/s1/960/088f77961720e142b1ef5fe2b88c1a70.avif"
+      ],
+      "textIt": [
+        "Fintanto che Swablu è nella tua Panchina, previeni tutto il danno inflitto a Swablu dagli attacchi dell'avversario.",
+        "https://img.cardcorpus.com/s1/960/088f77961720e142b1ef5fe2b88c1a70.avif"
       ]
     }
   },
@@ -75619,6 +75913,10 @@
       "nameIt": [
         "Sospeso nell'Aria",
         "https://img.cardcorpus.com/s1/960/05f3a54c6bf0b23d90ef8afb67f249ac.avif"
+      ],
+      "textIt": [
+        "Paghi {C} in meno per ritirare i tuoi Jigglypuff, Wigglytuff, Wigglytuff ex, e Igglybuff.",
+        "https://img.cardcorpus.com/s1/960/05f3a54c6bf0b23d90ef8afb67f249ac.avif"
       ]
     }
   },
@@ -75636,6 +75934,13 @@
       "text": "All Energy cards that provide only Colorless Energy attached to your Grass Pokémon provide Grass Energy instead.",
       "nameIt": [
         "Clorofilla",
+        "https://img.cardcorpus.com/s1/960/87946713015bfb235cbf77ad53938c2b.avif"
+      ]
+    },
+    "Toxic Sleep": {
+      "text": "The Defending Pokémon is now Asleep and Poisoned. Put 2 damage counters instead of 1 on the Defending Pokémon between turns.",
+      "nameIt": [
+        "Sonnotossina",
         "https://img.cardcorpus.com/s1/960/87946713015bfb235cbf77ad53938c2b.avif"
       ]
     }
@@ -75733,6 +76038,13 @@
       ],
       "nameIt": [
         "Catenaccio",
+        "https://img.cardcorpus.com/s1/960/8f966c80ea14d88ee4c4afd3599c3d64.avif"
+      ]
+    },
+    "Tripping Turn": {
+      "text": "The Defending Pokémon is now Confused. You may switch Dunsparce with 1 of your Benched Pokémon.",
+      "nameIt": [
+        "Girata Sgambettante",
         "https://img.cardcorpus.com/s1/960/8f966c80ea14d88ee4c4afd3599c3d64.avif"
       ]
     }
@@ -75900,6 +76212,10 @@
       "nameIt": [
         "Barriera Energetica",
         "https://img.cardcorpus.com/s1/960/e66bc0090db1da2760f39a76453330c7.avif"
+      ],
+      "textIt": [
+        "Se Mr. Mime viene danneggiato da un attacco, riduci quel danno di 10 per ogni carta Energia Base assegnata a Mr. Mime. Usando Barriera Energetica il danno può essere ridotto al massimo di 20 danni.",
+        "https://img.cardcorpus.com/s1/960/e66bc0090db1da2760f39a76453330c7.avif"
       ]
     }
   },
@@ -75908,6 +76224,10 @@
       "text": "Search your deck for Porygon2, show it to your opponent, and put it into your hand. Shuffle your deck afterward.",
       "nameIt": [
         "Aggiornamento Versione",
+        "https://img.cardcorpus.com/s1/960/6d10076e6ac1685580beda07ab8d6ef0.avif"
+      ],
+      "textIt": [
+        "Cerca nel tuo mazzo Porygon2, mostralo al tuo avversario e aggiungilo alle carte che hai in mano. Poi rimischia le carte del tuo mazzo.",
         "https://img.cardcorpus.com/s1/960/6d10076e6ac1685580beda07ab8d6ef0.avif"
       ]
     }
@@ -75918,6 +76238,10 @@
       "nameIt": [
         "Spostaduo",
         "https://img.cardcorpus.com/s1/960/f256a0e9392013651d0e8e6955f6c6b1.avif"
+      ],
+      "textIt": [
+        "Cerca nella tua pila degli scarti fino a 2 carte Energia base e assegnale a 1 dei tuoi Pokémon.",
+        "https://img.cardcorpus.com/s1/960/f256a0e9392013651d0e8e6955f6c6b1.avif"
       ]
     }
   },
@@ -75926,6 +76250,10 @@
       "text": "Discard all Fire Energy attached to Infernape. This attack does 40 damage times the amount of Fire Energy you discarded.",
       "nameIt": [
         "Megalode",
+        "https://img.cardcorpus.com/s1/960/61da32c779ef888f6ddf7e757ac14ae3.avif"
+      ],
+      "textIt": [
+        "Scarta tutte le Energie {R} assegnate a Infernape. Questo attacco infligge 40 danni per ogni Energia {R} che hai scartato.",
         "https://img.cardcorpus.com/s1/960/61da32c779ef888f6ddf7e757ac14ae3.avif"
       ]
     }
@@ -75936,6 +76264,17 @@
       "nameIt": [
         "Invertitempo",
         "https://img.cardcorpus.com/s1/960/a52ea2d27ba63765dd06665aff03bac0.avif"
+      ],
+      "textIt": [
+        "Una sola volta, durante il tuo turno, quando metti Celebi ex in Panchina dalla tua mano, puoi cercare una carta nella pila degli scarti, poi mostrarla al tuo avversario e metterla in cima al tuo mazzo.",
+        "https://img.cardcorpus.com/s1/960/a52ea2d27ba63765dd06665aff03bac0.avif"
+      ]
+    },
+    "Psychic Shield": {
+      "text": "Prevent all effects of attacks, including damage, done to Celebi ex by your opponent's Pokémon-ex during your opponent's next turn.",
+      "textIt": [
+        "Previeni tutti gli effetti degli attacchi, incluso il danno, inflitti a Celebi ex dai Pokémon-ex del tuo avversario durante il suo prossimo turno.",
+        "https://img.cardcorpus.com/s1/960/a52ea2d27ba63765dd06665aff03bac0.avif"
       ]
     }
   },
@@ -75944,6 +76283,10 @@
       "text": "Discard 2 Energy attached to Garchomp and this attack does 10 damage to each of your opponent's Benched Pokémon. (Don't apply Weakness and Resistance for Benched Pokémon.)",
       "nameIt": [
         "Spadajet",
+        "https://img.cardcorpus.com/s1/960/44eceffa012a9b566c593c398dc6147b.avif"
+      ],
+      "textIt": [
+        "Scarta 2 Energie assegnate a Garchomp e questo attacco infligge 10 danni a ciascuno dei Pokémon nella Panchina del tuo avversario. (Non applicare Debolezza e Resistenza ai Pokémon in Panchina.)",
         "https://img.cardcorpus.com/s1/960/44eceffa012a9b566c593c398dc6147b.avif"
       ]
     }
@@ -75961,6 +76304,10 @@
       "nameIt": [
         "Sonnolenza",
         "https://img.cardcorpus.com/s1/960/071c0f6b7c179c1e09b50cd3a92f6aac.avif"
+      ],
+      "textIt": [
+        "Se hai Piplup in gioco, questo attacco infligge 40 danni più altri 20 danni e il Pokémon Difensore è Addormentato.",
+        "https://img.cardcorpus.com/s1/960/071c0f6b7c179c1e09b50cd3a92f6aac.avif"
       ]
     }
   },
@@ -75970,6 +76317,10 @@
       "nameIt": [
         "Acqualuce",
         "https://img.cardcorpus.com/s1/960/1c6b8028d014cb64b7155d3812436ccb.avif"
+      ],
+      "textIt": [
+        "Scegli 1 dei Pokémon del tuo avversario. Questo attacco infligge 20 danni a quel Pokémon. (Non applicare Debolezza e Resistenza ai Pokémon in Panchina.) Quindi, togli da Manaphy un numero di segnalini danno pari al danno inflitto a quel Pokémon.",
+        "https://img.cardcorpus.com/s1/960/1c6b8028d014cb64b7155d3812436ccb.avif"
       ]
     }
   },
@@ -75978,6 +76329,10 @@
       "text": "If you have Pachirisu in play, flip a coin. If heads, prevent all effects of an attack, including damage, done to Buizel during your opponent's next turn.",
       "nameIt": [
         "Super-rapido",
+        "https://img.cardcorpus.com/s1/960/58295f479563d145de0eac98015b80c3.avif"
+      ],
+      "textIt": [
+        "Se hai Pachirisu in gioco, lancia una moneta. Se esce testa, previeni tutti gli effetti di un attacco, incluso il danno, inflitti a Buizel durante il prossimo turno del tuo avversario.",
         "https://img.cardcorpus.com/s1/960/58295f479563d145de0eac98015b80c3.avif"
       ]
     }
@@ -76153,6 +76508,10 @@
       "textIt": [
         "Se Registeel ex è in gioco, questo attacco infligge 40 danni più altri 20 danni.",
         "https://img.cardcorpus.com/s1/960/599bb7721803d9c4fc1c900b50a7b2e8.avif"
+      ],
+      "nameIt": [
+        "Metallopressa",
+        "https://img.cardcorpus.com/s1/960/599bb7721803d9c4fc1c900b50a7b2e8.avif"
       ]
     }
   },
@@ -76161,6 +76520,13 @@
       "text": "Move 1 basic Energy card attached to Milotic ex to 1 of your Benched Pokémon.",
       "textIt": [
         "Sposta 1 Energia base assegnata a Milotic ex ad uno dei tuoi Pokémon in Panchina.",
+        "https://img.cardcorpus.com/s1/960/c22daab8c738d0766bc1b57f90db35cc.avif"
+      ]
+    },
+    "Mystic Scale": {
+      "text": "As long as Milotic ex is in play, each player can't play any Technical Machine cards from his or her hand. Discard all Technical Machine cards in play (both yours and your opponent's).",
+      "nameIt": [
+        "Mistiscaglia",
         "https://img.cardcorpus.com/s1/960/c22daab8c738d0766bc1b57f90db35cc.avif"
       ]
     }
@@ -76206,6 +76572,406 @@
       "nameIt": [
         "Alapsiche",
         "https://img.cardcorpus.com/s1/960/f6e93a7486419df3f08038f73f124c4f.avif"
+      ]
+    }
+  },
+  "pk-cc_ex-hidden-legends-97": {
+    "Crystal Body": {
+      "text": "Prevent all effects of attacks, except damage, done to Regice ex by the Attacking Pokémon.",
+      "textIt": [
+        "Previeni tutti gli effetti degli attacchi, escluso il danno, inflitti a Regice ex dal Pokémon Attaccante.",
+        "https://img.cardcorpus.com/s1/960/c0aaf1d0084f08ec9509545b92808af3.avif"
+      ]
+    }
+  },
+  "pk-cc_ex-unseen-forces-104": {
+    "Rainbow Burn": {
+      "text": "Does 10 damage plus 20 more damage for each type of basic Energy card attached to Ho-Oh ex.",
+      "textIt": [
+        "Infligge 10 danni più altri 20 danni per ogni tipo di carta Energia base assegnata a Ho-Oh ex.",
+        "https://img.cardcorpus.com/s1/960/27e1ba8670454a3e0358d8d106e2653c.avif"
+      ]
+    }
+  },
+  "pk-cc_ex-legend-maker-19": {
+    "Dual Armor": {
+      "text": "As long as Lanturn has any Water Energy attached to it, Lanturn is both Water and Lightning type.",
+      "textIt": [
+        "Fintanto che Lanturn ha Energie {W} assegnate, Lanturn è sia di tipo {W} che {L}.",
+        "https://img.cardcorpus.com/s1/960/91bea1848bc17cdbb0783c769477f856.avif"
+      ]
+    }
+  },
+  "pk-cc_ex-unseen-forces-13": {
+    "Dual Armor": {
+      "text": "As long as Slowbro has any Psychic Energy attached to it, Slowbro is both Water and Psychic type.",
+      "textIt": [
+        "Fintanto che Slowbro ha Energie {P} assegnate a sé, Slowbro è sia di tipo {W} che {P}.",
+        "https://img.cardcorpus.com/s1/960/a97a9ce0009031f15b5195d63642b440.avif"
+      ]
+    }
+  },
+  "pk-cc_ex-legend-maker-86": {
+    "Safeguard": {
+      "text": "Prevent all effects of attacks, including damage, done to Dustox ex by your opponent's Pokémon-ex.",
+      "textIt": [
+        "Previeni tutti gli effetti degli attacchi, incluso il danno, inflitti a Dustox ex dai Pokémon-ex del tuo avversario.",
+        "https://img.cardcorpus.com/s1/960/a9cef7495fd2bacb93401475394dd81f.avif"
+      ]
+    }
+  },
+  "pk-cc_ex-dragon-94": {
+    "Energy Stream": {
+      "text": "Flip a coin. If heads, search your discard pile for a basic Energy card and attach it to Latios ex.",
+      "textIt": [
+        "Lancia una moneta. Se esce testa, cerca nella tua pila degli scarti una carta Energia Base e assegnala a Latios ex.",
+        "https://img.cardcorpus.com/s1/960/d14749700932ffd73d398425079cfa7d.avif"
+      ]
+    }
+  },
+  "pk-cc_ex-legend-maker-24": {
+    "Shining Horn": {
+      "text": "As long as Pinsir is the only Pokémon you have in play, your opponent's Basic Pokémon can't attack.",
+      "textIt": [
+        "Fintanto che Pinsir è il solo Pokémon che hai in gioco, i Pokémon Base del tuo avversario non possono attaccare.",
+        "https://img.cardcorpus.com/s1/960/dbad090b6c0f73c731ed0f5400f400fb.avif"
+      ]
+    }
+  },
+  "pk-cc_ex-unseen-forces-41": {
+    "Dual Armor": {
+      "text": "As long as Magcargo has any Fighting Energy attached to it, Magcargo is both Fire and Fighting type.",
+      "textIt": [
+        "Fintanto che Magcargo ha Energie {F} assegnate a sé, Magcargo è sia di tipo {R} che {F}.",
+        "https://img.cardcorpus.com/s1/960/ebf7728edc1a5a41dada44cc121f5824.avif"
+      ]
+    }
+  },
+  "pk-cc_ex-delta-species-55": {
+    "Shining Horn": {
+      "text": "As long as Skarmory is the only Pokémon you have in play, your opponent's Basic Pokémon can't attack.",
+      "textIt": [
+        "Fintanto che Skarmory è l'unico Pokémon che hai in gioco, i Pokémon Base del tuo avversario non possono attaccare.",
+        "https://img.cardcorpus.com/s1/960/6c695d2022e4d9128f1e5a84a25585af.avif"
+      ]
+    }
+  },
+  "pk-cc_ex-crystal-guardians-27": {
+    "Echo Draw": {
+      "text": "Once during your turn (before your attack), you may draw a card. This power can't be used if Swampert is affected by a Special Condition.",
+      "nameIt": [
+        "Eco di Pesca",
+        "https://img.cardcorpus.com/s1/960/8100dd30db3d12e2c4c30ded6511b7f2.avif"
+      ]
+    }
+  },
+  "pk-cc_ex-delta-species-27": {
+    "Delta Storm": {
+      "text": "As long as Sandslash is your Active Pokémon, put 1 damage counter on each of your opponent's Pokémon-ex between turns.",
+      "nameIt": [
+        "Tempesta Delta",
+        "https://img.cardcorpus.com/s1/960/c95959b747371e31ce793ec25212baa7.avif"
+      ]
+    }
+  },
+  "pk-cc_ex-emerald-95": {
+    "Wise Aura": {
+      "text": "As long as Medicham ex is your Active Pokémon, each Pokémon (excluding Pokémon-ex) (both yours and your opponent's) can't use any Poké-Powers.",
+      "nameIt": [
+        "Aura di Saggezza",
+        "https://img.cardcorpus.com/s1/960/2a73b753cc3a83de12f8b04637504591.avif"
+      ]
+    },
+    "Sky Kick": {
+      "text": "If the Defending Pokémon has Fighting Resistance, this attack does 60 damage plus 40 more damage.",
+      "nameIt": [
+        "Calcio Celeste",
+        "https://img.cardcorpus.com/s1/960/2a73b753cc3a83de12f8b04637504591.avif"
+      ]
+    }
+  },
+  "pk-cc_ex-emerald-98": {
+    "Iceberg Crush": {
+      "text": "If Regirock ex is in play, flip a coin. If heads, discard 1 Energy card attached to the Defending Pokémon.",
+      "nameIt": [
+        "Stritoliceberg",
+        "https://img.cardcorpus.com/s1/960/e10f5db795205d010fba9e019d2e46f5.avif"
+      ]
+    }
+  },
+  "pk-cc_ex-firered-leafgreen-13": {
+    "Fiery Aura": {
+      "text": "As long as Rapidash is your Active Pokémon, put 4 damage counters instead of 2 on Burned Pokémon between turns.",
+      "nameIt": [
+        "Aura Ardente",
+        "https://img.cardcorpus.com/s1/960/0489bcd9909c36298f5ee2536175b4d4.avif"
+      ]
+    }
+  },
+  "pk-cc_ex-holon-phantoms-10": {
+    "Dragon Curse": {
+      "text": "Once during your turn (before your attack), if Kingdra is your Active Pokémon, you may put 2 damage counters on 1 of your opponent's Pokémon with δ on its card. This power can't be used if Kingdra is affected by a Special Condition.",
+      "nameIt": [
+        "Maledizione del Drago",
+        "https://img.cardcorpus.com/s1/960/05784160aac1db88f92d3ba12d7e9cfd.avif"
+      ]
+    }
+  },
+  "pk-cc_ex-holon-phantoms-35": {
+    "Primal Light": {
+      "text": "Once during your turn (before your attack), you may search your deck for a basic Energy card, show it to your opponent, and put it into your hand. Shuffle your deck afterward. This power can't be used if Aerodactyl is affected by a Special Condition.",
+      "nameIt": [
+        "Luce Primordiale",
+        "https://img.cardcorpus.com/s1/960/861d4219fb33cf7ad5be9777b8d9c0a0.avif"
+      ]
+    }
+  },
+  "pk-cc_ex-legend-maker-10": {
+    "Type Change": {
+      "text": "Once during your turn (before your attack), you may choose 1 of the Defending Pokémon. Mew is the same type as that Pokémon (all if that Pokémon is more than 1 type) until the end of your turn. This power can't be used if Mew is affected by a Special Condition.",
+      "nameIt": [
+        "Cambiatipo",
+        "https://img.cardcorpus.com/s1/960/05662258600fdccfb85cf5c21cdef561.avif"
+      ]
+    }
+  },
+  "pk-cc_ex-legend-maker-28": {
+    "Shadow Tag": {
+      "text": "Put 7 damage counters on the Defending Pokémon at the end of your opponent's next turn.",
+      "nameIt": [
+        "Pedinombra",
+        "https://img.cardcorpus.com/s1/960/63d86da7b92a2e1e674f9bb4348f75ef.avif"
+      ]
+    }
+  },
+  "pk-cc_ex-legend-maker-51": {
+    "Clamp Splash": {
+      "text": "",
+      "nameIt": [
+        "Molluscosplash",
+        "https://img.cardcorpus.com/s1/960/dfeea3d5862dba0580f6fd92bb8ae4ee.avif"
+      ]
+    }
+  },
+  "pk-cc_call-of-legends-2": {
+    "Cell Storm": {
+      "text": "Discard 2 Psychic Energy attached to Deoxys and remove 6 damage counters from Deoxys.",
+      "textIt": [
+        "Scarta 2 Energie {P} assegnate a Deoxys e togli 6 segnalini danno da Deoxys.",
+        "https://img.cardcorpus.com/s1/960/dd64697a396b21a7734b30decf2c720c.avif"
+      ]
+    }
+  },
+  "pk-cc_call-of-legends-sl1": {
+    "Cell Storm": {
+      "text": "Discard 2 Psychic Energy attached to Deoxys and remove 6 damage counters from Deoxys.",
+      "textIt": [
+        "Scarta 2 Energie {P} assegnate a Deoxys e togli 6 segnalini danno da Deoxys.",
+        "https://img.cardcorpus.com/s1/960/a0adab59ff81bf858f6a4651b7f8f68e.avif"
+      ]
+    }
+  },
+  "pk-cc_call-of-legends-sl11": {
+    "Extreme Speed": {
+      "text": "Suicune's Retreat Cost is Colorless less for each Water Energy attached to Suicune.",
+      "textIt": [
+        "Il Costo di Ritirata di Suicune è ridotto di {C} per ogni Energia {W} assegnata a Suicune.",
+        "https://img.cardcorpus.com/s1/960/e96f3e9617674e5fbc5d9338ef302a20.avif"
+      ]
+    }
+  },
+  "pk-cc_hidden-fates-6": {
+    "Guillotine-GX": {
+      "text": "(You can't use more than 1 GX attack in a game.)",
+      "nameIt": [
+        "Ghigliottina-GX",
+        "https://img.cardcorpus.com/s1/960/acb029d2172923f39780aa822614abd7.avif"
+      ]
+    }
+  },
+  "pk-cc_majestic-dawn-40": {
+    "Volt Crush": {
+      "text": "Flip a coin. If heads, discard an Energy attached to Manectric and this attack does 40 damage plus 30 more damage.",
+      "textIt": [
+        "Lancia una moneta. Se esce testa, scarta una Energia assegnata a Manectric e questo attacco infligge 40 danni più altri 30 danni.",
+        "https://img.cardcorpus.com/s1/960/7d083017912778ab96c00e3c6c908aa6.avif"
+      ]
+    }
+  },
+  "pk-cc_pop-series-3-17": {
+    "Golden Wing": {
+      "text": "If Ho-Oh ex would be Knocked Out by damage from an opponent's attack, you may move up to 2 Energy attached to Ho-Oh ex to your Pokémon in any way you like.",
+      "textIt": [
+        "Se Ho-Oh ex viene messo K.O. dal danno di un attacco dell'avversario, puoi spostare fino a 2 Energie assegnate a Ho-Oh ex ai tuoi altri Pokémon in qualunque modo preferisci.",
+        "https://img.cardcorpus.com/s1/960/f6612c5e6281b4850cda4d92e127b37d.avif"
+      ]
+    }
+  },
+  "pk-cc_pop-series-4-16": {
+    "Expand": {
+      "text": "During your opponent's next turn, any damage done to Wobbuffet is reduced by 20 (after applying Weakness and Resistance).",
+      "textIt": [
+        "Durante il prossimo turno del tuo avversario, qualsiasi danno inflitto a Wobbuffet da attacchi è ridotto di 20 (dopo aver applicato Debolezza e Resistenza).",
+        "https://img.cardcorpus.com/s1/960/6927f98376e1668c253171a3e4b36f37.avif"
+      ]
+    }
+  },
+  "pk-cc_pop-series-4-2": {
+    "Crystal Laser": {
+      "text": "During your next turn, Deoxys's attacks do 40 more damage to the Defending Pokémon (before applying Weakness and Resistance).",
+      "textIt": [
+        "Durante il tuo prossimo turno, gli attacchi di Deoxys infliggono altri 40 danni al Pokémon Difensore (prima di applicare Debolezza e Resistenza).",
+        "https://img.cardcorpus.com/s1/960/5f0e4bf3d0dc05451ea8ef83faabae7a.avif"
+      ]
+    }
+  },
+  "pk-cc_pop-series-4-4": {
+    "Reactive Barrier": {
+      "text": "As long as Mew has any React Energy cards attached to it, prevent all effects, excluding damage, done to Mew by attacks from your opponent's Pokémon.",
+      "nameIt": [
+        "Barriera Reattiva",
+        "https://img.cardcorpus.com/s1/960/7368ef96ac25fa546d1d893a508a1e25.avif"
+      ],
+      "textIt": [
+        "Fintanto che Mew ha carte Energia Reazione assegnate, previeni tutti gli effetti, escluso il danno, inflitti a Mew dagli attacchi dei Pokémon del tuo avversario.",
+        "https://img.cardcorpus.com/s1/960/7368ef96ac25fa546d1d893a508a1e25.avif"
+      ]
+    }
+  },
+  "pk-cc_sm-black-star-promos-sm236": {
+    "Spiky Storm-GX": {
+      "text": "This attack does 100 damage to each of your opponent's Pokémon that has any damage counters on it. (You can't use more than 1 GX attack in a game.)",
+      "textIt": [
+        "Questo attacco infligge 100 danni a ciascuno dei Pokémon del tuo avversario che abbia dei segnalini danno. (Non puoi usare più di un attacco GX a partita.)",
+        "https://img.cardcorpus.com/s1/960/ef0b8ee86a0644e2bae5dd3e35e995e4.avif"
+      ]
+    }
+  },
+  "pk-cc_steam-siege-42": {
+    "Double Thread": {
+      "text": "This attack does 30 damage to 2 of your opponent's Pokémon. Also apply Weakness and Resistance for Benched Pokémon.",
+      "textIt": [
+        "Questo attacco infligge 30 danni a due dei Pokémon del tuo avversario. Dovrai applicare debolezza e resistenza anche ai Pokémon in panchina.",
+        "https://img.cardcorpus.com/s1/960/0ed4f4d27562144f89c9fccb0b2ea6f9.avif"
+      ]
+    }
+  },
+  "pk-cc_swsh-black-star-promos-swsh144": {
+    "Shadow Knife": {
+      "text": "When you play this Pokémon from your hand onto your Bench during your turn, you may put 1 damage counter on 1 of your opponent's Pokémon.",
+      "nameIt": [
+        "Pugnale d’Ombra",
+        "https://img.cardcorpus.com/s1/960/3c81ec15ff39abf43d633d50120c2291.avif"
+      ]
+    }
+  },
+  "pk-cc_wizards-black-star-promos-31": {
+    "Eek": {
+      "text": "Draw 2 cards.",
+      "nameIt": [
+        "Eek",
+        "https://img.cardcorpus.com/s1/960/000e66bccc5481d8059783e0320791f0.avif"
+      ]
+    }
+  },
+  "pk-cc_call-of-legends-39": {
+    "Swords Dance": {
+      "text": "During your next turn, Zangoose's Lost Claw attack's base damage is 60.",
+      "textIt": [
+        "Durante il tuo prossimo turno, il danno base dell’attacco Artiglio Perduto di Zangoose è 60.",
+        "https://img.cardcorpus.com/s1/960/6acd20df898e72c7bd0e243e2aef3dcb.avif"
+      ]
+    }
+  },
+  "pk-cc_pop-series-6-14": {
+    "Ember": {
+      "text": "Flip a coin. If tails, discard a Fire Energy attached to Chimchar.",
+      "textIt": [
+        "Lancia una moneta. Se esce croce, scarta una Energia {R} assegnata a Chimchar.",
+        "https://img.cardcorpus.com/s1/960/81fcb111854b02e11fc695765e942093.avif"
+      ]
+    }
+  },
+  "pk-cc_ex-crystal-guardians-28-v-non-holo-regional-championships-stamp": {
+    "Toxic Sleep": {
+      "text": "The Defending Pokémon is now Asleep and Poisoned. Put 2 damage counters instead of 1 on the Defending Pokémon between turns.",
+      "nameIt": [
+        "Sonnotossina",
+        "https://img.cardcorpus.com/s1/960/87946713015bfb235cbf77ad53938c2b.avif"
+      ]
+    }
+  },
+  "pk-cc_miscellaneous-promos-raikou-entei-suicune": {
+    "Be Legendary!": {
+      "text": "Raikou, Entei & Suicune embark on a year of legendary adventures!",
+      "nameFr": [
+        "Soyez légendaire !",
+        "https://www.pokepedia.fr/Raikou%2C_Entei_et_Suicune_%28Promo_SM%29"
+      ],
+      "textFr": [
+        "Raikou, Entei et Suicune s'embarquent pour une année d'aventures légendaires !",
+        "https://www.pokepedia.fr/Raikou%2C_Entei_et_Suicune_%28Promo_SM%29"
+      ]
+    }
+  },
+  "pk-cc_miscellaneous-promos-tornadus-thundurus-landorus": {
+    "Be Legendary!": {
+      "text": "Tornadus, Thundurus & Landorus embark on a year of legendary adventures!",
+      "nameFr": [
+        "Soyez légendaire !",
+        "https://www.pokepedia.fr/Bor%C3%A9as%2C_Fulguris_et_D%C3%A9m%C3%A9t%C3%A9ros_%28Promo_SM%29"
+      ],
+      "textFr": [
+        "Boréas, Fulguris et Démétéros s'embarquent pour une année d'aventures légendaires !",
+        "https://www.pokepedia.fr/Bor%C3%A9as%2C_Fulguris_et_D%C3%A9m%C3%A9t%C3%A9ros_%28Promo_SM%29"
+      ]
+    }
+  },
+  "pk-cc_miscellaneous-promos-reshiram-zekrom-kyurem": {
+    "Be Legendary!": {
+      "text": "Reshiram, Zekrom & Kyurem embark on a year of legendary adventures!",
+      "nameFr": [
+        "Soyez légendaire !",
+        "https://www.pokepedia.fr/Reshiram%2C_Zekrom_et_Kyurem_%28Promo_SM%29"
+      ],
+      "textFr": [
+        "Reshiram, Zekrom et Kyurem s'embarquent pour une année d'aventures légendaires !",
+        "https://www.pokepedia.fr/Reshiram%2C_Zekrom_et_Kyurem_%28Promo_SM%29"
+      ]
+    }
+  },
+  "pk-cc_sv-black-star-promos-no-500": {
+    "A Grand Adventure with Friends": {
+      "text": "This attack does 100 damage for each of your Pokémon in play.",
+      "nameIt": [
+        "Una Grande Avventura con gli Amici",
+        "https://i.ebayimg.com/images/g/I8IAAeSwkx5n7amb/s-l1600.webp"
+      ],
+      "textIt": [
+        "Questo attacco infligge 100 danni per ogni tuo Pokémon in gioco.",
+        "https://i.ebayimg.com/images/g/I8IAAeSwkx5n7amb/s-l1600.webp"
+      ],
+      "nameFr": [
+        "Une Aventure Grandiose Entre Amis",
+        "https://www.pokepedia.fr/Terapagos_et_ses_Amis_%28Promo_SV%29"
+      ]
+    }
+  },
+  "pk-cc_stormfront-sh1": {
+    "Unburden": {
+      "text": "If Drifloon has a Pokémon Tool card attached to it, Drifloon's Retreat Cost is ColorlessColorless more.",
+      "nameIt": [
+        "Agiltecnica",
+        "https://wiki.pokemoncentral.it/Agiltecnica"
+      ]
+    }
+  },
+  "pk-cc_hgss-black-star-promos-hgss11": {
+    "Luster Float": {
+      "text": "If you have Latias in play, the Retreat Cost for Latios is 0.",
+      "nameIt": [
+        "Lustrovolante",
+        "https://www.subito.it/hobby-collezionismo/pokemon-latios-hgss11-promo-italiana-como-652235112.htm"
       ]
     }
   }

@@ -50,6 +50,151 @@ for(const c of cards){
   add(c,product,'scan');
  }
 }
+// Gold DON!! have their own products. Match the character and the set together.
+const goldDon=new Map();
+for(const p of products.values()){
+ const match=p.name.match(/^DON!! Card \((.+)\) \(Gold\)$/);
+ if(!match||!['PRB01','PRB02'].includes(p.set)||p.code!=='DON!!')continue;
+ const key='op-don-'+p.set.toLowerCase()+'-'+match[1].toLowerCase().replaceAll('"','').replaceAll(' ','_')+'-gold';
+ if(goldDon.has(key))throw Error('DON!! Gold ambiguo '+key);
+ goldDon.set(key,p);
+}
+for(const c of cards){
+ const product=goldDon.get(c.id);
+ if(!product)continue;
+ if(product.set!==c.setId||c.imageLanguage!=='en'||!c.variantLabel.endsWith(' · Gold'))throw Error('Verificare DON!! Gold '+c.id);
+ if(!bindings[c.id])add(c,product,'don-gold');
+ if(bindings[c.id]?.[0]!==product.id)throw Error('Prodotto DON!! Gold in conflitto '+c.id);
+ bindings[c.id][4]='Foil';
+}
+// Visual matches, including Double Pack cards also indexed under the booster.
+const reviewedDon=new Map([
+ ['op-don-OP04',[517476,'Foil']],
+ ['op-don-OP05',[529792,'Foil']],
+ ['op-don-OP06',[541671,'Foil']],
+ ['op-don-OP07',[555894,'Foil']],
+ ['op-don-OP08',[577568,'Foil']],
+ ['op-don-OP09',[604246,'Foil']],
+ ['op-don-OP11',[636742,'Foil']],
+ ['op-don-OP12',[646574,'Foil']],
+ ['op-don-OP13',[660744,'Foil']],
+ ['op-optcg-don-card-op18-don-dp13-01',[735286,'Foil']],
+ ['op-optcg-don-card-op18-don-dp13-02',[735287,'Foil']],
+ ['op-optcg-don-card-op17-don-dp12-02',[715681,'Foil']],
+ ['op-optcg-don-card-op17-don-dp12-01',[715682,'Foil']],
+ ['op-optcg-don-card-op16-don-dp11-01',[698315,'Foil']],
+ ['op-optcg-don-card-op16-don-dp11-02',[698316,'Foil']],
+ ['op-optcg-don-card-op15-don-dp10-01',[689810,'Foil']],
+ ['op-optcg-don-card-op15-don-dp10-02',[689811,'Foil']],
+ ['op-optcg-don-card-op14-don-op14-2',[672736,'Foil']],
+ ['op-optcg-don-card-op14-don-op14-1',[672738,'Foil']],
+ ['op-optcg-don-card-op12-don-op12-2',[651174,'Foil']],
+ ['op-optcg-don-card-op12-don-op12-1',[651175,'Foil']],
+ ['op-optcg-don-card-op11-don-op11-1',[636744,'Foil']],
+ ['op-optcg-don-card-op11-don-op11-2',[636745,'Foil']],
+ ['op-optcg-don-card-op09-don-op9-1',[605126,'Foil']],
+ ['op-optcg-don-card-op08-don-op8-1',[576484,'Foil']],
+ ['op-optcg-don-card-op08-don-op8-2',[576485,'Foil']],
+ ['op-optcg-don-card-op07-don-op7-2',[557078,'Foil']],
+ ['op-optcg-don-card-op07-don-op7-1',[557080,'Foil']],
+ ['op-optcg-don-card-op06-don-op6-2',[542683,'Foil']],
+ ['op-optcg-don-card-op06-don-op6-1',[542684,'Foil']],
+ ['op-optcg-don-card-op05-don-op5-2',[530119,'Foil']],
+ ['op-optcg-don-card-op05-don-op5-1',[530120,'Foil']],
+ ['op-optcg-don-card-i-love-you-dp01-01',[517477,'Foil']],
+ ['op-optcg-don-card-preorder-dp01-02',[517478,'Foil']],
+ ['op-optcg-don-card-devil-fruits-collection-vol-1-2',[525668,'Foil']],
+ ['op-optcg-don-card-devil-fruits-collection-vol-2-1',[593448,'Foil']],
+ ['op-optcg-don-card-devil-fruits-collection-vol-2-2',[593449,'Foil']],
+ ['op-optcg-don-dodgers-don-dodgers',[696699,'Foil']],
+ ['op-optcg-don-card-don-op15',[686651,'Foil']],
+ ['op-optcg-don-card-9',[635475,'Foil']],
+ ['op-optcg-don-gold-extra-box-eb-03-don-eb03-box-gold',[710746,'Foil']],
+ ['op-optcg-don-card-01',[483146,'Normal']],
+ ['op-optcg-don-card-event-distribution-01-tournament-pack-vol2',[483145,'Normal']],
+]);
+for(const c of cards){
+ const row=reviewedDon.get(c.id);
+ if(!row)continue;
+ const [id,finish]=row,product=products.get(id);
+ if(c.code!=='DON!!'||c.imageLanguage!=='en'||product?.code!==c.code||
+    (c.setId.startsWith('OP')&&product.set!==c.setId)||bindings[c.id]&&bindings[c.id][0]!==id)
+   throw Error('Verificare stampa DON!! '+c.id);
+ bindings[c.id]=[id,product.group,c.code,'don-scan',finish];
+ used.add(id);
+}
+// Reviewed English OP.TCG pages https://optcg.app/cards/<slug>/.
+// Check the edition and the exact TCGplayer finish, not the artwork alone.
+// Exclude ambiguous Foil pages where both Textured and Jolly Roger exist.
+const reviewedFinishes=[
+  // The repeated skull-and-crossbones pattern is visible across the name bar.
+  ['op03-056-sanji-s-pilaf-r',586201,'Jolly Roger Foil'],
+  ['op05-115-two-hundred-million-volts-amaru-r',586807,'Jolly Roger Foil'],
+  ['op04-036-donquixote-family-r',593430,'Jolly Roger Foil'],
+  ['op02-117-ice-age-r',593302,'Jolly Roger Foil'],
+  ['op03-057-three-thousand-worlds-r',586599,'Jolly Roger Foil'],
+  ['op04-056-gum-gum-red-roc-r',586198,'Jolly Roger Foil'],
+  ['op05-057-hound-blaze-r',586601,'Jolly Roger Foil'],
+  ['op02-089-judgment-of-hell-r',587190,'Jolly Roger Foil'],
+  ['p-075-monkey-d-luffy-r1',656216,'Reprint'],
+  ['p-073-sabo-r1',656209,'Reprint'],
+  ['p-075-monkey-d-luffy',656940,'Pirate Foil'],
+  ['p-073-sabo',656938,'Pirate Foil'],
+  ['p-074-portgas-d-ace-r1',656212,'Reprint'],
+  ['p-074-portgas-d-ace',656939,'Pirate Foil'],
+  ['op03-060-kalifa-p2',593309,'Jolly Roger Foil'],
+  ['op01-041-kouzuki-momonosuke-p3',586590,'Jolly Roger Foil'],
+  ['op04-089-bartolomeo-p2',586603,'Jolly Roger Foil'],
+  ['op02-106-tsuru-p4',593299,'Jolly Roger Foil'],
+  ['op03-060-kalifa-p1',594329,'Reprint'],
+  ['op02-106-tsuru-p3',594323,'Reprint'],
+  ['op03-113-charlotte-perospero-p2',594337,'Reprint'],
+  ['op03-003-izo-p3',594328,'Reprint'],
+  ['op01-006-otama-p2',594291,'Reprint'],
+  ['op03-003-izo-p6',586186,'Alternate Art'],
+  ['op05-034-baby-5-p2',594343,'Reprint'],
+  ['op05-082-shirahoshi-p2',586606,'Jolly Roger Foil'],
+  ['op05-034-baby-5-p3',586899,'Jolly Roger Foil'],
+  ['op02-018-marco-p3',594319,'Reprint'],
+  ['op02-018-marco-p4',586183,'Jolly Roger Foil'],
+  ['op03-089-brannew-p5',586719,'Full Art'],
+  ['op03-110-charlotte-smoothie-p2',594335,'Reprint'],
+  ['op05-015-belo-betty-p2',594346,'Reprint'],
+  ['op05-015-belo-betty-p3',586192,'Jolly Roger Foil'],
+  ['op01-033-izo-p4',593284,'Full Art'],
+  ['op04-100-capone-gang-bege-p2',594350,'Reprint'],
+  ['op04-100-capone-gang-bege-p3',586483,'Jolly Roger Foil'],
+  ['op03-110-charlotte-smoothie-p3',586595,'Jolly Roger Foil'],
+  ['op05-105-satori-p1',594332,'Reprint'],
+  ['op05-105-satori-p2',586805,'Jolly Roger Foil'],
+  ['op03-108-charlotte-cracker-p2',594333,'Reprint'],
+  ['op03-089-brannew-p3',594331,'Reprint'],
+  ['op03-089-brannew-p4',586718,'Jolly Roger Foil'],
+  ['op05-081-one-legged-toy-soldier-p2',586592,'Jolly Roger Foil'],
+  ['op06-003-emporio-ivankov-p3',593483,'Full Art'],
+  ['op06-035-hody-jones-p3',593488,'Alternate Art'],
+  ['op06-064-vinsmoke-niji-p2',593506,'Jolly Roger Foil'],
+  ['op06-066-vinsmoke-yonji-p2',593553,'Jolly Roger Foil'],
+  ['op06-068-vinsmoke-reiju-p2',593558,'Jolly Roger Foil'],
+  ['op06-091-victoria-cindry-p2',593562,'Jolly Roger Foil'],
+  ['op06-100-inuarashi-p2',593564,'Jolly Roger Foil'],
+  ['op06-110-nekomamushi-p3',593567,'Jolly Roger Foil'],
+  ['op06-114-wyper-p3',593570,'Full Art'],
+  ['st01-006-tony-tony-chopper-p8',593575,'Alternate Art'],
+  ['st02-004-capone-gang-bege-p4',593579,'Alternate Art'],
+  ['st03-013-boa-hancock-p4',593586,'Alternate Art'],
+  ['st04-005-queen-p4',593588,'Full Art'],
+];
+const linked=new Map(JSON.parse(fs.readFileSync('utility/optcg/linked.json')).map(([,slug,id])=>[slug,id]));
+const cardsById=new Map(cards.map(c=>[c.id,c]));
+for(const [slug,number,finish] of reviewedFinishes){
+ const card=cardsById.get(linked.get(slug)),product=products.get(number);
+ if(!card||!product||product.code!==card.code||product.set!==card.setId||
+    !product.name.endsWith('('+finish+')')||bindings[card.id]&&bindings[card.id][0]!==number)
+   throw Error('Verificare finitura PRB '+slug);
+ bindings[card.id]=[number,product.group,card.code,'optcg-finish'];
+ used.add(number);
+}
 const candidates={};
 for(const c of cards){
  if(bindings[c.id])continue;
@@ -90,6 +235,8 @@ for(const prints of editions.values()){
 const proposals=new Map();
 // The generic variant label omits the pack volume and sometimes the prize tier.
 const promoEditions=new Map([
+ ['P:Store Tournament 2025 Vol. 4','Store Tournament 2025 Vol. 4'],
+ ['PCC_BANDAI_CARD_GAMES_FEST_23_24_EDITION:Premium Card Collection -BANDAI CARD GAMES Fest. 23-24 Edition-','Premium Card Collection -BANDAI CARD GAMES Fest. 23-24 Edition-'],
  ['CHAMP_PACK:2023 Championship Finals Event Pack Finalist Ver.', 'CS 2023 Event Pack Finalist Ver.'],
  ['JUDGE:Judge Compensation Judge Pack Vol.8', 'Judge Pack Vol. 8'],
  ['OTHER_PACK:Participation Welcome Pack Vol.1 From December 2024', 'Welcome Pack Vol. 1'],
@@ -103,7 +250,9 @@ for(const c of cards){
  const pool=index.get(c.code)||[];
  let options=[],method='edition';
  const don=c.id.match(/^op-don-(\d+)$/);
- const promo=promoEditions.get(set+':'+c.sourceLabel);
+ // The gold-border qualifier winner shares its source label with the participant card.
+ const promo=c.id==='op-complete-en-OP05-076_p3'&&c.sourceLabel==='Pirates League Store Qualifier'
+   ?'2025 Pirates League Store Qualifier Winner':promoEditions.get(set+':'+(c.sourceLabel||label));
  if(promo){
   const suffix='('+promo+')'+(set==='WINNER_PACK'?' (Winner)':'');
   options=pool.filter(p=>p.group===17675&&p.name.endsWith(suffix));method='promo-source';
