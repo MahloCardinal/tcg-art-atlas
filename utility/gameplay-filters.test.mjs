@@ -139,3 +139,32 @@ test('Allenatori Pokémon con effetto inglese hanno anche italiano e francese e 
   assert.ok(fossils.some(x=>x.textIt?.includes('addormentato, confuso')));
   assert.ok(fossils.some(x=>x.textIt?.includes('condizioni speciali') && x.textFr?.includes('États Spéciaux')));
 });
+
+test('Mega storico, Mega ex moderno e stadi ordinari',()=>{
+  const types=[['MEGA','EX'],['Stage 1','Mega','ex'],['Basic','ex'],['Baby'],['Stage 2','MEGA','ex']];
+  const cards=types.map((_,i)=>({id:String(i),game:'pokemon',name:'Test',setId:'test'}));
+  const PK_INDEX=cards.map(({id})=>[0,id]);
+  const PK_RULES=[types.map(subtypes=>({hp:'100',subtypes}))];
+  const api=runInNewContext(core+'\n;({filterCards,hasCatalogFilters,defaultCatalogFilters})',{PK_INDEX,PK_RULES});
+  const ids=(stages,mechanics)=>Array.from(api.filterCards(cards,{game:'pokemon',stages,mechanics}),c=>c.id);
+  assert.deepEqual(ids(['MEGA']),['0']);
+  assert.deepEqual(ids([],['Mega']),['0','1','4']);
+  assert.deepEqual(ids(['Stage 1'],['Mega ex']),['1']);
+  assert.deepEqual(ids([],['ex']),['1','2','4']);
+  assert.deepEqual(ids([],['EX']),['0']);
+  assert.deepEqual(ids(['Baby','Basic']),['2','3']);
+  assert.ok(api.hasCatalogFilters({game:'pokemon',mechanics:['V']}));
+  assert.ok(!api.hasCatalogFilters(api.defaultCatalogFilters('pokemon')));
+});
+
+test('Le altre meccaniche Pokémon si possono combinare e ordinare',()=>{
+  const tags=['Rapid Strike','SP','Single Strike','Ultra Beast','Team Plasma','Ancient','Future','Fusion Strike','Prism Star','Alolan','Eternamax'];
+  const cards=tags.map((tag,i)=>({id:String(i),game:'pokemon',setId:'set',name:tag}));
+  const PK_INDEX=cards.map(({id})=>[0,id]);
+  const PK_RULES=[tags.map(tag=>({hp:'90',subtypes:['Basic',tag]}))];
+  const api=runInNewContext(core+'\n;({filterCards,orderByFacets})',{PK_INDEX,PK_RULES});
+  for(const tag of tags)assert.deepEqual(Array.from(api.filterCards(cards,{game:'pokemon',mechanics:[tag]}),c=>c.name),[tag]);
+  const values=['Future','SP','Prism Star'];
+  const filtered=api.filterCards(cards,{game:'pokemon',mechanics:values,stages:['Basic']});
+  assert.deepEqual(Array.from(api.orderByFacets(filtered,[{key:'mechanics',values}]),c=>c.name),values);
+});

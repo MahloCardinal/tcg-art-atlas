@@ -58,12 +58,13 @@
     if(source.includes(' · '))return source.split(' · ').map(part=>translate(part)).join(' · ');
     return source;
   }
-  const excluded='script,style,.locale-switch,[data-no-i18n],.card-name,.card-subtitle,.illustrator-name,#illustrator-title,#detail-title,#account-name,#favorite-list,#default-favorite-list,#purchase-list,#favorite-list-choices,#favorite-card-label,.variant-thumb,.expansion-name,.expansion-wordmark';
+  const excluded='script,style,.locale-switch,[data-no-i18n],.card-name,.card-subtitle,.illustrator-name,#illustrator-title,#detail-title,#account-name,#favorite-list,#purchase-list,#favorite-list-choices,#favorite-card-label,.variant-thumb,.expansion-name,.expansion-wordmark';
   const excludedText=excluded+',textarea,.choice-select[data-select$="-list"]';
   function localizeValue(node,key,value,write){
     const before=records.get(node)||{},record=before[key];
     const source=record&&record.last===value?record.source:canonical(value);
-    const space=source.match(/^(\s*)([\s\S]*?)(\s*)$/),translated=space[1]+translate(space[2])+space[3];
+    const stage=(node.nodeType===3?node.parentElement:node)?.matches?.('[data-facet="stages"][value="Basic"]');
+    const space=source.match(/^(\s*)([\s\S]*?)(\s*)$/),translated=space[1]+(stage && language==='en'?'Basic':translate(space[2]))+space[3];
     before[key]={source,last:translated};records.set(node,before);
     if(value!==translated)write(translated);
   }

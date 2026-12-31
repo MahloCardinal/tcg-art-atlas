@@ -144,7 +144,7 @@ select { width: 100%; appearance: none; background-image: url("data:image/svg+xm
 .multi-filter summary:hover .filter-value { border-color: #667086; }
 .multi-filter[open] .filter-label { color: var(--text); }
 .multi-filter:not([open])>.filter-options { display: none; }
-.filter-options { z-index: 35; overflow: auto; scrollbar-gutter: stable; overscroll-behavior: contain; border: 1px solid var(--line); padding: 5px; border-radius: 10px; background: var(--panel); box-shadow: 0 12px 30px #29172920; animation: menu-reveal .2s var(--ease-out); }
+.filter-options { z-index: 35; overflow: auto; scrollbar-gutter: stable; overscroll-behavior: contain; border: 1px solid var(--line); padding: 5px; border-radius: 0; background: var(--panel); box-shadow: 0 12px 30px #29172920; animation: menu-reveal .2s var(--ease-out); }
 .check-option { border-radius: 5px; display: flex; cursor: pointer; transition: background-color .15s ease,color .15s ease; }
 .check-option:hover { background: var(--panel); }
 .check-option:focus-within { background: #eee9eb; }
@@ -221,9 +221,9 @@ select { width: 100%; appearance: none; background-image: url("data:image/svg+xm
 #account-name { max-width: 150px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 13px; }
 #auth-status { margin: 8px 4px 0; background: var(--surface); font-size: 12px; color: var(--muted); }
 .view-tabs { display: flex; align-items: stretch; gap: 6px; min-width: 0; }
-.view-tabs button { border-radius: 7px; display: flex; align-items: center; gap: 7px; padding: 0 10px; height: var(--control-height); border: 1px solid transparent; text-align: left; font-size: 12px; color: var(--muted); white-space: nowrap; }
-.view-tabs button.active { color: var(--accent); background: var(--accent-soft); font-weight: 750; }
-.view-tabs button:hover { background: #3727350d; color: var(--text); }
+.view-tabs a { border-radius: 7px; display: flex; align-items: center; gap: 7px; padding: 0 10px; height: var(--control-height); border: 1px solid transparent; text-align: left; font-size: 12px; color: var(--muted); white-space: nowrap; }
+.view-tabs a.active { color: var(--accent); background: var(--accent-soft); font-weight: 750; }
+.view-tabs a:hover { background: #3727350d; color: var(--text); }
 .account-menu #google-login { background: transparent; border-color: transparent; }
 .account-menu #google-logout { background: #37273508; border-color: var(--line); padding-inline: 12px; }
 .account-menu :is(#google-login,#google-logout):hover { background: #3727350d; border-color: transparent; color: var(--accent-hover); }
@@ -242,7 +242,7 @@ select { width: 100%; appearance: none; background-image: url("data:image/svg+xm
   .account-menu button { width: 100%; }
   #account-name { max-width: none; margin: 2px 4px 10px; overflow-wrap: anywhere; white-space: normal; }
   .view-tabs { display: grid; gap: 4px; }
-  .view-tabs button { gap: 10px; height: auto; padding: 10px; border: 0; font-size: 13px; }
+  .view-tabs a { gap: 10px; height: auto; padding: 10px; border: 0; font-size: 13px; }
 }
 
 /* Griglia delle carte */
@@ -330,13 +330,9 @@ dialog::backdrop { background: #261b288f; backdrop-filter: blur(4px); animation:
 .favorites-title-row h2 { margin: 0 0 5px; font-size: 28px; letter-spacing: -.5px; }
 .favorites-title-row [data-new-list] { color:#fff; background: var(--accent); border-color: var(--accent); }
 .favorites-title-row [data-new-list]:hover:not(:disabled) { color:#fff; background: var(--accent-hover); border-color: var(--accent-hover); }
-.favorites-settings { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px 24px; margin-top: 16px; }
 .dialog-actions { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
 .secondary-text { font-size: 13px; color: var(--muted); }
-.favorite-preference { display: flex; align-items: center; flex-wrap: nowrap; gap: 8px; }
-.auto-save-label { display: flex; align-items: center; gap: 10px; font-size: 14px; cursor: pointer; }
-.auto-save-label input, .favorite-choices input { width: 18px; height: 18px; flex-shrink: 0; accent-color: var(--accent); }
-.favorite-preference>select { width: 150px; min-width: 0; max-width: 100%; flex: 0 1 150px; }
+.favorite-choices input { width: 18px; height: 18px; flex-shrink: 0; accent-color: var(--accent); }
 .favorite-choices { border: 0; padding: 0; margin: 18px 0; }
 #favorite-list-choices { max-height: min(320px,45dvh); overflow-y: auto; display: grid; gap: 6px; }
 .favorite-choices .check-option { padding: 12px; border-radius: 7px; background: #37273504; }
@@ -408,7 +404,6 @@ dialog::backdrop { background: #261b288f; backdrop-filter: blur(4px); animation:
   .search-filter { flex-basis: 100%; }
   #set-filter, .multi-filter, .select-filter { flex: 1 1 calc(50% - 10px); }
   .catalog { padding: 16px 12px 76px; }
-  .favorite-preference>select { flex-basis: 120px; }
   .expansions-grid { grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; }
   .expansion-art { padding: 14px; aspect-ratio: 1.65; }
   .expansion-caption { grid-template-columns: minmax(0,1fr); padding: 12px; gap: 7px; }
@@ -583,16 +578,14 @@ dialog::backdrop { background: #261b288f; backdrop-filter: blur(4px); animation:
 .language-flags button svg { width: 24px; height: 16px; }
 .illustrator-name { font-size: 14px; }
 .language-flags button { height: var(--control-height); }
-.favorite-preference { margin: 0; }
 @media (max-width:700px) {
   .game-picker summary { height: 44px; }
   .game-picker img { height: 40px; width: 132px; max-width: 100%; }
   .game-options { width: 180px; }
   .game-options button { height: 52px; min-height: 52px; }
-  .auto-save-label { font-size: 12px; gap: 6px; white-space: nowrap; }
 }
 #reset-filters.filter-reset, .dialog-actions :is(.primary-button,.secondary-button,.import-button) { height: var(--control-height); min-height: var(--control-height); padding: 6px 10px; font-size: 12px; }
 .page-controls .icon-button { width: var(--control-height); height: var(--control-height); padding: 6px; }
-.favorite-preference>select, .language-row select, .select-filter select { height: var(--control-height); padding-top: 6px; padding-bottom: 6px; font-size: 12px; }
+.language-row select, .select-filter select { height: var(--control-height); padding-top: 6px; padding-bottom: 6px; font-size: 12px; }
 .illustrator-tile { padding: 16px; }
 [data-new-list].secondary-button:hover:not(:disabled) { color: var(--accent); border-color: var(--accent); background: #a934580d; }

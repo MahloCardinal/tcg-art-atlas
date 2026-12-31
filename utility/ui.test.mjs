@@ -127,7 +127,7 @@ test('La pagina preferiti mostra entrambi i giochi e distingue una lista vuota',
   document.body.innerHTML='<div id="gallery"></div><div id="empty-state"></div><button id="reset-filters"></button>';
   const cards=['pokemon','onepiece'].map((game,index)=>({id:String(index),game,name:game,code:String(index),image:game+'.webp',artworkGroup:game})),favorites=['0','1'];
   Object.assign(context,{catalog:{cards},ownedFilters:{query:""},state:{view:'favorites',game:'pokemon'},galleryObserver:undefined,visibleCount:0,results:[],
-    $:selector=>document.querySelector(selector),stopGalleryImages:()=>{},cardsById:new Map(cards.map(card=>[card.id,card])),libraryLoading:false,unavailableListCards:new Set(),activeList:()=>({favorites}),collectionRoute:()=>false,ownedView:()=>false,renderFilterChips:()=>{},syncBackToTop:()=>{}});
+    $:selector=>document.querySelector(selector),stopGalleryImages:()=>{},cardsById:new Map(cards.map(card=>[card.id,card])),libraryLoading:false,unavailableListCards:new Set(),activeList:()=>({favorites}),applyListChecks:ids=>new Set(ids),collectionRoute:()=>false,ownedView:()=>false,renderFilterChips:()=>{},syncBackToTop:()=>{}});
   new Script(source.slice(source.indexOf('function renderCardResults('),source.indexOf('function appendCardBatch('))+`function appendCardBatch(){document.querySelector('#gallery').replaceChildren(...results.map(card=>{const node=document.createElement('article');node.dataset.game=card.game;return node;}));}`).runInContext(context);
   for(const game of ['pokemon','onepiece']){
     context.state.game=game;runInContext('renderCardResults()',context);

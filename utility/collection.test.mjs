@@ -182,3 +182,178 @@ test('Quaderno: dieci facciate vuote totali per formato, senza perdere le carte'
  assert.equal(reduced.pages[2],11);
  assert.equal(reduced.slots[2][41],'c');
 });
+
+test('I filtri delle liste si combinano senza alterare importi o posti nel quaderno',()=>{
+  const context=createContext({Intl,URL});
+  new Script(source).runInContext(context);
+  const {listCardSelection, listSpending}=runInContext('({listCardSelection,listSpending})',context);
+  const list={favorites:['a','b','c','d'],binder:{slots:{3:{0:'a',1:'b'}}}};
+  const collections=[
+    {kind:'collection',favorites:['a','x'],purchases:{a:2,x:12}},
+    {kind:'collection',favorites:['d'],purchases:{d:3}}
+  ];
+  const owned=new Set(collections.flatMap(l=>l.favorites));
+  const filter=(checks,prices=new Set(['b','d']))=>listCardSelection(list.favorites,owned,prices,checks);
+  assert.deepEqual([...filter({absent:true}).visible],['b','c']);
+  assert.deepEqual([...filter({unpriced:true}).visible],['b','d']);
+  assert.deepEqual([...filter({absent:true,unpriced:true}).visible],['b']);
+  assert.deepEqual(list.binder.slots[3],{0:'a',1:'b'});
+  assert.equal(filter({},new Set()).unpriced,false);
+  assert.equal(filter({},new Set(list.favorites)).unpriced,false);
+  assert.equal(filter({unpriced:true},new Set(['a','d'])).absent,false);
+  assert.equal(listCardSelection([],owned,new Set(),{}).absent,false);
+  assert.equal(listSpending(list),0);
+  assert.equal(listSpending(collections[0]),14);
+});
+
+test('Importazione ospite aggiuntiva, ripetibile e separata dalle preferenze account',async()=>{
+  const context=createContext({Intl,URL,crypto,TextEncoder});
+  new Script(source).runInContext(context);
+  const {emptyLibrary,validateLibrary,guestListCopies,appendGuestLists}=runInContext(
+    '({emptyLibrary,validateLibrary,guestListCopies,appendGuestLists})',context);
+  const guest=emptyLibrary();
+  assert.equal((await guestListCopies(guest)).length,0);
+  Object.assign(guest.lists[0],{favorites:['a'],notes:{a:'Nota'},binder:{size:2,slots:{2:{3:'a'}}}});
+  Object.assign(guest.lists[1],{favorites:['b'],purchases:{b:2.5},prints:{b:{product:'base',language:'en'}}});
+  guest.lists.push({id:'extra',kind:'favorites',name:'Nuova',favorites:[],notes:{}});
+  const account=validateLibrary(emptyLibrary());
+  account.defaultListId='preferiti';
+  account.lists[0].favorites=['online'];
+  const original=JSON.stringify(account);
+  const copies=await guestListCopies(validateLibrary(guest));
+  const result=appendGuestLists(account,copies);
+  assert.equal(JSON.stringify(account),original);
+  assert.equal(result.defaultListId,'preferiti');
+  assert.equal(result.lists.length,5);
+  assert.equal(result.lists[0].favorites[0],'online');
+  assert.equal(result.lists[2].name,'Preferiti (1)');
+  assert.equal(result.lists[2].notes.a,'Nota');
+  assert.equal(result.lists[2].binder.slots[2][3],'a');
+  assert.equal(result.lists[3].name,'Collezione (1)');
+  assert.equal(result.lists[3].purchases.b,2.5);
+  assert.equal(result.lists[3].prints.b.language,'en');
+  assert.equal(result.lists[4].name,'Nuova');
+  result.lists[2].name='Rinominata';
+  const again=appendGuestLists(result,await guestListCopies(validateLibrary(guest)));
+  assert.equal(again.lists.length,5);
+  assert.equal(again.lists[2].name,'Rinominata');
+  assert.equal(guest.lists[0].name,'Preferiti');
+});
+
+test('Importazione senza liste predefinite intatte e con primo suffisso libero',async()=>{
+  const context=createContext({Intl,URL,crypto,TextEncoder});
+  new Script(source).runInContext(context);
+  const api=runInContext('({emptyLibrary,validateLibrary,guestListCopies,appendGuestLists,validListName})',context);
+  const guest=api.emptyLibrary();
+  guest.lists[0].favorites.push('card');
+  const account=api.emptyLibrary();
+  for(const n of [1,2,4])account.lists.push({id:'f'+n,name:'Preferiti ('+n+')',favorites:[],notes:{}});
+  const copies=await api.guestListCopies(api.validateLibrary(guest));
+  const result=api.appendGuestLists(api.validateLibrary(account),copies);
+  assert.equal(result.lists.length,6);
+  assert.equal(result.lists[5].name,'Preferiti (3)');
+  assert.ok(!api.validListName('123456789012345 (1)'));
+  assert.ok(api.validListName('123456789012345'));
+  assert.ok(!api.validListName('1234567890123456'));
+  result.lists[5].name='L'.repeat(80);
+  assert.equal(api.validateLibrary(result).lists[5].name.length,80);
+});
+
+test('Una lista ospite aggiornata conserva dati, eliminazioni e identità online',async()=>{
+  const context=createContext({Intl,URL,crypto,TextEncoder});
+  new Script(source).runInContext(context);
+  new Script(library).runInContext(context);
+  const api=runInContext('({emptyLibrary,validateLibrary,guestListCopies,appendGuestLists,mergeLibraries})',context);
+  const original=api.validateLibrary(api.emptyLibrary()),guest=api.validateLibrary(api.emptyLibrary());
+  const list=guest.lists[1];
+  Object.assign(list,{favorites:['a','b'],notes:{a:'ospite'},purchases:{a:5,b:7}});
+  const copy=async(origin='browser')=>api.guestListCopies(guest,origin);
+  const first=api.appendGuestLists(original,await copy());
+  const remote=api.validateLibrary(first),saved=remote.lists[2];
+  saved.favorites=['a'];saved.name='Modificata';saved.notes.a='online';saved.purchases.a=22;
+  list.favorites.push('c');list.purchases.c=10; list.notes.c='nuova';
+  const copies=await copy();
+  assert.equal(copies[0].id,saved.id);
+  const preview=[],updated=api.appendGuestLists(remote,copies,preview);
+  assert.deepEqual([...preview[0].favorites],['c']);
+  assert.deepEqual([...updated.lists[2].favorites],['a','c']);
+  assert.equal(updated.lists[2].purchases.a,22);
+  assert.equal(updated.lists[2].purchases.c,10);
+  assert.equal(updated.lists[2].notes.a,'online');
+  assert.equal(updated.lists[2].notes.c,'nuova');
+  assert.equal(updated.lists[2].name,'Modificata');
+  const parallel=api.appendGuestLists(original,copies);
+  const merged=api.mergeLibraries(original,parallel,remote);
+  assert.deepEqual([...merged.lists[2].favorites],['a','c']);
+  assert.equal(merged.lists[2].purchases.a,22);
+  const deleted={...remote,lists:remote.lists.slice(0,2)};
+  assert.equal(api.appendGuestLists(deleted,copies).lists.length,2);
+  assert.equal(api.mergeLibraries(original,parallel,deleted).lists.length,2);
+  const device=api.appendGuestLists(original,await copy('other'));
+  const joint=api.mergeLibraries(original,device,parallel);
+  assert.equal(new Set(joint.lists.map(l=>l.id)).size,4);
+  assert.equal(new Set(joint.lists.map(l=>l.name)).size,4);
+});
+
+test('Gli importi sono locali alla lista e la valuta non si separa dal valore',()=>{
+  const context=createContext({Intl,URL});
+  new Script(source).runInContext(context);
+  const {listSpending,listAmount}=runInContext('({listSpending,listAmount})',context);
+  const list={kind:'collection',favorites:['a','b'],purchases:{a:999999.99,b:999999.99,c:99}};
+  assert.equal(listSpending(list),1999999.98);
+  for(const lang of ['it-IT','en-GB','fr-FR'])for(const currency of ['EUR','USD']){
+    const amount=listAmount(listSpending(list),currency,1.25,lang);
+    assert.equal(amount[1],'\u00a0');
+    assert.equal(amount.slice(2),(currency==='USD'?2499999.975:1999999.98).toLocaleString(lang,{minimumFractionDigits:2,maximumFractionDigits:2}));
+  }
+});
+
+test('Una copia con ID del vecchio formato viene riconosciuta anche dopo una nuova aggiunta ospite',async()=>{
+  const context=createContext({Intl,URL,crypto,TextEncoder});
+  new Script(source).runInContext(context);
+  const api=runInContext('({emptyLibrary,validateLibrary,guestListCopies,guestImportId,appendGuestLists})',context);
+  const account=api.validateLibrary(api.emptyLibrary()),guest=api.validateLibrary(api.emptyLibrary());
+  guest.lists[0].favorites=['first'];
+  const old=await api.guestImportId(guest.lists[0]);
+  account.lists.push({...guest.lists[0],id:old,name:'Preferiti (1)',customName:true});
+  guest.lists[0].favorites=['first','second'];
+  const copies=await api.guestListCopies(guest,'device',account,{});
+  const result=api.appendGuestLists(account,copies);
+  assert.equal(result.lists.length,3);
+  assert.equal(result.lists[2].id,old);
+  assert.deepEqual([...result.lists[2].favorites],['first','second']);
+});
+
+test('Il valore distingue prodotto e lingua e conserva il fallback inglese della stampa',async()=>{
+  const prices=await readFile(new URL('../public/prices.js',import.meta.url),'utf8');
+  const context=createContext({loadMarketUSD:async()=>({onepiece:{fx:{today:2},quotes:{card:[0,14]}}})});
+  new Script(prices).runInContext(context);
+  context.pricesWithHistory=async()=>({entries:[{cardId:'card',language:'ja',productId:'alt',trend:4},{cardId:'card',language:'en',productId:'set',trend:20}]});
+  const cards=new Map(['ja','en'].map(lang=>['card@lang-'+lang,{game:'onepiece',setId:'alt',imageLanguage:lang,basePrintId:'card'}]));
+  const list={favorites:[...cards.keys()]};
+  const result=await context.collectionValue(list,cards);
+  assert.equal(result.value,11);
+  assert.equal(result.missing,0);
+  list.prints={'card@lang-ja':{product:'other',language:'ja'}};
+  const next=await context.collectionValue(list,cards);
+  assert.equal(next.value,7);
+  assert.equal(next.missing,1);
+});
+
+test('Il pulsante acquisto distingue appartenenza globale e lista destinataria',()=>{
+  const a={id:'a',name:'A',favorites:['card']},b={id:'b',name:'B',favorites:[]};
+  const collection={lists:[a,b]};
+  const ctx=createContext({ownedView:()=>false,activeList:()=>a,collection,
+    personalLists:()=>collection.lists,ownedIds:new Set(['card']),listDisplayName:list=>list.name});
+  new Script(source.slice(source.indexOf('function purchaseAction('),source.indexOf('function memberLists('))).runInContext(ctx);
+  const action=()=>ctx.purchaseAction('card');
+  assert.equal(action().label,'Gestisci collezioni');
+  collection.defaultCollectionId='b';
+  assert.equal(action().owned,false);
+  assert.match(action().label,/^Aggiungi alla collezione .*B$/);
+  b.favorites.push('card');
+  assert.equal(action().owned,true);
+  assert.match(action().label,/^Rimuovi dalla collezione .*B$/);
+  ctx.ownedView=()=>true;
+  assert.equal(action().target,a);
+});

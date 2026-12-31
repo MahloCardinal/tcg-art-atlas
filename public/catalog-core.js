@@ -62,7 +62,7 @@ function orderedTraits(values, game) {
   return [...new Set(values.filter(value => value && value !== 'DON!!'))].sort((a,b) => rank(a)-rank(b) || (traitNames[a] || a).localeCompare(traitNames[b] || b,'it'));
 }
 function hasCatalogFilters(filters) {
-  return !!(activeSearchQuery(filters.query) || ['sets','categories','rarities','traits','attributes','counters','blocks','costs','powers'].some(key=>filters[key]?.length) || filters.imageLanguages?.length===1 || filters.art==='all' || (filters.game === 'onepiece' && hasPlayFilters(filters)));
+  return !!(activeSearchQuery(filters.query) || ['sets','categories','rarities','traits','stages','mechanics','attributes','counters','blocks','costs','powers'].some(key=>filters[key]?.length) || filters.imageLanguages?.length===1 || filters.art==='all' || (filters.game === 'onepiece' && hasPlayFilters(filters)));
 }
 function catalogSortOptions(game) {
   return [['recent','Uscita più recente'],['oldest','Uscita meno recente'],...(game !== 'pokemon' ? [['index','Numero crescente'],['index-desc','Numero decrescente']] : []),['name','Nome A–Z'],['name-desc','Nome Z–A'],['price-desc','Più costose'],['price','Meno costose']];
@@ -85,7 +85,7 @@ function filterDefaultLabel(key, game) {
   return {costs:'Ogni costo',attributes:'Ogni attributo',counters:'Ogni counter',blocks:'Ogni blocco',sets:'Ogni espansione',categories:'Ogni tipo',rarities:'Ogni rarità',traits:game === 'pokemon' ? 'Ogni tipo' : 'Ogni colore'}[key];
 }
 const defaultCatalogSort = () => 'recent';
-const defaultCatalogFilters = game => ({query:'',facetOrder:[],sets:[],categories:[],rarities:[],traits:[],attributes:[],counters:[],blocks:[],costs:[],powers:[],art:'standard',imageLanguages:['en','ja'],sort:defaultCatalogSort(game)});
+const defaultCatalogFilters = game => ({query:'',facetOrder:[],sets:[],categories:[],rarities:[],traits:[],stages:[],mechanics:[],attributes:[],counters:[],blocks:[],costs:[],powers:[],art:'standard',imageLanguages:['en','ja'],sort:defaultCatalogSort(game)});
 const defaultExpansionFilters = game => ({expansionQuery:'',expansionLanguage:game === 'onepiece' ? 'all' : 'en',expansionCategory:game === 'onepiece' ? 'all' : 'expansion'});
 
 function rememberViewFilters(memory, state) {
@@ -233,6 +233,7 @@ function orderByFacets(cards,order) {
     for(const row of rows){
       const {card,data}=row;
       let fields=key==='categories'?[card.category]:data[key];
+      if(key==='stages'||key==='mechanics')fields=pokemonFacets(card)[key];
       if(!fields){
         const game=globalThis.ATLAS_GAME,r=game?.byCard?.[card.id]||game?.rules?.[card.code]||{};
         fields=key==='attributes'?String(r.attribute||'').split('/').map(x=>x.trim()):
@@ -245,10 +246,27 @@ function orderByFacets(cards,order) {
   return rows.map(row=>row.card);
 }
 function hasPlayFilters(filters) {
-  return ['attributes','counters','blocks','costs','powers'].some(k=>filters[k]?.length) ||
+  return ['stages','mechanics','attributes','counters','blocks','costs','powers'].some(k=>filters[k]?.length) ||
     ['powerMin','powerMax'].some(k=>filters[k]!=null && filters[k]!=='');
 }
+function pokemonFacets(card) {
+  const ref=globalThis.PK_INDEX?.[card.id.split('@')[0]];
+  const rules=ref && globalThis.PK_RULES?.[ref[0]]?.[ref[1]];
+  const tags=rules?.hp ? rules.subtypes || [] : [];
+  const stages=tags.filter(tag=>['Baby','Basic','Stage 1','Stage 2','Restored'].includes(tag));
+  const mechanics=tags.filter(tag=>!stages.includes(tag) && tag!=='MEGA' && tag!=='Mega');
+  if(tags.includes('MEGA') || tags.includes('Mega')){
+    if(!stages.length)stages.push('MEGA');
+    mechanics.push('Mega');
+    if(tags.includes('ex'))mechanics.push('Mega ex');
+  }
+  return {stages,mechanics};
+}
 function matchesPlayFilters(card,f) {
+  if(card.game==='pokemon'){
+    const facets=pokemonFacets(card);
+    return matchesAny(f.stages,facets.stages) && matchesAny(f.mechanics,facets.mechanics);
+  }
   const game=globalThis.ATLAS_GAME;
   const r=game?.byCard?.[card.id]||game?.rules[card.code];
   if(!r)return false;
@@ -268,7 +286,7 @@ function matchesPlayFilters(card,f) {
 }
 function filterCards(cards, filters, favorites = []) {
   const languages=filters.imageLanguages;
-  const filterPlay=filters.game==='onepiece'&&hasPlayFilters(filters);
+  const filterPlay=filters.game==='pokemon' ? filters.stages?.length || filters.mechanics?.length : filters.game==='onepiece' && hasPlayFilters(filters);
   const matchesSearch = searchMatcher(filters.query);
   const favoriteSet = favorites instanceof Set ? favorites : new Set(favorites);
   const selectedRarities = (filters.rarities ?? filters.rarity)?.map?.(value=>canonicalRarity(value,filters.game)) || canonicalRarity(filters.rarities ?? filters.rarity,filters.game);

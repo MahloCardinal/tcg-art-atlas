@@ -98,3 +98,13 @@ test('Le etichette composte ricopiate dai selettori tornano in italiano',()=>{
   button.setAttribute('aria-label','Favourite list: Espansioni (3)');api.apply(button);
   assert.equal(button.getAttribute('aria-label'),'Lista preferiti: Espansioni (3)');
 });
+
+test('Base dello stadio Pokémon e Base artwork hanno traduzioni indipendenti',()=>{
+  const {api,document}=fixture();
+  document.body.innerHTML='<button data-facet="stages" value="Basic" title="Base">Base</button><button data-facet="art">Base</button><button>Ricreato</button>';
+  for(const [lang,...expected] of [['en','Basic','Base','Restored'],['fr','De base','De base','Recréé'],['it','Base','Base','Ricreato']]){
+    api.setLanguage(lang);
+    assert.deepEqual([...document.querySelectorAll('button')].map(b=>b.textContent),expected);
+    assert.equal(document.querySelector('button').title,expected[0]);
+  }
+});

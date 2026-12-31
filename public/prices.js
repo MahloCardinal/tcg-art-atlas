@@ -169,7 +169,8 @@ async function collectionValue(list, cardsById) {
     if(entry) for (const rows of history) if (rows[entry.idProduct]?.[1]>0) lows.push(rows[entry.idProduct][1]);
     if(guideAge>=0 && guideAge<=7 && entry?.low>0)lows.push(entry.low);
     const amount=(guideAge===0 && entry?.low)||(lows.length?Math.min(...lows):0)||entry?.trend;
-    const dollars=lang==='en' && usd[card.game]?.quotes?.[id]?.[1];
+    const quotes=usd[card.game]?.quotes;
+    const dollars=lang==='en' && (quotes?.[id] ?? quotes?.[card.basePrintId])?.[1];
     if(amount>0)value+=amount;
     else if(dollars>0 && rate>0)value+=dollars/rate;
     else missingIds.add(id);
