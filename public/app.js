@@ -2049,7 +2049,7 @@ async function renderOwnedSummary(){
   const list=activeList(), panel=$('#owned-summary'), generation=panel.generation=(panel.generation||0)+1;
   const ids=list.favorites;
   const scope=listOrderKey();
-  const spent=listSpending(list);
+  const spent=ownedView()?listSpending(list):null;
   $('#owned-spent').textContent='…';
   $('#owned-value').textContent='…';
   for(const span of document.querySelectorAll('#owned-missing span'))span.textContent='';
@@ -2065,7 +2065,7 @@ async function renderOwnedSummary(){
   if(ownedView())for(const input of $$('#gallery [data-purchase-price]')){
     showPurchase(input,list.purchases[input.dataset.purchasePrice]??1);
   }
-  $('#owned-spent').textContent=money(spent);
+  if(spent!==null)$('#owned-spent').textContent=money(spent);
   $('#owned-value').textContent=missing && missing===ids.length?'N.D.':money(value);
   const note=missing===1?'Prezzo non disponibile per 1 carta':missing?'Prezzo non disponibile per '+missing+' carte':'';
   $('#owned-missing span').textContent=note;
@@ -2080,6 +2080,7 @@ function renderFavoriteLists() {
   $('#absent-filter').hidden=collectionRoute();
   $('.auto-list span').textContent=collectionRoute()?'Inserisci automaticamente gli acquisti in questa lista':'Inserisci automaticamente i preferiti in questa lista';
   const lists=visibleLists(), owned=collectionRoute(), list=activeList(), loading=libraryLoading;
+  $('#owned-spent').parentElement.hidden=!owned;
   $('#list-page-title').textContent=owned ? 'Organizza le tue Collezioni' : 'Organizza i tuoi Preferiti';
   selectList(list.id);
   const options = lists.map(item => `<option value="${esc(item.id)}">${esc(listDisplayName(item))} (${item.favorites.length})</option>`).join('');

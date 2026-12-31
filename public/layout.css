@@ -1652,6 +1652,10 @@ body :is(.switch-group,.segments,.account-games,.locale-switch) button[aria-pres
  #owned-summary .owned-totals dd {font-size:17px;margin-top:1px}
  #owned-summary .owned-totals:not(:has(#owned-missing span:not(:empty))) .owned-valuation-note {display:none}
 }
+.list-panel #owned-summary:has([hidden]>#owned-spent) {
+ width:204px;justify-self:end
+}
+#owned-summary .owned-totals:has([hidden]>#owned-spent) {grid-template-columns:minmax(0,1fr)}
 @container list-heading (max-width:485px){
  .list-panel {grid-template-columns:minmax(0,1fr)}
  .list-panel .favorites-settings {grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto;gap:6px;padding:0;border:0}
