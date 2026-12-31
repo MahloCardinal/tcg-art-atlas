@@ -46,6 +46,7 @@ const aliases=new Map([
 ]);
 for(const c of cards){
   if(c.game!=='pokemon'||c.category!=='Trainer')continue;
+  if(editorial.reprints?.[c.id])continue;
   const title=c.id==='pk-BASE_SET_2-102'?'Impostor Professor Oak':aliases.get(c.name)||c.name;
   const candidates=byName.get(norm(title))||[];
   // The Prism Star symbol is significant even though norm removes punctuation.
@@ -113,6 +114,17 @@ for(const c of cards){
   const key=JSON.stringify(result);
   if(!unique.has(key))unique.set(key,records.push(result)-1);
   index[c.id]=unique.get(key);
+}
+// Keep a verified Japanese reprint aligned with its translated rules, even if the source is loaded later.
+const reprints=Object.entries(editorial.reprints||{});
+if(reprints.length){
+  const trainers=new Map(cards.filter(c=>c.game==='pokemon'&&c.category==='Trainer').map(c=>[c.id,c]));
+  for(const [id,{reference,source}] of reprints){
+    const print=trainers.get(id),original=records[index[reference]];
+    if(print?.imageLanguage!=='ja'||print.name!==trainers.get(reference)?.name||!original?.text||!source)
+      throw Error('Ristampa Allenatore da verificare '+id);
+    index[id]=index[reference];
+  }
 }
 for(const [id,print] of Object.entries(editorial.prints)){
   if(!print.reference)continue;

@@ -4963,5 +4963,1855 @@
       "nameIt": "Pokédex HANDY910is",
       "textIt": "Guarda le prime 2 carte del tuo mazzo, scegline 1, e aggiungila alle carte che hai in mano. Metti l'altra carta in fondo al tuo mazzo."
     }
+  },
+  "reprints": {
+    "pk-jp_ex-battle-boost-096": {
+      "reference": "pk-cc_generations-63",
+      "source": "https://limitlesstcg.com/cards/jp/EBB/96"
+    },
+    "pk-jp_world-champions-pack-084": {
+      "reference": "pk-cc_ex-power-keepers-74",
+      "source": "https://japanesepokecards.com/sets/world-champions-pack-japanese-card-list/"
+    },
+    "pk-jp_world-champions-pack-087": {
+      "reference": "pk-cc_ex-power-keepers-85",
+      "source": "https://japanesepokecards.com/sets/world-champions-pack-japanese-card-list/"
+    },
+    "pk-jp_dragon-selection-018": {
+      "reference": "pk-cc_dragon-vault-20",
+      "source": "https://limitlesstcg.com/cards/jp/DS/18"
+    },
+    "pk-jp_dragon-selection-019": {
+      "reference": "pk-cc_dragon-vault-19",
+      "source": "https://limitlesstcg.com/cards/jp/DS/19"
+    },
+    "pk-jp_dragon-selection-020": {
+      "reference": "pk-cc_next-destinies-87",
+      "source": "https://limitlesstcg.com/cards/jp/DS/20"
+    },
+    "pk-jp_pokekyun-collection-031": {
+      "reference": "pk-cc_generations-rc26",
+      "source": "https://limitlesstcg.com/cards/jp/CP3/31"
+    },
+    "pk-jp_pokekyun-collection-032": {
+      "reference": "pk-cc_generations-rc27",
+      "source": "https://limitlesstcg.com/cards/jp/CP3/32"
+    },
+    "pk-jp_premium-champion-pack-ex-m-break-100": {
+      "reference": "pk-cc_primal-clash-127",
+      "source": "https://limitlesstcg.com/cards/jp/CP4/100"
+    },
+    "pk-jp_premium-champion-pack-ex-m-break-101": {
+      "reference": "pk-cc_phantom-forces-94",
+      "source": "https://limitlesstcg.com/cards/jp/CP4/101"
+    },
+    "pk-jp_premium-champion-pack-ex-m-break-102": {
+      "reference": "pk-cc_roaring-skies-92",
+      "source": "https://limitlesstcg.com/cards/jp/CP4/102"
+    },
+    "pk-jp_premium-champion-pack-ex-m-break-103": {
+      "reference": "pk-cc_fates-collide-113",
+      "source": "https://limitlesstcg.com/cards/jp/CP4/103"
+    },
+    "pk-jp_premium-champion-pack-ex-m-break-104": {
+      "reference": "pk-cc_phantom-forces-92",
+      "source": "https://limitlesstcg.com/cards/jp/CP4/104"
+    },
+    "pk-jp_premium-champion-pack-ex-m-break-105": {
+      "reference": "pk-cc_phantom-forces-109",
+      "source": "https://limitlesstcg.com/cards/jp/CP4/105"
+    },
+    "pk-jp_premium-champion-pack-ex-m-break-106": {
+      "reference": "pk-cc_flashfire-97",
+      "source": "https://limitlesstcg.com/cards/jp/CP4/106"
+    },
+    "pk-jp_premium-champion-pack-ex-m-break-107": {
+      "reference": "pk-cc_primal-clash-135",
+      "source": "https://limitlesstcg.com/cards/jp/CP4/107"
+    },
+    "pk-jp_premium-champion-pack-ex-m-break-108": {
+      "reference": "pk-cc_generations-71",
+      "source": "https://limitlesstcg.com/cards/jp/CP4/108"
+    },
+    "pk-jp_premium-champion-pack-ex-m-break-109": {
+      "reference": "pk-cc_breakthrough-137",
+      "source": "https://limitlesstcg.com/cards/jp/CP4/109"
+    },
+    "pk-jp_premium-champion-pack-ex-m-break-110": {
+      "reference": "pk-cc_primal-clash-131",
+      "source": "https://limitlesstcg.com/cards/jp/CP4/110"
+    },
+    "pk-jp_premium-champion-pack-ex-m-break-111": {
+      "reference": "pk-cc_phantom-forces-95-v-sheen-holo-gamestop-stamp",
+      "source": "https://limitlesstcg.com/cards/jp/CP4/111"
+    },
+    "pk-jp_premium-champion-pack-ex-m-break-112": {
+      "reference": "pk-cc_ancient-origins-80",
+      "source": "https://limitlesstcg.com/cards/jp/CP4/112"
+    },
+    "pk-jp_premium-champion-pack-ex-m-break-113": {
+      "reference": "pk-cc_xy-black-star-promos-xy159",
+      "source": "https://limitlesstcg.com/cards/jp/CP4/113"
+    },
+    "pk-jp_premium-champion-pack-ex-m-break-114": {
+      "reference": "pk-cc_breakthrough-144",
+      "source": "https://limitlesstcg.com/cards/jp/CP4/114"
+    },
+    "pk-jp_premium-champion-pack-ex-m-break-115": {
+      "reference": "pk-cc_phantom-forces-100",
+      "source": "https://limitlesstcg.com/cards/jp/CP4/115"
+    },
+    "pk-jp_premium-champion-pack-ex-m-break-116": {
+      "reference": "pk-cc_roaring-skies-87",
+      "source": "https://limitlesstcg.com/cards/jp/CP4/116"
+    },
+    "pk-jp_premium-champion-pack-ex-m-break-117": {
+      "reference": "pk-cc_phantom-forces-97",
+      "source": "https://limitlesstcg.com/cards/jp/CP4/117"
+    },
+    "pk-jp_premium-champion-pack-ex-m-break-118": {
+      "reference": "pk-cc_breakthrough-134",
+      "source": "https://limitlesstcg.com/cards/jp/CP4/118"
+    },
+    "pk-jp_premium-champion-pack-ex-m-break-119": {
+      "reference": "pk-cc_phantom-forces-110",
+      "source": "https://limitlesstcg.com/cards/jp/CP4/119"
+    },
+    "pk-jp_premium-champion-pack-ex-m-break-120": {
+      "reference": "pk-cc_furious-fists-95",
+      "source": "https://limitlesstcg.com/cards/jp/CP4/120"
+    },
+    "pk-jp_premium-champion-pack-ex-m-break-121": {
+      "reference": "pk-cc_breakthrough-138-v-reverse-holo-regional-championships-stamp",
+      "source": "https://limitlesstcg.com/cards/jp/CP4/121"
+    },
+    "pk-jp_premium-champion-pack-ex-m-break-122": {
+      "reference": "pk-cc_generations-72",
+      "source": "https://limitlesstcg.com/cards/jp/CP4/122"
+    },
+    "pk-jp_premium-champion-pack-ex-m-break-123": {
+      "reference": "pk-cc_primal-clash-141",
+      "source": "https://limitlesstcg.com/cards/jp/CP4/123"
+    },
+    "pk-jp_premium-champion-pack-ex-m-break-124": {
+      "reference": "pk-cc_breakpoint-107",
+      "source": "https://limitlesstcg.com/cards/jp/CP4/124"
+    },
+    "pk-jp_premium-champion-pack-ex-m-break-125": {
+      "reference": "pk-cc_flashfire-90",
+      "source": "https://limitlesstcg.com/cards/jp/CP4/125"
+    },
+    "pk-jp_premium-champion-pack-ex-m-break-126": {
+      "reference": "pk-cc_generations-73",
+      "source": "https://limitlesstcg.com/cards/jp/CP4/126"
+    },
+    "pk-jp_premium-champion-pack-ex-m-break-127": {
+      "reference": "pk-cc_ancient-origins-74",
+      "source": "https://limitlesstcg.com/cards/jp/CP4/127"
+    },
+    "pk-jp_premium-champion-pack-ex-m-break-128": {
+      "reference": "pk-cc_phantom-forces-93-v-crosshatch-holo-league",
+      "source": "https://limitlesstcg.com/cards/jp/CP4/128"
+    },
+    "pk-jp_premium-champion-pack-ex-m-break-129": {
+      "reference": "pk-cc_roaring-skies-89",
+      "source": "https://limitlesstcg.com/cards/jp/CP4/129"
+    },
+    "pk-jp_premium-champion-pack-ex-m-break-130": {
+      "reference": "pk-cc_furious-fists-90",
+      "source": "https://limitlesstcg.com/cards/jp/CP4/130"
+    },
+    "pk-jp_25th-anniversary-collection-003": {
+      "reference": "pk-cc_celebrations-023",
+      "source": "https://limitlesstcg.com/cards/jp/S8a/3"
+    },
+    "pk-jp_25th-anniversary-collection-029": {
+      "reference": "pk-cc_celebrations-024",
+      "source": "https://limitlesstcg.com/cards/jp/S8a/29"
+    },
+    "pk-jp_the-best-of-xy-108": {
+      "reference": "pk-cc_steam-siege-105",
+      "source": "https://limitlesstcg.com/cards/jp/XY/108"
+    },
+    "pk-jp_the-best-of-xy-109": {
+      "reference": "pk-cc_phantom-forces-106",
+      "source": "https://limitlesstcg.com/cards/jp/XY/109"
+    },
+    "pk-jp_the-best-of-xy-110": {
+      "reference": "pk-cc_primal-clash-122",
+      "source": "https://limitlesstcg.com/cards/jp/XY/110"
+    },
+    "pk-jp_the-best-of-xy-111": {
+      "reference": "pk-cc_primal-clash-125",
+      "source": "https://limitlesstcg.com/cards/jp/XY/111"
+    },
+    "pk-jp_the-best-of-xy-112": {
+      "reference": "pk-cc_breakpoint-109",
+      "source": "https://limitlesstcg.com/cards/jp/XY/112"
+    },
+    "pk-jp_the-best-of-xy-113": {
+      "reference": "pk-cc_roaring-skies-92",
+      "source": "https://limitlesstcg.com/cards/jp/XY/113"
+    },
+    "pk-jp_the-best-of-xy-114": {
+      "reference": "pk-cc_phantom-forces-92",
+      "source": "https://limitlesstcg.com/cards/jp/XY/114"
+    },
+    "pk-jp_the-best-of-xy-115": {
+      "reference": "pk-cc_phantom-forces-109",
+      "source": "https://limitlesstcg.com/cards/jp/XY/115"
+    },
+    "pk-jp_the-best-of-xy-116": {
+      "reference": "pk-cc_breakpoint-102",
+      "source": "https://limitlesstcg.com/cards/jp/XY/116"
+    },
+    "pk-jp_the-best-of-xy-117": {
+      "reference": "pk-cc_fates-collide-99",
+      "source": "https://limitlesstcg.com/cards/jp/XY/117"
+    },
+    "pk-jp_the-best-of-xy-118": {
+      "reference": "pk-cc_breakthrough-140",
+      "source": "https://limitlesstcg.com/cards/jp/XY/118"
+    },
+    "pk-jp_the-best-of-xy-119": {
+      "reference": "pk-cc_phantom-forces-102",
+      "source": "https://limitlesstcg.com/cards/jp/XY/119"
+    },
+    "pk-jp_the-best-of-xy-120": {
+      "reference": "pk-cc_roaring-skies-86",
+      "source": "https://limitlesstcg.com/cards/jp/XY/120"
+    },
+    "pk-jp_the-best-of-xy-121": {
+      "reference": "pk-cc_ancient-origins-76",
+      "source": "https://limitlesstcg.com/cards/jp/XY/121"
+    },
+    "pk-jp_the-best-of-xy-122": {
+      "reference": "pk-cc_xy-base-set-119",
+      "source": "https://limitlesstcg.com/cards/jp/XY/122"
+    },
+    "pk-jp_the-best-of-xy-123": {
+      "reference": "pk-cc_furious-fists-91",
+      "source": "https://limitlesstcg.com/cards/jp/XY/123"
+    },
+    "pk-jp_the-best-of-xy-124": {
+      "reference": "pk-cc_breakpoint-97",
+      "source": "https://limitlesstcg.com/cards/jp/XY/124"
+    },
+    "pk-jp_the-best-of-xy-125": {
+      "reference": "pk-cc_xy-base-set-121-v-crosshatch-holo-league",
+      "source": "https://limitlesstcg.com/cards/jp/XY/125"
+    },
+    "pk-jp_the-best-of-xy-126": {
+      "reference": "pk-cc_breakpoint-99",
+      "source": "https://limitlesstcg.com/cards/jp/XY/126"
+    },
+    "pk-jp_the-best-of-xy-127": {
+      "reference": "pk-cc_fates-collide-108",
+      "source": "https://limitlesstcg.com/cards/jp/XY/127"
+    },
+    "pk-jp_the-best-of-xy-128": {
+      "reference": "pk-cc_primal-clash-130",
+      "source": "https://limitlesstcg.com/cards/jp/XY/128"
+    },
+    "pk-jp_the-best-of-xy-129": {
+      "reference": "pk-cc_xy-black-star-promos-xy201",
+      "source": "https://limitlesstcg.com/cards/jp/XY/129"
+    },
+    "pk-jp_the-best-of-xy-130": {
+      "reference": "pk-cc_ancient-origins-80",
+      "source": "https://limitlesstcg.com/cards/jp/XY/130"
+    },
+    "pk-jp_the-best-of-xy-131": {
+      "reference": "pk-cc_xy-black-star-promos-xy199",
+      "source": "https://limitlesstcg.com/cards/jp/XY/131"
+    },
+    "pk-jp_the-best-of-xy-132": {
+      "reference": "pk-cc_fates-collide-90",
+      "source": "https://limitlesstcg.com/cards/jp/XY/132"
+    },
+    "pk-jp_the-best-of-xy-133": {
+      "reference": "pk-cc_breakthrough-144",
+      "source": "https://limitlesstcg.com/cards/jp/XY/133"
+    },
+    "pk-jp_the-best-of-xy-134": {
+      "reference": "pk-cc_phantom-forces-100",
+      "source": "https://limitlesstcg.com/cards/jp/XY/134"
+    },
+    "pk-jp_the-best-of-xy-135": {
+      "reference": "pk-cc_xy-black-star-promos-xy211",
+      "source": "https://limitlesstcg.com/cards/jp/XY/135"
+    },
+    "pk-jp_the-best-of-xy-136": {
+      "reference": "pk-cc_roaring-skies-87",
+      "source": "https://limitlesstcg.com/cards/jp/XY/136"
+    },
+    "pk-jp_the-best-of-xy-137": {
+      "reference": "pk-cc_breakthrough-134",
+      "source": "https://limitlesstcg.com/cards/jp/XY/137"
+    },
+    "pk-jp_the-best-of-xy-138": {
+      "reference": "pk-cc_phantom-forces-91",
+      "source": "https://limitlesstcg.com/cards/jp/XY/138"
+    },
+    "pk-jp_the-best-of-xy-139": {
+      "reference": "pk-cc_fates-collide-105",
+      "source": "https://limitlesstcg.com/cards/jp/XY/139"
+    },
+    "pk-jp_the-best-of-xy-140": {
+      "reference": "pk-cc_ancient-origins-75",
+      "source": "https://limitlesstcg.com/cards/jp/XY/140"
+    },
+    "pk-jp_the-best-of-xy-141": {
+      "reference": "pk-cc_flashfire-88",
+      "source": "https://limitlesstcg.com/cards/jp/XY/141"
+    },
+    "pk-jp_the-best-of-xy-142": {
+      "reference": "pk-cc_xy-black-star-promos-xy177",
+      "source": "https://limitlesstcg.com/cards/jp/XY/142"
+    },
+    "pk-jp_the-best-of-xy-143": {
+      "reference": "pk-cc_phantom-forces-110",
+      "source": "https://limitlesstcg.com/cards/jp/XY/143"
+    },
+    "pk-jp_the-best-of-xy-144": {
+      "reference": "pk-cc_furious-fists-95",
+      "source": "https://limitlesstcg.com/cards/jp/XY/144"
+    },
+    "pk-jp_the-best-of-xy-145": {
+      "reference": "pk-cc_breakpoint-98",
+      "source": "https://limitlesstcg.com/cards/jp/XY/145"
+    },
+    "pk-jp_the-best-of-xy-146": {
+      "reference": "pk-cc_xy-base-set-127",
+      "source": "https://limitlesstcg.com/cards/jp/XY/146"
+    },
+    "pk-jp_the-best-of-xy-147": {
+      "reference": "pk-cc_primal-clash-141",
+      "source": "https://limitlesstcg.com/cards/jp/XY/147"
+    },
+    "pk-jp_the-best-of-xy-148": {
+      "reference": "pk-cc_breakthrough-148",
+      "source": "https://limitlesstcg.com/cards/jp/XY/148"
+    },
+    "pk-jp_the-best-of-xy-149": {
+      "reference": "pk-cc_breakpoint-107",
+      "source": "https://limitlesstcg.com/cards/jp/XY/149"
+    },
+    "pk-jp_the-best-of-xy-150": {
+      "reference": "pk-cc_flashfire-90",
+      "source": "https://limitlesstcg.com/cards/jp/XY/150"
+    },
+    "pk-jp_the-best-of-xy-151": {
+      "reference": "pk-cc_generations-73",
+      "source": "https://limitlesstcg.com/cards/jp/XY/151"
+    },
+    "pk-jp_the-best-of-xy-152": {
+      "reference": "pk-cc_steam-siege-104-v-reverse-holo-staff-regional-championships-stamp",
+      "source": "https://limitlesstcg.com/cards/jp/XY/152"
+    },
+    "pk-jp_the-best-of-xy-153": {
+      "reference": "pk-cc_primal-clash-137",
+      "source": "https://limitlesstcg.com/cards/jp/XY/153"
+    },
+    "pk-jp_the-best-of-xy-154": {
+      "reference": "pk-cc_ancient-origins-74",
+      "source": "https://limitlesstcg.com/cards/jp/XY/154"
+    },
+    "pk-jp_the-best-of-xy-155": {
+      "reference": "pk-cc_primal-clash-140",
+      "source": "https://limitlesstcg.com/cards/jp/XY/155"
+    },
+    "pk-jp_the-best-of-xy-156": {
+      "reference": "pk-cc_phantom-forces-93-v-crosshatch-holo-league",
+      "source": "https://limitlesstcg.com/cards/jp/XY/156"
+    },
+    "pk-jp_the-best-of-xy-157": {
+      "reference": "pk-cc_fates-collide-110",
+      "source": "https://limitlesstcg.com/cards/jp/XY/157"
+    },
+    "pk-jp_the-best-of-xy-158": {
+      "reference": "pk-cc_roaring-skies-89",
+      "source": "https://limitlesstcg.com/cards/jp/XY/158"
+    },
+    "pk-jp_the-best-of-xy-159": {
+      "reference": "pk-cc_breakthrough-145-v-reverse-holo-staff-city-championships-stamp",
+      "source": "https://limitlesstcg.com/cards/jp/XY/159"
+    },
+    "pk-jp_the-best-of-xy-160": {
+      "reference": "pk-cc_xy-base-set-117",
+      "source": "https://limitlesstcg.com/cards/jp/XY/160"
+    },
+    "pk-jp_the-best-of-xy-161": {
+      "reference": "pk-cc_breakpoint-110",
+      "source": "https://limitlesstcg.com/cards/jp/XY/161"
+    },
+    "pk-jp_the-best-of-xy-183": {
+      "reference": "pk-cc_xy-black-star-promos-xy177a",
+      "source": "https://limitlesstcg.com/cards/jp/XY/183"
+    },
+    "pk-jp_the-best-of-xy-186": {
+      "reference": "pk-cc_generations-73a",
+      "source": "https://limitlesstcg.com/cards/jp/XY/186"
+    },
+    "pk-jp_gx-ultra-shiny-112": {
+      "reference": "pk-cc_guardians-rising-122",
+      "source": "https://limitlesstcg.com/cards/jp/SM8b/112"
+    },
+    "pk-jp_gx-ultra-shiny-113": {
+      "reference": "pk-cc_guardians-rising-123",
+      "source": "https://limitlesstcg.com/cards/jp/SM8b/113"
+    },
+    "pk-jp_gx-ultra-shiny-114": {
+      "reference": "pk-cc_crimson-invasion-91-v-reverse-holo-staff-league-cup-stamp",
+      "source": "https://limitlesstcg.com/cards/jp/SM8b/114"
+    },
+    "pk-jp_gx-ultra-shiny-115": {
+      "reference": "pk-cc_forbidden-light-102-v-reverse-holo-league",
+      "source": "https://limitlesstcg.com/cards/jp/SM8b/115"
+    },
+    "pk-jp_gx-ultra-shiny-116": {
+      "reference": "pk-cc_dragon-majesty-60",
+      "source": "https://limitlesstcg.com/cards/jp/SM8b/116"
+    },
+    "pk-jp_gx-ultra-shiny-117": {
+      "reference": "pk-cc_guardians-rising-125",
+      "source": "https://limitlesstcg.com/cards/jp/SM8b/117"
+    },
+    "pk-jp_gx-ultra-shiny-118": {
+      "reference": "pk-cc_guardians-rising-128",
+      "source": "https://limitlesstcg.com/cards/jp/SM8b/118"
+    },
+    "pk-jp_gx-ultra-shiny-119": {
+      "reference": "pk-cc_forbidden-light-113a",
+      "source": "https://limitlesstcg.com/cards/jp/SM8b/119"
+    },
+    "pk-jp_gx-ultra-shiny-120": {
+      "reference": "pk-cc_guardians-rising-130",
+      "source": "https://limitlesstcg.com/cards/jp/SM8b/120"
+    },
+    "pk-jp_gx-ultra-shiny-122": {
+      "reference": "pk-cc_ultra-prism-122-v-reverse-holo-staff-league-cup-stamp",
+      "source": "https://limitlesstcg.com/cards/jp/SM8b/122"
+    },
+    "pk-jp_gx-ultra-shiny-124": {
+      "reference": "pk-cc_forbidden-light-112",
+      "source": "https://limitlesstcg.com/cards/jp/SM8b/124"
+    },
+    "pk-jp_gx-ultra-shiny-125": {
+      "reference": "pk-cc_burning-shadows-128",
+      "source": "https://limitlesstcg.com/cards/jp/SM8b/125"
+    },
+    "pk-jp_gx-ultra-shiny-127": {
+      "reference": "pk-cc_burning-shadows-113-v-reverse-holo-staff-league-cup-stamp",
+      "source": "https://limitlesstcg.com/cards/jp/SM8b/127"
+    },
+    "pk-jp_gx-ultra-shiny-128": {
+      "reference": "pk-cc_burning-shadows-112",
+      "source": "https://limitlesstcg.com/cards/jp/SM8b/128"
+    },
+    "pk-jp_gx-ultra-shiny-129": {
+      "reference": "pk-cc_forbidden-light-105-v-reverse-holo-staff-regional-championships-stamp",
+      "source": "https://limitlesstcg.com/cards/jp/SM8b/129"
+    },
+    "pk-jp_gx-ultra-shiny-130": {
+      "reference": "pk-cc_burning-shadows-115-v-reverse-holo-staff-regional-championships-stamp",
+      "source": "https://limitlesstcg.com/cards/jp/SM8b/130"
+    },
+    "pk-jp_gx-ultra-shiny-131": {
+      "reference": "pk-cc_crimson-invasion-95-v-reverse-holo-staff-regional-championships-stamp",
+      "source": "https://limitlesstcg.com/cards/jp/SM8b/131"
+    },
+    "pk-jp_gx-ultra-shiny-132": {
+      "reference": "pk-cc_ultra-prism-119-v-reverse-holo-staff-regional-championships-stamp",
+      "source": "https://limitlesstcg.com/cards/jp/SM8b/132"
+    },
+    "pk-jp_gx-ultra-shiny-133": {
+      "reference": "pk-cc_ultra-prism-135",
+      "source": "https://limitlesstcg.com/cards/jp/SM8b/133"
+    },
+    "pk-jp_gx-ultra-shiny-135": {
+      "reference": "pk-cc_ex-team-rocket-returns-83",
+      "source": "https://limitlesstcg.com/cards/jp/SM8b/135"
+    },
+    "pk-jp_gx-ultra-shiny-136": {
+      "reference": "pk-cc_crimson-invasion-96",
+      "source": "https://limitlesstcg.com/cards/jp/SM8b/136"
+    },
+    "pk-jp_gx-ultra-shiny-141": {
+      "reference": "pk-cc_celestial-storm-143",
+      "source": "https://limitlesstcg.com/cards/jp/SM8b/141"
+    },
+    "pk-jp_gx-ultra-shiny-142": {
+      "reference": "pk-cc_dragon-majesty-63",
+      "source": "https://limitlesstcg.com/cards/jp/SM8b/142"
+    },
+    "pk-jp_gx-ultra-shiny-143": {
+      "reference": "pk-cc_forbidden-light-115",
+      "source": "https://limitlesstcg.com/cards/jp/SM8b/143"
+    },
+    "pk-jp_gx-ultra-shiny-144": {
+      "reference": "pk-cc_ultra-prism-130",
+      "source": "https://limitlesstcg.com/cards/jp/SM8b/144"
+    },
+    "pk-jp_gx-ultra-shiny-151": {
+      "reference": "pk-cc_hidden-fates-sv81",
+      "source": "https://limitlesstcg.com/cards/jp/SM8b/151"
+    },
+    "pk-jp_gx-ultra-shiny-152": {
+      "reference": "pk-cc_hidden-fates-sv84",
+      "source": "https://limitlesstcg.com/cards/jp/SM8b/152"
+    },
+    "pk-jp_gx-ultra-shiny-153": {
+      "reference": "pk-cc_hidden-fates-sv82",
+      "source": "https://limitlesstcg.com/cards/jp/SM8b/153"
+    },
+    "pk-jp_gx-ultra-shiny-154": {
+      "reference": "pk-cc_hidden-fates-sv83",
+      "source": "https://limitlesstcg.com/cards/jp/SM8b/154"
+    },
+    "pk-jp_gx-ultra-shiny-156": {
+      "reference": "pk-cc_hidden-fates-sv85",
+      "source": "https://limitlesstcg.com/cards/jp/SM8b/156"
+    },
+    "pk-jp_tag-all-stars-118": {
+      "reference": "pk-cc_lost-thunder-172-v-reverse-holo-staff-league-cup-stamp",
+      "source": "https://limitlesstcg.com/cards/jp/SM12a/118"
+    },
+    "pk-jp_tag-all-stars-120": {
+      "reference": "pk-cc_lost-thunder-171",
+      "source": "https://limitlesstcg.com/cards/jp/SM12a/120"
+    },
+    "pk-jp_tag-all-stars-121": {
+      "reference": "pk-cc_celestial-storm-123",
+      "source": "https://limitlesstcg.com/cards/jp/SM12a/121"
+    },
+    "pk-jp_tag-all-stars-123": {
+      "reference": "pk-cc_unbroken-bonds-169",
+      "source": "https://limitlesstcg.com/cards/jp/SM12a/123"
+    },
+    "pk-jp_tag-all-stars-125": {
+      "reference": "pk-cc_lost-thunder-187",
+      "source": "https://limitlesstcg.com/cards/jp/SM12a/125"
+    },
+    "pk-jp_tag-all-stars-126": {
+      "reference": "pk-cc_forbidden-light-102-v-reverse-holo-league",
+      "source": "https://limitlesstcg.com/cards/jp/SM12a/126"
+    },
+    "pk-jp_tag-all-stars-127": {
+      "reference": "pk-cc_unified-minds-191",
+      "source": "https://limitlesstcg.com/cards/jp/SM12a/127"
+    },
+    "pk-jp_tag-all-stars-128": {
+      "reference": "pk-cc_lost-thunder-167",
+      "source": "https://limitlesstcg.com/cards/jp/SM12a/128"
+    },
+    "pk-jp_tag-all-stars-129": {
+      "reference": "pk-cc_unbroken-bonds-182",
+      "source": "https://limitlesstcg.com/cards/jp/SM12a/129"
+    },
+    "pk-jp_tag-all-stars-131": {
+      "reference": "pk-cc_team-up-152",
+      "source": "https://limitlesstcg.com/cards/jp/SM12a/131"
+    },
+    "pk-jp_tag-all-stars-133": {
+      "reference": "pk-cc_unbroken-bonds-173",
+      "source": "https://limitlesstcg.com/cards/jp/SM12a/133"
+    },
+    "pk-jp_tag-all-stars-134": {
+      "reference": "pk-cc_forbidden-light-113a",
+      "source": "https://limitlesstcg.com/cards/jp/SM12a/134"
+    },
+    "pk-jp_tag-all-stars-136": {
+      "reference": "pk-cc_unified-minds-206",
+      "source": "https://limitlesstcg.com/cards/jp/SM12a/136"
+    },
+    "pk-jp_tag-all-stars-138": {
+      "reference": "pk-cc_lost-thunder-181-v-reverse-holo-league",
+      "source": "https://limitlesstcg.com/cards/jp/SM12a/138"
+    },
+    "pk-jp_tag-all-stars-139": {
+      "reference": "pk-cc_lost-thunder-170",
+      "source": "https://limitlesstcg.com/cards/jp/SM12a/139"
+    },
+    "pk-jp_tag-all-stars-140": {
+      "reference": "pk-cc_unified-minds-201",
+      "source": "https://limitlesstcg.com/cards/jp/SM12a/140"
+    },
+    "pk-jp_tag-all-stars-141": {
+      "reference": "pk-cc_lost-thunder-190",
+      "source": "https://limitlesstcg.com/cards/jp/SM12a/141"
+    },
+    "pk-jp_tag-all-stars-142": {
+      "reference": "pk-cc_unbroken-bonds-180",
+      "source": "https://limitlesstcg.com/cards/jp/SM12a/142"
+    },
+    "pk-jp_tag-all-stars-143": {
+      "reference": "pk-cc_unified-minds-211",
+      "source": "https://limitlesstcg.com/cards/jp/SM12a/143"
+    },
+    "pk-jp_tag-all-stars-144": {
+      "reference": "pk-cc_ultra-prism-120",
+      "source": "https://limitlesstcg.com/cards/jp/SM12a/144"
+    },
+    "pk-jp_tag-all-stars-145": {
+      "reference": "pk-cc_lost-thunder-188-v-reverse-holo-staff-regional-championships-stamp",
+      "source": "https://limitlesstcg.com/cards/jp/SM12a/145"
+    },
+    "pk-jp_tag-all-stars-146": {
+      "reference": "pk-cc_team-up-140",
+      "source": "https://limitlesstcg.com/cards/jp/SM12a/146"
+    },
+    "pk-jp_tag-all-stars-148": {
+      "reference": "pk-cc_forbidden-light-105-v-reverse-holo-staff-regional-championships-stamp",
+      "source": "https://limitlesstcg.com/cards/jp/SM12a/148"
+    },
+    "pk-jp_tag-all-stars-149": {
+      "reference": "pk-cc_lost-thunder-189",
+      "source": "https://limitlesstcg.com/cards/jp/SM12a/149"
+    },
+    "pk-jp_tag-all-stars-150": {
+      "reference": "pk-cc_lost-thunder-173",
+      "source": "https://limitlesstcg.com/cards/jp/SM12a/150"
+    },
+    "pk-jp_tag-all-stars-151": {
+      "reference": "pk-cc_hidden-fates-57",
+      "source": "https://limitlesstcg.com/cards/jp/SM12a/151"
+    },
+    "pk-jp_tag-all-stars-153": {
+      "reference": "pk-cc_ultra-prism-135",
+      "source": "https://limitlesstcg.com/cards/jp/SM12a/153"
+    },
+    "pk-jp_tag-all-stars-154": {
+      "reference": "pk-cc_unbroken-bonds-175",
+      "source": "https://limitlesstcg.com/cards/jp/SM12a/154"
+    },
+    "pk-jp_tag-all-stars-155": {
+      "reference": "pk-cc_lost-thunder-186",
+      "source": "https://limitlesstcg.com/cards/jp/SM12a/155"
+    },
+    "pk-jp_tag-all-stars-156": {
+      "reference": "pk-cc_lost-thunder-183",
+      "source": "https://limitlesstcg.com/cards/jp/SM12a/156"
+    },
+    "pk-jp_tag-all-stars-157": {
+      "reference": "pk-cc_unbroken-bonds-189",
+      "source": "https://limitlesstcg.com/cards/jp/SM12a/157"
+    },
+    "pk-jp_tag-all-stars-158": {
+      "reference": "pk-cc_celestial-storm-137",
+      "source": "https://limitlesstcg.com/cards/jp/SM12a/158"
+    },
+    "pk-jp_tag-all-stars-159": {
+      "reference": "pk-cc_unbroken-bonds-184",
+      "source": "https://limitlesstcg.com/cards/jp/SM12a/159"
+    },
+    "pk-jp_tag-all-stars-160": {
+      "reference": "pk-cc_celestial-storm-143",
+      "source": "https://limitlesstcg.com/cards/jp/SM12a/160"
+    },
+    "pk-jp_tag-all-stars-161": {
+      "reference": "pk-cc_unbroken-bonds-179",
+      "source": "https://limitlesstcg.com/cards/jp/SM12a/161"
+    },
+    "pk-jp_tag-all-stars-162": {
+      "reference": "pk-cc_unified-minds-197",
+      "source": "https://limitlesstcg.com/cards/jp/SM12a/162"
+    },
+    "pk-jp_tag-all-stars-163": {
+      "reference": "pk-cc_lost-thunder-191",
+      "source": "https://limitlesstcg.com/cards/jp/SM12a/163"
+    },
+    "pk-jp_tag-all-stars-164": {
+      "reference": "pk-cc_ultra-prism-130",
+      "source": "https://limitlesstcg.com/cards/jp/SM12a/164"
+    },
+    "pk-jp_tag-all-stars-165": {
+      "reference": "pk-cc_team-up-156",
+      "source": "https://limitlesstcg.com/cards/jp/SM12a/165"
+    },
+    "pk-jp_tag-all-stars-166": {
+      "reference": "pk-cc_lost-thunder-178",
+      "source": "https://limitlesstcg.com/cards/jp/SM12a/166"
+    },
+    "pk-jp_tag-all-stars-167": {
+      "reference": "pk-cc_team-up-134",
+      "source": "https://limitlesstcg.com/cards/jp/SM12a/167"
+    },
+    "pk-jp_tag-all-stars-168": {
+      "reference": "pk-cc_lost-thunder-180",
+      "source": "https://limitlesstcg.com/cards/jp/SM12a/168"
+    },
+    "pk-jp_tag-all-stars-169": {
+      "reference": "pk-cc_team-up-158",
+      "source": "https://limitlesstcg.com/cards/jp/SM12a/169"
+    },
+    "pk-jp_shiny-star-v-156": {
+      "reference": "pk-cc_shining-fates-063",
+      "source": "https://limitlesstcg.com/cards/jp/S4a/156"
+    },
+    "pk-jp_shiny-star-v-157": {
+      "reference": "pk-cc_rebel-clash-165",
+      "source": "https://limitlesstcg.com/cards/jp/S4a/157"
+    },
+    "pk-jp_shiny-star-v-158": {
+      "reference": "pk-cc_sword-shield-216",
+      "source": "https://limitlesstcg.com/cards/jp/S4a/158"
+    },
+    "pk-jp_shiny-star-v-159": {
+      "reference": "pk-cc_sword-shield-163",
+      "source": "https://limitlesstcg.com/cards/jp/S4a/159"
+    },
+    "pk-jp_shiny-star-v-160": {
+      "reference": "pk-cc_sword-shield-166",
+      "source": "https://limitlesstcg.com/cards/jp/S4a/160"
+    },
+    "pk-jp_shiny-star-v-161": {
+      "reference": "pk-cc_darkness-ablaze-172-v-reverse-holo-thank-you-pokemon-league-stamp",
+      "source": "https://limitlesstcg.com/cards/jp/S4a/161"
+    },
+    "pk-jp_shiny-star-v-162": {
+      "reference": "pk-cc_rebel-clash-156",
+      "source": "https://limitlesstcg.com/cards/jp/S4a/162"
+    },
+    "pk-jp_shiny-star-v-163": {
+      "reference": "pk-cc_rebel-clash-168",
+      "source": "https://limitlesstcg.com/cards/jp/S4a/163"
+    },
+    "pk-jp_shiny-star-v-164": {
+      "reference": "pk-cc_sword-shield-171",
+      "source": "https://limitlesstcg.com/cards/jp/S4a/164"
+    },
+    "pk-jp_shiny-star-v-165": {
+      "reference": "pk-cc_darkness-ablaze-167",
+      "source": "https://limitlesstcg.com/cards/jp/S4a/165"
+    },
+    "pk-jp_shiny-star-v-166": {
+      "reference": "pk-cc_sword-shield-170",
+      "source": "https://limitlesstcg.com/cards/jp/S4a/166"
+    },
+    "pk-jp_shiny-star-v-167": {
+      "reference": "pk-cc_sword-shield-181",
+      "source": "https://limitlesstcg.com/cards/jp/S4a/167"
+    },
+    "pk-jp_shiny-star-v-168": {
+      "reference": "pk-cc_shining-fates-062",
+      "source": "https://limitlesstcg.com/cards/jp/S4a/168"
+    },
+    "pk-jp_shiny-star-v-169": {
+      "reference": "pk-cc_shining-fates-061",
+      "source": "https://limitlesstcg.com/cards/jp/S4a/169"
+    },
+    "pk-jp_shiny-star-v-170": {
+      "reference": "pk-cc_darkness-ablaze-160",
+      "source": "https://limitlesstcg.com/cards/jp/S4a/170"
+    },
+    "pk-jp_shiny-star-v-171": {
+      "reference": "pk-cc_sword-shield-156",
+      "source": "https://limitlesstcg.com/cards/jp/S4a/171"
+    },
+    "pk-jp_shiny-star-v-172": {
+      "reference": "pk-cc_darkness-ablaze-159",
+      "source": "https://limitlesstcg.com/cards/jp/S4a/172"
+    },
+    "pk-jp_shiny-star-v-173": {
+      "reference": "pk-cc_champion-s-path-058",
+      "source": "https://limitlesstcg.com/cards/jp/S4a/173"
+    },
+    "pk-jp_shiny-star-v-174": {
+      "reference": "pk-cc_champion-s-path-062",
+      "source": "https://limitlesstcg.com/cards/jp/S4a/174"
+    },
+    "pk-jp_shiny-star-v-175": {
+      "reference": "pk-cc_shining-fates-057",
+      "source": "https://limitlesstcg.com/cards/jp/S4a/175"
+    },
+    "pk-jp_shiny-star-v-176": {
+      "reference": "pk-cc_rebel-clash-154-v-reverse-holo-staff-regional-championships-stamp",
+      "source": "https://limitlesstcg.com/cards/jp/S4a/176"
+    },
+    "pk-jp_shiny-star-v-177": {
+      "reference": "pk-cc_champion-s-path-056",
+      "source": "https://limitlesstcg.com/cards/jp/S4a/177"
+    },
+    "pk-jp_shiny-star-v-178": {
+      "reference": "pk-cc_darkness-ablaze-168",
+      "source": "https://limitlesstcg.com/cards/jp/S4a/178"
+    },
+    "pk-jp_shiny-star-v-179": {
+      "reference": "pk-cc_champion-s-path-068",
+      "source": "https://limitlesstcg.com/cards/jp/S4a/179"
+    },
+    "pk-jp_shiny-star-v-180": {
+      "reference": "pk-cc_rebel-clash-169",
+      "source": "https://limitlesstcg.com/cards/jp/S4a/180"
+    },
+    "pk-jp_shiny-star-v-181": {
+      "reference": "pk-cc_darkness-ablaze-162",
+      "source": "https://limitlesstcg.com/cards/jp/S4a/181"
+    },
+    "pk-jp_shiny-star-v-182": {
+      "reference": "pk-cc_darkness-ablaze-169",
+      "source": "https://limitlesstcg.com/cards/jp/S4a/182"
+    },
+    "pk-jp_shiny-star-v-191": {
+      "reference": "pk-cc_shining-fates-067",
+      "source": "https://limitlesstcg.com/cards/jp/S4a/191"
+    },
+    "pk-jp_shiny-star-v-192": {
+      "reference": "pk-cc_shining-fates-068",
+      "source": "https://limitlesstcg.com/cards/jp/S4a/192"
+    },
+    "pk-jp_shiny-star-v-193": {
+      "reference": "pk-cc_shining-fates-066",
+      "source": "https://limitlesstcg.com/cards/jp/S4a/193"
+    },
+    "pk-jp_shiny-star-v-194": {
+      "reference": "pk-cc_shining-fates-069",
+      "source": "https://limitlesstcg.com/cards/jp/S4a/194"
+    },
+    "pk-jp_shiny-star-v-195": {
+      "reference": "pk-cc_shining-fates-072",
+      "source": "https://limitlesstcg.com/cards/jp/S4a/195"
+    },
+    "pk-jp_shiny-star-v-196": {
+      "reference": "pk-cc_shining-fates-065",
+      "source": "https://limitlesstcg.com/cards/jp/S4a/196"
+    },
+    "pk-jp_shiny-star-v-197": {
+      "reference": "pk-cc_shining-fates-070",
+      "source": "https://limitlesstcg.com/cards/jp/S4a/197"
+    },
+    "pk-jp_shiny-star-v-198": {
+      "reference": "pk-cc_swsh-black-star-promos-swsh121",
+      "source": "https://limitlesstcg.com/cards/jp/S4a/198"
+    },
+    "pk-jp_shiny-star-v-199": {
+      "reference": "pk-cc_shining-fates-071",
+      "source": "https://limitlesstcg.com/cards/jp/S4a/199"
+    },
+    "pk-jp_vmax-climax-130": {
+      "reference": "pk-cc_battle-styles-125",
+      "source": "https://limitlesstcg.com/cards/jp/S8b/130"
+    },
+    "pk-jp_vmax-climax-131": {
+      "reference": "pk-cc_battle-styles-127",
+      "source": "https://limitlesstcg.com/cards/jp/S8b/131"
+    },
+    "pk-jp_vmax-climax-132": {
+      "reference": "pk-cc_chilling-reign-156",
+      "source": "https://limitlesstcg.com/cards/jp/S8b/132"
+    },
+    "pk-jp_vmax-climax-133": {
+      "reference": "pk-cc_rebel-clash-165",
+      "source": "https://limitlesstcg.com/cards/jp/S8b/133"
+    },
+    "pk-jp_vmax-climax-134": {
+      "reference": "pk-cc_battle-styles-139",
+      "source": "https://limitlesstcg.com/cards/jp/S8b/134"
+    },
+    "pk-jp_vmax-climax-135": {
+      "reference": "pk-cc_chilling-reign-140",
+      "source": "https://limitlesstcg.com/cards/jp/S8b/135"
+    },
+    "pk-jp_vmax-climax-136": {
+      "reference": "pk-cc_darkness-ablaze-172-v-reverse-holo-thank-you-pokemon-league-stamp",
+      "source": "https://limitlesstcg.com/cards/jp/S8b/136"
+    },
+    "pk-jp_vmax-climax-137": {
+      "reference": "pk-cc_rebel-clash-156",
+      "source": "https://limitlesstcg.com/cards/jp/S8b/137"
+    },
+    "pk-jp_vmax-climax-138": {
+      "reference": "pk-cc_rebel-clash-168",
+      "source": "https://limitlesstcg.com/cards/jp/S8b/138"
+    },
+    "pk-jp_vmax-climax-139": {
+      "reference": "pk-cc_sword-shield-171",
+      "source": "https://limitlesstcg.com/cards/jp/S8b/139"
+    },
+    "pk-jp_vmax-climax-140": {
+      "reference": "pk-cc_chilling-reign-136",
+      "source": "https://limitlesstcg.com/cards/jp/S8b/140"
+    },
+    "pk-jp_vmax-climax-141": {
+      "reference": "pk-cc_battle-styles-129",
+      "source": "https://limitlesstcg.com/cards/jp/S8b/141"
+    },
+    "pk-jp_vmax-climax-143": {
+      "reference": "pk-cc_darkness-ablaze-160",
+      "source": "https://limitlesstcg.com/cards/jp/S8b/143"
+    },
+    "pk-jp_vmax-climax-145": {
+      "reference": "pk-cc_sword-shield-156",
+      "source": "https://limitlesstcg.com/cards/jp/S8b/145"
+    },
+    "pk-jp_vmax-climax-146": {
+      "reference": "pk-cc_vivid-voltage-160",
+      "source": "https://limitlesstcg.com/cards/jp/S8b/146"
+    },
+    "pk-jp_vmax-climax-147": {
+      "reference": "pk-cc_vivid-voltage-155",
+      "source": "https://limitlesstcg.com/cards/jp/S8b/147"
+    },
+    "pk-jp_vmax-climax-150": {
+      "reference": "pk-cc_evolving-skies-152",
+      "source": "https://limitlesstcg.com/cards/jp/S8b/150"
+    },
+    "pk-jp_vmax-climax-151": {
+      "reference": "pk-cc_chilling-reign-145",
+      "source": "https://limitlesstcg.com/cards/jp/S8b/151"
+    },
+    "pk-jp_vmax-climax-152": {
+      "reference": "pk-cc_battle-styles-128",
+      "source": "https://limitlesstcg.com/cards/jp/S8b/152"
+    },
+    "pk-jp_vmax-climax-153": {
+      "reference": "pk-cc_battle-styles-121",
+      "source": "https://limitlesstcg.com/cards/jp/S8b/153"
+    },
+    "pk-jp_vmax-climax-154": {
+      "reference": "pk-cc_vivid-voltage-154",
+      "source": "https://limitlesstcg.com/cards/jp/S8b/154"
+    },
+    "pk-jp_vmax-climax-155": {
+      "reference": "pk-cc_darkness-ablaze-159",
+      "source": "https://limitlesstcg.com/cards/jp/S8b/155"
+    },
+    "pk-jp_vmax-climax-156": {
+      "reference": "pk-cc_chilling-reign-150",
+      "source": "https://limitlesstcg.com/cards/jp/S8b/156"
+    },
+    "pk-jp_vmax-climax-157": {
+      "reference": "pk-cc_fusion-strike-224",
+      "source": "https://limitlesstcg.com/cards/jp/S8b/157"
+    },
+    "pk-jp_vmax-climax-158": {
+      "reference": "pk-cc_shining-fates-058",
+      "source": "https://limitlesstcg.com/cards/jp/S8b/158"
+    },
+    "pk-jp_vmax-climax-160": {
+      "reference": "pk-cc_champion-s-path-056",
+      "source": "https://limitlesstcg.com/cards/jp/S8b/160"
+    },
+    "pk-jp_vmax-climax-161": {
+      "reference": "pk-cc_chilling-reign-146",
+      "source": "https://limitlesstcg.com/cards/jp/S8b/161"
+    },
+    "pk-jp_vmax-climax-162": {
+      "reference": "pk-cc_battle-styles-123",
+      "source": "https://limitlesstcg.com/cards/jp/S8b/162"
+    },
+    "pk-jp_vmax-climax-164": {
+      "reference": "pk-cc_vivid-voltage-157",
+      "source": "https://limitlesstcg.com/cards/jp/S8b/164"
+    },
+    "pk-jp_vmax-climax-165": {
+      "reference": "pk-cc_darkness-ablaze-168",
+      "source": "https://limitlesstcg.com/cards/jp/S8b/165"
+    },
+    "pk-jp_vmax-climax-166": {
+      "reference": "pk-cc_battle-styles-137",
+      "source": "https://limitlesstcg.com/cards/jp/S8b/166"
+    },
+    "pk-jp_vmax-climax-167": {
+      "reference": "pk-cc_chilling-reign-148",
+      "source": "https://limitlesstcg.com/cards/jp/S8b/167"
+    },
+    "pk-jp_vmax-climax-168": {
+      "reference": "pk-cc_chilling-reign-147",
+      "source": "https://limitlesstcg.com/cards/jp/S8b/168"
+    },
+    "pk-jp_vmax-climax-169": {
+      "reference": "pk-cc_champion-s-path-068",
+      "source": "https://limitlesstcg.com/cards/jp/S8b/169"
+    },
+    "pk-jp_vmax-climax-170": {
+      "reference": "pk-cc_battle-styles-138",
+      "source": "https://limitlesstcg.com/cards/jp/S8b/170"
+    },
+    "pk-jp_vmax-climax-266": {
+      "reference": "pk-cc_swsh-black-star-promos-swsh152",
+      "source": "https://limitlesstcg.com/cards/jp/S8b/266"
+    },
+    "pk-jp_terastal-festival-ex-137": {
+      "reference": "pk-cc_twilight-masquerade-159",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/137"
+    },
+    "pk-jp_terastal-festival-ex-138": {
+      "reference": "pk-cc_twilight-masquerade-148",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/138"
+    },
+    "pk-jp_terastal-festival-ex-139": {
+      "reference": "pk-cc_paradox-rift-160",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/139"
+    },
+    "pk-jp_terastal-festival-ex-140": {
+      "reference": "pk-cc_ascended-heroes-189",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/140"
+    },
+    "pk-jp_terastal-festival-ex-141": {
+      "reference": "pk-cc_paldea-evolved-189",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/141"
+    },
+    "pk-jp_terastal-festival-ex-142": {
+      "reference": "pk-cc_prismatic-evolutions-116",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/142"
+    },
+    "pk-jp_terastal-festival-ex-143": {
+      "reference": "pk-cc_paradox-rift-163-v-non-holo-great-ball-league-stamp",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/143"
+    },
+    "pk-jp_terastal-festival-ex-144": {
+      "reference": "pk-cc_paradox-rift-180",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/144"
+    },
+    "pk-jp_terastal-festival-ex-145": {
+      "reference": "pk-cc_surging-sparks-189-v-non-holo-great-ball-league-stamp",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/145"
+    },
+    "pk-jp_terastal-festival-ex-146": {
+      "reference": "pk-cc_prismatic-evolutions-131",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/146"
+    },
+    "pk-jp_terastal-festival-ex-147": {
+      "reference": "pk-cc_ascended-heroes-184",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/147"
+    },
+    "pk-jp_terastal-festival-ex-148": {
+      "reference": "pk-cc_temporal-forces-157",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/148"
+    },
+    "pk-jp_terastal-festival-ex-149": {
+      "reference": "pk-cc_twilight-masquerade-162",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/149"
+    },
+    "pk-jp_terastal-festival-ex-150": {
+      "reference": "pk-cc_twilight-masquerade-143",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/150"
+    },
+    "pk-jp_terastal-festival-ex-151": {
+      "reference": "pk-cc_shrouded-fable-061",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/151"
+    },
+    "pk-jp_terastal-festival-ex-152": {
+      "reference": "pk-cc_stellar-crown-142",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/152"
+    },
+    "pk-jp_terastal-festival-ex-153": {
+      "reference": "pk-cc_temporal-forces-159-v-reverse-holo-league",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/153"
+    },
+    "pk-jp_terastal-festival-ex-154": {
+      "reference": "pk-cc_shrouded-fable-055",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/154"
+    },
+    "pk-jp_terastal-festival-ex-155": {
+      "reference": "pk-cc_paradox-rift-166",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/155"
+    },
+    "pk-jp_terastal-festival-ex-156": {
+      "reference": "pk-cc_prismatic-evolutions-111",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/156"
+    },
+    "pk-jp_terastal-festival-ex-157": {
+      "reference": "pk-cc_paradox-rift-159",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/157"
+    },
+    "pk-jp_terastal-festival-ex-158": {
+      "reference": "pk-cc_paradox-rift-164",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/158"
+    },
+    "pk-jp_terastal-festival-ex-159": {
+      "reference": "pk-cc_temporal-forces-154",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/159"
+    },
+    "pk-jp_terastal-festival-ex-160": {
+      "reference": "pk-cc_paradox-rift-178-v-reverse-holo-league",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/160"
+    },
+    "pk-jp_terastal-festival-ex-161": {
+      "reference": "pk-cc_paradox-rift-177",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/161"
+    },
+    "pk-jp_terastal-festival-ex-162": {
+      "reference": "pk-cc_prismatic-evolutions-115",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/162"
+    },
+    "pk-jp_terastal-festival-ex-163": {
+      "reference": "pk-cc_stellar-crown-133",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/163"
+    },
+    "pk-jp_terastal-festival-ex-164": {
+      "reference": "pk-cc_shrouded-fable-057",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/164"
+    },
+    "pk-jp_terastal-festival-ex-165": {
+      "reference": "pk-cc_temporal-forces-145",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/165"
+    },
+    "pk-jp_terastal-festival-ex-166": {
+      "reference": "pk-cc_shrouded-fable-059",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/166"
+    },
+    "pk-jp_terastal-festival-ex-167": {
+      "reference": "pk-cc_paradox-rift-239",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/167"
+    },
+    "pk-jp_terastal-festival-ex-168": {
+      "reference": "pk-cc_twilight-masquerade-155",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/168"
+    },
+    "pk-jp_terastal-festival-ex-169": {
+      "reference": "pk-cc_twilight-masquerade-154",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/169"
+    },
+    "pk-jp_terastal-festival-ex-170": {
+      "reference": "pk-cc_twilight-masquerade-204",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/170"
+    },
+    "pk-jp_terastal-festival-ex-171": {
+      "reference": "pk-cc_stellar-crown-139",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/171"
+    },
+    "pk-jp_terastal-festival-ex-172": {
+      "reference": "pk-cc_temporal-forces-200",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/172"
+    },
+    "pk-jp_terastal-festival-ex-173": {
+      "reference": "pk-cc_prismatic-evolutions-093",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/173"
+    },
+    "pk-jp_terastal-festival-ex-174": {
+      "reference": "pk-cc_prismatic-evolutions-109",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/174"
+    },
+    "pk-jp_terastal-festival-ex-175": {
+      "reference": "pk-cc_paradox-rift-171-v-reverse-holo-staff-regional-championships-stamp",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/175"
+    },
+    "pk-jp_terastal-festival-ex-176": {
+      "reference": "pk-cc_stellar-crown-163",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/176"
+    },
+    "pk-jp_terastal-festival-ex-177": {
+      "reference": "pk-cc_temporal-forces-197",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/177"
+    },
+    "pk-jp_terastal-festival-ex-178": {
+      "reference": "pk-cc_temporal-forces-155",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/178"
+    },
+    "pk-jp_terastal-festival-ex-179": {
+      "reference": "pk-cc_paradox-rift-167",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/179"
+    },
+    "pk-jp_terastal-festival-ex-180": {
+      "reference": "pk-cc_twilight-masquerade-149-v-reverse-holo-league",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/180"
+    },
+    "pk-jp_terastal-festival-ex-181": {
+      "reference": "pk-cc_twilight-masquerade-153",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/181"
+    },
+    "pk-jp_terastal-festival-ex-182": {
+      "reference": "pk-cc_stellar-crown-131",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/182"
+    },
+    "pk-jp_terastal-festival-ex-183": {
+      "reference": "pk-cc_paldean-fates-081",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/183"
+    },
+    "pk-jp_terastal-festival-ex-184": {
+      "reference": "pk-cc_shrouded-fable-060",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/184"
+    },
+    "pk-jp_terastal-festival-ex-188": {
+      "reference": "pk-cc_prismatic-evolutions-139",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/188"
+    },
+    "pk-jp_terastal-festival-ex-189": {
+      "reference": "pk-cc_prismatic-evolutions-141",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/189"
+    },
+    "pk-jp_terastal-festival-ex-190": {
+      "reference": "pk-cc_prismatic-evolutions-135",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/190"
+    },
+    "pk-jp_terastal-festival-ex-191": {
+      "reference": "pk-cc_prismatic-evolutions-133",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/191"
+    },
+    "pk-jp_terastal-festival-ex-192": {
+      "reference": "pk-cc_prismatic-evolutions-134",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/192"
+    },
+    "pk-jp_terastal-festival-ex-193": {
+      "reference": "pk-cc_prismatic-evolutions-143",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/193"
+    },
+    "pk-jp_terastal-festival-ex-194": {
+      "reference": "pk-cc_prismatic-evolutions-132",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/194"
+    },
+    "pk-jp_terastal-festival-ex-195": {
+      "reference": "pk-cc_prismatic-evolutions-137",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/195"
+    },
+    "pk-jp_terastal-festival-ex-196": {
+      "reference": "pk-cc_prismatic-evolutions-138",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/196"
+    },
+    "pk-jp_terastal-festival-ex-197": {
+      "reference": "pk-cc_prismatic-evolutions-136",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/197"
+    },
+    "pk-jp_terastal-festival-ex-198": {
+      "reference": "pk-cc_prismatic-evolutions-140",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/198"
+    },
+    "pk-jp_terastal-festival-ex-199": {
+      "reference": "pk-cc_prismatic-evolutions-142",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/199"
+    },
+    "pk-jp_terastal-festival-ex-227": {
+      "reference": "pk-cc_prismatic-evolutions-171",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/227"
+    },
+    "pk-jp_terastal-festival-ex-228": {
+      "reference": "pk-cc_prismatic-evolutions-173",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/228"
+    },
+    "pk-jp_terastal-festival-ex-229": {
+      "reference": "pk-cc_prismatic-evolutions-172",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/229"
+    },
+    "pk-jp_terastal-festival-ex-230": {
+      "reference": "pk-cc_prismatic-evolutions-174",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/230"
+    },
+    "pk-jp_terastal-festival-ex-231": {
+      "reference": "pk-cc_prismatic-evolutions-175",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/231"
+    },
+    "pk-jp_terastal-festival-ex-232": {
+      "reference": "pk-cc_prismatic-evolutions-170",
+      "source": "https://limitlesstcg.com/cards/jp/SV8a/232"
+    },
+    "pk-jp_mega-dream-ex-146": {
+      "reference": "pk-cc_journey-together-153",
+      "source": "https://limitlesstcg.com/cards/jp/M2a/146"
+    },
+    "pk-jp_mega-dream-ex-147": {
+      "reference": "pk-cc_destined-rivals-164",
+      "source": "https://limitlesstcg.com/cards/jp/M2a/147"
+    },
+    "pk-jp_mega-dream-ex-148": {
+      "reference": "pk-cc_twilight-masquerade-148",
+      "source": "https://limitlesstcg.com/cards/jp/M2a/148"
+    },
+    "pk-jp_mega-dream-ex-149": {
+      "reference": "pk-cc_ascended-heroes-189",
+      "source": "https://limitlesstcg.com/cards/jp/M2a/149"
+    },
+    "pk-jp_mega-dream-ex-150": {
+      "reference": "pk-cc_destined-rivals-168",
+      "source": "https://limitlesstcg.com/cards/jp/M2a/150"
+    },
+    "pk-jp_mega-dream-ex-151": {
+      "reference": "pk-cc_white-flare-085",
+      "source": "https://limitlesstcg.com/cards/jp/M2a/151"
+    },
+    "pk-jp_mega-dream-ex-152": {
+      "reference": "pk-cc_surging-sparks-189-v-non-holo-great-ball-league-stamp",
+      "source": "https://limitlesstcg.com/cards/jp/M2a/152"
+    },
+    "pk-jp_mega-dream-ex-153": {
+      "reference": "pk-cc_ascended-heroes-184",
+      "source": "https://limitlesstcg.com/cards/jp/M2a/153"
+    },
+    "pk-jp_mega-dream-ex-154": {
+      "reference": "pk-cc_mega-evolution-base-set-124",
+      "source": "https://limitlesstcg.com/cards/jp/M2a/154"
+    },
+    "pk-jp_mega-dream-ex-155": {
+      "reference": "pk-cc_mega-evolution-base-set-116",
+      "source": "https://limitlesstcg.com/cards/jp/M2a/155"
+    },
+    "pk-jp_mega-dream-ex-156": {
+      "reference": "pk-cc_journey-together-147",
+      "source": "https://limitlesstcg.com/cards/jp/M2a/156"
+    },
+    "pk-jp_mega-dream-ex-157": {
+      "reference": "pk-cc_twilight-masquerade-143",
+      "source": "https://limitlesstcg.com/cards/jp/M2a/157"
+    },
+    "pk-jp_mega-dream-ex-158": {
+      "reference": "pk-cc_mega-evolution-base-set-121",
+      "source": "https://limitlesstcg.com/cards/jp/M2a/158"
+    },
+    "pk-jp_mega-dream-ex-159": {
+      "reference": "pk-cc_shrouded-fable-061",
+      "source": "https://limitlesstcg.com/cards/jp/M2a/159"
+    },
+    "pk-jp_mega-dream-ex-160": {
+      "reference": "pk-cc_destined-rivals-178",
+      "source": "https://limitlesstcg.com/cards/jp/M2a/160"
+    },
+    "pk-jp_mega-dream-ex-161": {
+      "reference": "pk-cc_surging-sparks-169",
+      "source": "https://limitlesstcg.com/cards/jp/M2a/161"
+    },
+    "pk-jp_mega-dream-ex-162": {
+      "reference": "pk-cc_destined-rivals-162",
+      "source": "https://limitlesstcg.com/cards/jp/M2a/162"
+    },
+    "pk-jp_mega-dream-ex-163": {
+      "reference": "pk-cc_ascended-heroes-191",
+      "source": "https://limitlesstcg.com/cards/jp/M2a/163"
+    },
+    "pk-jp_mega-dream-ex-164": {
+      "reference": "pk-cc_ascended-heroes-211",
+      "source": "https://limitlesstcg.com/cards/jp/M2a/164"
+    },
+    "pk-jp_mega-dream-ex-165": {
+      "reference": "pk-cc_black-bolt-079",
+      "source": "https://limitlesstcg.com/cards/jp/M2a/165"
+    },
+    "pk-jp_mega-dream-ex-166": {
+      "reference": "pk-cc_white-flare-080",
+      "source": "https://limitlesstcg.com/cards/jp/M2a/166"
+    },
+    "pk-jp_mega-dream-ex-167": {
+      "reference": "pk-cc_journey-together-148",
+      "source": "https://limitlesstcg.com/cards/jp/M2a/167"
+    },
+    "pk-jp_mega-dream-ex-168": {
+      "reference": "pk-cc_ascended-heroes-190",
+      "source": "https://limitlesstcg.com/cards/jp/M2a/168"
+    },
+    "pk-jp_mega-dream-ex-169": {
+      "reference": "pk-cc_mega-evolution-base-set-113",
+      "source": "https://limitlesstcg.com/cards/jp/M2a/169"
+    },
+    "pk-jp_mega-dream-ex-170": {
+      "reference": "pk-cc_ascended-heroes-185",
+      "source": "https://limitlesstcg.com/cards/jp/M2a/170"
+    },
+    "pk-jp_mega-dream-ex-171": {
+      "reference": "pk-cc_ascended-heroes-200",
+      "source": "https://limitlesstcg.com/cards/jp/M2a/171"
+    },
+    "pk-jp_mega-dream-ex-172": {
+      "reference": "pk-cc_white-flare-084",
+      "source": "https://limitlesstcg.com/cards/jp/M2a/172"
+    },
+    "pk-jp_mega-dream-ex-173": {
+      "reference": "pk-cc_ascended-heroes-182",
+      "source": "https://limitlesstcg.com/cards/jp/M2a/173"
+    },
+    "pk-jp_mega-dream-ex-174": {
+      "reference": "pk-cc_destined-rivals-165",
+      "source": "https://limitlesstcg.com/cards/jp/M2a/174"
+    },
+    "pk-jp_mega-dream-ex-175": {
+      "reference": "pk-cc_ascended-heroes-192",
+      "source": "https://limitlesstcg.com/cards/jp/M2a/175"
+    },
+    "pk-jp_mega-dream-ex-176": {
+      "reference": "pk-cc_destined-rivals-171",
+      "source": "https://limitlesstcg.com/cards/jp/M2a/176"
+    },
+    "pk-jp_mega-dream-ex-177": {
+      "reference": "pk-cc_destined-rivals-170",
+      "source": "https://limitlesstcg.com/cards/jp/M2a/177"
+    },
+    "pk-jp_mega-dream-ex-178": {
+      "reference": "pk-cc_destined-rivals-174-v-reverse-holo-regional-championships-stamp",
+      "source": "https://limitlesstcg.com/cards/jp/M2a/178"
+    },
+    "pk-jp_mega-dream-ex-179": {
+      "reference": "pk-cc_destined-rivals-176",
+      "source": "https://limitlesstcg.com/cards/jp/M2a/179"
+    },
+    "pk-jp_mega-dream-ex-180": {
+      "reference": "pk-cc_destined-rivals-177",
+      "source": "https://limitlesstcg.com/cards/jp/M2a/180"
+    },
+    "pk-jp_mega-dream-ex-181": {
+      "reference": "pk-cc_journey-together-152",
+      "source": "https://limitlesstcg.com/cards/jp/M2a/181"
+    },
+    "pk-jp_mega-dream-ex-182": {
+      "reference": "pk-cc_mega-evolution-base-set-117",
+      "source": "https://limitlesstcg.com/cards/jp/M2a/182"
+    },
+    "pk-jp_mega-dream-ex-183": {
+      "reference": "pk-cc_surging-sparks-177",
+      "source": "https://limitlesstcg.com/cards/jp/M2a/183"
+    },
+    "pk-jp_mega-dream-ex-184": {
+      "reference": "pk-cc_stellar-crown-131",
+      "source": "https://limitlesstcg.com/cards/jp/M2a/184"
+    },
+    "pk-jp_mega-dream-ex-185": {
+      "reference": "pk-cc_journey-together-150",
+      "source": "https://limitlesstcg.com/cards/jp/M2a/185"
+    },
+    "pk-jp_mega-dream-ex-186": {
+      "reference": "pk-cc_journey-together-154",
+      "source": "https://limitlesstcg.com/cards/jp/M2a/186"
+    },
+    "pk-jp_mega-dream-ex-187": {
+      "reference": "pk-cc_mega-evolution-base-set-122",
+      "source": "https://limitlesstcg.com/cards/jp/M2a/187"
+    },
+    "pk-jp_mega-dream-ex-188": {
+      "reference": "pk-cc_ascended-heroes-197",
+      "source": "https://limitlesstcg.com/cards/jp/M2a/188"
+    },
+    "pk-jp_mega-dream-ex-189": {
+      "reference": "pk-cc_destined-rivals-180",
+      "source": "https://limitlesstcg.com/cards/jp/M2a/189"
+    },
+    "pk-jp_mega-dream-ex-190": {
+      "reference": "pk-cc_destined-rivals-173",
+      "source": "https://limitlesstcg.com/cards/jp/M2a/190"
+    },
+    "pk-jp_mega-dream-ex-214": {
+      "reference": "pk-cc_ascended-heroes-262",
+      "source": "https://limitlesstcg.com/cards/jp/M2a/214"
+    },
+    "pk-jp_mega-dream-ex-215": {
+      "reference": "pk-cc_ascended-heroes-260",
+      "source": "https://limitlesstcg.com/cards/jp/M2a/215"
+    },
+    "pk-jp_mega-dream-ex-216": {
+      "reference": "pk-cc_ascended-heroes-264",
+      "source": "https://limitlesstcg.com/cards/jp/M2a/216"
+    },
+    "pk-jp_mega-dream-ex-217": {
+      "reference": "pk-cc_ascended-heroes-263",
+      "source": "https://limitlesstcg.com/cards/jp/M2a/217"
+    },
+    "pk-jp_mega-dream-ex-218": {
+      "reference": "pk-cc_ascended-heroes-259",
+      "source": "https://limitlesstcg.com/cards/jp/M2a/218"
+    },
+    "pk-jp_mega-dream-ex-219": {
+      "reference": "pk-cc_ascended-heroes-257",
+      "source": "https://limitlesstcg.com/cards/jp/M2a/219"
+    },
+    "pk-jp_mega-dream-ex-220": {
+      "reference": "pk-cc_ascended-heroes-255",
+      "source": "https://limitlesstcg.com/cards/jp/M2a/220"
+    },
+    "pk-jp_mega-dream-ex-221": {
+      "reference": "pk-cc_ascended-heroes-254",
+      "source": "https://limitlesstcg.com/cards/jp/M2a/221"
+    },
+    "pk-jp_mega-dream-ex-222": {
+      "reference": "pk-cc_ascended-heroes-261",
+      "source": "https://limitlesstcg.com/cards/jp/M2a/222"
+    },
+    "pk-jp_mega-dream-ex-247": {
+      "reference": "pk-cc_ascended-heroes-292",
+      "source": "https://limitlesstcg.com/cards/jp/M2a/247"
+    },
+    "pk-jp_mega-dream-ex-248": {
+      "reference": "pk-cc_ascended-heroes-291",
+      "source": "https://limitlesstcg.com/cards/jp/M2a/248"
+    },
+    "pk-jp_mega-dream-ex-249": {
+      "reference": "pk-cc_ascended-heroes-293",
+      "source": "https://limitlesstcg.com/cards/jp/M2a/249"
+    },
+    "pk-jp_shiny-treasure-ex-156": {
+      "reference": "pk-cc_scarlet-violet-170",
+      "source": "https://limitlesstcg.com/cards/jp/SV4a/156"
+    },
+    "pk-jp_shiny-treasure-ex-157": {
+      "reference": "pk-cc_paldea-evolved-189",
+      "source": "https://limitlesstcg.com/cards/jp/SV4a/157"
+    },
+    "pk-jp_shiny-treasure-ex-158": {
+      "reference": "pk-cc_paldea-evolved-188-v-reverse-holo-league",
+      "source": "https://limitlesstcg.com/cards/jp/SV4a/158"
+    },
+    "pk-jp_shiny-treasure-ex-159": {
+      "reference": "pk-cc_paldean-fates-084",
+      "source": "https://limitlesstcg.com/cards/jp/SV4a/159"
+    },
+    "pk-jp_shiny-treasure-ex-160": {
+      "reference": "pk-cc_paldean-fates-083",
+      "source": "https://limitlesstcg.com/cards/jp/SV4a/160"
+    },
+    "pk-jp_shiny-treasure-ex-161": {
+      "reference": "pk-cc_scarlet-violet-196",
+      "source": "https://limitlesstcg.com/cards/jp/SV4a/161"
+    },
+    "pk-jp_shiny-treasure-ex-162": {
+      "reference": "pk-cc_obsidian-flames-189",
+      "source": "https://limitlesstcg.com/cards/jp/SV4a/162"
+    },
+    "pk-jp_shiny-treasure-ex-163": {
+      "reference": "pk-cc_scarlet-violet-191",
+      "source": "https://limitlesstcg.com/cards/jp/SV4a/163"
+    },
+    "pk-jp_shiny-treasure-ex-164": {
+      "reference": "pk-cc_scarlet-violet-192",
+      "source": "https://limitlesstcg.com/cards/jp/SV4a/164"
+    },
+    "pk-jp_shiny-treasure-ex-165": {
+      "reference": "pk-cc_scarlet-violet-151-155",
+      "source": "https://limitlesstcg.com/cards/jp/SV4a/165"
+    },
+    "pk-jp_shiny-treasure-ex-166": {
+      "reference": "pk-cc_scarlet-violet-151-165",
+      "source": "https://limitlesstcg.com/cards/jp/SV4a/166"
+    },
+    "pk-jp_shiny-treasure-ex-167": {
+      "reference": "pk-cc_scarlet-violet-151-163",
+      "source": "https://limitlesstcg.com/cards/jp/SV4a/167"
+    },
+    "pk-jp_shiny-treasure-ex-168": {
+      "reference": "pk-cc_scarlet-violet-169",
+      "source": "https://limitlesstcg.com/cards/jp/SV4a/168"
+    },
+    "pk-jp_shiny-treasure-ex-169": {
+      "reference": "pk-cc_paldea-evolved-173",
+      "source": "https://limitlesstcg.com/cards/jp/SV4a/169"
+    },
+    "pk-jp_shiny-treasure-ex-170": {
+      "reference": "pk-cc_paldean-fates-090",
+      "source": "https://limitlesstcg.com/cards/jp/SV4a/170"
+    },
+    "pk-jp_shiny-treasure-ex-171": {
+      "reference": "pk-cc_obsidian-flames-188-v-reverse-holo-staff-regional-championships-stamp",
+      "source": "https://limitlesstcg.com/cards/jp/SV4a/171"
+    },
+    "pk-jp_shiny-treasure-ex-172": {
+      "reference": "pk-cc_paldea-evolved-177",
+      "source": "https://limitlesstcg.com/cards/jp/SV4a/172"
+    },
+    "pk-jp_shiny-treasure-ex-173": {
+      "reference": "pk-cc_scarlet-violet-151-161",
+      "source": "https://limitlesstcg.com/cards/jp/SV4a/173"
+    },
+    "pk-jp_shiny-treasure-ex-174": {
+      "reference": "pk-cc_paldean-fates-080",
+      "source": "https://limitlesstcg.com/cards/jp/SV4a/174"
+    },
+    "pk-jp_shiny-treasure-ex-175": {
+      "reference": "pk-cc_paldean-fates-078",
+      "source": "https://limitlesstcg.com/cards/jp/SV4a/175"
+    },
+    "pk-jp_shiny-treasure-ex-176": {
+      "reference": "pk-cc_paldean-fates-087",
+      "source": "https://limitlesstcg.com/cards/jp/SV4a/176"
+    },
+    "pk-jp_shiny-treasure-ex-177": {
+      "reference": "pk-cc_paldean-fates-088",
+      "source": "https://limitlesstcg.com/cards/jp/SV4a/177"
+    },
+    "pk-jp_shiny-treasure-ex-178": {
+      "reference": "pk-cc_paldean-fates-085",
+      "source": "https://limitlesstcg.com/cards/jp/SV4a/178"
+    },
+    "pk-jp_shiny-treasure-ex-179": {
+      "reference": "pk-cc_paldean-fates-086",
+      "source": "https://limitlesstcg.com/cards/jp/SV4a/179"
+    },
+    "pk-jp_shiny-treasure-ex-180": {
+      "reference": "pk-cc_obsidian-flames-186",
+      "source": "https://limitlesstcg.com/cards/jp/SV4a/180"
+    },
+    "pk-jp_shiny-treasure-ex-181": {
+      "reference": "pk-cc_paldea-evolved-172",
+      "source": "https://limitlesstcg.com/cards/jp/SV4a/181"
+    },
+    "pk-jp_shiny-treasure-ex-182": {
+      "reference": "pk-cc_scarlet-violet-183",
+      "source": "https://limitlesstcg.com/cards/jp/SV4a/182"
+    },
+    "pk-jp_shiny-treasure-ex-183": {
+      "reference": "pk-cc_obsidian-flames-196",
+      "source": "https://limitlesstcg.com/cards/jp/SV4a/183"
+    },
+    "pk-jp_shiny-treasure-ex-184": {
+      "reference": "pk-cc_scarlet-violet-167",
+      "source": "https://limitlesstcg.com/cards/jp/SV4a/184"
+    },
+    "pk-jp_shiny-treasure-ex-185": {
+      "reference": "pk-cc_paldea-evolved-171",
+      "source": "https://limitlesstcg.com/cards/jp/SV4a/185"
+    },
+    "pk-jp_shiny-treasure-ex-186": {
+      "reference": "pk-cc_obsidian-flames-192",
+      "source": "https://limitlesstcg.com/cards/jp/SV4a/186"
+    },
+    "pk-jp_shiny-treasure-ex-187": {
+      "reference": "pk-cc_paldea-evolved-186",
+      "source": "https://limitlesstcg.com/cards/jp/SV4a/187"
+    },
+    "pk-jp_shiny-treasure-ex-342": {
+      "reference": "pk-cc_paldean-fates-228",
+      "source": "https://limitlesstcg.com/cards/jp/SV4a/342"
+    },
+    "pk-jp_shiny-treasure-ex-343": {
+      "reference": "pk-cc_paldean-fates-229",
+      "source": "https://limitlesstcg.com/cards/jp/SV4a/343"
+    },
+    "pk-jp_shiny-treasure-ex-344": {
+      "reference": "pk-cc_paldean-fates-227",
+      "source": "https://limitlesstcg.com/cards/jp/SV4a/344"
+    },
+    "pk-jp_shiny-treasure-ex-345": {
+      "reference": "pk-cc_paldean-fates-230",
+      "source": "https://limitlesstcg.com/cards/jp/SV4a/345"
+    },
+    "pk-jp_shiny-treasure-ex-346": {
+      "reference": "pk-cc_paldean-fates-231",
+      "source": "https://limitlesstcg.com/cards/jp/SV4a/346"
+    },
+    "pk-jp_shiny-treasure-ex-350": {
+      "reference": "pk-cc_paldean-fates-237",
+      "source": "https://limitlesstcg.com/cards/jp/SV4a/350"
+    },
+    "pk-jp_shiny-treasure-ex-351": {
+      "reference": "pk-cc_paldean-fates-238",
+      "source": "https://limitlesstcg.com/cards/jp/SV4a/351"
+    },
+    "pk-jp_shiny-treasure-ex-352": {
+      "reference": "pk-cc_paldean-fates-236",
+      "source": "https://limitlesstcg.com/cards/jp/SV4a/352"
+    },
+    "pk-jp_shiny-treasure-ex-353": {
+      "reference": "pk-cc_paldean-fates-235",
+      "source": "https://limitlesstcg.com/cards/jp/SV4a/353"
+    },
+    "pk-jp_shiny-treasure-ex-354": {
+      "reference": "pk-cc_paldean-fates-239",
+      "source": "https://limitlesstcg.com/cards/jp/SV4a/354"
+    },
+    "pk-jp_vstar-universe-132": {
+      "reference": "pk-cc_battle-styles-127",
+      "source": "https://limitlesstcg.com/cards/jp/S12a/132"
+    },
+    "pk-jp_vstar-universe-133": {
+      "reference": "pk-cc_astral-radiance-145",
+      "source": "https://limitlesstcg.com/cards/jp/S12a/133"
+    },
+    "pk-jp_vstar-universe-134": {
+      "reference": "pk-cc_chilling-reign-140",
+      "source": "https://limitlesstcg.com/cards/jp/S12a/134"
+    },
+    "pk-jp_vstar-universe-135": {
+      "reference": "pk-cc_astral-radiance-139",
+      "source": "https://limitlesstcg.com/cards/jp/S12a/135"
+    },
+    "pk-jp_vstar-universe-136": {
+      "reference": "pk-cc_lost-origin-156",
+      "source": "https://limitlesstcg.com/cards/jp/S12a/136"
+    },
+    "pk-jp_vstar-universe-137": {
+      "reference": "pk-cc_crown-zenith-145",
+      "source": "https://limitlesstcg.com/cards/jp/S12a/137"
+    },
+    "pk-jp_vstar-universe-138": {
+      "reference": "pk-cc_crown-zenith-146",
+      "source": "https://limitlesstcg.com/cards/jp/S12a/138"
+    },
+    "pk-jp_vstar-universe-139": {
+      "reference": "pk-cc_fusion-strike-236",
+      "source": "https://limitlesstcg.com/cards/jp/S12a/139"
+    },
+    "pk-jp_vstar-universe-140": {
+      "reference": "pk-cc_astral-radiance-146",
+      "source": "https://limitlesstcg.com/cards/jp/S12a/140"
+    },
+    "pk-jp_vstar-universe-141": {
+      "reference": "pk-cc_lost-origin-163",
+      "source": "https://limitlesstcg.com/cards/jp/S12a/141"
+    },
+    "pk-jp_vstar-universe-142": {
+      "reference": "pk-cc_crown-zenith-142",
+      "source": "https://limitlesstcg.com/cards/jp/S12a/142"
+    },
+    "pk-jp_vstar-universe-143": {
+      "reference": "pk-cc_battle-styles-129",
+      "source": "https://limitlesstcg.com/cards/jp/S12a/143"
+    },
+    "pk-jp_vstar-universe-144": {
+      "reference": "pk-cc_crown-zenith-135",
+      "source": "https://limitlesstcg.com/cards/jp/S12a/144"
+    },
+    "pk-jp_vstar-universe-145": {
+      "reference": "pk-cc_brilliant-stars-135",
+      "source": "https://limitlesstcg.com/cards/jp/S12a/145"
+    },
+    "pk-jp_vstar-universe-146": {
+      "reference": "pk-cc_crown-zenith-143",
+      "source": "https://limitlesstcg.com/cards/jp/S12a/146"
+    },
+    "pk-jp_vstar-universe-147": {
+      "reference": "pk-cc_silver-tempest-160",
+      "source": "https://limitlesstcg.com/cards/jp/S12a/147"
+    },
+    "pk-jp_vstar-universe-148": {
+      "reference": "pk-cc_lost-origin-155-v-reverse-holo-regional-championships-stamp",
+      "source": "https://limitlesstcg.com/cards/jp/S12a/148"
+    },
+    "pk-jp_vstar-universe-149": {
+      "reference": "pk-cc_astral-radiance-147",
+      "source": "https://limitlesstcg.com/cards/jp/S12a/149"
+    },
+    "pk-jp_vstar-universe-150": {
+      "reference": "pk-cc_fusion-strike-233",
+      "source": "https://limitlesstcg.com/cards/jp/S12a/150"
+    },
+    "pk-jp_vstar-universe-151": {
+      "reference": "pk-cc_evolving-skies-152",
+      "source": "https://limitlesstcg.com/cards/jp/S12a/151"
+    },
+    "pk-jp_vstar-universe-152": {
+      "reference": "pk-cc_astral-radiance-144",
+      "source": "https://limitlesstcg.com/cards/jp/S12a/152"
+    },
+    "pk-jp_vstar-universe-153": {
+      "reference": "pk-cc_brilliant-stars-138",
+      "source": "https://limitlesstcg.com/cards/jp/S12a/153"
+    },
+    "pk-jp_vstar-universe-154": {
+      "reference": "pk-cc_crown-zenith-131",
+      "source": "https://limitlesstcg.com/cards/jp/S12a/154"
+    },
+    "pk-jp_vstar-universe-155": {
+      "reference": "pk-cc_astral-radiance-135",
+      "source": "https://limitlesstcg.com/cards/jp/S12a/155"
+    },
+    "pk-jp_vstar-universe-156": {
+      "reference": "pk-cc_brilliant-stars-134",
+      "source": "https://limitlesstcg.com/cards/jp/S12a/156"
+    },
+    "pk-jp_vstar-universe-157": {
+      "reference": "pk-cc_astral-radiance-150-v-reverse-holo-staff-regional-championships-stamp",
+      "source": "https://limitlesstcg.com/cards/jp/S12a/157"
+    },
+    "pk-jp_vstar-universe-158": {
+      "reference": "pk-cc_astral-radiance-143",
+      "source": "https://limitlesstcg.com/cards/jp/S12a/158"
+    },
+    "pk-jp_vstar-universe-159": {
+      "reference": "pk-cc_brilliant-stars-147-v-reverse-holo-professor-program-stamp",
+      "source": "https://limitlesstcg.com/cards/jp/S12a/159"
+    },
+    "pk-jp_vstar-universe-160": {
+      "reference": "pk-cc_crown-zenith-130",
+      "source": "https://limitlesstcg.com/cards/jp/S12a/160"
+    },
+    "pk-jp_vstar-universe-161": {
+      "reference": "pk-cc_brilliant-stars-132-v-reverse-holo-staff-regional-championships-stamp",
+      "source": "https://limitlesstcg.com/cards/jp/S12a/161"
+    },
+    "pk-jp_vstar-universe-162": {
+      "reference": "pk-cc_chilling-reign-146",
+      "source": "https://limitlesstcg.com/cards/jp/S12a/162"
+    },
+    "pk-jp_vstar-universe-163": {
+      "reference": "pk-cc_battle-styles-123",
+      "source": "https://limitlesstcg.com/cards/jp/S12a/163"
+    },
+    "pk-jp_vstar-universe-164": {
+      "reference": "pk-cc_evolving-skies-161",
+      "source": "https://limitlesstcg.com/cards/jp/S12a/164"
+    },
+    "pk-jp_vstar-universe-165": {
+      "reference": "pk-cc_chilling-reign-148",
+      "source": "https://limitlesstcg.com/cards/jp/S12a/165"
+    },
+    "pk-jp_vstar-universe-166": {
+      "reference": "pk-cc_astral-radiance-142",
+      "source": "https://limitlesstcg.com/cards/jp/S12a/166"
+    },
+    "pk-jp_vstar-universe-167": {
+      "reference": "pk-cc_brilliant-stars-137",
+      "source": "https://limitlesstcg.com/cards/jp/S12a/167"
+    },
+    "pk-jp_vstar-universe-168": {
+      "reference": "pk-cc_astral-radiance-148",
+      "source": "https://limitlesstcg.com/cards/jp/S12a/168"
+    },
+    "pk-jp_vstar-universe-169": {
+      "reference": "pk-cc_astral-radiance-155",
+      "source": "https://limitlesstcg.com/cards/jp/S12a/169"
+    },
+    "pk-jp_vstar-universe-170": {
+      "reference": "pk-cc_brilliant-stars-144",
+      "source": "https://limitlesstcg.com/cards/jp/S12a/170"
+    },
+    "pk-jp_vstar-universe-235": {
+      "reference": "pk-cc_crown-zenith-gg59",
+      "source": "https://limitlesstcg.com/cards/jp/S12a/235"
+    },
+    "pk-jp_vstar-universe-236": {
+      "reference": "pk-cc_crown-zenith-gg63",
+      "source": "https://limitlesstcg.com/cards/jp/S12a/236"
+    },
+    "pk-jp_vstar-universe-237": {
+      "reference": "pk-cc_crown-zenith-gg65",
+      "source": "https://limitlesstcg.com/cards/jp/S12a/237"
+    },
+    "pk-jp_vstar-universe-238": {
+      "reference": "pk-cc_crown-zenith-gg62",
+      "source": "https://limitlesstcg.com/cards/jp/S12a/238"
+    },
+    "pk-jp_vstar-universe-239": {
+      "reference": "pk-cc_crown-zenith-gg60",
+      "source": "https://limitlesstcg.com/cards/jp/S12a/239"
+    },
+    "pk-jp_vstar-universe-240": {
+      "reference": "pk-cc_crown-zenith-gg57",
+      "source": "https://limitlesstcg.com/cards/jp/S12a/240"
+    },
+    "pk-jp_vstar-universe-241": {
+      "reference": "pk-cc_crown-zenith-gg58",
+      "source": "https://limitlesstcg.com/cards/jp/S12a/241"
+    },
+    "pk-jp_vstar-universe-242": {
+      "reference": "pk-cc_crown-zenith-gg66",
+      "source": "https://limitlesstcg.com/cards/jp/S12a/242"
+    },
+    "pk-jp_vstar-universe-243": {
+      "reference": "pk-cc_crown-zenith-gg61",
+      "source": "https://limitlesstcg.com/cards/jp/S12a/243"
+    },
+    "pk-jp_vstar-universe-244": {
+      "reference": "pk-cc_crown-zenith-gg64",
+      "source": "https://limitlesstcg.com/cards/jp/S12a/244"
+    },
+    "pk-jp_vstar-universe-245": {
+      "reference": "pk-cc_crown-zenith-151",
+      "source": "https://limitlesstcg.com/cards/jp/S12a/245"
+    },
+    "pk-jp_vstar-universe-246": {
+      "reference": "pk-cc_crown-zenith-147",
+      "source": "https://limitlesstcg.com/cards/jp/S12a/246"
+    },
+    "pk-jp_vstar-universe-247": {
+      "reference": "pk-cc_crown-zenith-149",
+      "source": "https://limitlesstcg.com/cards/jp/S12a/247"
+    },
+    "pk-jp_vstar-universe-248": {
+      "reference": "pk-cc_crown-zenith-150",
+      "source": "https://limitlesstcg.com/cards/jp/S12a/248"
+    },
+    "pk-jp_vstar-universe-249": {
+      "reference": "pk-cc_crown-zenith-148",
+      "source": "https://limitlesstcg.com/cards/jp/S12a/249"
+    },
+    "pk-jp_vstar-universe-250": {
+      "reference": "pk-cc_swsh-black-star-promos-swsh251",
+      "source": "https://limitlesstcg.com/cards/jp/S12a/250"
+    }
   }
 }

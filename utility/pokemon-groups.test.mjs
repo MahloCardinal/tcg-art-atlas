@@ -3,6 +3,42 @@ import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {loadCatalog} from './catalog.mjs';
 import '../public/pokemon-game.js';
+test('Le checklist giapponesi conservano tutti i numeri, incluse le segrete e le parti V-UNION',async()=>{
+ const totals={
+  'mega-dream-ex':250,
+  'shiny-treasure-ex':360,
+  'terastal-festival-ex':237,
+  'vstar-universe':262,
+  'mythical-legendary-dream-shine-collection':38,
+  'pokekyun-collection':32,
+  '25th-anniversary-collection':30,
+  'shiny-star-v':330,
+  'vmax-climax':285,
+  'great-detective-pikachu':25,
+  'gx-ultra-shiny':250,
+  'tag-all-stars':226,
+  'the-best-of-xy':188,
+  'legendary-shine-collection':27,
+  'premium-champion-pack-ex-m-break':131,
+  'dragon-selection':20,
+  'ex-battle-boost':99,
+  'expansion-pack-20th-anniversary':103,
+  'world-champions-pack':108,
+ };
+ const {cards}=await loadCatalog();
+ const prints=Map.groupBy(cards.filter(c=>c.game==='pokemon'&&c.imageLanguage==='ja'),c=>c.productVersions[0].productId);
+ for(const [set,total] of Object.entries(totals)){
+  const rows=prints.get('jp_'+set)||[];
+  const byNumber=new Map(rows.map(c=>[Number(c.number),c.image]));
+  for(let n=1;n<=total;n++)assert.ok(byNumber.get(n),set+' #'+n);
+ }
+ for(const [set,first] of [['25th-anniversary-collection',25],['vmax-climax',56],['vmax-climax',226]]){
+  const parts=prints.get('jp_'+set).filter(c=>+c.number>=first&&+c.number<first+4);
+  const bytes=await Promise.all(parts.map(c=>readFile(new URL('../public/'+c.image,import.meta.url))));
+  assert.equal(bytes.length,4);
+  assert.ok(bytes.every((buf,i)=>bytes.slice(0,i).every(other=>!buf.equals(other))));
+ }
+});
 test('30th Celebration M6a include le 165 carte numerate, i tre Mew e le otto Energie',async()=>{
  const {cards}=await loadCatalog();
  const prints=cards.filter(c=>c.productVersions?.some(v=>v.productId==='jp_30th-celebration'));

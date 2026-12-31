@@ -230082,6 +230082,72 @@
         "PSY_JAP.webp": "Energia senza numero con motivo circolare. Le scansioni di Start Deck 100 mostrano una scia diagonale o una cornice dorata. Verificare la stampa prima di assegnare il prezzo.",
         "WAT_JAP.webp": "Energia senza numero con motivo circolare. Le scansioni di Start Deck 100 mostrano una scia diagonale o una cornice dorata. Verificare la stampa prima di assegnare il prezzo."
       }
+    },
+    "VSTAR_UNIVERSE_JP": {
+      "editions": [
+        {
+          "idExpansion": 5198,
+          "name": "VSTAR Universe",
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5198"
+        }
+      ],
+      "checkedAt": "2026-12-30",
+      "products": {}
+    },
+    "25TH_ANNIVERSARY_COLLECTION_JP": {
+      "editions": [
+        {
+          "idExpansion": 4345,
+          "name": "25th Anniversary Collection",
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4345"
+        }
+      ],
+      "checkedAt": "2026-12-30",
+      "products": {}
+    },
+    "GREAT_DETECTIVE_PIKACHU_JP": {
+      "editions": [
+        {
+          "idExpansion": 3826,
+          "name": "Great Detective Pikachu",
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3826"
+        }
+      ],
+      "checkedAt": "2026-12-30",
+      "products": {}
+    },
+    "PREMIUM_CHAMPION_PACK_EX_M_BREAK_JP": {
+      "editions": [
+        {
+          "idExpansion": 4074,
+          "name": "Premium Champion Pack",
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4074"
+        }
+      ],
+      "checkedAt": "2026-12-30",
+      "products": {}
+    },
+    "MYTHICAL_LEGENDARY_DREAM_SHINE_COLLECTION_JP": {
+      "editions": [
+        {
+          "idExpansion": 4069,
+          "name": "Mythical & Legendary Dream Shine Collection",
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4069"
+        }
+      ],
+      "checkedAt": "2026-12-30",
+      "products": {}
+    },
+    "POKEKYUN_COLLECTION_JP": {
+      "editions": [
+        {
+          "idExpansion": 4094,
+          "name": "PokéKyun Collection",
+          "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4094"
+        }
+      ],
+      "checkedAt": "2026-12-30",
+      "products": {}
     }
   },
   "marketFiles": [

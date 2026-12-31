@@ -29,7 +29,7 @@ test('Le stampe inglesi secondarie usano il proprio numero e prodotto Cardmarket
 const products={version:1,createdAt:'2026-12-03T14:00:00+0100',products:bindings.map(binding=>({idProduct:binding.idProduct,idCategory:51,idExpansion:binding.idExpansion,name:binding.catalogName}))};
 
 test('Le edizioni inglesi e le provenienze giapponesi hanno associazioni esplicite',()=>{
-  const report=auditPokemonMappings(catalog,products);assert.equal(report.products,530);assert.ok(report.mapped>=53540);
+  const report=auditPokemonMappings(catalog,products);assert.equal(report.products,538);assert.ok(report.mapped>=57576);
   assert.equal(Object.values(POKEMON_MARKETS).filter(m=>m.editions.en).length,175);
   for(const [productId,count]of [['BASE_SET',102],['JUNGLE',64],['FOSSIL',62],['BASE_SET_2',130],['TEAM_ROCKET',83],['gym1',132],['gym2',132],['neo1',111],['neo2',75],['neo3',66],['neo4',113],['ecard1',165],['cc_aquapolis',186],['cc_skyridge',182],['cc_ex-ruby-sapphire',112]]){
     assert.equal(bindings.filter(b=>b.productId===productId&&b.language==='en').length,count,productId);
@@ -38,6 +38,45 @@ test('Le edizioni inglesi e le provenienze giapponesi hanno associazioni esplici
   const magneton=bindings.filter(b=>b.cardId==='pk-jp_super-electric-breaker-112');
   assert.equal(magneton.find(b=>b.language==='en')?.idProduct,796935);
   assert.equal(magneton.find(b=>b.language==='ja')?.idProduct,793576);
+});
+
+test('Le ristampe giapponesi rispettano le eccezioni alla sequenza degli ID Cardmarket',()=>{
+  const ja=new Map(guide.entries.filter(e=>e.language==='ja').map(e=>[e.cardId,e.idProduct]));
+  for(const [print,product] of [
+    ['terastal-festival-ex-190',803304],['terastal-festival-ex-191',803303],
+    ['terastal-festival-ex-192',803305],['mega-dream-ex-016',861494],
+    ['mega-dream-ex-249',861492],['shiny-treasure-ex-345',747699],
+    ['tag-all-stars-187',544681],['tag-all-stars-188',544686],
+    ['the-best-of-xy-172',561980],['vmax-climax-226',587024]
+  ])assert.equal(ja.get('pk-jp_'+print),product,print);
+});
+
+test('Le otto edizioni giapponesi hanno prodotti distinti anche per omonimi e segrete',()=>{
+  const editions=new Map([
+    ['vstar-universe',5198],['shiny-star-v',3580],['great-detective-pikachu',3826],
+    ['25th-anniversary-collection',4345],['dragon-selection',4203],['pokekyun-collection',4094],
+    ['mythical-legendary-dream-shine-collection',4069],['premium-champion-pack-ex-m-break',4074]
+  ].map(([set,id])=>['jp_'+set,id]));
+  const prices=new Map(guide.entries.filter(e=>e.language==='ja').map(e=>[e.productId+':'+e.cardId,e]));
+  const seen=new Set();
+  for(const card of catalog.cards){
+    if(card.imageLanguage!=='ja')continue;
+    for(const {productId} of card.productVersions){
+      if(!editions.has(productId))continue;
+      const row=prices.get(productId+':'+card.id)??prices.get(card.regionalSourceProduct+':'+card.regionalSourceId);
+      assert.equal(row?.idExpansion,editions.get(productId),card.id);
+      assert.ok(!seen.has(row.idProduct),card.id);
+      seen.add(row.idProduct);
+    }
+  }
+  assert.ok(seen.size>=880);
+  for(const [set,num,id] of [
+    ['vstar-universe','202',687766],['vstar-universe','203',687764],['vstar-universe','204',687765],
+    ['shiny-star-v','087',521340],['shiny-star-v','088',521335],
+    ['mythical-legendary-dream-shine-collection','016',560390],
+    ['mythical-legendary-dream-shine-collection','017',560391],
+    ['25th-anniversary-collection','030',580164]
+  ])assert.equal(prices.get('jp_'+set+':pk-jp_'+set+'-'+num)?.idProduct,id);
 });
 
 test('M6a distingue i tre Mew RGB anche se il listino riporta lo stesso nome',()=>{

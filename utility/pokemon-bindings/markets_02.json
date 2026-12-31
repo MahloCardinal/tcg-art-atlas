@@ -92342,6 +92342,30 @@
           "artDistance": 6,
           "comparison": "Scansione originale giapponese CM confrontata con illustrazione, testo e finitura locali; prima edizione/unlimited condividono la scheda aggregata CM, non le finiture diverse."
         }
+      },
+      {
+        "cardId": "pk-jp_world-champions-pack-084",
+        "idProduct": 765759,
+        "number": "84",
+        "catalogName": "Energy Removal 2",
+        "image": "cards/pokemon/WORLD_CHAMPIONS_PACK_JP/084_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "idExpansion": 4314,
+        "sourceName": "World Champions Pack",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles/World-Champions-Pack"
+      },
+      {
+        "cardId": "pk-jp_world-champions-pack-087",
+        "idProduct": 765762,
+        "number": "87",
+        "catalogName": "Mysterious Fossil",
+        "image": "cards/pokemon/WORLD_CHAMPIONS_PACK_JP/087_JAP.webp",
+        "printing": "product",
+        "language": "ja",
+        "idExpansion": 4314,
+        "sourceName": "World Champions Pack",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles/World-Champions-Pack"
       }
     ],
     "unlisted": [],
