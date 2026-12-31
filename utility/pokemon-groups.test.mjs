@@ -1,6 +1,7 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
+import {execFileSync} from 'node:child_process';
 import {loadCatalog} from './catalog.mjs';
 import '../public/pokemon-game.js';
 test('Le checklist giapponesi conservano tutti i numeri, incluse le segrete e le parti V-UNION',async()=>{
@@ -34,9 +35,17 @@ test('Le checklist giapponesi conservano tutti i numeri, incluse le segrete e le
  }
  for(const [set,first] of [['25th-anniversary-collection',25],['vmax-climax',56],['vmax-climax',226]]){
   const parts=prints.get('jp_'+set).filter(c=>+c.number>=first&&+c.number<first+4);
-  const bytes=await Promise.all(parts.map(c=>readFile(new URL('../public/'+c.image,import.meta.url))));
-  assert.equal(bytes.length,4);
-  assert.ok(bytes.every((buf,i)=>bytes.slice(0,i).every(other=>!buf.equals(other))));
+  assert.equal(parts.length,4);
+  if(process.env.GITHUB_ACTIONS==='true'){
+   // Il checkout incrementale omette le scansioni invariate. Ogni blob Git identifica il contenuto del file.
+   const paths=parts.map(c=>'public/'+c.image);
+   const blobs=execFileSync('git',['ls-tree','-r','--format=%(objectname)','HEAD','--',...paths],
+    {cwd:new URL('../',import.meta.url),encoding:'utf8'}).trim().split(/\r?\n/);
+   assert.equal(new Set(blobs).size,4,set+' #'+first+': parti mancanti o identiche nel commit');
+  }else{
+   const bytes=await Promise.all(parts.map(c=>readFile(new URL('../public/'+c.image,import.meta.url))));
+   assert.ok(bytes.every((buf,i)=>bytes.slice(0,i).every(other=>!buf.equals(other))));
+  }
  }
 });
 test('30th Celebration M6a include le 165 carte numerate, i tre Mew e le otto Energie',async()=>{
