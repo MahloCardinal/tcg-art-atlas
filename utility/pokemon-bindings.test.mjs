@@ -21,9 +21,30 @@ test('TCGplayer distingue suffissi, Shiny Vault e collezioni TG/GG per prodotto 
  const map=JSON.parse(await readFile(new URL('./pokemon-usd-bindings.json',import.meta.url),'utf8'));
  const guide=parseUsd(await readFile(new URL('../public/pokemon-usd.js',import.meta.url),'utf8'));
  auditUsd(guide,map);
+ for(const [key,pid,group] of [
+   ['ex-battle-stadium-73',125110,1853],
+   ['sm-trainer-kit-alolan-ninetales-4',168240,2208], // Deck stamp 11
+   ['sm-trainer-kit-alolan-sandslash-19',168208,2208], // Deck stamp 14, not 29
+   ['roaring-skies-92a',133815,1938],['breakthrough-146a',177166,1938],
+   ['breakpoint-98a',177167,1938],['breakpoint-107a',133814,1938]
+ ])assert.deepEqual(map['pk-cc_'+key],[pid,group,'Normal']);
  assert.deepEqual(map['pk-cc_my-first-battle-pikachu'],[524061,23330,'Normal']);
+ assert.deepEqual(map['pk-cc_nintendo-black-star-promos-005'],[87608,1423,'']);
  assert.deepEqual(map['pk-cc_nintendo-black-star-promos-016'],[153316,1423,'Normal']);
  assert.deepEqual(map['pk-cc_bw-black-star-promos-bw29'],[90355,1407,'Holofoil']);
+ for(const [number,pid] of [[33,96883],[60,96885]])
+   assert.deepEqual(map['pk-cc_bw-black-star-promos-bw'+number],[pid,1407,'Normal']);
+ const grass=[
+   [2005,178489,1539],[2006,220260,1539],[2007,131069,1539],
+   [2010,145559,1539],[2011,149393,1539],[2013,135027,1840],
+   [2017,127381,1863],[2019,184429,2377],[2022,264247,2948]
+ ];
+ for(const [year,pid,group] of grass)
+   assert.deepEqual(map['pk-cc_'+year+'-energies-grass-energy'],[pid,group,'Normal']);
+ assert.deepEqual(map['pk-cc_2019-energies-lightning-energy'],[184430,2377,'Normal']);
+ const swsh={fighting:208032,fire:208033,grass:208034,lightning:208035,water:208038,fairy:209565};
+ for(const [type,pid] of Object.entries(swsh))
+   assert.deepEqual(map['pk-cc_2020-energies-'+type+'-energy'],[pid,2585,'Normal']);
  assert.deepEqual(map['pk-cc_poke-card-creator-pack-1'],[162268,2214,'']);
  assert.deepEqual(map['pk-cc_skyridge-h1'],[83498,1372,'']);
  assert.deepEqual(map['pk-cc_30th-celebration-009-vulpix'],[716443,24722,'Holofoil']);

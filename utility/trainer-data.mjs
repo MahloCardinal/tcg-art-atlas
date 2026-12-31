@@ -105,6 +105,10 @@ for(const c of cards){
     result.textIt=scan.textIt;
     if(scan.nameIt)result.nameIt=scan.nameIt;
   }
+  // Some TCGdex paragraphs are concatenated without the separating space.
+  for(const key of ['text','textIt','textFr']){
+    if(result[key])result[key]=result[key].replace(/([a-zà-ÿ]{3,}\.)(?=[A-Z][a-zà-ÿ])/gu,'$1 ');
+  }
   if(!result.nameIt&&!result.nameFr&&!result.text)continue;
   const key=JSON.stringify(result);
   if(!unique.has(key))unique.set(key,records.push(result)-1);

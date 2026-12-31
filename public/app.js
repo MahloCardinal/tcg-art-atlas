@@ -955,6 +955,14 @@ const orderPairs=[
   ['Data di uscita','oldest','recent'],['Numero','index','index-desc'],
   ['Nome','name','name-desc'],['Prezzo','price','price-desc'],['Personalizzato','custom']
 ];
+function previewGridIcon(size){
+  const [count,side,pitch]={small:[4,3,5],medium:[3,4,7],large:[2,8,10]}[size];
+  let tiles='';
+  for(let y=0;y<count;y++)for(let x=0;x<count;x++){
+    tiles+='<rect x="'+x*pitch+'" y="'+y*pitch+'" width="'+side+'" height="'+side+'"/>';
+  }
+  return '<svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="currentColor">'+tiles+'</svg>';
+}
 function syncDesktopDisplay(){
   const sort=$('#sort'),size=$('#card-size'),root=$('.catalog-tools .desktop-display');
   const pairs=orderPairs.filter(([,a])=>sort.querySelector('option[value="'+a+'"]'));
@@ -968,7 +976,7 @@ function syncDesktopDisplay(){
     root.innerHTML='<div class="order-control"><label><span>Ordina per</span><select data-criterion>'+
       pairs.map(([label,asc,reverse])=>'<option value="'+(desc&&reverse||asc)+'" '+(current[1]===asc?'selected':'')+'>'+label+'</option>').join('')+
       '</select></label><button type="button" aria-label="'+(desc?'Decrescente':'Crescente')+'" data-flip="'+(desc?current[1]:current[2]||'')+'" data-direction="'+(desc?'desc':'asc')+'" '+(!current[2]?'disabled':'')+'>'+icon('order')+'</button></div>'+
-      '<div class="size-control"><span>Dimensione</span><div class="switch-group">'+choices.map(o=>'<button type="button" title="'+esc(o.textContent)+'" aria-label="'+esc(o.textContent)+'" data-grid="'+o.value+'" aria-pressed="'+(o.selected)+'"></button>').join('')+'</div></div>';
+      '<div class="size-control"><span>Dimensione</span><div class="switch-group">'+choices.map(o=>'<button type="button" title="'+esc(o.textContent)+'" aria-label="'+esc(o.textContent)+'" data-grid="'+o.value+'" aria-pressed="'+(o.selected)+'">'+previewGridIcon(o.value)+'</button>').join('')+'</div></div>';
   }
   const bar=$('#scroll-tools');
   if(bar.dataset.signature!==signature){

@@ -109428,5 +109428,135 @@
     678659,
     1528,
     "Normal"
+  ],
+  "pk-cc_ex-battle-stadium-73": [
+    125110,
+    1853,
+    "Normal"
+  ],
+  "pk-cc_sm-trainer-kit-alolan-ninetales-4": [
+    168240,
+    2208,
+    "Normal"
+  ],
+  "pk-cc_sm-trainer-kit-alolan-sandslash-19": [
+    168208,
+    2208,
+    "Normal"
+  ],
+  "pk-cc_roaring-skies-92a": [
+    133815,
+    1938,
+    "Normal"
+  ],
+  "pk-cc_breakthrough-146a": [
+    177166,
+    1938,
+    "Normal"
+  ],
+  "pk-cc_breakpoint-98a": [
+    177167,
+    1938,
+    "Normal"
+  ],
+  "pk-cc_breakpoint-107a": [
+    133814,
+    1938,
+    "Normal"
+  ],
+  "pk-cc_nintendo-black-star-promos-005": [
+    87608,
+    1423,
+    ""
+  ],
+  "pk-cc_2005-energies-grass-energy": [
+    178489,
+    1539,
+    "Normal"
+  ],
+  "pk-cc_2006-energies-grass-energy": [
+    220260,
+    1539,
+    "Normal"
+  ],
+  "pk-cc_2007-energies-grass-energy": [
+    131069,
+    1539,
+    "Normal"
+  ],
+  "pk-cc_2010-energies-grass-energy": [
+    145559,
+    1539,
+    "Normal"
+  ],
+  "pk-cc_2011-energies-grass-energy": [
+    149393,
+    1539,
+    "Normal"
+  ],
+  "pk-cc_2013-energies-grass-energy": [
+    135027,
+    1840,
+    "Normal"
+  ],
+  "pk-cc_2017-energies-grass-energy": [
+    127381,
+    1863,
+    "Normal"
+  ],
+  "pk-cc_2019-energies-grass-energy": [
+    184429,
+    2377,
+    "Normal"
+  ],
+  "pk-cc_2019-energies-lightning-energy": [
+    184430,
+    2377,
+    "Normal"
+  ],
+  "pk-cc_2022-energies-grass-energy": [
+    264247,
+    2948,
+    "Normal"
+  ],
+  "pk-cc_2020-energies-fighting-energy": [
+    208032,
+    2585,
+    "Normal"
+  ],
+  "pk-cc_2020-energies-fire-energy": [
+    208033,
+    2585,
+    "Normal"
+  ],
+  "pk-cc_2020-energies-grass-energy": [
+    208034,
+    2585,
+    "Normal"
+  ],
+  "pk-cc_2020-energies-lightning-energy": [
+    208035,
+    2585,
+    "Normal"
+  ],
+  "pk-cc_2020-energies-water-energy": [
+    208038,
+    2585,
+    "Normal"
+  ],
+  "pk-cc_2020-energies-fairy-energy": [
+    209565,
+    2585,
+    "Normal"
+  ],
+  "pk-cc_bw-black-star-promos-bw33": [
+    96883,
+    1407,
+    "Normal"
+  ],
+  "pk-cc_bw-black-star-promos-bw60": [
+    96885,
+    1407,
+    "Normal"
   ]
 }

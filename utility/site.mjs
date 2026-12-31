@@ -275,7 +275,13 @@ async function test(){
   const exportFile=api.portableList({name:'Test',favorites:[base.id]},cards);assert.equal(exportFile.cards[0].code,'1/102');
   const imported=api.importListContent({lists:[{id:'x',name:'Keep',favorites:[],notes:{}}]},'x',exportFile,cards);assert.equal(imported.lists[0].favorites[0],base.id);assert.equal(imported.lists[0].name,'Keep');
   assert.equal(api.pokemonPrintTypes({finishes:['holo'],editions:[]}),'Holo');assert.equal(api.pokemonPrintTypes({finishes:['normal'],editions:[]}), '');assert.equal(api.pokemonPrintTypes({finishes:['standard','non_holo'],editions:[]}), '');assert.equal(api.pokemonPrintTypes({finishes:['normal','holo','reverse'],editions:['firstEdition']}),'Holo · Reverse holo · 1° edizione');
-  const rgbMew=api.filterCards(cards,{game:'pokemon',rarities:['RGB Rare'],art:'all'});assert.equal(rgbMew.length,3);assert.ok(rgbMew.every(card=>card.name==='Mew'&&card.types.includes('Psychic')));assert.deepEqual(rgbMew.map(card=>card.printedNumber).sort(),['B/RGB','G/RGB','R/RGB']);assert.equal(new Set(rgbMew.map(card=>card.image)).size,3);
+  for(const imageLanguage of ['en','ja']){
+    const rgbMew=api.filterCards(cards,{game:'pokemon',rarities:['RGB Rare'],art:'all',imageLanguages:[imageLanguage]});
+    assert.equal(rgbMew.length,3);
+    assert.ok(rgbMew.every(card=>card.name==='Mew'&&card.types.includes('Psychic')));
+    assert.deepEqual(rgbMew.map(card=>card.printedNumber).sort(),['B/RGB','G/RGB','R/RGB']);
+    assert.equal(new Set(rgbMew.map(card=>card.image)).size,3);
+  }
   assert.equal(api.filterCards(cards,{game:'pokemon',query:'hidden legends'}).length,0);assert.equal(api.filterCards(cards,{game:'pokemon',query:'Alakazam Ken'}).length,0);
   const fixture={id:'a',game:'pokemon',name:'Pikachu',code:'INTERNAL_SET-1',number:'1',printedNumber:'SWSH001',illustrator:'Atsuko Nishida'};assert.equal(api.filterCards([fixture],{game:'pokemon',query:'SWSH001'}).length,1);assert.equal(api.filterCards([fixture],{game:'pokemon',query:'INTERNAL_SET'}).length,0);
   assert.equal(api.listExportFilename('Lista'),'Lista_TCGArtAtlas.json');

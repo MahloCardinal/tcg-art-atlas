@@ -40,6 +40,15 @@ test('Le edizioni inglesi e le provenienze giapponesi hanno associazioni esplici
   assert.equal(magneton.find(b=>b.language==='ja')?.idProduct,793576);
 });
 
+test('M6a distingue i tre Mew RGB anche se il listino riporta lo stesso nome',()=>{
+  const rows=guide.entries.filter(e=>e.productId==='jp_30th-celebration'&&e.language==='ja');
+  assert.equal(rows.length,176);
+  for(const [color,id] of [['R',909512],['G',909513],['B',909514]]){
+    const row=rows.find(e=>e.idProduct===id);
+    assert.equal(byId.get(row?.cardId)?.printedNumber,color+'/RGB');
+  }
+});
+
 test('Le promo verificate distinguono numero giapponese, timbro di Lega e STAFF',()=>{
   const exact=(id,language)=>bindings.find(b=>b.cardId===id&&b.language===language);
   for(const [id,language,product]of [

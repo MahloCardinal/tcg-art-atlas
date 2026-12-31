@@ -119,6 +119,10 @@ test('Allenatori Pokémon con effetto inglese hanno anche italiano e francese e 
     for(const field of ['textIt','textFr'])assert.ok(record[field]?.trim(),id+' '+field);
   }
   const italian=id=>records[index['pk-'+id]].textIt;
+  for(const key of ['cc_sword-shield-173','jp_fighting-starter-set-v-021'])
+    assert.equal(records[index['pk-'+key]].nameIt,'Poké Bimbo');
+  assert.equal(records[index['pk-cc_shining-fates-070']].nameIt,'Poké Bimba');
+  assert.match(italian('cc_30th-celebration-128'),/mano\. Cerca/);
   assert.equal(records[index['pk-cc_heartgold-soulsilver-100']].nameIt,'Sistema d’Allenamento del Prof. Elm');
   for(const id of ['ex-ruby-sapphire-89','ex-emerald-82','ex-emerald-82-v-holo-professor-program-stamp','ex-power-keepers-80'])
     assert.equal(records[index['pk-cc_'+id]].nameIt,'Prof. Birch');

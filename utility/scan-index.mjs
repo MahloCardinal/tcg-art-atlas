@@ -7,7 +7,11 @@ import {imageKey,signature,recordSize} from '../public/scan/features.js';
 sharp.cache(false);
 sharp.concurrency(1);
 const {cards}=await loadCatalog();
-for(const game of ['onepiece','pokemon']){
+const games=['onepiece','pokemon'];
+const requested=new Set(process.argv.slice(2));
+for(const name of requested)if(!games.includes(name))throw Error('Gioco sconosciuto: '+name);
+for(const game of games){
+ if(requested.size&&!requested.has(game))continue;
  const files=[...new Set(cards.filter(c=>c.game===game).flatMap(c=>[c.image,...(c.imageVersions||[]).map(v=>v.image)]))].sort();
  if(new Set(files.map(imageKey)).size!==files.length)throw Error('Collisione fra immagini');
  const data=Buffer.alloc(files.length*recordSize);

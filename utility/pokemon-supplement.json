@@ -50087,5 +50087,815 @@
    ]
   },
   "reference": "https://www.pokemon-card.com/card-search/details.php/card/50781/regu/all"
+ },
+ "pk-jp_30th-celebration-002": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/002_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50614/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-002"
+ },
+ "pk-jp_30th-celebration-003": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/003_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50615/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-003"
+ },
+ "pk-jp_30th-celebration-004": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/004_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50616/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-004"
+ },
+ "pk-jp_30th-celebration-005": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/005_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50617/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-008"
+ },
+ "pk-jp_30th-celebration-006": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/006_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50618/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-011-moltres"
+ },
+ "pk-jp_30th-celebration-007": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/007_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50619/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-012-ho-oh"
+ },
+ "pk-jp_30th-celebration-008": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/008_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50620/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-014-reshiram"
+ },
+ "pk-jp_30th-celebration-009": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/009_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50621/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-015-fuecoco-ex"
+ },
+ "pk-jp_30th-celebration-010": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/010_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50622/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-016-slowpoke"
+ },
+ "pk-jp_30th-celebration-011": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/011_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50623/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-017"
+ },
+ "pk-jp_30th-celebration-012": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/012_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50624/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-018"
+ },
+ "pk-jp_30th-celebration-013": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/013_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50625/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-019"
+ },
+ "pk-jp_30th-celebration-014": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/014_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50626/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-020"
+ },
+ "pk-jp_30th-celebration-015": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/015_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50627/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-021"
+ },
+ "pk-jp_30th-celebration-016": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/016_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50628/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-022"
+ },
+ "pk-jp_30th-celebration-017": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/017_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50629/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-023"
+ },
+ "pk-jp_30th-celebration-018": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/018_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50630/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-024"
+ },
+ "pk-jp_30th-celebration-019": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/019_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50631/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-025"
+ },
+ "pk-jp_30th-celebration-020": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/020_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50632/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-026"
+ },
+ "pk-jp_30th-celebration-021": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/021_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50633/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-027"
+ },
+ "pk-jp_30th-celebration-022": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/022_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50634/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-028"
+ },
+ "pk-jp_30th-celebration-023": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/023_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50635/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-029"
+ },
+ "pk-jp_30th-celebration-024": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/024_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50636/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-030"
+ },
+ "pk-jp_30th-celebration-025": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/025_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50637/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-031"
+ },
+ "pk-jp_30th-celebration-026": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/026_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50638/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-032"
+ },
+ "pk-jp_30th-celebration-027": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/027_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50639/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-033"
+ },
+ "pk-jp_30th-celebration-028": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/028_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50640/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-034"
+ },
+ "pk-jp_30th-celebration-029": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/029_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50641/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-035"
+ },
+ "pk-jp_30th-celebration-030": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/030_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50642/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-036"
+ },
+ "pk-jp_30th-celebration-031": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/031_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50643/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-037"
+ },
+ "pk-jp_30th-celebration-032": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/032_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50644/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-038"
+ },
+ "pk-jp_30th-celebration-033": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/033_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50645/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-039"
+ },
+ "pk-jp_30th-celebration-034": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/034_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50646/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-040"
+ },
+ "pk-jp_30th-celebration-035": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/035_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50647/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-041"
+ },
+ "pk-jp_30th-celebration-036": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/036_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50648/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-042"
+ },
+ "pk-jp_30th-celebration-037": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/037_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50649/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-043"
+ },
+ "pk-jp_30th-celebration-038": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/038_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50650/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-044"
+ },
+ "pk-jp_30th-celebration-039": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/039_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50651/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-045"
+ },
+ "pk-jp_30th-celebration-040": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/040_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50652/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-046"
+ },
+ "pk-jp_30th-celebration-041": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/041_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50653/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-047"
+ },
+ "pk-jp_30th-celebration-042": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/042_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50654/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-048"
+ },
+ "pk-jp_30th-celebration-043": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/043_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50655/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-049"
+ },
+ "pk-jp_30th-celebration-044": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/044_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50656/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-050-pikachu"
+ },
+ "pk-jp_30th-celebration-045": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/045_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50657/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-051"
+ },
+ "pk-jp_30th-celebration-046": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/046_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50658/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-052"
+ },
+ "pk-jp_30th-celebration-047": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/047_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50659/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-053"
+ },
+ "pk-jp_30th-celebration-048": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/048_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50660/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-054"
+ },
+ "pk-jp_30th-celebration-049": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/049_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50661/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-055"
+ },
+ "pk-jp_30th-celebration-050": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/050_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50662/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-056"
+ },
+ "pk-jp_30th-celebration-051": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/051_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50663/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-060"
+ },
+ "pk-jp_30th-celebration-052": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/052_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50664/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-061"
+ },
+ "pk-jp_30th-celebration-053": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/053_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50665/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-062"
+ },
+ "pk-jp_30th-celebration-054": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/054_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50666/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-063"
+ },
+ "pk-jp_30th-celebration-055": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/055_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50667/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-064"
+ },
+ "pk-jp_30th-celebration-056": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/056_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50668/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-065"
+ },
+ "pk-jp_30th-celebration-057": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/057_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50669/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-066"
+ },
+ "pk-jp_30th-celebration-058": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/058_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50670/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-069"
+ },
+ "pk-jp_30th-celebration-059": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/059_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50671/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-071"
+ },
+ "pk-jp_30th-celebration-060": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/060_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50672/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-072"
+ },
+ "pk-jp_30th-celebration-061": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/061_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50673/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-073"
+ },
+ "pk-jp_30th-celebration-062": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/062_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50674/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-075"
+ },
+ "pk-jp_30th-celebration-063": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/063_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50675/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-076"
+ },
+ "pk-jp_30th-celebration-064": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/064_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50676/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-078"
+ },
+ "pk-jp_30th-celebration-065": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/065_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50677/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-079"
+ },
+ "pk-jp_30th-celebration-066": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/066_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50678/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-080"
+ },
+ "pk-jp_30th-celebration-067": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/067_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50679/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-081"
+ },
+ "pk-jp_30th-celebration-068": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/068_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50680/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-082"
+ },
+ "pk-jp_30th-celebration-069": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/069_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50681/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-083"
+ },
+ "pk-jp_30th-celebration-070": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/070_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50682/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-084"
+ },
+ "pk-jp_30th-celebration-071": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/071_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50683/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-085"
+ },
+ "pk-jp_30th-celebration-072": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/072_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50684/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-086"
+ },
+ "pk-jp_30th-celebration-073": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/073_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50685/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-087"
+ },
+ "pk-jp_30th-celebration-074": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/074_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50686/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-088"
+ },
+ "pk-jp_30th-celebration-075": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/075_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50687/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-089"
+ },
+ "pk-jp_30th-celebration-076": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/076_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50688/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-090"
+ },
+ "pk-jp_30th-celebration-077": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/077_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50689/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-091"
+ },
+ "pk-jp_30th-celebration-078": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/078_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50690/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-094"
+ },
+ "pk-jp_30th-celebration-079": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/079_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50691/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-100-yveltal"
+ },
+ "pk-jp_30th-celebration-080": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/080_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50692/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-101-galarian-meowth"
+ },
+ "pk-jp_30th-celebration-081": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/081_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50693/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-102"
+ },
+ "pk-jp_30th-celebration-082": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/082_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50694/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-103"
+ },
+ "pk-jp_30th-celebration-083": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/083_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50695/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-104"
+ },
+ "pk-jp_30th-celebration-084": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/084_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50696/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-105"
+ },
+ "pk-jp_30th-celebration-085": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/085_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50697/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-106-zacian"
+ },
+ "pk-jp_30th-celebration-086": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/086_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50698/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-107"
+ },
+ "pk-jp_30th-celebration-087": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/087_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50699/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-108-gholdengo"
+ },
+ "pk-jp_30th-celebration-088": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/088_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50700/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-109"
+ },
+ "pk-jp_30th-celebration-089": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/089_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50701/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-110"
+ },
+ "pk-jp_30th-celebration-090": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/090_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50702/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-111"
+ },
+ "pk-jp_30th-celebration-091": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/091_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50703/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-112"
+ },
+ "pk-jp_30th-celebration-092": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/092_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50704/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-113"
+ },
+ "pk-jp_30th-celebration-093": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/093_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50705/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-115"
+ },
+ "pk-jp_30th-celebration-094": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/094_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50706/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-116"
+ },
+ "pk-jp_30th-celebration-095": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/095_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50707/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-119"
+ },
+ "pk-jp_30th-celebration-096": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/096_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50708/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-120"
+ },
+ "pk-jp_30th-celebration-097": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/097_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50709/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-121"
+ },
+ "pk-jp_30th-celebration-098": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/098_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50710/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-122"
+ },
+ "pk-jp_30th-celebration-099": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/099_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50711/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-123-hisuian-zoroark"
+ },
+ "pk-jp_30th-celebration-100": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/100_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50712/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-125"
+ },
+ "pk-jp_30th-celebration-104": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/104_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50934/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-129"
+ },
+ "pk-jp_30th-celebration-105": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/105_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50935/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-130"
+ },
+ "pk-jp_30th-celebration-106": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/106_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50936/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-131"
+ },
+ "pk-jp_30th-celebration-107": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/107_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50937/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-132"
+ },
+ "pk-jp_30th-celebration-108": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/108_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50938/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-133"
+ },
+ "pk-jp_30th-celebration-109": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/109_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50939/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-134"
+ },
+ "pk-jp_30th-celebration-110": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/110_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50940/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-135"
+ },
+ "pk-jp_30th-celebration-111": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/111_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50941/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-136"
+ },
+ "pk-jp_30th-celebration-112": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/112_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50942/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-137"
+ },
+ "pk-jp_30th-celebration-113": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/113_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50943/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-138-lycanroc"
+ },
+ "pk-jp_30th-celebration-114": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/114_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50944/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-088"
+ },
+ "pk-jp_30th-celebration-115": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/115_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50945/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-139"
+ },
+ "pk-jp_30th-celebration-116": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/116_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50946/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-140"
+ },
+ "pk-jp_30th-celebration-117": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/117_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50947/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-141"
+ },
+ "pk-jp_30th-celebration-118": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/118_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50948/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-142"
+ },
+ "pk-jp_30th-celebration-119": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/119_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50949/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-143"
+ },
+ "pk-jp_30th-celebration-120": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/120_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50950/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-144"
+ },
+ "pk-jp_30th-celebration-121": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/121_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50951/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-115"
+ },
+ "pk-jp_30th-celebration-122": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/122_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50952/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-145"
+ },
+ "pk-jp_30th-celebration-123": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/123_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50953/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-146"
+ },
+ "pk-jp_30th-celebration-124": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/124_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50954/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-147"
+ },
+ "pk-jp_30th-celebration-125": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/125_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50955/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-148"
+ },
+ "pk-jp_30th-celebration-126": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/126_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50956/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-149-pikachu-ex"
+ },
+ "pk-jp_30th-celebration-127": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/127_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50957/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-150"
+ },
+ "pk-jp_30th-celebration-128": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/128_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50958/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-151"
+ },
+ "pk-jp_30th-celebration-129": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/129_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50959/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-152"
+ },
+ "pk-jp_30th-celebration-130": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/130_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50960/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-153"
+ },
+ "pk-jp_30th-celebration-131": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/131_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50961/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-154"
+ },
+ "pk-jp_30th-celebration-132": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/132_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50962/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-155"
+ },
+ "pk-jp_30th-celebration-133": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/133_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50963/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-156"
+ },
+ "pk-jp_30th-celebration-134": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/134_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50964/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-157"
+ },
+ "pk-jp_30th-celebration-135": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/135_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50965/regu/all",
+  "ruleRef": "pk-cc_30th-celebration-158"
+ },
+ "pk-jp_30th-celebration-136": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/136_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50713/regu/all",
+  "ruleRef": "pk-BASE_SET-58"
+ },
+ "pk-jp_30th-celebration-137": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/137_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50714/regu/all",
+  "ruleRef": "pk-BASE_SET-4"
+ },
+ "pk-jp_30th-celebration-139": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/139_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50716/regu/all",
+  "ruleRef": "pk-gym2-69"
+ },
+ "pk-jp_30th-celebration-140": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/140_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50717/regu/all",
+  "ruleRef": "pk-neo1-25"
+ },
+ "pk-jp_30th-celebration-141": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/141_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50718/regu/all",
+  "ruleRef": "pk-neo4-106"
+ },
+ "pk-jp_30th-celebration-142": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/142_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50719/regu/all",
+  "ruleRef": "pk-cc_aquapolis-149"
+ },
+ "pk-jp_30th-celebration-143": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/143_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50720/regu/all",
+  "ruleRef": "pk-cc_ex-ruby-sapphire-5"
+ },
+ "pk-jp_30th-celebration-144": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/144_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50721/regu/all",
+  "ruleRef": "pk-cc_ex-team-rocket-returns-19"
+ },
+ "pk-jp_30th-celebration-145": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/145_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50722/regu/all",
+  "ruleRef": "pk-cc_ex-unseen-forces-108"
+ },
+ "pk-jp_30th-celebration-146": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/146_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50723/regu/all",
+  "ruleRef": "pk-cc_ex-delta-species-11"
+ },
+ "pk-jp_30th-celebration-147": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/147_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50724/regu/all",
+  "ruleRef": "pk-cc_great-encounters-106"
+ },
+ "pk-jp_30th-celebration-148": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/148_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50725/regu/all",
+  "ruleRef": "pk-cc_legends-awakened-43"
+ },
+ "pk-jp_30th-celebration-149": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/149_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50726/regu/all",
+  "ruleRef": "pk-cc_platinum-47"
+ },
+ "pk-jp_30th-celebration-150": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/150_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50727/regu/all",
+  "ruleRef": "pk-cc_triumphant-94"
+ },
+ "pk-jp_30th-celebration-151": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/151_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50728/regu/all",
+  "ruleRef": "pk-cc_triumphant-99"
+ },
+ "pk-jp_30th-celebration-152": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/152_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50728/regu/all",
+  "ruleRef": "pk-cc_triumphant-100"
+ },
+ "pk-jp_30th-celebration-154": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/154_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50730/regu/all",
+  "ruleRef": "pk-cc_dragons-exalted-85"
+ },
+ "pk-jp_30th-celebration-155": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/155_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50731/regu/all",
+  "ruleRef": "pk-cc_plasma-blast-11"
+ },
+ "pk-jp_30th-celebration-156": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/156_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50732/regu/all",
+  "ruleRef": "pk-cc_primal-clash-106"
+ },
+ "pk-jp_30th-celebration-157": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/157_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50733/regu/all",
+  "ruleRef": "pk-cc_breakpoint-41"
+ },
+ "pk-jp_30th-celebration-158": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/158_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50734/regu/all",
+  "ruleRef": "pk-cc_sun-moon-89"
+ },
+ "pk-jp_30th-celebration-159": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/159_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50735/regu/all",
+  "ruleRef": "pk-cc_crimson-invasion-57"
+ },
+ "pk-jp_30th-celebration-160": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/160_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50736/regu/all",
+  "ruleRef": "pk-cc_team-up-33"
+ },
+ "pk-jp_30th-celebration-161": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/161_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50737/regu/all",
+  "ruleRef": "pk-cc_sword-shield-138"
+ },
+ "pk-jp_30th-celebration-162": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/162_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50738/regu/all",
+  "ruleRef": "pk-cc_vivid-voltage-050"
+ },
+ "pk-jp_30th-celebration-163": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/163_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50739/regu/all",
+  "ruleRef": "pk-cc_fusion-strike-114"
+ },
+ "pk-jp_30th-celebration-164": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/164_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50740/regu/all",
+  "ruleRef": "pk-cc_brilliant-stars-123"
+ },
+ "pk-jp_30th-celebration-165": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/165_JAP.webp",
+  "reference": "https://www.pokemon-card.com/card-search/details.php/card/50741/regu/all",
+  "ruleRef": "pk-cc_paldea-evolved-203"
+ },
+ "pk-jp_30th-celebration-r": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/R_JAP.webp",
+  "reference": "https://www.tcgplayer.com/product/717600",
+  "ruleRef": "pk-cc_30th-celebration-r"
+ },
+ "pk-jp_30th-celebration-g": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/G_JAP.webp",
+  "reference": "https://www.tcgplayer.com/product/717601",
+  "ruleRef": "pk-cc_30th-celebration-g"
+ },
+ "pk-jp_30th-celebration-b": {
+  "source": "cards/pokemon/30TH_CELEBRATION_JP/B_JAP.webp",
+  "reference": "https://www.tcgplayer.com/product/717602",
+  "ruleRef": "pk-cc_30th-celebration-b"
  }
 }

@@ -783,7 +783,7 @@ html[data-app-loading=true] .app-loading::after,#route-loading::after{order:-1}
   background:#f6dfa0;color:#453315;border:0;border-radius:8px 0 8px 0;padding:3px 8px
 }
 .play-details .kw-counter {background:#b9293d}
-#card-dialog .print-flag,#site-language .print-flag {
+.print-flag {
   border-radius:0;clip-path:polygon(0 10%,10% 15%,20% 17%,30% 16%,40% 13%,60% 5%,70% 2%,80% 1%,90% 3%,100% 8%,100% 91%,90% 86%,80% 84%,70% 85%,60% 88%,40% 96%,30% 99%,20% 100%,10% 98%,0 93%);
   transform:scaleY(1.13) skewY(-5deg);filter:drop-shadow(0 1px 1px #29172920)
 }
@@ -1557,23 +1557,12 @@ body :is(.switch-group,.segments,.account-games,.locale-switch) button[aria-pres
 #expansion-filters .search-filter {flex:0 1 232px}
 #expansion-filters .select-filter {flex:0 1 210px}
 #expansion-filters .set-tools {align-items:center}
-#collapse-sets {display:flex;gap:6px;align-items:center;justify-content:center;width:154px}
+#collapse-sets {display:flex;gap:6px;align-items:center;justify-content:flex-start;text-align:left;width:154px}
 #collapse-sets [data-icon],#reset-filters [data-icon] {display:grid;place-items:center;flex:none}
 #filters #reset-filters {align-self:center;display:grid;place-items:center}
 #expansion-filters [data-density],.size-control [data-grid] {min-width:34px;padding:6px}
-[data-grid]::before {
- content:"";width:var(--edge);height:var(--edge);
- background:repeating-linear-gradient(to right,currentColor 0 calc(var(--unit) - 1px),transparent 0 var(--unit));
- mask:repeating-linear-gradient(to bottom,#000 0 calc(var(--unit) - 1px),transparent 0 var(--unit))
-}
-[data-grid=small] {--unit:5px;--edge:19px}
-[data-grid=medium] {--unit:7px;--edge:20px}
-[data-grid=large] {--unit:10px;--edge:19px}
-[data-density=wide]::before {
- content:"";width:14px;height:20px;border-radius:2px;background:currentColor;
- mask:linear-gradient(to bottom,#000 2px,transparent 2px 3px,#000 3px 17px,transparent 17px 18px,#000 18px)
-}
-[data-density=compact]::before {content:"";width:18px;height:18px;background:repeating-linear-gradient(currentColor 0 4px,transparent 4px 7px)}
+[data-density=wide]::before {content:"";width:14px;height:20px;background:currentColor}
+[data-density=compact]::before {content:"";width:18px;height:4px;background:currentColor;box-shadow:0 -7px currentColor,0 7px currentColor}
 #account-mobile-controls :is(#game-picker,#account-language-row,#account-currency) {display:grid;grid-template-columns:66px 1fr;align-items:center;gap:6px;padding:4px 6px;margin:0;font-size:12px}
 #site-menu .account-games button {width:66px;padding:4px}
 #site-menu .account-identity {justify-content:space-between}

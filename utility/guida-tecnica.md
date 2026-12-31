@@ -89,7 +89,7 @@ Su entrambi i domini Hosting, `public/auth.js` usa il dominio della pagina come 
 
 La scansione parte da `public/scan.js` e carica l’interfaccia in `public/scan/ui.js` su richiesta. Su HTTPS o localhost la guida permette di allineare i quattro angoli. Un worker rettifica la foto e confronta luminosità, dettagli dell’illustrazione e colori con il solo indice del gioco selezionato. Se la somiglianza è debole, usa anche Tesseract WASM 0.11.0 con il modello `eng` di tessdata_fast 4.1.0 per codici e testo latino. Le foto restano sul dispositivo. Stampe visivamente indistinguibili richiedono la scelta dell’utente.
 
-Dopo modifiche alle immagini, ai percorsi delle carte o alla firma visiva, l’assistente deve eseguire `npm.cmd ci --prefix utility/optcg` se manca Sharp, quindi `npm.cmd run scan:indice` e `node --test utility/scan.test.mjs`. Includere nel commit gli indici aggiornati `public/scan/onepiece.bin` e `public/scan/pokemon.bin`.
+Dopo modifiche alle immagini, ai percorsi delle carte o alla firma visiva, l’assistente deve eseguire `npm.cmd ci --prefix utility/optcg` se manca Sharp, quindi `npm.cmd run scan:indice` e `node --test utility/scan.test.mjs`. Se cambiano solo immagini o percorsi di un singolo gioco, limitare la rigenerazione con `npm.cmd run scan:indice -- onepiece` o `npm.cmd run scan:indice -- pokemon`. Includere nel commit gli indici aggiornati `public/scan/onepiece.bin` e `public/scan/pokemon.bin`.
 
 Gli strumenti amministrativi possono usare una Firebase CLI temporanea impostando `TCG_FIREBASE_TOOLS_MODULE` al percorso del modulo `firebase-tools`, in alternativa all’installazione globale. Non salvare la sessione o i dati personali delle osservazioni nel repository.
 

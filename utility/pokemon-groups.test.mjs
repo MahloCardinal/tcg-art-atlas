@@ -3,6 +3,20 @@ import assert from 'node:assert/strict';
 import {readFile} from 'node:fs/promises';
 import {loadCatalog} from './catalog.mjs';
 import '../public/pokemon-game.js';
+test('30th Celebration M6a include le 165 carte numerate, i tre Mew e le otto Energie',async()=>{
+ const {cards}=await loadCatalog();
+ const prints=cards.filter(c=>c.productVersions?.some(v=>v.productId==='jp_30th-celebration'));
+ assert.equal(prints.length,176);
+ assert.ok(prints.every(c=>c.imageLanguage==='ja'));
+ assert.equal(new Set(prints.map(c=>c.image)).size,176);
+ const byNumber=new Map(prints.map(c=>[c.number,c]));
+ for(let i=1;i<=165;i++){
+  const number=String(i).padStart(3,'0');
+  assert.equal(byNumber.get(number)?.printedNumber,number+'/103');
+ }
+ for(const color of ['R','G','B'])assert.equal(byNumber.get(color)?.rarity,'RGB Rare');
+ assert.equal(prints.filter(c=>c.category==='Energy').length,8);
+});
 test('Le promo e i mazzi giapponesi conservano danni e costi della stampa',async()=>{
  const rule=async id=>{
   const [part,key]=PK_INDEX[id];

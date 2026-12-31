@@ -4108,9 +4108,49 @@
       "text": "The Retreat Cost of each Psyduck in play (both yours and your opponent's) is {C} less.",
       "textIt": "Il costo di ritirata di ciascuno Psyduck in gioco, sia tuo che del tuo avversario, è ridotto di {C}.",
       "textFr": "Le Coût de Retraite de chacun des Psykokwak en jeu (les vôtres et ceux de votre adversaire) est diminué de {C}."
+    },
+    "pk-jp_30th-celebration-101": {
+      "source": "cards/pokemon/30TH_CELEBRATION_JP/101_JAP.webp",
+      "reference": "pk-cc_30th-celebration-128",
+      "text": "You can use this card only if you discard 2 other cards from your hand. Search your deck for a Pokémon, reveal it, and put it into your hand. Then, shuffle your deck.",
+      "textIt": "Puoi usare questa carta solo se scarti altre due carte che hai in mano. Cerca nel tuo mazzo un Pokémon, mostralo e aggiungilo alle carte che hai in mano. Poi rimischia il tuo mazzo.",
+      "textFr": "Vous ne pouvez utiliser cette carte que si vous défaussez 2 autres cartes de votre main. Cherchez dans votre deck un Pokémon, montrez-le, puis ajoutez-le à votre main. Mélangez ensuite votre deck."
+    },
+    "pk-jp_30th-celebration-102": {
+      "source": "cards/pokemon/30TH_CELEBRATION_JP/102_JAP.webp",
+      "reference": "pk-cc_30th-celebration-126",
+      "text": "Search your deck for a Pokémon that doesn’t have a Rule Box, reveal it, and put it into your hand. Then, shuffle your deck. (Pokémon ex, Pokémon V, etc. have Rule Boxes.)",
+      "textIt": "Cerca nel tuo mazzo un Pokémon che non ha una regola speciale, mostralo e aggiungilo alle carte che hai in mano. Poi rimischia il tuo mazzo. I Pokémon-ex, i Pokémon-V, ecc. hanno regole speciali.",
+      "textFr": "Cherchez dans votre deck un Pokémon n’ayant pas d’encadré Règle, montrez-le, puis ajoutez-le à votre main. Mélangez ensuite votre deck. (Les Pokémon-ex, Pokémon-V, etc. ont des encadrés Règle.)"
+    },
+    "pk-jp_30th-celebration-103": {
+      "source": "cards/pokemon/30TH_CELEBRATION_JP/103_JAP.webp",
+      "reference": "pk-cc_30th-celebration-127",
+      "text": "Switch your Active Pokémon with 1 of your Benched Pokémon.",
+      "textIt": "Scambia il tuo Pokémon attivo con uno nella tua panchina.",
+      "textFr": "Échangez votre Pokémon Actif contre l’un de vos Pokémon de Banc."
+    },
+    "pk-jp_30th-celebration-138": {
+      "source": "cards/pokemon/30TH_CELEBRATION_JP/138_JAP.webp",
+      "reference": "pk-gym1-18",
+      "text": "Discard 2 of the other cards in your hand in order to play this card. If this turn's attack does damage to the Defending Pokémon (after applying Weakness and Resistance), and if the attacking Pokémon has Misty in its name, the attack does 20 more damage to the Defending Pokémon.",
+      "textIt": "Per giocare questa carta, scarta altre due carte dalla tua mano. Se il Pokémon che attacca in questo turno ha Misty nel nome e infligge danni al Pokémon difensore dopo aver applicato debolezza e resistenza, l’attacco gli infligge 20 danni in più.",
+      "textFr": "Pour jouer cette carte, défaussez deux autres cartes de votre main. Si le Pokémon attaquant a Ondine dans son nom et que son attaque inflige des dégâts au Pokémon Défenseur ce tour-ci après application de la Faiblesse et de la Résistance, elle lui inflige 20 dégâts supplémentaires."
+    },
+    "pk-jp_30th-celebration-153": {
+      "source": "cards/pokemon/30TH_CELEBRATION_JP/153_JAP.webp",
+      "reference": "pk-cc_noble-victories-101",
+      "text": "Each player shuffles his or her hand into his or her deck. Then, each player draws a card for each of his or her remaining Prize cards.",
+      "textIt": "Ogni giocatore rimischia le carte che ha in mano nel proprio mazzo. Quindi, ogni giocatore pesca una carta per ogni carta Premio che gli resta.",
+      "textFr": "Chaque joueur mélange sa main avec son deck. Ensuite, chaque joueur pioche une carte pour chacune des cartes Récompense qu’il lui reste."
     }
   },
   "titlesIt": {
+    "pk-jp_fighting-starter-set-v-021": {
+      "en": "Poké Kid",
+      "name": "Poké Bimbo",
+      "source": "https://bulbapedia.bulbagarden.net/wiki/Pok%C3%A9_Kid_(Sword_%26_Shield_173)#In_other_languages"
+    },
     "pk-ecard1-139": {
       "en": "Dual Ball",
       "name": "Palla Doppia",
