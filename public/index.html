@@ -304,6 +304,16 @@
     <div class="dialog-heading"><h2 id="delete-list-title">Elimina lista</h2><button class="icon-button" data-close="delete-list-dialog" aria-label="Chiudi eliminazione lista"><span data-icon="close"></span></button></div>
     <p id="delete-list-message"></p><div class="dialog-actions"><button class="secondary-button" data-close="delete-list-dialog">Annulla</button><button id="confirm-delete-list" class="secondary-button filter-reset">Elimina</button></div>
   </dialog>
+  <dialog id="delete-page-dialog" class="list-dialog" aria-labelledby="delete-page-title" aria-describedby="delete-page-message">
+    <form method="dialog">
+      <div class="dialog-heading"><h2 id="delete-page-title">Elimina pagina</h2></div>
+      <p id="delete-page-message">Questa pagina contiene carte. Vuoi eliminarla? Le carte resteranno nella lista.</p>
+      <div class="dialog-actions">
+        <button class="secondary-button" value="cancel" autofocus>Annulla</button>
+        <button class="secondary-button filter-reset" value="delete">Elimina</button>
+      </div>
+    </form>
+  </dialog>
   <dialog id="clear-list-dialog" class="list-dialog" aria-labelledby="clear-list-title">
     <div class="dialog-heading"><h2 id="clear-list-title">Svuota lista</h2><button class="icon-button" data-close="clear-list-dialog" aria-label="Chiudi svuotamento lista"><span data-icon="close"></span></button></div>
     <p id="clear-list-message"></p><div class="dialog-actions"><button class="secondary-button" data-close="clear-list-dialog">Annulla</button><button id="confirm-clear-list" class="secondary-button filter-reset">Svuota</button></div>

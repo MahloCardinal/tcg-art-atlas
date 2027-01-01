@@ -450,14 +450,14 @@ function populateFilters() {
         const buttons=values.map(v=>{
           const main=v===name;
           const symbol=main?mark:v==='Shiny Ultra Rare'?'☆☆':'';
-          const group=main&&values.length>1?' data-family="'+esc(values.join('|'))+'"':'';
+          const group=main?' data-rarity-main'+(values.length>1?' data-family="'+esc(values.join('|'))+'"':''):'';
           return '<button type="button" data-facet="rarities" value="'+esc(v)+'" aria-pressed="false"'+group+' title="'+esc(v)+'" aria-label="'+esc(v)+'" data-no-i18n>'+
             (symbol?'<span class="rank-symbol '+tone+'" aria-hidden="true">'+symbol+'</span>':'')+'<span>'+esc(main?v:abbreviations[v]||v)+'</span></button>';
         });
         return buttons.join('');
       });
       // Keep local special classifications searchable without inventing an international equivalent.
-      for(const v of available)groups.push('<button type="button" data-no-i18n data-facet="rarities" aria-pressed="false" value="'+esc(v)+'">'+esc(v)+'</button>');
+      for(const v of available)groups.push('<button type="button" data-no-i18n data-rarity-main data-facet="rarities" aria-pressed="false" value="'+esc(v)+'"><span>'+esc(v)+'</span></button>');
       $('.facet-buttons',root).innerHTML=groups.join('');
     }
     else {
@@ -1174,13 +1174,16 @@ function prepareSection() {
   }
   const signature = JSON.stringify(filters);
   const saved = sectionPositions.get(key);
-  if (saved?.signature !== signature) sectionPositions.delete(key);
+  const refilter=desktopFilters.matches && saved && saved.signature!==signature;
+  if (!refilter && saved?.signature !== signature) sectionPositions.delete(key);
   const position = sectionPositions.get(key);
   return {
     count: position?.count || 100,
     restore() {
       displayedSection = {key,signature};
-      window.scrollTo({top:position?.top || 0,behavior:'instant'});
+      const top=position?.top || 0;
+      const tooShort=refilter && top+window.innerHeight>document.documentElement.scrollHeight;
+      window.scrollTo({top:tooShort?0:top,behavior:'instant'});
     }
   };
 }
@@ -1422,7 +1425,6 @@ function renderCardResults() {
     if ($('#artist-card-search').value !== state.artistCardQuery) $('#artist-card-search').value = state.artistCardQuery;
   }
   appendCardBatch(false);
-  section?.restore();
   $('#empty-state').hidden = !!results.length || !!(favorites && typeof album!=='undefined' && album.side);
   if (!results.length) {
     const empty=$('#empty-state');
@@ -1437,6 +1439,7 @@ function renderCardResults() {
       empty.innerHTML=`<p>Nessuna carta trovata.</p><button class="secondary-button filter-reset" data-action="reset" ${hasCatalogFilters(state) ? '' : 'disabled'}>${icon('reset')}<span>Azzera filtri</span></button>`;
     }
   }
+  section?.restore();
   if(view==='catalog') $('#reset-filters').disabled = !hasCatalogFilters(state);
   syncBackToTop();
   };
@@ -1768,7 +1771,7 @@ function createAlbum(){
     incoming.style.transformOrigin=turn>0?'right center':'left center';
     const target=incoming.getBoundingClientRect();
     // Keep the previous facing page in place until the leaf covers it.
-    if(under&&under!==old&&grid.children.length===2){
+    if(under&&under!==old){
       under.inert=true;
       under.setAttribute('aria-hidden','true');
       under.querySelectorAll('[id]').forEach(node=>node.removeAttribute('id'));
@@ -1799,14 +1802,33 @@ function createAlbum(){
       {transform:'perspective(1400px) rotateY(0deg)'}
     ],timing);
   }
+  const deletePageDialog=$('#delete-page-dialog');
+  function pageCards(config,page){
+    const count=config.size**2,positions=config.slots[config.size];
+    return Array.from({length:count},(_,i)=>positions[page*count+i]);
+  }
+  function changePage(page,add){
+    const config=settings();
+    const cards=pageCards(config,page);
+    if(!add && cards.some(Boolean)){
+      const scope=listOrderKey(),size=config.size;
+      deletePageDialog.returnValue='';
+      deletePageDialog.addEventListener('close',()=>{
+        if(deletePageDialog.returnValue!=='delete'||libraryLoading||!book()||scope!==listOrderKey())return;
+        const latest=settings();
+        if(latest.size!==size||pageCards(latest,page).some((id,i)=>id!==cards[i]))return;
+        if(editBinderPage(latest,page,false))saveBook();
+      },{once:true});
+      deletePageDialog.showModal();
+    }else if(editBinderPage(config,page,add))saveBook();
+  }
   pager.addEventListener('click',event=>{
     event.stopPropagation();
     const button=event.target.closest('button');
     if(!button||button.disabled||!book()||libraryLoading)return;
     if(button.dataset.pageAction){
       const page=Number(button.closest('.page-actions').dataset.page);
-      if(!editBinderPage(settings(),page,button.dataset.pageAction==='add'))return;
-      saveBook();
+      changePage(page,button.dataset.pageAction==='add');
       return;
     }
     const turn=Number(button.dataset.turn);

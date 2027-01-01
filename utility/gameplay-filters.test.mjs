@@ -67,6 +67,9 @@ test('Le sigle Super Rare e Ultra Rare condividono il filtro Pokémon senza alte
  const names=['Super Rare','Ultra Rare','Super Rare (SR)','Ultra Rare (UR)'];
  assert.deepEqual([...api.orderedRarities(names,'pokemon')],['Ultra Rare']);
  assert.equal(api.canonicalRarity('SR','onepiece'),'SR');
+ const rare=api.pokemonRarityRows.find(([v])=>v==='Rare');
+ assert.deepEqual([...rare.slice(3)],['Trainer Rare']);
+ assert.ok(api.pokemonRarityRows.some(([v])=>v==='Holofoil Rare'));
  const rows=api.pokemonRarityRows.flatMap(([label,,, ...children])=>[label,...children]);
  assert.equal(new Set(rows).size,rows.length);
  const cards=names.map((rarity,i)=>({name:'Test',id:String(i),game:'pokemon',code:String(i),rarity}));

@@ -25,7 +25,8 @@ const onepieceRarityNames = { C: 'Common', UC: 'Uncommon', R: 'Rare', SR: 'Super
 const pokemonRarityRows = [
   ['Common','●',''],
   ['Uncommon','◆',''],
-  ['Rare','★','','Holofoil Rare','Trainer Rare'],
+  ['Rare','★','','Trainer Rare'],
+  ['Holofoil Rare','★',''],
   ['Double Rare','★★','','Triple Rare'],
   ['Ultra Rare','★★','silver','Gold Star','LEGEND','Prism Rare','Amazing Rare','Radiant Rare'],
   ['Shiny Rare','☆','gold','Shiny Ultra Rare','Shiny Super Rare'],
