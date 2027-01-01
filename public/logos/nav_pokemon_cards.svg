@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 140">
+  <defs>
+    <linearGradient id="blue" x2=".7" y2="1">
+      <stop stop-color="#5296ee"/><stop offset=".48" stop-color="#16398e"/><stop offset="1" stop-color="#081d6a"/>
+    </linearGradient>
+    <radialGradient id="ball" cx=".28" cy=".2" r=".8">
+      <stop stop-color="white"/><stop offset=".75" stop-color="#edf6ff"/><stop offset="1" stop-color="#9daece"/>
+    </radialGradient>
+    <linearGradient id="red" x2=".7" y2="1">
+      <stop stop-color="#ffab98"/><stop offset=".6" stop-color="#ff342d"/><stop offset="1" stop-color="#b41324"/>
+    </linearGradient>
+    <path id="wave" d="M9 85C7 37 63 1 88 34 61 19 24 48 9 85Z" fill="#8fc8ff"/>
+  </defs>
+  <rect x="1" y="1" width="98" height="138" rx="9" fill="url(#blue)" stroke="#81bbff" stroke-width="2"/>
+  <rect x="6" y="6" width="88" height="128" rx="5" stroke="#103581" stroke-width="4" fill="none"/>
+  <use href="#wave"/><use href="#wave" transform="rotate(180 50 70)"/>
+  <circle cx="50" cy="70" r="32" fill="url(#ball)" stroke="#171b35" stroke-width="4"/>
+  <path d="M18 70a32 32 0 0 1 64 0Z" fill="url(#red)"/>
+  <path d="M18 70H82" stroke="#171b35" stroke-width="7"/>
+  <circle cx="50" cy="70" r="11" fill="url(#ball)" stroke="#171b35" stroke-width="5"/>
+  <ellipse cx="37" cy="51" rx="8" ry="4" fill="white" opacity=".8" transform="rotate(-32 37 51)"/>
+</svg>

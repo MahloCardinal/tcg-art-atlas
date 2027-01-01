@@ -256,6 +256,20 @@ function validateCollection(value, knownIds) {
   return { schemaVersion: 1, favorites: [...new Set(value.favorites.map(currentPrintId))].filter(id => !ids || ids.has(id)), notes };
 }
 
+function editBinderPage(binder,page,add){
+  const {size,pages,slots}=binder,count=size**2,total=pages[size],positions=slots[size];
+  if(!Number.isInteger(page)||page<0||page>total||(!add&&page===total))return false;
+  if(add&&(emptyBinderPages(binder)>=10||(total+1)*count>1000000))return false;
+  const next={};
+  for(const [pos,id] of Object.entries(positions)){
+    const index=Math.floor(pos/count);
+    if(!add&&index===page)continue;
+    next[index<page?pos:Number(pos)+(add?count:-count)]=id;
+  }
+  slots[size]=next;
+  pages[size]+=add?1:-1;
+  return true;
+}
 function emptyBinderPages({size,pages,slots}){
   return pages[size]-new Set(Object.keys(slots[size]).map(pos=>Math.floor(pos/(size*size)))).size;
 }
@@ -275,7 +289,7 @@ function cleanBinder(binder,ids){
   const pages={};
   for(const size of [2,3]){
     const requested=binder.pages?.[size];
-    pages[size]=Number.isSafeInteger(requested)&&requested>0&&requested<=Math.floor(1000000/(size*size))?requested:1;
+    pages[size]=Number.isSafeInteger(requested)&&requested>=0&&requested<=Math.floor(1000000/(size*size))?requested:1;
     const count=size*size;
     const positions=Object.keys(slots[size]);
     for(const pos of positions)pages[size]=Math.max(pages[size],1+Math.floor(pos/count));
@@ -382,7 +396,7 @@ function guestListHasContent(list,guest){
     list.name!==(list.kind==='collection'?'Collezione':'Preferiti') ||
     [guest.defaultListId,guest.defaultCollectionId].includes(list.id) ||
     (binder && (binder.size!==3 || binder.compact || binder.color!=='#49394c' ||
-      Object.values(binder.pages).some(pages=>pages>1)));
+      Object.values(binder.pages).some(pages=>pages!==1)));
 }
 async function guestImportId(value){
   const hash=new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(JSON.stringify(value))));

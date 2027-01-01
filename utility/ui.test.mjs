@@ -134,8 +134,15 @@ test('La pagina preferiti mostra entrambi i giochi e distingue una lista vuota',
     assert.deepEqual([...document.querySelectorAll('article')].map(node=>node.dataset.game).sort(),['onepiece','pokemon']);
     assert.equal(document.querySelector('#empty-state').hidden,true);
   }
+  Object.assign(context,{icon:name=>'<svg data-name="'+name+'"></svg>',currencyIcon:()=>'dollar'});
   favorites.length=0;runInContext('renderCardResults()',context);
-  assert.deepEqual([...document.querySelectorAll('#empty-state p')].map(node=>node.textContent),['La lista è ancora vuota','Clicca sul bottone con il cuore delle carte che vuoi aggiungere']);
+  assert.deepEqual([...document.querySelectorAll('#empty-state p')].map(node=>node.textContent.trim().replace(/\s+/g,' ')),['La lista è ancora vuota',"Aggiungile a questa lista dal bottone nelle anteprime e nelle sezioni delle carte tramite il simbolo"]);
+  assert.ok(document.querySelector('#empty-state .action-example [data-name=plus]'));
+  assert.ok(document.querySelector('#empty-state [data-name=heart]'));
+  context.ownedView=()=>true;
+  runInContext('renderCardResults()',context);
+  assert.ok(document.querySelector('#empty-state [data-currency-icon] [data-name=dollar]'));
+  assert.ok(document.querySelector('#empty-state [data-view=catalog]'));
 });
 
 test('La home è la destinazione iniziale e i collegamenti diretti conservano gioco e sezione',()=>{
@@ -252,22 +259,23 @@ test('I prezzi preferiscono minimo e Trend, poi la media più recente, senza mes
   assert.match(document.querySelector('a').title,/ADV Expansion Pack/);assert.match(document.querySelector('a').getAttribute('aria-label'),/ADV Expansion Pack/);
 });
 
-test('I filtri delle immagini rispettano la lingua della stampa e raggruppano le varianti Pokémon solo in Base',()=>{
+test('I filtri delle immagini rispettano la lingua della stampa e raggruppano le ristampe per artwork',()=>{
   const {context}=fixture();
   const api=runInContext('({filterCards,visibleCardResults,defaultCatalogFilters,hasCatalogFilters})',context);
   for(const game of ['pokemon','onepiece']){
     const filters={game,...api.defaultCatalogFilters(game)};
     const card={game,id:'base',name:'A',code:'001',setId:'A',image:'en',imageLanguage:'en',imageVersions:[{image:'en',language:'en'},{image:'ja',language:'ja'}],productVersions:[{productId:'A',languages:['en','ja']}]};
-    const cards=[card,{...card,id:'second',image:'other',imageVersions:[{image:'other',language:'en'}],isAlternative:true},
+    const cards=[card,{...card,id:'second',artworkGroup:'other',image:'other',imageVersions:[{image:'other',language:'en'}],isAlternative:true},
       {...card,id:'limited',productVersions:[{productId:'B',languages:['en']}]}];
+    if(game==='onepiece')for(const c of cards)c.artVersion=c.isAlternative?2:1;
     assert.equal(api.hasCatalogFilters(filters),false);
     filters.imageLanguages=['ja'];
     assert.equal(api.hasCatalogFilters(filters),true);
     assert.deepEqual(Array.from(api.filterCards(cards,filters),c=>c.id),['base']);
     filters.imageLanguages=['en'];
-    assert.equal(api.visibleCardResults(api.filterCards(cards,filters),filters.art,filters.imageLanguages).length,2);
+    assert.equal(api.visibleCardResults(api.filterCards(cards,filters),filters.art).length,game==='onepiece'?1:2);
     filters.art='all';
-    assert.equal(api.visibleCardResults(api.filterCards(cards,filters),filters.art,filters.imageLanguages).length,3);
+    assert.equal(api.visibleCardResults(api.filterCards(cards,filters),filters.art).length,2);
   }
 });
 
@@ -537,7 +545,7 @@ test('Il filtro espansione conserva il nome e i pulsanti indicano la selezione',
   document.body.innerHTML='<details id="set-filter"><summary><span class="filter-value"></span></summary><label><input value="chosen"><span>Romance Dawn · OP01</span></label></details><button data-facet="traits" value="Black"></button>';
   Object.assign(context,{state:{game:'onepiece',sets:['chosen'],traits:['Black']},$: (s,root=document)=>root.querySelector(s),$$:(s,root=document)=>[...root.querySelectorAll(s)]});
   context.groupedSets=new Map();
-  new Script(source.slice(source.indexOf('function syncFilters()'),source.indexOf('const mobileFilterMedia'))).runInContext(context);
+  new Script(source.slice(source.indexOf('function syncFilters()'),source.indexOf('const desktopFilters'))).runInContext(context);
   runInContext('syncFilters()',context);
   assert.equal(document.querySelector('.filter-value').textContent,'Romance Dawn · OP01');
   assert.equal(document.querySelector('button').getAttribute('aria-pressed'),'true');

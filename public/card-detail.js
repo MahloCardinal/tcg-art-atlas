@@ -417,7 +417,7 @@ function createCardDialog({
       <div class="detail-body">
       <div class="detail-art"><div class="detail-image-frame"><button class="detail-image-open" data-enlarge-image aria-label="Schermo intero: ${esc(card.name)}"><img id="detail-image" fetchpriority="high" decoding="async" data-src="${esc(image.image)}" width="${image.width || card.imageWidth}" height="${image.height || card.imageHeight}" alt="${esc(card.name)} — ${esc(card.code)} — ${esc(languageName(image.language))}"/></button><div class="detail-image-actions"><button class="detail-fullscreen" data-enlarge-image>${icon('expand')}Schermo intero</button><a class="detail-new-tab" data-image-tab href="${esc(image.image)}" target="_blank" rel="noopener">Immagine in una nuova scheda${icon('external')}</a></div></div><p class="detail-image-hint">Tocca l’immagine per ingrandirla</p></div>
       <div class="detail-info">
-        <nav class="detail-navigation page-controls" aria-label="Navigazione carte filtrate"><button class="icon-button" data-step="-1" aria-label="Carta precedente" ${filteredCardIds.length < 2 ? 'disabled' : ''}>${icon('left')}</button><span aria-live="polite">${filteredCardIndex + 1} / ${filteredCardIds.length}</span><button class="icon-button" data-step="1" aria-label="Carta successiva" ${filteredCardIds.length < 2 ? 'disabled' : ''}>${icon('right')}</button><button class="detail-close icon-button" data-card-back aria-label="Torna indietro">${icon('left')}<span>Torna indietro</span></button></nav>
+        <nav class="detail-navigation page-controls" aria-label="Navigazione carte filtrate"><button class="icon-button" data-step="-1" aria-label="Carta precedente" ${filteredCardIds.length < 2 ? 'disabled' : ''}>${icon('left')}</button><span aria-live="polite">${filteredCardIndex + 1} / ${filteredCardIds.length}</span><button class="icon-button" data-step="1" aria-label="Carta successiva" ${filteredCardIds.length < 2 ? 'disabled' : ''}>${icon('right')}</button><button class="detail-close icon-button" data-card-back aria-label="Torna indietro">${icon('left')}${icon('close')}<span>Torna indietro</span></button></nav>
         <div class="detail-info-content">
         <header class="detail-heading">${favoriteMarkup(card,true,activeVersion.productId||card.setId,image.language)}<h2 id="detail-title">${esc(card.name)}</h2><div class="mobile-print">${mobile}</div><div class="language-switch" role="group" aria-label="Lingua della carta">${languageOptions}</div></header>
         <div class="detail-sections" role="group" aria-label="Scheda carta">
@@ -519,7 +519,9 @@ function createCardDialog({
     const lists=regionalLists(cardPopupVersions(catalog.cards,card,catalog.sets,catalog.products,true));
     const list=lists.get(language);
     if(!list?.length)return;
-    const sameVersion=card.artVersion?list.filter(v=>v.artVersion===card.artVersion):[];
+    const sameVersion=card.game==='pokemon'
+      ?list.filter(v=>cardArtworkKey(v)===cardArtworkKey(card))
+      :card.artVersion?list.filter(v=>v.artVersion===card.artVersion):[];
     const choices=sameVersion.length?sameVersion:list;
     const print=choices.find(v=>v.id===card.id&&v.productId===currentCardProductId)
       ||choices.find(v=>v.versionKey===selectedPrints.get(language))||choices[0];

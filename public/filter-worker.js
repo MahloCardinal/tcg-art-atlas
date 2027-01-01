@@ -22,7 +22,7 @@ self.onmessage=({data})=>{
             }
           }
           const hits=filterCards(cards,filters,job.favorites);
-          cache.set(key,(priceSort(filters.sort)?hits:orderByFacets(visibleCardResults(hits,filters.art,filters.imageLanguages),filters.facetOrder)).map(card=>card.id));
+          cache.set(key,(priceSort(filters.sort)?hits:orderByFacets(visibleCardResults(hits,filters.art),filters.facetOrder)).map(card=>card.id));
           if(cache.size>12)cache.delete(cache.keys().next().value);
         }
         self.postMessage({id:job.id,ids:cache.get(key)});

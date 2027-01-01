@@ -58,8 +58,8 @@ function mergeLibraries(base, local, remote) {
           if(local[pos])merged[pos]=local[pos];else delete merged[pos];
         }
         binder.slots[size]=merged;
-        const previous=before?.binder?.pages?.[size]||1;
-        const here=mine.binder.pages?.[size]||1,there=other.binder?.pages?.[size]||1;
+        const previous=before?.binder?.pages?.[size]??1;
+        const here=mine.binder.pages?.[size]??1,there=other.binder?.pages?.[size]??1;
         binder.pages[size]=here===previous?there:there===previous?here:Math.max(here,there);
       }
     }

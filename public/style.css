@@ -360,8 +360,6 @@ dialog::backdrop { background: #261b288f; backdrop-filter: blur(4px); animation:
 @media (hover:hover) and (pointer:fine) {
   .card-art img { transition: transform .3s var(--ease-out); }
   .card-tile:hover .art-open img { transform: scale(1.012); }
-  .favorite-button { transition: transform .2s var(--ease-out),color .18s,background-color .18s,border-color .18s; }
-  .favorite-button:hover { transform: scale(1.08); }
 }
 .image-dialog, .image-dialog[open] { transform: none; animation: none; transition: none; }
 .image-dialog { position: fixed; inset: 0; margin: 0; width: 100%; height: 100dvh; max-width: none; max-height: none; border: 0; border-radius: 0; padding: 12px; background: #090b10; }

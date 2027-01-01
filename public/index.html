@@ -188,8 +188,8 @@
           <button disabled id="absent-filter" type="button" role="checkbox" aria-checked="false">Solo carte non possedute</button>
         </div>
         <section id="owned-summary" hidden><dl class="owned-totals" aria-live="polite">
-          <div><dt>Spesa</dt><dd id="owned-spent">…</dd><dd class="owned-valuation-note" aria-hidden="true"></dd></div>
           <div><dt>Valore stimato</dt><dd id="owned-value">…</dd><dd id="owned-missing" class="owned-valuation-note"><span></span><span class="short-note"></span></dd></div>
+          <div><dt>Spesa</dt><dd id="owned-spent">…</dd><dd class="owned-valuation-note" aria-hidden="true"></dd></div>
         </dl></section>
         </div>
       </section>
@@ -213,7 +213,19 @@
       </div>
       <div id="album-frame">
         <div id="gallery" class="gallery" tabindex="-1" aria-label="Carte"></div>
-        <div id="album-pager" hidden><div id="delete-pages"></div><button data-turn="-1" aria-label="Pagina precedente">‹</button><output aria-live="polite"></output><button data-turn="1" aria-label="Pagina successiva">›</button><button type="button" id="add-page">Aggiungi pagina</button></div>
+      </div>
+      <div id="album-pager" hidden>
+        <div class="page-actions" hidden>
+          <button type="button" data-page-action="delete" aria-label="Elimina pagina"><span data-icon="trash"></span></button>
+          <button type="button" data-page-action="add" aria-label="Aggiungi pagina"><span data-icon="plus"></span></button>
+        </div>
+        <button data-turn="-1" aria-label="Pagina precedente"><span data-icon="left"></span></button>
+        <output aria-live="polite"></output>
+        <button data-turn="1" aria-label="Pagina successiva"><span data-icon="right"></span></button>
+        <div class="page-actions">
+          <button type="button" data-page-action="delete" aria-label="Elimina pagina"><span data-icon="trash"></span></button>
+          <button type="button" data-page-action="add" aria-label="Aggiungi pagina"><span data-icon="plus"></span></button>
+        </div>
       </div>
       <div id="empty-state" class="empty-state" hidden></div>
       <button id="gallery-more" class="secondary-button gallery-more" hidden>Carica altre carte</button>
@@ -227,7 +239,7 @@
   <dialog id="image-dialog" class="image-dialog" aria-label="Immagine della carta a schermo intero"><button class="image-close icon-button" data-close="image-dialog" aria-label="Chiudi immagine"><span data-icon="close"></span></button><img id="fullscreen-image" alt="" /></dialog>
   <dialog id="pocket-picker" class="list-dialog" aria-labelledby="pocket-title">
     <header><h2 id="pocket-title">Scegli una carta</h2><button type="button" aria-label="Chiudi" data-picker-close>×</button></header>
-    <input type="search" id="pocket-search" placeholder="Nome o codice" aria-label="Nome o codice">
+    <span class="search-input"><span data-icon="search"></span><input type="search" id="pocket-search" placeholder="Nome o codice" aria-label="Nome o codice"></span>
     <p id="pocket-empty" hidden>Nessuna carta disponibile in questa lista</p>
     <div id="pocket-options"></div>
   </dialog>

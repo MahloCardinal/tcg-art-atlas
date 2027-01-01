@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 140">
+  <defs>
+    <linearGradient id="ocean" x2=".6" y2="1">
+      <stop stop-color="#295c99"/><stop offset=".55" stop-color="#102e61"/><stop offset="1" stop-color="#081b41"/>
+    </linearGradient>
+    <g id="point">
+      <path d="M50 14 60 65H40Z" fill="#c7842e"/>
+      <path d="M50 14V65H40Z" fill="#fff1a8"/>
+    </g>
+    <g id="rose">
+      <use href="#point"/><use href="#point" transform="rotate(90 50 65)"/>
+      <use href="#point" transform="rotate(180 50 65)"/><use href="#point" transform="rotate(270 50 65)"/>
+    </g>
+  </defs>
+  <rect x="1" y="1" width="98" height="138" rx="9" fill="url(#ocean)" stroke="#7195c4" stroke-width="2"/>
+  <g stroke="#efc673" fill="none">
+    <rect x="6" y="6" width="88" height="128" rx="5" stroke-width="2"/>
+    <path d="M6 12 94 118M94 12 6 118M6 41 94 89M6 89 94 41M50 6V115M6 65H94" opacity=".65"/>
+    <circle cx="50" cy="65" r="39" stroke-width="2"/>
+    <circle cx="50" cy="65" r="34" stroke-width="5" stroke-dasharray="1.5 3.36"/>
+    <circle cx="50" cy="65" r="29" stroke-width="3"/>
+  </g>
+  <use href="#rose" transform="translate(50 65) rotate(45) scale(.71) translate(-50 -65)"/>
+  <use href="#rose" transform="translate(50 65) scale(.84 1) translate(-50 -65)"/>
+  <circle cx="50" cy="65" r="10" stroke="#ffe199" stroke-width="4" fill="#122d58"/>
+  <text x="50" y="127" font-family="serif" text-anchor="middle" font-weight="bold" font-size="13" fill="white">ONE PIECE</text>
+</svg>

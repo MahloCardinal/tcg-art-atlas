@@ -262,7 +262,8 @@ $$('[data-icon]').forEach(el => {
 let savedGame;
 try { savedGame = savedDeviceGame(localStorage); } catch {}
 const initialRoute = routeSelection(location.hash, savedGame);
-const state = { game: initialRoute.game, view: initialRoute.view, illustrator: '', artistCardQuery: '', artistQuery: '', ...defaultExpansionFilters(initialRoute.game), ...defaultCatalogFilters(initialRoute.game), favoriteSort:'recent', ownedSort:'recent', size: window.matchMedia('(max-width: 700px)').matches ? 'small' : 'medium' };
+const mobileFilterMedia = window.matchMedia('(max-width: 700px)');
+const state = { game: initialRoute.game, view: initialRoute.view, illustrator: '', artistCardQuery: '', artistQuery: '', ...defaultExpansionFilters(initialRoute.game), ...defaultCatalogFilters(initialRoute.game), favoriteSort:'recent', ownedSort:'recent', size: mobileFilterMedia.matches ? 'small' : 'medium' };
 function saveDeviceGame(game) {
   if (savedGame === game) return;
   try { localStorage.setItem(DEVICE_GAME_KEY,game); savedGame = game; } catch {}
@@ -548,7 +549,6 @@ function syncFilters() {
     root.classList.toggle('has-selection', count > 0);
   }
 }
-const mobileFilterMedia = window.matchMedia('(max-width: 700px)');
 const desktopFilters=window.matchMedia('(min-width:701px)');
 function positionCatalogSearch(){
   const controls=$('.catalog-search-controls'),row=$('.catalog-search-row'),reset=$('#reset-filters');
@@ -860,15 +860,6 @@ $('#site-menu').addEventListener('toggle', () => {
 bindOutsideMenuDismiss($('#site-menu'), document, event => desktopFilters.matches || !$('#logout-confirm').hidden || !!event.target.closest('.mobile-dock'));
 // Durante lo scorrimento inerziale il browser può consumare il click nativo.
 const dock=$('.mobile-dock');
-function syncKeyboard(){
-  const viewport=window.visualViewport;
-  const editing=document.activeElement?.matches('input:not([type=checkbox]),textarea,[contenteditable=true]');
-  const raised=viewport&&viewport.scale===1&&innerHeight-viewport.height>110;
-  dock.classList.toggle('keyboard-active',mobileFilterMedia.matches&&!!(editing||raised));
-}
-window.visualViewport?.addEventListener('resize',syncKeyboard);
-document.addEventListener('focusin',syncKeyboard);
-document.addEventListener('focusout',()=>requestAnimationFrame(syncKeyboard));
 let editingTouch;
 document.addEventListener('touchstart',event=>{
   const field=document.activeElement;
@@ -1280,7 +1271,7 @@ function favoriteMarkup(card, detail = false, product=card.setId,language=card.i
   const label = remove ? `Rimuovi da ${listDisplayName(activeList())}` : on ? 'Gestisci liste' : 'Aggiungi ai preferiti';
   const heart = `<button class="${detail ? 'detail-favorite icon-button' : 'favorite-button'} ${on ? 'is-favorite' : ''}" data-favorite="${esc(card.id)}" ${libraryLoading ? 'disabled' : ''} aria-label="${esc(label)}: ${esc(card.name)} — ${esc(card.code)} — ${esc(card.variantLabel)}" aria-pressed="${on}">${icon('heart')}</button>`;
   const {owned,label:purchaseLabel}=purchaseAction(card.id);
-  const actions=`<span class="card-actions"><button type="button" data-actions="${esc(card.id)}" aria-label="Azioni carta" aria-expanded="false">+</button>${heart}<button type="button" data-owned="${esc(card.id)}" data-product="${esc(product)}" data-language="${esc(language)}" aria-label="${esc(purchaseLabel)}" title="${esc(purchaseLabel)}" aria-pressed="${owned}" ${libraryLoading?'disabled':''}>${icon(displayCurrency()==='USD'?'dollar':'euro')}</button></span>`;
+  const actions=`<span class="card-actions"><button type="button" data-actions="${esc(card.id)}" aria-label="Azioni carta" aria-expanded="false">+</button>${heart}<button type="button" data-owned="${esc(card.id)}" data-product="${esc(product)}" data-language="${esc(language)}" aria-label="${esc(purchaseLabel)}" title="${esc(purchaseLabel)}" aria-pressed="${owned}" ${libraryLoading?'disabled':''}>${icon(currencyIcon())}</button></span>`;
   return detail ? `<span class="detail-action-slot">${actions}</span>` : actions;
 }
 function displayedPrint(card,saved) {
@@ -1332,6 +1323,7 @@ function render(loading = false) {
   $('.skip-link').href = home ? '#home-page' : '#gallery';
   $('.skip-link').textContent = home ? 'Vai al contenuto' : 'Vai alle carte';
   syncMobileNavigation();
+  album.syncControls();
   if (loading) return;
   if (state.view==='competitive'){stopGalleryImages();stopExpansionImages();galleryObserver?.disconnect();backTop.hidden=true;return;}
   if (home) { stopGalleryImages(); stopExpansionImages(); galleryObserver?.disconnect(); backTop.hidden = true; syncMobileFilters(); warmHomeImages(); return; }
@@ -1357,6 +1349,7 @@ function render(loading = false) {
   if (directory) { renderIllustrators(); syncBackToTop(); return; }
   if (expansions) { renderExpansions(); syncBackToTop(); return; }
   syncSortOptions();
+  syncCardSize();
   renderCardResults();
 }
 const searchScripts=new Map();
@@ -1408,9 +1401,18 @@ function renderCardResults() {
   appendCardBatch(false);
   section?.restore();
   $('#empty-state').hidden = !!results.length || !!(favorites && typeof album!=='undefined' && album.side);
-  if (!results.length && ownedView()) { $('#empty-state').textContent=activeList().favorites.length ? 'Nessuna carta corrisponde ai filtri.' : 'La collezione è vuota'; } else if (!results.length) {
-    const emptyList = favorites && !activeList().favorites.length;
-    $('#empty-state').innerHTML = `<p>${emptyList ? 'La lista è ancora vuota' : favorites ? 'Nessuna carta disponibile in questa lista' : 'Nessuna carta trovata.'}</p>${emptyList ? '<p class="secondary-text">Clicca sul bottone con il cuore delle carte che vuoi aggiungere</p><button class="secondary-button" data-view="catalog">Esplora il catalogo</button>' : favorites ? '' : `<button class="secondary-button filter-reset" data-action="reset" ${hasCatalogFilters(state) ? '' : 'disabled'}>${icon('reset')}<span>Azzera filtri</span></button>`}`;
+  if (!results.length) {
+    const empty=$('#empty-state');
+    if(favorites && !activeList().favorites.length){
+      const owned=ownedView();
+      empty.innerHTML=`<p>${owned?'La collezione è vuota':'La lista è ancora vuota'}</p>
+        <p class="secondary-text">Aggiungile a questa lista dal bottone <span class="action-example" role="img" aria-label="+">${icon('plus')}</span> nelle anteprime e nelle sezioni delle carte tramite il simbolo <span ${owned?'data-currency-icon':''}>${icon(owned?currencyIcon():'heart')}</span></p>
+        <button class="secondary-button" data-view="catalog">Esplora il catalogo</button>`;
+    }else if(favorites){
+      empty.textContent=ownedView()?'Nessuna carta corrisponde ai filtri.':'Nessuna carta disponibile in questa lista';
+    }else{
+      empty.innerHTML=`<p>Nessuna carta trovata.</p><button class="secondary-button filter-reset" data-action="reset" ${hasCatalogFilters(state) ? '' : 'disabled'}>${icon('reset')}<span>Azzera filtri</span></button>`;
+    }
   }
   if(view==='catalog') $('#reset-filters').disabled = !hasCatalogFilters(state);
   syncBackToTop();
@@ -1431,7 +1433,7 @@ function renderCardResults() {
         const metric = marketPriceMetric(price);
         return metric ? price[metric] : null;
       });
-      const grouped=favorites?sorted:visibleCardResults(sorted,filters.art,filters.imageLanguages);
+      const grouped=favorites?sorted:visibleCardResults(sorted,filters.art);
       commit(orderByFacets(view==='catalog' && filters.game==='onepiece'?withDonLast(grouped):grouped,filters.facetOrder));
     });
   };
@@ -1480,7 +1482,7 @@ function renderCardResults() {
     }
     return;
   }
-  const fallback = async () => { if(effectLanguage||hasPlayFilters(filters))await prepareSearch(catalog.cards.filter(c=>filters.game==='all'||c.game===filters.game)).catch(console.warn); if (request === renderCardResults.version && state.view === view) {const hits=filterCards(catalog.cards,filters);drawResults(priceSort(filters.sort)?hits:orderByFacets(visibleCardResults(hits,filters.art,filters.imageLanguages),filters.facetOrder))}; };
+  const fallback = async () => { if(effectLanguage||hasPlayFilters(filters))await prepareSearch(catalog.cards.filter(c=>filters.game==='all'||c.game===filters.game)).catch(console.warn); if (request === renderCardResults.version && state.view === view) {const hits=filterCards(catalog.cards,filters);drawResults(priceSort(filters.sort)?hits:orderByFacets(visibleCardResults(hits,filters.art),filters.facetOrder))}; };
   if (typeof filterEngine !== 'undefined' && filterEngine) {
     $('#gallery').setAttribute('aria-busy','true');$('#gallery').inert=true;
     filterEngine.search(filters).then(ids=>{if(request!==renderCardResults.version)return; if(ids?.length && !ids.some(id=>cardsById.has(id)) || !ids)return fallback();drawResults(ids.map(id=>cardsById.get(id)).filter(Boolean));}).catch(()=>{filterEngine?.close();filterEngine=null;fallback();});
@@ -1602,10 +1604,10 @@ function createAlbum(){
     reset();
     const config=settings(),count=config.size**2,positions=slots();
     const total=config.pages[config.size];
-    current=Math.min(total-1,Math.max(0,current));
+    current=Math.max(0,Math.min(total-1,current));
     const spread=Math.ceil(current/2);
     current=Math.max(0,spread*2-1);
-    const pages=spread?[2*spread-1,2*spread].filter(n=>n<total):[0];
+    const pages=(spread?[current,current+1]:[0]).filter(n=>n<total);
     address();
     const fragment=document.createDocumentFragment();
     if(!spread){
@@ -1640,40 +1642,44 @@ function createAlbum(){
       }
       fragment.append(page);
     }
+    if(!total){
+      const back=document.createElement('div');
+      back.className='album-sheet inside-cover';
+      back.setAttribute('aria-hidden','true');
+      fragment.append(back);
+    }
     grid.replaceChildren(fragment);
+    pager.style.setProperty('--across',config.size);
     frame.style.setProperty('--across',config.size);
     frame.style.setProperty('--paper',config.color);
     frame.classList.add('spread');
     frame.classList.toggle('priced',ownedView());
-    frame.classList.toggle('compact',config.compact);
-    color.value=config.color;size.value=String(config.size);density.value=config.compact?'compact':'full';
+    syncDensity(config);
+    color.value=config.color;size.value=String(config.size);
     const output=$('output',pager);
-    output.textContent=pages.map(n=>n+1).join('-')+' / '+total;
-    const last=pages.at(-1);
+    output.textContent=(total?pages.map(n=>n+1).join('-'):'0')+' / '+total;
     $('[data-turn="-1"]',pager).disabled=!spread;
-    $('[data-turn="1"]',pager).disabled=last>=total-1;
-    const filled=n=>Array.from({length:count},(_,i)=>positions[n*count+i]).some(Boolean);
-    $('#add-page').disabled=emptyBinderPages(config)>=10||(total+1)*count>1000000;
-    const deletes=$('#delete-pages');
-    deletes.replaceChildren();
-    for(const n of pages){
-      if(total===1||filled(n))continue;
-      const button=document.createElement('button');
-      button.type='button';button.dataset.removePage=n;
-      const label=document.createElement('span');
-      label.textContent='Elimina pagina';
-      button.append(label,' '+(n+1));
-      deletes.append(button);
-    }
+    $('[data-turn="1"]',pager).disabled=!total||pages.at(-1)>=total-1;
+    const full=emptyBinderPages(config)>=10||(total+1)*count>1000000;
+    $$('.page-actions',pager).forEach((group,side)=>{
+      const page=spread*2+side-1;
+      group.hidden=page<0;
+      group.dataset.page=page;
+      $('[data-page-action=delete]',group).disabled=page<0||page>=total;
+      $('[data-page-action=add]',group).disabled=page<0||full;
+    });
   }
-  function decorate(){
+  function syncControls(){
     const lists=state.view==='favorites',open=book();
 
     view.hidden=!lists;$('#list-query').hidden=!lists||open;$('#album-tools').hidden=!open;
     frame.classList.toggle('book',open);pager.hidden=!open;
     $('.catalog-search-controls').classList.toggle('list-mode',lists);
     $('.catalog-search-controls').classList.toggle('book-mode',open);
-    if(!lists)return;
+  }
+  function decorate(){
+    syncControls();
+    if(state.view!=='favorites')return;
     reset();
     for(const entry of $$('.card-tile',grid)){
       const id=$('[data-open-card]',entry).dataset.openCard;
@@ -1722,6 +1728,12 @@ function createAlbum(){
   size.addEventListener('change',()=>{settings().size=Number(size.value);current=0;saveBook()});
   color.addEventListener('input',()=>frame.style.setProperty('--paper',color.value));
   color.addEventListener('change',()=>{settings().color=color.value;persist()});
+  function syncDensity(config){
+    const compact=mobileFilterMedia.matches||config.compact;
+    frame.classList.toggle('compact',compact);
+    density.value=compact?'compact':'full';
+  }
+  mobileFilterMedia.addEventListener('change',()=>{if(book())syncDensity(settings())});
   density.addEventListener('change',()=>{settings().compact=density.value==='compact';saveBook()});
   // The outgoing and incoming sides rotate around the same spine.
   function flip(turn,old,rect,under){
@@ -1768,26 +1780,18 @@ function createAlbum(){
     event.stopPropagation();
     const button=event.target.closest('button');
     if(!button||button.disabled||!book()||libraryLoading)return;
-    const config=settings(),count=config.size**2,positions=slots(),total=config.pages[config.size];
+    if(button.dataset.pageAction){
+      const page=Number(button.closest('.page-actions').dataset.page);
+      if(!editBinderPage(settings(),page,button.dataset.pageAction==='add'))return;
+      saveBook();
+      return;
+    }
     const turn=Number(button.dataset.turn);
     grid.querySelectorAll('.turning').forEach(node=>node.remove());
     const under=turn>0?grid.firstElementChild:grid.lastElementChild;
     const old=turn>0?grid.lastElementChild:grid.firstElementChild;
     const rect=old.getBoundingClientRect();
-    if(button.id==='add-page'||button.hasAttribute('data-remove-page')){
-      const adding=button.id==='add-page';
-      const page=adding?Math.min(total,current+(current?2:1)):Number(button.dataset.removePage);
-      const filled=n=>Object.keys(positions).some(pos=>Math.floor(pos/count)===n);
-      if(adding?emptyBinderPages(config)>=10:(total<=1||page>=total||filled(page)))return;
-      const delta=adding?1:-1;
-      for(const pos of Object.keys(positions).map(Number).sort((a,b)=>delta*(b-a))){
-        if(pos<page*count)continue;
-        positions[pos+delta*count]=positions[pos];delete positions[pos];
-      }
-      config.pages[config.size]+=delta;
-      current=adding?page:Math.min(current,total-2);
-      persist();
-    }else if(turn)current=Math.max(0,2*(Math.ceil(current/2)+turn)-1);
+    if(turn)current=Math.max(0,2*(Math.ceil(current/2)+turn)-1);
     else return;
     appendCardBatch(false);
     if(turn&&!matchMedia('(prefers-reduced-motion: reduce)').matches)flip(turn,old,rect,under);
@@ -1904,14 +1908,12 @@ function createAlbum(){
       move(selected,handle.closest('.card-tile'),after);
     }else {selected=selected?null:handle.dataset.move;decorate()}
   },true);
-  return {get side(){return book()?settings().size:0},slots,renderPages,decorate,readPage,restorePage};
+  return {get side(){return book()?settings().size:0},slots,renderPages,syncControls,decorate,readPage,restorePage};
 }
 let ownedSize='medium';
 function syncCardSize() {
-  const select = $('#card-size'), owned = collectionRoute();
-
-  select.querySelector('option[value=small]').hidden = owned;
-  select.value = owned ? ownedSize : state.size;
+  const select = $('#card-size');
+  select.value = collectionRoute() ? ownedSize : state.size;
   $('#gallery').dataset.size = select.value;
   syncDesktopDisplay();
   syncChoiceSelects();
@@ -1985,8 +1987,9 @@ function purchaseEuros(input,optional=false){
   if(!value)return 0;
   return purchasePrice(value/Number(input.dataset.rate));
 }
+function currencyIcon(){return displayCurrency()==='USD'?'dollar':'euro'}
 function syncCurrency(){
-  for(const button of $$('[data-owned]'))button.innerHTML=icon(displayCurrency()==='USD'?'dollar':'euro');
+  for(const node of $$('[data-owned],[data-currency-icon]'))node.innerHTML=icon(currencyIcon());
   for(const button of $$('#account-currency button'))button.setAttribute('aria-pressed',String(button.dataset.unit===displayCurrency()));
 }
 syncCurrency();
@@ -2463,7 +2466,7 @@ $('.skip-link').addEventListener('click', event => { event.preventDefault(); con
 for (const [id, filterKey] of [['sort', 'sort'], ['card-size', 'size']]) {
   document.getElementById(id).addEventListener('change', event => {
     if (id === 'card-size') {
-      if (collectionRoute()) ownedSize = event.target.value === 'large' ? 'large' : 'medium';
+      if (collectionRoute()) ownedSize = event.target.value;
       else state.size = event.target.value;
       syncCardSize();
       return;

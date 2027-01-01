@@ -134,6 +134,10 @@ body:not(.legal-page) { min-height: 100svh; display: flex; flex-direction: colum
 @media (max-width:700px) {
 }
 
+@media(max-width:440px){
+  #gallery[data-size=small] .purchase-price-controls {display:grid;grid-template-columns:minmax(0,1fr);gap:4px;width:100%}
+  #gallery[data-size=small] .purchase-price-controls :is(input,[data-confirm-price]) {width:100%}
+}
 /* Header, espansioni e collezione personale. */
 .purchase-price { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 5px 10px; margin-top: 12px; font-size: 11px; color: var(--muted); }
 .purchase-price-controls { display:flex; align-items:center; gap:8px; min-width:0; max-width:100%; }
@@ -154,12 +158,12 @@ body:not(.legal-page) { min-height: 100svh; display: flex; flex-direction: colum
 .nav-icon[data-icon=layers] { background-image:url("./logos/nav_pokemon_expansions.webp"); }
 .nav-icon[data-icon=trophy] { background-image:url("./logos/nav_pokemon_competitive.webp"); }
 .nav-icon[data-icon=artists] { background-image:url("./logos/nav_pokemon_artists.webp"); }
-#mobile-cards .nav-icon { background-image:url("./logos/nav_pokemon_cards.webp"); }
+#mobile-cards .nav-icon { background-image:url("./logos/nav_pokemon_cards.svg"); }
 html[data-nav-game=onepiece] .nav-icon[data-icon=cards] { background-image:url("./logos/nav_onepiece_catalog.webp"); }
 html[data-nav-game=onepiece] .nav-icon[data-icon=layers] { background-image:url("./logos/nav_onepiece_expansions.webp"); }
 html[data-nav-game=onepiece] .nav-icon[data-icon=trophy] { background-image:url("./logos/nav_onepiece_competitive.webp"); }
 html[data-nav-game=onepiece] .nav-icon[data-icon=artists] { background-image:url("./logos/nav_onepiece_artists.webp"); }
-html[data-nav-game=onepiece] #mobile-cards .nav-icon { background-image:url("./logos/nav_onepiece_cards.webp"); }
+html[data-nav-game=onepiece] #mobile-cards .nav-icon { background-image:url("./logos/nav_onepiece_cards.svg"); }
 .nav-icon[data-icon=heart] { background-image:url("./logos/nav_favorites.webp"); }
 .nav-icon[data-icon=collection] { background-image:url("./logos/nav_collection.webp"); }
 .nav-icon[data-icon=scan] { background-image:url("./logos/nav_scan.webp"); }
@@ -816,9 +820,7 @@ html[data-app-loading=true] .app-loading::after,#route-loading::after{order:-1}
   #card-dialog[data-card-game=pokemon] .pk-play dl {grid-template-columns:repeat(3,minmax(0,1fr));overflow:visible}
 }
 @media(max-width:440px){
-  .catalog-search-row #search:placeholder-shown {padding-inline:8px;appearance:none}
-  .catalog-search-row .search-input:has(#search:placeholder-shown)>span {display:none}
-  .catalog-search-row .search-input[data-hint]:has(#search:placeholder-shown)::after {inset-inline:9px;font-size:clamp(10px,2.85vw,12px)}
+  .catalog-search-row .search-input[data-hint]:has(#search:placeholder-shown)::after {font-size:clamp(10px,2.85vw,12px)}
   .catalog-search-row>#mobile-filter-toggle {padding-inline:6px;gap:3px}
 }
 @media(max-width:365px){
@@ -879,7 +881,7 @@ html[data-app-loading=true] .app-loading::after,#route-loading::after{order:-1}
 .account-games button:hover {background:#98284f0d;opacity:1}
 .account-games img {width:58px;height:26px;object-fit:contain}
 .account-games [data-game=onepiece] img {filter:brightness(.2)}
-#mobile-account-links :is(#google-logout,#delete-account) {width:100%;margin:0;padding:8px;justify-content:flex-start;background:transparent;border:0;text-align:left;border-radius:7px;font:inherit;font-size:13px}
+#mobile-account-links :is(#google-logout,#delete-account) {width:100%;margin:0;padding:8px 6px;justify-content:flex-start;background:transparent;border:1px solid transparent;text-align:left;border-radius:7px;font:inherit;font-size:13px}
 #mobile-account-links #delete-account {color:#ba263c}
 #mobile-account-links :is(#google-logout,#delete-account):hover {background:#3727350d}
 .app-header .site-menu>summary:hover,.app-header #home-link:hover {background:var(--accent-soft);border-radius:8px}
@@ -902,7 +904,6 @@ html[data-app-loading=true] .app-loading::after,#route-loading::after{order:-1}
  #card-dialog[data-card-game=onepiece] .play-details dl>div.subtypes {grid-area:2/2/3/-1;justify-self:stretch;width:auto}
 }
 @media(max-width:700px){
- .mobile-dock.keyboard-active {visibility:hidden;pointer-events:none}
  .app-header {cursor:pointer}
  #card-dialog .detail-heading {align-items:center}
  #card-dialog .detail-heading :is(.detail-action-slot,.mobile-print,h2) {align-self:center;margin-block:0}
@@ -976,7 +977,6 @@ html:not([data-view=home]) body:not(.legal-page) {
 .illustrator-pill {flex-wrap:wrap}
 .illustrator-pill strong {color:var(--accent);font-variant-numeric:tabular-nums}
 .illustrator-tile:hover {background:#fffafa}
-.owned-totals>div:last-child dd {color:var(--accent)}
 #card-dialog .detail-facts .market-wrap {border:1px solid var(--line);border-radius:10px}
 #card-dialog .detail-facts dt {letter-spacing:.065em}
 #card-dialog .variant-thumb.selected {background:var(--accent-soft)}
@@ -1072,7 +1072,7 @@ html[data-view=home] .home-page::before,html[data-view=home] .home-page::after {
  .home-stage .home-description {font-size:14px;margin-top:12px}
  .home-stage .home-games {width:100%;margin-top:18px}
  .home-games .home-game {padding:12px 6px;gap:10px}
- .mobile-dock {background:#302b35;--dock-surface:#302b35;border:0;border-radius:18px 18px 0 0}
+ .mobile-dock {background:#302b35;--dock-surface:#302b35;border:0;border-radius:0}
  .mobile-dock :is(#site-menu>summary,#mobile-cards,#mobile-lists,[data-view=competitive],.dock-scan) {color:#f4edf1}
  .mobile-dock :is(#mobile-cards,#mobile-lists,[data-view=competitive])[aria-current=page] {color:#ffd2df;background:linear-gradient(180deg,#f5afc523,transparent);border-radius:11px}
  .mobile-dock [aria-current=page]::before {content:"";position:absolute;inset:-1px 28% auto;height:3px;border-radius:4px;background:#f4acc2}
@@ -1115,6 +1115,7 @@ body:has(#card-dialog:not([hidden])) > :is(.layout,#home-page,#competitive-page,
 #card-dialog .detail-info-content {overflow:visible}
 #card-dialog .detail-navigation {border-radius:16px 16px 0 0;padding:10px}
 #card-dialog .detail-navigation>* {grid-row:1}
+@media(min-width:701px){#card-dialog .detail-close svg:nth-child(2) {display:none}}
 #card-dialog .detail-navigation .detail-close {grid-column:5;justify-self:end;width:auto;color:var(--accent);display:flex;gap:4px;background:none}
 #card-dialog :is(.language-switch,.pk-languages,.mobile-print) button[aria-pressed=true] {opacity:1;color:white;background:var(--accent);border-color:var(--accent)}
 .detail-sections {
@@ -1171,7 +1172,7 @@ body:has(#card-dialog:not([hidden])) > :is(.layout,#home-page,#competitive-page,
  #card-dialog .detail-body {grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto auto;gap:0}
  #card-dialog .detail-info {display:contents}
  #card-dialog .detail-navigation {grid-row:1}
- #card-dialog .detail-close span {display:none}
+ #card-dialog .detail-close :is(span,svg:first-child),.album-option:has(#album-density) {display:none}
  #card-dialog .detail-art {position:relative;top:auto;border-radius:0}
  #card-dialog .detail-info-content {background:var(--panel);border-radius:0 0 14px 14px}
 }
@@ -1242,26 +1243,48 @@ html[data-app-loading=true] .app-loading::after,#route-loading::after {display:n
 #album-color {cursor:pointer;padding:0;border:0;width:32px;height:26px;display:block;background:none}
 #album-color::-webkit-color-swatch-wrapper {padding:0}
 #album-color::-webkit-color-swatch {border:0;border-radius:5px}
-#album-frame.book {--leaf:calc(179px * var(--across) + 42px);width:min(100%,var(--leaf));margin:0 auto 14px;padding:8px;border-radius:14px;background:#302733;box-shadow:0 3px #eee6de,0 6px #b6abb4,0 14px 28px #39263533}
-#album-frame.book.spread {width:min(100%,calc(2 * var(--leaf)))}
+#album-frame.book,#album-pager {width:min(100%,calc(358px * var(--across) + 84px))}
+#album-frame.book {margin:0 auto 14px;padding:8px;border-radius:14px;background:#302733;box-shadow:0 3px #eee6de,0 6px #b6abb4,0 14px 28px #39263533}
+#album-pager:not([hidden]) {
+  --key:clamp(30px,9vw,40px);
+  display:grid;grid-template-columns:1fr auto auto auto 1fr;align-items:center;
+  gap:clamp(3px,1vw,8px);margin:18px auto 0;
+}
+#album-pager .page-actions:not([hidden]) {display:flex;gap:inherit}
+#album-pager .page-actions:last-child {justify-self:end}
+#album-pager [data-turn="-1"] {grid-column:2}
+#album-pager output {font-size:clamp(11px,3vw,14px);font-weight:700;font-variant-numeric:tabular-nums;text-align:center;min-width:4.7em}
+#album-pager button {
+  display:grid;place-items:center;padding:0;width:var(--key);height:var(--key);
+  border:1px solid var(--line);border-radius:8px;background:var(--surface);
+  color:inherit;cursor:pointer;touch-action:manipulation;
+}
+#album-pager [data-page-action=delete] {background:white;color:#c12940;border-color:currentColor}
+#album-pager [data-page-action=add] {background:var(--accent);border-color:var(--accent);color:white}
+#album-pager [data-icon] {display:grid;place-items:center}
+#album-pager svg {display:block;width:20px;height:20px;stroke-width:2}
+.empty-state .action-example {display:inline-grid;place-items:center;vertical-align:middle;width:22px;height:22px;border-radius:50%;border:1px solid #000;background:#fffaf6}
+.empty-state .secondary-text .action-example svg {color:#000;stroke-width:2}
+.empty-state .secondary-text svg {display:inline-block;width:1.15em;height:1.15em;vertical-align:-.2em;color:var(--accent)}
+#album-pager button:disabled {opacity:.35;cursor:default}
+#album-pager button:enabled:active {transform:scale(.96)}
+#album-frame.book:has(#gallery:empty),#album-frame:has(#gallery:empty) + #album-pager {display:none}
+.book #gallery .inside-cover:only-child,.book #gallery .inside-cover + .inside-cover {aspect-ratio:5/7}
 .book #gallery {display:grid;grid-template-columns:minmax(0,1fr);gap:6px}
 .book.spread #gallery {grid-template-columns:repeat(2,minmax(0,1fr))}
 .album-sheet {background:var(--paper);border:1px solid #ffffff3d;box-shadow:inset 4px 0 8px #0002,inset -4px 0 9px #0002;display:grid;grid-template-columns:repeat(var(--across),minmax(0,1fr));gap:7px;min-width:0;padding:9px;border-radius:8px;transform-origin:right center}
 .album-sheet:last-child {transform-origin:left center}
-.pocket {border:1px solid #ffffff42;min-width:0;border-radius:7px;display:grid;align-content:start;background:#19121f30;box-shadow:inset 0 1px 5px #0002}
+.pocket {border:1px solid transparent;min-width:0;display:grid;align-content:start}
+.pocket:not(:has(.card-tile)) {border-color:#ffffff42;border-radius:7px;background:#19121f30;box-shadow:inset 0 1px 5px #0002}
 .album-pocket {display:block;width:100%;aspect-ratio:5/7;background:transparent;border:none;color:white;text-shadow:0 1px 4px #0008;font-size:24px;cursor:pointer}
 .album-pocket:hover {background:#fff1}
 .book #gallery .card-tile {padding:0;background:transparent;box-shadow:none}
 .book #gallery .card-tile:not(.lifting),.book #gallery .card-tile .card-art,.book #gallery .card-tile .art-open img {transform:none!important;transition:none;animation:none;filter:none}
-.book .card-caption {background:var(--panel);border-radius:0 0 6px 6px;padding:5px;margin:0}
+.book .card-caption {background:var(--panel);border-radius:4px;padding:5px;margin:0}
 .book .card-caption :is(.card-name,.card-subtitle,.purchase-price label) {font-size:11px;overflow-wrap:anywhere;white-space:normal}
 .book .purchase-price-controls {flex-wrap:wrap}
 .book.compact .card-caption {display:none}
 .book #gallery .unpin {position:absolute;right:4px;top:4px;z-index:3;border:1px solid #fff9;border-radius:50%;color:white;background:#671a34e8;line-height:1;width:25px;height:25px;font-size:19px;padding:0;cursor:pointer}
-#album-pager:not([hidden]) {display:flex;align-items:center;justify-content:center;gap:12px;padding:8px 0 0;color:white}
-#album-pager button {border:none;background:#ffffff1a;color:white;font-size:22px;border-radius:7px;height:32px;width:38px;cursor:pointer}
-#album-pager button:disabled {opacity:.3;cursor:default}
-#album-pager output {font-size:13px;font-weight:700;font-variant-numeric:tabular-nums;min-width:72px;text-align:center}
 @media(hover:hover) and (pointer:fine){
   .book.compact #gallery .card-tile:not(:hover,:focus-within,.lifting,.touch-tools) :is(.move-card,.card-actions,.unpin) {opacity:0;pointer-events:none}
 }
@@ -1287,8 +1310,6 @@ html[data-app-loading=true] .app-loading::after,#route-loading::after {display:n
   .list-mode .catalog-tools {flex:0 1 37%}
   #album-view {width:84px;padding:0 3px;font-size:11px}
   .list-mode .choice-trigger {font-size:11px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-  #list-query .search-input>span {display:none}
-  #list-query input {padding:0 6px;font-size:12px}
   #album-tools .paper-color {height:34px;padding:3px}
   .album-option {font-size:11px}
   #album-frame.book {padding:4px}
@@ -1340,20 +1361,11 @@ html[data-app-loading=true] .app-loading::after,#route-loading::after {display:n
 .card-actions>[data-owned] svg {display:block;width:22px;height:22px;margin:0}
 .card-actions>[data-owned] svg:has(path[d^="M18 "]) {transform:translateX(-.6px)}
 
-#album-pager:not([hidden]) {display:grid;grid-template-columns:1fr auto auto auto 1fr;gap:6px}
-#album-pager [data-turn="-1"] {grid-column:2}
-#album-pager output {display:flex;align-items:center;justify-content:center;gap:4px;white-space:nowrap;min-width:0}
-#album-pager #add-page {justify-self:end;width:auto;padding:0 9px;font-size:12px;line-height:1.15;background:#ffffff20}
-#album-pager button:enabled:hover {box-shadow:inset 0 0 0 1px #ffffff80}
 .list-mode:not(.book-mode) .catalog-tools {display:flex;flex-wrap:nowrap;align-items:center;gap:10px;flex-basis:440px}
 @media(max-width:700px){
  .catalog-search-controls.list-mode:not(.book-mode) {grid-template-columns:auto minmax(0,1fr)}
  .list-mode:not(.book-mode) .catalog-tools {grid-column:1/-1}
  .list-mode #list-query .search-filter {width:100%;max-width:none}
- #album-pager:not([hidden]) {grid-template-columns:auto auto auto 1fr;gap:4px}
- #album-pager [data-turn="-1"] {grid-column:1}
- #album-pager button {width:28px}
- #album-pager #add-page {font-size:11px;padding:0 5px}
 }
 
 .list-mode .catalog-tools .display-controls {flex:1;min-width:0}
@@ -1370,7 +1382,7 @@ html[data-app-loading=true] .app-loading::after,#route-loading::after {display:n
 .book #gallery .album-sheet.turning {position:absolute;z-index:5;pointer-events:none}
 .book #gallery .pocket {grid-template-columns:minmax(0,1fr);min-width:0}
 .book #gallery .pocket:has(.album-pocket)::after {content:"";height:calc(var(--caption) + var(--price-row))}
-.book #gallery .card-tile {min-width:0;border:0}
+.book #gallery .card-tile {min-width:0;border:0;border-radius:4px}
 .book #gallery .card-caption {height:calc(var(--caption) + var(--price-row));padding:5px;margin:0}
 .book #gallery .card-caption :is(.card-name,.card-subtitle,.purchase-price label) {display:block;width:100%;margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:16px;height:16px;min-height:0;font-size:11px}
 .book #gallery .purchase-price {display:block;margin:4px 0 0}
@@ -1378,9 +1390,6 @@ html[data-app-loading=true] .app-loading::after,#route-loading::after {display:n
 .book #gallery .purchase-price-field input {width:100%;min-width:0;height:30px}
 #album-tools .segments {border:1px solid #61304440;background:#fff3;gap:3px;border-radius:10px}
 #album-tools .segments button:not([aria-pressed=true]) {color:var(--muted)}
-#delete-pages {display:flex;flex-wrap:wrap;gap:3px}
-#album-pager #delete-pages button {padding:0 7px;width:auto;font-size:11px;line-height:1.15;background:#9c34484d;color:#ffd2da}
-#album-pager output {font-variant-numeric:tabular-nums;min-width:64px}
 @media(max-width:700px){
  .book.spread:not(.compact) {--caption:30px}
  .book.spread #gallery .card-caption {padding:2px}
@@ -1388,17 +1397,19 @@ html[data-app-loading=true] .app-loading::after,#route-loading::after {display:n
  .book.spread #gallery .purchase-price-controls {flex-wrap:wrap;gap:1px}
  .book.spread #gallery .purchase-price-field input {height:20px;font-size:9px;padding-inline:0 11px}
  .book.spread #gallery .purchase-price [data-confirm-price] {height:21px;width:100%}
- #album-pager:not([hidden]) {grid-template-columns:minmax(0,1fr) auto auto auto minmax(0,1fr);gap:3px}
- #album-pager [data-turn="-1"] {grid-column:2}
- #album-pager #delete-pages button {padding-inline:3px;font-size:10px}
 }
 
 .book #gallery {touch-action:pan-y pinch-zoom}
-.book #gallery .inside-cover {background:linear-gradient(90deg,#ffffff06,#ffffff09 92%,#0002),#392f3d;box-shadow:inset 0 0 0 5px #312733,inset 0 0 0 6px #ffffff18,inset -8px 0 18px #0003}
+.book #gallery .inside-cover {align-self:stretch;background:linear-gradient(90deg,#ffffff06,#ffffff09 92%,#0002),#392f3d;box-shadow:inset 0 0 0 5px #312733,inset 0 0 0 6px #ffffff18,inset -8px 0 18px #0003}
 @media(min-width:701px){
  #favorites-heading #library-status {grid-row:4}
  #owned-summary {align-self:center}
 }
+
+@media(prefers-reduced-motion:no-preference){
+  #card-dialog:not([hidden]) {animation:card-enter .24s cubic-bezier(.2,.7,.25,1)}
+}
+@keyframes card-enter {from{opacity:0;transform:translateY(14px) scale(.985);transform-origin:top center}}
 
 /* Only the content moves. Keep navigation separate from the viewport snapshot. */
 @media(max-width:700px) and (prefers-reduced-motion:no-preference){
@@ -1484,14 +1495,17 @@ body :is(.switch-group,.segments,.account-games,.locale-switch) button[aria-pres
 #expansion-filters .search-filter {flex:0 1 232px}
 #expansion-filters .select-filter {flex:0 1 210px}
 #expansion-filters .set-tools {align-items:center}
-#collapse-sets {display:flex;gap:6px;align-items:center;justify-content:flex-start;text-align:left;width:154px}
+#collapse-sets {display:flex;gap:6px;align-items:center;justify-content:center;text-align:center;white-space:nowrap;line-height:1.2;width:154px}
 #collapse-sets [data-icon],#reset-filters [data-icon] {display:grid;place-items:center;flex:none}
 #filters #reset-filters {align-self:center;display:grid;place-items:center}
 #expansion-filters [data-density],.size-control [data-grid] {min-width:34px;padding:6px}
 [data-density=wide]::before {content:"";width:14px;height:20px;background:currentColor}
 [data-density=compact]::before {content:"";width:18px;height:4px;background:currentColor;box-shadow:0 -7px currentColor,0 7px currentColor}
-#account-mobile-controls :is(#game-picker,#account-language-row,#account-currency) {display:grid;grid-template-columns:66px 1fr;align-items:center;gap:6px;padding:4px 6px;margin:0;font-size:12px}
-#site-menu .account-games button {width:66px;padding:4px}
+#account-mobile-controls :is(#game-picker,#account-language-row,#account-currency) {display:grid;grid-template-columns:1fr 142px;align-items:center;gap:6px;padding:4px 6px;margin:0;font-size:inherit}
+#site-menu .account-menu-content,#site-menu .account-menu-content :is(a,button,p) {font-size:13px}
+#account-mobile-controls :is(.account-games,.segments,.locale-switch) {display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);width:100%}
+#account-mobile-controls :is(.account-games,.segments,.locale-switch) button {width:100%;min-width:0;padding:4px}
+#account-mobile-controls .account-games img {max-width:100%}
 #site-menu .account-identity {justify-content:space-between}
 #site-menu .account-identity #google-logout {border:1px solid var(--line);background:transparent}
 .desktop-display {display:none}
@@ -1527,9 +1541,6 @@ body :is(.switch-group,.segments,.account-games,.locale-switch) button[aria-pres
  #filters .switch-group button {padding-inline:3px;gap:3px}
 }
 @media(max-width:700px){
- #mobile-account-links {display:grid;grid-template-columns:1fr 1fr;gap:6px}
- #mobile-account-links :is(a:first-child,button) {grid-column:1/-1}
- #mobile-account-links a {width:100%;font-size:12px;text-align:center;padding:7px 3px}
  #filters .catalog-switches {flex-wrap:wrap}
  #expansions-page #expansion-filters .directory-filter-fields {display:flex;flex-flow:row wrap;gap:8px;width:100%}
  #expansions-page #expansion-filters :is(.select-filter,.search-filter) {flex:1 1 42%;min-width:0;width:auto}
@@ -1540,7 +1551,7 @@ body :is(.switch-group,.segments,.account-games,.locale-switch) button[aria-pres
  #expansion-languages button,#filters .switch-group button {gap:3px}
  #expansion-languages {margin-left:auto}
  #expansion-languages .print-flag {width:16px}
- #collapse-sets {width:94px;max-width:none;padding-inline:4px;gap:3px}
+ #collapse-sets {width:max-content;max-width:none;padding-inline:6px;gap:3px;font-size:12px}
  body .segments button {padding:5px;min-height:28px}
 }
 
@@ -1581,7 +1592,7 @@ body :is(.switch-group,.segments,.account-games,.locale-switch) button[aria-pres
 #favorites-heading {container:list-heading / inline-size}
 #favorites-heading .favorites-title-row {margin-bottom:12px}
 .list-panel {
- display:grid;grid-template-columns:minmax(245px,1.5fr) minmax(175px,1fr) auto;
+ display:grid;grid-template-columns:minmax(245px,1.5fr) minmax(175px,1fr) 416px;
  align-items:center;gap:clamp(14px,2cqw,26px);padding:10px 16px;
  border:1px solid var(--line);border-radius:14px;background:var(--panel);font-size:13px
 }
@@ -1650,12 +1661,10 @@ body :is(.switch-group,.segments,.account-games,.locale-switch) button[aria-pres
  #owned-summary .owned-totals {grid-template-columns:repeat(2,minmax(0,1fr));gap:0 6px}
  #owned-summary .owned-totals>div {padding:5px 8px}
  #owned-summary .owned-totals dd {font-size:17px;margin-top:1px}
- #owned-summary .owned-totals:not(:has(#owned-missing span:not(:empty))) .owned-valuation-note {display:none}
 }
-.list-panel #owned-summary:has([hidden]>#owned-spent) {
- width:204px;justify-self:end
+@media(max-width:700px){
+ .list-panel #owned-summary:has([hidden]>#owned-spent) {justify-self:start}
 }
-#owned-summary .owned-totals:has([hidden]>#owned-spent) {grid-template-columns:minmax(0,1fr)}
 @container list-heading (max-width:485px){
  .list-panel {grid-template-columns:minmax(0,1fr)}
  .list-panel .favorites-settings {grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:auto;gap:6px;padding:0;border:0}

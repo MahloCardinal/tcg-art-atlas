@@ -356,7 +356,7 @@ function battleGroup(card) {
 function groupCardResults(cards) {
   const groups = new Map();
   for (const card of cards) {
-    const key = battleGroup(card) || cardArtworkKey(card)+':'+printScope(card);
+    const key = card.game==='pokemon'?popupKey(card):cardArtworkKey(card)+':'+printScope(card);
     const previous = groups.get(key);
     if (!previous || (card.game==='pokemon' && previous.imageLanguage!=='en' && card.imageLanguage==='en') || (card.game === 'onepiece' && previous.isAlternative && !card.isAlternative)) groups.set(key, card);
   }
@@ -369,7 +369,7 @@ function groupCardResults(cards) {
     return true;
   });
 }
-function visibleCardResults(cards, art = 'standard', imageLanguages) {
+function visibleCardResults(cards, art = 'standard') {
   if(cards.some(c=>c.artVersion)){
     const representatives=new Map();
     for(const c of cards){
@@ -377,18 +377,19 @@ function visibleCardResults(cards, art = 'standard', imageLanguages) {
       const previous=representatives.get(key);
       if(!previous||previous.imageLanguage!=='en'&&c.imageLanguage==='en')representatives.set(key,c);
     }
-    const pokemon=new Set(visibleCardResults(cards.filter(c=>!c.artVersion),art,imageLanguages));
+    const pokemon=new Set(visibleCardResults(cards.filter(c=>!c.artVersion),art));
     return [...representatives.values()].filter(c=>c.artVersion||pokemon.has(c));
   }
   if (art === 'standard') return groupCardResults(cards);
   const translations = new Map(), translationKeys = new Map();
   for (const card of cards) {
+    if(card.game!=='onepiece')continue;
     const confirmed = card.productVersions?.[0]?.printGroup || card.productVersions?.[0]?.translationGroup;
     if (confirmed) {
       translationKeys.set(card.id,`confirmed:${card.game}:${confirmed}`);
       continue;
     }
-    if (card.game !== 'onepiece' || !card.imageVersions || card.imageVersions.length < 2) continue;
+    if (!card.imageVersions || card.imageVersions.length < 2) continue;
     const signature = JSON.stringify([cardArtworkKey(card),printScope(card),card.imageVersions.map(image=>`${image.language}:${image.image}`).sort()]);
     if (!translations.has(signature)) translations.set(signature,[]);
     translations.get(signature).push(card);
@@ -401,11 +402,9 @@ function visibleCardResults(cards, art = 'standard', imageLanguages) {
   for (const card of cards) {
     // Shared scans and verified translations have one tile; popup editions remain intact.
     const translation = translationKeys.get(card.id);
-    const origin = printScope(card);
-    // Different English prints can point to the very same Japanese scan.
-    const scan = imageLanguages?.length===1 ? card.imageVersions?.find(v=>v.language===imageLanguages[0])?.image : card.image;
-    const pokemonKey = imageLanguages ? scan || card.image : cardArtworkKey(card);
-    const key = translation || (card.game === 'pokemon' ? pokemonKey+':'+origin : JSON.stringify([card.code,origin,card.image,card.printOrigin]));
+    // Group across products, keeping separate rules texts reachable in their own popup.
+    const key = card.game==='pokemon' ? cardArtworkKey(card)+'|'+popupKey(card)
+      : translation || JSON.stringify([card.code,printScope(card),card.image,card.printOrigin]);
     const previous = illustrations.get(key);
     const preferEnglish = previous?.imageLanguage !== 'en' && card.imageLanguage === 'en';
     const moreLanguages = previous?.imageLanguage===card.imageLanguage && (card.imageVersions?.length||1)>(previous?.imageVersions?.length||1);

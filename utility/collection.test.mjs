@@ -170,6 +170,30 @@ test('Valuta account e pagine vuote sopravvivono al salvataggio e al merge',()=>
  assert.equal(a.validateLibrary(changed).currency,undefined);
 });
 
+test('Quaderno: inserimento, rimozione di una griglia piena e ultima facciata',()=>{
+ const ctx=createContext({Intl,URL});new Script(source).runInContext(ctx);
+ const edit=runInContext('editBinderPage',ctx);
+ const a=api(),data=a.emptyLibrary(),list=data.lists[0];
+ list.favorites=['a','b','c'];
+ const b=list.binder={size:2,pages:{2:3,3:1},slots:{2:{0:'a',5:'b',11:'c'},3:{1:'a'}}};
+ assert.equal(edit(b,1,true),true);
+ assert.deepEqual({...b.slots[2]},{0:'a',9:'b',15:'c'});
+ assert.equal(edit(b,2,false),true);
+ assert.deepEqual({...b.slots[2]},{0:'a',11:'c'});
+ assert.equal(edit(b,3,false),false);
+ assert.equal(edit(b,-1,true),false);
+ const before=structuredClone(data);
+ for(let i=0;i<3;i++)assert.equal(edit(b,0,false),true);
+ assert.deepEqual({...b.slots[2]},{});
+ assert.deepEqual(b.slots[3],{1:'a'});
+ assert.deepEqual(list.favorites,['a','b','c']);
+ new Script(library).runInContext(ctx);
+ const merged=ctx.TCG_LIBRARIES.mergeLibraries(before,data,before);
+ assert.equal(a.validateLibrary(merged).lists[0].binder.pages[2],0);
+ assert.equal(edit(b,0,true),true);
+ assert.equal(b.pages[2],1);
+});
+
 test('Quaderno: dieci facciate vuote totali per formato, senza perdere le carte',()=>{
  const apiContext=createContext({Intl,URL});new Script(source).runInContext(apiContext);
  const {cleanBinder,emptyBinderPages}=runInContext('({cleanBinder,emptyBinderPages})',apiContext);

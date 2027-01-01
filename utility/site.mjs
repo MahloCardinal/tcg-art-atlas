@@ -188,7 +188,7 @@ async function test(){
   trackImage(loadingImage,()=>imageFinished++);assert.ok(imageClasses.has('image-pending'));imageEvents.get('error')({type:'error'});assert.ok(!imageClasses.has('image-pending'));assert.ok(imageClasses.has('image-error'));assert.equal(imageEvents.size,0);
   Object.assign(loadingImage,{complete:true,naturalWidth:600,getAttribute:()=> 'cached.webp'});trackImage(loadingImage,()=>imageFinished++);assert.equal(imageClasses.size,0,'Cached images must not leave a spinner behind');assert.equal(imageFinished,2);
   assert.equal(by.get('op-TCG544771').image,by.get('op-TCG544774').image);assert.notEqual(by.get('op-TCG544771').variantLabel,by.get('op-TCG544774').variantLabel,'Conservare la provenienza delle stampe che condividono una scansione');
-  const fairyReprints=['pk-cc_xy-trainer-kit-sylveon-10','pk-cc_xy-trainer-kit-wigglytuff-10'].map(id=>by.get(id));assert.equal(api.cardArtworkKey(fairyReprints[0]),api.cardArtworkKey(fairyReprints[1]));assert.equal(api.visibleCardResults(fairyReprints,'all').length,2);assert.notEqual(fairyReprints[0].productVersions[0].productId,fairyReprints[1].productVersions[0].productId);
+  const fairyReprints=['pk-cc_xy-trainer-kit-sylveon-10','pk-cc_xy-trainer-kit-wigglytuff-10'].map(id=>by.get(id));assert.equal(api.cardArtworkKey(fairyReprints[0]),api.cardArtworkKey(fairyReprints[1]));assert.equal(api.visibleCardResults(fairyReprints,'all').length,1);assert.notEqual(fairyReprints[0].productVersions[0].productId,fairyReprints[1].productVersions[0].productId);
   assert.deepEqual(plain(api.catalogSortOptions('pokemon')).map(([value])=>value),['recent','oldest','name','name-desc','price-desc','price']);assert.deepEqual(plain(api.catalogSortOptions('onepiece')).map(([value])=>value),['recent','oldest','index','index-desc','name','name-desc','price-desc','price']);assert.equal(api.defaultCatalogSort('pokemon'),'recent');assert.equal(api.defaultCatalogSort('onepiece'),'recent');assert.equal(api.defaultCatalogSort('onepiece',['onepiece:P']),'recent');
   const otherProducts=api.groupExpansionSets(catalog.sets.filter(set=>set.game==='onepiece')).find(group=>group.name==='Prodotti speciali');assert.ok(otherProducts.sets.some(set=>set.id==='DOUBLE_PACKS'));assert.ok(!api.groupExpansionSets(catalog.sets.filter(set=>set.game==='onepiece')).some(group=>group.name==='Double Pack'));
 
@@ -297,10 +297,21 @@ async function test(){
   assert.ok(!cards.some(c=>c.game==='onepiece'&&['P','PR'].includes(c.rarity)));
   const promoNumbers=cards.filter(c=>c.game==='onepiece'&&/^P-\d+$/.test(c.code)).map(c=>Number(c.code.slice(2)));assert.deepEqual(promoNumbers,[...promoNumbers].sort((a,b)=>a-b));
   const alakazam=cards.filter(c=>c.game==='pokemon'&&/alakazam/i.test(c.name)&&c.releaseDate<'2012-01-01');assert.ok(api.visibleCardResults(alakazam,'all').length<alakazam.length);
+  const meganium=['pk-cc_ex-unseen-forces-106','pk-jp_meganium-constructed-starter-deck-003'].map(id=>by.get(id));
+  const invincible=['en','ja'].map(lang=>{const c=by.get('op-complete-'+lang+'-ST11-005_p1');return {...c,artVersion:context.ATLAS_VERSIONS[c.id]}});
+  assert.equal(invincible[0].artVersion,3);
+  assert.equal(invincible[1].artVersion,3);
+  for(const prints of [meganium,invincible]){
+    assert.equal(api.visibleCardResults([...prints].reverse(),'all').map(c=>c.id).join(),prints[0].id);
+    assert.equal(api.visibleCardResults([prints[1]],'all')[0].id,prints[1].id);
+    assert.equal(api.cardVariants(prints,prints[0]).length,2);
+  }
   const expedition=[by.get('pk-ecard1-1'),by.get('pk-ecard1-33')];
-  assert.equal(api.visibleCardResults(expedition,'standard',['en']).length,1);
-  assert.equal(api.visibleCardResults(expedition,'all',['en']).length,2);
-  assert.equal(api.visibleCardResults(expedition,'all',['ja']).length,1);
+  for(const lang of ['en','ja']){
+    const matching=api.filterCards(expedition,{game:'pokemon',imageLanguages:[lang],art:'all'});
+    assert.equal(api.visibleCardResults(matching,'standard').length,1);
+    assert.equal(api.visibleCardResults(matching,'all').length,1);
+  }
   assert.equal(api.cardVariants(cards,base).length,3);assert.notEqual(api.cardArtworkKey(by.get('pk-TEAM_ROCKET-17')),api.cardArtworkKey(by.get('pk-jp_champion-road-066')),'Distinguere le illustrazioni diverse di Rainbow Energy');
   for(const game of ['pokemon','onepiece'])assert.equal(api.groupExpansionSets(catalog.sets.filter(s=>s.game===game)).flatMap(g=>g.sets).length,catalog.sets.filter(s=>s.game===game).length);
   assert.equal(api.expansionTiles(catalog.sets).length,catalog.sets.length);assert.deepEqual(Array.from(api.catalogSetSelections('onepiece','DP03',catalog.sets,catalog.setAliases)),['onepiece:DOUBLE_PACKS']);
@@ -315,7 +326,7 @@ async function test(){
   assert.equal(world2000.length,9);assert.equal(world2010.length,19);
   assert.deepEqual([...new Set(world2000.map(c=>c.imageLanguage))].sort(),['de','en','es','fr','it','ko','nl','pt','zh-hant']);
   assert.deepEqual([...new Set(world2010.map(c=>c.imageLanguage))].sort(),['de','en','es','fr','it','ja','ko','pl','pt']);
-  assert.equal(api.visibleCardResults(world2000,'all').length,9);assert.equal(api.visibleCardResults(world2010,'all').length,18,'Nine illustrations for each of the two World Collection products');
+  assert.equal(api.visibleCardResults(world2000,'all').length,9);assert.equal(api.visibleCardResults(world2010,'all').length,9,'Nine illustrations across both World Collection products');
   for(const card of [...world2000,...world2010]){assert.equal(card.imageVersions.length,1);assert.equal(card.imageVersions[0].language,card.imageLanguage);}
   assert.equal(by.get('pk-jp_pikachu-world-collection-pikachu-en').imageLanguage,'en','Japanese product does not imply Japanese printed language');
   const worldGreen=by.get('pk-jp_pikachu-world-collection-pikachu-v2'),worldBlue=by.get('pk-jp_pikachu-world-collection-pikachu-v1');
