@@ -200,6 +200,29 @@ test('Aprire il menu mobile non nasconde Altri filtri e non modifica il suo cont
   assert.equal(toggle.getAttribute('aria-expanded'),'true');assert.equal(document.querySelector('#filters').inert,false);
 });
 
+test('Il gesto verso il basso chiude i filtri solo iniziando in cima e fuori dalle opzioni',()=>{
+  const {context,document}=fixture();
+  document.body.innerHTML='<section id="filters"><div class="filter-options"></div></section>';
+  const sheet=document.querySelector('#filters');
+  let dismissed=0;
+  Object.assign(context,{$:selector=>document.querySelector(selector),mobileFiltersOpen:true,dismissMobileFilters:()=>dismissed++});
+  new Script(source.slice(source.indexOf('const filterSheet='),source.indexOf("$('#mobile-filter-close').addEventListener"))).runInContext(context);
+  function swipe(top,dx,dy,target=sheet){
+    sheet.scrollTop=top;
+    const touch=(type,x,y)=>target.dispatchEvent(Object.assign(new document.defaultView.Event(type,{bubbles:true}),{
+      touches:[{clientX:x,clientY:y}],changedTouches:[{clientX:x,clientY:y}]
+    }));
+    touch('touchstart',0,0);
+    sheet.scrollTop=0;
+    touch('touchmove',dx,dy);touch('touchend',dx,dy);
+  }
+  swipe(120,0,180);swipe(0,0,15);swipe(0,120,70);swipe(0,0,-80);
+  swipe(0,0,100,sheet.firstElementChild);
+  assert.equal(dismissed,0);
+  swipe(0,8,90);
+  assert.equal(dismissed,1);
+});
+
 test('Il caricamento dei collegamenti diretti è coperto prima dei CSS esterni e la home resta immediata',async()=>{
   const html=await readFile(new URL('../public/index.html',import.meta.url),'utf8'),{document}=parseHTML(html);
   const bootstrap=document.querySelector('head script').textContent;

@@ -444,7 +444,7 @@ function populateFilters() {
     if(key==='sets') $('.filter-options',root).innerHTML=checkbox(key,'all',filterDefaultLabel(key,state.game))+options.map(([v,label])=>checkbox(key,v,label)).join('');
     else if(key==='rarities'&&state.game==='pokemon'){
       const available=new Set(rarities);
-      const rows=pokemonRarityRows.map(([name,mark,tone,...children])=>{
+      const groups=pokemonRarityRows.map(([name,mark,tone,...children])=>{
         const values=[name,...children].filter(v=>available.delete(v));
         if(!values.length)return '';
         const buttons=values.map(v=>{
@@ -454,11 +454,11 @@ function populateFilters() {
           return '<button type="button" data-facet="rarities" value="'+esc(v)+'" aria-pressed="false"'+group+' title="'+esc(v)+'" aria-label="'+esc(v)+'" data-no-i18n>'+
             (symbol?'<span class="rank-symbol '+tone+'" aria-hidden="true">'+symbol+'</span>':'')+'<span>'+esc(main?v:abbreviations[v]||v)+'</span></button>';
         });
-        return '<div class="rarity-row">'+buttons.join('')+'</div>';
+        return buttons.join('');
       });
       // Keep local special classifications searchable without inventing an international equivalent.
-      for(const v of available)rows.push('<div class="rarity-row"><button type="button" data-no-i18n data-facet="rarities" aria-pressed="false" value="'+esc(v)+'">'+esc(v)+'</button></div>');
-      $('.facet-buttons',root).innerHTML=rows.join('');
+      for(const v of available)groups.push('<button type="button" data-no-i18n data-facet="rarities" aria-pressed="false" value="'+esc(v)+'">'+esc(v)+'</button>');
+      $('.facet-buttons',root).innerHTML=groups.join('');
     }
     else {
       const buttons=options.map(([v,label])=>{
@@ -682,7 +682,7 @@ function positionChoicePanel(choice) {
     if (opening) choice.options.showPopover();
   }
 }
-for (const id of ['sort','expansion-category','card-size','favorite-list','purchase-list']) {
+for (const id of ['expansion-category','favorite-list','purchase-list']) {
   installChoice(document.getElementById(id),id);
 }
 function installChoice(select,id){
@@ -771,13 +771,36 @@ function toggleMobileFilters(focusSearch = false) {
 bindMobileFilterToggle($('#mobile-filter-toggle'), {
   toggle: toggleMobileFilters,
 });
-$('#mobile-filter-close').addEventListener('click', event => {
-  event.preventDefault(); event.stopPropagation(); setMobileFiltersOpen(false);
+function dismissMobileFilters(){
+  setMobileFiltersOpen(false);
   $('#mobile-filter-toggle').focus({preventScroll:true});
+}
+const filterSheet=$('#filters');
+let filterPull;
+filterSheet.addEventListener('touchstart',event=>{
+  filterPull=mobileFiltersOpen && filterSheet.scrollTop<=0 && event.touches.length===1 &&
+    !event.target.closest('.filter-options') ? event.touches[0] : null;
+},{passive:true});
+filterSheet.addEventListener('touchmove',event=>{
+  if(!filterPull)return;
+  const touch=event.touches[0];
+  if(event.touches.length!==1 || filterSheet.scrollTop>0 || touch.clientY<filterPull.clientY-6)filterPull=null;
+},{passive:true});
+filterSheet.addEventListener('touchcancel',()=>{filterPull=null});
+filterSheet.addEventListener('touchend',event=>{
+  const start=filterPull;
+  filterPull=null;
+  if(!start || !mobileFiltersOpen || filterSheet.scrollTop>0)return;
+  const end=event.changedTouches[0],dy=end.clientY-start.clientY;
+  if(dy>52 && dy>Math.abs(end.clientX-start.clientX)*1.3)dismissMobileFilters();
+},{passive:true});
+$('#mobile-filter-close').addEventListener('click', event => {
+  event.preventDefault(); event.stopPropagation(); dismissMobileFilters();
 });
 $('#mobile-filter-backdrop').addEventListener('click', () => setMobileFiltersOpen(false));
 mobileFilterMedia.addEventListener('change', () => {
   setMobileFiltersOpen(false);
+  if(state.view==='expansions')syncCollapseButton();
   syncCardSize();
 });
 function recoverGallery(){
@@ -968,24 +991,24 @@ function previewGridIcon(size){
   }
   return '<svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="currentColor">'+tiles+'</svg>';
 }
-function syncDesktopDisplay(){
-  const sort=$('#sort'),size=$('#card-size'),root=$('.catalog-tools .desktop-display');
+function syncDisplayControls(){
+  const sort=$('#sort'),size=$('#card-size'),root=$('.catalog-tools .display-controls');
   const pairs=orderPairs.filter(([,a])=>sort.querySelector('option[value="'+a+'"]'));
   const current=pairs.find(pair=>pair.includes(sort.value));
   if(!current)return;
   const desc=current[2]===sort.value;
-  const choices=[...size.options].filter(o=>!o.hidden);
+  const choices=[...size.options];
   const signature=JSON.stringify([pairs,choices.map(o=>o.value),sort.value,size.value,document.documentElement.lang]);
   if(root.dataset.signature!==signature){
     const bar=$('#scroll-tools');
     for(const parent of [root,bar])choiceSelects.delete($('[data-criterion]',parent));
     root.dataset.signature=signature;
-    root.innerHTML='<div class="order-control"><label><span>Ordina per</span><select data-criterion>'+
+    root.innerHTML='<div class="order-control"><span>Ordina per</span><div class="order-pill"><select data-criterion aria-label="Ordina per">'+
       pairs.map(([label,asc,reverse])=>'<option value="'+(desc&&reverse||asc)+'" '+(current[1]===asc?'selected':'')+'>'+label+'</option>').join('')+
-      '</select></label><button type="button" aria-label="'+(desc?'Decrescente':'Crescente')+'" data-flip="'+(desc?current[1]:current[2]||'')+'" data-direction="'+(desc?'desc':'asc')+'" '+(!current[2]?'disabled':'')+'>'+icon('order')+'</button></div>'+
+      '</select><button type="button" aria-label="'+(desc?'Decrescente':'Crescente')+'" data-flip="'+(desc?current[1]:current[2]||'')+'" data-direction="'+(desc?'desc':'asc')+'" '+(!current[2]?'disabled':'')+'>'+icon('order')+'</button></div></div>'+
       '<div class="size-control"><span>Dimensione</span><div class="switch-group">'+choices.map(o=>'<button type="button" title="'+esc(o.textContent)+'" aria-label="'+esc(o.textContent)+'" data-grid="'+o.value+'" aria-pressed="'+(o.selected)+'">'+previewGridIcon(o.value)+'</button>').join('')+'</div></div>';
 
-    $('.desktop-display',bar)?.remove();
+    $('.display-controls',bar)?.remove();
     bar.append(root.cloneNode(true));
     bar.dataset.signature=signature;
     installChoice($('[data-criterion]',root),'criterion');
@@ -998,7 +1021,7 @@ function changeDisplay(id,value){
   if(!value||field.value===value)return;
   field.value=value;
   field.dispatchEvent(new Event('change',{bubbles:true}));
-  syncDesktopDisplay();
+  syncDisplayControls();
 }
 document.addEventListener('change',e=>{
   if(e.target.matches('[data-criterion]'))changeDisplay('sort',e.target.value);
@@ -1554,7 +1577,7 @@ function resetFilters() {
   if (!hasCatalogFilters(state)) return;
   Object.assign(state, defaultCatalogFilters(state.game));
   delete $('#search').dataset.subgroup;
-  syncFilters(); $('#sort').value = state.sort;syncDesktopDisplay(); $('#search').value = state.query; renderCardResults();
+  syncFilters(); $('#sort').value = state.sort;syncDisplayControls(); $('#search').value = state.query; renderCardResults();
 }
 function collectionRoute(){return state.view==='favorites' && location.hash.split('/')[0]==='#collezione';}
 const ownedView=collectionRoute;
@@ -1915,7 +1938,7 @@ function syncCardSize() {
   const select = $('#card-size');
   select.value = collectionRoute() ? ownedSize : state.size;
   $('#gallery').dataset.size = select.value;
-  syncDesktopDisplay();
+  syncDisplayControls();
   syncChoiceSelects();
 }
 let listCardLocations;
@@ -2423,7 +2446,8 @@ function syncCollapseButton(){
     mark.dataset.icon=action;
     mark.innerHTML=icon(action);
   }
-  button.lastElementChild.textContent=collapse?'Comprimi tutto':'Espandi tutto';
+  button.lastElementChild.textContent=mobileFilterMedia.matches
+    ?(collapse?'Comprimi':'Espandi'):(collapse?'Comprimi tutto':'Espandi tutto');
 }
 $('#collapse-sets').addEventListener('click',event=>{
   const collapse=event.currentTarget.dataset.collapse==='true';
@@ -2681,7 +2705,7 @@ document.addEventListener('keydown', event => {
   if (event.key === 'Escape') {
     const openFilter = $('.multi-filter[open]');
     if (openFilter) { closeFilterPanels(); $('summary', openFilter).focus(); }
-    else if (mobileFiltersOpen) { setMobileFiltersOpen(false); $('#mobile-filter-toggle').focus({preventScroll:true}); }
+    else if (mobileFiltersOpen) dismissMobileFilters();
     else if ($('#list-options').open) { $('#list-options').open=false; $('#list-options summary').focus({preventScroll:true}); }
     else if ($('#site-menu').open) { $('#site-menu').open = false; $('#site-menu summary').focus({preventScroll:true}); }
   }
