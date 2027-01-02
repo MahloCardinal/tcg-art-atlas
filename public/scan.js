@@ -38,10 +38,18 @@ function scanMatches(cards, text, game, number) {
 
 function bindScanner(document,catalog){
   const dialog=document.getElementById('scan-dialog');
-  let game,controller;
+  const title=document.getElementById('scan-title');
+  const label=document.getElementById('scan-game');
+  const games=document.getElementById('scan-games');
+  const tools=document.getElementById('scan-tools');
+  const status=document.getElementById('scan-status');
+  let game,controller,session=0;
   function updateScanTitle() {
-    const title = document.getElementById('scan-title');
-    const label = document.getElementById('scan-game');
+    if(!game){
+      const question='Quale gioco vuoi scansionare?';
+      title.textContent=globalThis.TCG_I18N?.t(question) || question;
+      return;
+    }
     const template = 'Scansiona una carta {game}';
     const [before,after] = (globalThis.TCG_I18N?.t(template) || template).split('{game}');
     label.textContent = game === 'pokemon' ? 'Pokémon' : 'One Piece';
@@ -50,26 +58,45 @@ function bindScanner(document,catalog){
   document.addEventListener('tcg:language-change', () => {
     if (dialog.open) updateScanTitle();
   });
-  for(const button of document.querySelectorAll('[data-open-scan]'))button.addEventListener('click',()=>{
-    document.getElementById('site-menu').open=false;
-    document.getElementById('game-picker').open=false;
-    if(dialog.open)return;
-    game=catalog.game();
+  function selectGame(selected){
+    session++;
+    controller?.reset();
+    status.textContent='';
+    game=selected;
+    games.hidden=!!game;
+    tools.hidden=!game;
     updateScanTitle();
+    dialog.scrollTop=0;
+  }
+  for(const button of document.querySelectorAll('[data-open-scan]'))button.addEventListener('click',()=>{
+    if(dialog.open)return;
+    document.getElementById('site-menu').open=false;
+    selectGame(null);
     dialog.showModal();
+    games.querySelector('button').focus();
+  });
+  for(const button of games.querySelectorAll('[data-scan-for]'))button.addEventListener('click',()=>{
+    selectGame(button.dataset.scanFor);
+    document.getElementById('scan-live').focus();
+  });
+  document.getElementById('scan-change-game').addEventListener('click',()=>{
+    const previous=game;
+    selectGame(null);
+    games.querySelector('[data-scan-for="'+previous+'"]').focus();
   });
 
   async function start(file){
-    const active=game;
+    if(!dialog.open || !game)return;
+    const active=session;
     try{
       const {scanner}=await import('./scan/ui.js');
-      if(!dialog.open||game!==active)return;
+      if(!dialog.open||session!==active)return;
       controller ||= scanner(dialog,catalog,{scanCodes,scanMatches,scanCodeKey});
       if(file)await controller.photo(file,game);
       else await controller.camera(game);
-    }catch{document.getElementById('scan-status').textContent='Impossibile leggere la foto. Riprova con un’altra foto.'}
+    }catch{if(dialog.open && session===active)status.textContent='Impossibile leggere la foto. Riprova con un’altra foto.'}
   }
-  dialog.addEventListener('close',()=>controller?.reset());
+  dialog.addEventListener('close',()=>{if(!dialog.open)selectGame(null)});
   document.getElementById('scan-live').addEventListener('click',()=>{
     if(!navigator.mediaDevices?.getUserMedia)document.getElementById('scan-camera').click();
     else start();

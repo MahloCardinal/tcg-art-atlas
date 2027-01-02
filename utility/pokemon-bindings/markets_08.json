@@ -13237,31 +13237,619 @@
           "artDistance": 2,
           "comparison": "Unica scheda con questo nome nell’edizione verificata; scansione originale concordante per illustrazione, testo e formato."
         }
+      },
+      {
+        "cardId": "pk-cc_generations-3",
+        "idProduct": 288445,
+        "number": "3",
+        "catalogName": "Caterpie [Adaptive Evolution | Bug Bite]",
+        "image": "cards/pokemon/GENERATIONS/3.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1693",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/GEN/288445/288445.jpg",
+          "artDistance": 6,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 3/83 Normal — https://api.tcgdex.net/v2/en/cards/g1-3 — https://www.tcgplayer.com/product/113661"
+        }
+      },
+      {
+        "cardId": "pk-cc_generations-7",
+        "idProduct": 288449,
+        "number": "7",
+        "catalogName": "Parasect [Colorful Spores | X-Scissor]",
+        "image": "cards/pokemon/GENERATIONS/7.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1693",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/GEN/288449/288449.jpg",
+          "artDistance": 6,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 7/83 Normal — https://api.tcgdex.net/v2/en/cards/g1-7 — https://www.tcgplayer.com/product/113665"
+        }
+      },
+      {
+        "cardId": "pk-cc_generations-9",
+        "idProduct": 288451,
+        "number": "9",
+        "catalogName": "Pinsir [Overhead Throw | Heavy Suplex]",
+        "image": "cards/pokemon/GENERATIONS/9.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1693",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/GEN/288451/288451.jpg",
+          "artDistance": 4,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 9/83 Normal — https://api.tcgdex.net/v2/en/cards/g1-9 — https://www.tcgplayer.com/product/113667"
+        }
+      },
+      {
+        "cardId": "pk-cc_generations-19",
+        "idProduct": 288459,
+        "number": "19",
+        "catalogName": "Shellder [Rain Splash]",
+        "image": "cards/pokemon/GENERATIONS/19.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1693",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/GEN/288459/288459.jpg",
+          "artDistance": 4,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 19/83 Normal — https://api.tcgdex.net/v2/en/cards/g1-19 — https://www.tcgplayer.com/product/113677"
+        }
+      },
+      {
+        "cardId": "pk-cc_generations-20",
+        "idProduct": 288460,
+        "number": "20",
+        "catalogName": "Cloyster [Clamp Crush | Spike Cannon]",
+        "image": "cards/pokemon/GENERATIONS/20.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1693",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/GEN/288460/288460.jpg",
+          "artDistance": 2,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 20/83 Normal — https://api.tcgdex.net/v2/en/cards/g1-20 — https://www.tcgplayer.com/product/113678"
+        }
+      },
+      {
+        "cardId": "pk-cc_generations-23",
+        "idProduct": 288463,
+        "number": "23",
+        "catalogName": "Gyarados [Berserker Splash | Aqua Tail]",
+        "image": "cards/pokemon/GENERATIONS/23.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1693",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/GEN/288463/288463.jpg",
+          "artDistance": 6,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 23/83 Normal — https://api.tcgdex.net/v2/en/cards/g1-23 — https://www.tcgplayer.com/product/113681"
+        }
+      },
+      {
+        "cardId": "pk-cc_generations-31",
+        "idProduct": 288469,
+        "number": "31",
+        "catalogName": "Golbat [Sneaky Bite | Swoop Across]",
+        "image": "cards/pokemon/GENERATIONS/31.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1693",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/GEN/288469/288469.jpg",
+          "artDistance": 4,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 31/83 Normal — https://api.tcgdex.net/v2/en/cards/g1-31 — https://www.tcgplayer.com/product/113689"
+        }
+      },
+      {
+        "cardId": "pk-cc_generations-34",
+        "idProduct": 288472,
+        "number": "34",
+        "catalogName": "Haunter [Gothic Fear | Poison Ring]",
+        "image": "cards/pokemon/GENERATIONS/34.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1693",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/GEN/288472/288472.jpg",
+          "artDistance": 4,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 34/83 Normal — https://api.tcgdex.net/v2/en/cards/g1-34 — https://www.tcgplayer.com/product/113692"
+        }
+      },
+      {
+        "cardId": "pk-cc_generations-36",
+        "idProduct": 288474,
+        "number": "36",
+        "catalogName": "Jynx [Victory Kiss | Hug]",
+        "image": "cards/pokemon/GENERATIONS/36.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1693",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/GEN/288474/288474.jpg",
+          "artDistance": 4,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 36/83 Normal — https://api.tcgdex.net/v2/en/cards/g1-36 — https://www.tcgplayer.com/product/113694"
+        }
+      },
+      {
+        "cardId": "pk-cc_generations-39",
+        "idProduct": 288477,
+        "number": "39",
+        "catalogName": "Dugtrio [Earthquake | Rock Tumble]",
+        "image": "cards/pokemon/GENERATIONS/39.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1693",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/GEN/288477/288477.jpg",
+          "artDistance": 6,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 39/83 Normal — https://api.tcgdex.net/v2/en/cards/g1-39 — https://www.tcgplayer.com/product/113697"
+        }
+      },
+      {
+        "cardId": "pk-cc_generations-41",
+        "idProduct": 288479,
+        "number": "41",
+        "catalogName": "Machoke [Beatdown]",
+        "image": "cards/pokemon/GENERATIONS/41.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1693",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/GEN/288479/288479.jpg",
+          "artDistance": 8,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 41/83 Normal — https://api.tcgdex.net/v2/en/cards/g1-41 — https://www.tcgplayer.com/product/113699"
+        }
+      },
+      {
+        "cardId": "pk-cc_generations-44",
+        "idProduct": 288482,
+        "number": "44",
+        "catalogName": "Graveler [Double-Edge | Rollout]",
+        "image": "cards/pokemon/GENERATIONS/44.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1693",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/GEN/288482/288482.jpg",
+          "artDistance": 4,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 44/83 Normal — https://api.tcgdex.net/v2/en/cards/g1-44 — https://www.tcgplayer.com/product/113702"
+        }
+      },
+      {
+        "cardId": "pk-cc_generations-47",
+        "idProduct": 288485,
+        "number": "47",
+        "catalogName": "Hitmonlee [Stretch Kick | Spiral Kick]",
+        "image": "cards/pokemon/GENERATIONS/47.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1693",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/GEN/288485/288485.jpg",
+          "artDistance": 6,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 47/83 Normal — https://api.tcgdex.net/v2/en/cards/g1-47 — https://www.tcgplayer.com/product/113705"
+        }
+      },
+      {
+        "cardId": "pk-cc_generations-49",
+        "idProduct": 288487,
+        "number": "49",
+        "catalogName": "Rhyhorn [Take Down]",
+        "image": "cards/pokemon/GENERATIONS/49.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1693",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/GEN/288487/288487.jpg",
+          "artDistance": 2,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 49/83 Normal — https://api.tcgdex.net/v2/en/cards/g1-49 — https://www.tcgplayer.com/product/113707"
+        }
+      },
+      {
+        "cardId": "pk-cc_generations-51",
+        "idProduct": 288489,
+        "number": "51",
+        "catalogName": "Clefable [Follow Me | Moonblast]",
+        "image": "cards/pokemon/GENERATIONS/51.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1693",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/GEN/288489/288489.jpg",
+          "artDistance": 10,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 51/83 Normal — https://api.tcgdex.net/v2/en/cards/g1-51 — https://www.tcgplayer.com/product/113709"
+        }
+      },
+      {
+        "cardId": "pk-cc_generations-54",
+        "idProduct": 288492,
+        "number": "54",
+        "catalogName": "Persian [Fake Out | Ambush]",
+        "image": "cards/pokemon/GENERATIONS/54.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1693",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/GEN/288492/288492.jpg",
+          "artDistance": 6,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 54/83 Normal — https://api.tcgdex.net/v2/en/cards/g1-54 — https://www.tcgplayer.com/product/113712"
+        }
+      },
+      {
+        "cardId": "pk-cc_generations-56",
+        "idProduct": 288494,
+        "number": "56",
+        "catalogName": "Dodrio [Retreat Aid | Fury Attack]",
+        "image": "cards/pokemon/GENERATIONS/56.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1693",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/GEN/288494/288494.jpg",
+          "artDistance": 4,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 56/83 Normal — https://api.tcgdex.net/v2/en/cards/g1-56 — https://www.tcgplayer.com/product/113714"
+        }
+      },
+      {
+        "cardId": "pk-cc_generations-57",
+        "idProduct": 288495,
+        "number": "57",
+        "catalogName": "Tauros [Take Down | Seething Anger]",
+        "image": "cards/pokemon/GENERATIONS/57.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1693",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/GEN/288495/288495.jpg",
+          "artDistance": 4,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 57/83 Normal — https://api.tcgdex.net/v2/en/cards/g1-57 — https://www.tcgplayer.com/product/113715"
+        }
+      },
+      {
+        "cardId": "pk-cc_generations-58",
+        "idProduct": 288496,
+        "number": "58",
+        "catalogName": "Snorlax [Stir and Snooze | Sleepy Press]",
+        "image": "cards/pokemon/GENERATIONS/58.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1693",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/GEN/288496/288496.jpg",
+          "artDistance": 2,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 58/83 Normal — https://api.tcgdex.net/v2/en/cards/g1-58 — https://www.tcgplayer.com/product/113716"
+        }
+      },
+      {
+        "cardId": "pk-cc_generations-60",
+        "idProduct": 288497,
+        "number": "60",
+        "catalogName": "Crushing Hammer",
+        "image": "cards/pokemon/GENERATIONS/60.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1693",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/GEN/288497/288497.jpg",
+          "artDistance": 6,
+          "comparison": "Nome univoco nella raccolta CM. 60/83 Normal — https://api.tcgdex.net/v2/en/cards/g1-60 — https://www.tcgplayer.com/product/113718"
+        }
+      },
+      {
+        "cardId": "pk-cc_generations-61",
+        "idProduct": 288498,
+        "number": "61",
+        "catalogName": "Energy Switch",
+        "image": "cards/pokemon/GENERATIONS/61.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1693",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/GEN/288498/288498.jpg",
+          "artDistance": 6,
+          "comparison": "Nome univoco nella raccolta CM. 61/83 Normal — https://api.tcgdex.net/v2/en/cards/g1-61 — https://www.tcgplayer.com/product/113719"
+        }
+      },
+      {
+        "cardId": "pk-cc_generations-64",
+        "idProduct": 288500,
+        "number": "64",
+        "catalogName": "Maintenance",
+        "image": "cards/pokemon/GENERATIONS/64.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1693",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/GEN/288500/288500.jpg",
+          "artDistance": 10,
+          "comparison": "Nome univoco nella raccolta CM. 64/83 Normal — https://api.tcgdex.net/v2/en/cards/g1-64 — https://www.tcgplayer.com/product/113722"
+        }
+      },
+      {
+        "cardId": "pk-cc_generations-65",
+        "idProduct": 288501,
+        "number": "65",
+        "catalogName": "Max Revive",
+        "image": "cards/pokemon/GENERATIONS/65.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1693",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/GEN/288501/288501.jpg",
+          "artDistance": 6,
+          "comparison": "Nome univoco nella raccolta CM. 65/83 Normal — https://api.tcgdex.net/v2/en/cards/g1-65 — https://www.tcgplayer.com/product/113723"
+        }
+      },
+      {
+        "cardId": "pk-cc_generations-67",
+        "idProduct": 288503,
+        "number": "67",
+        "catalogName": "Poké Ball",
+        "image": "cards/pokemon/GENERATIONS/67.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1693",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/GEN/288503/288503.jpg",
+          "artDistance": 2,
+          "comparison": "Nome univoco nella raccolta CM. 67/83 Normal — https://api.tcgdex.net/v2/en/cards/g1-67 — https://www.tcgplayer.com/product/113725"
+        }
+      },
+      {
+        "cardId": "pk-cc_generations-69",
+        "idProduct": 288505,
+        "number": "69",
+        "catalogName": "Pokémon Fan Club",
+        "image": "cards/pokemon/GENERATIONS/69.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1693",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/GEN/288505/288505.jpg",
+          "artDistance": 6,
+          "comparison": "Nome univoco nella raccolta CM. 69/83 Normal — https://api.tcgdex.net/v2/en/cards/g1-69 — https://www.tcgplayer.com/product/113727"
+        }
+      },
+      {
+        "cardId": "pk-cc_generations-71",
+        "idProduct": 288506,
+        "number": "71",
+        "catalogName": "Red Card",
+        "image": "cards/pokemon/GENERATIONS/71.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1693",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/GEN/288506/288506.jpg",
+          "artDistance": 10,
+          "comparison": "Nome univoco nella raccolta CM. 71/83 Normal — https://api.tcgdex.net/v2/en/cards/g1-71 — https://www.tcgplayer.com/product/113729"
+        }
+      },
+      {
+        "cardId": "pk-cc_generations-72",
+        "idProduct": 288507,
+        "number": "72",
+        "catalogName": "Shauna",
+        "image": "cards/pokemon/GENERATIONS/72.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1693",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/GEN/288507/288507.jpg",
+          "artDistance": 10,
+          "comparison": "Nome univoco nella raccolta CM. 72/83 Normal — https://api.tcgdex.net/v2/en/cards/g1-72 — https://www.tcgplayer.com/product/113730"
+        }
+      },
+      {
+        "cardId": "pk-cc_generations-4",
+        "idProduct": 288446,
+        "number": "4",
+        "catalogName": "Metapod [Adaptive Evolution | Harden]",
+        "image": "cards/pokemon/GENERATIONS/4.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1693",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/GEN/288446/288446.jpg",
+          "artDistance": 6,
+          "comparison": "Scansione CM e stampa locale, numero 4/83 e finitura Normal. https://www.tcgplayer.com/product/113662"
+        }
+      },
+      {
+        "cardId": "pk-cc_generations-21",
+        "idProduct": 288461,
+        "number": "21",
+        "catalogName": "Krabby [Vice Grip | Crabhammer]",
+        "image": "cards/pokemon/GENERATIONS/21.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1693",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/GEN/288461/288461.jpg",
+          "artDistance": 10,
+          "comparison": "Scansione CM e stampa locale, numero 21/83 e finitura Normal. https://www.tcgplayer.com/product/113679"
+        }
+      },
+      {
+        "cardId": "pk-cc_generations-30",
+        "idProduct": 288468,
+        "number": "30",
+        "catalogName": "Zubat [Skill Dive]",
+        "image": "cards/pokemon/GENERATIONS/30.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1693",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/GEN/288468/288468.jpg",
+          "artDistance": 4,
+          "comparison": "Scansione CM e stampa locale, numero 30/83 e finitura Normal. https://www.tcgplayer.com/product/113688"
+        }
+      },
+      {
+        "cardId": "pk-cc_generations-48",
+        "idProduct": 288486,
+        "number": "48",
+        "catalogName": "Hitmonchan [Bullet Punch | Mach Cross]",
+        "image": "cards/pokemon/GENERATIONS/48.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1693",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/GEN/288486/288486.jpg",
+          "artDistance": 8,
+          "comparison": "Scansione CM e stampa locale, numero 48/83 e finitura Normal. https://www.tcgplayer.com/product/113706"
+        }
+      },
+      {
+        "cardId": "pk-cc_generations-52",
+        "idProduct": 288490,
+        "number": "52",
+        "catalogName": "Mr. Mime [Bench Barrier | Juggling]",
+        "image": "cards/pokemon/GENERATIONS/52.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1693",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/GEN/288490/288490.jpg",
+          "artDistance": 4,
+          "comparison": "Scansione CM e stampa locale, numero 52/83 e finitura Normal. https://www.tcgplayer.com/product/113710"
+        }
+      },
+      {
+        "cardId": "pk-cc_generations-73",
+        "idProduct": 288508,
+        "number": "73",
+        "catalogName": "Team Flare Grunt",
+        "image": "cards/pokemon/GENERATIONS/73.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1693",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/GEN/288508/288508.jpg",
+          "artDistance": 6,
+          "comparison": "Scansione CM e stampa locale, numero 73/83 e finitura Normal. https://www.tcgplayer.com/product/113731"
+        }
+      },
+      {
+        "cardId": "pk-cc_generations-74",
+        "idProduct": 288509,
+        "number": "74",
+        "catalogName": "Double Colorless Energy",
+        "image": "cards/pokemon/GENERATIONS/74.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1693",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/GEN/288509/288509.jpg",
+          "artDistance": 6,
+          "comparison": "Scansione CM e stampa locale, numero 74/83 e finitura Normal. https://www.tcgplayer.com/product/113732"
+        }
+      },
+      {
+        "cardId": "pk-cc_generations-27",
+        "idProduct": 288465,
+        "number": "27",
+        "catalogName": "Raichu [Circle Circuit | Thunderbolt]",
+        "image": "cards/pokemon/GENERATIONS/27.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1693",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/GEN/288465/288465.jpg",
+          "artDistance": 4,
+          "comparison": "Scansione CM e stampa locale, numero 27/83 e finitura Holofoil. https://www.tcgplayer.com/product/113685"
+        }
+      },
+      {
+        "cardId": "pk-cc_generations-35",
+        "idProduct": 288473,
+        "number": "35",
+        "catalogName": "Gengar [Sinister Fog | Creep Show]",
+        "image": "cards/pokemon/GENERATIONS/35.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1693",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/GEN/288473/288473.jpg",
+          "artDistance": 8,
+          "comparison": "Scansione CM e stampa locale, numero 35/83 e finitura Holofoil. https://www.tcgplayer.com/product/113693"
+        }
+      },
+      {
+        "cardId": "pk-cc_generations-42",
+        "idProduct": 288480,
+        "number": "42",
+        "catalogName": "Machamp [Fighting Fury | Machamp Crush]",
+        "image": "cards/pokemon/GENERATIONS/42.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1693",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/GEN/288480/288480.jpg",
+          "artDistance": 4,
+          "comparison": "Scansione CM e stampa locale, numero 42/83 e finitura Holofoil. https://www.tcgplayer.com/product/113700"
+        }
+      },
+      {
+        "cardId": "pk-cc_generations-rc1",
+        "idProduct": 288510,
+        "number": "RC1",
+        "catalogName": "Chikorita [Run Around | Vine Whip]",
+        "image": "cards/pokemon/GENERATIONS/RC1.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1693",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/GEN/288510/288510.jpg",
+          "artDistance": 6,
+          "comparison": "Scansione CM e stampa locale, numero RC1/RC32 e finitura Normal. https://www.tcgplayer.com/product/113742"
+        }
       }
     ],
     "unlisted": [
       {
-        "cardId": "pk-cc_generations-3",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_generations-4",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_generations-7",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
         "cardId": "pk-cc_generations-8",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_generations-9",
         "language": "en",
         "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
       },
@@ -13271,72 +13859,7 @@
         "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
       },
       {
-        "cardId": "pk-cc_generations-19",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_generations-20",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_generations-21",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_generations-23",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_generations-27",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_generations-30",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_generations-31",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
         "cardId": "pk-cc_generations-32",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_generations-34",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_generations-35",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_generations-36",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_generations-39",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_generations-41",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_generations-42",
         "language": "en",
         "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
       },
@@ -13346,67 +13869,7 @@
         "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
       },
       {
-        "cardId": "pk-cc_generations-44",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_generations-47",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_generations-48",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_generations-49",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_generations-51",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_generations-52",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
         "cardId": "pk-cc_generations-53",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_generations-54",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_generations-56",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_generations-57",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_generations-58",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_generations-60",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_generations-61",
         "language": "en",
         "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
       },
@@ -13416,52 +13879,7 @@
         "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
       },
       {
-        "cardId": "pk-cc_generations-64",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_generations-65",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_generations-67",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
         "cardId": "pk-cc_generations-68",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_generations-69",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_generations-71",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_generations-72",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_generations-73",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_generations-74",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_generations-rc1",
         "language": "en",
         "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
       }
@@ -15394,6 +15812,22 @@
           "artDistance": 2,
           "comparison": "Numero e formato standard del riferimento confrontati con la scansione originale CardMarket; illustrazione e testo concordano."
         }
+      },
+      {
+        "cardId": "pk-cc_dragon-vault-20",
+        "idProduct": 281020,
+        "number": "20",
+        "catalogName": "Super Rod",
+        "image": "cards/pokemon/DRAGON_VAULT/20.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1636",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/DRV/281020/281020.jpg",
+          "artDistance": 6,
+          "comparison": "Nome univoco nella raccolta CM. 20/20 Holofoil — https://api.tcgdex.net/v2/en/cards/dv1-20 — https://www.tcgplayer.com/product/89632"
+        }
       }
     ],
     "unlisted": [
@@ -15409,11 +15843,6 @@
       },
       {
         "cardId": "pk-cc_dragon-vault-18",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_dragon-vault-20",
         "language": "en",
         "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
       }

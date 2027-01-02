@@ -50,6 +50,15 @@ for(const c of cards){
   add(c,product,'scan');
  }
 }
+// P-072 bears Oda's red 尾田 seal at the left of the artwork.
+// The English Best Selection Vol. 3 product is sold only as Foil.
+const ryuma=cards.find(c=>c.id==='op-complete-en-P-072'),signed=products.get(626673);
+if(ryuma?.setId!=='PCC_BS3'||ryuma.code!=='P-072'||signed?.group!==17675||
+   signed.code!==ryuma.code||!signed.name.includes('Oda Stamped Signature')||
+   !signed.name.includes('Best Selection Vol. 3')||bindings[ryuma.id]&&bindings[ryuma.id][0]!==signed.id)
+  throw Error('Verificare Ryuma P-072 Best Selection Vol. 3');
+bindings[ryuma.id]=[signed.id,signed.group,ryuma.code,'promo-source','Foil'];
+used.add(signed.id);
 // Gold DON!! have their own products. Match the character and the set together.
 const goldDon=new Map();
 for(const p of products.values()){
@@ -69,6 +78,7 @@ for(const c of cards){
 }
 // Visual matches, including Double Pack cards also indexed under the booster.
 const reviewedDon=new Map([
+ ['op-optcg-don-card-don-4',[711420,'Foil']], // OP17 Rocks Special Foil, distinct from 712749.
  ['op-don-OP04',[517476,'Foil']],
  ['op-don-OP05',[529792,'Foil']],
  ['op-don-OP06',[541671,'Foil']],

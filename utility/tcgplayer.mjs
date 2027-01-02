@@ -81,5 +81,5 @@ if(process.argv[1]&&pathToFileURL(process.argv[1]).href===import.meta.url)await 
 
 export async function download(url){
   const dir=fs.mkdtempSync(join(tmpdir(),'atlas-')),target=join(dir,'data');
-  try{await run(process.platform==='win32'?'curl.exe':'curl',['-fsSL','-o',target,'--retry','3','--max-time','40',url==='ecb'?'https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml':'https://tcgcsv.com/'+url]);return fs.readFileSync(target,'utf8')}finally{fs.rmSync(target,{force:true});fs.rmdirSync(dir)}
+  try{await run(process.platform==='win32'?'curl.exe':'curl',['-fsSL','--user-agent','TCG-Art-Atlas/0.1.0','-o',target,'--retry','3','--max-time','40',url==='ecb'?'https://www.ecb.europa.eu/stats/eurofxref/eurofxref-hist-90d.xml':'https://tcgcsv.com/'+url]);return fs.readFileSync(target,'utf8')}finally{fs.rmSync(target,{force:true});fs.rmdirSync(dir)}
  }

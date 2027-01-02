@@ -3,7 +3,7 @@
 function cardmarketQuote(data, card, productId, language) {
   const entry = !data?.game || data.game === card.game ? priceEntry(data,card.id,productId,language)
     ?? (card.regionalSourceId && card.imageLanguage===language ? priceEntry(data,card.regionalSourceId,card.regionalSourceProduct,language) : undefined) : undefined;
-  const marketLanguage = {en:1,ja:7}[language];
+  const marketLanguage = {en:1,ja:7,fr:2}[language];
   const game = card.game === 'pokemon' ? 'Pokemon' : 'OnePiece';
   const savedLink = card.marketLinks?.[language];
   const directLink = typeof savedLink === 'string' && savedLink.startsWith(`https://www.cardmarket.com/en/${game}/Products/Singles/`) ? savedLink : null;

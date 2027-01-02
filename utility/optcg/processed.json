@@ -66,10 +66,12 @@
   {
     "id": "op-optcg-don-card-don-4",
     "source": "cef2618b4d07289f076e2c0782dcdb48b2db5a36c0e1168baac7d769afd654bd",
-    "result": "f4d0c2582ae1981e959990937367bbd045062a14f61766e59b2c9367a6c1d5b5",
-    "reference": null,
+    "result": "170cbe4c7461011aeb275f743d6e124280ed858f18f06e54d1e3914b3656cbc2",
+    "reference": "https://tcgplayer-cdn.tcgplayer.com/product/711420_in_1000x1000.jpg",
     "mae": null,
-    "sample": 0.091
+    "sample": 0.093,
+    "previousResult": "f4d0c2582ae1981e959990937367bbd045062a14f61766e59b2c9367a6c1d5b5",
+    "method": "full"
   },
   {
     "id": "op-optcg-don-card-don-op15",

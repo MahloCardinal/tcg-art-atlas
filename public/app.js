@@ -339,7 +339,7 @@ async function renderCardmarketPrice(panel, references, language) {
   // The guide is product-wide. Only the outgoing offers can be filtered.
   const offersLink=href=>{
     const url=new URL(href);
-    const code={en:1,ja:7,it:5}[language];
+    const code={en:1,ja:7,it:5,fr:2}[language];
     if(code)url.searchParams.set('language',code);
     url.searchParams.set('minCondition','2');
     return esc(url.href);
@@ -391,10 +391,10 @@ function persist() {
   catch { storageAvailable = false; toast('Salvataggio non disponibile. Esporta un backup prima di chiudere.'); }
 }
 const groupedSets=new Map();
-function catalogSetOptions(sets,cards){
+function catalogSetOptions(sets,setKeys){
   groupedSets.clear();
   if(state.game==='pokemon')return sets.map(set=>['pokemon:'+set.id,setFilterLabel(set,setLabels)]);
-  const present=catalogLoader.ready('onepiece')?new Set(cards.flatMap(c=>cardFilterData(c).sets)):null;
+  const present=catalogLoader.ready('onepiece')?setKeys:null;
   const options=[];
   for(const {name,sets:items} of groupExpansionSets(sets)){
     const available=items.filter(s=>!present||present.has('onepiece:'+s.id));
@@ -420,10 +420,7 @@ const otherMechanics=['Rapid Strike','Single Strike','Fusion Strike','SP','Ultra
 function populateFilters() {
   includeAlternativeOnlySet();
   const sets = groupExpansionSets(catalog.sets.filter(set => !set.directoryParent && set.game === state.game)).flatMap(group => group.sets);
-  const cards = catalog.cards.filter(card => card.game === state.game);
-  const rarities = orderedRarities(cards.flatMap(cardRarities), state.game);
-  const traits = orderedTraits(cards.flatMap(cardTraits),state.game)
-    .filter(value=>state.game!=='onepiece'||value!=='Unknown');
+  const {rarities,traits,categories,setKeys}=facetsForGame(catalog.cards,state.game);
   $('#game-filters').hidden=state.game!=='onepiece';
   const abbreviations={Common:'C',Uncommon:'U',Rare:'R','Holofoil Rare':'RH','Double Rare':'RR','Triple Rare':'RRR','Super Rare':'SR','Ultra Rare':'UR','Secret Rare':'SCR','Amazing Rare':'A','Holo Rare V':'V','Promo (P)':'P',Promo:'P','SP CARD':'SP',Unknown:'?',LEGEND:'L','Legendary Rare':'LR','Gold Star':'GS','Shining Rare':'SH','Shiny Rare':'S','Shiny Ultra Rare':'SUR','Shiny Super Rare':'SSR','Hyper Rare':'HR','Rainbow Rare':'RB','Radiant Rare':'K','Ace Spec Rare':'ACE','Prism Rare':'PR','RGB Rare':'RGB','Black White Rare':'BWR','Futuristic Rare':'F','Art Rare':'AR','Special Art Rare':'SAR','Trainer Rare':'TR','Character Rare':'CHR','Character Super Rare':'CSR','Illustration Rare':'IR','Special Illustration Rare':'SIR','Pikachu Rare':'PIK'};
   const checkbox = (key, value, label) => `<label class="check-option"${key === 'traits' && value !== 'all' ? ` data-trait="${esc(value)}" style="--trait-color:${traitColors[value] || traitColors.Unknown}"` : ''}><input type="checkbox" data-filter="${key}" value="${esc(value)}"/><span>${esc(label)}</span></label>`;
@@ -435,8 +432,8 @@ function populateFilters() {
     ['powers-filter','powers',Array.from({length:13},(_,i)=>[String((i+1)*1000),(i+1)+'k'])],
     ['costs-filter','costs',Array.from({length:11},(_,n)=>[String(n),String(n)])],
     ['blocks-filter','blocks',['1','2','3','4','5','X'].map(n=>[n,n])],
-    ['set-filter', 'sets', catalogSetOptions(sets,cards)],
-    ['category-filter', 'categories', Object.entries(categoryNames).filter(([value]) => cards.some(card => card.category === value))],
+    ['set-filter', 'sets', catalogSetOptions(sets,setKeys)],
+    ['category-filter', 'categories', Object.entries(categoryNames).filter(([value]) => categories.has(value))],
     ['rarity-filter', 'rarities', rarities.map(value => [value, state.game === 'onepiece' && onepieceRarityNames[value] ? `${onepieceRarityNames[value]} (${value})` : value])],
     ['type-filter', 'traits', traits.map(value => [value, traitNames[value] || 'Non indicato'])],
   ]) {
@@ -895,14 +892,80 @@ document.addEventListener('touchmove',event=>{
     editingTouch=null;
   }
 },{passive:true});
+// Keep the viewport, fixed header and dock still. Native scrolling owns the interior.
+const reducedMotion=matchMedia('(prefers-reduced-motion: reduce)');
+const refreshHint=$('#pull-refresh');
+let edgePull;
+function releaseEdge(refresh=false){
+  if(!edgePull)return;
+  const {panel,offset,ready}=edgePull;
+  edgePull=null;
+  if(refresh && ready && scrollY<=0){
+    // Leave the gap open until the browser replaces this document.
+    location.reload();
+    return;
+  }
+  refreshHint.hidden=true;
+  if(!offset)return;
+  panel.style.removeProperty('translate');
+  if(!reducedMotion.matches)panel.animate([
+    {translate:'0 '+offset+'px'},
+    {translate:'0 '+(-offset*.08)+'px',offset:.65},
+    {translate:'0 0'}
+  ],{duration:340,easing:'cubic-bezier(.22,.7,.3,1)'});
+}
+document.addEventListener('touchstart',event=>{
+  releaseEdge();
+  if(!mobileFilterMedia.matches || event.touches.length!==1 || event.defaultPrevented ||
+     window.visualViewport?.scale>1 || document.querySelector('dialog[open],#site-menu[open],.mobile-drawer-open') ||
+     event.target.closest('input,textarea,select,[contenteditable],[data-move],.app-header,.mobile-dock,.choice-options,.list-options-panel'))return;
+  const panel=event.target.closest('.catalog,#card-dialog,#home-page,#competitive-page') ||
+    (event.target.closest('.mobile-subnav,.layout') && $('.catalog'));
+  if(!panel)return;
+  for(let el=event.target;el && el!==panel && el!==document.body;el=el.parentElement){
+    if(el.scrollHeight>el.clientHeight+1 && /^(auto|scroll)$/.test(getComputedStyle(el).overflowY))return;
+  }
+  const {clientX:x,clientY:y}=event.touches[0];
+  edgePull={panel,x,y,top:scrollY<=0,offset:0};
+},{passive:true});
+document.addEventListener('touchmove',event=>{
+  const pull=edgePull;
+  if(!pull)return;
+  if(event.touches.length!==1 || pull.panel.hidden)return releaseEdge();
+  const {clientX:x,clientY:y}=event.touches[0];
+  const dx=x-pull.x,dy=y-pull.y;
+  if(Math.abs(dx)>10 && Math.abs(dx)>Math.abs(dy))return releaseEdge();
+  const atTop=scrollY<=0,atBottom=scrollY+innerHeight>=document.documentElement.scrollHeight-1;
+  if(!atTop && !atBottom){
+    pull.y=y;
+    pull.top=false;
+    if(pull.offset)releaseEdge();
+    return;
+  }
+  const distance=(dy>0 && atTop) || (dy<0 && atBottom) ? dy : 0;
+  pull.ready=pull.top && distance>=110;
+  const offset=Math.sign(distance)*72*(1-Math.exp(-Math.abs(distance)/125));
+  if(offset>0 && pull.origin==null)pull.origin=pull.panel.getBoundingClientRect().top;
+  if(!reducedMotion.matches && (offset || pull.offset))pull.panel.style.translate='0 '+offset+'px';
+  pull.offset=offset;
+  refreshHint.hidden=!pull.top || distance<24;
+  if(!refreshHint.hidden){
+    refreshHint.style.top=(pull.origin+offset/2)+'px';
+    refreshHint.classList.toggle('ready',pull.ready);
+    refreshHint.style.setProperty('--pull',Math.min(distance/110,1));
+  }
+},{passive:true});
+document.addEventListener('touchend',()=>releaseEdge(true),{passive:true});
+document.addEventListener('touchcancel',()=>releaseEdge());
+
 // Navigate only between adjacent tabs of the visible mobile section.
 let sectionSwipe;
 let sectionTransition;
 document.addEventListener('touchstart',event=>{
-  sectionSwipe=null;
+  cancelSectionSwipe();
   if(!mobileFilterMedia.matches || event.touches.length!==1 ||
      !event.target.closest('.layout,.mobile-subnav') ||
-     event.target.closest('input,textarea,select,dialog,details,.card-actions,[data-move],[contenteditable],.filter-options') ||
+     event.target.closest('input,textarea,select,dialog,.list-options-panel,.choice-options,.card-actions,[data-move],[contenteditable],.filter-options') ||
      document.querySelector('dialog[open],#site-menu[open],.mobile-drawer-open,#card-dialog:not([hidden])'))return;
   const tabs=document.querySelector('.mobile-subnav:not([hidden])');
   const current=tabs?.querySelector('[aria-current="page"]');
@@ -915,28 +978,54 @@ document.addEventListener('touchstart',event=>{
   sectionSwipe={current,x,y,identifier};
 },{passive:true});
 document.addEventListener('touchmove',event=>{
-  if(sectionSwipe && (event.touches.length!==1 || Math.abs(event.touches[0].clientY-sectionSwipe.y)>40))sectionSwipe=null;
+  const start=sectionSwipe;
+  if(!start)return;
+  if(event.touches.length!==1)return cancelSectionSwipe();
+  const dx=event.touches[0].clientX-start.x,dy=event.touches[0].clientY-start.y;
+  if(Math.abs(dy)>18 && Math.abs(dy)>Math.abs(dx))return cancelSectionSwipe();
+  if(!start.panel && (Math.abs(dx)<10 || Math.abs(dx)<1.4*Math.abs(dy)))return;
+  const next=dx<0?start.current.nextElementSibling:start.current.previousElementSibling;
+  if(!reducedMotion.matches){
+    start.panel ||= $('.catalog');
+    start.panel.style.translate=Math.max(-74,Math.min(74,dx*(next ? .38 : .12)))+'px 0';
+  }
 },{passive:true});
-document.addEventListener('touchcancel',()=>{sectionSwipe=null});
+function cancelSectionSwipe(){
+  const panel=sectionSwipe?.panel;
+  if(panel){
+    const translate=panel.style.translate;
+    panel.style.removeProperty('translate');
+    if(!reducedMotion.matches)panel.animate([{translate},{translate:'0 0'}],{duration:190,easing:'ease-out'});
+  }
+  sectionSwipe=null;
+}
+document.addEventListener('touchcancel',cancelSectionSwipe);
 document.addEventListener('touchend',event=>{
   const start=sectionSwipe;
-  sectionSwipe=null;
   if(!start || event.defaultPrevented || event.touches.length || start.current.parentElement.hidden ||
-     !start.current.hasAttribute('aria-current'))return;
+     !start.current.hasAttribute('aria-current'))return cancelSectionSwipe();
   const end=event.changedTouches[0];
   const dx=end.clientX-start.x,dy=end.clientY-start.y;
-  if(end.identifier!==start.identifier || Math.abs(dx)<Math.max(44,2*Math.abs(dy)))return;
+  if(end.identifier!==start.identifier || Math.abs(dx)<Math.max(42,1.65*Math.abs(dy)))return cancelSectionSwipe();
   const next=dx<0?start.current.nextElementSibling:start.current.previousElementSibling;
-  if(!next)return;
+  if(!next)return cancelSectionSwipe();
+  sectionSwipe=null;
   if(event.cancelable)event.preventDefault();
   if(!document.startViewTransition || matchMedia('(prefers-reduced-motion: reduce)').matches){
+    start.panel?.style.removeProperty('translate');
     next.click();
+    if(start.panel && !reducedMotion.matches)start.panel.animate([
+      {translate:(dx<0?'48px':'-48px')+' 0',opacity:.65},{translate:'0 0',opacity:1}
+    ],{duration:240,easing:'ease-out'});
     return;
   }
   sectionTransition?.skipTransition();
   const root=document.documentElement;
   root.dataset.slide=dx<0?'next':'previous';
-  const transition=sectionTransition=document.startViewTransition(()=>next.click());
+  const transition=sectionTransition=document.startViewTransition(()=>{
+    start.panel?.style.removeProperty('translate');
+    next.click();
+  });
   transition.finished.finally(()=>{
     if(sectionTransition!==transition)return;
     delete root.dataset.slide;
@@ -1131,10 +1220,12 @@ function navigateHash(hash) {
   readRoute();
 }
 function showRouteLoading(){
-  if(document.documentElement.dataset.appLoading)return;
+  if(!catalog && document.documentElement.dataset.appLoading)return;
   render(true);
-  for(const id of ['filters','expansions-page','illustrators-page','cards-page'])$('#'+id).hidden=true;
-  $('#route-loading').hidden=false;
+  if(!catalog){
+    for(const id of ['filters','expansions-page','illustrators-page','cards-page'])$('#'+id).hidden=true;
+    $('#route-loading').hidden=false;
+  }
   backTop.hidden=true;
 }
 const storageNotice = $('#storage-notice');
@@ -1187,8 +1278,13 @@ function prepareSection() {
     }
   };
 }
-function readRoute() {
+let cardExit;
+function readRoute(afterExit=false) {
   const hash=location.hash;
+  if(cardExit){
+    cardExit.cancel();
+    cardExit=null;
+  }
   if(hash.startsWith('#carta/')){
     if(!catalog){requestCatalog();return}
     const [,game,id,product,language]=hash.split('/');
@@ -1208,6 +1304,13 @@ function readRoute() {
   openCard.request=(openCard.request||0)+1;
   const detail=$('#card-dialog');
   if(!detail.hidden){
+    if(!afterExit && detail.animate && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+      const animation=cardExit=detail.animate([
+        {opacity:0,transform:'translateY(22px) scale(.98)'}
+      ],{duration:320,easing:'cubic-bezier(.36,0,.68,.38)',fill:'forwards'});
+      animation.onfinish=()=>{if(cardExit===animation)readRoute(true)};
+      return;
+    }
     const origin=cardOrigin;
     detail.hidden=true;
     detail.dispatchEvent(new Event('close'));
@@ -1350,11 +1453,13 @@ function render(loading = false) {
   $('.skip-link').textContent = home ? 'Vai al contenuto' : 'Vai alle carte';
   syncMobileNavigation();
   album.syncControls();
-  if (loading) return;
+  if (loading && !catalog) return;
   if (state.view==='competitive'){stopGalleryImages();stopExpansionImages();galleryObserver?.disconnect();backTop.hidden=true;return;}
   if (home) { stopGalleryImages(); stopExpansionImages(); galleryObserver?.disconnect(); backTop.hidden = true; syncMobileFilters(); warmHomeImages(); return; }
   clearTimeout(homeImagesTimer); stopHomeImages(); homeImagesStarted = false;
-  if (!catalog || cardGamesForView(state.view,state.game).some(game=>!catalogLoader.ready(game,state.view==='catalog'?{sets:state.sets}:undefined))) return;
+  if (!catalog || (!loading && cardGamesForView(state.view,state.game).some(game=>!catalogLoader.ready(game,state.view==='catalog'?{sets:state.sets}:undefined)))) return;
+  delete document.documentElement.dataset.appLoading;
+  if(loading && state.view==='catalog')populateFilters();
   if (['expansions','illustrators'].includes(state.view)) { stopGalleryImages(); galleryObserver?.disconnect(); }
   if (state.view !== 'expansions') stopExpansionImages();
   syncLibraryIndexes();
@@ -1372,10 +1477,32 @@ function render(loading = false) {
   $('#illustrator-heading').hidden = !artist;
   $('#favorites-heading').hidden = state.view !== 'favorites';
   if (state.view === 'favorites') renderFavoriteLists();
-  if (directory) { renderIllustrators(); syncBackToTop(); return; }
+  if (directory) {
+    const grid=$('#illustrators-grid');
+    if(loading){
+      $('#illustrator-search').value=state.artistQuery;
+      $('#illustrators-count').textContent='';
+      $('#illustrators-empty').hidden=true;
+      grid.replaceChildren();
+      showResultPlaceholders(grid);
+    }else{
+      grid.removeAttribute('aria-busy');
+      renderIllustrators();
+      syncBackToTop();
+    }
+    return;
+  }
   if (expansions) { renderExpansions(); syncBackToTop(); return; }
   syncSortOptions();
   syncCardSize();
+  if(loading){
+    if(artist){
+      $('#illustrator-title').textContent=state.illustrator;
+      $('#artist-card-search').value=state.artistCardQuery;
+    }
+    showResultPlaceholders($('#gallery'));
+    return;
+  }
   renderCardResults();
 }
 const searchScripts=new Map();
@@ -1401,7 +1528,7 @@ async function prepareSearch(cards) {
 function renderCardResults() {
   const request = renderCardResults.version = (renderCardResults.version || 0) + 1;
   if(typeof catalogLoader!=='undefined'&&state.view==='catalog'&&!catalogLoader.ready(state.game,{sets:state.sets})){
-    $('#gallery').setAttribute('aria-busy','true');
+    showResultPlaceholders($('#gallery'));
     requestCards([state.game],{sets:state.sets}).then(()=>{if(request===renderCardResults.version){populateFilters();renderCardResults();}}).catch(showCatalogError);return;
   }
   const section = typeof prepareSection === 'function' ? prepareSection() : null;
@@ -1417,7 +1544,7 @@ function renderCardResults() {
   const commit = cards => {
   if (!cards || request !== renderCardResults.version || state.view !== view) return;
   results = artist ? [...cards.filter(c=>c.game==='pokemon'),...cards.filter(c=>c.game==='onepiece')] : cards;
-  $('#gallery').removeAttribute('aria-busy');
+  clearResultPlaceholders($('#gallery'));
   $('#gallery').inert = false;
   delete document.documentElement.dataset.appLoading;
   if (artist) {
@@ -1446,7 +1573,7 @@ function renderCardResults() {
   const drawResults = cards => {
     if (!priceSort(filters.sort) || !cards.length) return commit(cards);
     if (request !== renderCardResults.version || state.view !== view) return;
-    $('#gallery').setAttribute('aria-busy','true');
+    showResultPlaceholders($('#gallery'));
     const savedPrints = ownedView() ? activeList().prints : null;
     const guides = [...new Set(cards.map(card=>card.game))].map(async game=>[game,await loadCardmarketPrices(game).catch(()=>null)]);
     const gameplay=filters.facetOrder?.length && hasPlayFilters(filters) ? prepareSearch(cards).catch(console.warn) : null;
@@ -1465,7 +1592,7 @@ function renderCardResults() {
   };
   if (favorites) {
     const owned=collectionRoute();
-    if (libraryLoading) { $('#gallery').replaceChildren(); $('#gallery').setAttribute('aria-busy','true'); $('#empty-state').hidden=true; return; }
+    if (libraryLoading) { $('#gallery').replaceChildren(); showResultPlaceholders($('#gallery')); $('#empty-state').hidden=true; return; }
     const list=activeList();
     const draw=async()=>{
       if(owned)for(const id of [...list.favorites]){
@@ -1497,7 +1624,7 @@ function renderCardResults() {
     if (!missing.length) draw();
     else {
       $('#gallery').replaceChildren();
-      $('#gallery').setAttribute('aria-busy','true');
+      showResultPlaceholders($('#gallery'));
       $('#empty-state').hidden=true;
       requestListCards(missing).then(() => {
         if (request!==renderCardResults.version || state.view!==view) return;
@@ -1508,10 +1635,26 @@ function renderCardResults() {
     }
     return;
   }
-  const fallback = async () => { if(effectLanguage||hasPlayFilters(filters))await prepareSearch(catalog.cards.filter(c=>filters.game==='all'||c.game===filters.game)).catch(console.warn); if (request === renderCardResults.version && state.view === view) {const hits=filterCards(catalog.cards,filters);drawResults(priceSort(filters.sort)?hits:orderByFacets(visibleCardResults(hits,filters.art),filters.facetOrder))}; };
+  const fallback = async () => {
+    if(effectLanguage||hasPlayFilters(filters)){
+      const cards=filters.game==='all'?catalog.cards:catalog.cards.filter(c=>c.game===filters.game);
+      await prepareSearch(cards).catch(console.warn);
+    }
+    if(request===renderCardResults.version && state.view===view)drawResults(catalogResults(catalog.cards,filters));
+  };
   if (typeof filterEngine !== 'undefined' && filterEngine) {
-    $('#gallery').setAttribute('aria-busy','true');$('#gallery').inert=true;
-    filterEngine.search(filters).then(ids=>{if(request!==renderCardResults.version)return; if(ids?.length && !ids.some(id=>cardsById.has(id)) || !ids)return fallback();drawResults(ids.map(id=>cardsById.get(id)).filter(Boolean));}).catch(()=>{filterEngine?.close();filterEngine=null;fallback();});
+    showResultPlaceholders($('#gallery'));$('#gallery').inert=true;
+    const engine=filterEngine;
+    engine.search(filters).then(ids=>{
+      if(request!==renderCardResults.version||state.view!==view)return;
+      if(!ids)return fallback();
+      const cards=ids.map(id=>cardsById.get(id));
+      if(cards.includes(undefined))return fallback();
+      drawResults(cards);
+    },()=>{
+      if(filterEngine===engine){engine.close();filterEngine=null}
+      if(request===renderCardResults.version&&state.view===view)return fallback();
+    });
   } else fallback();
 }
 const collapsedArtists=new Set();
@@ -1523,6 +1666,17 @@ $('#gallery').addEventListener('click',event=>{
   appendCardBatch(false);
   $('#gallery [data-artist-game="'+key+'"]')?.focus({preventScroll:true});
 });
+function showResultPlaceholders(grid){
+  grid.setAttribute('aria-busy','true');
+  // Keep the existing results in place during a filter change.
+  if(grid.firstChild)return;
+  const count=grid.closest('.book')?1:12;
+  grid.innerHTML='<div class="loading-tile" aria-hidden="true"></div>'.repeat(count);
+}
+function clearResultPlaceholders(grid){
+  grid.removeAttribute('aria-busy');
+  if(grid.firstElementChild?.classList.contains('loading-tile'))grid.replaceChildren();
+}
 function appendCardBatch(extend = true) {
   if (extend) visibleCount = Math.min(results.length,visibleCount + 100);
   const list = state.view === 'favorites' && ownedView() ? activeList() : null;
@@ -1668,12 +1822,6 @@ function createAlbum(){
       }
       fragment.append(page);
     }
-    if(!total){
-      const back=document.createElement('div');
-      back.className='album-sheet inside-cover';
-      back.setAttribute('aria-hidden','true');
-      fragment.append(back);
-    }
     grid.replaceChildren(fragment);
     pager.style.setProperty('--across',config.size);
     frame.style.setProperty('--across',config.size);
@@ -1683,15 +1831,15 @@ function createAlbum(){
     syncDensity(config);
     color.value=config.color;size.value=String(config.size);
     const output=$('output',pager);
-    output.textContent=(total?pages.map(n=>n+1).join('-'):'0')+' / '+total;
+    output.textContent=pages.map(n=>n+1).join('-')+' / '+total;
     $('[data-turn="-1"]',pager).disabled=!spread;
-    $('[data-turn="1"]',pager).disabled=!total||pages.at(-1)>=total-1;
+    $('[data-turn="1"]',pager).disabled=pages.at(-1)>=total-1;
     const full=emptyBinderPages(config)>=10||(total+1)*count>1000000;
     $$('.page-actions',pager).forEach((group,side)=>{
       const page=spread*2+side-1;
       group.hidden=page<0;
       group.dataset.page=page;
-      $('[data-page-action=delete]',group).disabled=page<0||page>=total;
+      $('[data-page-action=delete]',group).disabled=page<0||page>=total||(total===1&&!Object.keys(positions).length);
       $('[data-page-action=add]',group).disabled=page<0||full;
     });
   }
@@ -1822,6 +1970,24 @@ function createAlbum(){
       deletePageDialog.showModal();
     }else if(editBinderPage(config,page,add))saveBook();
   }
+  // Some touch browsers omit click when the target has just appeared after a turn.
+  let pagerTap;
+  pager.addEventListener('touchstart',event=>{
+    const button=event.target.closest('button');
+    const touch=event.touches[0];
+    pagerTap=event.touches.length===1 && button && !button.disabled
+      ? {button,x:touch.clientX,y:touch.clientY,id:touch.identifier,page:button.parentElement.dataset.page}:null;
+  },{passive:true});
+  pager.addEventListener('touchcancel',()=>{pagerTap=null});
+  pager.addEventListener('touchend',event=>{
+    const tap=pagerTap,touch=event.changedTouches[0];
+    pagerTap=null;
+    if(!tap || !event.cancelable || event.touches.length || touch.identifier!==tap.id ||
+       Math.hypot(touch.clientX-tap.x,touch.clientY-tap.y)>10 ||
+       tap.button.parentElement.dataset.page!==tap.page || !tap.button.contains(document.elementFromPoint(touch.clientX,touch.clientY)))return;
+    event.preventDefault();
+    tap.button.click();
+  },{passive:false});
   pager.addEventListener('click',event=>{
     event.stopPropagation();
     const button=event.target.closest('button');
@@ -1873,10 +2039,16 @@ function createAlbum(){
     const dx=event.clientX-start.x,dy=event.clientY-start.y;
     if(Math.abs(dx)<42||Math.abs(dx)<Math.abs(dy)*1.6)return;
     const stopTap=e=>{
-      if(e.pointerId===start.id||e.pointerType==='touch'){e.preventDefault();e.stopImmediatePropagation()}
+      if(e.pointerId===start.id && grid.contains(e.target)){e.preventDefault();e.stopImmediatePropagation()}
+    };
+    // A new contact is a real tap, even if the device reuses its pointer ID.
+    const clear=()=>{
+      document.removeEventListener('click',stopTap,true);
+      document.removeEventListener('pointerdown',clear,true);
     };
     document.addEventListener('click',stopTap,true);
-    setTimeout(()=>document.removeEventListener('click',stopTap,true),240);
+    document.addEventListener('pointerdown',clear,true);
+    setTimeout(clear,350);
     const arrow=pager.querySelector(dx<0?'[data-turn="1"]':'[data-turn="-1"]');
     if(!arrow.disabled)arrow.click();
   });
@@ -2260,6 +2432,7 @@ function openPurchaseDialog(button) {
 }
 let cardOrigin=null;
 function leaveCard(){
+  if(cardExit)return;
   if(cardOrigin)history.back();
   else {
     history.replaceState(null,'','#catalogo/'+$('#card-dialog').dataset.cardGame);
@@ -2279,6 +2452,7 @@ const cardDialog = createCardDialog({
   state, requestCards, reviewDrafts, $, esc, icon, languageName, dateLabel, shortDateLabel,
   favoriteMarkup, renderCardmarketPrice, toast,
   onOpen(card,product,language,mode,preservePosition){
+    cardExit?.cancel();cardExit=null;
     const page=$('#card-dialog');
     const entering=!location.hash.startsWith('#carta/');
     if(entering)cardOrigin={hash:location.hash,top:window.scrollY,trigger:document.activeElement};
@@ -2743,75 +2917,10 @@ window.addEventListener('storage', event => {
   }
   catch { toast('Impossibile leggere la selezione aggiornata.'); }
 });
-const guestImportDialog=$('#guest-import');
-const guestImportSession=STORAGE_KEY+'.guest-import';
-let guestOffer;
-async function guestBrowserId(){
-  const key=STORAGE_KEY+'.origin';
-  const read=()=>{
-    const saved=localStorage.getItem(key);
-    if(saved)return saved;
-    const origin=crypto.randomUUID();
-    localStorage.setItem(key,origin);
-    return origin;
-  };
-  return navigator.locks?navigator.locks.request(key,read):read();
-}
-async function offerGuestImport(scope){
-  if(!scope?.uid || scope.deleting || scope.importChecked)return;
-  scope.importChecked=true;
-  try { if(sessionStorage.getItem(guestImportSession)===scope.uid)return; } catch {}
-  const guest=loadCollection(localStorage).collection;
-  if(!guest.lists.some(list=>guestListHasContent(list,guest)))return;
-  const aliasKey=libraryStore.key(scope.uid)+'.legacy-imports';
-  let aliases={};
-  try { aliases=JSON.parse(localStorage.getItem(aliasKey)||'{}')||{}; } catch {}
-  const copies=await guestListCopies(guest,await guestBrowserId(),collection,aliases);
-  if(libraryStore.scope!==scope || scope.deleting)return;
-  if(Object.keys(aliases).length)localStorage.setItem(aliasKey,JSON.stringify(aliases));
-  const preview=[];
-  appendGuestLists(collection,copies,preview);
-  if(!preview.length)return;
-  guestOffer={scope,copies};
-  $('#guest-import-error').textContent='';
-  $('#guest-import-lists').replaceChildren(...preview.map(list=>{
-    const item=document.createElement('li');
-    const section=list.kind==='collection'?'Collezione':'Preferiti';
-    item.textContent=(globalThis.TCG_I18N?.t(section)||section)+' · '+list.name+' ('+(list.update?'+':'')+list.favorites.length+')';
-    return item;
-  }));
-  guestImportDialog.showModal();
-}
-guestImportDialog.addEventListener('close',()=>{
-  if(guestOffer?.scope===libraryStore.scope){
-    try { sessionStorage.setItem(guestImportSession,guestOffer.scope.uid); } catch {}
-  }
-  guestOffer=null;
-});
-$('#confirm-guest-import').addEventListener('click',()=>{
-  if(!guestOffer || guestOffer.scope!==libraryStore.scope || libraryLoading)return;
-  try {
-    // Recheck names and IDs against any updates received while the dialog was open.
-    const next=appendGuestLists(collection,guestOffer.copies);
-    globalThis.TCG_LIBRARIES.libraryChunks(next);
-    libraryStore.save(next);
-    collection=next;
-  } catch(error) {
-    $('#guest-import-error').textContent=error.message;
-    return;
-  }
-  guestImportDialog.close();
-  render();
-  toast('Liste ospite importate.');
-});
 window.addEventListener('tcg-account-changed', event => {
-  if(!event.detail.uid){
-    try { sessionStorage.removeItem(guestImportSession); } catch {}
-  }
   pendingAccount = event.detail;
   if (!libraryStore || libraryStore.scope?.uid === event.detail.uid) return;
-  guestOffer=null;
-  for (const id of ['guest-import','purchase-dialog','favorite-dialog','list-name-dialog','clear-list-dialog','delete-list-dialog']) if ($('#'+id).open) $('#'+id).close();
+  for (const id of ['delete-page-dialog','purchase-dialog','favorite-dialog','list-name-dialog','clear-list-dialog','delete-list-dialog']) if ($('#'+id).open) $('#'+id).close();
   libraryStore.switchAccount(event.detail.uid,() => event.detail.connect(event.detail.uid));
 });
 let restoredPreferenceUid, restoringAccountPreferences=false;
@@ -2861,7 +2970,6 @@ document.addEventListener('tcg:language-change', () => {
 globalThis.TCG_BEFORE_SIGN_OUT = rememberAccountPreferences;
 window.addEventListener('online', () => libraryStore?.retry());
 globalThis.TCG_SCAN_CATALOG = {
-  game:()=>state.game,
   async load(game){
     if(!await requestCatalog()) throw new Error('Catalogo non disponibile');
     await requestCards([game],undefined,false);
@@ -2953,6 +3061,8 @@ function requestCards(games,selection,prepareWorker=true) {
   });
 }
 function showCatalogError(error) {
+  clearResultPlaceholders($('#gallery'));
+  clearResultPlaceholders($('#illustrators-grid'));
   $('#route-loading').hidden=true;
   if (state.view !== 'home') {
     for (const id of ['expansions-page','illustrators-page','filters']) $('#'+id).hidden=true;
@@ -3017,13 +3127,12 @@ function initialize() {
     catch { toast('Preferiti non leggibili. Puoi ripristinare un backup.'); }
     globalThis.TCG_LIBRARIES.validate = validateLibrary;
     libraryStore = new globalThis.TCG_LIBRARIES.AccountLibraries({storage:localStorage,guestKey:STORAGE_KEY,empty:emptyLibrary,validate:globalThis.TCG_LIBRARIES.validate,
-      onChange(value,{uid,loading,fromServer}) {
+      onChange(value,{uid,loading}) {
         const changed = JSON.stringify(collection) !== JSON.stringify(value) || libraryLoading !== loading;
         collection = validateLibrary(value); libraryLoading = loading;
         accountCurrency=uid?(collection.currency||'EUR'):undefined;
         syncCurrency();
         restoreAccountPreferences(uid,loading);
-        if(fromServer)offerGuestImport(libraryStore.scope).catch(()=>toast('Impossibile importare le liste. Le copie ospite sono ancora disponibili.'));
         if (routeReady && changed) { render(); if (!$('#card-dialog').hidden) openCard(cardDialog.currentCardId,'refresh'); }
       },
       onStatus(message) { $('#library-status').textContent = message; $('#library-status').hidden = !message; },

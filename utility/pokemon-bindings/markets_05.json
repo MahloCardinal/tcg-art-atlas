@@ -29554,116 +29554,347 @@
           "artDistance": 2,
           "comparison": "Scansione originale CM confrontata: illustrazione, testo e numero; corretti i riferimenti preliminari discordanti."
         }
+      },
+      {
+        "cardId": "pk-cc_champion-s-path-007",
+        "idProduct": 499890,
+        "number": "7",
+        "catalogName": "Victini [Quick Draw | Combustion]",
+        "image": "cards/pokemon/CHAMPION_S_PATH/007.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3419",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/CPA/499890/499890.jpg",
+          "artDistance": 2,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 007/073 Normal — https://api.tcgdex.net/v2/en/cards/swsh3.5-7 — https://www.tcgplayer.com/product/223003"
+        }
+      },
+      {
+        "cardId": "pk-cc_champion-s-path-009",
+        "idProduct": 499900,
+        "number": "9",
+        "catalogName": "Sizzlipede [Bite | Combustion]",
+        "image": "cards/pokemon/CHAMPION_S_PATH/009.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3419",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/CPA/499900/499900.jpg",
+          "artDistance": 6,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 009/073 Normal — https://api.tcgdex.net/v2/en/cards/swsh3.5-9 — https://www.tcgplayer.com/product/223004"
+        }
+      },
+      {
+        "cardId": "pk-cc_champion-s-path-040",
+        "idProduct": 500055,
+        "number": "40",
+        "catalogName": "Liepard [Limber | Slashing Claw]",
+        "image": "cards/pokemon/CHAMPION_S_PATH/040.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3419",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/CPA/500055/500055.jpg",
+          "artDistance": 6,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 040/073 Normal — https://api.tcgdex.net/v2/en/cards/swsh3.5-40 — https://www.tcgplayer.com/product/223040"
+        }
+      },
+      {
+        "cardId": "pk-cc_champion-s-path-050",
+        "idProduct": 500105,
+        "number": "50",
+        "catalogName": "Bede",
+        "image": "cards/pokemon/CHAMPION_S_PATH/050.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3419",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/CPA/500105/500105.jpg",
+          "artDistance": 8,
+          "comparison": "Nome univoco nella raccolta CM. 050/073 Normal — https://api.tcgdex.net/v2/en/cards/swsh3.5-50 — https://www.tcgplayer.com/product/223050"
+        }
+      },
+      {
+        "cardId": "pk-cc_champion-s-path-051",
+        "idProduct": 500110,
+        "number": "51",
+        "catalogName": "Full Heal",
+        "image": "cards/pokemon/CHAMPION_S_PATH/051.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3419",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/CPA/500110/500110.jpg",
+          "artDistance": 6,
+          "comparison": "Nome univoco nella raccolta CM. 051/073 Normal — https://api.tcgdex.net/v2/en/cards/swsh3.5-51 — https://www.tcgplayer.com/product/223051"
+        }
+      },
+      {
+        "cardId": "pk-cc_champion-s-path-052",
+        "idProduct": 500115,
+        "number": "52",
+        "catalogName": "Great Ball",
+        "image": "cards/pokemon/CHAMPION_S_PATH/052.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3419",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/CPA/500115/500115.jpg",
+          "artDistance": 6,
+          "comparison": "Nome univoco nella raccolta CM. 052/073 Normal — https://api.tcgdex.net/v2/en/cards/swsh3.5-52 — https://www.tcgplayer.com/product/223052"
+        }
+      },
+      {
+        "cardId": "pk-cc_champion-s-path-054",
+        "idProduct": 500125,
+        "number": "54",
+        "catalogName": "Hyper Potion",
+        "image": "cards/pokemon/CHAMPION_S_PATH/054.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3419",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/CPA/500125/500125.jpg",
+          "artDistance": 6,
+          "comparison": "Nome univoco nella raccolta CM. 054/073 Normal — https://api.tcgdex.net/v2/en/cards/swsh3.5-54 — https://www.tcgplayer.com/product/223054"
+        }
+      },
+      {
+        "cardId": "pk-cc_champion-s-path-056",
+        "idProduct": 500135,
+        "number": "56",
+        "catalogName": "Marnie",
+        "image": "cards/pokemon/CHAMPION_S_PATH/056.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3419",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/CPA/500135/500135.jpg",
+          "artDistance": 6,
+          "comparison": "Nome univoco nella raccolta CM. 056/073 Holofoil — https://api.tcgdex.net/v2/en/cards/swsh3.5-56 — https://www.tcgplayer.com/product/223056"
+        }
+      },
+      {
+        "cardId": "pk-cc_champion-s-path-057",
+        "idProduct": 500140,
+        "number": "57",
+        "catalogName": "Milo",
+        "image": "cards/pokemon/CHAMPION_S_PATH/057.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3419",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/CPA/500140/500140.jpg",
+          "artDistance": 6,
+          "comparison": "Nome univoco nella raccolta CM. 057/073 Normal — https://api.tcgdex.net/v2/en/cards/swsh3.5-57 — https://www.tcgplayer.com/product/223057"
+        }
+      },
+      {
+        "cardId": "pk-cc_champion-s-path-059",
+        "idProduct": 500150,
+        "number": "59",
+        "catalogName": "Poké Ball",
+        "image": "cards/pokemon/CHAMPION_S_PATH/059.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3419",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/CPA/500150/500150.jpg",
+          "artDistance": 4,
+          "comparison": "Nome univoco nella raccolta CM. 059/073 Normal — https://api.tcgdex.net/v2/en/cards/swsh3.5-59 — https://www.tcgplayer.com/product/223059"
+        }
+      },
+      {
+        "cardId": "pk-cc_champion-s-path-060",
+        "idProduct": 500155,
+        "number": "60",
+        "catalogName": "Pokémon Center Lady",
+        "image": "cards/pokemon/CHAMPION_S_PATH/060.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3419",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/CPA/500155/500155.jpg",
+          "artDistance": 4,
+          "comparison": "Nome univoco nella raccolta CM. 060/073 Normal — https://api.tcgdex.net/v2/en/cards/swsh3.5-60 — https://www.tcgplayer.com/product/223060"
+        }
+      },
+      {
+        "cardId": "pk-cc_champion-s-path-061",
+        "idProduct": 500160,
+        "number": "61",
+        "catalogName": "Potion",
+        "image": "cards/pokemon/CHAMPION_S_PATH/061.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3419",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/CPA/500160/500160.jpg",
+          "artDistance": 4,
+          "comparison": "Nome univoco nella raccolta CM. 061/073 Normal — https://api.tcgdex.net/v2/en/cards/swsh3.5-61 — https://www.tcgplayer.com/product/223061"
+        }
+      },
+      {
+        "cardId": "pk-cc_champion-s-path-063",
+        "idProduct": 500170,
+        "number": "63",
+        "catalogName": "Rotom Bike",
+        "image": "cards/pokemon/CHAMPION_S_PATH/063.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3419",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/CPA/500170/500170.jpg",
+          "artDistance": 6,
+          "comparison": "Nome univoco nella raccolta CM. 063/073 Normal — https://api.tcgdex.net/v2/en/cards/swsh3.5-63 — https://www.tcgplayer.com/product/223063"
+        }
+      },
+      {
+        "cardId": "pk-cc_champion-s-path-064",
+        "idProduct": 500175,
+        "number": "64",
+        "catalogName": "Rotom Phone",
+        "image": "cards/pokemon/CHAMPION_S_PATH/064.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3419",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/CPA/500175/500175.jpg",
+          "artDistance": 6,
+          "comparison": "Nome univoco nella raccolta CM. 064/073 Normal — https://api.tcgdex.net/v2/en/cards/swsh3.5-64 — https://www.tcgplayer.com/product/223064"
+        }
+      },
+      {
+        "cardId": "pk-cc_champion-s-path-065",
+        "idProduct": 500180,
+        "number": "65",
+        "catalogName": "Sonia",
+        "image": "cards/pokemon/CHAMPION_S_PATH/065.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3419",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/CPA/500180/500180.jpg",
+          "artDistance": 4,
+          "comparison": "Nome univoco nella raccolta CM. 065/073 Normal — https://api.tcgdex.net/v2/en/cards/swsh3.5-65 — https://www.tcgplayer.com/product/223065"
+        }
+      },
+      {
+        "cardId": "pk-cc_champion-s-path-067",
+        "idProduct": 500190,
+        "number": "67",
+        "catalogName": "Team Yell Grunt",
+        "image": "cards/pokemon/CHAMPION_S_PATH/067.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3419",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/CPA/500190/500190.jpg",
+          "artDistance": 6,
+          "comparison": "Nome univoco nella raccolta CM. 067/073 Normal — https://api.tcgdex.net/v2/en/cards/swsh3.5-67 — https://www.tcgplayer.com/product/223067"
+        }
+      },
+      {
+        "cardId": "pk-cc_champion-s-path-068",
+        "idProduct": 500195,
+        "number": "68",
+        "catalogName": "Turffield Stadium",
+        "image": "cards/pokemon/CHAMPION_S_PATH/068.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3419",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/CPA/500195/500195.jpg",
+          "artDistance": 2,
+          "comparison": "Nome univoco nella raccolta CM. 068/073 Normal — https://api.tcgdex.net/v2/en/cards/swsh3.5-68 — https://www.tcgplayer.com/product/223939"
+        }
+      },
+      {
+        "cardId": "pk-cc_champion-s-path-038",
+        "idProduct": 500045,
+        "number": "38",
+        "catalogName": "Absol [Dark Cutter]",
+        "image": "cards/pokemon/CHAMPION_S_PATH/038.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3419",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/CPA/500045/500045.jpg",
+          "artDistance": 8,
+          "comparison": "Scansione CM e stampa locale, numero 038/073 e finitura Normal. https://www.tcgplayer.com/product/223038"
+        }
+      },
+      {
+        "cardId": "pk-cc_champion-s-path-039",
+        "idProduct": 500050,
+        "number": "39",
+        "catalogName": "Purrloin [Dig Claws | Fake Out]",
+        "image": "cards/pokemon/CHAMPION_S_PATH/039.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3419",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/CPA/500050/500050.jpg",
+          "artDistance": 4,
+          "comparison": "Scansione CM e stampa locale, numero 039/073 e finitura Normal. https://www.tcgplayer.com/product/223039"
+        }
+      },
+      {
+        "cardId": "pk-cc_champion-s-path-055",
+        "idProduct": 500130,
+        "number": "55",
+        "catalogName": "Kabu",
+        "image": "cards/pokemon/CHAMPION_S_PATH/055.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3419",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/CPA/500130/500130.jpg",
+          "artDistance": 2,
+          "comparison": "Scansione CM e stampa locale, numero 055/073 e finitura Normal. https://www.tcgplayer.com/product/223055"
+        }
+      },
+      {
+        "cardId": "pk-cc_champion-s-path-058",
+        "idProduct": 500145,
+        "number": "58",
+        "catalogName": "Piers",
+        "image": "cards/pokemon/CHAMPION_S_PATH/058.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3419",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/CPA/500145/500145.jpg",
+          "artDistance": 4,
+          "comparison": "Scansione CM e stampa locale, numero 058/073 e finitura Normal. https://www.tcgplayer.com/product/223058"
+        }
       }
     ],
     "unlisted": [
       {
-        "cardId": "pk-cc_champion-s-path-007",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_champion-s-path-009",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_champion-s-path-038",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_champion-s-path-039",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_champion-s-path-040",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_champion-s-path-050",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_champion-s-path-051",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_champion-s-path-052",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_champion-s-path-054",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_champion-s-path-055",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_champion-s-path-056",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_champion-s-path-057",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_champion-s-path-058",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_champion-s-path-059",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_champion-s-path-060",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_champion-s-path-061",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
         "cardId": "pk-cc_champion-s-path-062",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_champion-s-path-063",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_champion-s-path-064",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_champion-s-path-065",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_champion-s-path-067",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_champion-s-path-068",
         "language": "en",
         "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
       }
@@ -38601,110 +38832,329 @@
           "artDistance": 6,
           "comparison": "Scansione originale CM confrontata: illustrazione, testo e numero; corretti i riferimenti preliminari discordanti."
         }
-      }
-    ],
-    "unlisted": [
-      {
-        "cardId": "pk-cc_shining-fates-006",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_shining-fates-008",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
       },
       {
         "cardId": "pk-cc_shining-fates-009",
+        "idProduct": 539068,
+        "number": "9",
+        "catalogName": "Dhelmise V [Anchor Anger | Giga Hammer]",
+        "image": "cards/pokemon/SHINING_FATES/009.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3630",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SHF/539068/539068.jpg",
+          "artDistance": 4,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 009/072 Holofoil — https://api.tcgdex.net/v2/en/cards/swsh4.5-9 — https://www.tcgplayer.com/product/232376"
+        }
       },
       {
         "cardId": "pk-cc_shining-fates-010",
+        "idProduct": 539073,
+        "number": "10",
+        "catalogName": "Dhelmise VMAX [Swinging Chain | Max Anchor]",
+        "image": "cards/pokemon/SHINING_FATES/010.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_shining-fates-011",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_shining-fates-013",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_shining-fates-018",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_shining-fates-030",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3630",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SHF/539073/539073.jpg",
+          "artDistance": 8,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 010/072 Holofoil — https://api.tcgdex.net/v2/en/cards/swsh4.5-10 — https://www.tcgplayer.com/product/232380"
+        }
       },
       {
         "cardId": "pk-cc_shining-fates-031",
+        "idProduct": 539178,
+        "number": "31",
+        "catalogName": "Shinx [Under Pressure]",
+        "image": "cards/pokemon/SHINING_FATES/031.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3630",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SHF/539178/539178.jpg",
+          "artDistance": 6,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 031/072 Normal — https://api.tcgdex.net/v2/en/cards/swsh4.5-31 — https://www.tcgplayer.com/product/232455"
+        }
       },
       {
         "cardId": "pk-cc_shining-fates-033",
+        "idProduct": 539188,
+        "number": "33",
+        "catalogName": "Luxray [Raid | Head Bolt]",
+        "image": "cards/pokemon/SHINING_FATES/033.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_shining-fates-037",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_shining-fates-042",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3630",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SHF/539188/539188.jpg",
+          "artDistance": 4,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 033/072 Holofoil — https://api.tcgdex.net/v2/en/cards/swsh4.5-33 — https://www.tcgplayer.com/product/232463"
+        }
       },
       {
         "cardId": "pk-cc_shining-fates-044",
+        "idProduct": 539243,
+        "number": "44",
+        "catalogName": "Crobat V [Dark Asset | Venomous Fang]",
+        "image": "cards/pokemon/SHINING_FATES/044.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3630",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SHF/539243/539243.jpg",
+          "artDistance": 2,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 044/072 Holofoil — https://api.tcgdex.net/v2/en/cards/swsh4.5-44 — https://www.tcgplayer.com/product/232512"
+        }
+      },
+      {
+        "cardId": "pk-cc_shining-fates-006",
+        "idProduct": 539053,
+        "number": "6",
+        "catalogName": "Rowlet [Sky Circus | Wind Shard]",
+        "image": "cards/pokemon/SHINING_FATES/006.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3630",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SHF/539053/539053.jpg",
+          "artDistance": 6,
+          "comparison": "Scansione CM e stampa locale, numero 006/072 e finitura Normal. https://www.tcgplayer.com/product/232364"
+        }
+      },
+      {
+        "cardId": "pk-cc_shining-fates-008",
+        "idProduct": 539063,
+        "number": "8",
+        "catalogName": "Decidueye [Deep Forest Camo | Splitting Arrow]",
+        "image": "cards/pokemon/SHINING_FATES/008.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3630",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SHF/539063/539063.jpg",
+          "artDistance": 2,
+          "comparison": "Scansione CM e stampa locale, numero 008/072 e finitura Holofoil. https://www.tcgplayer.com/product/232372"
+        }
+      },
+      {
+        "cardId": "pk-cc_shining-fates-011",
+        "idProduct": 539078,
+        "number": "11",
+        "catalogName": "Grookey [Fury Swipes]",
+        "image": "cards/pokemon/SHINING_FATES/011.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3630",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SHF/539078/539078.jpg",
+          "artDistance": 4,
+          "comparison": "Scansione CM e stampa locale, numero 011/072 e finitura Normal. https://www.tcgplayer.com/product/232381"
+        }
+      },
+      {
+        "cardId": "pk-cc_shining-fates-013",
+        "idProduct": 539088,
+        "number": "13",
+        "catalogName": "Rillaboom [Voltage Beat | Hammer In]",
+        "image": "cards/pokemon/SHINING_FATES/013.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3630",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SHF/539088/539088.jpg",
+          "artDistance": 4,
+          "comparison": "Scansione CM e stampa locale, numero 013/072 e finitura Holofoil. https://www.tcgplayer.com/product/232389"
+        }
+      },
+      {
+        "cardId": "pk-cc_shining-fates-018",
+        "idProduct": 539113,
+        "number": "18",
+        "catalogName": "Cinderace V [Field Runner | Crimson Legs]",
+        "image": "cards/pokemon/SHINING_FATES/018.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3630",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SHF/539113/539113.jpg",
+          "artDistance": 6,
+          "comparison": "Scansione CM e stampa locale, numero 018/072 e finitura Holofoil. https://www.tcgplayer.com/product/232406"
+        }
+      },
+      {
+        "cardId": "pk-cc_shining-fates-030",
+        "idProduct": 539173,
+        "number": "30",
+        "catalogName": "Frosmoth [Ice Dance | Aurora Beam]",
+        "image": "cards/pokemon/SHINING_FATES/030.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3630",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SHF/539173/539173.jpg",
+          "artDistance": 4,
+          "comparison": "Scansione CM e stampa locale, numero 030/072 e finitura Holofoil. https://www.tcgplayer.com/product/232448"
+        }
+      },
+      {
+        "cardId": "pk-cc_shining-fates-037",
+        "idProduct": 539208,
+        "number": "37",
+        "catalogName": "Morpeko V [Spark | Electro Wheel]",
+        "image": "cards/pokemon/SHINING_FATES/037.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3630",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SHF/539208/539208.jpg",
+          "artDistance": 8,
+          "comparison": "Scansione CM e stampa locale, numero 037/072 e finitura Holofoil. https://www.tcgplayer.com/product/232475"
+        }
+      },
+      {
+        "cardId": "pk-cc_shining-fates-042",
+        "idProduct": 539233,
+        "number": "42",
+        "catalogName": "Galarian Weezing [Neutralizing Gas | Severe Poison]",
+        "image": "cards/pokemon/SHINING_FATES/042.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3630",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SHF/539233/539233.jpg",
+          "artDistance": 6,
+          "comparison": "Scansione CM e stampa locale, numero 042/072 e finitura Holofoil. https://www.tcgplayer.com/product/232505"
+        }
       },
       {
         "cardId": "pk-cc_shining-fates-047",
+        "idProduct": 539258,
+        "number": "47",
+        "catalogName": "Nickit [Instigate]",
+        "image": "cards/pokemon/SHINING_FATES/047.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3630",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SHF/539258/539258.jpg",
+          "artDistance": 4,
+          "comparison": "Scansione CM e stampa locale, numero 047/072 e finitura Normal. https://www.tcgplayer.com/product/232520"
+        }
       },
       {
         "cardId": "pk-cc_shining-fates-054",
+        "idProduct": 539293,
+        "number": "54",
+        "catalogName": "Cramorant V [Beak Catch | Spit Shot]",
+        "image": "cards/pokemon/SHINING_FATES/054.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3630",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SHF/539293/539293.jpg",
+          "artDistance": 4,
+          "comparison": "Scansione CM e stampa locale, numero 054/072 e finitura Holofoil. https://www.tcgplayer.com/product/232532"
+        }
       },
       {
         "cardId": "pk-cc_shining-fates-sv105",
+        "idProduct": 539913,
+        "number": "SV105",
+        "catalogName": "Rillaboom V [Forest Feast | Wood Hammer]",
+        "image": "cards/pokemon/SHINING_FATES/SV105.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3630",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SHF/539913/539913.jpg",
+          "artDistance": 4,
+          "comparison": "Scansione CM e stampa locale, numero SV105/SV122 e finitura Holofoil. https://www.tcgplayer.com/product/232494"
+        }
       },
       {
         "cardId": "pk-cc_shining-fates-sv108",
+        "idProduct": 539928,
+        "number": "SV108",
+        "catalogName": "Centiskorch V [Radiating Heat | Burning Train]",
+        "image": "cards/pokemon/SHINING_FATES/SV108.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3630",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SHF/539928/539928.jpg",
+          "artDistance": 4,
+          "comparison": "Scansione CM e stampa locale, numero SV108/SV122 e finitura Holofoil. https://www.tcgplayer.com/product/232498"
+        }
       },
       {
         "cardId": "pk-cc_shining-fates-sv112",
+        "idProduct": 539948,
+        "number": "SV112",
+        "catalogName": "Toxtricity V [Poison Jab | Electric Riot]",
+        "image": "cards/pokemon/SHINING_FATES/SV112.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3630",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SHF/539948/539948.jpg",
+          "artDistance": 6,
+          "comparison": "Scansione CM e stampa locale, numero SV112/SV122 e finitura Holofoil. https://www.tcgplayer.com/product/232504"
+        }
       },
       {
         "cardId": "pk-cc_shining-fates-sv114",
+        "idProduct": 539958,
+        "number": "SV114",
+        "catalogName": "Indeedee V [Watch Over | Psychic]",
+        "image": "cards/pokemon/SHINING_FATES/SV114.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3630",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SHF/539958/539958.jpg",
+          "artDistance": 2,
+          "comparison": "Scansione CM e stampa locale, numero SV114/SV122 e finitura Holofoil. https://www.tcgplayer.com/product/232507"
+        }
       },
       {
         "cardId": "pk-cc_shining-fates-sv115",
+        "idProduct": 539963,
+        "number": "SV115",
+        "catalogName": "Falinks V [Iron Defense Formation | Giga Impact]",
+        "image": "cards/pokemon/SHINING_FATES/SV115.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=3630",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SHF/539963/539963.jpg",
+          "artDistance": 6,
+          "comparison": "Scansione CM e stampa locale, numero SV115/SV122 e finitura Holofoil. https://www.tcgplayer.com/product/232508"
+        }
       }
     ],
+    "unlisted": [],
     "japaneseSources": []
   },
   "cc_battle-styles": {
@@ -60148,16 +60598,27 @@
           "artDistance": 2,
           "comparison": "Scansione originale CM confrontata: illustrazione, testo e numero; corretti i riferimenti preliminari discordanti."
         }
+      },
+      {
+        "cardId": "pk-cc_celebrations-006",
+        "idProduct": 576751,
+        "number": "6",
+        "catalogName": "Flying Pikachu V [Thunder Shock | Fly]",
+        "image": "cards/pokemon/CELEBRATIONS/006.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=4347",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/CEL/576751/576751.jpg",
+          "artDistance": 8,
+          "comparison": "Scansione CM e stampa locale, numero 006/025 e finitura Holofoil. https://www.tcgplayer.com/product/250304"
+        }
       }
     ],
     "unlisted": [
       {
         "cardId": "pk-cc_celebrations-005",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_celebrations-006",
         "language": "en",
         "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
       }
@@ -102800,71 +103261,203 @@
           "matchedBy": "source-and-unique-name",
           "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5156"
         }
+      },
+      {
+        "cardId": "pk-cc_crown-zenith-018",
+        "idProduct": 691735,
+        "number": "18",
+        "catalogName": "Charizard V [Incinerate | Heat Blast]",
+        "image": "cards/pokemon/CROWN_ZENITH/018.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5201",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/CRZ/691735/691735.jpg",
+          "artDistance": 6,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 018/159 Holofoil — https://api.tcgdex.net/v2/en/cards/swsh12.5-018 — https://www.tcgplayer.com/product/478090"
+        }
+      },
+      {
+        "cardId": "pk-cc_crown-zenith-020",
+        "idProduct": 691737,
+        "number": "20",
+        "catalogName": "Radiant Charizard [Excited Heart | Combustion Blast]",
+        "image": "cards/pokemon/CROWN_ZENITH/020.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5201",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/CRZ/691737/691737.jpg",
+          "artDistance": 2,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 020/159 Holofoil — https://api.tcgdex.net/v2/en/cards/swsh12.5-020 — https://www.tcgplayer.com/product/478098"
+        }
+      },
+      {
+        "cardId": "pk-cc_crown-zenith-125",
+        "idProduct": 691844,
+        "number": "125",
+        "catalogName": "Crushing Hammer",
+        "image": "cards/pokemon/CROWN_ZENITH/125.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5201",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/CRZ/691844/691844.jpg",
+          "artDistance": 4,
+          "comparison": "Nome univoco nella raccolta CM. 125/159 Normal — https://api.tcgdex.net/v2/en/cards/swsh12.5-125 — https://www.tcgplayer.com/product/478166"
+        }
+      },
+      {
+        "cardId": "pk-cc_crown-zenith-127",
+        "idProduct": 691846,
+        "number": "127",
+        "catalogName": "Energy Retrieval",
+        "image": "cards/pokemon/CROWN_ZENITH/127.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5201",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/CRZ/691846/691846.jpg",
+          "artDistance": 0,
+          "comparison": "Nome univoco nella raccolta CM. 127/159 Normal — https://api.tcgdex.net/v2/en/cards/swsh12.5-127 — https://www.tcgplayer.com/product/478174"
+        }
+      },
+      {
+        "cardId": "pk-cc_crown-zenith-128",
+        "idProduct": 691847,
+        "number": "128",
+        "catalogName": "Energy Search",
+        "image": "cards/pokemon/CROWN_ZENITH/128.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5201",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/CRZ/691847/691847.jpg",
+          "artDistance": 8,
+          "comparison": "Nome univoco nella raccolta CM. 128/159 Normal — https://api.tcgdex.net/v2/en/cards/swsh12.5-128 — https://www.tcgplayer.com/product/478176"
+        }
+      },
+      {
+        "cardId": "pk-cc_crown-zenith-132",
+        "idProduct": 691851,
+        "number": "132",
+        "catalogName": "Great Ball",
+        "image": "cards/pokemon/CROWN_ZENITH/132.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5201",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/CRZ/691851/691851.jpg",
+          "artDistance": 6,
+          "comparison": "Nome univoco nella raccolta CM. 132/159 Normal — https://api.tcgdex.net/v2/en/cards/swsh12.5-132 — https://www.tcgplayer.com/product/478184"
+        }
+      },
+      {
+        "cardId": "pk-cc_crown-zenith-137",
+        "idProduct": 691856,
+        "number": "137",
+        "catalogName": "Poké Ball",
+        "image": "cards/pokemon/CROWN_ZENITH/137.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5201",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/CRZ/691856/691856.jpg",
+          "artDistance": 6,
+          "comparison": "Nome univoco nella raccolta CM. 137/159 Normal — https://api.tcgdex.net/v2/en/cards/swsh12.5-137 — https://www.tcgplayer.com/product/478191"
+        }
+      },
+      {
+        "cardId": "pk-cc_crown-zenith-138",
+        "idProduct": 691857,
+        "number": "138",
+        "catalogName": "Pokémon Catcher",
+        "image": "cards/pokemon/CROWN_ZENITH/138.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5201",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/CRZ/691857/691857.jpg",
+          "artDistance": 2,
+          "comparison": "Nome univoco nella raccolta CM. 138/159 Normal — https://api.tcgdex.net/v2/en/cards/swsh12.5-138 — https://www.tcgplayer.com/product/478192"
+        }
+      },
+      {
+        "cardId": "pk-cc_crown-zenith-139",
+        "idProduct": 691858,
+        "number": "139",
+        "catalogName": "Potion",
+        "image": "cards/pokemon/CROWN_ZENITH/139.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5201",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/CRZ/691858/691858.jpg",
+          "artDistance": 6,
+          "comparison": "Nome univoco nella raccolta CM. 139/159 Normal — https://api.tcgdex.net/v2/en/cards/swsh12.5-139 — https://www.tcgplayer.com/product/478194"
+        }
+      },
+      {
+        "cardId": "pk-cc_crown-zenith-141",
+        "idProduct": 691860,
+        "number": "141",
+        "catalogName": "Rare Candy",
+        "image": "cards/pokemon/CROWN_ZENITH/141.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5201",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/CRZ/691860/691860.jpg",
+          "artDistance": 4,
+          "comparison": "Nome univoco nella raccolta CM. 141/159 Normal — https://api.tcgdex.net/v2/en/cards/swsh12.5-141 — https://www.tcgplayer.com/product/478198"
+        }
+      },
+      {
+        "cardId": "pk-cc_crown-zenith-022",
+        "idProduct": 691739,
+        "number": "22",
+        "catalogName": "Simisear V [Bursting Power | Flare Juggling]",
+        "image": "cards/pokemon/CROWN_ZENITH/022.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5201",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/CRZ/691739/691739.jpg",
+          "artDistance": 6,
+          "comparison": "Scansione CM e stampa locale, numero 022/159 e finitura Holofoil. https://www.tcgplayer.com/product/478102"
+        }
+      },
+      {
+        "cardId": "pk-cc_crown-zenith-045",
+        "idProduct": 691762,
+        "number": "45",
+        "catalogName": "Rotom V [Instant Charge | Scrap Short]",
+        "image": "cards/pokemon/CROWN_ZENITH/045.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5201",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/CRZ/691762/691762.jpg",
+          "artDistance": 6,
+          "comparison": "Scansione CM e stampa locale, numero 045/159 e finitura Holofoil. https://www.tcgplayer.com/product/478150"
+        }
       }
     ],
     "unlisted": [
       {
-        "cardId": "pk-cc_crown-zenith-018",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_crown-zenith-020",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_crown-zenith-022",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_crown-zenith-045",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
         "cardId": "pk-cc_crown-zenith-100",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_crown-zenith-125",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_crown-zenith-127",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_crown-zenith-128",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_crown-zenith-132",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_crown-zenith-137",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_crown-zenith-138",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_crown-zenith-139",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_crown-zenith-141",
         "language": "en",
         "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
       },

@@ -11187,340 +11187,1065 @@
           "artDistance": 6,
           "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
         }
-      }
-    ],
-    "unlisted": [
+      },
       {
         "cardId": "pk-cc_prismatic-evolutions-004",
+        "idProduct": 805393,
+        "number": "4",
+        "catalogName": "Budew [Itchy Pollen]",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/004.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805393/805393.jpg",
+          "artDistance": 6,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 004/131 Normal — https://api.tcgdex.net/v2/en/cards/sv08.5-004 — https://www.tcgplayer.com/product/610359"
+        }
       },
       {
         "cardId": "pk-cc_prismatic-evolutions-005",
+        "idProduct": 805394,
+        "number": "5",
+        "catalogName": "Leafeon [Leaflet Blessings | Solar Beam]",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/005.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805394/805394.jpg",
+          "artDistance": 2,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 005/131 Holofoil — https://api.tcgdex.net/v2/en/cards/sv08.5-005 — https://www.tcgplayer.com/product/610360"
+        }
       },
       {
         "cardId": "pk-cc_prismatic-evolutions-007",
+        "idProduct": 805396,
+        "number": "7",
+        "catalogName": "Cottonee [Triple Spin]",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/007.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805396/805396.jpg",
+          "artDistance": 8,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 007/131 Normal — https://api.tcgdex.net/v2/en/cards/sv08.5-007 — https://www.tcgplayer.com/product/610362"
+        }
       },
       {
         "cardId": "pk-cc_prismatic-evolutions-008",
+        "idProduct": 805397,
+        "number": "8",
+        "catalogName": "Whimsicott [Wafting Heal | Seed Bomb]",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/008.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805397/805397.jpg",
+          "artDistance": 4,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 008/131 Holofoil — https://api.tcgdex.net/v2/en/cards/sv08.5-008 — https://www.tcgplayer.com/product/610363"
+        }
       },
       {
         "cardId": "pk-cc_prismatic-evolutions-009",
+        "idProduct": 805398,
+        "number": "9",
+        "catalogName": "Applin [Spray Fluid]",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/009.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805398/805398.jpg",
+          "artDistance": 6,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 009/131 Normal — https://api.tcgdex.net/v2/en/cards/sv08.5-009 — https://www.tcgplayer.com/product/610364"
+        }
       },
       {
         "cardId": "pk-cc_prismatic-evolutions-010",
+        "idProduct": 805399,
+        "number": "10",
+        "catalogName": "Dipplin [Festival Lead | Do the Wave]",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/010.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805399/805399.jpg",
+          "artDistance": 4,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 010/131 Normal — https://api.tcgdex.net/v2/en/cards/sv08.5-010 — https://www.tcgplayer.com/product/610365"
+        }
       },
       {
         "cardId": "pk-cc_prismatic-evolutions-011",
+        "idProduct": 805400,
+        "number": "11",
+        "catalogName": "Hydrapple ex [Ripening Charge | Syrup Storm]",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/011.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805400/805400.jpg",
+          "artDistance": 6,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 011/131 Holofoil — https://api.tcgdex.net/v2/en/cards/sv08.5-011 — https://www.tcgplayer.com/product/610366"
+        }
       },
       {
         "cardId": "pk-cc_prismatic-evolutions-013",
+        "idProduct": 805402,
+        "number": "13",
+        "catalogName": "Flareon [Destructive Flame | Fighting Blaze]",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/013.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_prismatic-evolutions-017",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805402/805402.jpg",
+          "artDistance": 4,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 013/131 Holofoil — https://api.tcgdex.net/v2/en/cards/sv08.5-013 — https://www.tcgplayer.com/product/610368"
+        }
       },
       {
         "cardId": "pk-cc_prismatic-evolutions-020",
+        "idProduct": 805409,
+        "number": "20",
+        "catalogName": "Goldeen [Festival Lead | Whirlpool]",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/020.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805409/805409.jpg",
+          "artDistance": 6,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 020/131 Normal — https://api.tcgdex.net/v2/en/cards/sv08.5-020 — https://www.tcgplayer.com/product/610375"
+        }
       },
       {
         "cardId": "pk-cc_prismatic-evolutions-022",
+        "idProduct": 805411,
+        "number": "22",
+        "catalogName": "Vaporeon [Spiral Drain | Fighting Whirlpool]",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/022.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805411/805411.jpg",
+          "artDistance": 2,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 022/131 Holofoil — https://api.tcgdex.net/v2/en/cards/sv08.5-022 — https://www.tcgplayer.com/product/610377"
+        }
       },
       {
         "cardId": "pk-cc_prismatic-evolutions-025",
+        "idProduct": 805414,
+        "number": "25",
+        "catalogName": "Glaceon [Permeating Chill | Icicle Missile]",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/025.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_prismatic-evolutions-027",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805414/805414.jpg",
+          "artDistance": 2,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 025/131 Holofoil — https://api.tcgdex.net/v2/en/cards/sv08.5-025 — https://www.tcgplayer.com/product/610380"
+        }
       },
       {
         "cardId": "pk-cc_prismatic-evolutions-029",
+        "idProduct": 805418,
+        "number": "29",
+        "catalogName": "Jolteon [Linear Attack | Fighting Lightning]",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/029.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_prismatic-evolutions-031",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805418/805418.jpg",
+          "artDistance": 6,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 029/131 Holofoil — https://api.tcgdex.net/v2/en/cards/sv08.5-029 — https://www.tcgplayer.com/product/610384"
+        }
       },
       {
         "cardId": "pk-cc_prismatic-evolutions-032",
+        "idProduct": 805421,
+        "number": "32",
+        "catalogName": "Iron Thorns ex [Initialization | Volt Cyclone]",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/032.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805421/805421.jpg",
+          "artDistance": 4,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 032/131 Holofoil — https://api.tcgdex.net/v2/en/cards/sv08.5-032 — https://www.tcgplayer.com/product/610387"
+        }
       },
       {
         "cardId": "pk-cc_prismatic-evolutions-035",
+        "idProduct": 805424,
+        "number": "35",
+        "catalogName": "Duskull [Come and Get You | Mumble]",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/035.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805424/805424.jpg",
+          "artDistance": 4,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 035/131 Normal — https://api.tcgdex.net/v2/en/cards/sv08.5-035 — https://www.tcgplayer.com/product/610390"
+        }
       },
       {
         "cardId": "pk-cc_prismatic-evolutions-036",
+        "idProduct": 805425,
+        "number": "36",
+        "catalogName": "Dusclops [Cursed Blast | Will-O-Wisp]",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/036.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805425/805425.jpg",
+          "artDistance": 10,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 036/131 Normal — https://api.tcgdex.net/v2/en/cards/sv08.5-036 — https://www.tcgplayer.com/product/610391"
+        }
       },
       {
         "cardId": "pk-cc_prismatic-evolutions-037",
+        "idProduct": 805426,
+        "number": "37",
+        "catalogName": "Dusknoir [Cursed Blast | Shadow Bind]",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/037.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805426/805426.jpg",
+          "artDistance": 4,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 037/131 Holofoil — https://api.tcgdex.net/v2/en/cards/sv08.5-037 — https://www.tcgplayer.com/product/610392"
+        }
       },
       {
         "cardId": "pk-cc_prismatic-evolutions-042",
+        "idProduct": 805431,
+        "number": "42",
+        "catalogName": "Scream Tail [Slap | Roaring Scream]",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/042.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805431/805431.jpg",
+          "artDistance": 2,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 042/131 Normal — https://api.tcgdex.net/v2/en/cards/sv08.5-042 — https://www.tcgplayer.com/product/610397"
+        }
       },
       {
         "cardId": "pk-cc_prismatic-evolutions-043",
+        "idProduct": 805432,
+        "number": "43",
+        "catalogName": "Flutter Mane [Midnight Fluttering | Hex Hurl]",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/043.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805432/805432.jpg",
+          "artDistance": 8,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 043/131 Holofoil — https://api.tcgdex.net/v2/en/cards/sv08.5-043 — https://www.tcgplayer.com/product/610398"
+        }
       },
       {
         "cardId": "pk-cc_prismatic-evolutions-044",
+        "idProduct": 805433,
+        "number": "44",
+        "catalogName": "Munkidori [Adrena-Brain | Mind Bend]",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/044.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805433/805433.jpg",
+          "artDistance": 6,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 044/131 Holofoil — https://api.tcgdex.net/v2/en/cards/sv08.5-044 — https://www.tcgplayer.com/product/610399"
+        }
       },
       {
         "cardId": "pk-cc_prismatic-evolutions-045",
+        "idProduct": 805434,
+        "number": "45",
+        "catalogName": "Fezandipiti [Adrena-Pheromone | Energy Feather]",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/045.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805434/805434.jpg",
+          "artDistance": 10,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 045/131 Holofoil — https://api.tcgdex.net/v2/en/cards/sv08.5-045 — https://www.tcgplayer.com/product/610400"
+        }
       },
       {
         "cardId": "pk-cc_prismatic-evolutions-046",
+        "idProduct": 805435,
+        "number": "46",
+        "catalogName": "Iron Boulder [Adjusted Horn]",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/046.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805435/805435.jpg",
+          "artDistance": 4,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 046/131 Holofoil — https://api.tcgdex.net/v2/en/cards/sv08.5-046 — https://www.tcgplayer.com/product/610401"
+        }
       },
       {
         "cardId": "pk-cc_prismatic-evolutions-049",
+        "idProduct": 805438,
+        "number": "49",
+        "catalogName": "Groudon [Swelling Power | Magma Purge]",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/049.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805438/805438.jpg",
+          "artDistance": 6,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 049/131 Holofoil — https://api.tcgdex.net/v2/en/cards/sv08.5-049 — https://www.tcgplayer.com/product/610404"
+        }
       },
       {
         "cardId": "pk-cc_prismatic-evolutions-054",
+        "idProduct": 805443,
+        "number": "54",
+        "catalogName": "Bloodmoon Ursaluna [Battle-Hardened | Mad Bite]",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/054.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805443/805443.jpg",
+          "artDistance": 8,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 054/131 Holofoil — https://api.tcgdex.net/v2/en/cards/sv08.5-054 — https://www.tcgplayer.com/product/610409"
+        }
       },
       {
         "cardId": "pk-cc_prismatic-evolutions-055",
+        "idProduct": 805444,
+        "number": "55",
+        "catalogName": "Great Tusk [Land Collapse | Giant Tusk]",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/055.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_prismatic-evolutions-056",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805444/805444.jpg",
+          "artDistance": 6,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 055/131 Normal — https://api.tcgdex.net/v2/en/cards/sv08.5-055 — https://www.tcgplayer.com/product/610410"
+        }
       },
       {
         "cardId": "pk-cc_prismatic-evolutions-057",
+        "idProduct": 805446,
+        "number": "57",
+        "catalogName": "Okidogi [Adrena-Power | Good Punch]",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/057.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_prismatic-evolutions-058",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805446/805446.jpg",
+          "artDistance": 6,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 057/131 Holofoil — https://api.tcgdex.net/v2/en/cards/sv08.5-057 — https://www.tcgplayer.com/product/610412"
+        }
       },
       {
         "cardId": "pk-cc_prismatic-evolutions-065",
+        "idProduct": 805454,
+        "number": "65",
+        "catalogName": "Roaring Moon [Vengeance Fletching | Speed Wing]",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/065.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805454/805454.jpg",
+          "artDistance": 6,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 065/131 Holofoil — https://api.tcgdex.net/v2/en/cards/sv08.5-065 — https://www.tcgplayer.com/product/610420"
+        }
       },
       {
         "cardId": "pk-cc_prismatic-evolutions-069",
+        "idProduct": 805458,
+        "number": "69",
+        "catalogName": "Duraludon [Hammer In | Raging Hammer]",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/069.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805458/805458.jpg",
+          "artDistance": 2,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 069/131 Normal — https://api.tcgdex.net/v2/en/cards/sv08.5-069 — https://www.tcgplayer.com/product/610424"
+        }
       },
       {
         "cardId": "pk-cc_prismatic-evolutions-070",
+        "idProduct": 805459,
+        "number": "70",
+        "catalogName": "Archaludon [Metal Bridge | Iron Blaster]",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/070.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805459/805459.jpg",
+          "artDistance": 0,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 070/131 Holofoil — https://api.tcgdex.net/v2/en/cards/sv08.5-070 — https://www.tcgplayer.com/product/610425"
+        }
       },
       {
         "cardId": "pk-cc_prismatic-evolutions-071",
+        "idProduct": 805460,
+        "number": "71",
+        "catalogName": "Dreepy [Petty Grudge | Bite]",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/071.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805460/805460.jpg",
+          "artDistance": 4,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 071/131 Normal — https://api.tcgdex.net/v2/en/cards/sv08.5-071 — https://www.tcgplayer.com/product/610426"
+        }
       },
       {
         "cardId": "pk-cc_prismatic-evolutions-072",
+        "idProduct": 805461,
+        "number": "72",
+        "catalogName": "Drakloak [Recon Directive | Dragon Headbutt]",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/072.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_prismatic-evolutions-073",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805461/805461.jpg",
+          "artDistance": 4,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 072/131 Normal — https://api.tcgdex.net/v2/en/cards/sv08.5-072 — https://www.tcgplayer.com/product/610427"
+        }
       },
       {
         "cardId": "pk-cc_prismatic-evolutions-074",
+        "idProduct": 805463,
+        "number": "74",
+        "catalogName": "Eevee [Boosted Evolution | Reckless Charge]",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/074.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805463/805463.jpg",
+          "artDistance": 0,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 074/131 Normal — https://api.tcgdex.net/v2/en/cards/sv08.5-074 — https://www.tcgplayer.com/product/610429"
+        }
       },
       {
         "cardId": "pk-cc_prismatic-evolutions-078",
+        "idProduct": 805468,
+        "number": "78",
+        "catalogName": "Noctowl [Jewel Seeker | Speed Wing]",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/078.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805468/805468.jpg",
+          "artDistance": 6,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 078/131 Holofoil — https://api.tcgdex.net/v2/en/cards/sv08.5-078 — https://www.tcgplayer.com/product/610433"
+        }
       },
       {
         "cardId": "pk-cc_prismatic-evolutions-079",
+        "idProduct": 805469,
+        "number": "79",
+        "catalogName": "Dunsparce [Gnaw | Dig]",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/079.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_prismatic-evolutions-080",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805469/805469.jpg",
+          "artDistance": 12,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 079/131 Normal — https://api.tcgdex.net/v2/en/cards/sv08.5-079 — https://www.tcgplayer.com/product/610434"
+        }
       },
       {
         "cardId": "pk-cc_prismatic-evolutions-085",
+        "idProduct": 805477,
+        "number": "85",
+        "catalogName": "Fan Rotom [Fan Call | Assault Landing]",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/085.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_prismatic-evolutions-092",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805477/805477.jpg",
+          "artDistance": 2,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 085/131 Normal — https://api.tcgdex.net/v2/en/cards/sv08.5-085 — https://www.tcgplayer.com/product/610440"
+        }
       },
       {
         "cardId": "pk-cc_prismatic-evolutions-094",
+        "idProduct": 805488,
+        "number": "94",
+        "catalogName": "Area Zero Underdepths",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/094.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805488/805488.jpg",
+          "artDistance": 6,
+          "comparison": "Nome univoco nella raccolta CM. 094/131 Normal — https://api.tcgdex.net/v2/en/cards/sv08.5-094 — https://www.tcgplayer.com/product/610449"
+        }
       },
       {
         "cardId": "pk-cc_prismatic-evolutions-095",
+        "idProduct": 805489,
+        "number": "95",
+        "catalogName": "Binding Mochi",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/095.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805489/805489.jpg",
+          "artDistance": 10,
+          "comparison": "Nome univoco nella raccolta CM. 095/131 Normal — https://api.tcgdex.net/v2/en/cards/sv08.5-095 — https://www.tcgplayer.com/product/610450"
+        }
       },
       {
         "cardId": "pk-cc_prismatic-evolutions-100",
+        "idProduct": 805494,
+        "number": "100",
+        "catalogName": "Briar",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/100.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805494/805494.jpg",
+          "artDistance": 6,
+          "comparison": "Nome univoco nella raccolta CM. 100/131 Normal — https://api.tcgdex.net/v2/en/cards/sv08.5-100 — https://www.tcgplayer.com/product/610455"
+        }
       },
       {
         "cardId": "pk-cc_prismatic-evolutions-101",
+        "idProduct": 805495,
+        "number": "101",
+        "catalogName": "Buddy-Buddy Poffin",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/101.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805495/805495.jpg",
+          "artDistance": 4,
+          "comparison": "Nome univoco nella raccolta CM. 101/131 Normal — https://api.tcgdex.net/v2/en/cards/sv08.5-101 — https://www.tcgplayer.com/product/610456"
+        }
       },
       {
         "cardId": "pk-cc_prismatic-evolutions-102",
+        "idProduct": 805496,
+        "number": "102",
+        "catalogName": "Bug Catching Set",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/102.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805496/805496.jpg",
+          "artDistance": 6,
+          "comparison": "Nome univoco nella raccolta CM. 102/131 Normal — https://api.tcgdex.net/v2/en/cards/sv08.5-102 — https://www.tcgplayer.com/product/610457"
+        }
       },
       {
         "cardId": "pk-cc_prismatic-evolutions-103",
+        "idProduct": 805497,
+        "number": "103",
+        "catalogName": "Carmine",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/103.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805497/805497.jpg",
+          "artDistance": 6,
+          "comparison": "Nome univoco nella raccolta CM. 103/131 Normal — https://api.tcgdex.net/v2/en/cards/sv08.5-103 — https://www.tcgplayer.com/product/610458"
+        }
       },
       {
         "cardId": "pk-cc_prismatic-evolutions-104",
+        "idProduct": 805498,
+        "number": "104",
+        "catalogName": "Ciphermaniac's Codebreaking",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/104.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_prismatic-evolutions-105",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805498/805498.jpg",
+          "artDistance": 6,
+          "comparison": "Nome univoco nella raccolta CM. 104/131 Normal — https://api.tcgdex.net/v2/en/cards/sv08.5-104 — https://www.tcgplayer.com/product/610459"
+        }
       },
       {
         "cardId": "pk-cc_prismatic-evolutions-106",
+        "idProduct": 805500,
+        "number": "106",
+        "catalogName": "Earthen Vessel",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/106.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805500/805500.jpg",
+          "artDistance": 4,
+          "comparison": "Nome univoco nella raccolta CM. 106/131 Normal — https://api.tcgdex.net/v2/en/cards/sv08.5-106 — https://www.tcgplayer.com/product/610461"
+        }
       },
       {
         "cardId": "pk-cc_prismatic-evolutions-107",
+        "idProduct": 805501,
+        "number": "107",
+        "catalogName": "Explorer's Guidance",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/107.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805501/805501.jpg",
+          "artDistance": 2,
+          "comparison": "Nome univoco nella raccolta CM. 107/131 Normal — https://api.tcgdex.net/v2/en/cards/sv08.5-107 — https://www.tcgplayer.com/product/610462"
+        }
       },
       {
         "cardId": "pk-cc_prismatic-evolutions-108",
+        "idProduct": 805502,
+        "number": "108",
+        "catalogName": "Festival Grounds",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/108.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805502/805502.jpg",
+          "artDistance": 8,
+          "comparison": "Nome univoco nella raccolta CM. 108/131 Normal — https://api.tcgdex.net/v2/en/cards/sv08.5-108 — https://www.tcgplayer.com/product/610463"
+        }
       },
       {
         "cardId": "pk-cc_prismatic-evolutions-110",
+        "idProduct": 805504,
+        "number": "110",
+        "catalogName": "Glass Trumpet",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/110.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_prismatic-evolutions-112",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_prismatic-evolutions-113",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_prismatic-evolutions-114",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805504/805504.jpg",
+          "artDistance": 4,
+          "comparison": "Nome univoco nella raccolta CM. 110/131 Normal — https://api.tcgdex.net/v2/en/cards/sv08.5-110 — https://www.tcgplayer.com/product/610465"
+        }
       },
       {
         "cardId": "pk-cc_prismatic-evolutions-117",
+        "idProduct": 805511,
+        "number": "117",
+        "catalogName": "Maximum Belt",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/117.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805511/805511.jpg",
+          "artDistance": 2,
+          "comparison": "Nome univoco nella raccolta CM. 117/131 Holofoil — https://api.tcgdex.net/v2/en/cards/sv08.5-117 — https://www.tcgplayer.com/product/610472"
+        }
       },
       {
         "cardId": "pk-cc_prismatic-evolutions-118",
+        "idProduct": 805512,
+        "number": "118",
+        "catalogName": "Ogre's Mask",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/118.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805512/805512.jpg",
+          "artDistance": 10,
+          "comparison": "Nome univoco nella raccolta CM. 118/131 Normal — https://api.tcgdex.net/v2/en/cards/sv08.5-118 — https://www.tcgplayer.com/product/610473"
+        }
       },
       {
         "cardId": "pk-cc_prismatic-evolutions-119",
+        "idProduct": 805513,
+        "number": "119",
+        "catalogName": "Prime Catcher",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/119.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805513/805513.jpg",
+          "artDistance": 8,
+          "comparison": "Nome univoco nella raccolta CM. 119/131 Holofoil — https://api.tcgdex.net/v2/en/cards/sv08.5-119 — https://www.tcgplayer.com/product/610474"
+        }
       },
       {
         "cardId": "pk-cc_prismatic-evolutions-120",
+        "idProduct": 805514,
+        "number": "120",
+        "catalogName": "Professor Sada's Vitality",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/120.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805514/805514.jpg",
+          "artDistance": 2,
+          "comparison": "Nome univoco nella raccolta CM. 120/131 Normal — https://api.tcgdex.net/v2/en/cards/sv08.5-120 — https://www.tcgplayer.com/product/610475"
+        }
       },
       {
         "cardId": "pk-cc_prismatic-evolutions-121",
+        "idProduct": 805515,
+        "number": "121",
+        "catalogName": "Professor Turo's Scenario",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/121.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805515/805515.jpg",
+          "artDistance": 2,
+          "comparison": "Nome univoco nella raccolta CM. 121/131 Normal — https://api.tcgdex.net/v2/en/cards/sv08.5-121 — https://www.tcgplayer.com/product/610476"
+        }
       },
       {
         "cardId": "pk-cc_prismatic-evolutions-126",
+        "idProduct": 805520,
+        "number": "126",
+        "catalogName": "Rescue Board",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/126.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805520/805520.jpg",
+          "artDistance": 6,
+          "comparison": "Nome univoco nella raccolta CM. 126/131 Normal — https://api.tcgdex.net/v2/en/cards/sv08.5-126 — https://www.tcgplayer.com/product/610481"
+        }
       },
       {
         "cardId": "pk-cc_prismatic-evolutions-128",
+        "idProduct": 805522,
+        "number": "128",
+        "catalogName": "Scoop Up Cyclone",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/128.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805522/805522.jpg",
+          "artDistance": 4,
+          "comparison": "Nome univoco nella raccolta CM. 128/131 Holofoil — https://api.tcgdex.net/v2/en/cards/sv08.5-128 — https://www.tcgplayer.com/product/610483"
+        }
       },
       {
         "cardId": "pk-cc_prismatic-evolutions-129",
+        "idProduct": 805523,
+        "number": "129",
+        "catalogName": "Sparkling Crystal",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/129.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805523/805523.jpg",
+          "artDistance": 4,
+          "comparison": "Nome univoco nella raccolta CM. 129/131 Holofoil — https://api.tcgdex.net/v2/en/cards/sv08.5-129 — https://www.tcgplayer.com/product/610484"
+        }
       },
       {
         "cardId": "pk-cc_prismatic-evolutions-130",
+        "idProduct": 805524,
+        "number": "130",
+        "catalogName": "Techno Radar",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/130.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805524/805524.jpg",
+          "artDistance": 4,
+          "comparison": "Nome univoco nella raccolta CM. 130/131 Normal — https://api.tcgdex.net/v2/en/cards/sv08.5-130 — https://www.tcgplayer.com/product/610485"
+        }
+      },
+      {
+        "cardId": "pk-cc_prismatic-evolutions-017",
+        "idProduct": 805406,
+        "number": "17",
+        "catalogName": "Hearthflame Mask Ogerpon ex [Wrathful Hearth | Dynamic Blaze]",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/017.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805406/805406.jpg",
+          "artDistance": 4,
+          "comparison": "Scansione CM e stampa locale, numero 017/131 e finitura Holofoil. https://www.tcgplayer.com/product/610372"
+        }
+      },
+      {
+        "cardId": "pk-cc_prismatic-evolutions-027",
+        "idProduct": 805416,
+        "number": "27",
+        "catalogName": "Wellspring Mask Ogerpon ex [Sob | Torrential Pump]",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/027.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805416/805416.jpg",
+          "artDistance": 6,
+          "comparison": "Scansione CM e stampa locale, numero 027/131 e finitura Holofoil. https://www.tcgplayer.com/product/610382"
+        }
+      },
+      {
+        "cardId": "pk-cc_prismatic-evolutions-031",
+        "idProduct": 805420,
+        "number": "31",
+        "catalogName": "Iron Hands ex [Arm Press | Amp You Very Much]",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/031.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805420/805420.jpg",
+          "artDistance": 10,
+          "comparison": "Scansione CM e stampa locale, numero 031/131 e finitura Holofoil. https://www.tcgplayer.com/product/610386"
+        }
+      },
+      {
+        "cardId": "pk-cc_prismatic-evolutions-056",
+        "idProduct": 805445,
+        "number": "56",
+        "catalogName": "Sandy Shocks ex [Magnetic Absorption | Earthen Spike]",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/056.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805445/805445.jpg",
+          "artDistance": 4,
+          "comparison": "Scansione CM e stampa locale, numero 056/131 e finitura Holofoil. https://www.tcgplayer.com/product/610411"
+        }
+      },
+      {
+        "cardId": "pk-cc_prismatic-evolutions-058",
+        "idProduct": 805447,
+        "number": "58",
+        "catalogName": "Cornerstone Mask Ogerpon ex [Cornerstone Stance | Demolish]",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/058.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805447/805447.jpg",
+          "artDistance": 4,
+          "comparison": "Scansione CM e stampa locale, numero 058/131 e finitura Holofoil. https://www.tcgplayer.com/product/610413"
+        }
+      },
+      {
+        "cardId": "pk-cc_prismatic-evolutions-073",
+        "idProduct": 805462,
+        "number": "73",
+        "catalogName": "Dragapult ex [Jet Headbutt | Phantom Dive]",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/073.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805462/805462.jpg",
+          "artDistance": 2,
+          "comparison": "Scansione CM e stampa locale, numero 073/131 e finitura Holofoil. https://www.tcgplayer.com/product/610428"
+        }
+      },
+      {
+        "cardId": "pk-cc_prismatic-evolutions-080",
+        "idProduct": 805471,
+        "number": "80",
+        "catalogName": "Dudunsparce [Run-Away Draw | Land Crush]",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/080.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805471/805471.jpg",
+          "artDistance": 2,
+          "comparison": "Scansione CM e stampa locale, numero 080/131 e finitura Holofoil. https://www.tcgplayer.com/product/610435"
+        }
+      },
+      {
+        "cardId": "pk-cc_prismatic-evolutions-092",
+        "idProduct": 805484,
+        "number": "92",
+        "catalogName": "Terapagos ex [Unified Beatdown | Crown Opal]",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/092.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805484/805484.jpg",
+          "artDistance": 4,
+          "comparison": "Scansione CM e stampa locale, numero 092/131 e finitura Holofoil. https://www.tcgplayer.com/product/610447"
+        }
+      },
+      {
+        "cardId": "pk-cc_prismatic-evolutions-105",
+        "idProduct": 805499,
+        "number": "105",
+        "catalogName": "Crispin",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/105.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805499/805499.jpg",
+          "artDistance": 6,
+          "comparison": "Scansione CM e stampa locale, numero 105/131 e finitura Normal. https://www.tcgplayer.com/product/610460"
+        }
+      },
+      {
+        "cardId": "pk-cc_prismatic-evolutions-112",
+        "idProduct": 805506,
+        "number": "112",
+        "catalogName": "Janine's Secret Art",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/112.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805506/805506.jpg",
+          "artDistance": 2,
+          "comparison": "Scansione CM e stampa locale, numero 112/131 e finitura Normal. https://www.tcgplayer.com/product/610467"
+        }
+      },
+      {
+        "cardId": "pk-cc_prismatic-evolutions-113",
+        "idProduct": 805507,
+        "number": "113",
+        "catalogName": "Kieran",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/113.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805507/805507.jpg",
+          "artDistance": 6,
+          "comparison": "Scansione CM e stampa locale, numero 113/131 e finitura Normal. https://www.tcgplayer.com/product/610468"
+        }
+      },
+      {
+        "cardId": "pk-cc_prismatic-evolutions-114",
+        "idProduct": 805508,
+        "number": "114",
+        "catalogName": "Lacey",
+        "image": "cards/pokemon/PRISMATIC_EVOLUTIONS/114.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5944",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PRE/805508/805508.jpg",
+          "artDistance": 4,
+          "comparison": "Scansione CM e stampa locale, numero 114/131 e finitura Normal. https://www.tcgplayer.com/product/610469"
+        }
       }
-    ]
+    ],
+    "unlisted": []
   },
   "cc_journey-together": {
     "referenceName": "Journey Together",
@@ -28045,15 +28770,25 @@
           "artDistance": 4,
           "comparison": "Scansione originale CM riscontrata nella provenienza giapponese: illustrazione e stampa; escluse le alternative con altra immagine e le finiture non confermate."
         }
-      }
-    ],
-    "unlisted": [
+      },
       {
         "cardId": "pk-cc_white-flare-172",
+        "idProduct": 836225,
+        "number": "172",
+        "catalogName": "Victini [V-Force]",
+        "image": "cards/pokemon/WHITE_FLARE/172.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6135",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/WHT/836225/836225.jpg",
+          "artDistance": 4,
+          "comparison": "Scansione CM e stampa locale, numero 172/086 e finitura Holofoil. https://www.tcgplayer.com/product/644350"
+        }
       }
     ],
+    "unlisted": [],
     "japaneseSources": [
       {
         "idExpansion": 6131,
@@ -43095,486 +43830,1520 @@
           "artDistance": 18,
           "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
         }
-      }
-    ],
-    "unlisted": [
-      {
-        "cardId": "pk-cc_ascended-heroes-016",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
       },
       {
         "cardId": "pk-cc_ascended-heroes-017",
+        "idProduct": 869628,
+        "number": "17",
+        "catalogName": "Grubbin [Ambush]",
+        "image": "cards/pokemon/ASCENDED_HEROES/017.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869628/869628.jpg",
+          "artDistance": 2,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 017/217 Normal — https://api.tcgdex.net/v2/en/cards/me02.5-017 — https://www.tcgplayer.com/product/675829"
+        }
       },
       {
         "cardId": "pk-cc_ascended-heroes-018",
+        "idProduct": 869629,
+        "number": "18",
+        "catalogName": "Team Rocket's Tarountula [Take Down]",
+        "image": "cards/pokemon/ASCENDED_HEROES/018.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869629/869629.jpg",
+          "artDistance": 2,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 018/217 Normal — https://api.tcgdex.net/v2/en/cards/me02.5-018 — https://www.tcgplayer.com/product/675830"
+        }
       },
       {
         "cardId": "pk-cc_ascended-heroes-019",
+        "idProduct": 869630,
+        "number": "19",
+        "catalogName": "Team Rocket's Spidops [Charging Up | Rocket Rush]",
+        "image": "cards/pokemon/ASCENDED_HEROES/019.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869630/869630.jpg",
+          "artDistance": 0,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 019/217 Holofoil — https://api.tcgdex.net/v2/en/cards/me02.5-019 — https://www.tcgplayer.com/product/675831"
+        }
       },
       {
         "cardId": "pk-cc_ascended-heroes-023",
+        "idProduct": 869634,
+        "number": "23",
+        "catalogName": "Ethan's Slugma [Steady Firebreathing]",
+        "image": "cards/pokemon/ASCENDED_HEROES/023.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-024",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-026",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869634/869634.jpg",
+          "artDistance": 2,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 023/217 Normal — https://api.tcgdex.net/v2/en/cards/me02.5-023 — https://www.tcgplayer.com/product/675835"
+        }
       },
       {
         "cardId": "pk-cc_ascended-heroes-032",
+        "idProduct": 869643,
+        "number": "32",
+        "catalogName": "N's Darumaka [Rolling Tackle | Flare]",
+        "image": "cards/pokemon/ASCENDED_HEROES/032.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-033",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869643/869643.jpg",
+          "artDistance": 0,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 032/217 Normal — https://api.tcgdex.net/v2/en/cards/me02.5-032 — https://www.tcgplayer.com/product/675844"
+        }
       },
       {
         "cardId": "pk-cc_ascended-heroes-034",
+        "idProduct": 869645,
+        "number": "34",
+        "catalogName": "Salandit [Ember]",
+        "image": "cards/pokemon/ASCENDED_HEROES/034.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-035",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-036",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-037",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-038",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-039",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869645/869645.jpg",
+          "artDistance": 2,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 034/217 Normal — https://api.tcgdex.net/v2/en/cards/me02.5-034 — https://www.tcgplayer.com/product/675846"
+        }
       },
       {
         "cardId": "pk-cc_ascended-heroes-040",
+        "idProduct": 869651,
+        "number": "40",
+        "catalogName": "Golduck [Damp | Hydro Pump]",
+        "image": "cards/pokemon/ASCENDED_HEROES/040.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869651/869651.jpg",
+          "artDistance": 2,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 040/217 Normal — https://api.tcgdex.net/v2/en/cards/me02.5-040 — https://www.tcgplayer.com/product/675852"
+        }
       },
       {
         "cardId": "pk-cc_ascended-heroes-044",
+        "idProduct": 869655,
+        "number": "44",
+        "catalogName": "Sneasel [Cut | Beset]",
+        "image": "cards/pokemon/ASCENDED_HEROES/044.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-045",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-057",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869655/869655.jpg",
+          "artDistance": 2,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 044/217 Normal — https://api.tcgdex.net/v2/en/cards/me02.5-044 — https://www.tcgplayer.com/product/675856"
+        }
       },
       {
         "cardId": "pk-cc_ascended-heroes-059",
+        "idProduct": 869670,
+        "number": "59",
+        "catalogName": "Tynamo [Hold Still]",
+        "image": "cards/pokemon/ASCENDED_HEROES/059.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869670/869670.jpg",
+          "artDistance": 2,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 059/217 Normal — https://api.tcgdex.net/v2/en/cards/me02.5-059 — https://www.tcgplayer.com/product/675871"
+        }
       },
       {
         "cardId": "pk-cc_ascended-heroes-060",
+        "idProduct": 869671,
+        "number": "60",
+        "catalogName": "Eelektrik [Dynamotor | Electric Ball]",
+        "image": "cards/pokemon/ASCENDED_HEROES/060.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869671/869671.jpg",
+          "artDistance": 4,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 060/217 Normal — https://api.tcgdex.net/v2/en/cards/me02.5-060 — https://www.tcgplayer.com/product/675872"
+        }
       },
       {
         "cardId": "pk-cc_ascended-heroes-065",
+        "idProduct": 869676,
+        "number": "65",
+        "catalogName": "Charjabug [Static Shock]",
+        "image": "cards/pokemon/ASCENDED_HEROES/065.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-066",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-069",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-070",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-071",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-072",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-075",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-076",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-079",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869676/869676.jpg",
+          "artDistance": 2,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 065/217 Normal — https://api.tcgdex.net/v2/en/cards/me02.5-065 — https://www.tcgplayer.com/product/675877"
+        }
       },
       {
         "cardId": "pk-cc_ascended-heroes-080",
+        "idProduct": 869691,
+        "number": "80",
+        "catalogName": "Togepi [Pound]",
+        "image": "cards/pokemon/ASCENDED_HEROES/080.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869691/869691.jpg",
+          "artDistance": 0,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 080/217 Normal — https://api.tcgdex.net/v2/en/cards/me02.5-080 — https://www.tcgplayer.com/product/675892"
+        }
       },
       {
         "cardId": "pk-cc_ascended-heroes-081",
+        "idProduct": 869692,
+        "number": "81",
+        "catalogName": "Togetic [Draining Kiss]",
+        "image": "cards/pokemon/ASCENDED_HEROES/081.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-082",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869692/869692.jpg",
+          "artDistance": 4,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 081/217 Normal — https://api.tcgdex.net/v2/en/cards/me02.5-081 — https://www.tcgplayer.com/product/675893"
+        }
       },
       {
         "cardId": "pk-cc_ascended-heroes-087",
+        "idProduct": 869698,
+        "number": "87",
+        "catalogName": "Ralts [Collect | Headbutt]",
+        "image": "cards/pokemon/ASCENDED_HEROES/087.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-088",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-089",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-090",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-091",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-097",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-099",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869698/869698.jpg",
+          "artDistance": 2,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 087/217 Normal — https://api.tcgdex.net/v2/en/cards/me02.5-087 — https://www.tcgplayer.com/product/675899"
+        }
       },
       {
         "cardId": "pk-cc_ascended-heroes-105",
+        "idProduct": 869716,
+        "number": "105",
+        "catalogName": "Lunatone [Lunar Cycle | Power Gem]",
+        "image": "cards/pokemon/ASCENDED_HEROES/105.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869716/869716.jpg",
+          "artDistance": 0,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 105/217 Holofoil — https://api.tcgdex.net/v2/en/cards/me02.5-105 — https://www.tcgplayer.com/product/675917"
+        }
       },
       {
         "cardId": "pk-cc_ascended-heroes-106",
+        "idProduct": 869717,
+        "number": "106",
+        "catalogName": "Solrock [Cosmic Beam]",
+        "image": "cards/pokemon/ASCENDED_HEROES/106.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869717/869717.jpg",
+          "artDistance": 2,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 106/217 Normal — https://api.tcgdex.net/v2/en/cards/me02.5-106 — https://www.tcgplayer.com/product/675918"
+        }
       },
       {
         "cardId": "pk-cc_ascended-heroes-107",
+        "idProduct": 869718,
+        "number": "107",
+        "catalogName": "Regirock ex [Regi Charge | Giant Rock]",
+        "image": "cards/pokemon/ASCENDED_HEROES/107.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869718/869718.jpg",
+          "artDistance": 2,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 107/217 Holofoil — https://api.tcgdex.net/v2/en/cards/me02.5-107 — https://www.tcgplayer.com/product/675919"
+        }
       },
       {
         "cardId": "pk-cc_ascended-heroes-109",
+        "idProduct": 869720,
+        "number": "109",
+        "catalogName": "Cynthia's Gible [Rock Hurl]",
+        "image": "cards/pokemon/ASCENDED_HEROES/109.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869720/869720.jpg",
+          "artDistance": 2,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 109/217 Normal — https://api.tcgdex.net/v2/en/cards/me02.5-109 — https://www.tcgplayer.com/product/675921"
+        }
       },
       {
         "cardId": "pk-cc_ascended-heroes-110",
+        "idProduct": 869721,
+        "number": "110",
+        "catalogName": "Cynthia's Gabite [Champion's Call | Dragonslice]",
+        "image": "cards/pokemon/ASCENDED_HEROES/110.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-111",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-112",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-113",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869721/869721.jpg",
+          "artDistance": 2,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 110/217 Normal — https://api.tcgdex.net/v2/en/cards/me02.5-110 — https://www.tcgplayer.com/product/675922"
+        }
       },
       {
         "cardId": "pk-cc_ascended-heroes-123",
+        "idProduct": 869734,
+        "number": "123",
+        "catalogName": "Gastly [Petty Grudge]",
+        "image": "cards/pokemon/ASCENDED_HEROES/123.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869734/869734.jpg",
+          "artDistance": 0,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 123/217 Normal — https://api.tcgdex.net/v2/en/cards/me02.5-123 — https://www.tcgplayer.com/product/675935"
+        }
       },
       {
         "cardId": "pk-cc_ascended-heroes-124",
+        "idProduct": 869735,
+        "number": "124",
+        "catalogName": "Haunter [Spooky Shot]",
+        "image": "cards/pokemon/ASCENDED_HEROES/124.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-125",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869735/869735.jpg",
+          "artDistance": 2,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 124/217 Normal — https://api.tcgdex.net/v2/en/cards/me02.5-124 — https://www.tcgplayer.com/product/675936"
+        }
       },
       {
         "cardId": "pk-cc_ascended-heroes-126",
+        "idProduct": 869737,
+        "number": "126",
+        "catalogName": "Team Rocket's Murkrow [Deceit | Torment]",
+        "image": "cards/pokemon/ASCENDED_HEROES/126.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869737/869737.jpg",
+          "artDistance": 0,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 126/217 Normal — https://api.tcgdex.net/v2/en/cards/me02.5-126 — https://www.tcgplayer.com/product/675938"
+        }
       },
       {
         "cardId": "pk-cc_ascended-heroes-128",
+        "idProduct": 869739,
+        "number": "128",
+        "catalogName": "Poochyena [Gnaw Off]",
+        "image": "cards/pokemon/ASCENDED_HEROES/128.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-129",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-133",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869739/869739.jpg",
+          "artDistance": 0,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 128/217 Normal — https://api.tcgdex.net/v2/en/cards/me02.5-128 — https://www.tcgplayer.com/product/675940"
+        }
       },
       {
         "cardId": "pk-cc_ascended-heroes-136",
+        "idProduct": 869747,
+        "number": "136",
+        "catalogName": "N's Zorua [Scratch]",
+        "image": "cards/pokemon/ASCENDED_HEROES/136.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-137",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-142",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-154",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-158",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-159",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-160",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869747/869747.jpg",
+          "artDistance": 0,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 136/217 Normal — https://api.tcgdex.net/v2/en/cards/me02.5-136 — https://www.tcgplayer.com/product/675948"
+        }
       },
       {
         "cardId": "pk-cc_ascended-heroes-161",
+        "idProduct": 869772,
+        "number": "161",
+        "catalogName": "Team Rocket's Meowth [Paw-cket Pilfer | Fury Swipes]",
+        "image": "cards/pokemon/ASCENDED_HEROES/161.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-171",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869772/869772.jpg",
+          "artDistance": 2,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 161/217 Normal — https://api.tcgdex.net/v2/en/cards/me02.5-161 — https://www.tcgplayer.com/product/675973"
+        }
       },
       {
         "cardId": "pk-cc_ascended-heroes-177",
+        "idProduct": 869788,
+        "number": "177",
+        "catalogName": "Hop's Cramorant [Fickle Spitting]",
+        "image": "cards/pokemon/ASCENDED_HEROES/177.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869788/869788.jpg",
+          "artDistance": 2,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 177/217 Normal — https://api.tcgdex.net/v2/en/cards/me02.5-177 — https://www.tcgplayer.com/product/675989"
+        }
       },
       {
         "cardId": "pk-cc_ascended-heroes-178",
+        "idProduct": 869789,
+        "number": "178",
+        "catalogName": "Terapagos [Prism Charge | Hard Tackle]",
+        "image": "cards/pokemon/ASCENDED_HEROES/178.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-179",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869789/869789.jpg",
+          "artDistance": 2,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 178/217 Holofoil — https://api.tcgdex.net/v2/en/cards/me02.5-178 — https://www.tcgplayer.com/product/675990"
+        }
       },
       {
         "cardId": "pk-cc_ascended-heroes-180",
+        "idProduct": 869791,
+        "number": "180",
+        "catalogName": "Acerola's Mischief",
+        "image": "cards/pokemon/ASCENDED_HEROES/180.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869791/869791.jpg",
+          "artDistance": 0,
+          "comparison": "Nome univoco nella raccolta CM. 180/217 Normal — https://api.tcgdex.net/v2/en/cards/me02.5-180 — https://www.tcgplayer.com/product/675992"
+        }
       },
       {
         "cardId": "pk-cc_ascended-heroes-181",
+        "idProduct": 869792,
+        "number": "181",
+        "catalogName": "Air Balloon",
+        "image": "cards/pokemon/ASCENDED_HEROES/181.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869792/869792.jpg",
+          "artDistance": 2,
+          "comparison": "Nome univoco nella raccolta CM. 181/217 Normal — https://api.tcgdex.net/v2/en/cards/me02.5-181 — https://www.tcgplayer.com/product/675993"
+        }
       },
       {
         "cardId": "pk-cc_ascended-heroes-184",
+        "idProduct": 869795,
+        "number": "184",
+        "catalogName": "Buddy-Buddy Poffin",
+        "image": "cards/pokemon/ASCENDED_HEROES/184.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869795/869795.jpg",
+          "artDistance": 0,
+          "comparison": "Nome univoco nella raccolta CM. 184/217 Normal — https://api.tcgdex.net/v2/en/cards/me02.5-184 — https://www.tcgplayer.com/product/675996"
+        }
       },
+      {
+        "cardId": "pk-cc_ascended-heroes-187",
+        "idProduct": 869798,
+        "number": "187",
+        "catalogName": "Fighting Gong",
+        "image": "cards/pokemon/ASCENDED_HEROES/187.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869798/869798.jpg",
+          "artDistance": 4,
+          "comparison": "Nome univoco nella raccolta CM. 187/217 Normal — https://api.tcgdex.net/v2/en/cards/me02.5-187 — https://www.tcgplayer.com/product/675999"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-188",
+        "idProduct": 869799,
+        "number": "188",
+        "catalogName": "Forest of Vitality",
+        "image": "cards/pokemon/ASCENDED_HEROES/188.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869799/869799.jpg",
+          "artDistance": 2,
+          "comparison": "Nome univoco nella raccolta CM. 188/217 Normal — https://api.tcgdex.net/v2/en/cards/me02.5-188 — https://www.tcgplayer.com/product/676000"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-192",
+        "idProduct": 869803,
+        "number": "192",
+        "catalogName": "Lillie's Determination",
+        "image": "cards/pokemon/ASCENDED_HEROES/192.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869803/869803.jpg",
+          "artDistance": 4,
+          "comparison": "Nome univoco nella raccolta CM. 192/217 Normal — https://api.tcgdex.net/v2/en/cards/me02.5-192 — https://www.tcgplayer.com/product/676004"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-193",
+        "idProduct": 869804,
+        "number": "193",
+        "catalogName": "Mega Signal",
+        "image": "cards/pokemon/ASCENDED_HEROES/193.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869804/869804.jpg",
+          "artDistance": 2,
+          "comparison": "Nome univoco nella raccolta CM. 193/217 Normal — https://api.tcgdex.net/v2/en/cards/me02.5-193 — https://www.tcgplayer.com/product/676005"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-194",
+        "idProduct": 869805,
+        "number": "194",
+        "catalogName": "Mystery Garden",
+        "image": "cards/pokemon/ASCENDED_HEROES/194.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869805/869805.jpg",
+          "artDistance": 6,
+          "comparison": "Nome univoco nella raccolta CM. 194/217 Normal — https://api.tcgdex.net/v2/en/cards/me02.5-194 — https://www.tcgplayer.com/product/676006"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-196",
+        "idProduct": 869807,
+        "number": "196",
+        "catalogName": "Night Stretcher",
+        "image": "cards/pokemon/ASCENDED_HEROES/196.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869807/869807.jpg",
+          "artDistance": 0,
+          "comparison": "Nome univoco nella raccolta CM. 196/217 Normal — https://api.tcgdex.net/v2/en/cards/me02.5-196 — https://www.tcgplayer.com/product/676008"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-198",
+        "idProduct": 869809,
+        "number": "198",
+        "catalogName": "Poké Pad",
+        "image": "cards/pokemon/ASCENDED_HEROES/198.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869809/869809.jpg",
+          "artDistance": 0,
+          "comparison": "Nome univoco nella raccolta CM. 198/217 Normal — https://api.tcgdex.net/v2/en/cards/me02.5-198 — https://www.tcgplayer.com/product/676010"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-199",
+        "idProduct": 869810,
+        "number": "199",
+        "catalogName": "Premium Power Pro",
+        "image": "cards/pokemon/ASCENDED_HEROES/199.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869810/869810.jpg",
+          "artDistance": 2,
+          "comparison": "Nome univoco nella raccolta CM. 199/217 Normal — https://api.tcgdex.net/v2/en/cards/me02.5-199 — https://www.tcgplayer.com/product/676011"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-201",
+        "idProduct": 869812,
+        "number": "201",
+        "catalogName": "Team Rocket's Archer",
+        "image": "cards/pokemon/ASCENDED_HEROES/201.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869812/869812.jpg",
+          "artDistance": 0,
+          "comparison": "Nome univoco nella raccolta CM. 201/217 Normal — https://api.tcgdex.net/v2/en/cards/me02.5-201 — https://www.tcgplayer.com/product/676013"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-202",
+        "idProduct": 869813,
+        "number": "202",
+        "catalogName": "Team Rocket's Ariana",
+        "image": "cards/pokemon/ASCENDED_HEROES/202.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869813/869813.jpg",
+          "artDistance": 2,
+          "comparison": "Nome univoco nella raccolta CM. 202/217 Normal — https://api.tcgdex.net/v2/en/cards/me02.5-202 — https://www.tcgplayer.com/product/676014"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-203",
+        "idProduct": 869814,
+        "number": "203",
+        "catalogName": "Team Rocket's Factory",
+        "image": "cards/pokemon/ASCENDED_HEROES/203.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869814/869814.jpg",
+          "artDistance": 0,
+          "comparison": "Nome univoco nella raccolta CM. 203/217 Normal — https://api.tcgdex.net/v2/en/cards/me02.5-203 — https://www.tcgplayer.com/product/676015"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-205",
+        "idProduct": 869816,
+        "number": "205",
+        "catalogName": "Team Rocket's Great Ball",
+        "image": "cards/pokemon/ASCENDED_HEROES/205.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869816/869816.jpg",
+          "artDistance": 0,
+          "comparison": "Nome univoco nella raccolta CM. 205/217 Normal — https://api.tcgdex.net/v2/en/cards/me02.5-205 — https://www.tcgplayer.com/product/676017"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-207",
+        "idProduct": 869818,
+        "number": "207",
+        "catalogName": "Team Rocket's Petrel",
+        "image": "cards/pokemon/ASCENDED_HEROES/207.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869818/869818.jpg",
+          "artDistance": 0,
+          "comparison": "Nome univoco nella raccolta CM. 207/217 Normal — https://api.tcgdex.net/v2/en/cards/me02.5-207 — https://www.tcgplayer.com/product/676019"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-208",
+        "idProduct": 869819,
+        "number": "208",
+        "catalogName": "Team Rocket's Proton",
+        "image": "cards/pokemon/ASCENDED_HEROES/208.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869819/869819.jpg",
+          "artDistance": 2,
+          "comparison": "Nome univoco nella raccolta CM. 208/217 Normal — https://api.tcgdex.net/v2/en/cards/me02.5-208 — https://www.tcgplayer.com/product/676020"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-210",
+        "idProduct": 869821,
+        "number": "210",
+        "catalogName": "Team Rocket's Watchtower",
+        "image": "cards/pokemon/ASCENDED_HEROES/210.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869821/869821.jpg",
+          "artDistance": 2,
+          "comparison": "Nome univoco nella raccolta CM. 210/217 Normal — https://api.tcgdex.net/v2/en/cards/me02.5-210 — https://www.tcgplayer.com/product/676022"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-212",
+        "idProduct": 869823,
+        "number": "212",
+        "catalogName": "Tool Scrapper",
+        "image": "cards/pokemon/ASCENDED_HEROES/212.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869823/869823.jpg",
+          "artDistance": 2,
+          "comparison": "Nome univoco nella raccolta CM. 212/217 Normal — https://api.tcgdex.net/v2/en/cards/me02.5-212 — https://www.tcgplayer.com/product/676024"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-261",
+        "idProduct": 869872,
+        "number": "261",
+        "catalogName": "Jamming Tower",
+        "image": "cards/pokemon/ASCENDED_HEROES/261.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869872/869872.jpg",
+          "artDistance": 4,
+          "comparison": "Nome univoco nella raccolta CM. 261/217 Holofoil — https://api.tcgdex.net/v2/en/cards/me02.5-261 — https://www.tcgplayer.com/product/676073"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-016",
+        "idProduct": 869627,
+        "number": "16",
+        "catalogName": "Budew [Itchy Pollen]",
+        "image": "cards/pokemon/ASCENDED_HEROES/016.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869627/869627.jpg",
+          "artDistance": 0,
+          "comparison": "Scansione CM e stampa locale, numero 016/217 e finitura Normal. https://www.tcgplayer.com/product/675828"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-024",
+        "idProduct": 869635,
+        "number": "24",
+        "catalogName": "Ethan's Magcargo [Melt Away | Lava Burst]",
+        "image": "cards/pokemon/ASCENDED_HEROES/024.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869635/869635.jpg",
+          "artDistance": 2,
+          "comparison": "Scansione CM e stampa locale, numero 024/217 e finitura Holofoil. https://www.tcgplayer.com/product/675836"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-026",
+        "idProduct": 869637,
+        "number": "26",
+        "catalogName": "Ethan's Ho-Oh ex [Golden Flame | Shining Feathers]",
+        "image": "cards/pokemon/ASCENDED_HEROES/026.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869637/869637.jpg",
+          "artDistance": 2,
+          "comparison": "Scansione CM e stampa locale, numero 026/217 e finitura Holofoil. https://www.tcgplayer.com/product/675838"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-033",
+        "idProduct": 869644,
+        "number": "33",
+        "catalogName": "N's Darmanitan [Back Draft | Flamebody Cannon]",
+        "image": "cards/pokemon/ASCENDED_HEROES/033.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869644/869644.jpg",
+          "artDistance": 2,
+          "comparison": "Scansione CM e stampa locale, numero 033/217 e finitura Normal. https://www.tcgplayer.com/product/675845"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-035",
+        "idProduct": 869646,
+        "number": "35",
+        "catalogName": "Salazzle [Sudden Scorching | Flamethrower]",
+        "image": "cards/pokemon/ASCENDED_HEROES/035.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869646/869646.jpg",
+          "artDistance": 2,
+          "comparison": "Scansione CM e stampa locale, numero 035/217 e finitura Normal. https://www.tcgplayer.com/product/675847"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-036",
+        "idProduct": 869647,
+        "number": "36",
+        "catalogName": "Scorbunny [Quick Attack]",
+        "image": "cards/pokemon/ASCENDED_HEROES/036.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869647/869647.jpg",
+          "artDistance": 2,
+          "comparison": "Scansione CM e stampa locale, numero 036/217 e finitura Normal. https://www.tcgplayer.com/product/675848"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-037",
+        "idProduct": 869648,
+        "number": "37",
+        "catalogName": "Raboot [Low Sweep | Combustion]",
+        "image": "cards/pokemon/ASCENDED_HEROES/037.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869648/869648.jpg",
+          "artDistance": 2,
+          "comparison": "Scansione CM e stampa locale, numero 037/217 e finitura Normal. https://www.tcgplayer.com/product/675849"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-038",
+        "idProduct": 869649,
+        "number": "38",
+        "catalogName": "Cinderace ex [Flare Strike | Garnet Volley]",
+        "image": "cards/pokemon/ASCENDED_HEROES/038.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869649/869649.jpg",
+          "artDistance": 2,
+          "comparison": "Scansione CM e stampa locale, numero 038/217 e finitura Holofoil. https://www.tcgplayer.com/product/675850"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-039",
+        "idProduct": 869650,
+        "number": "39",
+        "catalogName": "Psyduck [Damp | Ram]",
+        "image": "cards/pokemon/ASCENDED_HEROES/039.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869650/869650.jpg",
+          "artDistance": 2,
+          "comparison": "Scansione CM e stampa locale, numero 039/217 e finitura Normal. https://www.tcgplayer.com/product/675851"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-045",
+        "idProduct": 869656,
+        "number": "45",
+        "catalogName": "Weavile [Slash | Hail Claw]",
+        "image": "cards/pokemon/ASCENDED_HEROES/045.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869656/869656.jpg",
+          "artDistance": 2,
+          "comparison": "Scansione CM e stampa locale, numero 045/217 e finitura Normal. https://www.tcgplayer.com/product/675857"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-057",
+        "idProduct": 869668,
+        "number": "57",
+        "catalogName": "Pikachu ex [Resolute Heart | Topaz Bolt]",
+        "image": "cards/pokemon/ASCENDED_HEROES/057.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869668/869668.jpg",
+          "artDistance": 0,
+          "comparison": "Scansione CM e stampa locale, numero 057/217 e finitura Holofoil. https://www.tcgplayer.com/product/675869"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-066",
+        "idProduct": 869677,
+        "number": "66",
+        "catalogName": "Vikavolt [Volt Switch | Sparking Strike]",
+        "image": "cards/pokemon/ASCENDED_HEROES/066.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869677/869677.jpg",
+          "artDistance": 0,
+          "comparison": "Scansione CM e stampa locale, numero 066/217 e finitura Normal. https://www.tcgplayer.com/product/675878"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-069",
+        "idProduct": 869680,
+        "number": "69",
+        "catalogName": "Iono's Tadbulb [Tiny Charge]",
+        "image": "cards/pokemon/ASCENDED_HEROES/069.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869680/869680.jpg",
+          "artDistance": 0,
+          "comparison": "Scansione CM e stampa locale, numero 069/217 e finitura Normal. https://www.tcgplayer.com/product/675881"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-070",
+        "idProduct": 869681,
+        "number": "70",
+        "catalogName": "Iono's Bellibolt ex [Electric Streamer | Thunderous Bolt]",
+        "image": "cards/pokemon/ASCENDED_HEROES/070.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869681/869681.jpg",
+          "artDistance": 2,
+          "comparison": "Scansione CM e stampa locale, numero 070/217 e finitura Holofoil. https://www.tcgplayer.com/product/675882"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-071",
+        "idProduct": 869682,
+        "number": "71",
+        "catalogName": "Iono's Wattrel [Quick Attack]",
+        "image": "cards/pokemon/ASCENDED_HEROES/071.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869682/869682.jpg",
+          "artDistance": 2,
+          "comparison": "Scansione CM e stampa locale, numero 071/217 e finitura Normal. https://www.tcgplayer.com/product/675883"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-072",
+        "idProduct": 869683,
+        "number": "72",
+        "catalogName": "Iono's Kilowattrel [Flashing Draw | Mach Bolt]",
+        "image": "cards/pokemon/ASCENDED_HEROES/072.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869683/869683.jpg",
+          "artDistance": 2,
+          "comparison": "Scansione CM e stampa locale, numero 072/217 e finitura Holofoil. https://www.tcgplayer.com/product/675884"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-075",
+        "idProduct": 869686,
+        "number": "75",
+        "catalogName": "Clefable [Metronome | Magical Shot]",
+        "image": "cards/pokemon/ASCENDED_HEROES/075.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869686/869686.jpg",
+          "artDistance": 0,
+          "comparison": "Scansione CM e stampa locale, numero 075/217 e finitura Normal. https://www.tcgplayer.com/product/675887"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-076",
+        "idProduct": 869687,
+        "number": "76",
+        "catalogName": "Lillie's Clefairy ex [Fairy Zone | Full Moon Rondo]",
+        "image": "cards/pokemon/ASCENDED_HEROES/076.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869687/869687.jpg",
+          "artDistance": 2,
+          "comparison": "Scansione CM e stampa locale, numero 076/217 e finitura Holofoil. https://www.tcgplayer.com/product/675888"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-079",
+        "idProduct": 869690,
+        "number": "79",
+        "catalogName": "Team Rocket's Mewtwo ex [Power Saver | Erasure Ball]",
+        "image": "cards/pokemon/ASCENDED_HEROES/079.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869690/869690.jpg",
+          "artDistance": 2,
+          "comparison": "Scansione CM e stampa locale, numero 079/217 e finitura Holofoil. https://www.tcgplayer.com/product/675891"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-082",
+        "idProduct": 869693,
+        "number": "82",
+        "catalogName": "Togekiss [Wonder Kiss | Speed Wing]",
+        "image": "cards/pokemon/ASCENDED_HEROES/082.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869693/869693.jpg",
+          "artDistance": 2,
+          "comparison": "Scansione CM e stampa locale, numero 082/217 e finitura Holofoil. https://www.tcgplayer.com/product/675894"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-088",
+        "idProduct": 869699,
+        "number": "88",
+        "catalogName": "Kirlia [Call Sign | Psyshot]",
+        "image": "cards/pokemon/ASCENDED_HEROES/088.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869699/869699.jpg",
+          "artDistance": 4,
+          "comparison": "Scansione CM e stampa locale, numero 088/217 e finitura Normal. https://www.tcgplayer.com/product/675900"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-089",
+        "idProduct": 869700,
+        "number": "89",
+        "catalogName": "Mega Gardevoir ex [Overflowing Wishes | Mega Symphonia]",
+        "image": "cards/pokemon/ASCENDED_HEROES/089.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869700/869700.jpg",
+          "artDistance": 0,
+          "comparison": "Scansione CM e stampa locale, numero 089/217 e finitura Holofoil. https://www.tcgplayer.com/product/675901"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-090",
+        "idProduct": 869701,
+        "number": "90",
+        "catalogName": "Shuppet [Spooky Shot]",
+        "image": "cards/pokemon/ASCENDED_HEROES/090.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869701/869701.jpg",
+          "artDistance": 2,
+          "comparison": "Scansione CM e stampa locale, numero 090/217 e finitura Normal. https://www.tcgplayer.com/product/675902"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-091",
+        "idProduct": 869702,
+        "number": "91",
+        "catalogName": "Banette [Cursed Words | Spooky Shot]",
+        "image": "cards/pokemon/ASCENDED_HEROES/091.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869702/869702.jpg",
+          "artDistance": 0,
+          "comparison": "Scansione CM e stampa locale, numero 091/217 e finitura Normal. https://www.tcgplayer.com/product/675903"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-097",
+        "idProduct": 869708,
+        "number": "97",
+        "catalogName": "Team Rocket's Mimikyu [Gemstone Mimicry]",
+        "image": "cards/pokemon/ASCENDED_HEROES/097.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869708/869708.jpg",
+          "artDistance": 2,
+          "comparison": "Scansione CM e stampa locale, numero 097/217 e finitura Normal. https://www.tcgplayer.com/product/675909"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-099",
+        "idProduct": 869710,
+        "number": "99",
+        "catalogName": "Munkidori [Adrena-Brain | Mind Bend]",
+        "image": "cards/pokemon/ASCENDED_HEROES/099.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869710/869710.jpg",
+          "artDistance": 0,
+          "comparison": "Scansione CM e stampa locale, numero 099/217 e finitura Holofoil. https://www.tcgplayer.com/product/675911"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-111",
+        "idProduct": 869722,
+        "number": "111",
+        "catalogName": "Cynthia's Garchomp ex [Corkscrew Dive | Draconic Buster]",
+        "image": "cards/pokemon/ASCENDED_HEROES/111.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869722/869722.jpg",
+          "artDistance": 2,
+          "comparison": "Scansione CM e stampa locale, numero 111/217 e finitura Holofoil. https://www.tcgplayer.com/product/675923"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-112",
+        "idProduct": 869723,
+        "number": "112",
+        "catalogName": "Riolu [Accelerating Stab]",
+        "image": "cards/pokemon/ASCENDED_HEROES/112.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869723/869723.jpg",
+          "artDistance": 0,
+          "comparison": "Scansione CM e stampa locale, numero 112/217 e finitura Normal. https://www.tcgplayer.com/product/675924"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-113",
+        "idProduct": 869724,
+        "number": "113",
+        "catalogName": "Mega Lucario ex [Aura Jab | Mega Brave]",
+        "image": "cards/pokemon/ASCENDED_HEROES/113.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869724/869724.jpg",
+          "artDistance": 2,
+          "comparison": "Scansione CM e stampa locale, numero 113/217 e finitura Holofoil. https://www.tcgplayer.com/product/675925"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-125",
+        "idProduct": 869736,
+        "number": "125",
+        "catalogName": "Mega Gengar ex [Shadowy Concealment | Void Gale]",
+        "image": "cards/pokemon/ASCENDED_HEROES/125.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869736/869736.jpg",
+          "artDistance": 2,
+          "comparison": "Scansione CM e stampa locale, numero 125/217 e finitura Holofoil. https://www.tcgplayer.com/product/675937"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-129",
+        "idProduct": 869740,
+        "number": "129",
+        "catalogName": "Mightyena [Kick Away | Sharp Fang]",
+        "image": "cards/pokemon/ASCENDED_HEROES/129.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869740/869740.jpg",
+          "artDistance": 0,
+          "comparison": "Scansione CM e stampa locale, numero 129/217 e finitura Normal. https://www.tcgplayer.com/product/675941"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-133",
+        "idProduct": 869744,
+        "number": "133",
+        "catalogName": "Cynthia's Spiritomb [Raging Curse]",
+        "image": "cards/pokemon/ASCENDED_HEROES/133.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869744/869744.jpg",
+          "artDistance": 2,
+          "comparison": "Scansione CM e stampa locale, numero 133/217 e finitura Normal. https://www.tcgplayer.com/product/675945"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-137",
+        "idProduct": 869748,
+        "number": "137",
+        "catalogName": "N's Zoroark ex [Trade | Night Joker]",
+        "image": "cards/pokemon/ASCENDED_HEROES/137.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869748/869748.jpg",
+          "artDistance": 2,
+          "comparison": "Scansione CM e stampa locale, numero 137/217 e finitura Holofoil. https://www.tcgplayer.com/product/675949"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-142",
+        "idProduct": 869753,
+        "number": "142",
+        "catalogName": "Fezandipiti ex [Flip the Script | Cruel Arrow]",
+        "image": "cards/pokemon/ASCENDED_HEROES/142.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869753/869753.jpg",
+          "artDistance": 0,
+          "comparison": "Scansione CM e stampa locale, numero 142/217 e finitura Holofoil. https://www.tcgplayer.com/product/675954"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-154",
+        "idProduct": 869765,
+        "number": "154",
+        "catalogName": "N's Reshiram [Powerful Rage | Virtuous Flame]",
+        "image": "cards/pokemon/ASCENDED_HEROES/154.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869765/869765.jpg",
+          "artDistance": 2,
+          "comparison": "Scansione CM e stampa locale, numero 154/217 e finitura Holofoil. https://www.tcgplayer.com/product/675966"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-158",
+        "idProduct": 869769,
+        "number": "158",
+        "catalogName": "Dreepy [Petty Grudge | Bite]",
+        "image": "cards/pokemon/ASCENDED_HEROES/158.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869769/869769.jpg",
+          "artDistance": 4,
+          "comparison": "Scansione CM e stampa locale, numero 158/217 e finitura Normal. https://www.tcgplayer.com/product/675970"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-159",
+        "idProduct": 869770,
+        "number": "159",
+        "catalogName": "Drakloak [Recon Directive | Dragon Headbutt]",
+        "image": "cards/pokemon/ASCENDED_HEROES/159.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869770/869770.jpg",
+          "artDistance": 0,
+          "comparison": "Scansione CM e stampa locale, numero 159/217 e finitura Normal. https://www.tcgplayer.com/product/675971"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-160",
+        "idProduct": 869771,
+        "number": "160",
+        "catalogName": "Dragapult ex [Jet Headbutt | Phantom Dive]",
+        "image": "cards/pokemon/ASCENDED_HEROES/160.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869771/869771.jpg",
+          "artDistance": 0,
+          "comparison": "Scansione CM e stampa locale, numero 160/217 e finitura Holofoil. https://www.tcgplayer.com/product/675972"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-171",
+        "idProduct": 869782,
+        "number": "171",
+        "catalogName": "Fan Rotom [Fan Call | Assault Landing]",
+        "image": "cards/pokemon/ASCENDED_HEROES/171.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869782/869782.jpg",
+          "artDistance": 2,
+          "comparison": "Scansione CM e stampa locale, numero 171/217 e finitura Normal. https://www.tcgplayer.com/product/675983"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-179",
+        "idProduct": 869790,
+        "number": "179",
+        "catalogName": "Terapagos ex [Unified Beatdown | Crown Opal]",
+        "image": "cards/pokemon/ASCENDED_HEROES/179.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869790/869790.jpg",
+          "artDistance": 0,
+          "comparison": "Scansione CM e stampa locale, numero 179/217 e finitura Holofoil. https://www.tcgplayer.com/product/675991"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-189",
+        "idProduct": 869800,
+        "number": "189",
+        "catalogName": "Glass Trumpet",
+        "image": "cards/pokemon/ASCENDED_HEROES/189.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869800/869800.jpg",
+          "artDistance": 2,
+          "comparison": "Scansione CM e stampa locale, numero 189/217 e finitura Normal. https://www.tcgplayer.com/product/676001"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-190",
+        "idProduct": 869801,
+        "number": "190",
+        "catalogName": "Iris's Fighting Spirit",
+        "image": "cards/pokemon/ASCENDED_HEROES/190.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869801/869801.jpg",
+          "artDistance": 2,
+          "comparison": "Scansione CM e stampa locale, numero 190/217 e finitura Normal. https://www.tcgplayer.com/product/676002"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-195",
+        "idProduct": 869806,
+        "number": "195",
+        "catalogName": "N's PP Up",
+        "image": "cards/pokemon/ASCENDED_HEROES/195.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869806/869806.jpg",
+          "artDistance": 0,
+          "comparison": "Scansione CM e stampa locale, numero 195/217 e finitura Normal. https://www.tcgplayer.com/product/676007"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-209",
+        "idProduct": 869820,
+        "number": "209",
+        "catalogName": "Team Rocket's Transceiver",
+        "image": "cards/pokemon/ASCENDED_HEROES/209.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869820/869820.jpg",
+          "artDistance": 2,
+          "comparison": "Scansione CM e stampa locale, numero 209/217 e finitura Normal. https://www.tcgplayer.com/product/676021"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-213",
+        "idProduct": 869824,
+        "number": "213",
+        "catalogName": "Ultra Ball",
+        "image": "cards/pokemon/ASCENDED_HEROES/213.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869824/869824.jpg",
+          "artDistance": 0,
+          "comparison": "Scansione CM e stampa locale, numero 213/217 e finitura Normal. https://www.tcgplayer.com/product/676025"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-216",
+        "idProduct": 869827,
+        "number": "216",
+        "catalogName": "Prism Energy",
+        "image": "cards/pokemon/ASCENDED_HEROES/216.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869827/869827.jpg",
+          "artDistance": 0,
+          "comparison": "Scansione CM e stampa locale, numero 216/217 e finitura Normal. https://www.tcgplayer.com/product/676028"
+        }
+      },
+      {
+        "cardId": "pk-cc_ascended-heroes-217",
+        "idProduct": 869828,
+        "number": "217",
+        "catalogName": "Team Rocket's Energy",
+        "image": "cards/pokemon/ASCENDED_HEROES/217.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=6395",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/ASC/869828/869828.jpg",
+          "artDistance": 4,
+          "comparison": "Scansione CM e stampa locale, numero 217/217 e finitura Normal. https://www.tcgplayer.com/product/676029"
+        }
+      }
+    ],
+    "unlisted": [
       {
         "cardId": "pk-cc_ascended-heroes-186",
         "language": "en",
         "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
       },
       {
-        "cardId": "pk-cc_ascended-heroes-187",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-188",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-189",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-190",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-192",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-193",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-194",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-195",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-196",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-198",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-199",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-201",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-202",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-203",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-205",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-207",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-208",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-209",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-210",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-212",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-213",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-216",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-217",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
         "cardId": "pk-cc_ascended-heroes-259",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_ascended-heroes-261",
         "language": "en",
         "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
       }
@@ -68709,7 +70478,8 @@
   "cc_dp-black-star-promos": {
     "referenceName": "DP Black Star Promos",
     "editions": {
-      "en": 1609
+      "en": 1609,
+      "fr": 1609
     },
     "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1609",
     "checkedAt": "2026-12-04",
@@ -69509,25 +71279,57 @@
           "artDistance": 0,
           "comparison": "Confronto fra scansione locale, originale CM e riferimento numerato, distinguendo illustrazioni, foil, timbri e formati."
         }
-      }
-    ],
-    "unlisted": [
+      },
       {
         "cardId": "pk-cc_dp-black-star-promos-dp42",
+        "idProduct": 275527,
+        "number": "DP42",
+        "catalogName": "Carnivine [G] Lv.43 [Power Whip | Grass Knot]",
+        "image": "cards/pokemon/DP_BLACK_STAR_PROMOS/DP42.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1609",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/DPPR/275527/275527.jpg",
+          "artDistance": 0,
+          "comparison": "DP42, Carnivine G Lv.43, Power Whip e Grass Knot."
+        }
       },
       {
         "cardId": "pk-cc_dp-black-star-promos-dp54",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "idProduct": 689956,
+        "number": "DP54",
+        "catalogName": "Beginning Door",
+        "image": "cards/pokemon/DP_BLACK_STAR_PROMOS/DP54.webp",
+        "printing": "product",
+        "language": "fr",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1609",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/DPPR/689956/689956.jpg",
+          "artDistance": 0,
+          "comparison": "Promo francese DP54 — Porte de départ. https://www.pokepedia.fr/Promo_DP"
+        }
       },
       {
         "cardId": "pk-cc_dp-black-star-promos-dp55",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "idProduct": 689957,
+        "number": "DP55",
+        "catalogName": "Ultimate Zone",
+        "image": "cards/pokemon/DP_BLACK_STAR_PROMOS/DP55.webp",
+        "printing": "product",
+        "language": "fr",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=1609",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/DPPR/689957/689957.jpg",
+          "artDistance": 2,
+          "comparison": "Promo francese DP55 — Zone ultime. https://www.pokepedia.fr/Promo_DP"
+        }
       }
-    ]
+    ],
+    "unlisted": []
   },
   "cc_dp-trainer-kit-lucario": {
     "referenceName": "DP trainer Kit (Lucario)",

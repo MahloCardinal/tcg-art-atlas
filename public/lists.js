@@ -267,7 +267,7 @@ function editBinderPage(binder,page,add){
     next[index<page?pos:Number(pos)+(add?count:-count)]=id;
   }
   slots[size]=next;
-  pages[size]+=add?1:-1;
+  pages[size]=Math.max(1,total+(add?1:-1));
   return true;
 }
 function emptyBinderPages({size,pages,slots}){
@@ -289,7 +289,7 @@ function cleanBinder(binder,ids){
   const pages={};
   for(const size of [2,3]){
     const requested=binder.pages?.[size];
-    pages[size]=Number.isSafeInteger(requested)&&requested>=0&&requested<=Math.floor(1000000/(size*size))?requested:1;
+    pages[size]=Number.isSafeInteger(requested)&&requested>=1&&requested<=Math.floor(1000000/(size*size))?requested:1;
     const count=size*size;
     const positions=Object.keys(slots[size]);
     for(const pos of positions)pages[size]=Math.max(pages[size],1+Math.floor(pos/count));
@@ -330,15 +330,8 @@ function validateLibrary(value) {
   if (value.listOrder !== 'newest-first') lists.reverse();
   if(!lists.some(list=>list.kind!=='collection'))lists.unshift({id:ids.has('preferiti')?'preferiti-1':'preferiti',name:'Preferiti',favorites:[],notes:{}});
   if(!lists.some(list=>list.kind==='collection'))lists.push(collectionList());
-  const guestImports={};
-  for(const [key,seen] of Object.entries(value.guestImports||{})){
-    if(/^guest-[a-f0-9]{64}$/.test(key) && Array.isArray(seen) && seen.every(id=>typeof id==='string')){
-      guestImports[key]=[...new Set(seen.map(currentPrintId))];
-    }
-  }
   const preferences = value.preferences;
   return { schemaVersion:2,listOrder:'newest-first',lists,
-    ...(Object.keys(guestImports).length?{guestImports}:{}),
     ...(['EUR','USD'].includes(value.currency)?{currency:value.currency}:{}),
     defaultListId:lists.some(l=>l.kind!=='collection' && l.id===value.defaultListId) ? value.defaultListId : null,
     defaultCollectionId:lists.some(l=>l.kind==='collection' && l.id===value.defaultCollectionId) ? value.defaultCollectionId : null,
@@ -389,96 +382,6 @@ function clearFavoriteList(library, listId) {
   if (!library.lists.some(list=>list.id===listId)) throw new Error('Lista non disponibile.');
   return {...library,lists:library.lists.map(list=>list.id===listId ? {...list,...cleanBinder(list.binder,[]),favorites:[],notes:{},...(list.kind==='collection'?{purchases:{},prints:{}}:{})} : list)};
 }
-function guestListHasContent(list,guest){
-  const binder=list.binder;
-  return list.favorites.length || Object.keys(list.notes).length || list.customName ||
-    !['preferiti','collection'].includes(list.id) ||
-    list.name!==(list.kind==='collection'?'Collezione':'Preferiti') ||
-    [guest.defaultListId,guest.defaultCollectionId].includes(list.id) ||
-    (binder && (binder.size!==3 || binder.compact || binder.color!=='#49394c' ||
-      Object.values(binder.pages).some(pages=>pages!==1)));
-}
-async function guestImportId(value){
-  const hash=new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(JSON.stringify(value))));
-  return 'guest-'+Array.from(hash,b=>b.toString(16).padStart(2,'0')).join('');
-}
-// User-created lists already have UUIDs. Default IDs are shared across browsers.
-async function guestListCopies(guest,origin,account,aliases={}){
-  const sources=guest.lists.filter(list=>guestListHasContent(list,guest));
-  const legacy=account?.lists.filter(l=>l.id.startsWith('guest-') && !account.guestImports?.[l.id])||[];
-  return Promise.all(sources.map(async list=>{
-    const standard=['preferiti','collection'].includes(list.id);
-    const stable=await guestImportId([standard?origin:'custom',list.id]);
-    // Only link pre-migration copies when the old snapshot is an exact match.
-    if(legacy.length && !aliases[stable]){
-      const old=await guestImportId(list);
-      if(legacy.some(l=>l.id===old))aliases[stable]={id:old,seen:list.favorites};
-      else {
-        // A guest may already have added cards before the first upgraded login.
-        // Recreate only the original identity fields, never match by name alone.
-        for(const candidate of legacy){
-          if(candidate.kind!==list.kind)continue;
-          const original={...candidate,id:list.id,name:list.name,customName:list.customName};
-          if(await guestImportId(original)===candidate.id){
-            aliases[stable]={id:candidate.id,seen:candidate.favorites};
-            break;
-          }
-        }
-      }
-    }
-    const previous=aliases[stable];
-    return {...list,id:previous?.id||stable,legacySeen:previous?.seen,name:listDisplayName(list),customName:true};
-  }));
-}
-
-function guestCopyName(lists,copy){
-  const names=new Set(lists.filter(item=>item.kind===copy.kind)
-    .flatMap(item=>[normalize(item.name),normalize(listDisplayName(item))]));
-  let name=copy.name;
-  const base=name.replace(/ \([1-9]\d*\)$/,'');
-  for(let n=1;names.has(normalize(name));n++){
-    const suffix=' ('+n+')';
-    name=base.slice(0,80-suffix.length).trimEnd()+suffix;
-  }
-  return name;
-}
-
-function addUnseenGuestCards(current,copy,additions){
-  const updated={...current,favorites:[...current.favorites,...additions]};
-  for(const field of ['notes','purchases','prints']){
-    if(!copy[field])continue;
-    const extra=Object.fromEntries(additions.filter(id=>Object.hasOwn(copy[field],id)).map(id=>[id,copy[field][id]]));
-    updated[field]={...extra,...current[field]};
-  }
-  return updated;
-}
-
-// The ledger survives deletion. Only unseen cards can be added to an existing copy.
-function appendGuestLists(account,copies,preview=[]){
-  const lists=[...account.lists],guestImports={...account.guestImports};
-  for(const {legacySeen,...copy} of copies){
-    const index=lists.findIndex(item=>item.id===copy.id);
-    const seen=guestImports[copy.id]||legacySeen;
-    if(index<0){
-      if(seen)continue;
-      const list={...copy,name:guestCopyName(lists,copy)};
-      lists.push(list);
-      guestImports[copy.id]=[...copy.favorites];
-      preview.push(list);
-      continue;
-    }
-    const current=lists[index];
-    if(!seen || current.kind!==copy.kind)continue;
-    const known=new Set([...seen,...current.favorites]);
-    const additions=copy.favorites.filter(id=>!known.has(id));
-    if(!additions.length)continue;
-    lists[index]=addUnseenGuestCards(current,copy,additions);
-    guestImports[copy.id]=[...new Set([...seen,...copy.favorites])];
-    preview.push({...current,favorites:additions,update:true});
-  }
-  return validateLibrary({...account,lists,guestImports});
-}
-
 function loadCollection(storage) {
   const current = storage.getItem(STORAGE_KEY);
   const legacy = current ? null : LEGACY_STORAGE_KEYS.map(key => storage.getItem(key)).find(Boolean);

@@ -2,27 +2,13 @@ function mergeLibraries(base, local, remote) {
   const original = new Map(base.lists.map(list => [list.id,list]));
   const edited = new Map(local.lists.map(list => [list.id,list]));
   const deleted = new Set(base.lists.filter(list => !edited.has(list.id)).map(list => list.id));
-  const guestImports={...remote.guestImports};
-  for(const [id,seen] of Object.entries(local.guestImports||{})){
-    guestImports[id]=[...new Set([...(guestImports[id]||[]),...seen])];
-  }
   const mergeList = other => {
     const mine = edited.get(other.id), before = original.get(other.id);
     if(!mine)return other;
-    if(!before && other.id.startsWith('guest-')){
-      // A concurrent first import wins for existing cards and all list settings.
-      const known=new Set([...other.favorites,...(remote.guestImports?.[other.id]||[])]);
-      const additions=mine.favorites.filter(id=>!known.has(id));
-      if(!additions.length)return other;
-      return addUnseenGuestCards(other,mine,additions);
-    }
-    const imported=new Set(local.guestImports?.[other.id]||[]);
-    for(const id of base.guestImports?.[other.id]||[])imported.delete(id);
-    const protectedIds=new Set([...(remote.guestImports?.[other.id]||[]),...other.favorites].filter(id=>imported.has(id)));
     const favorites = new Set(other.favorites);
     const originalIds = new Set(before?.favorites), localIds = new Set(mine.favorites);
     for (const id of originalIds) if (!localIds.has(id)) favorites.delete(id);
-    for (const id of localIds) if (!originalIds.has(id) && !protectedIds.has(id)) favorites.add(id);
+    for (const id of localIds) if (!originalIds.has(id)) favorites.add(id);
     // Apply intentional local reordering while retaining remote additions and deletions.
     const common=mine.favorites.filter(id=>originalIds.has(id));
     const prior=(before?.favorites||[]).filter(id=>localIds.has(id));
@@ -38,9 +24,9 @@ function mergeLibraries(base, local, remote) {
       if (Object.hasOwn(mine.notes,key)) notes[key] = mine.notes[key]; else delete notes[key];
     }
     const personal=mine.kind==='collection'||other.kind==='collection',purchases={...other.purchases};
-    if(personal)for(const id of favorites){if(protectedIds.has(id))continue;if(mine.purchases?.[id]!==before?.purchases?.[id])purchases[id]=mine.purchases?.[id]??1;else purchases[id]??=1;}
+    if(personal)for(const id of favorites){if(mine.purchases?.[id]!==before?.purchases?.[id])purchases[id]=mine.purchases?.[id]??1;else purchases[id]??=1;}
     const prints={...other.prints};
-    if(personal)for(const id of favorites){if(protectedIds.has(id))continue;if(mine.prints?.[id] && JSON.stringify(mine.prints[id])!==JSON.stringify(before?.prints?.[id]))prints[id]=mine.prints[id];}
+    if(personal)for(const id of favorites){if(mine.prints?.[id] && JSON.stringify(mine.prints[id])!==JSON.stringify(before?.prints?.[id]))prints[id]=mine.prints[id];}
     const renamed = !before || mine.name !== before.name || mine.customName !== before.customName;
     const label = renamed ? mine : other;
     // Merge independent edits to pockets on different devices.
@@ -60,20 +46,13 @@ function mergeLibraries(base, local, remote) {
         binder.slots[size]=merged;
         const previous=before?.binder?.pages?.[size]??1;
         const here=mine.binder.pages?.[size]??1,there=other.binder?.pages?.[size]??1;
-        binder.pages[size]=here===previous?there:there===previous?here:Math.max(here,there);
+        binder.pages[size]=Math.max(1,here===previous?there:there===previous?here:Math.max(here,there));
       }
     }
     return {...other,...(binder?{binder}:{}),...(personal?{prints}:{}),name:label.name,...(label.customName ? {customName:true} : {}),favorites:[...favorites],notes,...(personal?{kind:'collection',purchases:Object.fromEntries([...favorites].map(id=>[id,purchases[id]??1]))}:{})};
   };
   const remoteIds = new Set(remote.lists.map(list => list.id));
-  const added=[];
-  for(const list of local.lists){
-    if(original.has(list.id)||remoteIds.has(list.id)||remote.guestImports?.[list.id])continue;
-    if(local.guestImports?.[list.id]){
-      const name=guestCopyName([...remote.lists,...added],list);
-      added.push({...list,name});
-    }else added.push(list);
-  }
+  const added=local.lists.filter(list=>!original.has(list.id)&&!remoteIds.has(list.id));
   const lists = [...added,...remote.lists.filter(list => !deleted.has(list.id)).map(mergeList)];
   if (!lists.length) lists.push({id:'preferiti',name:'Preferiti',favorites:[],notes:{}});
   const currency=local.currency!==base.currency?local.currency:remote.currency;
@@ -81,7 +60,7 @@ function mergeLibraries(base, local, remote) {
   const preferredCollection = local.defaultCollectionId !== base.defaultCollectionId ? local.defaultCollectionId : remote.defaultCollectionId;
   const updatedPreferences = (local.preferences?.savedAt || 0) > (base.preferences?.savedAt || 0);
   const preferences = updatedPreferences && local.preferences.savedAt >= (remote.preferences?.savedAt || 0) ? local.preferences : remote.preferences;
-  return {schemaVersion:2,listOrder:'newest-first',lists,...(Object.keys(guestImports).length?{guestImports}:{}),defaultListId:lists.some(list => list.kind!=='collection' && list.id===preferred) ? preferred : null,
+  return {schemaVersion:2,listOrder:'newest-first',lists,defaultListId:lists.some(list => list.kind!=='collection' && list.id===preferred) ? preferred : null,
     defaultCollectionId:lists.some(list=>list.kind==='collection' && list.id===preferredCollection) ? preferredCollection : null,
     ...(currency?{currency}:{}),...(preferences ? {preferences} : {})
   };

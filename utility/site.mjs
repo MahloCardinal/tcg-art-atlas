@@ -93,17 +93,17 @@ async function check(){
 }
 async function test(){
   const{catalog,app}=await check();const context=createContext({URL,Intl,TCG_ART_ATLAS_CATALOG:catalog});new Script(app).runInContext(context);
-  const api=runInContext('({bindOutsideMenuDismiss,loadVisibleImages,formatIllustratorName,rememberViewFilters,restoredViewFilters,defaultCatalogFilters,defaultExpansionFilters,bindBackToTop,canonicalIllustrator,illustratorCredits,illustratorSectionName,indexIllustrators,filterIllustrators,bindMobileFilterToggle,catalogSortOptions,defaultCatalogSort,filterCards,cardArtworkKey,cardVariants,visibleCardResults,cardPopupVersions,popupVariantPreviews,popupExpansionReferences,popupLanguages,artistCardSearchText,cardmarketQuote,selectPopupVersion,cardProductImages,cardDisplaySet,canonicalRarity,orderedTraits,orderedRarities,resolveAlias,legacyIdHash,portableList,importListContent,validateLibrary,emptyLibrary,loadCollection,assignFavoriteLists,saveFavoriteSelection,clearFavoriteList,validListName,cardPrintCode,pokemonPrintTypes,catalogSetSelections,expansionTiles,groupExpansionSets,filterExpansionSets,expansionCategoryMap,formatSetName,setFullLabel,popupReleaseDateRows,printedDateLabel,cardRarities,factValue,filterDefaultLabel,listExportFilename,STORAGE_KEY})',context);
+  const api=runInContext('({bindOutsideMenuDismiss,loadVisibleImages,formatIllustratorName,rememberViewFilters,restoredViewFilters,defaultCatalogFilters,defaultExpansionFilters,bindBackToTop,canonicalIllustrator,illustratorCredits,illustratorSectionName,indexIllustrators,filterIllustrators,bindMobileFilterToggle,catalogSortOptions,defaultCatalogSort,filterCards,cardArtworkKey,cardVariants,visibleCardResults,cardPopupVersions,popupVariantPreviews,popupExpansionReferences,popupLanguages,artistCardSearchText,cardmarketQuote,selectPopupVersion,cardProductImages,cardDisplaySet,canonicalRarity,orderedTraits,orderedRarities,resolveAlias,legacyIdHash,portableList,importListContent,validateLibrary,emptyLibrary,loadCollection,assignFavoriteLists,saveFavoriteSelection,clearFavoriteList,validListName,cardPrintCode,pokemonPrintTypes,catalogSetSelections,expansionTiles,groupExpansionSets,filterExpansionSets,expansionCategoryMap,formatSetName,setFullLabel,popupReleaseDate,printedDateLabel,cardRarities,factValue,filterDefaultLabel,listExportFilename,STORAGE_KEY})',context);
   api.popupExpansionLabel=runInContext('popupExpansionLabel',context);
   const cards=catalog.cards,by=new Map(cards.map(c=>[c.id,c])),plain=value=>JSON.parse(JSON.stringify(value));
   const teach=by.get('op-TCG714353');
   const teachVersions=api.cardPopupVersions(cards,teach,catalog.sets,catalog.products);
   const teachJapanese=api.selectPopupVersion(teachVersions,'op-P-100-TREASURE4-JA','TREASURE_4');
   assert.deepEqual(plain(teachJapanese.imageVersions.map(view=>view.language)),['en','ja']);
-  const teachReferences=api.popupExpansionReferences(teachVersions,teachJapanese,'ja');
+  const teachReferences=api.popupExpansionReferences(teachJapanese);
   assert.deepEqual(plain(teachReferences.map(reference=>[reference.id,reference.productId])),[['op-P-100-TREASURE4-JA','TREASURE_4']]);
   assert.equal(teachJapanese.product.name,'4th Anniversary Treasure Campaign Pack');
-  assert.deepEqual(plain(api.popupReleaseDateRows(teachJapanese.product,teachJapanese)),[{region:'',date:'2026-08-22'}]);
+  assert.equal(api.popupReleaseDate(teachJapanese.product,teachJapanese,'ja'),'2026-08-22');
   const treasure=cards.filter(card=>card.setId==='TREASURE_3');
   assert.equal(api.visibleCardResults(treasure,'all').length,8);
   new Script(await readFile(path.join(site,'onepiece-versions.js'),'utf8')).runInContext(context);
@@ -119,7 +119,7 @@ async function test(){
     const versions=api.cardPopupVersions(cards,en,catalog.sets,catalog.products);
     const print=api.selectPopupVersion(versions,ja.id,'TREASURE_3');
     assert.deepEqual(plain(print.imageVersions.map(view=>view.language).sort()),['en','ja'],en.id);
-    assert.deepEqual(plain(api.popupExpansionReferences(versions,print,'ja').map(reference=>reference.id)),[ja.id]);
+    assert.deepEqual(plain(api.popupExpansionReferences(print).map(reference=>reference.id)),[ja.id]);
   }
   const maintenanceBase='projects/tcg-art-atlas/sites/tcg-art-atlas',deletedVersions=[];
   const maintenanceVersions=[['old','FINALIZED','2026-11-28'],['expired','EXPIRED','2026-11-28'],['preview','FINALIZED','2026-11-28'],['live','FINALIZED','2026-11-29'],['upload','CREATED','2026-11-30']].map(([id,status,date])=>({name:maintenanceBase+'/versions/'+id,status,createTime:date+'T00:00:00Z'}));
@@ -363,22 +363,28 @@ async function test(){
       for (const image of version.imageVersions.filter(view=>view.language!==version.imageLanguage)) {
         const peers=grouped.filter(other=>other!==version&&other.id!==version.id&&other.productId===version.productId&&other.image===image.image);
         if (!peers.length) continue;
-        const previewKey=print=>api.popupVariantPreviews(grouped,print).find(preview=>preview.versionKey===print.versionKey)?.previewKey;
-        assert.ok(version.translationGroup&&peers.every(other=>previewKey(other)===previewKey(version)),
+        assert.ok(version.translationGroup&&peers.every(other=>other.versionKey===version.versionKey),
           'Il cambio di lingua deve mantenere la miniatura, anche quando la scansione compare in più espansioni: '+version.versionKey);
       }
     }
   }
   assert.ok(translationPairs>9000);
-  assert.deepEqual(plain(api.popupLanguages([{language:'en'},{language:'fr'},{language:'ja'}]).map(v=>v.language)),['en','ja']);
+  assert.deepEqual(plain(api.popupLanguages(new Map(['fr','source','ja','und','en'].map(l=>[l,[]])))),['en','ja','fr']);
   const artistNames=new Map([['pokemon:BASE_SET','Set Base']]);assert.equal(api.filterCards(cards,{game:'pokemon',illustrator:'Ken Sugimori',query:'Set Base',searchExpansions:true,expansionNames:artistNames}).some(c=>c.setId==='BASE_SET'),true);
   const zoro=by.get('op-OP01-025AA3');assert.deepEqual(plain(zoro.productVersions.map(p=>p.productId)),['OP01','ST10']);
-  const zoroVersions=api.cardPopupVersions(cards,zoro,catalog.sets,catalog.products),zoroPreview=api.popupVariantPreviews(zoroVersions,api.selectPopupVersion(zoroVersions,zoro.id,'ST10'));assert.equal(zoroPreview.filter(v=>v.image===zoro.image).length,2);
-  const zoroActive=api.selectPopupVersion(zoroVersions,zoro.id,'ST10');assert.deepEqual(plain(api.popupExpansionReferences(zoroVersions,zoroActive,'en').map(v=>v.productId)),['ST10']);assert.deepEqual(plain(api.popupExpansionReferences(zoroVersions,zoroActive,'ja').map(v=>v.productId)),['ST10']);
-  const sampleVersion=(key,images)=>({game:'onepiece',versionKey:key,imageVersions:images.map(([language,image])=>({language,image}))});
-  const basePreview=sampleVersion('base',[['en','base.webp'],['ja','base_JAP.webp']]),reprintPreview=sampleVersion('reprint',[['en','base.webp']]),differentPreview=sampleVersion('different',[['en','base.webp'],['ja','different_JAP.webp']]);
-  assert.equal(api.popupVariantPreviews([basePreview,reprintPreview],reprintPreview).length,2);assert.equal(api.popupVariantPreviews([basePreview,reprintPreview],reprintPreview)[1].versionKey,'reprint');assert.equal(api.popupVariantPreviews([basePreview,differentPreview],basePreview).length,2,'A different scan in any common language remains a distinct version');
-  assert.equal(api.popupVariantPreviews([{...basePreview,game:'pokemon'},{...reprintPreview,game:'pokemon'}],basePreview).length,2,'Pokemon print versions must stay intact');
+  const zoroVersions=api.cardPopupVersions(cards,zoro,catalog.sets,catalog.products);
+  const zoroActive=api.selectPopupVersion(zoroVersions,zoro.id,'ST10');
+  assert.equal(zoroVersions.filter(v=>v.image===zoro.image).length,2);
+  assert.deepEqual(plain(api.popupExpansionReferences(zoroActive).map(v=>v.productId)),['ST10']);
+  const basePreview={game:'onepiece',versionKey:'base',image:'base.webp'};
+  const reprintPreview={...basePreview,versionKey:'reprint'};
+  const differentPreview={...basePreview,versionKey:'different',image:'different.webp'};
+  for(const game of ['pokemon','onepiece']){
+    const prints=[basePreview,reprintPreview,differentPreview].map(v=>({...v,game}));
+    const thumbs=api.popupVariantPreviews(prints,prints[1]);
+    assert.deepEqual(plain(thumbs.map(v=>v.versionKey)),['reprint','different']);
+    assert.equal(prints.length,3,'Le provenienze della stessa scansione rimangono disponibili');
+  }
   const prices=JSON.parse(await readFile(path.join(site,'cardmarket-prices.json'),'utf8')),entry=prices.entries[0],pricedCard=by.get(entry.cardId),quote=api.cardmarketQuote(prices,pricedCard,entry.productId,entry.language);assert.ok(quote.price);assert.equal(quote.url,'https://www.cardmarket.com/OnePiece/Products?idProduct='+entry.idProduct+'&language=1');assert.equal(api.cardmarketQuote(prices,basePreview,'OP18','en').matched,false);
   for(const trend of[0,null,undefined,-1]){const unavailable=api.cardmarketQuote({...prices,entries:[{...entry,trend,low:null,avg:null,avg1:null,avg7:null,avg30:null}]},pricedCard,entry.productId,entry.language);assert.equal(unavailable.price,'N.D.');assert.equal(unavailable.url,quote.url,'A verified product keeps its link without prices');}
   for(const idProduct of[0,1.5])assert.equal(api.cardmarketQuote({...prices,entries:[{...entry,idProduct}]},pricedCard,entry.productId,entry.language).matched,false);

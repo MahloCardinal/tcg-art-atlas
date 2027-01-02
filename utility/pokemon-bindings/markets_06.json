@@ -91354,6 +91354,518 @@
           "artDistance": 2,
           "comparison": "Scansione originale CM confrontata con numero, nome e riferimento dettagliato: artwork e stampa normale; escluse le ristampe con timbro, i formati jumbo e le altre finiture."
         }
+      },
+      {
+        "cardId": "pk-cc_paldean-fates-076",
+        "idProduct": 751614,
+        "number": "76",
+        "catalogName": "Artazon",
+        "image": "cards/pokemon/PALDEAN_FATES/076.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5546",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PAF/751614/751614.jpg",
+          "artDistance": 4,
+          "comparison": "Nome univoco nella raccolta CM. 076/091 Normal — https://api.tcgdex.net/v2/en/cards/sv04.5-076 — https://www.tcgplayer.com/product/534438"
+        }
+      },
+      {
+        "cardId": "pk-cc_paldean-fates-079",
+        "idProduct": 751617,
+        "number": "79",
+        "catalogName": "Electric Generator",
+        "image": "cards/pokemon/PALDEAN_FATES/079.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5546",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PAF/751617/751617.jpg",
+          "artDistance": 10,
+          "comparison": "Nome univoco nella raccolta CM. 079/091 Normal — https://api.tcgdex.net/v2/en/cards/sv04.5-079 — https://www.tcgplayer.com/product/534441"
+        }
+      },
+      {
+        "cardId": "pk-cc_paldean-fates-084",
+        "idProduct": 751623,
+        "number": "84",
+        "catalogName": "Nest Ball",
+        "image": "cards/pokemon/PALDEAN_FATES/084.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5546",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PAF/751623/751623.jpg",
+          "artDistance": 6,
+          "comparison": "Nome univoco nella raccolta CM. 084/091 Normal — https://api.tcgdex.net/v2/en/cards/sv04.5-084 — https://www.tcgplayer.com/product/534446"
+        }
+      },
+      {
+        "cardId": "pk-cc_paldean-fates-089",
+        "idProduct": 751628,
+        "number": "89",
+        "catalogName": "Rare Candy",
+        "image": "cards/pokemon/PALDEAN_FATES/089.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5546",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PAF/751628/751628.jpg",
+          "artDistance": 6,
+          "comparison": "Nome univoco nella raccolta CM. 089/091 Normal — https://api.tcgdex.net/v2/en/cards/sv04.5-089 — https://www.tcgplayer.com/product/534451"
+        }
+      },
+      {
+        "cardId": "pk-cc_paldean-fates-091",
+        "idProduct": 751630,
+        "number": "91",
+        "catalogName": "Ultra Ball",
+        "image": "cards/pokemon/PALDEAN_FATES/091.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5546",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PAF/751630/751630.jpg",
+          "artDistance": 6,
+          "comparison": "Nome univoco nella raccolta CM. 091/091 Normal — https://api.tcgdex.net/v2/en/cards/sv04.5-091 — https://www.tcgplayer.com/product/534453"
+        }
+      },
+      {
+        "cardId": "pk-cc_paldean-fates-004",
+        "idProduct": 751530,
+        "number": "4",
+        "catalogName": "Toedscool [Furious Kicks]",
+        "image": "cards/pokemon/PALDEAN_FATES/004.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5546",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PAF/751530/751530.jpg",
+          "artDistance": 8,
+          "comparison": "Scansione CM e stampa locale, numero 004/091 e finitura Normal. https://www.tcgplayer.com/product/534137"
+        }
+      },
+      {
+        "cardId": "pk-cc_paldean-fates-005",
+        "idProduct": 751531,
+        "number": "5",
+        "catalogName": "Toedscruel ex [Protective Mycelium | Colony Rush]",
+        "image": "cards/pokemon/PALDEAN_FATES/005.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5546",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PAF/751531/751531.jpg",
+          "artDistance": 4,
+          "comparison": "Scansione CM e stampa locale, numero 005/091 e finitura Holofoil. https://www.tcgplayer.com/product/534139"
+        }
+      },
+      {
+        "cardId": "pk-cc_paldean-fates-009",
+        "idProduct": 751535,
+        "number": "9",
+        "catalogName": "Magmar [Collect | Steady Firebreathing]",
+        "image": "cards/pokemon/PALDEAN_FATES/009.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5546",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PAF/751535/751535.jpg",
+          "artDistance": 2,
+          "comparison": "Scansione CM e stampa locale, numero 009/091 e finitura Normal. https://www.tcgplayer.com/product/534149"
+        }
+      },
+      {
+        "cardId": "pk-cc_paldean-fates-014",
+        "idProduct": 751540,
+        "number": "14",
+        "catalogName": "Charcadet [Heat Blast]",
+        "image": "cards/pokemon/PALDEAN_FATES/014.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5546",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PAF/751540/751540.jpg",
+          "artDistance": 4,
+          "comparison": "Scansione CM e stampa locale, numero 014/091 e finitura Normal. https://www.tcgplayer.com/product/534155"
+        }
+      },
+      {
+        "cardId": "pk-cc_paldean-fates-015",
+        "idProduct": 751541,
+        "number": "15",
+        "catalogName": "Armarouge [Fire Off | Flame Cannon]",
+        "image": "cards/pokemon/PALDEAN_FATES/015.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5546",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PAF/751541/751541.jpg",
+          "artDistance": 2,
+          "comparison": "Scansione CM e stampa locale, numero 015/091 e finitura Holofoil. https://www.tcgplayer.com/product/534156"
+        }
+      },
+      {
+        "cardId": "pk-cc_paldean-fates-027",
+        "idProduct": 751560,
+        "number": "27",
+        "catalogName": "Ralts [Psyshot]",
+        "image": "cards/pokemon/PALDEAN_FATES/027.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5546",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PAF/751560/751560.jpg",
+          "artDistance": 8,
+          "comparison": "Scansione CM e stampa locale, numero 027/091 e finitura Normal. https://www.tcgplayer.com/product/534173"
+        }
+      },
+      {
+        "cardId": "pk-cc_paldean-fates-028",
+        "idProduct": 751561,
+        "number": "28",
+        "catalogName": "Kirlia [Magical Shot | Psychic]",
+        "image": "cards/pokemon/PALDEAN_FATES/028.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5546",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PAF/751561/751561.jpg",
+          "artDistance": 4,
+          "comparison": "Scansione CM e stampa locale, numero 028/091 e finitura Normal. https://www.tcgplayer.com/product/534174"
+        }
+      },
+      {
+        "cardId": "pk-cc_paldean-fates-037",
+        "idProduct": 751574,
+        "number": "37",
+        "catalogName": "Mimikyu [Safeguard | Ghost Eye]",
+        "image": "cards/pokemon/PALDEAN_FATES/037.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5546",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PAF/751574/751574.jpg",
+          "artDistance": 6,
+          "comparison": "Scansione CM e stampa locale, numero 037/091 e finitura Holofoil. https://www.tcgplayer.com/product/534183"
+        }
+      },
+      {
+        "cardId": "pk-cc_paldean-fates-039",
+        "idProduct": 751576,
+        "number": "39",
+        "catalogName": "Dachsbun [Well-Baked Body | Headbutt Bounce]",
+        "image": "cards/pokemon/PALDEAN_FATES/039.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5546",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PAF/751576/751576.jpg",
+          "artDistance": 4,
+          "comparison": "Scansione CM e stampa locale, numero 039/091 e finitura Normal. https://www.tcgplayer.com/product/534185"
+        }
+      },
+      {
+        "cardId": "pk-cc_paldean-fates-043",
+        "idProduct": 751580,
+        "number": "43",
+        "catalogName": "Houndstone [Last Respects]",
+        "image": "cards/pokemon/PALDEAN_FATES/043.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5546",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PAF/751580/751580.jpg",
+          "artDistance": 6,
+          "comparison": "Scansione CM e stampa locale, numero 043/091 e finitura Holofoil. https://www.tcgplayer.com/product/534190"
+        }
+      },
+      {
+        "cardId": "pk-cc_paldean-fates-045",
+        "idProduct": 751582,
+        "number": "45",
+        "catalogName": "Mankey [Monkey Beatdown]",
+        "image": "cards/pokemon/PALDEAN_FATES/045.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5546",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PAF/751582/751582.jpg",
+          "artDistance": 6,
+          "comparison": "Scansione CM e stampa locale, numero 045/091 e finitura Normal. https://www.tcgplayer.com/product/534192"
+        }
+      },
+      {
+        "cardId": "pk-cc_paldean-fates-046",
+        "idProduct": 751583,
+        "number": "46",
+        "catalogName": "Primeape [Raging Punch]",
+        "image": "cards/pokemon/PALDEAN_FATES/046.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5546",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PAF/751583/751583.jpg",
+          "artDistance": 4,
+          "comparison": "Scansione CM e stampa locale, numero 046/091 e finitura Normal. https://www.tcgplayer.com/product/534194"
+        }
+      },
+      {
+        "cardId": "pk-cc_paldean-fates-047",
+        "idProduct": 751584,
+        "number": "47",
+        "catalogName": "Annihilape [Rage Fist | Dynamite Punch]",
+        "image": "cards/pokemon/PALDEAN_FATES/047.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5546",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PAF/751584/751584.jpg",
+          "artDistance": 0,
+          "comparison": "Scansione CM e stampa locale, numero 047/091 e finitura Holofoil. https://www.tcgplayer.com/product/534197"
+        }
+      },
+      {
+        "cardId": "pk-cc_paldean-fates-054",
+        "idProduct": 751591,
+        "number": "54",
+        "catalogName": "Charizard ex [Infernal Reign | Burning Darkness]",
+        "image": "cards/pokemon/PALDEAN_FATES/054.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5546",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PAF/751591/751591.jpg",
+          "artDistance": 6,
+          "comparison": "Scansione CM e stampa locale, numero 054/091 e finitura Holofoil. https://www.tcgplayer.com/product/534416"
+        }
+      },
+      {
+        "cardId": "pk-cc_paldean-fates-058",
+        "idProduct": 751596,
+        "number": "58",
+        "catalogName": "Paldean Wooper [Find a Home | Ram]",
+        "image": "cards/pokemon/PALDEAN_FATES/058.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5546",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PAF/751596/751596.jpg",
+          "artDistance": 4,
+          "comparison": "Scansione CM e stampa locale, numero 058/091 e finitura Normal. https://www.tcgplayer.com/product/534420"
+        }
+      },
+      {
+        "cardId": "pk-cc_paldean-fates-059",
+        "idProduct": 751597,
+        "number": "59",
+        "catalogName": "Paldean Clodsire ex [Toxic Wetland | Needle Bone]",
+        "image": "cards/pokemon/PALDEAN_FATES/059.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5546",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PAF/751597/751597.jpg",
+          "artDistance": 4,
+          "comparison": "Scansione CM e stampa locale, numero 059/091 e finitura Holofoil. https://www.tcgplayer.com/product/534421"
+        }
+      },
+      {
+        "cardId": "pk-cc_paldean-fates-063",
+        "idProduct": 751601,
+        "number": "63",
+        "catalogName": "Mabosstiff [Intimidating Howl | Wild Tackle]",
+        "image": "cards/pokemon/PALDEAN_FATES/063.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5546",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PAF/751601/751601.jpg",
+          "artDistance": 6,
+          "comparison": "Scansione CM e stampa locale, numero 063/091 e finitura Holofoil. https://www.tcgplayer.com/product/534425"
+        }
+      },
+      {
+        "cardId": "pk-cc_paldean-fates-065",
+        "idProduct": 751603,
+        "number": "65",
+        "catalogName": "Revavroom [Rumbling Engine | Knock Away]",
+        "image": "cards/pokemon/PALDEAN_FATES/065.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5546",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PAF/751603/751603.jpg",
+          "artDistance": 4,
+          "comparison": "Scansione CM e stampa locale, numero 065/091 e finitura Holofoil. https://www.tcgplayer.com/product/534427"
+        }
+      },
+      {
+        "cardId": "pk-cc_paldean-fates-068",
+        "idProduct": 751606,
+        "number": "68",
+        "catalogName": "Noibat [Gust]",
+        "image": "cards/pokemon/PALDEAN_FATES/068.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5546",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PAF/751606/751606.jpg",
+          "artDistance": 2,
+          "comparison": "Scansione CM e stampa locale, numero 068/091 e finitura Normal. https://www.tcgplayer.com/product/534430"
+        }
+      },
+      {
+        "cardId": "pk-cc_paldean-fates-069",
+        "idProduct": 751607,
+        "number": "69",
+        "catalogName": "Noivern ex [Covert Flight | Dominating Echo]",
+        "image": "cards/pokemon/PALDEAN_FATES/069.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5546",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PAF/751607/751607.jpg",
+          "artDistance": 8,
+          "comparison": "Scansione CM e stampa locale, numero 069/091 e finitura Holofoil. https://www.tcgplayer.com/product/534431"
+        }
+      },
+      {
+        "cardId": "pk-cc_paldean-fates-071",
+        "idProduct": 751609,
+        "number": "71",
+        "catalogName": "Lechonk [Whimsy Tackle]",
+        "image": "cards/pokemon/PALDEAN_FATES/071.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5546",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PAF/751609/751609.jpg",
+          "artDistance": 4,
+          "comparison": "Scansione CM e stampa locale, numero 071/091 e finitura Normal. https://www.tcgplayer.com/product/534433"
+        }
+      },
+      {
+        "cardId": "pk-cc_paldean-fates-072",
+        "idProduct": 751610,
+        "number": "72",
+        "catalogName": "Oinkologne [Finest Selection | Perfume Press]",
+        "image": "cards/pokemon/PALDEAN_FATES/072.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5546",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PAF/751610/751610.jpg",
+          "artDistance": 4,
+          "comparison": "Scansione CM e stampa locale, numero 072/091 e finitura Normal. https://www.tcgplayer.com/product/534434"
+        }
+      },
+      {
+        "cardId": "pk-cc_paldean-fates-073",
+        "idProduct": 751611,
+        "number": "73",
+        "catalogName": "Tandemaus [Collect | Gentle Slap]",
+        "image": "cards/pokemon/PALDEAN_FATES/073.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5546",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PAF/751611/751611.jpg",
+          "artDistance": 8,
+          "comparison": "Scansione CM e stampa locale, numero 073/091 e finitura Normal. https://www.tcgplayer.com/product/534435"
+        }
+      },
+      {
+        "cardId": "pk-cc_paldean-fates-074",
+        "idProduct": 751612,
+        "number": "74",
+        "catalogName": "Maushold [Slap | Family Attack]",
+        "image": "cards/pokemon/PALDEAN_FATES/074.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5546",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PAF/751612/751612.jpg",
+          "artDistance": 6,
+          "comparison": "Scansione CM e stampa locale, numero 074/091 e finitura Normal. https://www.tcgplayer.com/product/534436"
+        }
+      },
+      {
+        "cardId": "pk-cc_paldean-fates-075",
+        "idProduct": 751613,
+        "number": "75",
+        "catalogName": "Squawkabilly ex [Squawk and Seize | Motivate]",
+        "image": "cards/pokemon/PALDEAN_FATES/075.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5546",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PAF/751613/751613.jpg",
+          "artDistance": 8,
+          "comparison": "Scansione CM e stampa locale, numero 075/091 e finitura Holofoil. https://www.tcgplayer.com/product/534437"
+        }
+      },
+      {
+        "cardId": "pk-cc_paldean-fates-080",
+        "idProduct": 751619,
+        "number": "80",
+        "catalogName": "Iono",
+        "image": "cards/pokemon/PALDEAN_FATES/080.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5546",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PAF/751619/751619.jpg",
+          "artDistance": 2,
+          "comparison": "Scansione CM e stampa locale, numero 080/091 e finitura Normal. https://www.tcgplayer.com/product/534442"
+        }
+      },
+      {
+        "cardId": "pk-cc_paldean-fates-216",
+        "idProduct": 751763,
+        "number": "216",
+        "catalogName": "Mew ex [Restart | Genome Hacking]",
+        "image": "cards/pokemon/PALDEAN_FATES/216.webp",
+        "printing": "product",
+        "language": "en",
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5546",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/PAF/751763/751763.jpg",
+          "artDistance": 6,
+          "comparison": "Scansione CM e stampa locale, numero 216/091 e finitura Holofoil. https://www.tcgplayer.com/product/535527"
+        }
       }
     ],
     "unlisted": [
@@ -91363,32 +91875,7 @@
         "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
       },
       {
-        "cardId": "pk-cc_paldean-fates-004",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_paldean-fates-005",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
         "cardId": "pk-cc_paldean-fates-007",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_paldean-fates-009",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_paldean-fates-014",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_paldean-fates-015",
         "language": "en",
         "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
       },
@@ -91403,32 +91890,12 @@
         "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
       },
       {
-        "cardId": "pk-cc_paldean-fates-027",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_paldean-fates-028",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
         "cardId": "pk-cc_paldean-fates-029",
         "language": "en",
         "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
       },
       {
-        "cardId": "pk-cc_paldean-fates-037",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
         "cardId": "pk-cc_paldean-fates-038",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_paldean-fates-039",
         "language": "en",
         "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
       },
@@ -91443,107 +91910,7 @@
         "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
       },
       {
-        "cardId": "pk-cc_paldean-fates-043",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_paldean-fates-045",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_paldean-fates-046",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_paldean-fates-047",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_paldean-fates-054",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_paldean-fates-058",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_paldean-fates-059",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
         "cardId": "pk-cc_paldean-fates-062",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_paldean-fates-063",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_paldean-fates-065",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_paldean-fates-068",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_paldean-fates-069",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_paldean-fates-071",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_paldean-fates-072",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_paldean-fates-073",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_paldean-fates-074",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_paldean-fates-075",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_paldean-fates-076",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_paldean-fates-079",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_paldean-fates-080",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_paldean-fates-084",
         "language": "en",
         "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
       },
@@ -91558,22 +91925,7 @@
         "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
       },
       {
-        "cardId": "pk-cc_paldean-fates-089",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_paldean-fates-091",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
         "cardId": "pk-cc_paldean-fates-212",
-        "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
-      },
-      {
-        "cardId": "pk-cc_paldean-fates-216",
         "language": "en",
         "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
       },
@@ -108037,15 +108389,25 @@
           "artDistance": 8,
           "comparison": "Scansione originale CM confrontata nella provenienza giapponese verificata: artwork, numero e finitura; distinte illustrazioni normali, full art, special illustration e dorate."
         }
-      }
-    ],
-    "unlisted": [
+      },
       {
         "cardId": "pk-cc_shrouded-fable-062",
+        "idProduct": 780958,
+        "number": "62",
+        "catalogName": "Poké Vital A",
+        "image": "cards/pokemon/SHROUDED_FABLE/062.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=5760",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/SFA/780958/780958.jpg",
+          "artDistance": 8,
+          "comparison": "Nome univoco nella raccolta CM. 062/064 Holofoil — https://api.tcgdex.net/v2/en/cards/sv06.5-062 — https://www.tcgplayer.com/product/560373"
+        }
       }
     ],
+    "unlisted": [],
     "japaneseSources": [
       {
         "idExpansion": 5757,

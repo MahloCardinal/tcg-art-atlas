@@ -27951,6 +27951,13 @@
     "P-071",
     "scan"
   ],
+  "op-complete-en-P-072": [
+    626673,
+    17675,
+    "P-072",
+    "promo-source",
+    "Foil"
+  ],
   "op-complete-en-P-073": [
     656209,
     24305,
@@ -46584,5 +46591,12 @@
     17675,
     "OP05-042",
     "promo-source"
+  ],
+  "op-optcg-don-card-don-4": [
+    711420,
+    24736,
+    "DON!!",
+    "don-scan",
+    "Foil"
   ]
 }

@@ -13,6 +13,28 @@ const catalog=await loadCatalog();
 const guide=JSON.parse(await readFile(new URL('../public/cardmarket-pokemon-prices.json',import.meta.url),'utf8'));
 import {appSource as quoteSource} from './app-source.mjs';
 const bindings=pokemonBindings(),byId=new Map(catalog.cards.map(card=>[card.id,card]));
+test('Le promo DP francesi restano nel catalogo generale e hanno offerte in francese',()=>{
+  const context=createContext({Intl,URL});new Script(quoteSource).runInContext(context);
+  const {filterCards,defaultCatalogFilters,cardmarketQuote}=runInContext('({filterCards,defaultCatalogFilters,cardmarketQuote})',context);
+  const prints=[42,54,55].map(n=>byId.get('pk-cc_dp-black-star-promos-dp'+n));
+  const all={...defaultCatalogFilters('pokemon'),game:'pokemon',art:'all'};
+  assert.deepEqual(filterCards(prints,all).map(c=>c.number),['DP42','DP54','DP55']);
+  assert.deepEqual(filterCards(prints,{...all,imageLanguages:['en']}).map(c=>c.number),['DP42']);
+  assert.equal(filterCards(prints,{...all,imageLanguages:['ja']}).length,0);
+  for(const [i,c] of prints.entries()){
+    const quote=cardmarketQuote(guide,c,'cc_dp-black-star-promos',c.imageLanguage);
+    assert.equal(new URL(quote.url).searchParams.get('idProduct'),String([275527,689956,689957][i]));
+    assert.equal(new URL(quote.url).searchParams.get('language'),i?'2':'1');
+  }
+});
+
+test('Il timbro Prize Pack distingue la scansione dalla normale Energia Erba 2022',async()=>{
+  const usd=JSON.parse(await readFile(new URL('./pokemon-usd-bindings.json',import.meta.url),'utf8'));
+  const prize=byId.get('pk-cc_play-pokemon-prize-pack-series-two-grass-energy');
+  assert.notEqual(prize.image,byId.get('pk-cc_2022-energies-grass-energy').image);
+  assert.deepEqual(usd[prize.id],[492719,22880,'Normal']);
+});
+
 test('Le stampe inglesi secondarie usano il proprio numero e prodotto Cardmarket',()=>{
   const english=new Map(bindings.filter(b=>b.language==='en').map(b=>[b.cardId,b]));
   const rows=bindings.filter(b=>b.language==='en'&&POKEMON_MARKETS[b.productId].regionalEnglish?.[b.cardId]);
@@ -180,7 +202,7 @@ test('Le nuove raccolte promo e giapponesi distinguono jumbo, energie ripetute e
 
 test('Paradox Rift–Shrouded Fable distingue timbri, jumbo, full art, dorate e reverse giapponesi',()=>{
   const lookup=(product,number,language='en')=>bindings.find(b=>b.productId===product&&b.number===number&&b.language===language&&!b.cardId.includes('-v-'));
-  for(const [product,count]of [['cc_paradox-rift',266],['cc_paldean-fates',182],['cc_temporal-forces',218],['cc_twilight-masquerade',226],['cc_shrouded-fable',3]]){
+  for(const [product,count]of [['cc_paradox-rift',266],['cc_paldean-fates',214],['cc_temporal-forces',218],['cc_twilight-masquerade',226],['cc_shrouded-fable',4]]){
     const market=POKEMON_MARKETS[product],main=market.bindings.filter(b=>b.language==='en'&&!b.cardId.includes('-v-'));
     assert.equal(main.length,count,product);assert.ok(main.every(b=>b.imageVerification?.source.includes('/'+b.idProduct+'/')));
   }

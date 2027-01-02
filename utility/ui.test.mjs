@@ -507,20 +507,20 @@ test('I DON mostrano la provenienza e soltanto varianti di bordo visibili',async
 });
 
 test('Le raccolte One Piece mostrano le provenienze specifiche senza perdere ristampe e collegamenti ai set',()=>{
-  const {context}=fixture(),api=runInContext('({cardPopupVersions,popupExpansionReferences,popupExpansionLabel,popupSource})',context);
+  const {context}=fixture(),api=runInContext('({cardPopupVersions,popupExpansionReferences,popupExpansionLabel})',context);
   const product={id:'OTHER',setId:'OTHER',game:'onepiece',name:'Carte da prodotti speciali',collection:true};
   const event={id:'PROMO_JP',setId:'P',game:'onepiece',name:'Carte da eventi e campagne',collection:true};
   const base={game:'onepiece',name:'Luffy',code:'P-001',setId:'OTHER',image:'same.webp',imageLanguage:'en',productVersions:[{productId:'OTHER',setId:'OTHER',languages:['en']}]};
   const cards=[{...base,id:'a',variantLabel:'Carte da prodotti speciali · Premium Card Collection -25th Edition-'},{...base,id:'b',variantLabel:'GIFT COLLECTION 2023 [GC-01]'}];
-  const versions=api.cardPopupVersions(cards,cards[0],[product],[product]),refs=api.popupExpansionReferences(versions,versions[0],'en');
+  const versions=api.cardPopupVersions(cards,cards[0],[product],[product]),refs=api.popupExpansionReferences(versions[0]);
   assert.equal(refs.length,1);assert.equal(versions.length,2);
   assert.ok(versions.every(version=>api.popupExpansionLabel(version,product)===product.name));
-  assert.deepEqual(Array.from(versions,version=>api.popupSource(version,version,product)),['Premium Card Collection -25th Edition-','GIFT COLLECTION 2023 [GC-01]']);
+  assert.deepEqual(Array.from(versions,version=>version.provenanceLabel),['Premium Card Collection -25th Edition-','GIFT COLLECTION 2023 [GC-01]']);
   assert.ok(refs.every(ref=>ref.productId==='OTHER'&&ref.setId==='OTHER'),'I link continuano ad aprire il set corretto');
   const campaign={...base,id:'c',setId:'P',variantLabel:'Carte da eventi o campagne · Championship 2026 [Winner]',productVersions:[{productId:'PROMO_JP',setId:'P',languages:['en']}]};
   const variant=api.cardPopupVersions([campaign],campaign,[event],[event])[0];
   assert.equal(api.popupExpansionLabel(variant,event),event.name);
-  assert.equal(api.popupSource(variant,campaign,event),'Championship 2026 [Winner]');
+  assert.equal(variant.provenanceLabel,'Championship 2026 [Winner]');
   const regular={id:'OP18',game:'onepiece',name:'The Dominance Of God'};
   assert.equal(api.popupExpansionLabel({product:regular},regular),'[OP18] The Dominance Of God');
 });
@@ -759,7 +759,7 @@ test('I blocchi aggiungono 100 carte, conservano le precedenti e terminano senza
 });
 
 test('I DON dei set principali mantengono prezzi e lingue propri per bordo nero e oro',async()=>{
-const{context}=fixture(),catalog=await loadCatalog(),{curatedBindings}=await import('./cardmarket.mjs'),bindings=curatedBindings(),api=runInContext('({cardPopupVersions,cardArtworkKey,popupVariantPreviews})',context),dons=catalog.cards.filter(c=>c.game==='onepiece'&&c.category==='DON!!');
+const{context}=fixture(),catalog=await loadCatalog(),{curatedBindings}=await import('./cardmarket.mjs'),bindings=curatedBindings(),api=runInContext('({cardPopupVersions,cardArtworkKey})',context),dons=catalog.cards.filter(c=>c.game==='onepiece'&&c.category==='DON!!');
 assert.ok(dons.every(c=>c.productVersions.length===1));
 const base=dons.find(c=>c.id==='op-don-735288'),gold=dons.find(c=>c.id==='op-don-735289');assert.equal(api.cardArtworkKey(base),api.cardArtworkKey(gold));assert.equal(bindings.find(b=>b.cardId===base.id&&b.language==='en').idProduct,923825);assert.equal(bindings.find(b=>b.cardId===gold.id&&b.language==='en').idProduct,923826);
 for(let id of ['op-don-710859','op-don-710860','op-don-711421','op-don-698314','op-don-677559','op-don-677567','op-don-677569','op-don-677571','op-don-710746','op-don-660710']){const card=dons.find(c=>c.id===id);assert.deepEqual(Array.from(card.imageVersions,v=>v.language).sort(),['en','ja']);for(let language of ['en','ja'])assert.ok(bindings.some(b=>b.cardId===id&&b.language===language));}
@@ -793,16 +793,18 @@ test('Le varianti linguistiche non richiedono coppie di immagini',()=>{
 test('Swipe mobile limitato alle schede sorelle, esclusi quaderno e gesti verticali',async()=>{
   const {document,Event}=parseHTML('<html><body><nav class="mobile-subnav"><button>Prima</button><button aria-current="page">Seconda</button></nav><div class="layout"><div id="gallery"></div></div></body></html>');
   const state={view:'catalog'},grid=document.querySelector('#gallery');
-  const context=createContext({document,state,innerWidth:390,mobileFilterMedia:{matches:true},$:()=>({value:'book'})});
+  const context=createContext({document,state,innerWidth:390,mobileFilterMedia:{matches:true},reducedMotion:{matches:true},$:()=>({value:'book'})});
   runInContext(source.slice(source.indexOf('let sectionSwipe;'),source.indexOf('let dockTap;')),context);
   let clicks=0;
   document.querySelector('button').onclick=()=>clicks++;
   function swipe(x,y){
     const touch={clientX:180,clientY:100,identifier:1};
     grid.dispatchEvent(Object.assign(new Event('touchstart',{bubbles:true}),{touches:[touch]}));
-    grid.dispatchEvent(Object.assign(new Event('touchend',{bubbles:true}),{touches:[],changedTouches:[{...touch,clientX:x,clientY:y}]}));
+    const end={...touch,clientX:x,clientY:y};
+    grid.dispatchEvent(Object.assign(new Event('touchmove',{bubbles:true}),{touches:[end]}));
+    grid.dispatchEvent(Object.assign(new Event('touchend',{bubbles:true}),{touches:[],changedTouches:[end]}));
   }
-  swipe(300,110);
+  swipe(300,151);
   assert.equal(clicks,1);
   swipe(80,100);
   swipe(320,270);
@@ -845,4 +847,39 @@ test('Un blocco catalogo sospeso termina con errore e non resta in attesa',()=>{
   fire();
   assert.equal(errors,1);
   assert.equal(script.onload,null);
+});
+
+test('Il trascinamento ai bordi aggiorna solo dalla cima con un gesto verticale completo',()=>{
+  const {document,Event}=parseHTML('<html><body><header></header><div id="pull-refresh" hidden></div><main class="catalog"></main><footer></footer></body></html>');
+  let reloads=0;
+  const panel=document.querySelector('main');
+  panel.animate=()=>{};
+  panel.getBoundingClientRect=()=>({top:108});
+  const spinner=document.querySelector('#pull-refresh');
+  document.documentElement.scrollHeight=1600;
+  const context=createContext({document,window:{},innerHeight:800,scrollY:0,mobileFilterMedia:{matches:true},
+    matchMedia:()=>({matches:false}),$:s=>document.querySelector(s),location:{reload:()=>reloads++}});
+  runInContext(source.slice(source.indexOf('const reducedMotion=matchMedia'),source.indexOf('let sectionSwipe;')),context);
+  function drag(x,y,end='touchend'){
+    const send=(type,clientX=0,clientY=0)=>panel.dispatchEvent(Object.assign(new Event(type,{bubbles:true}),{touches:[{clientX,clientY}]}));
+    send('touchstart');send('touchmove',x,y);
+    const shift=panel.style.translate;
+    if(!spinner.hidden){
+      assert.ok(Math.abs(parseFloat(spinner.style.top)-108-parseFloat(shift.split(' ')[1])/2)<.01);
+    }
+    send(end);
+    if(!reloads)assert.ok(!panel.style.translate && spinner.hidden);
+    return shift;
+  }
+  assert.ok(drag(2,70));
+  drag(0,154,'touchcancel');
+  drag(200,150);
+  context.scrollY=800;
+  assert.ok(drag(0,-150));
+  drag(0,150);
+  assert.equal(reloads,0);
+  context.scrollY=0;
+  drag(1,150);
+  assert.equal(reloads,1);
+  assert.ok(panel.style.translate && spinner.classList.contains('ready'));
 });

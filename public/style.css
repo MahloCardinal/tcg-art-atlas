@@ -89,25 +89,9 @@ img { max-width: 100%; }
 h1 { flex-shrink: 0; }
 h1 a { gap: 8px; color: inherit; text-decoration: none; }
 .site-logo { width: 92px; height: 52px; object-fit: contain; }
-.game-picker { position: relative; flex: 0 0 148px; width: 148px; }
-.game-picker summary { display: flex; align-items: center; justify-content: center; width: 100%; height: 46px; gap: 4px; padding: 0 4px; cursor: pointer; list-style: none; border: 0; background: transparent; }
-.game-picker summary:hover .picker-chevron, .game-picker[open] .picker-chevron { color: var(--accent); background: var(--accent-soft); }
-.game-picker summary::-webkit-details-marker, .multi-filter summary::-webkit-details-marker { display: none; }
-.game-picker img { object-fit: contain; }
-.game-picker img[src$="/onepiece_logo.webp"] { filter: brightness(.2); }
-.game-logo, .picker-chevron { display: grid; place-items: center; }
-.game-logo { flex: 0 0 auto; min-width: 0; }
-#current-game-logo { width: auto; height: 40px; max-width: 112px; }
-.picker-chevron { width: 28px; height: 30px; flex-shrink: 0; border-radius: 7px; background: #37273506; transition: color .18s,background-color .18s; }
-.expansion-group-toggle[aria-expanded=false] svg, .game-picker[open] .picker-chevron svg { transform: rotate(180deg); }
-.game-options { position: absolute; top: calc(100% + 8px); left: 0; width: 186px; padding: 6px; display: grid; gap: 6px; border-radius: 12px; background: var(--panel); border: 1px solid var(--line); box-shadow: 0 12px 30px #29172920; }
-.game-options button { display: flex; align-items: center; justify-content: center; }
-.game-options button { border: 0; width: 100%; min-height: 62px; border-radius: 7px; }
-.game-options button:hover { background: #37273508; }
-.game-options button[aria-pressed=true] { background: color-mix(in srgb, var(--accent) 16%, transparent); }
+.multi-filter summary::-webkit-details-marker { display: none; }
+.expansion-group-toggle[aria-expanded=false] svg { transform: rotate(180deg); }
 #reset-filters svg, .view-tabs svg { width: 16px; height: 16px; }
-.picker-chevron svg { transition: transform .22s var(--ease-out); }
-.game-options { animation: menu-reveal .2s var(--ease-out); }
 .icon-button { display: inline-flex; align-items: center; justify-content: center; border: 1px solid var(--line); border-radius: 6px; background: var(--panel); }
 .icon-button:hover:not(:disabled) { border-color: #727b91; background: #eee9eb; }
 
@@ -307,11 +291,8 @@ dialog::backdrop { background: #261b288f; backdrop-filter: blur(4px); animation:
 .card-number { font-size: 14px; font-weight: 400; color: var(--muted); }
 .detail-facts { font-size: 14px; margin: 22px 0; }
 .detail-facts>div { display: grid; grid-template-columns: max-content minmax(0,1fr); align-items: center; gap: 16px; min-height: 32px; margin-bottom: 6px; }
-.detail-facts .card-identity-row, .detail-facts .release-date-row { gap: 12px; }
-.detail-facts .inline-facts { display: flex; align-items: baseline; justify-content: flex-end; min-width: 0; }
-.inline-facts>span+span { border-left: 1px solid #37273526; padding-left: 9px; margin-left: 9px; }
-.card-identity-row .card-number, .release-date-values { white-space: nowrap; }
-.release-date-values .region-code { color: var(--muted); font-size: 11px; }
+.detail-facts .card-identity-row { gap: 12px; }
+.card-identity-row .card-number { white-space: nowrap; }
 .detail-facts dt { color: var(--muted); flex-shrink: 0; }
 .detail-facts dd { margin: 0; min-width: 0; text-align: right; overflow-wrap: anywhere; }
 .detail-facts a { text-underline-offset: 3px; }
@@ -391,8 +372,6 @@ dialog::backdrop { background: #261b288f; backdrop-filter: blur(4px); animation:
   .app-header-inner { flex-wrap: nowrap; gap: 8px; padding: 7px 12px; }
   .site-logo, h1 { height: 44px; }
   .site-logo { width: 70px; }
-  .game-picker { flex-basis: 124px; width: 124px; }
-  #current-game-logo { max-width: 90px; }
   .directory-filters { padding: 14px; }
   .directory-filter-fields .search-filter { flex-basis: 100%; }
   .directory-filter-fields .select-filter { flex: 1 1 calc(50% - 8px); }
@@ -466,8 +445,6 @@ dialog::backdrop { background: #261b288f; backdrop-filter: blur(4px); animation:
   .art-open img, .card-art { transition: none; }
   .card-tile:focus-within .art-open img, .card-tile:focus-within .card-art, .card-tile:hover .art-open img, .card-tile:hover .card-art { transform: none; }
 }
-@media (max-width:700px) {
-}
 .card-dialog .detail-image-frame img, .variant-list .variant-thumb img { object-fit: cover; border-radius: var(--card-radius); }
 .detail-fullscreen svg { width: 16px; height: 16px; }
 
@@ -522,8 +499,6 @@ dialog::backdrop { background: #261b288f; backdrop-filter: blur(4px); animation:
 }
 
 /* Controlli condivisi e annotazioni */
-.picker-chevron { color: var(--accent); }
-.picker-chevron svg { width: 22px; height: 22px; stroke-width: 2.6; }
 .detail-heading { display: flex; align-items: flex-start; gap: 12px; }
 .detail-heading h2 { flex: 1; min-width: 0; }
 .detail-favorite { height: 36px; flex-shrink: 0; color: var(--accent); border-color: #a9345855; background: 0 0; }
@@ -567,18 +542,10 @@ dialog::backdrop { background: #261b288f; backdrop-filter: blur(4px); animation:
 [data-new-list] { color: var(--accent); border-color: #a9345899; background: 0 0; }
 [data-new-list]:hover { background: #a934580d; border-color: var(--accent); }
 [data-new-list].primary-button:hover:not(:disabled) { color:#fff; }
-.game-logo { padding: 2px 0; }
-.game-options button { padding: 0 6px; }
 .language-flags button { width: 36px; }
 .language-flags button svg { width: 24px; height: 16px; }
 .illustrator-name { font-size: 14px; }
 .language-flags button { height: var(--control-height); }
-@media (max-width:700px) {
-  .game-picker summary { height: 44px; }
-  .game-picker img { height: 40px; width: 132px; max-width: 100%; }
-  .game-options { width: 180px; }
-  .game-options button { height: 52px; min-height: 52px; }
-}
 #reset-filters.filter-reset, .dialog-actions :is(.primary-button,.secondary-button,.import-button) { height: var(--control-height); min-height: var(--control-height); padding: 6px 10px; font-size: 12px; }
 .page-controls .icon-button { width: var(--control-height); height: var(--control-height); padding: 6px; }
 .language-row select, .select-filter select { height: var(--control-height); padding-top: 6px; padding-bottom: 6px; font-size: 12px; }

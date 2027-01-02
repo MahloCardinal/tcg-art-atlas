@@ -130,7 +130,10 @@ function effectSearchText(card, language) {
   const r = pokemon ? ref && globalThis.PK_RULES?.[ref[0]]?.[ref[1]] : game?.byCard?.[baseId] || game?.rules?.[card.code];
   const trainer=pokemon ? globalThis.ATLAS_TRAINERS : null;
   const t=trainer?.records[trainer.index[baseId]];
-  if(t)return ' '+normalize(Object.values(t).join(' '));
+  if(t){
+    if(!effectCache.has(t))effectCache.set(t,' '+normalize(Object.values(t).join(' ')));
+    return effectCache.get(t);
+  }
   if (!r) return '';
   const cached = effectCache.get(r);
   if (cached) return cached;
@@ -149,12 +152,11 @@ function effectSearchText(card, language) {
   return text;
 }
 function searchableCardText(card, names, artistOnly = false, language) {
-  const data = cardFilterData(card);
-  if (!artistOnly || !names) return data.text+effectSearchText(card,language);
+  const data = cachedCardData(card);
+  if (!artistOnly || !names) return (data.text ??= cardSearchText(card))+effectSearchText(card,language);
   if (data.expansionNames !== names) {
     data.expansionNames = names;
     data.expansionText = artistCardSearchText(card,names);
-
   }
   return data.expansionText+effectSearchText(card,language);
 }
@@ -171,17 +173,47 @@ function languageImages(card) {
   const versions = card.imageVersions?.length ? card.imageVersions : [{ language: card.imageLanguage, image: card.image }];
   return versions.map(version => ({ ...version, language: ({ jp: 'ja', jap: 'ja', ita: 'it', eng: 'en' }[String(version.language).toLowerCase()] || String(version.language).toLowerCase()) }));
 }
-const matchesAny = (selected, values) => !selected || selected === 'all' || (Array.isArray(selected) ? !selected.length || selected.some(value => values.includes(value)) : values.includes(selected));
+const hasSelection = value => Array.isArray(value) ? value.length>0 : !!value && value!=='all';
+const matchesAny = (selected, values) => !hasSelection(selected) || (Array.isArray(selected) ? selected.some(value => values.includes(value)) : values.includes(selected));
 
 const cardFilterCache = new WeakMap(), catalogFilterCache = new WeakMap();
+function cachedCardData(card) {
+  let data=cardFilterCache.get(card);
+  if(!data)cardFilterCache.set(card,data={});
+  return data;
+}
 function cardFilterData(card) {
-  let data = cardFilterCache.get(card);
-  if (!data) {
-    data = {text:cardSearchText(card),sets:(card.setIds || [card.setId]).map(set=>card.game+':'+set),rarities:cardRarities(card),traits:cardTraits(card),artists:illustratorSections(card.illustrator).map(illustratorKey)};
+  const data=cachedCardData(card);
+  if (!data.sets) {
+    data.sets=(card.setIds || [card.setId]).map(set=>card.game+':'+set);
     if (card.game==='onepiece' && ['EVENT_PACK','RELEASE_EVENT'].includes(card.setId)) data.sets.push('onepiece:'+printScope(card));
-    cardFilterCache.set(card,data);
+    data.rarities=cardRarities(card);
+    data.traits=cardTraits(card);
   }
   return data;
+}
+// Loading additional chunks replaces the cards array, invalidating its facet lists.
+const catalogFacets = new WeakMap();
+function facetsForGame(cards,game) {
+  if(!catalogFacets.has(cards)) catalogFacets.set(cards,new Map());
+  const byGame=catalogFacets.get(cards);
+  if(byGame.has(game)) return byGame.get(game);
+  const categories=new Set(), rarities=new Set(), traits=new Set(), setKeys=new Set();
+  for(const card of cards){
+    if(card.game!==game) continue;
+    categories.add(card.category);
+    const data=game==='onepiece'?cardFilterData(card):null;
+    for(const rarity of data?.rarities ?? cardRarities(card)) rarities.add(rarity);
+    for(const trait of data?.traits ?? cardTraits(card)) traits.add(trait);
+    if(data) for(const key of data.sets) setKeys.add(key);
+  }
+  const facets={
+    categories,setKeys,
+    rarities:orderedRarities([...rarities],game),
+    traits:orderedTraits([...traits],game).filter(value=>game!=='onepiece'||value!=='Unknown')
+  };
+  byGame.set(game,facets);
+  return facets;
 }
 // Preserve the first appearance of each artwork in the requested sort order.
 // DON!! share a code, so only group their finishes within the issuing product.
@@ -286,25 +318,42 @@ function matchesPlayFilters(card,f) {
   return true;
 }
 function filterCards(cards, filters, favorites = []) {
-  const languages=filters.imageLanguages;
+  // The combined EN/JP control means all languages, including regional exclusives.
+  const selected=filters.imageLanguages;
+  const languages=selected?.includes('en')&&selected.includes('ja')?null:selected;
   const filterPlay=filters.game==='pokemon' ? filters.stages?.length || filters.mechanics?.length : filters.game==='onepiece' && hasPlayFilters(filters);
   const matchesSearch = searchMatcher(filters.query);
   const favoriteSet = favorites instanceof Set ? favorites : new Set(favorites);
   const selectedRarities = (filters.rarities ?? filters.rarity)?.map?.(value=>canonicalRarity(value,filters.game)) || canonicalRarity(filters.rarities ?? filters.rarity,filters.game);
   const selectedSets = filters.sets ?? filters.set;
   const artist = filters.illustrator && illustratorKey(illustratorSectionName(filters.illustrator));
-  const hasSet = Array.isArray(selectedSets) ? selectedSets.length>0 : !!selectedSets && selectedSets!=='all';
+  const hasSet=hasSelection(selectedSets), hasRarity=hasSelection(selectedRarities);
+  const hasTraits=hasSelection(filters.traits), hasCategory=hasSelection(filters.categories);
   const includeDon = hasSet || filters.onlyFavorites || filters.illustrator || [].concat(filters.categories || []).includes('DON!!');
   // Standard artwork is determined across products, before applying set filters.
-  const standardCodes = filters.game !== 'pokemon' && filters.art === 'standard' ? new Set(cards.filter(card=>card.game === 'onepiece' && !card.isAlternative && matchesAny(selectedRarities,cardFilterData(card).rarities) && (card.category !== 'DON!!' || matchesAny(selectedSets,cardFilterData(card).sets))).map(cardArtworkKey)) : null;
+  const standardCodes = new Set();
+  if(filters.game!=='pokemon' && filters.art==='standard'){
+    for(const card of cards){
+      if(card.game!=='onepiece'||card.isAlternative)continue;
+      if(hasRarity&&!matchesAny(selectedRarities,cardFilterData(card).rarities))continue;
+      if(hasSet&&card.category==='DON!!'&&!matchesAny(selectedSets,cardFilterData(card).sets))continue;
+      standardCodes.add(cardArtworkKey(card));
+    }
+  }
   return orderedFilterCards(cards,filters).filter(card => {
-    const data = cardFilterData(card);
+    if (card.game === 'onepiece' && card.category === 'DON!!' && !includeDon) return false;
+    if (filters.onlyFavorites && !favoriteSet.has(card.id)) return false;
+    if (hasCategory && !matchesAny(filters.categories,[card.category])) return false;
+    if (artist && !artistSectionsFor(card.illustrator).some(section=>section.key===artist))return false;
+    if (hasSet || hasRarity || hasTraits) {
+      const data=cardFilterData(card);
+      if (!matchesAny(selectedSets,data.sets) || !matchesAny(selectedRarities,data.rarities) || !matchesAny(filters.traits,data.traits)) return false;
+    }
     if(languages?.length){
+      const data=cachedCardData(card);
       data.imageLanguages ??= languageImages(card).map(v=>v.language).filter(lang=>!card.productVersions?.length || card.productVersions.some(p=>!p.languages || p.languages.includes(lang)));
       if(!data.imageLanguages.some(lang=>languages.includes(lang)))return false;
     }
-    if (card.game === 'onepiece' && card.category === 'DON!!' && !includeDon) return false;
-    if (artist && !data.artists.includes(artist) || !matchesAny(filters.categories,[card.category]) || !matchesAny(selectedSets,data.sets) || !matchesAny(selectedRarities,data.rarities) || !matchesAny(filters.traits,data.traits) || filters.onlyFavorites && !favoriteSet.has(card.id)) return false;
     if (filters.art==='standard' && card.game==='onepiece') {
       if (card.artVersion ? card.artVersion!==1 : card.isAlternative && standardCodes.has(cardArtworkKey(card))) return false;
     }
@@ -312,6 +361,12 @@ function filterCards(cards, filters, favorites = []) {
     if (!matchesSearch) return true;
     return matchesSearch(searchableCardText(card,filters.expansionNames,filters.searchExpansions,filters.effectLanguage));
   });
+}
+
+// Shared by the worker and the main-thread fallback. Market prices are loaded separately.
+function catalogResults(cards,filters,favorites) {
+  const hits=filterCards(cards,filters,favorites);
+  return priceSort(filters.sort) ? hits : orderByFacets(visibleCardResults(hits,filters.art),filters.facetOrder);
 }
 
 function cardArtworkKey(card) {
@@ -553,6 +608,7 @@ let illustratorAliases = globalThis.TCG_ART_ATLAS_CATALOG?.illustratorAliases ||
 let illustratorAliasIndex = new Map(Object.entries(illustratorAliases).map(([alias, name]) => [normalize(alias), name]));
 function setIllustratorAliases(aliases = {}) {
   illustratorAliases = aliases;
+  artistSectionsByCredit.clear();
   illustratorAliasIndex = new Map(Object.entries(aliases).map(([alias,name])=>[normalize(alias),name]));
 }
 function formatIllustratorName(name) {
@@ -573,23 +629,35 @@ function canonicalIllustrator(name) {
 const illustratorKey = name => normalize(canonicalIllustrator(name));
 const illustratorCredits = name => [...new Set(canonicalIllustrator(name).split(/\s*(?:&|,)\s*/).filter(Boolean).map(canonicalIllustrator))];
 const illustratorSectionName = name => canonicalIllustrator(name).replace(/^\d{4}\s+(Pikachu Project)$/i,'$1');
-const illustratorSections = name => [...new Set(illustratorCredits(name).map(illustratorSectionName))];
+// A credit line is shared by many prints. Resolve aliases and joint credits once.
+const artistSectionsByCredit = new Map();
+function artistSectionsFor(creditLine) {
+  if(!artistSectionsByCredit.has(creditLine)){
+    const sections=illustratorCredits(creditLine).map(credit=>{
+      const name=illustratorSectionName(credit);
+      return {credit,name,key:illustratorKey(name)};
+    });
+    artistSectionsByCredit.set(creditLine,sections);
+  }
+  return artistSectionsByCredit.get(creditLine);
+}
 function indexIllustrators(cards) {
-  const artists = new Map(), creditsByName = new Map();
+  const artists = new Map();
   for (const card of cards) {
-    if (!creditsByName.has(card.illustrator)) creditsByName.set(card.illustrator,illustratorCredits(card.illustrator));
-    const credits = creditsByName.get(card.illustrator);
-    for (const name of new Set(credits.map(illustratorSectionName))) {
-      const key = illustratorKey(name);
-      if (!artists.has(key)) artists.set(key, { name, searchNames:new Set([name]), games: new Map() });
-      const artist = artists.get(key);
-      for (const credit of credits) if (illustratorSectionName(credit) === name) artist.searchNames.add(credit);
-      if (!artist.games.has(card.game)) artist.games.set(card.game, new Set());
+    for (const {credit,name,key} of artistSectionsFor(card.illustrator)) {
+      if (!artists.has(key)) artists.set(key, { name, searchNames:new Set([name]), games:new Map() });
+      const artist=artists.get(key);
+      artist.searchNames.add(credit);
+      if(!artist.games.has(card.game))artist.games.set(card.game,new Set());
       artist.games.get(card.game).add(cardArtworkKey(card));
     }
   }
-  return [...artists.values()].map(artist => ({ name: artist.name, searchNames: [...artist.searchNames, ...Object.keys(illustratorAliases).filter(alias => illustratorKey(alias) === illustratorKey(artist.name))], games: Object.fromEntries([...artist.games].map(([game, codes]) => [game, codes.size])) }))
-    .sort((a, b) => a.name.localeCompare(b.name, 'it', { sensitivity: 'base' }));
+  for(const alias of Object.keys(illustratorAliases))artists.get(illustratorKey(alias))?.searchNames.add(alias);
+  const collator=new Intl.Collator('it',{sensitivity:'base'});
+  return Array.from(artists.values(),({name,searchNames,games})=>({
+    name,searchNames:[...searchNames],
+    games:Object.fromEntries(Array.from(games,([game,codes])=>[game,codes.size]))
+  })).sort((a,b)=>collator.compare(a.name,b.name));
 }
 function filterIllustrators(artists, query, game = 'all') {
   const text = activeSearchQuery(query);
@@ -627,7 +695,7 @@ function createCatalogLoader(metadata, loadFile, transform = card => card) {
     }
   };
   const matches=(file,{sets=[],group,groups,keys}={})=>keys ? keys.has(file.key) : group ? !file.groups||file.groups.includes(group)||groups?.some(key=>file.groups.includes(key)) : !sets.length||!file.sets||sets.some(set=>set.startsWith(file.game+':')&&file.sets.includes(catalogParentKey(set).slice(file.game.length+1)));
-  const ready = (game,selection) => !metadata.cardFiles || files.filter(file=>file.game===game&&matches(file,selection)).every(file=>chunks.has(file.key));
+  const ready = (game,selection) => !metadata.cardFiles || files.every(file=>file.game!==game||chunks.has(file.key)||!matches(file,selection));
   return {ready, async load(games,selection) {
     const needed=files.filter(file=>games.includes(file.game)&&matches(file,selection));
     const waiting=needed.map(file=>{

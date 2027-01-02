@@ -1,5 +1,17 @@
 import {parseUsd,serializeUsd} from './tcgplayer.mjs';
 import {readFile} from 'node:fs/promises';
+test('Il DON!! Rocks Special Foil e quello ordinario hanno quotazioni distinte',async()=>{
+ const bindings=JSON.parse(await readFile(new URL('./optcg/tcg-bindings.json',import.meta.url),'utf8'));
+ assert.deepEqual(bindings['op-optcg-don-card-don-4'],[711420,24736,'DON!!','don-scan','Foil']);
+ assert.equal(bindings['op-don-712749'][0],712749);
+});
+
+test('Ryuma P-072 Best Selection usa la stampa Foil con sigillo di Oda',async()=>{
+ const bindings=JSON.parse(await readFile(new URL('./optcg/tcg-bindings.json',import.meta.url),'utf8'));
+ assert.deepEqual(bindings['op-complete-en-P-072'],[626673,17675,'P-072','promo-source','Foil']);
+ assert.notEqual(bindings['op-complete-ja-P-072']?.[0],626673);
+});
+
 test('PRB conserva il prodotto inglese sulle ristampe verificate',async()=>{
  const bindings=JSON.parse(await readFile(new URL('./optcg/tcg-bindings.json',import.meta.url),'utf8'));
  for(const [id,product] of [

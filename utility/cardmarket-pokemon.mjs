@@ -58,7 +58,7 @@ export function auditPokemonMappings(catalog,productsData,markets=POKEMON_MARKET
   }
   const seen=new Set(),usedProducts=new Map(),byProduct={};
   for(const [productId,market]of Object.entries(markets)){
-    if(!Object.keys(market.editions||{}).length||Object.entries(market.editions).some(([language,ids])=>!['en','ja'].includes(language)||![].concat(ids).length||[].concat(ids).some(id=>!Number.isInteger(id)||id<=0))||!/^https:\/\/www\.cardmarket\.com\/en\/Pokemon\/Products\/Singles(?:\/|\?)/.test(market.source)||!/^\d{4}-\d{2}-\d{2}$/.test(market.checkedAt)||!market.referenceName)throw Error('Espansione Pokémon non documentata: '+productId);
+    if(!Object.keys(market.editions||{}).length||Object.entries(market.editions).some(([language,ids])=>!['en','ja','fr'].includes(language)||![].concat(ids).length||[].concat(ids).some(id=>!Number.isInteger(id)||id<=0))||!/^https:\/\/www\.cardmarket\.com\/en\/Pokemon\/Products\/Singles(?:\/|\?)/.test(market.source)||!/^\d{4}-\d{2}-\d{2}$/.test(market.checkedAt)||!market.referenceName)throw Error('Espansione Pokémon non documentata: '+productId);
     const prints=printsByProduct.get(productId)||new Map();
     const excluded=new Map((market.unlisted||[]).map(row=>[row.cardId+':'+row.language,row.reason]));
     if(excluded.size!==(market.unlisted||[]).length)throw Error('Esclusione Pokémon duplicata: '+productId);

@@ -102859,15 +102859,25 @@
           "artDistance": 6,
           "comparison": "Scansione originale CM confrontata: illustrazione, testo e numero; corretti i riferimenti preliminari discordanti."
         }
-      }
-    ],
-    "unlisted": [
+      },
       {
         "cardId": "pk-cc_dragon-majesty-3",
+        "idProduct": 361549,
+        "number": "3",
+        "catalogName": "Charizard [Resolute Flame | Fiery Blast]",
+        "image": "cards/pokemon/DRAGON_MAJESTY/3.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2351",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/DRM/361549/361549.jpg",
+          "artDistance": 8,
+          "comparison": "Scansione CM e stampa locale, numero 3/70 e finitura Holofoil. https://www.tcgplayer.com/product/175270"
+        }
       }
     ],
+    "unlisted": [],
     "japaneseSources": []
   },
   "cc_lost-thunder": {
@@ -135517,120 +135527,361 @@
           "artDistance": 6,
           "comparison": "Scansione originale CM confrontata: illustrazione, testo e numero; corretti i riferimenti preliminari discordanti."
         }
-      }
-    ],
-    "unlisted": [
+      },
       {
         "cardId": "pk-cc_hidden-fates-13",
+        "idProduct": 394777,
+        "number": "13",
+        "catalogName": "Staryu [Numbing Water]",
+        "image": "cards/pokemon/HIDDEN_FATES/13.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2514",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/HIF/394777/394777.jpg",
+          "artDistance": 6,
+          "comparison": "Nome univoco nella raccolta CM, mosse e PS verificati. 13/68 Normal — https://api.tcgdex.net/v2/en/cards/sm115-13 — https://www.tcgplayer.com/product/197657"
+        }
       },
       {
         "cardId": "pk-cc_hidden-fates-51",
+        "idProduct": 394807,
+        "number": "51",
+        "catalogName": "Bill's Analysis",
+        "image": "cards/pokemon/HIDDEN_FATES/51.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2514",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/HIF/394807/394807.jpg",
+          "artDistance": 10,
+          "comparison": "Scansione CM e stampa locale, numero 51/68 e finitura Normal. https://www.tcgplayer.com/product/197697"
+        }
       },
       {
         "cardId": "pk-cc_hidden-fates-52",
+        "idProduct": 396657,
+        "number": "52",
+        "catalogName": "Blaine's Last Stand",
+        "image": "cards/pokemon/HIDDEN_FATES/52.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2514",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/HIF/396657/396657.jpg",
+          "artDistance": 8,
+          "comparison": "Scansione CM e stampa locale, numero 52/68 e finitura Normal. https://www.tcgplayer.com/product/197699"
+        }
       },
       {
         "cardId": "pk-cc_hidden-fates-56",
+        "idProduct": 394617,
+        "number": "56",
+        "catalogName": "Erika's Hospitality",
+        "image": "cards/pokemon/HIDDEN_FATES/56.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2514",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/HIF/394617/394617.jpg",
+          "artDistance": 6,
+          "comparison": "Scansione CM e stampa locale, numero 56/68 e finitura Normal. https://www.tcgplayer.com/product/197706"
+        }
       },
       {
         "cardId": "pk-cc_hidden-fates-57",
+        "idProduct": 394717,
+        "number": "57",
+        "catalogName": "Giovanni's Exile",
+        "image": "cards/pokemon/HIDDEN_FATES/57.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2514",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/HIF/394717/394717.jpg",
+          "artDistance": 8,
+          "comparison": "Scansione CM e stampa locale, numero 57/68 e finitura Normal. https://www.tcgplayer.com/product/197709"
+        }
       },
       {
         "cardId": "pk-cc_hidden-fates-59",
+        "idProduct": 394627,
+        "number": "59",
+        "catalogName": "Koga's Trap",
+        "image": "cards/pokemon/HIDDEN_FATES/59.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2514",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/HIF/394627/394627.jpg",
+          "artDistance": 10,
+          "comparison": "Scansione CM e stampa locale, numero 59/68 e finitura Normal. https://www.tcgplayer.com/product/197712"
+        }
       },
       {
         "cardId": "pk-cc_hidden-fates-60",
+        "idProduct": 394622,
+        "number": "60",
+        "catalogName": "Lt. Surge's Strategy",
+        "image": "cards/pokemon/HIDDEN_FATES/60.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2514",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/HIF/394622/394622.jpg",
+          "artDistance": 8,
+          "comparison": "Scansione CM e stampa locale, numero 60/68 e finitura Normal. https://www.tcgplayer.com/product/197714"
+        }
       },
       {
         "cardId": "pk-cc_hidden-fates-65",
+        "idProduct": 396667,
+        "number": "65",
+        "catalogName": "Sabrina's Suggestion",
+        "image": "cards/pokemon/HIDDEN_FATES/65.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2514",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/HIF/396667/396667.jpg",
+          "artDistance": 10,
+          "comparison": "Scansione CM e stampa locale, numero 65/68 e finitura Normal. https://www.tcgplayer.com/product/197725"
+        }
       },
       {
         "cardId": "pk-cc_hidden-fates-sv46",
+        "idProduct": 396882,
+        "number": "SV46",
+        "catalogName": "Leafeon GX [Breath of the Leaves | Solar Beam | Grand Bloom GX]",
+        "image": "cards/pokemon/HIDDEN_FATES/SV46.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2514",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/HIF/396882/396882.jpg",
+          "artDistance": 10,
+          "comparison": "Scansione CM e stampa locale, numero SV46/SV94 e finitura Holofoil. https://www.tcgplayer.com/product/197770"
+        }
       },
       {
         "cardId": "pk-cc_hidden-fates-sv47",
+        "idProduct": 396887,
+        "number": "SV47",
+        "catalogName": "Decidueye GX [Feather Arrow | Razor Leaf | Hollow Hunt GX]",
+        "image": "cards/pokemon/HIDDEN_FATES/SV47.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2514",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/HIF/396887/396887.jpg",
+          "artDistance": 4,
+          "comparison": "Scansione CM e stampa locale, numero SV47/SV94 e finitura Holofoil. https://www.tcgplayer.com/product/197774"
+        }
       },
       {
         "cardId": "pk-cc_hidden-fates-sv51",
+        "idProduct": 396902,
+        "number": "SV51",
+        "catalogName": "Reshiram GX [Flame Charge | Scorching Collumn | Vermillion GX]",
+        "image": "cards/pokemon/HIDDEN_FATES/SV51.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2514",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/HIF/396902/396902.jpg",
+          "artDistance": 10,
+          "comparison": "Scansione CM e stampa locale, numero SV51/SV94 e finitura Holofoil. https://www.tcgplayer.com/product/197785"
+        }
       },
       {
         "cardId": "pk-cc_hidden-fates-sv52",
+        "idProduct": 396907,
+        "number": "SV52",
+        "catalogName": "Turtonator GX [Shell Trap | Bright Flame | Nitro Tank GX]",
+        "image": "cards/pokemon/HIDDEN_FATES/SV52.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2514",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/HIF/396907/396907.jpg",
+          "artDistance": 6,
+          "comparison": "Scansione CM e stampa locale, numero SV52/SV94 e finitura Holofoil. https://www.tcgplayer.com/product/197787"
+        }
       },
       {
         "cardId": "pk-cc_hidden-fates-sv53",
+        "idProduct": 396912,
+        "number": "SV53",
+        "catalogName": "Alolan Ninetales GX [Ice Blade | Blizzard Edge | Ice Path GX]",
+        "image": "cards/pokemon/HIDDEN_FATES/SV53.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2514",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/HIF/396912/396912.jpg",
+          "artDistance": 4,
+          "comparison": "Scansione CM e stampa locale, numero SV53/SV94 e finitura Holofoil. https://www.tcgplayer.com/product/197789"
+        }
       },
       {
         "cardId": "pk-cc_hidden-fates-sv58",
+        "idProduct": 396932,
+        "number": "SV58",
+        "catalogName": "Xurkitree GX [Flashing Head | Rumbling Wires | Lighting GX]",
+        "image": "cards/pokemon/HIDDEN_FATES/SV58.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2514",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/HIF/396932/396932.jpg",
+          "artDistance": 8,
+          "comparison": "Scansione CM e stampa locale, numero SV58/SV94 e finitura Holofoil. https://www.tcgplayer.com/product/197803"
+        }
       },
       {
         "cardId": "pk-cc_hidden-fates-sv61",
+        "idProduct": 396947,
+        "number": "SV61",
+        "catalogName": "Banette GX [Shady Move | Shadow Chant | Tomb Hunt GX]",
+        "image": "cards/pokemon/HIDDEN_FATES/SV61.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2514",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/HIF/396947/396947.jpg",
+          "artDistance": 6,
+          "comparison": "Scansione CM e stampa locale, numero SV61/SV94 e finitura Holofoil. https://www.tcgplayer.com/product/197810"
+        }
       },
       {
         "cardId": "pk-cc_hidden-fates-sv64",
+        "idProduct": 381246,
+        "number": "SV64",
+        "catalogName": "Lucario GX [Aura Strike | Cyclone Kick | Cantankerous Beatdown GX]",
+        "image": "cards/pokemon/HIDDEN_FATES/SV64.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2514",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/HIF/381246/381246.jpg",
+          "artDistance": 2,
+          "comparison": "Scansione CM e stampa locale, numero SV64/SV94 e finitura Holofoil. https://www.tcgplayer.com/product/197816"
+        }
       },
       {
         "cardId": "pk-cc_hidden-fates-sv66",
+        "idProduct": 396967,
+        "number": "SV66",
+        "catalogName": "Lycanroc GX [Bloodthirsty Eyes | Claw Slash | Dangerous Rogue GX]",
+        "image": "cards/pokemon/HIDDEN_FATES/SV66.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2514",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/HIF/396967/396967.jpg",
+          "artDistance": 2,
+          "comparison": "Scansione CM e stampa locale, numero SV66/SV94 e finitura Holofoil. https://www.tcgplayer.com/product/197820"
+        }
       },
       {
         "cardId": "pk-cc_hidden-fates-sv68",
+        "idProduct": 396977,
+        "number": "SV68",
+        "catalogName": "Buzzwole GX [Jet Punch | Knuckle Impact | Absorption GX]",
+        "image": "cards/pokemon/HIDDEN_FATES/SV68.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2514",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/HIF/396977/396977.jpg",
+          "artDistance": 8,
+          "comparison": "Scansione CM e stampa locale, numero SV68/SV94 e finitura Holofoil. https://www.tcgplayer.com/product/197822"
+        }
       },
       {
         "cardId": "pk-cc_hidden-fates-sv70",
+        "idProduct": 396987,
+        "number": "SV70",
+        "catalogName": "Darkrai GX [Restoration | Dark Cleave | Dead End GX]",
+        "image": "cards/pokemon/HIDDEN_FATES/SV70.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2514",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/HIF/396987/396987.jpg",
+          "artDistance": 4,
+          "comparison": "Scansione CM e stampa locale, numero SV70/SV94 e finitura Holofoil. https://www.tcgplayer.com/product/197824"
+        }
       },
       {
         "cardId": "pk-cc_hidden-fates-sv79",
+        "idProduct": 397032,
+        "number": "SV79",
+        "catalogName": "Silvally GX [Gyro Unit | Turbo Drive | Rebel GX]",
+        "image": "cards/pokemon/HIDDEN_FATES/SV79.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2514",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/HIF/397032/397032.jpg",
+          "artDistance": 6,
+          "comparison": "Scansione CM e stampa locale, numero SV79/SV94 e finitura Holofoil. https://www.tcgplayer.com/product/197833"
+        }
       },
       {
         "cardId": "pk-cc_hidden-fates-sv91",
+        "idProduct": 397087,
+        "number": "SV91",
+        "catalogName": "Tapu Bulu GX [Horn Attack | Nature's Judgment | Tapu Wilderness GX]",
+        "image": "cards/pokemon/HIDDEN_FATES/SV91.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2514",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/HIF/397087/397087.jpg",
+          "artDistance": 2,
+          "comparison": "Scansione CM e stampa locale, numero SV91/SV94 e finitura Holofoil. https://www.tcgplayer.com/product/197845"
+        }
       },
       {
         "cardId": "pk-cc_hidden-fates-sv94",
+        "idProduct": 397102,
+        "number": "SV94",
+        "catalogName": "Tapu Lele GX [Wonder Tag | Energy Drive | Tapu Cure GX]",
+        "image": "cards/pokemon/HIDDEN_FATES/SV94.webp",
+        "printing": "product",
         "language": "en",
-        "reason": "Stampa recuperata dalla checklist, da verificare su Cardmarket."
+        "source": "https://www.cardmarket.com/en/Pokemon/Products/Singles?idExpansion=2514",
+        "checkedAt": "2027-01-01",
+        "imageVerification": {
+          "source": "https://product-images.s3.cardmarket.com/51/HIF/397102/397102.jpg",
+          "artDistance": 6,
+          "comparison": "Scansione CM e stampa locale, numero SV94/SV94 e finitura Holofoil. https://www.tcgplayer.com/product/197848"
+        }
       }
     ],
+    "unlisted": [],
     "japaneseSources": []
   }
 }

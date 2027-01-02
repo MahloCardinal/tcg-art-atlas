@@ -106,7 +106,10 @@ test('Le ricerche attendono una pausa e una risposta tardiva non sovrascrive una
   for(const value of ['pi','pik','pika']){input.value=value;input.dispatchEvent(new document.defaultView.Event('input'));}assert.equal(updates,0);assert.equal(timers.size,1);[...timers.values()][0]();assert.equal(updates,1);
   Object.assign(context,{document,state,catalog:{cards:[]},galleryObserver:undefined,stopGalleryImages:()=>{},filterEngine:{search:()=>new Promise(resolve=>jobs.push(resolve))},cardsById:new Map([['new',{id:'new'}],['old',{id:'old'}]]),$:selector=>document.querySelector(selector),collectionRoute:()=>false,renderFilterChips:()=>{},syncBackToTop:()=>{}});
   new Script(source.slice(source.indexOf('function renderCardResults('),source.indexOf('function appendCardBatch('))+`function appendCardBatch(){document.querySelector('#gallery').textContent=results.map(c=>c.id).join(',');}`).runInContext(context);
-  runInContext('renderCardResults();renderCardResults()',context);jobs[1](['new']);await Promise.resolve();jobs[0](['old']);await Promise.resolve();assert.equal(document.querySelector('#gallery').textContent,'new');
+  runInContext('renderCardResults();renderCardResults()',context);
+  assert.equal(document.querySelectorAll('#gallery > .loading-tile').length,12);
+  jobs[1](['new']);await Promise.resolve();jobs[0](['old']);await Promise.resolve();assert.equal(document.querySelector('#gallery').textContent,'new');
+  assert.equal(document.querySelector('#gallery .loading-tile'),null);
   runInContext('renderCardResults()',context);state.view='expansions';jobs[2](['old']);await Promise.resolve();assert.equal(document.querySelector('#gallery').textContent,'new');
 });
 
@@ -115,4 +118,33 @@ const {createCatalogLoader}=api(),calls=[],files=[{key:'a',game:'pokemon',count:
 await loader.load(['pokemon'],{sets:['pokemon:A']});assert.deepEqual(calls,['a']);assert.equal(loader.ready('pokemon'),false);assert.equal(loader.ready('pokemon',{sets:['pokemon:A']}),true);assert.equal(loader.ready('pokemon',{group:'pokemon:shared'}),false);
 const cards=await loader.load(['pokemon'],{group:'pokemon:shared'});assert.deepEqual(calls,['a','b']);assert.deepEqual(Array.from(cards,c=>c.id),['a','b']);assert.equal(loader.ready('pokemon',{group:'pokemon:shared'}),true);
 await loader.load(['pokemon']);assert.deepEqual(calls,['a','b','c']);
+});
+
+test('Il filtro iniziale evita i crediti e il cambio degli alias aggiorna indice e ricerca',()=>{
+  const {context,filterCards}=api();
+  const {indexIllustrators,setIllustratorAliases}=runInContext('({indexIllustrators,setIllustratorAliases})',context);
+  let reads=0;
+  const cards=[{id:'a',game:'pokemon',name:'Pikachu',code:'X',setId:'X',imageLanguage:'en',get illustrator(){reads++;return 'Alias'}}];
+  const filters={game:'pokemon',art:'standard',imageLanguages:['en','ja']};
+  assert.equal(filterCards(cards,filters).length,1);
+  assert.equal(reads,0);
+  for(const illustrator of ['Mario Rossi','Anna Bianchi']){
+    setIllustratorAliases({Alias:illustrator});
+    assert.equal(indexIllustrators(cards)[0].name,illustrator);
+    assert.equal(filterCards(cards,{...filters,illustrator}).length,1);
+  }
+  assert.equal(filterCards(cards,{...filters,illustrator:'Mario Rossi'}).length,0);
+});
+
+test('Le opzioni includono i sottoinsiemi evento e si aggiornano con i nuovi blocchi',()=>{
+  const {context}=api();
+  const {facetsForGame,cardFilterData}=runInContext('({facetsForGame,cardFilterData})',context);
+  const event={game:'onepiece',setId:'EVENT_PACK',productId:'EVENT_PACK_2',name:'Test',category:'Character'};
+  const cards=[event];
+  const options=facetsForGame(cards,'onepiece');
+  assert.equal(options,facetsForGame(cards,'onepiece'));
+  assert.deepEqual([...options.setKeys],[...cardFilterData(event).sets]);
+  assert.ok(options.setKeys.size>1);
+  assert.ok(facetsForGame([...cards,{...event,setId:'OP02'}],'onepiece').setKeys.has('onepiece:OP02'));
+  assert.equal(facetsForGame(cards,'pokemon').categories.size,0);
 });
